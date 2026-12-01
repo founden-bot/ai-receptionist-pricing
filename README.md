@@ -16,7 +16,7 @@ The questions owners ask, answered from these files: [which AI receptionists sig
 | `plans.csv` | plan (219) | every plan as stated: monthly and annual price, included minutes or calls, overage, the vendor's own words, the source page |
 | `monthly_cost.csv` | product and call volume | a month of 100, 300 and 1,000 calls at 3 minutes a call on the vendor's published prices, and how it is reached |
 | `integrations.csv` | integration claim (516) | the system, native, Zapier or API, the vendor's words and page |
-| `trades.csv` | trade claim (512) | the trade the vendor names, its words and page |
+| `trades.csv` | trade claim (522) | the trade the vendor names, its words and page |
 
 42 of the 63 publish a monthly price; the rest price by the minute or on request, and an empty cell means the vendor does not state it (it is never estimated).
 
@@ -46,6 +46,8 @@ For each receptionist plan: its price, plus the stated overage beyond any includ
 | Pressure washing companies | 30 | [aireceptionists.cc/for/pressure-washing](https://aireceptionists.cc/for/pressure-washing) |
 | Solar installers | 27 | [aireceptionists.cc/for/solar-installers](https://aireceptionists.cc/for/solar-installers) |
 | Flooring companies | 29 | [aireceptionists.cc/for/flooring](https://aireceptionists.cc/for/flooring) |
+| Tree service companies | 33 | [aireceptionists.cc/for/tree-service](https://aireceptionists.cc/for/tree-service) |
+| Fence companies | 30 | [aireceptionists.cc/for/fence-companies](https://aireceptionists.cc/for/fence-companies) |
 | Therapists and counselors | 32 | [aireceptionists.cc/for/therapists](https://aireceptionists.cc/for/therapists) |
 | Contractors and remodelers | 33 | [aireceptionists.cc/for/contractors](https://aireceptionists.cc/for/contractors) |
 | Appliance repair companies | 31 | [aireceptionists.cc/for/appliance-repair](https://aireceptionists.cc/for/appliance-repair) |
