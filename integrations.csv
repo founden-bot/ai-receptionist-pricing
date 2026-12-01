@@ -52,6 +52,16 @@ adit,eaglesoft,Eaglesoft,native,"Adit has developed custom, direct integrations 
 adit,,EasyDental,native,"Adit has developed custom, direct integrations with each of the below EHRs/PMS (logo listed: EasyDental)",https://adit.com/integrations
 adit,open-dental,Open Dental,native,"Adit has developed custom, direct integrations with each of the below EHRs/PMS (logo listed: Open Dental)",https://adit.com/integrations
 adit,,OrthoTrac,native,"Adit has developed custom, direct integrations with each of the below EHRs/PMS (logo listed: OrthoTrac)",https://adit.com/integrations
+aircall,hubspot,HubSpot,native,"Aircall's AI Voice Agents connect natively with HubSpot, Salesforce, Zendesk, Shopify, Stripe, and Calendly, and can read and write data during the call.",https://aircall.io/products/ai/voice-agent/
+aircall,salesforce,Salesforce,native,"Aircall's AI Voice Agents connect natively with HubSpot, Salesforce, Zendesk, Shopify, Stripe, and Calendly, and can read and write data during the call.",https://aircall.io/products/ai/voice-agent/
+aircall,calendly,Calendly,native,"Aircall's AI Voice Agents connect natively with HubSpot, Salesforce, Zendesk, Shopify, Stripe, and Calendly, and can read and write data during the call.",https://aircall.io/products/ai/voice-agent/
+aircall,zendesk,Zendesk,native,"Aircall's AI Voice Agents connect natively with HubSpot, Salesforce, Zendesk, Shopify, Stripe, and Calendly, and can read and write data during the call.",https://aircall.io/products/ai/voice-agent/
+aircall,,Shopify,native,"Aircall's AI Voice Agents connect natively with HubSpot, Salesforce, Zendesk, Shopify, Stripe, and Calendly, and can read and write data during the call.",https://aircall.io/products/ai/voice-agent/
+aircall,,Stripe,native,"Aircall's AI Voice Agents connect natively with HubSpot, Salesforce, Zendesk, Shopify, Stripe, and Calendly, and can read and write data during the call.",https://aircall.io/products/ai/voice-agent/
+aircall,zoho-crm,Zoho,unclear,CRM Salesforce HubSpot Zoho Pipedrive Monday.com,https://aircall.io/products/ai/ai-receptionist/
+aircall,pipedrive,Pipedrive,unclear,CRM Salesforce HubSpot Zoho Pipedrive Monday.com,https://aircall.io/products/ai/ai-receptionist/
+aircall,,Monday.com,unclear,CRM Salesforce HubSpot Zoho Pipedrive Monday.com,https://aircall.io/products/ai/ai-receptionist/
+aircall,zapier,Zapier,unclear,"Productivity, ecommerce & HR Shopify Zapier Slack Klaviyo Bullhorn",https://aircall.io/products/ai/ai-receptionist/
 answerconnect,clio,Lexicata (now Clio Grow),native,Lexicata integration | Many legal practices and firms use Lexicata for client intake and as a CRM.,https://www.answerconnect.com/integrations/lexicata
 answerconnect,salesforce,Salesforce,native,Salesforce | Seamlessly transfer call information and qualified leads directly to your CRM.,https://www.answerconnect.com/integrations
 answerconnect,hubspot,HubSpot,native,Hubspot | Manage calls and categorise leads directly in your dashboard.,https://www.answerconnect.com/integrations
@@ -132,6 +142,16 @@ clerx,google-calendar,Google Calendar,native,Google Calendar | Scheduling,https:
 clerx,,Microsoft Bookings,native,Microsoft Bookings | Scheduling,https://www.clerx.ai/integrations
 clerx,calendly,Calendly,native,Calendly | Scheduling,https://www.clerx.ai/integrations
 clerx,acuity-scheduling,Acuity Scheduling,native,Acuity Scheduling | Scheduling,https://www.clerx.ai/integrations
+cloudtalk,google-calendar,Google Calendar,native,"Books appointments in Google Calendar, Outlook, Calendly, or Cal.com",https://www.cloudtalk.io/ai-receptionist/
+cloudtalk,outlook,Outlook,native,"Books appointments in Google Calendar, Outlook, Calendly, or Cal.com",https://www.cloudtalk.io/ai-receptionist/
+cloudtalk,calendly,Calendly,native,"Books appointments in Google Calendar, Outlook, Calendly, or Cal.com",https://www.cloudtalk.io/ai-receptionist/
+cloudtalk,cal-com,Cal.com,native,"Books appointments in Google Calendar, Outlook, Calendly, or Cal.com",https://www.cloudtalk.io/ai-receptionist/
+cloudtalk,hubspot,HubSpot,unclear,INTEGRATIONS Salesforce Zendesk HubSpot Pipedrive Zoho CRM Gong Zapier Freshdesk Help Scout Intercom,https://www.cloudtalk.io/ai-receptionist/
+cloudtalk,salesforce,Salesforce,unclear,INTEGRATIONS Salesforce Zendesk HubSpot Pipedrive Zoho CRM Gong Zapier Freshdesk Help Scout Intercom,https://www.cloudtalk.io/ai-receptionist/
+cloudtalk,zendesk,Zendesk,unclear,INTEGRATIONS Salesforce Zendesk HubSpot Pipedrive Zoho CRM Gong Zapier Freshdesk Help Scout Intercom,https://www.cloudtalk.io/ai-receptionist/
+cloudtalk,pipedrive,Pipedrive,unclear,INTEGRATIONS Salesforce Zendesk HubSpot Pipedrive Zoho CRM Gong Zapier Freshdesk Help Scout Intercom,https://www.cloudtalk.io/ai-receptionist/
+cloudtalk,zoho-crm,Zoho CRM,unclear,INTEGRATIONS Salesforce Zendesk HubSpot Pipedrive Zoho CRM Gong Zapier Freshdesk Help Scout Intercom,https://www.cloudtalk.io/ai-receptionist/
+cloudtalk,zapier,Zapier,unclear,INTEGRATIONS Salesforce Zendesk HubSpot Pipedrive Zoho CRM Gong Zapier Freshdesk Help Scout Intercom,https://www.cloudtalk.io/ai-receptionist/
 dentina,open-dental,Open Dental,native,"Listed: ""Open Dental, Dentrix, Dentrix Ascend, Dentrix Enterprise, Eaglesoft, Curve, Denticon, Cloud9, Dolphin, OrthoTrac, and PracticeWorks"". ""every booking, reschedule, and cancellation writes directly back to your PMS.""",https://dentina.ai/
 dentina,dentrix,Dentrix,native,"Listed: ""Open Dental, Dentrix, Dentrix Ascend, Dentrix Enterprise, Eaglesoft, Curve, Denticon, Cloud9, Dolphin, OrthoTrac, and PracticeWorks"". ""every booking, reschedule, and cancellation writes directly back to your PMS.""",https://dentina.ai/
 dentina,dentrix-ascend,Dentrix Ascend,native,"Listed: ""Open Dental, Dentrix, Dentrix Ascend, Dentrix Enterprise, Eaglesoft, Curve, Denticon, Cloud9, Dolphin, OrthoTrac, and PracticeWorks"". ""every booking, reschedule, and cancellation writes directly back to your PMS.""",https://dentina.ai/
@@ -386,3 +406,7 @@ weave,zapier,Zapier,unclear,Easy automation for busy people. Zapier moves info b
 workiz-genius-answering,workiz,Workiz (itself),native,"Embedded into your CRM & dispatching system. ... Book, reschedule, or cancel jobs ... Let clients schedule or reschedule on their own with smart dispatching that knows your tech skills and live availability.",https://www.workiz.com/features/genius-answering/
 workiz-genius-answering,,Other field-service systems,unclear,Not stated: the page positions it against 'Plugin systems' and works only inside Workiz.,https://www.workiz.com/features/genius-answering/
 zenoti-ai-receptionist,zenoti,Zenoti (own platform),native,"AI Receptionist ... all attributed to AI Receptionist in Zenoti. Books single or multiple services, while considering provider preferences and schedules",https://www.zenoti.com/ai-receptionist
+zoom-ai-receptionist,google-calendar,Google Calendar,native,"Calendar integrations with Zoom Scheduler, Google, Microsoft, and Calendly",https://www.zoom.com/en/products/voip-phone/features/ai-receptionist/
+zoom-ai-receptionist,,Microsoft calendar (Outlook),native,"Calendar integrations with Zoom Scheduler, Google, Microsoft, and Calendly",https://www.zoom.com/en/products/voip-phone/features/ai-receptionist/
+zoom-ai-receptionist,calendly,Calendly,native,"Calendar integrations with Zoom Scheduler, Google, Microsoft, and Calendly",https://www.zoom.com/en/products/voip-phone/features/ai-receptionist/
+zoom-ai-receptionist,,Zoom Scheduler,native,"Calendar integrations with Zoom Scheduler, Google, Microsoft, and Calendly",https://www.zoom.com/en/products/voip-phone/features/ai-receptionist/
