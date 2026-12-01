@@ -4,6 +4,13 @@ abby-connect,Essential,receptionist,no,no,329,,monthly,100,,,,essential | A soli
 abby-connect,Professional,receptionist,no,no,599,,monthly,200,,,,PROFESSIONAL | Growing teams that need full-time coverage | $599 | per month | 200 Abby Minutes | Most Popular,https://www.abby.com/pricing/
 abby-connect,Growth,receptionist,no,no,1380,,monthly,500,,,,"Growth | High-volume coverage with support and bulk savings | $1,380 | per month | 500 Abby Minutes",https://www.abby.com/pricing/
 abby-connect,Enterprise,receptionist,no,no,,,unknown,,,,,ENTERPRISE | Need more than the Growth Plan? We build custom plans fit for your business needs. | Contact Us,https://www.abby.com/pricing/
+aircall,"AI Voice Agents: standalone, from $99 per month",receptionist,no,no,99,,monthly,,,,,"Natural-sounding AI that answers and resolves calls, with or without a phone system. $99 per month minimum",https://aircall.io/pricing/
+aircall,"AI Receptionist: 1,000 minute bundle",receptionist,no,no,250,,monthly,1000,,,,"1,000 minutes $250 / month Best for Covers a front desk's routine calls: hours, directions, bookings.",https://aircall.io/pricing/
+aircall,"AI Receptionist: 3,500 minute bundle",receptionist,no,no,805,,monthly,3500,,,,"3,500 minutes Recommended $805 / month",https://aircall.io/pricing/
+aircall,"AI Receptionist: 10,000 minute bundle",receptionist,no,no,1900,,monthly,10000,,,,"10,000 minutes $1,900 / month",https://aircall.io/pricing/
+aircall,AI Receptionist: custom volume (as low as $0.12 per minute),other,no,no,,,monthly,,,0.12,,Higher volumes get custom pricing as low as $0.12 per minute.,https://aircall.io/pricing/
+aircall,AI Voice Agents: pay as you go,receptionist,no,no,0,,monthly,50,,0.29,,"Pay as you go: $0.29 per minute, with no commitment.",https://aircall.io/pricing/
+aircall,Base plan required: Essentials (vendor says AI Voice Agents also work without an Aircall phone system; see notes),other,no,no,,30,either,50,,0.29,,"The Essentials plan starts at $30/license/month (billed annually) and includes 250+ integrations, IVR, call recording, and SMS.",https://aircall.io/pricing/
 beside,Beside Phone Baseline,receptionist,no,no,29,,monthly,,30,,,"Baseline
 $ 29 / business / month
 30 AI Receptionist calls every month.
@@ -32,6 +39,14 @@ bookingbee,Elite,receptionist,no,no,499,439,either,,,,,"Elite | High Call Volume
 callrail,Voice Assist (AI receptionist),receptionist,yes,no,95,,monthly,,50,,1,Starts at $95/month* ... *All plans include Lead Tracking starting at an additional $55.,https://www.callrail.com/pricing
 callrail,Voice Assist higher volume tiers,other,no,no,550,,monthly,,1000,,0.6,unverified by direct read: support.callrail.com blocks scripted access (HTTP 403),https://www.callrail.com/pricing
 callrail,Base plan listed alongside: Call Tracking / Lead Tracking,base,no,no,55,50,either,250,,,,"Lead Tracking '50/mo' plus additional usage (pricing page, yearly figure); '$55 additional' in the Voice Assist footnote (monthly). Higher plans: Lead Tracking Complete 95/mo, Lead Conversion 150/mo, Lead Conversion Complete 195/mo.",https://www.callrail.com/pricing
+cloudtalk,AI Receptionist: 200 minutes,receptionist,no,no,99,,monthly,200,,,,"Get 50 minutes free , then upgrade to $99/month for 200 minutes.",https://www.cloudtalk.io/ai-receptionist/
+cloudtalk,AI Receptionist: first 50 minutes free (once),other,no,no,0,,monthly,50,,,,Start free with 50 minutes,https://www.cloudtalk.io/ai-receptionist/
+cloudtalk,AI Receptionist: 500 minutes (EUR list only),receptionist,no,no,,,monthly,500,,,,"500 min, €199",https://www.cloudtalk.io/ai-receptionist/
+cloudtalk,"AI Receptionist: 1,000 minutes (EUR list only)",receptionist,no,no,,,monthly,1000,,,,"1,000 min, €299",https://www.cloudtalk.io/ai-receptionist/
+cloudtalk,"AI Receptionist: 2,500 minutes (EUR list only)",receptionist,no,no,,,monthly,2500,,,,"2,500 min, €699",https://www.cloudtalk.io/ai-receptionist/
+cloudtalk,"AI Specialist: 1,000 minutes",receptionist,no,no,349,,monthly,1000,,,,"AI Specialist: $349/month for 1,000 minutes, for outbound calls and advanced, end-to-end workflows.",https://www.cloudtalk.io/ai-receptionist/
+cloudtalk,"AI Specialist: 1,500 minutes (pricing page EUR list; conflicts with the USD $349 / 1,000 minutes)",other,no,no,,,monthly,1500,,,,"1,500 min, €499",https://www.cloudtalk.io/ai-receptionist/
+cloudtalk,Base plan required: Starter (vendor says the AI voice agent can be bought without a phone seat; see notes),other,no,no,,,either,,,,,CloudTalk pricing starts at $25/user/month for its phone system,https://www.cloudtalk.io/ai-receptionist/
 dentina,Standard (Inbound),receptionist,no,yes,,299,annual,,,,,"Starting at $299 / mo. (billed annually, per location, up to 3 providers)",https://dentina.ai/
 dentina,Premium (Inbound),receptionist,no,yes,,399,annual,,,,,Starting at $399 / mo. (labelled Most Popular),https://dentina.ai/
 dialpad,Base phone plan: Dialpad Connect Standard,base,no,no,18,15,either,,,,,"Standard $15 user/month (annual; page data shows monthly $18). Seamless customer and team communication with unlimited calls, AI-powered meetings, and built-in messaging",https://www.dialpad.com/pricing/
@@ -132,3 +147,6 @@ vetrec,Online Booking only,other,no,no,99,,monthly,,,,,Online Booking | $99/mont
 weave,"Base Plan (platform, required)",base,no,no,199,,either,,,,,Build your perfect Weave platform. Starting at just $199/mo.,https://www.getweave.com/plans/
 weave,Coordinate Bundle (optional),other,no,no,149,,either,,,,,Coordinate Bundle $149/mo,https://www.getweave.com/plans/
 weave,AI Receptionist add-on,receptionist,yes,no,,,either,,,,,Step 5 Spotlight Weave AI Receptionist Early access ... AI Receptionist (messaging) AI Receptionist (voice + messaging) Selections automatically added to your plan.,https://www.getweave.com/plans/
+zoom-ai-receptionist,"Receptionist for Any Phone (standalone, 100 minutes)",receptionist,no,no,29.99,25,either,100,,,,"""$29.99 for 100 minutes /month · billed monthly"" / ""$25.00 for 100 minutes /month · billed annually USD"" (zoom.us/pricing/receptionist). Product page: ""Works with any phone system. 100 minutes/month billed annually"" (zoom.com).",https://zoom.us/pricing/receptionist
+zoom-ai-receptionist,"Receptionist for Zoom Phone (bundle add-on, per minute)",receptionist,yes,no,,,unknown,,,0.3,,"""Receptionist for Zoom Phone"" ""$0.30 per minute · plus the cost of Zoom Phone USD"" (zoom.us/pricing/receptionist). zoom.com: ""a bundle starting at $0.25 per minute is available to add-on Zoom Virtual Agent Receptionist"".",https://zoom.us/pricing/receptionist
+zoom-ai-receptionist,Base plan required: Zoom Phone US & CA Unlimited (only for the Zoom Phone bundle; not needed for the standalone plan),base,no,no,18,16,either,,,,,"""US & CA Unlimited: $18.00 /user/month · billed monthly $16.00 /user/month · billed annually USD"" (zoom.us/pricing/zoom-phone). Per user, billed annually at $16.00.",https://zoom.us/pricing/receptionist
