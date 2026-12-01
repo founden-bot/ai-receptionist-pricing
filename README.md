@@ -2,7 +2,7 @@
 
 What 40 AI receptionists and AI answering services charge, which trades they say they serve, and which practice-management, field-service, legal and booking systems they say they connect to. Every figure is read from the vendor's own pages and kept with the page it is read on and the words it says it in.
 
-Maintained by [AIreceptionists.cc](https://aireceptionists.cc), which compares these products by trade. Pages read on 2026-11-30. License: CC BY 4.0 (credit AIreceptionists.cc with a link).
+Maintained by [AIreceptionists.cc](https://aireceptionists.cc), which compares these products by trade. Pages read on 2026-11-30. License: CC BY 4.0 (credit AIreceptionists.cc with a link). The same files are on [GitHub](https://github.com/founden-bot/ai-receptionist-pricing) and [Hugging Face](https://huggingface.co/datasets/aireceptionists/ai-receptionist-pricing).
 
 ## Files
 
@@ -12,7 +12,7 @@ Maintained by [AIreceptionists.cc](https://aireceptionists.cc), which compares t
 | `plans.csv` | plan (107) | every plan as stated: monthly and annual price, included minutes or calls, overage, the vendor's own words, the source page |
 | `monthly_cost.csv` | product and call volume | a month of 100, 300 and 1,000 calls at 3 minutes a call on the vendor's published prices, and how it is reached |
 | `integrations.csv` | integration claim (327) | the system, native, Zapier or API, the vendor's words and page |
-| `trades.csv` | trade claim (209) | the trade the vendor names, its words and page |
+| `trades.csv` | trade claim (211) | the trade the vendor names, its words and page |
 
 23 of the 40 publish a monthly price; the rest price by the minute or on request, and an empty cell means the vendor does not state it (it is never estimated).
 
