@@ -1,6 +1,6 @@
 # AI receptionist pricing and integrations dataset
 
-What 63 AI receptionists and AI answering services charge, which trades they say they serve, and which practice-management, field-service, legal and booking systems they say they connect to. Every figure is read from the vendor's own pages and kept with the page it is read on and the words it says it in.
+What 64 AI receptionists and AI answering services charge, which trades they say they serve, and which practice-management, field-service, legal and booking systems they say they connect to. Every figure is read from the vendor's own pages and kept with the page it is read on and the words it says it in.
 
 Maintained by [AIreceptionists.cc](https://aireceptionists.cc), which compares these products by trade. Pages read 2026-11-30 to 2026-12-01. License: CC BY 4.0 (credit AIreceptionists.cc with a link). The same files are on [aireceptionists.cc/data](https://aireceptionists.cc/data), [GitHub](https://github.com/founden-bot/ai-receptionist-pricing) and [Hugging Face](https://huggingface.co/datasets/aireceptionists/ai-receptionist-pricing).
 
@@ -12,13 +12,13 @@ The questions owners ask, answered from these files: [which AI receptionists sig
 
 | File | One row per | What it holds |
 |---|---|---|
-| `vendors.csv` | product (63) | kind, starting monthly price (with any base plan it needs), overage per minute or per call, free trial, setup fee, HIPAA, booking, live transfer, trades named, integrations, the page of its full record |
-| `plans.csv` | plan (219) | every plan as stated: monthly and annual price, included minutes or calls, overage, the vendor's own words, the source page |
+| `vendors.csv` | product (64) | kind, starting monthly price (with any base plan it needs), overage per minute or per call, free trial, setup fee, HIPAA, booking, live transfer, trades named, integrations, the page of its full record |
+| `plans.csv` | plan (224) | every plan as stated: monthly and annual price, included minutes or calls, overage, the vendor's own words, the source page |
 | `monthly_cost.csv` | product and call volume | a month of 100, 300 and 1,000 calls at 3 minutes a call on the vendor's published prices, and how it is reached |
-| `integrations.csv` | integration claim (516) | the system, native, Zapier or API, the vendor's words and page |
-| `trades.csv` | trade claim (522) | the trade the vendor names, its words and page |
+| `integrations.csv` | integration claim (521) | the system, native, Zapier or API, the vendor's words and page |
+| `trades.csv` | trade claim (524) | the trade the vendor names, its words and page |
 
-42 of the 63 publish a monthly price; the rest price by the minute or on request, and an empty cell means the vendor does not state it (it is never estimated).
+43 of the 64 publish a monthly price; the rest price by the minute or on request, and an empty cell means the vendor does not state it (it is never estimated).
 
 ## How a month is costed
 
@@ -28,8 +28,8 @@ For each receptionist plan: its price, plus the stated overage beyond any includ
 
 | Trade | Products that name it (or a trade that covers it) | Comparison |
 |---|---|---|
-| Dental offices | 34 | [aireceptionists.cc/for/dental-offices](https://aireceptionists.cc/for/dental-offices) |
-| Medical practices | 30 | [aireceptionists.cc/for/medical-practices](https://aireceptionists.cc/for/medical-practices) |
+| Dental offices | 35 | [aireceptionists.cc/for/dental-offices](https://aireceptionists.cc/for/dental-offices) |
+| Medical practices | 31 | [aireceptionists.cc/for/medical-practices](https://aireceptionists.cc/for/medical-practices) |
 | Med spas | 16 | [aireceptionists.cc/for/med-spas](https://aireceptionists.cc/for/med-spas) |
 | HVAC contractors | 36 | [aireceptionists.cc/for/hvac](https://aireceptionists.cc/for/hvac) |
 | Plumbers | 35 | [aireceptionists.cc/for/plumbers](https://aireceptionists.cc/for/plumbers) |
@@ -48,7 +48,7 @@ For each receptionist plan: its price, plus the stated overage beyond any includ
 | Flooring companies | 29 | [aireceptionists.cc/for/flooring](https://aireceptionists.cc/for/flooring) |
 | Tree service companies | 33 | [aireceptionists.cc/for/tree-service](https://aireceptionists.cc/for/tree-service) |
 | Fence companies | 30 | [aireceptionists.cc/for/fence-companies](https://aireceptionists.cc/for/fence-companies) |
-| Therapists and counselors | 32 | [aireceptionists.cc/for/therapists](https://aireceptionists.cc/for/therapists) |
+| Therapists and counselors | 33 | [aireceptionists.cc/for/therapists](https://aireceptionists.cc/for/therapists) |
 | Contractors and remodelers | 33 | [aireceptionists.cc/for/contractors](https://aireceptionists.cc/for/contractors) |
 | Appliance repair companies | 31 | [aireceptionists.cc/for/appliance-repair](https://aireceptionists.cc/for/appliance-repair) |
 | Handyman services | 31 | [aireceptionists.cc/for/handyman](https://aireceptionists.cc/for/handyman) |
@@ -56,13 +56,13 @@ For each receptionist plan: its price, plus the stated overage beyond any includ
 | Towing companies | 31 | [aireceptionists.cc/for/towing](https://aireceptionists.cc/for/towing) |
 | Pool service companies | 30 | [aireceptionists.cc/for/pool-service](https://aireceptionists.cc/for/pool-service) |
 | Painting contractors | 28 | [aireceptionists.cc/for/painters](https://aireceptionists.cc/for/painters) |
-| Chiropractors | 33 | [aireceptionists.cc/for/chiropractors](https://aireceptionists.cc/for/chiropractors) |
+| Chiropractors | 34 | [aireceptionists.cc/for/chiropractors](https://aireceptionists.cc/for/chiropractors) |
 | Law firms | 29 | [aireceptionists.cc/for/law-firms](https://aireceptionists.cc/for/law-firms) |
 | Salons and spas | 14 | [aireceptionists.cc/for/salons](https://aireceptionists.cc/for/salons) |
 | Veterinary clinics | 11 | [aireceptionists.cc/for/veterinary-clinics](https://aireceptionists.cc/for/veterinary-clinics) |
 | Auto repair shops | 20 | [aireceptionists.cc/for/auto-repair-shops](https://aireceptionists.cc/for/auto-repair-shops) |
 | Real estate agents | 24 | [aireceptionists.cc/for/real-estate](https://aireceptionists.cc/for/real-estate) |
-| Property managers | 13 | [aireceptionists.cc/for/property-management](https://aireceptionists.cc/for/property-management) |
+| Property managers | 14 | [aireceptionists.cc/for/property-management](https://aireceptionists.cc/for/property-management) |
 | Restaurants | 12 | [aireceptionists.cc/for/restaurants](https://aireceptionists.cc/for/restaurants) |
 | Insurance agencies | 12 | [aireceptionists.cc/for/insurance-agencies](https://aireceptionists.cc/for/insurance-agencies) |
 
