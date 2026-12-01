@@ -1,0 +1,121 @@
+vendor,calls_a_month,minutes_per_call,usd_month,plan,how,billed_on_top,source
+abby-connect,100,3,1380,Growth,"Growth: $1,380 a month (500 minutes included)","Figures count every minute as a full Abby Minute; Abby counts a minute its AI handles alone as half an Abby Minute, so a month the AI mostly answers costs less.",https://www.abby.com/pricing/
+abby-connect,300,3,,,not computable from published prices,,https://www.abby.com/pricing/
+abby-connect,1000,3,,,not computable from published prices,,https://www.abby.com/pricing/
+adit,100,3,,,not computable from published prices,,https://adit.com/pricing
+adit,300,3,,,not computable from published prices,,https://adit.com/pricing
+adit,1000,3,,,not computable from published prices,,https://adit.com/pricing
+answerconnect,100,3,,,not computable from published prices,,https://www.answerconnect.com/view-pricing
+answerconnect,300,3,,,not computable from published prices,,https://www.answerconnect.com/view-pricing
+answerconnect,1000,3,,,not computable from published prices,,https://www.answerconnect.com/view-pricing
+arini,100,3,,,not computable from published prices,,https://www.arini.ai/book-a-demo
+arini,300,3,,,not computable from published prices,,https://www.arini.ai/book-a-demo
+arini,1000,3,,,not computable from published prices,,https://www.arini.ai/book-a-demo
+avoca,100,3,,,not computable from published prices,,https://www.avoca.ai/pricing
+avoca,300,3,,,not computable from published prices,,https://www.avoca.ai/pricing
+avoca,1000,3,,,not computable from published prices,,https://www.avoca.ai/pricing
+bland-ai,100,3,42,Start,Start: $0.00 a month plus 300 minutes at $0.14,"Plus the phone line, billed separately on your own carrier or Bland's at pass-through cost.",https://www.bland.ai/pricing
+bland-ai,300,3,126,Start,Start: $0.00 a month plus 900 minutes at $0.14,"Plus the phone line, billed separately on your own carrier or Bland's at pass-through cost.",https://www.bland.ai/pricing
+bland-ai,1000,3,420,Start,"Start: $0.00 a month plus 3,000 minutes at $0.14","Plus the phone line, billed separately on your own carrier or Bland's at pass-through cost.",https://www.bland.ai/pricing
+bookingbee,100,3,,,not computable from published prices,,https://www.bookingbee.ai/pricing
+bookingbee,300,3,,,not computable from published prices,,https://www.bookingbee.ai/pricing
+bookingbee,1000,3,,,not computable from published prices,,https://www.bookingbee.ai/pricing
+broccoli-ai,100,3,,,not computable from published prices,,https://www.broccoli.com
+broccoli-ai,300,3,,,not computable from published prices,,https://www.broccoli.com
+broccoli-ai,1000,3,,,not computable from published prices,,https://www.broccoli.com
+callrail,100,3,200,Voice Assist (AI receptionist),"Voice Assist (AI receptionist): $95 a month with 50 calls included, plus 50 extra calls at $1, plus the Call Tracking / Lead Tracking plan it needs ($55)",,https://www.callrail.com/pricing
+callrail,300,3,400,Voice Assist (AI receptionist),"Voice Assist (AI receptionist): $95 a month with 50 calls included, plus 250 extra calls at $1, plus the Call Tracking / Lead Tracking plan it needs ($55)",,https://www.callrail.com/pricing
+callrail,1000,3,1100,Voice Assist (AI receptionist),"Voice Assist (AI receptionist): $95 a month with 50 calls included, plus 950 extra calls at $1, plus the Call Tracking / Lead Tracking plan it needs ($55)",,https://www.callrail.com/pricing
+clerx,100,3,,,not computable from published prices,,https://www.clerx.ai/pricing
+clerx,300,3,,,not computable from published prices,,https://www.clerx.ai/pricing
+clerx,1000,3,,,not computable from published prices,,https://www.clerx.ai/pricing
+dentina,100,3,299,Standard (Inbound),Standard (Inbound): $299 a month (no call limit stated),,https://dentina.ai/
+dentina,300,3,299,Standard (Inbound),Standard (Inbound): $299 a month (no call limit stated),,https://dentina.ai/
+dentina,1000,3,299,Standard (Inbound),Standard (Inbound): $299 a month (no call limit stated),,https://dentina.ai/
+dialpad,100,3,,,not computable from published prices,,https://www.dialpad.com/pricing/
+dialpad,300,3,,,not computable from published prices,,https://www.dialpad.com/pricing/
+dialpad,1000,3,,,not computable from published prices,,https://www.dialpad.com/pricing/
+dialzara,100,3,135,Business Pro,"Business Pro: $99 a month with 220 minutes included, plus 80 extra minutes at $0.45",,https://dialzara.com/pricing
+dialzara,300,3,349,Business Elite,"Business Elite: $349 a month (1,000 minutes included)",,https://dialzara.com/pricing
+dialzara,1000,3,1049,Business Elite,"Business Elite: $349 a month with 1,000 minutes included, plus 2,000 extra minutes at $0.35",,https://dialzara.com/pricing
+elevenlabs-agents,100,3,24,Starter,"Starter: $6 a month with 75 minutes included, plus 225 extra minutes at $0.08","Plus the language model you choose and the phone line, both billed at cost.",https://elevenlabs.io/pricing/agents
+elevenlabs-agents,300,3,72,Starter,"Starter: $6 a month with 75 minutes included, plus 825 extra minutes at $0.08","Plus the language model you choose and the phone line, both billed at cost.",https://elevenlabs.io/pricing/agents
+elevenlabs-agents,1000,3,239.96,Pro,"Pro: $99 a month with 1,238 minutes included, plus 1,762 extra minutes at $0.08","Plus the language model you choose and the phone line, both billed at cost.",https://elevenlabs.io/pricing/agents
+goodcall,100,3,79,Starter,Starter: $79 a month (100 calls included),,https://www.goodcall.com/pricing
+goodcall,300,3,129,Growth,Growth: $129 a month (500 calls included),,https://www.goodcall.com/pricing
+goodcall,1000,3,259,Growth,"Growth: $129 a month with 500 calls included, plus 500 extra calls at $0.26",,https://www.goodcall.com/pricing
+hatch,100,3,,,not computable from published prices,,https://www.usehatchapp.com/pricing
+hatch,300,3,,,not computable from published prices,,https://www.usehatchapp.com/pricing
+hatch,1000,3,,,not computable from published prices,,https://www.usehatchapp.com/pricing
+housecall-pro,100,3,,,not computable from published prices,,https://www.housecallpro.com/pricing/
+housecall-pro,300,3,,,not computable from published prices,,https://www.housecallpro.com/pricing/
+housecall-pro,1000,3,,,not computable from published prices,,https://www.housecallpro.com/pricing/
+jobber-receptionist,100,3,499,Jobber Plus (Receptionist included),Jobber Plus (Receptionist included): $499 a month (no call limit stated),,https://www.getjobber.com/pricing/
+jobber-receptionist,300,3,499,Jobber Plus (Receptionist included),Jobber Plus (Receptionist included): $499 a month (no call limit stated),,https://www.getjobber.com/pricing/
+jobber-receptionist,1000,3,499,Jobber Plus (Receptionist included),Jobber Plus (Receptionist included): $499 a month (no call limit stated),,https://www.getjobber.com/pricing/
+justcall,100,3,,,not computable from published prices,,https://help.justcall.io/en/articles/10353843-ai-voice-agent-pricing-and-how-to-get-started
+justcall,300,3,,,not computable from published prices,,https://help.justcall.io/en/articles/10353843-ai-voice-agent-pricing-and-how-to-get-started
+justcall,1000,3,,,not computable from published prices,,https://help.justcall.io/en/articles/10353843-ai-voice-agent-pricing-and-how-to-get-started
+lex-reception,100,3,,,not computable from published prices,,https://www.lexreception.com/pricing
+lex-reception,300,3,,,not computable from published prices,,https://www.lexreception.com/pricing
+lex-reception,1000,3,,,not computable from published prices,,https://www.lexreception.com/pricing
+local-call-ai,100,3,314.5,Standard,"Standard: $297 a month with 250 minutes included, plus 50 extra minutes at $0.35",,https://getlocalcall.com/pricing
+local-call-ai,300,3,524.5,Standard,"Standard: $297 a month with 250 minutes included, plus 650 extra minutes at $0.35",,https://getlocalcall.com/pricing
+local-call-ai,1000,3,1259.5,Standard,"Standard: $297 a month with 250 minutes included, plus 2,750 extra minutes at $0.35",,https://getlocalcall.com/pricing
+my-ai-front-desk,100,3,124,Business-in-a-Box,"Business-in-a-Box: $99 a month with 200 minutes included, plus 100 extra minutes at $0.25",,https://www.myaifrontdesk.com/pricing
+my-ai-front-desk,300,3,274,Business-in-a-Box,"Business-in-a-Box: $99 a month with 200 minutes included, plus 700 extra minutes at $0.25",,https://www.myaifrontdesk.com/pricing
+my-ai-front-desk,1000,3,799,Business-in-a-Box,"Business-in-a-Box: $99 a month with 200 minutes included, plus 2,800 extra minutes at $0.25",,https://www.myaifrontdesk.com/pricing
+nextiva,100,3,115,XBert Premium (pricing page),"XBert Premium (pricing page): $100 a month (100 calls included), plus the Go (needed to host the phone line; XBert is an add-on) plan it needs ($15)",,https://www.nextiva.com/pricing/
+nextiva,300,3,313,XBert Premium (pricing page),"XBert Premium (pricing page): $100 a month with 100 calls included, plus 200 extra calls at $0.99, plus the Go (needed to host the phone line; XBert is an add-on) plan it needs ($15)",,https://www.nextiva.com/pricing/
+nextiva,1000,3,1006,XBert Premium (pricing page),"XBert Premium (pricing page): $100 a month with 100 calls included, plus 900 extra calls at $0.99, plus the Go (needed to host the phone line; XBert is an add-on) plan it needs ($15)",,https://www.nextiva.com/pricing/
+phonely,100,3,62.5,Starter,"Starter: $50 a month with 250 minutes included, plus 50 extra minutes at $0.25",,https://www.phonely.ai/pricing
+phonely,300,3,195,Pro (card label: Professional),"Pro (card label: Professional): $150 a month with 750 minutes included, plus 150 extra minutes at $0.30",,https://www.phonely.ai/pricing
+phonely,1000,3,737.5,Starter,"Starter: $50 a month with 250 minutes included, plus 2,750 extra minutes at $0.25",,https://www.phonely.ai/pricing
+podium,100,3,,,not computable from published prices,,https://www.podium.com/pricing
+podium,300,3,,,not computable from published prices,,https://www.podium.com/pricing
+podium,1000,3,,,not computable from published prices,,https://www.podium.com/pricing
+quo,100,3,68,Sona credits Tier 3,"Sona credits Tier 3: $49 a month (100 calls included), plus the Quo Starter plan it needs ($19)",,https://www.quo.com/pricing
+quo,300,3,145.5,Sona credits Tier 4,"Sona credits Tier 4: $99 a month with 250 calls included, plus 50 extra calls at $0.55, plus the Quo Starter plan it needs ($19)",,https://www.quo.com/pricing
+quo,1000,3,398,Sona credits Tier 5,"Sona credits Tier 5: $199 a month with 600 calls included, plus 400 extra calls at $0.45, plus the Quo Starter plan it needs ($19)",,https://www.quo.com/pricing
+retell-ai,100,3,21,Pay per minute,"300 minutes at $0.07 a minute, the lowest all-in rate stated",Plus a phone number if you use Retell's own (its calculator shows telephony at $0 with your own carrier).,https://www.retellai.com/pricing
+retell-ai,300,3,63,Pay per minute,"900 minutes at $0.07 a minute, the lowest all-in rate stated",Plus a phone number if you use Retell's own (its calculator shows telephony at $0 with your own carrier).,https://www.retellai.com/pricing
+retell-ai,1000,3,210,Pay per minute,"3,000 minutes at $0.07 a minute, the lowest all-in rate stated",Plus a phone number if you use Retell's own (its calculator shows telephony at $0 with your own carrier).,https://www.retellai.com/pricing
+ringcentral,100,3,149,AI Receptionist standalone,"AI Receptionist standalone: $49 a month with 100 minutes included, plus 200 extra minutes at $0.50",,https://www.ringcentral.com/pricing/ai-receptionist
+ringcentral,300,3,449,AI Receptionist standalone,"AI Receptionist standalone: $49 a month with 100 minutes included, plus 800 extra minutes at $0.50",,https://www.ringcentral.com/pricing/ai-receptionist
+ringcentral,1000,3,1499,AI Receptionist standalone,"AI Receptionist standalone: $49 a month with 100 minutes included, plus 2,900 extra minutes at $0.50",,https://www.ringcentral.com/pricing/ai-receptionist
+rosie,100,3,149,Scale,"Scale: $149 a month (1,000 minutes included)",,https://heyrosie.com/pricing
+rosie,300,3,149,Scale,"Scale: $149 a month (1,000 minutes included)",,https://heyrosie.com/pricing
+rosie,1000,3,,,not computable from published prices,,https://heyrosie.com/pricing
+ruby,100,3,1725,Virtual receptionist 500 minutes,"Virtual receptionist 500 minutes: $1,725 a month (500 minutes included)",,https://www.ruby.com/pricing/
+ruby,300,3,,,not computable from published prices,,https://www.ruby.com/pricing/
+ruby,1000,3,,,not computable from published prices,,https://www.ruby.com/pricing/
+sameday-ai,100,3,449,Launch,Launch: $449 a month (500 minutes included),,https://sameday.ai/pricing
+sameday-ai,300,3,789,Scale,"Scale: $789 a month (1,000 minutes included)",,https://sameday.ai/pricing
+sameday-ai,1000,3,,,not computable from published prices,,https://sameday.ai/pricing
+servicetitan-ai-virtual-agent,100,3,,,not computable from published prices,,https://www.servicetitan.com/podcasts/mastering-servicetitan/henry-cheng-interview
+servicetitan-ai-virtual-agent,300,3,,,not computable from published prices,,https://www.servicetitan.com/podcasts/mastering-servicetitan/henry-cheng-interview
+servicetitan-ai-virtual-agent,1000,3,,,not computable from published prices,,https://www.servicetitan.com/podcasts/mastering-servicetitan/henry-cheng-interview
+smith-ai,100,3,212.5,AI-first Pro (75 calls),"AI-first Pro (75 calls): $150 a month with 75 calls included, plus 25 extra calls at $2.50",,https://smith.ai/pricing
+smith-ai,300,3,500,AI-first Pro (300 calls),AI-first Pro (300 calls): $500 a month (300 calls included),,https://smith.ai/pricing
+smith-ai,1000,3,2019,AI-first Pro (300 calls),"AI-first Pro (300 calls): $500 a month with 300 calls included, plus 700 extra calls at $2.17",,https://smith.ai/pricing
+synthflow,100,3,,,not computable from published prices,,https://synthflow.ai/pricing
+synthflow,300,3,,,not computable from published prices,,https://synthflow.ai/pricing
+synthflow,1000,3,,,not computable from published prices,,https://synthflow.ai/pricing
+upfirst,100,3,69.95,Premium,"Premium: $59.95 a month with 90 calls included, plus 10 extra calls at $1",,https://upfirst.ai/pricing
+upfirst,300,3,159.95,Pro,Pro: $159.95 a month (300 calls included),,https://upfirst.ai/pricing
+upfirst,1000,3,579,Scale,"Scale: $299 a month with 600 calls included, plus 400 extra calls at $0.70",,https://upfirst.ai/pricing
+vapi,100,3,24.6,No Success Package (usage only),No Success Package (usage only): $0.00 a month plus 300 minutes at $0.08,"All-in rate from Vapi's own 1,000-minute estimate ($82 to $129); the model and voice you pick move it within that range.",https://vapi.ai/pricing
+vapi,300,3,73.8,No Success Package (usage only),No Success Package (usage only): $0.00 a month plus 900 minutes at $0.08,"All-in rate from Vapi's own 1,000-minute estimate ($82 to $129); the model and voice you pick move it within that range.",https://vapi.ai/pricing
+vapi,1000,3,246,No Success Package (usage only),"No Success Package (usage only): $0.00 a month plus 3,000 minutes at $0.08","All-in rate from Vapi's own 1,000-minute estimate ($82 to $129); the model and voice you pick move it within that range.",https://vapi.ai/pricing
+vetrec,100,3,299,Starter,Starter: $299 a month (500 calls included),,https://vetrec.io/ai-receptionist
+vetrec,300,3,299,Starter,Starter: $299 a month (500 calls included),,https://vetrec.io/ai-receptionist
+vetrec,1000,3,499,Plus,"Plus: $499 a month (1,000 calls included)",,https://vetrec.io/ai-receptionist
+weave,100,3,,,not computable from published prices,,https://www.getweave.com/plans/
+weave,300,3,,,not computable from published prices,,https://www.getweave.com/plans/
+weave,1000,3,,,not computable from published prices,,https://www.getweave.com/plans/
+workiz-genius-answering,100,3,,,not computable from published prices,,https://www.workiz.com/pricing/
+workiz-genius-answering,300,3,,,not computable from published prices,,https://www.workiz.com/pricing/
+workiz-genius-answering,1000,3,,,not computable from published prices,,https://www.workiz.com/pricing/
+zenoti-ai-receptionist,100,3,,,not computable from published prices,,https://www.zenoti.com/ai-receptionist
+zenoti-ai-receptionist,300,3,,,not computable from published prices,,https://www.zenoti.com/ai-receptionist
+zenoti-ai-receptionist,1000,3,,,not computable from published prices,,https://www.zenoti.com/ai-receptionist
