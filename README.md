@@ -1,6 +1,6 @@
 # AI receptionist pricing and integrations dataset
 
-What 40 AI receptionists and AI answering services charge, which trades they say they serve, and which practice-management, field-service, legal and booking systems they say they connect to. Every figure is read from the vendor's own pages and kept with the page it is read on and the words it says it in.
+What 44 AI receptionists and AI answering services charge, which trades they say they serve, and which practice-management, field-service, legal and booking systems they say they connect to. Every figure is read from the vendor's own pages and kept with the page it is read on and the words it says it in.
 
 Maintained by [AIreceptionists.cc](https://aireceptionists.cc), which compares these products by trade. Pages read on 2026-11-30. License: CC BY 4.0 (credit AIreceptionists.cc with a link). The same files are on [aireceptionists.cc/data](https://aireceptionists.cc/data), [GitHub](https://github.com/founden-bot/ai-receptionist-pricing) and [Hugging Face](https://huggingface.co/datasets/aireceptionists/ai-receptionist-pricing).
 
@@ -10,13 +10,13 @@ The questions owners ask, answered from these files: [which AI receptionists sig
 
 | File | One row per | What it holds |
 |---|---|---|
-| `vendors.csv` | product (40) | kind, starting monthly price (with any base plan it needs), overage per minute or per call, free trial, setup fee, HIPAA, booking, live transfer, trades named, integrations, the page of its full record |
-| `plans.csv` | plan (107) | every plan as stated: monthly and annual price, included minutes or calls, overage, the vendor's own words, the source page |
+| `vendors.csv` | product (44) | kind, starting monthly price (with any base plan it needs), overage per minute or per call, free trial, setup fee, HIPAA, booking, live transfer, trades named, integrations, the page of its full record |
+| `plans.csv` | plan (118) | every plan as stated: monthly and annual price, included minutes or calls, overage, the vendor's own words, the source page |
 | `monthly_cost.csv` | product and call volume | a month of 100, 300 and 1,000 calls at 3 minutes a call on the vendor's published prices, and how it is reached |
-| `integrations.csv` | integration claim (327) | the system, native, Zapier or API, the vendor's words and page |
-| `trades.csv` | trade claim (211) | the trade the vendor names, its words and page |
+| `integrations.csv` | integration claim (387) | the system, native, Zapier or API, the vendor's words and page |
+| `trades.csv` | trade claim (370) | the trade the vendor names, its words and page |
 
-23 of the 40 publish a monthly price; the rest price by the minute or on request, and an empty cell means the vendor does not state it (it is never estimated).
+24 of the 44 publish a monthly price; the rest price by the minute or on request, and an empty cell means the vendor does not state it (it is never estimated).
 
 ## How a month is costed
 
@@ -26,22 +26,37 @@ For each receptionist plan: its price, plus the stated overage beyond any includ
 
 | Trade | Products that name it (or a trade that covers it) | Comparison |
 |---|---|---|
-| Dental offices | 24 | [aireceptionists.cc/for/dental-offices](https://aireceptionists.cc/for/dental-offices) |
-| Medical practices | 20 | [aireceptionists.cc/for/medical-practices](https://aireceptionists.cc/for/medical-practices) |
-| Med spas | 11 | [aireceptionists.cc/for/med-spas](https://aireceptionists.cc/for/med-spas) |
-| HVAC contractors | 26 | [aireceptionists.cc/for/hvac](https://aireceptionists.cc/for/hvac) |
-| Plumbers | 26 | [aireceptionists.cc/for/plumbers](https://aireceptionists.cc/for/plumbers) |
-| Electricians | 24 | [aireceptionists.cc/for/electricians](https://aireceptionists.cc/for/electricians) |
-| Roofers | 24 | [aireceptionists.cc/for/roofers](https://aireceptionists.cc/for/roofers) |
+| Dental offices | 25 | [aireceptionists.cc/for/dental-offices](https://aireceptionists.cc/for/dental-offices) |
+| Medical practices | 21 | [aireceptionists.cc/for/medical-practices](https://aireceptionists.cc/for/medical-practices) |
+| Med spas | 12 | [aireceptionists.cc/for/med-spas](https://aireceptionists.cc/for/med-spas) |
+| HVAC contractors | 28 | [aireceptionists.cc/for/hvac](https://aireceptionists.cc/for/hvac) |
+| Plumbers | 28 | [aireceptionists.cc/for/plumbers](https://aireceptionists.cc/for/plumbers) |
+| Electricians | 26 | [aireceptionists.cc/for/electricians](https://aireceptionists.cc/for/electricians) |
+| Roofers | 26 | [aireceptionists.cc/for/roofers](https://aireceptionists.cc/for/roofers) |
 | Home service businesses | 20 | [aireceptionists.cc/for/home-services](https://aireceptionists.cc/for/home-services) |
-| Law firms | 19 | [aireceptionists.cc/for/law-firms](https://aireceptionists.cc/for/law-firms) |
-| Salons and spas | 9 | [aireceptionists.cc/for/salons](https://aireceptionists.cc/for/salons) |
+| Pest control companies | 27 | [aireceptionists.cc/for/pest-control](https://aireceptionists.cc/for/pest-control) |
+| Landscaping and lawn care companies | 26 | [aireceptionists.cc/for/landscaping](https://aireceptionists.cc/for/landscaping) |
+| Locksmiths | 25 | [aireceptionists.cc/for/locksmiths](https://aireceptionists.cc/for/locksmiths) |
+| Garage door companies | 25 | [aireceptionists.cc/for/garage-door](https://aireceptionists.cc/for/garage-door) |
+| Cleaning companies | 26 | [aireceptionists.cc/for/cleaning](https://aireceptionists.cc/for/cleaning) |
+| Water and fire restoration companies | 25 | [aireceptionists.cc/for/restoration](https://aireceptionists.cc/for/restoration) |
+| Therapists and counselors | 23 | [aireceptionists.cc/for/therapists](https://aireceptionists.cc/for/therapists) |
+| Contractors and remodelers | 26 | [aireceptionists.cc/for/contractors](https://aireceptionists.cc/for/contractors) |
+| Appliance repair companies | 25 | [aireceptionists.cc/for/appliance-repair](https://aireceptionists.cc/for/appliance-repair) |
+| Handyman services | 25 | [aireceptionists.cc/for/handyman](https://aireceptionists.cc/for/handyman) |
+| Moving companies | 22 | [aireceptionists.cc/for/moving-companies](https://aireceptionists.cc/for/moving-companies) |
+| Towing companies | 25 | [aireceptionists.cc/for/towing](https://aireceptionists.cc/for/towing) |
+| Pool service companies | 24 | [aireceptionists.cc/for/pool-service](https://aireceptionists.cc/for/pool-service) |
+| Painting contractors | 22 | [aireceptionists.cc/for/painters](https://aireceptionists.cc/for/painters) |
+| Chiropractors | 24 | [aireceptionists.cc/for/chiropractors](https://aireceptionists.cc/for/chiropractors) |
+| Law firms | 21 | [aireceptionists.cc/for/law-firms](https://aireceptionists.cc/for/law-firms) |
+| Salons and spas | 10 | [aireceptionists.cc/for/salons](https://aireceptionists.cc/for/salons) |
 | Veterinary clinics | 8 | [aireceptionists.cc/for/veterinary-clinics](https://aireceptionists.cc/for/veterinary-clinics) |
-| Auto repair shops | 12 | [aireceptionists.cc/for/auto-repair-shops](https://aireceptionists.cc/for/auto-repair-shops) |
-| Real estate agents | 16 | [aireceptionists.cc/for/real-estate](https://aireceptionists.cc/for/real-estate) |
-| Property managers | 10 | [aireceptionists.cc/for/property-management](https://aireceptionists.cc/for/property-management) |
-| Restaurants | 6 | [aireceptionists.cc/for/restaurants](https://aireceptionists.cc/for/restaurants) |
-| Insurance agencies | 7 | [aireceptionists.cc/for/insurance-agencies](https://aireceptionists.cc/for/insurance-agencies) |
+| Auto repair shops | 13 | [aireceptionists.cc/for/auto-repair-shops](https://aireceptionists.cc/for/auto-repair-shops) |
+| Real estate agents | 17 | [aireceptionists.cc/for/real-estate](https://aireceptionists.cc/for/real-estate) |
+| Property managers | 11 | [aireceptionists.cc/for/property-management](https://aireceptionists.cc/for/property-management) |
+| Restaurants | 8 | [aireceptionists.cc/for/restaurants](https://aireceptionists.cc/for/restaurants) |
+| Insurance agencies | 8 | [aireceptionists.cc/for/insurance-agencies](https://aireceptionists.cc/for/insurance-agencies) |
 
 ## Corrections
 
