@@ -13,6 +13,17 @@ adit,dental,Industry Dental Optometry Chiropractic Orthodontics,https://adit.com
 adit,chiropractic,Industry Dental Optometry Chiropractic Orthodontics,https://adit.com/ai-front-desk
 aircall,medical,Healthcare and life sciences organizations use Aircall's customer communication and intelligence platform to securely connect with patients and build trust through personalized conversations.,https://aircall.io/industry/healthcare/
 aircall,real_estate,Real estate call center software & phone system,https://aircall.io/industry/real-estate/
+allo,restaurants,Restaurant phone system that never misses a call | Allo,https://www.withallo.com/industries/restaurant
+allo,real_estate,Real estate phone system that never misses a lead | Allo,https://www.withallo.com/industries/real-estate
+allo,legal,Virtual receptionist for law firms and attorneys | Allo,https://www.withallo.com/industries/law-firms
+allo,home_services,Home services phone system that never misses a job | Allo,https://www.withallo.com/industries/home-services
+allo,medical,Medical answering service with an AI receptionist | Allo,https://www.withallo.com/industries/medical-practices
+allo,salon_spa,Salon and spa phone system that never misses a call | Allo,https://www.withallo.com/industries/salons-spas
+allo,property_management,Property management phone system that never sleeps | Allo,https://www.withallo.com/industries/property-management
+allo,auto,Auto repair phone system that books every job | Allo,https://www.withallo.com/industries/auto-repair
+allo,veterinary,Veterinary phone system that never misses a call | Allo,https://www.withallo.com/industries/veterinary
+allo,insurance,Insurance agency phone system for quotes and claims | Allo,https://www.withallo.com/industries/insurance-agencies
+allo,construction,Construction phone system that never misses a call | Allo,https://www.withallo.com/industries/construction
 answerconnect,legal,"Lead conversion, call-routing, legal intake",https://www.answerconnect.com/industries/legal-answering-service
 answerconnect,dental,"Healthcare | 24-hr call answering for medical, dental, and clinics.",https://www.answerconnect.com
 answerconnect,medical,"Healthcare | 24-hr call answering for medical, dental, and clinics.",https://www.answerconnect.com
@@ -110,6 +121,7 @@ dialzara,moving,AI Answering Service for Moving Companies | Book More Moves | Di
 dialzara,pool_service,AI Answering Service for Pool & Hot Tub Companies | Seasonal Coverage | Dialzara,https://dialzara.com/industries/pool-and-hot-tub
 dialzara,towing,AI Answering Service for Towing Companies | 24/7 Dispatch | Dialzara,https://dialzara.com/industries/towing-companies
 dialzara,mental_health,AI Answering Service for Mental Health Practices | Compassionate Coverage | Dialzara,https://dialzara.com/industries/mental-health
+dialzara,flooring,AI Answering Service for Flooring Companies | Capture Every Lead | Dialzara,https://dialzara.com/industries/flooring
 elevenlabs-agents,medical,"Always-on, HIPAA-compliant medical call answering service powered by natural language AI",https://elevenlabs.io/agents/medical-answering-service
 elevenlabs-agents,legal,"Never miss a client call. Our AI voice agents deliver professional, on-brand answering for law firms, handling intake, scheduling, payments, and follow-ups",https://elevenlabs.io/agents/law-firm-answering-service
 elevenlabs-agents,real_estate,"AI-powered answering service for real estate professionals that captures every call, qualifies leads, and delivers 24/7 availability",https://elevenlabs.io/agents/real-estate-answering-service
@@ -138,6 +150,9 @@ goodcall,moving,Best Answering Services for Moving Companies in 2026,https://www
 goodcall,painting,Professional Painting Answering Service: Never Miss a Call,https://www.goodcall.com/answering-services/professional-painting
 goodcall,pool_service,Best Answering Services for Pool Cleaners on Any Budget,https://www.goodcall.com/answering-services/pool-cleaners
 goodcall,towing,Best Answering Services for Towing Companies on Any Budget,https://www.goodcall.com/answering-services/towing-company
+goodcall,junk_removal,Best Junk Removal Answering Services to Capture Every Lead,https://www.goodcall.com/answering-services/junk-removal
+goodcall,solar,Answering Services for Solar Energy Companies: Reviewed,https://www.goodcall.com/answering-services/solar-energy-companies
+goodcall,flooring,Flooring Answering Service for Dealers and Installers 2026,https://www.goodcall.com/answering-services/flooring-dealers-and-installers
 hatch,hvac,"Hatch Voice AI ... answers calls 24/7 ... can run a separate after-hours agent ... so a 10pm emergency call is handled the same way a Tuesday afternoon one is. (case studies from Crown Roofing, Bone Dry Roofing; HVAC estimate templates)",https://www.usehatchapp.com/product/voice-ai
 hatch,roofing,Customer stories on the Voice AI page include Crown Roofing and Bone Dry Roofing.,https://www.usehatchapp.com/product/voice-ai
 hatch,home_services,"The AI communications platform for the trades. Hatch AI CSRs answer every call, text, and email, qualify the leads worth your time, and book them 24/7.",https://www.usehatchapp.com
@@ -178,6 +193,10 @@ local-call-ai,construction,Best AI Answering Service for Contractors: 2026 Compa
 local-call-ai,handyman,Handyman Answering Service: Best Options 2026 | Local Call AI,https://getlocalcall.com/best-handyman-answering-service
 local-call-ai,pool_service,Pool Service Answering Service: Best Options 2026 ($297/mo) | Local Call AI,https://getlocalcall.com/best-pool-service-answering-service
 local-call-ai,towing,Towing Answering Service: Best Options 2026 ($297/mo) | Local Call AI,https://getlocalcall.com/best-towing-answering-service
+local-call-ai,junk_removal,Junk Removal Answering Service - AI Phone Receptionist | $297/mo | Local Call AI,https://getlocalcall.com/junk-removal
+local-call-ai,pressure_washing,Pressure Washing Answering Service: Best Options 2026 | Local Call AI,https://getlocalcall.com/best-pressure-washing-answering-service
+local-call-ai,solar,Solar Answering Service: Best Options and Costs 2026 | Local Call AI,https://getlocalcall.com/best-solar-answering-service
+local-call-ai,flooring,Flooring Contractor Answering Service: Best Options 2026 | Local Call AI,https://getlocalcall.com/best-flooring-contractor-answering-service
 loman-ai,restaurants,Loman is 24/7 Voice AI phone answering for restaurants.,https://loman.ai
 my-ai-front-desk,legal,Law Firm AI Receptionist & Intake. Frontdesk | Capture every legal client while your team sleeps,https://www.myaifrontdesk.com/industries-we-serve/legal
 my-ai-front-desk,real_estate,Real Estate AI Receptionist. Frontdesk | Never miss a real estate lead again,https://www.myaifrontdesk.com/industries-we-serve/real-estate
@@ -192,6 +211,12 @@ my-ai-front-desk,handyman,AI Receptionist for Handyman | Frontdesk,https://www.m
 my-ai-front-desk,painting,Painting Contractors AI Receptionist | Frontdesk,https://www.myaifrontdesk.com/industries-we-serve/painting-contractors
 my-ai-front-desk,towing,AI Receptionist for Towing Company | Frontdesk,https://www.myaifrontdesk.com/other-industries/towing-company
 my-ai-front-desk,mental_health,Therapy Practice AI Receptionist. Frontdesk | Protect appointment volume without overloading your staff,https://www.myaifrontdesk.com/industries-we-serve/therapy-and-counseling
+my-ai-front-desk,junk_removal,AI Receptionist for Junk Removal | Frontdesk,https://www.myaifrontdesk.com/other-industries/junk-removal
+my-ai-front-desk,pressure_washing,Answering Service for Cleaning Companies for Pressure Washi…,https://www.myaifrontdesk.com/answering-service-for-cleaning-companies/pressure-washing
+newo-ai,dental,Dental & Orthodontic AI Receptionist | Newo,https://newo.ai/industries/dental-orthodontics
+newo-ai,medical,Voice AI for Healthcare Contact Centers | Newo,https://newo.ai/industries/healthcare
+newo-ai,home_services,"Newo answers your line, works out what the job actually is, and books it into Housecall Pro, ServiceM8, or whichever system your team already runs.",https://newo.ai/industries/home-services
+newo-ai,restaurants,Restaurant Voice AI for Bookings and Orders | Newo,https://newo.ai/industries/restaurants
 nextiva,dental,Dental: Fill your chair schedule without chasing confirmations all day.,https://www.nextiva.com/products/xbert.html
 nextiva,medical,Medical Offices: Free your front desk from the phone so they can focus on patients.,https://www.nextiva.com/products/xbert.html
 nextiva,legal,Law Firms: Never lose a client because their call went to voicemail.,https://www.nextiva.com/products/xbert.html
@@ -222,6 +247,7 @@ phonely,home_services,"industries/contractor-answering-service, cleaning, pest-c
 phonely,cleaning,AI Answering Service for Cleaning Companies | Phonely,https://www.phonely.ai/industries/cleaning-ai-answering-service
 phonely,pest_control,AI Answering Service for Pest Control Companies | Phonely,https://www.phonely.ai/industries/pest-control-ai-answering-service
 phonely,moving,AI Phone Answering for Moving Companies | Phonely,https://www.phonely.ai/industries/movers-ai-answering-service
+phonely,solar,AI Phone Answering for Solar Energy Companies | Phonely,https://www.phonely.ai/industries/solar-energy-businesses-ai-answering-service
 podium,med_spa,"Podium's AI Operating System combines EMR, communications, and marketing with AI Employees that book appointments 24/7",https://www.podium.com/industry/medspa
 podium,home_services,AI for Automotive AI for Aesthetics AI for Home Services AI for Retail,https://www.podium.com/ai-employee
 podium,auto,AI for Automotive,https://www.podium.com/ai-employee
@@ -288,6 +314,7 @@ sameday-ai,landscaping,Landscaping answering service | 24/7 AI answering | Samed
 sameday-ai,locksmith,24/7 locksmith answering service | Sameday,https://sameday.ai/industries/locksmith
 sameday-ai,pest_control,Pest control answering service - AI receptionist | Sameday,https://sameday.ai/industries/pest-control
 sameday-ai,restoration,Emergency Restoration Answering Service | 24/7 AI | Sameday,https://sameday.ai/industries/restoration
+sameday-ai,solar,Solar answering service | AI lead capture | Sameday,https://sameday.ai/industries/solar
 servicetitan-ai-virtual-agent,hvac,"Our comprehensive, cloud-based platform is used by thousands of electrical, HVAC, plumbing, garage door, and chimney sweep shops across the country (ServiceTitan company blurb on the page that describes the AI Virtual Agent)",https://www.servicetitan.com/podcasts/mastering-servicetitan/henry-cheng-interview
 servicetitan-ai-virtual-agent,plumbing,"Trades (site menu): Mechanical, Refrigeration, Plumbing, Electrical, Landscaping, Roofing, Kitchen Equipment, Water Treatment, Fire & Life Safety, Dock and Door",https://www.servicetitan.com/referrals/partner
 servicetitan-ai-virtual-agent,electrical,Trades (site menu) includes Electrical,https://www.servicetitan.com/referrals/partner
@@ -309,6 +336,8 @@ smith-ai,chiropractic,Chiropractic Answering Service with Lead Screening,https:/
 smith-ai,landscaping,Landscaping Answering Service with Virtual Receptionists,https://smith.ai/industries/landscape-garden-answering-service
 smith-ai,locksmith,Locksmith Answering Service with 24/7 Call and Text Support,https://smith.ai/industries/locksmith-answering-service
 smith-ai,painting,Painter Answering Service and Appointment Booking,https://smith.ai/industries/home-and-commercial-painters-answering-service
+smith-ai,solar,Solar Energy Business Answering Service with Smith.ai,https://smith.ai/industries/solar-energy-businesses-answering-service
+smith-ai,flooring,Flooring Answering Service for Dealers and Installers,https://smith.ai/industries/flooring-answering-service
 sophiie,electrical,AI Phone Answering for Electricians,https://www.sophiie.ai/trade/ai-phone-answering-for-electricians
 sophiie,plumbing,AI Phone Answering for Plumbers,https://www.sophiie.ai/trade/ai-phone-answering-for-plumbers
 sophiie,hvac,AI Phone Answering for HVAC,https://www.sophiie.ai/trade/ai-phone-answering-for-hvac
@@ -328,10 +357,41 @@ sophiie,auto,AI Receptionist for Mechanics and Automotive in Australia,https://w
 sophiie,legal,AI Receptionist for Lawyers & Law Firms,https://www.sophiie.ai/industries/legal
 sophiie,medical,AI Virtual Receptionist Medical Clinics,https://www.sophiie.ai/industries/medical-and-healthcare
 sophiie,landscaping,AI Phone Answering for Lawn Care,https://www.sophiie.ai/trade/ai-phone-answering-for-lawn-care
+sophiie,junk_removal,AI Phone Answering for Junk Removal,https://www.sophiie.ai/trade/ai-phone-answering-for-junk-removal
+sophiie,flooring,AI Phone Answering for Flooring,https://www.sophiie.ai/trade/ai-phone-answering-for-flooring
+sophiie,pressure_washing,AI Phone Answering for Pressure Washing,https://www.sophiie.ai/trade/ai-phone-answering-for-pressure-washing
 synthflow,medical,"supports industry-specific workflows for sectors like healthcare, law, real estate, and home services",https://synthflow.ai/ai-receptionist
 synthflow,legal,"supports industry-specific workflows for sectors like healthcare, law, real estate, and home services",https://synthflow.ai/ai-receptionist
 synthflow,real_estate,"supports industry-specific workflows for sectors like healthcare, law, real estate, and home services",https://synthflow.ai/ai-receptionist
 synthflow,home_services,"supports industry-specific workflows for sectors like healthcare, law, real estate, and home services",https://synthflow.ai/ai-receptionist
+trillet,plumbing,"An AI receptionist that answers every plumbing call, screens emergencies from routine work, captures the details and texts your booking link, 24/7.",https://www.trillet.ai/receptionist/industries/plumbers
+trillet,hvac,"An AI receptionist that answers every HVAC call, screens no-heat and no-AC emergencies, captures the system details and texts your booking link, 24/7.",https://www.trillet.ai/receptionist/industries/hvac
+trillet,electrical,"An AI receptionist that answers every electrical call, screens emergencies from routine work, captures the details and texts your booking link, 24/7.",https://www.trillet.ai/receptionist/industries/electricians
+trillet,roofing,"An AI receptionist that answers every roofing call, screens storm damage from routine quotes, captures the details and texts your booking link, 24/7.",https://www.trillet.ai/receptionist/industries/roofing
+trillet,locksmith,"An AI receptionist that answers every locksmith call, screens emergency lockouts from routine work, captures the details and texts your booking link, 24/7.",https://www.trillet.ai/receptionist/industries/locksmiths
+trillet,construction,"Stop losing projects to missed calls. Juney captures project type, scope and budget on the call, so you get qualified leads ready to quote.",https://www.trillet.ai/receptionist/industries/general-contracting
+trillet,handyman,"An AI answering service that answers every handyman call, screens big projects from small jobs, captures the details and texts your booking link, 24/7.",https://www.trillet.ai/receptionist/industries/handyman
+trillet,appliance_repair,"An AI answering service that screens every appliance repair call for type and urgency, captures brand, model and symptoms, and texts your booking link, 24/7.",https://www.trillet.ai/receptionist/industries/appliance-repair
+trillet,garage_door,"An AI receptionist that answers every garage door call, screens emergencies from routine repairs, captures the door details and texts your booking link, 24/7.",https://www.trillet.ai/receptionist/industries/garage-door-repair
+trillet,pool_service,"AI receptionist and answering service that answers every pool repair call, screens emergency from routine, captures details and texts your booking link, 24/7.",https://www.trillet.ai/receptionist/industries/pool-repair
+trillet,pest_control,"An AI receptionist that answers every pest control call, identifies the pest and urgency, captures the details and texts your booking link, 24/7.",https://www.trillet.ai/receptionist/industries/pest-control
+trillet,restoration,"An AI receptionist for mold remediation that answers every call, reassures worried homeowners, captures the mold concern, and texts your booking link, 24/7.",https://www.trillet.ai/receptionist/industries/mold-remediation
+trillet,restoration,"An AI receptionist that answers every water damage call, screens the emergency, captures the damage details, and texts your booking link, 24/7.",https://www.trillet.ai/receptionist/industries/water-damage-restoration
+trillet,landscaping,"An AI receptionist that answers every landscaping call, screens design and hardscaping leads from lawn care, captures the details and texts your booking link.",https://www.trillet.ai/receptionist/industries/landscaping
+trillet,cleaning,"An AI receptionist that answers every call to your cleaning business, screens one-time from recurring work, captures details and texts your booking link, 24/7.",https://www.trillet.ai/receptionist/industries/cleaning
+trillet,cleaning,"An AI answering service for carpet cleaners that answers every call, captures the room count, stains and carpet type, and texts your booking link, 24/7.",https://www.trillet.ai/receptionist/industries/carpet-cleaning
+trillet,auto,"An AI receptionist that answers every call, screens breakdowns from routine service, captures the vehicle details and texts your booking link, 24/7.",https://www.trillet.ai/receptionist/industries/auto-repair
+trillet,auto,"An AI receptionist that answers every car detailing call, screens for service type, captures vehicle details and texts your booking link, 24/7.",https://www.trillet.ai/receptionist/industries/car-detailing
+trillet,auto,"Stop losing stranded customers to voicemail. Juney answers 24/7, screens roadside emergencies and captures vehicle details so you keep the job.",https://www.trillet.ai/receptionist/industries/mobile-mechanics
+trillet,dental,"AI receptionist for dental practices with scoped patient intake and calendar booking. HIPAA-covered calls go through Trillet Health, with a signed BAA.",https://www.trillet.ai/receptionist/industries/dental
+trillet,mental_health,"An AI receptionist that answers every call, takes new clients’ details and books consultations straight into your EHR, so you get consultations, not phone tag.",https://www.trillet.ai/receptionist/industries/therapists
+trillet,medical,"An AI receptionist and answering service that answers every call, registers new patients and books appointments straight into your EHR, 24/7.",https://www.trillet.ai/receptionist/industries/physiotherapists
+trillet,veterinary,"An AI receptionist that answers every clinic call, flags urgent calls to your team, captures pet details and books routine visits, 24/7.",https://www.trillet.ai/receptionist/industries/veterinary
+trillet,veterinary,"An AI receptionist that answers every call, screens emergency from routine, and captures animal and location details so you book qualified visits, 24/7.",https://www.trillet.ai/receptionist/industries/mobile-vets
+trillet,legal,"Stop losing clients to voicemail. Trillet captures intake on the call and books consultations into your firm’s calendar, so you get qualified leads.",https://www.trillet.ai/receptionist/industries/lawyers
+trillet,real_estate,"An AI receptionist that answers every call, screens buyers from sellers, captures budget and pre-approval, and texts your booking link, 24/7.",https://www.trillet.ai/receptionist/industries/real-estate
+trillet,junk_removal,AI Receptionist for Junk Removal: Capture Every Job | Trillet,https://trillet.ai/receptionist/industries/junk-removal
+trillet,pressure_washing,AI Receptionist for Pressure Washing: Capture Every Lead | Trillet,https://trillet.ai/receptionist/industries/pressure-washing
 upfirst,legal,The trusted AI receptionist for law firms,https://upfirst.ai/industries/law-firms
 upfirst,salon_spa,Salon answering service that never misses a call,https://upfirst.ai/industries/salons
 upfirst,veterinary,24/7 veterinary answering service that never misses a call,https://upfirst.ai/industries/veterinarians
@@ -357,6 +417,10 @@ upfirst,moving,Moving Company Answering Service & AI Receptionist for Movers,htt
 upfirst,pool_service,Pool and Hot Tub Answering Service,https://upfirst.ai/industries/pool-and-hot-tub
 upfirst,towing,"Answering Service for Towing Companies, 24/7 Dispatch | Upfirst",https://upfirst.ai/industries/towing
 upfirst,mental_health,Mental Health Answering Service,https://upfirst.ai/industries/mental-health
+upfirst,junk_removal,Junk Removal Answering Service | 24/7 Virtual Receptionist,https://upfirst.ai/industries/junk-removal
+upfirst,pressure_washing,Answering Service for Pressure Washing | Upfirst,https://upfirst.ai/industries/pressure-washing
+upfirst,solar,AI Receptionist & Answering Service for Solar Companies,https://upfirst.ai/industries/solar-energy
+upfirst,flooring,Flooring Answering Service,https://upfirst.ai/industries/flooring
 vapi,dental,"AI Voice Agent for Dental Offices. With this voice agent, booking a dental cleaning near you becomes as straightforward as it should be.",https://vapi.ai/custom-agents/dental-office-agent
 vetrec,veterinary,AI Veterinary Receptionist | 24/7 Call Answering | VetRec,https://vetrec.io/ai-receptionist
 weave,dental,"Answer calls and texts, book appointments and more to care for patients and keep your practice running 24/7.",https://www.getweave.com/industry/dentistry/
@@ -378,5 +442,7 @@ workiz-genius-answering,handyman,"Your handyman crew does the work. Workiz handl
 workiz-genius-answering,moving,"Your moving team does the work. Workiz handles the rest. AI answers every call, keeps the schedule full, and sends the invoice before the truck leaves the driveway.",https://www.workiz.com/industries/moving/
 workiz-genius-answering,painting,"Your painting team does the work. Workiz handles the rest. AI answers every call, keeps the schedule full, and sends the invoice before the truck leaves the driveway.",https://www.workiz.com/industries/painting/
 workiz-genius-answering,towing,"Your towing team does the work. Workiz handles the rest. AI answers every call, keeps the schedule full, and sends the invoice before the truck leaves the driveway.",https://www.workiz.com/industries/towing/
+workiz-genius-answering,junk_removal,"Your junk removal team does the work. Workiz handles the rest. AI answers every call, keeps the schedule full, and sends the invoice before the truck leaves the driveway.",https://www.workiz.com/industries/junk-removal/
+workiz-genius-answering,pressure_washing,"Your pressure washing team does the work. Workiz handles the rest. AI answers every call, keeps the schedule full, and sends the invoice before the truck leaves the driveway.",https://www.workiz.com/industries/pressure-washing/
 zenoti-ai-receptionist,med_spa,"Zenoti AI Receptionist is an AI front desk for salons, spas and medspas that answers missed and after-hours calls 24/7, then books, reschedules and confirms appointments by voice or text.",https://www.zenoti.com/ai-receptionist
 zenoti-ai-receptionist,salon_spa,"AI front desk for salons, spas and medspas",https://www.zenoti.com/ai-receptionist
