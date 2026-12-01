@@ -72,6 +72,24 @@ arini,denticon,Denticon,unclear,Book appointments directly into your practice ma
 arini,,Cloud9,unclear,Deep PMS Integration : Real-time scheduling in Cloud 9 with support for block scheduling and custom scheduling rules,https://www.arini.ai/blog/cloud9-integration-guide
 arini,,CareStack,unclear,Integration guide page exists; no write-back sentence captured (CareStack not stated to receive appointments),https://www.arini.ai/blog/carestack-integration-guide
 avoca,servicetitan,ServiceTitan,native,"Avoca AI connects directly with ServiceTitan to automate how service businesses capture, book, and manage jobs. Jobs appear on your ServiceTitan board instantly - customer name, address, service type, and call notes included. Zero manual entry. (Home page badge: ServiceTitan Certified App)",https://www.avoca.ai/integrations/servicetitan
+beside,hubspot,HubSpot,zapier,Beside uses Zapier to connect with this app and hundreds of others.,https://www.beside.com/integration/hubspot
+beside,salesforce,Salesforce,zapier,Beside uses Zapier to connect with this app and hundreds of others.,https://www.beside.com/integration/salesforce
+beside,follow-up-boss,Follow Up Boss,zapier,Beside uses Zapier to connect with this app and hundreds of others.,https://www.beside.com/integration/follow-up-boss
+beside,,Attio,zapier,Beside uses Zapier to connect with this app and hundreds of others.,https://www.beside.com/integration/attio
+beside,pipedrive,Pipedrive,zapier,Beside uses Zapier to connect with this app and hundreds of others.,https://www.beside.com/integration/pipedrive
+beside,,Monday CRM,zapier,Beside uses Zapier to connect with this app and hundreds of others.,https://www.beside.com/integration/monday-crm
+beside,,Odoo,zapier,Beside uses Zapier to connect with this app and hundreds of others.,https://www.beside.com/integration/odoo
+beside,,Notion,zapier,Beside uses Zapier to connect with this app and hundreds of others.,https://www.beside.com/integration/notion
+beside,,Google Contacts,zapier,Beside uses Zapier to connect with this app and hundreds of others.,https://www.beside.com/integration/google-contacts
+beside,google-sheets,Google Sheets,zapier,Beside uses Zapier to connect with this app and hundreds of others.,https://www.beside.com/integration/google-sheets
+beside,,Microsoft Teams,zapier,Beside uses Zapier to connect with this app and hundreds of others.,https://www.beside.com/integration/microsoft-teams
+beside,slack,Slack,zapier,Beside uses Zapier to connect with this app and hundreds of others.,https://www.beside.com/integration/slack
+beside,,QuickBooks,zapier,Beside uses Zapier to connect with this app and hundreds of others.,https://www.beside.com/integration/quickbooks
+beside,,Shopify,zapier,Beside uses Zapier to connect with this app and hundreds of others.,https://www.beside.com/integration/shopify
+beside,square,Square,zapier,Beside uses Zapier to connect with this app and hundreds of others.,https://www.beside.com/integration/square
+beside,zapier,Zapier,zapier,Beside uses Zapier to connect with this app and hundreds of others.,https://www.beside.com/integration/zapier
+beside,,Zoho Flow,zapier,Beside uses Zapier to connect with this app and hundreds of others.,https://www.beside.com/integration/zoho-flow
+beside,zoho-crm,Zoho CRM,unclear,"Zoho CRM Included Automatically sync contacts and log calls, summaries, and outcomes into Zoho.",https://www.beside.com/phone/pricing
 bland-ai,salesforce,Salesforce,native,"Salesforce, HubSpot, Cal.com, Calendly, Notion, and Slack connect from Bland's dashboard.",https://www.bland.ai/solutions/ai-receptionist
 bland-ai,hubspot,HubSpot,native,"Salesforce, HubSpot, Cal.com, Calendly, Notion, and Slack connect from Bland's dashboard.",https://www.bland.ai/solutions/ai-receptionist
 bland-ai,cal-com,Cal.com,native,"Salesforce, HubSpot, Cal.com, Calendly, Notion, and Slack connect from Bland's dashboard.",https://www.bland.ai/solutions/ai-receptionist
@@ -187,6 +205,19 @@ local-call-ai,jobnimbus,JobNimbus,native,"Creates the contact, logs a follow-up 
 local-call-ai,,"Kickserv, Sera, AccuLynx, RoofSnap, JobTread, GoHighLevel, Thryv",unclear,Listed as Available on the integrations page.,https://getlocalcall.com/features/integrations
 local-call-ai,,Google Calendar / Cal.com / Outlook,native,books appointments on your calendar (Google Calendar or Cal.com),https://getlocalcall.com/pricing
 local-call-ai,,Webhook (Zapier/Make),api,"On request, call details can also be sent to a webhook URL you provide, such as a Zapier or Make workflow you run.",https://getlocalcall.com/features/integrations
+loman-ai,toast,Toast POS,native,Loman is the AI phone agent built for restaurants that integrates directly with Toast POS.,https://loman.ai/integrations/toast
+loman-ai,square,Square POS,native,Loman is the AI phone agent built for restaurants that integrates directly with Square POS.,https://loman.ai/integrations/loman-ai-square-integration-24-7-ai-phone-answering-for-restaurants
+loman-ai,clover,Clover POS,native,Seamlessly connect Loman's 24/7 AI phone agent with Clover POS to capture every order and guest question over the phone.,https://loman.ai/integrations/clover
+loman-ai,spoton,SpotOn POS,native,Loman is the AI phone agent built for restaurants that integrates directly with SpotOn POS.,https://loman.ai/integrations/loman-ai-spoton-integration-24-7-ai-phone-answering-for-restaurants
+loman-ai,aloha,Aloha by NCR POS,native,Loman is the AI phone agent built for restaurants that integrates directly with Aloha by NCR.,https://loman.ai/integrations/loman-ai-ncr-aloha-integration-24-7-ai-phone-answering-for-restaurants
+loman-ai,,Shift4 Dine POS,native,Loman is the AI phone agent built for restaurants that integrates directly with Shift4 POS. (page subject: Shift4 Dine),https://loman.ai/integrations/shift4
+loman-ai,,Stream (Streamorders.com),native,Restaurants using Streamorders.com can now connect their phone channel directly to Loman AI.,https://loman.ai/integrations/loman-ai-stream-integration-24-7-ai-phone-answering-for-restaurants
+loman-ai,,Olo,native,Loman AI is the always-on phone agent built for restaurants that integrates directly with Olo.,https://loman.ai/integrations/loman-ai-olo-integration-24-7-ai-phone-answering-for-restaurants-copy
+loman-ai,,ezCater,native,Loman AI is the always-on phone agent built for catering-driven restaurants that integrates directly with ezCater workflows.,https://loman.ai/integrations/loman-ai-ezcater-integration-24-7-ai-phone-answering-for-restaurants
+loman-ai,opentable,OpenTable,native,Restaurants using OpenTable can now connect their reservation system directly with Loman AI to capture every booking over the phone,https://loman.ai/integrations/opentable
+loman-ai,resy,Resy,native,Restaurants using Resy can now connect their reservation system directly with Loman AI to capture every booking over the phone,https://loman.ai/integrations/loman-ai-resy-integration-24-7-ai-phone-reservations-for-restaurants
+loman-ai,sevenrooms,SevenRooms,unclear,Reservations | SevenRooms (listed under 'Restaurant integrations'; no SevenRooms page for Loman found),https://loman.ai/resellers
+loman-ai,,"Otter, PAR Ordering, GoTab, FoodTec, Shift4 Dine (SkyTab)",unclear,Point of sale | Shift4 Dine (SkyTab) | FoodTec | Ordering platforms | Otter | PAR Ordering | GoTab | Reservations | SevenRooms,https://loman.ai/resellers
 my-ai-front-desk,hubspot,HubSpot,native,Push qualified leads and conversation history into HubSpot contacts and deals. / A two-way contact sync.,https://www.myaifrontdesk.com/integrations
 my-ai-front-desk,gohighlevel,GoHighLevel,native,Native GoHighLevel sync for agencies running outreach and nurture in HighLevel.,https://www.myaifrontdesk.com/integrations
 my-ai-front-desk,google-calendar,Google Calendar,native,Read availability and book events directly on Google Calendar during the call or chat.,https://www.myaifrontdesk.com/integrations
@@ -274,6 +305,17 @@ sameday-ai,,"Phone systems (incl. ServiceTitan Phones Pro, SIP)",native,"Forward
 servicetitan-ai-virtual-agent,servicetitan,ServiceTitan (itself),native,"The AI Virtual Agent uses real-time ServiceTitan data - such as customer records, addresses, job types, and availability - combined with your business rules to confirm details and schedule jobs correctly. ... AI Virtual Agent is natively built into ServiceTitan, eliminating the need for third-party add-ons or complex integrations.",https://www.servicetitan.com/features/pro/contact-center/voice-agents
 servicetitan-ai-virtual-agent,,ServiceTitan Phones Pro / Basic Phones,native,"The AI Voice Agent for Basic Phones and Phones Pro ... books new jobs (including after hours), confirms and reschedules appointments, recognizes memberships, communicates dispatch fees, and escalates calls to a live agent.",https://help.servicetitan.com/v1/docs/ai-voice-agent-for-basic-phones-and-phones-pro-faq.md
 servicetitan-ai-virtual-agent,,"Other field-service systems (Housecall Pro, Jobber, Workiz, FieldEdge...)",unclear,Not stated: the agent works only inside ServiceTitan.,https://www.servicetitan.com/features/pro/contact-center/voice-agents
+slang-ai,opentable,OpenTable,native,"This AI-powered integration allows guests to book, modify, and cancel reservations directly over the phone, 24/7.",https://www.slang.ai/opentable
+slang-ai,sevenrooms,SevenRooms,native,This AI-powered integration empowers guests to make reservations directly over the phone anytime.,https://www.slang.ai/sevenrooms
+slang-ai,resy,Resy,unclear,"This AI-powered integration allows guests to book, modify, and cancel reservations directly over the phone, 24/7. (conflict: https://www.slang.ai/slang-ai-vs-loman-ai lists ""Resy Integration | 🔜 | In development"" in Slang's column, and https://www.slang.ai/slang-ai-vs-polyai says ""Resy coming soon"")",https://www.slang.ai/resy
+slang-ai,,Yelp Reservations,native,"This AI-powered integration empowers guests to make Yelp reservations directly over the phone, no host needed.",https://www.slang.ai/yelp
+slang-ai,,Tripleseat,native,Slang AI automatically captures the private dining lead and automatically sends it to Tripleseat in real-time.,https://www.slang.ai/tripleseat
+slang-ai,,Perfect Venue,native,Slang AI automatically captures the private dining lead and automatically sends it to Perfect Venue in real-time.,https://www.slang.ai/perfect-venue
+slang-ai,,Fishbowl (guest relationship management),native,"Slang AI is partnering with leading Guest Relationship Management platform, Fishbowl, to deliver a powerful new integration",https://www.slang.ai/post/slang-ai-fishbowl-integration
+slang-ai,tock,Tock,unclear,Resy and Tock integrations in development (reach out to learn more),https://www.slang.ai/slang-ai-vs-polyai
+slang-ai,toast,Toast,unclear,Toast & Square in development,https://www.slang.ai/slang-ai-vs-loman-ai
+slang-ai,square,Square,unclear,Toast & Square in development,https://www.slang.ai/slang-ai-vs-loman-ai
+slang-ai,,Custom integrations (Enterprise plan only),unclear,Restaurant groups on the Enterprise plan get custom integrations built for their own tech stack,https://www.slang.ai/integrations
 smith-ai,servicetitan,ServiceTitan,unclear,"When you connect Smith.ai with ServiceTitan, all calls handled by Smith.ai's receptionists will now appear in ServiceTitan. After every call, Smith.ai will: Create a new customer profile for callers who don't yet exist in ServiceTitan",https://smith.ai/integrates-with/servicetitan
 smith-ai,jobber,Jobber,native,Smith.ai receptionists book services directly on your calendar (native) / Create a client in Jobber after each new Smith.ai call (Zapier),https://smith.ai/integrates-with/jobber
 smith-ai,housecall-pro,Housecall Pro,unclear,"inbound callers are mapped to existing or new client records, so call summaries and appointment bookings can be automatically logged",https://smith.ai/integrates-with/housecall-pro
@@ -288,6 +330,24 @@ smith-ai,google-calendar,Google Calendar,unclear,Appointments scheduled by Smith
 smith-ai,zapier,Zapier,native,Connect Smith.ai's Virtual Receptionists to Zapier,https://smith.ai/integrates-with/zapier
 smith-ai,,3CX,unclear,3CX offers a flexible and powerful business phone system.,https://smith.ai/integrations
 smith-ai,,8x8,unclear,"A business phone system that delivers affordable, cloud-based voice, video, messaging, and contact center solutions.",https://smith.ai/integrations
+sophiie,servicem8,ServiceM8,native,"Deep two-way sync: booking, scheduling, quoting and invoicing in ServiceM8.",https://www.sophiie.ai/integrations
+sophiie,simpro,simPRO,native,"Deep two-way sync: booking, scheduling, quoting and invoicing in simPRO.",https://www.sophiie.ai/integrations
+sophiie,,Ascora,native,"One-way sync: new enquiries, contact details and addresses sent to Ascora.",https://www.sophiie.ai/integrations
+sophiie,google-calendar,Google Calendar,native,Sophiie books jobs against your live Google Calendar availability.,https://www.sophiie.ai/integrations
+sophiie,outlook,Outlook Calendar,native,Check availability and book straight into Outlook.,https://www.sophiie.ai/integrations
+sophiie,,Xero,native,Raise and send Xero invoices as soon as a job wraps up.,https://www.sophiie.ai/integrations
+sophiie,,QuickBooks,native,Sync new customers and invoices to QuickBooks Online.,https://www.sophiie.ai/integrations
+sophiie,,Gmail,native,Follow up callers by email from your connected Gmail.,https://www.sophiie.ai/integrations
+sophiie,outlook,Outlook (email),native,Send confirmations and quotes from your Outlook inbox.,https://www.sophiie.ai/integrations
+sophiie,,Wix,native,Install Sophiie's chatbot and lead forms on your Wix site.,https://www.sophiie.ai/integrations
+sophiie,,WordPress,native,Install Sophiie's chatbot and lead forms on your WordPress site.,https://www.sophiie.ai/integrations
+sophiie,,Squarespace,native,Install Sophiie's chatbot and lead forms on your Squarespace site.,https://www.sophiie.ai/integrations
+sophiie,,Google Business Profile,native,"Connect your listing so Sophiie manages posts, reviews and updates.",https://www.sophiie.ai/integrations
+sophiie,,Facebook Messenger,native,Answer Messenger enquiries and capture every lead into Sophiie.,https://www.sophiie.ai/integrations
+sophiie,,Instagram,native,Turn Instagram messages and lead ads into enquiries Sophiie follows up.,https://www.sophiie.ai/integrations
+sophiie,,Meta for Business,native,Capture leads from your Ads Manager campaigns for instant follow-up.,https://www.sophiie.ai/integrations
+sophiie,zapier,Zapier,zapier,Wire Sophiie into thousands of apps with Zapier.,https://www.sophiie.ai/integrations
+sophiie,,Webhooks,api,Send call and booking events to any endpoint you like.,https://www.sophiie.ai/integrations
 synthflow,salesforce,Salesforce,native,"native connections to Salesforce, HubSpot and Zapier",https://synthflow.ai/pricing
 synthflow,hubspot,HubSpot,native,"native connections to Salesforce, HubSpot and Zapier",https://synthflow.ai/pricing
 synthflow,zapier,Zapier,native,"native connections to Salesforce, HubSpot and Zapier",https://synthflow.ai/pricing
