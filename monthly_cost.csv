@@ -5,6 +5,9 @@ abby-connect,1000,3,,,not computable from published prices,,https://www.abby.com
 adit,100,3,,,not computable from published prices,,https://adit.com/pricing
 adit,300,3,,,not computable from published prices,,https://adit.com/pricing
 adit,1000,3,,,not computable from published prices,,https://adit.com/pricing
+aircall,100,3,72.5,AI Voice Agents: pay as you go,"AI Voice Agents: pay as you go: $0.00 a month with 50 minutes included, plus 250 extra minutes at $0.29",,https://aircall.io/pricing/
+aircall,300,3,246.5,AI Voice Agents: pay as you go,"AI Voice Agents: pay as you go: $0.00 a month with 50 minutes included, plus 850 extra minutes at $0.29",,https://aircall.io/pricing/
+aircall,1000,3,805,"AI Receptionist: 3,500 minute bundle","AI Receptionist: 3,500 minute bundle: $805 a month (3,500 minutes included)",,https://aircall.io/pricing/
 answerconnect,100,3,,,not computable from published prices,,https://www.answerconnect.com/view-pricing
 answerconnect,300,3,,,not computable from published prices,,https://www.answerconnect.com/view-pricing
 answerconnect,1000,3,,,not computable from published prices,,https://www.answerconnect.com/view-pricing
@@ -32,6 +35,9 @@ callrail,1000,3,1100,Voice Assist (AI receptionist),"Voice Assist (AI receptioni
 clerx,100,3,,,not computable from published prices,,https://www.clerx.ai/pricing
 clerx,300,3,,,not computable from published prices,,https://www.clerx.ai/pricing
 clerx,1000,3,,,not computable from published prices,,https://www.clerx.ai/pricing
+cloudtalk,100,3,349,"AI Specialist: 1,000 minutes","AI Specialist: 1,000 minutes: $349 a month (1,000 minutes included)",,https://www.cloudtalk.io/ai-receptionist/
+cloudtalk,300,3,349,"AI Specialist: 1,000 minutes","AI Specialist: 1,000 minutes: $349 a month (1,000 minutes included)",,https://www.cloudtalk.io/ai-receptionist/
+cloudtalk,1000,3,,,not computable from published prices,,https://www.cloudtalk.io/ai-receptionist/
 dentina,100,3,299,Standard (Inbound),Standard (Inbound): $299 a month (no call limit stated),,https://dentina.ai/
 dentina,300,3,299,Standard (Inbound),Standard (Inbound): $299 a month (no call limit stated),,https://dentina.ai/
 dentina,1000,3,299,Standard (Inbound),Standard (Inbound): $299 a month (no call limit stated),,https://dentina.ai/
@@ -131,3 +137,6 @@ workiz-genius-answering,1000,3,,,not computable from published prices,,https://w
 zenoti-ai-receptionist,100,3,,,not computable from published prices,,https://www.zenoti.com/ai-receptionist
 zenoti-ai-receptionist,300,3,,,not computable from published prices,,https://www.zenoti.com/ai-receptionist
 zenoti-ai-receptionist,1000,3,,,not computable from published prices,,https://www.zenoti.com/ai-receptionist
+zoom-ai-receptionist,100,3,,,not computable from published prices,,https://zoom.us/pricing/receptionist
+zoom-ai-receptionist,300,3,,,not computable from published prices,,https://zoom.us/pricing/receptionist
+zoom-ai-receptionist,1000,3,,,not computable from published prices,,https://zoom.us/pricing/receptionist
