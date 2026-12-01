@@ -62,6 +62,9 @@ aircall,zoho-crm,Zoho,unclear,CRM Salesforce HubSpot Zoho Pipedrive Monday.com,h
 aircall,pipedrive,Pipedrive,unclear,CRM Salesforce HubSpot Zoho Pipedrive Monday.com,https://aircall.io/products/ai/ai-receptionist/
 aircall,,Monday.com,unclear,CRM Salesforce HubSpot Zoho Pipedrive Monday.com,https://aircall.io/products/ai/ai-receptionist/
 aircall,zapier,Zapier,unclear,"Productivity, ecommerce & HR Shopify Zapier Slack Klaviyo Bullhorn",https://aircall.io/products/ai/ai-receptionist/
+allo,clio,Clio,native,"Log every call and text as a phone log on the right Clio contact, filed on their open matter, with the AI summary",https://www.withallo.com/integrations/clio
+allo,jobnimbus,JobNimbus,native,"Log every call and text on the right JobNimbus contact, with the AI summary and a link to the recording",https://www.withallo.com/integrations/jobnimbus
+allo,zapier,Zapier,zapier,our webhook plus Zapier and Make support lets you wire Allo into the rest of your stack.,https://www.withallo.com/integrations
 answerconnect,clio,Lexicata (now Clio Grow),native,Lexicata integration | Many legal practices and firms use Lexicata for client intake and as a CRM.,https://www.answerconnect.com/integrations/lexicata
 answerconnect,salesforce,Salesforce,native,Salesforce | Seamlessly transfer call information and qualified leads directly to your CRM.,https://www.answerconnect.com/integrations
 answerconnect,hubspot,HubSpot,native,Hubspot | Manage calls and categorise leads directly in your dashboard.,https://www.answerconnect.com/integrations
@@ -192,6 +195,13 @@ hatch,,Other CRMs on request,api,"builds the connection using your platform's AP
 hatch,,Google Calendar / Calendly,unclear,"Depending on your systems, Hatch connects through Google Calendar or Calendly, through your CRM's booking availability, or through capacity-aware booking in ServiceTitan.",https://www.usehatchapp.com/integrations
 housecall-pro,housecall-pro,Housecall Pro (itself),native,"CSR AI is built into Housecall Pro, so your team, jobs, and tools work in sync. ... CSR AI uses your existing Housecall Pro account info including your available services, business hours, availability and more to book jobs the same way you would.",https://www.housecallpro.com/features/ai-team/csr-ai/
 housecall-pro,,Other field-service systems,unclear,Not stated: the CSR AI page names no other field-service software; it only works with a Housecall Pro account.,https://www.housecallpro.com/features/ai-team/csr-ai/
+ionos-ai-receptionist,google-calendar,Google Calendar,native,"Compatible with Google Calendar, Outlook, Cal.com, and Calendly.",https://www.ionos.com/momentum/ai-receptionist
+ionos-ai-receptionist,outlook,Outlook,native,"Compatible with Google Calendar, Outlook, Cal.com, and Calendly.",https://www.ionos.com/momentum/ai-receptionist
+ionos-ai-receptionist,cal-com,Cal.com,native,"Compatible with Google Calendar, Outlook, Cal.com, and Calendly.",https://www.ionos.com/momentum/ai-receptionist
+ionos-ai-receptionist,calendly,Calendly,native,"Compatible with Google Calendar, Outlook, Cal.com, and Calendly.",https://www.ionos.com/momentum/ai-receptionist
+ionos-ai-receptionist,,"HubSpot, Salesforce, Zendesk (CRM and support tools)",api,"Connect your AI receptionist to CRM and support tools like HubSpot, Salesforce, or Zendesk via API access and integrations.",https://www.ionos.com/momentum/ai-receptionist
+ionos-ai-receptionist,,Make and n8n,api,"connect your Make or n8n instances to pass call summaries, customer intents, and contact info directly into internal pipelines",https://www.ionos.com/momentum/ai-receptionist
+ionos-ai-receptionist,,Custom API access (Unlimited plan),api,"On the Unlimited plan, transfer this data directly into your internal tools via API access.",https://www.ionos.com/momentum/ai-receptionist
 jobber-receptionist,jobber,Jobber (itself),native,Books jobs into your schedule (using your online booking settings). Cancels and reschedules appointments. Rescheduling requires online booking to be enabled. Creates requests and follow-up tasks.,https://help.getjobber.com/en/articles/receptionistpowered-by-jobber-ai/
 jobber-receptionist,,Jobber CRM data,native,Receptionist is ready on day one using the data already in your Jobber account. ... It files everything in your field service CRM so nothing needs to be re-entered.,https://www.getjobber.com/features/ai-receptionist/
 justcall,google-calendar,Google Calendar,native,JustCall's AI appointment scheduling works with Google Calendar and Outlook.,https://justcall.io/product/ai-receptionist/
@@ -249,6 +259,43 @@ my-ai-front-desk,,Intercom,native,Bring Frontdesk conversations and tickets into
 my-ai-front-desk,zapier,Zapier,native,"Trigger Zaps from new calls, SMS, leads, or appointments - connect to 5,000+ apps.",https://www.myaifrontdesk.com/integrations
 my-ai-front-desk,,Custom webhooks,api,"Send call events, transcripts, and CRM updates to any HTTPS endpoint you control.",https://www.myaifrontdesk.com/integrations
 my-ai-front-desk,salesforce,Salesforce,unclear,,https://www.myaifrontdesk.com/platform/ai-crm/salesforce-integration
+newo-ai,,(all listed systems),unclear,"25+ integrations across practice software, calendars, CRM and field service.",https://newo.ai/ai-receptionist
+newo-ai,open-dental,Open Dental,unclear,Open Dental | Open-source dental practice management software.,https://newo.ai/integrations
+newo-ai,dentrix,Dentrix,unclear,Dentrix | Comprehensive dental practice management software.,https://newo.ai/integrations
+newo-ai,dentrix-ascend,Dentrix Ascend,unclear,Dentrix Ascend | Cloud-based dental practice management platform.,https://newo.ai/integrations
+newo-ai,dentrix,Dentrix Enterprise,unclear,Dentrix Enterprise | A dental practice management platform designed for multi-location clinics.,https://newo.ai/integrations
+newo-ai,eaglesoft,Eaglesoft,unclear,Eaglesoft | Dental practice management software platform.,https://newo.ai/integrations
+newo-ai,,OrthoTrac,unclear,OrthoTrac | An orthodontic practice management platform.,https://newo.ai/integrations
+newo-ai,dolphin,Dolphin (On Prem),unclear,Dolphin (On Prem) | Dental imaging and practice management software installed locally.,https://newo.ai/integrations
+newo-ai,,Dolphin Cloud,unclear,"Dolphin Cloud | Dolphin practice management and imaging for orthodontic and dental practices, hosted in the cloud.",https://newo.ai/integrations
+newo-ai,tab32,Tab32,unclear,Tab32 | Cloud-based dental practice management with integrated scheduling.,https://newo.ai/integrations
+newo-ai,denticon,Denticon,unclear,Denticon | A cloud-based dental practice management platform.,https://newo.ai/integrations
+newo-ai,,Cloud 9,unclear,Cloud 9 | Cloud-based orthodontic and dental practice management platform.,https://newo.ai/integrations
+newo-ai,,OpenEMR,unclear,OpenEMR | An open-source electronic health record and practice management platform.,https://newo.ai/integrations
+newo-ai,,Oracle Opera,unclear,Oracle Opera | Hotel property management system (PMS).,https://newo.ai/integrations
+newo-ai,,Syrve,unclear,Syrve | All-in-one restaurant management and POS platform.,https://newo.ai/integrations
+newo-ai,toast,Toast,unclear,Toast | Restaurant point of sale and online ordering platform.,https://newo.ai/integrations
+newo-ai,square,Square,unclear,"Square | Point-of-sale and payments platform for retail, restaurant, and service businesses.",https://newo.ai/integrations
+newo-ai,sevenrooms,SevenRooms,unclear,SevenRooms | Reservation and guest experience platform for restaurants.,https://newo.ai/integrations
+newo-ai,housecall-pro,Housecall Pro,unclear,"Housecall Pro | Business management software for home service companies: scheduling, dispatching, invoicing, payments.",https://newo.ai/integrations
+newo-ai,servicem8,ServiceM8,unclear,ServiceM8 | A cloud-based job management platform widely used by home services businesses.,https://newo.ai/integrations
+newo-ai,boulevard,Boulevard,unclear,"Boulevard | Booking and client management for salons, spas and medspas.",https://newo.ai/integrations
+newo-ai,calendly,Calendly,unclear,Calendly | Simplified scheduling software for faster meetings and appointments.,https://newo.ai/integrations
+newo-ai,zoho-crm,Zoho CRM,unclear,"Zoho CRM | Cloud CRM for managing sales, marketing, and customer support.",https://newo.ai/integrations
+newo-ai,gohighlevel,GoHighLevel,unclear,GoHighLevel | All-in-one marketing and CRM platform for agencies.,https://newo.ai/integrations
+newo-ai,,Bitrix24,unclear,Bitrix24 | Social collaboration and CRM platform for businesses.,https://newo.ai/integrations
+newo-ai,,Kommo,unclear,Kommo | A messaging-first CRM platform.,https://newo.ai/integrations
+newo-ai,,Altegio,unclear,"Altegio | Online booking and management software for salons, clinics, and appointment-based businesses.",https://newo.ai/integrations
+newo-ai,,Dentcomm,unclear,Dentcomm | A dental marketing and automation platform.,https://newo.ai/integrations
+newo-ai,,Zoho Analytics,unclear,"Zoho Analytics | Cloud business intelligence platform, used to answer vendor calls about invoices and payment status.",https://newo.ai/integrations
+newo-ai,,Apparta,unclear,Apparta | A restaurant-tech platform that helps users discover and book tables.,https://newo.ai/integrations
+newo-ai,,Reservours,unclear,Reservours | Online table reservation platform for restaurants and bars.,https://newo.ai/integrations
+newo-ai,,Tableo,unclear,Tableo | Cloud-based restaurant reservation and table management platform.,https://newo.ai/integrations
+newo-ai,clover,Clover,unclear,Clover | Point of sale and payments for restaurants and retail.,https://newo.ai/integrations
+newo-ai,,FoodHub,unclear,FoodHub | Point of sale and online ordering built for takeaways and restaurants.,https://newo.ai/integrations
+newo-ai,,Lightspeed,unclear,"Lightspeed | Point of sale and payments for restaurants, bars and retail.",https://newo.ai/integrations
+newo-ai,,WhatsApp,unclear,"WhatsApp | A free, end-to-end encrypted messaging app for text, voice, and video communication, owned by Meta.",https://newo.ai/integrations
+newo-ai,,Instagram,unclear,"Instagram | A visual-first social media platform for sharing photos, videos, and Stories, also owned by Meta.",https://newo.ai/integrations
 nextiva,google-calendar,Google Calendar,native,"Live (No Cost): Google Calendar, Calendly, Cal.com, Zoho, Telegram, Housecall Pro",https://www.nextiva.com/products/xbert.html
 nextiva,calendly,Calendly,native,"Live (No Cost): Google Calendar, Calendly, Cal.com, Zoho, Telegram, Housecall Pro",https://www.nextiva.com/products/xbert.html
 nextiva,cal-com,Cal.com,native,"Live (No Cost): Google Calendar, Calendly, Cal.com, Zoho, Telegram, Housecall Pro",https://www.nextiva.com/products/xbert.html
@@ -373,6 +420,16 @@ synthflow,hubspot,HubSpot,native,"native connections to Salesforce, HubSpot and 
 synthflow,zapier,Zapier,native,"native connections to Salesforce, HubSpot and Zapier",https://synthflow.ai/pricing
 synthflow,cal-com,Cal.com,native,Cal.com (listed in pricing page footer integrations),https://synthflow.ai/pricing
 synthflow,,Zoom / RingCentral / 8x8 / Five9,unclear,"Integrations: Five9, Zoom, RingCentral, 8x8, Salesforce, HubSpot, Zapier, Cal.com",https://synthflow.ai/pricing
+trillet,servicetitan,ServiceTitan,native,ServiceTitan is a native connector on Agency,https://www.trillet.ai/plans
+trillet,gohighlevel,GoHighLevel,native,"Turn calls into appointments, booked straight into your calendar.",https://www.trillet.ai/integrations/gohighlevel
+trillet,google-calendar,Google Calendar,native,Check free times and book appointments into your calendar,https://www.trillet.ai/integrations/google-calendar
+trillet,cal-com,Cal.com,native,"Native: GoHighLevel, Google Calendar, Cal.com and Stripe.",https://www.trillet.ai/plans
+trillet,,Stripe,native,"Native: GoHighLevel, Google Calendar, Cal.com and Stripe.",https://www.trillet.ai/plans
+trillet,servicem8,ServiceM8,unclear,ServiceM8 is also available.,https://www.trillet.ai/plans
+trillet,,ViciDial,native,Take the calls from your inbound and outbound ViciDial campaigns over SIP,https://www.trillet.ai/integrations
+trillet,,Custom API actions (any authorised system),api,Custom API actions let you configure a specific request to another authorised system.,https://www.trillet.ai/integrations
+trillet,,In-call APIs and webhooks,api,In-call APIs & webhooks,https://www.trillet.ai/plans
+trillet,,Slack notifications,unclear,Slack notifications,https://www.trillet.ai/plans
 upfirst,clio,Clio (Manage calendar; Grow via Zapier),native,Native calendar integration. Upfirst connects directly to your Clio Calendar so the receptionist can book appointments into the right user's calendar with the call details auto-attached. | Custom Actions reach the rest of the Clio Manage API,https://upfirst.ai/integrations/clio
 upfirst,lawmatics,Lawmatics,unclear,"Talk to our team about connecting Clio, Lawmatics, MyCase, or the system your firm uses. Through a custom integration or Zapier, we can log calls and new leads in most practice management systems.",https://upfirst.ai/industries/law-firms
 upfirst,mycase,MyCase,unclear,"Talk to our team about connecting Clio, Lawmatics, MyCase, or the system your firm uses. Through a custom integration or Zapier",https://upfirst.ai/industries/law-firms
