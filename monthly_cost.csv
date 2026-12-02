@@ -8,8 +8,8 @@ adit,1000,3,,,not computable from published prices,,https://adit.com/pricing
 agentzap,100,3,236.5,Starter,"Starter: $109 a month with 150 minutes included, plus 150 extra minutes at $0.85",,https://agentzap.ai/pricing
 agentzap,300,3,632.5,Professional,"Professional: $295 a month with 450 minutes included, plus 450 extra minutes at $0.75",,https://agentzap.ai/pricing
 agentzap,1000,3,1949,Business,"Business: $899 a month with 1,500 minutes included, plus 1,500 extra minutes at $0.70",,https://agentzap.ai/pricing
-aircall,100,3,72.5,AI Voice Agents: pay as you go,"AI Voice Agents: pay as you go: $0.00 a month with 50 minutes included, plus 250 extra minutes at $0.29",,https://aircall.io/pricing/
-aircall,300,3,246.5,AI Voice Agents: pay as you go,"AI Voice Agents: pay as you go: $0.00 a month with 50 minutes included, plus 850 extra minutes at $0.29",,https://aircall.io/pricing/
+aircall,100,3,72.5,AI Voice Agents: pay as you go,"AI Voice Agents: pay as you go: no monthly fee with 50 minutes included, plus 250 extra minutes at $0.29",,https://aircall.io/pricing/
+aircall,300,3,246.5,AI Voice Agents: pay as you go,"AI Voice Agents: pay as you go: no monthly fee with 50 minutes included, plus 850 extra minutes at $0.29",,https://aircall.io/pricing/
 aircall,1000,3,805,"AI Receptionist: 3,500 minute bundle","AI Receptionist: 3,500 minute bundle: $805 a month (3,500 minutes included)",,https://aircall.io/pricing/
 allo,100,3,,,not computable from published prices,,https://www.withallo.com/pricing
 allo,300,3,,,not computable from published prices,,https://www.withallo.com/pricing
@@ -35,9 +35,9 @@ avoca,1000,3,,,not computable from published prices,,https://www.avoca.ai/pricin
 beside,100,3,99,Beside Phone Unlimited,Beside Phone Unlimited: $99 a month (no call limit stated),,https://www.beside.com/phone/pricing
 beside,300,3,99,Beside Phone Unlimited,Beside Phone Unlimited: $99 a month (no call limit stated),,https://www.beside.com/phone/pricing
 beside,1000,3,99,Beside Phone Unlimited,Beside Phone Unlimited: $99 a month (no call limit stated),,https://www.beside.com/phone/pricing
-bland-ai,100,3,42,Start,Start: $0.00 a month plus 300 minutes at $0.14,"Plus the phone line, billed separately on your own carrier or Bland's at pass-through cost.",https://www.bland.ai/pricing
-bland-ai,300,3,126,Start,Start: $0.00 a month plus 900 minutes at $0.14,"Plus the phone line, billed separately on your own carrier or Bland's at pass-through cost.",https://www.bland.ai/pricing
-bland-ai,1000,3,420,Start,"Start: $0.00 a month plus 3,000 minutes at $0.14","Plus the phone line, billed separately on your own carrier or Bland's at pass-through cost.",https://www.bland.ai/pricing
+bland-ai,100,3,42,Start,Start: no monthly fee plus 300 minutes at $0.14,"Plus the phone line, billed separately on your own carrier or Bland's at pass-through cost.",https://www.bland.ai/pricing
+bland-ai,300,3,126,Start,Start: no monthly fee plus 900 minutes at $0.14,"Plus the phone line, billed separately on your own carrier or Bland's at pass-through cost.",https://www.bland.ai/pricing
+bland-ai,1000,3,420,Start,"Start: no monthly fee plus 3,000 minutes at $0.14","Plus the phone line, billed separately on your own carrier or Bland's at pass-through cost.",https://www.bland.ai/pricing
 bookingbee,100,3,,,not computable from published prices,,https://www.bookingbee.ai/pricing
 bookingbee,300,3,,,not computable from published prices,,https://www.bookingbee.ai/pricing
 bookingbee,1000,3,,,not computable from published prices,,https://www.bookingbee.ai/pricing
@@ -107,12 +107,12 @@ marlie-ai,1000,3,649,Premium,"Premium: $399 a month with 2,000 minutes included,
 my-ai-front-desk,100,3,124,Business-in-a-Box,"Business-in-a-Box: $99 a month with 200 minutes included, plus 100 extra minutes at $0.25",,https://www.myaifrontdesk.com/pricing
 my-ai-front-desk,300,3,274,Business-in-a-Box,"Business-in-a-Box: $99 a month with 200 minutes included, plus 700 extra minutes at $0.25",,https://www.myaifrontdesk.com/pricing
 my-ai-front-desk,1000,3,799,Business-in-a-Box,"Business-in-a-Box: $99 a month with 200 minutes included, plus 2,800 extra minutes at $0.25",,https://www.myaifrontdesk.com/pricing
-newo-ai,100,3,175,Pay As You Go,"Pay As You Go: $0.00 a month with 0 calls included, plus 100 extra calls at $1.75",,https://newo.ai/pricing
+newo-ai,100,3,175,Pay As You Go,"Pay As You Go: no monthly fee with 0 calls included, plus 100 extra calls at $1.75",,https://newo.ai/pricing
 newo-ai,300,3,449,AI Receptionist,"AI Receptionist: $299 a month with 200 calls included, plus 100 extra calls at $1.50",,https://newo.ai/pricing
 newo-ai,1000,3,1499,AI Receptionist,"AI Receptionist: $299 a month with 200 calls included, plus 800 extra calls at $1.50",,https://newo.ai/pricing
-nextiva,100,3,115,XBert Premium (pricing page),"XBert Premium (pricing page): $100 a month (100 calls included), plus the Go (needed to host the phone line; XBert is an add-on) plan it needs ($15)",,https://www.nextiva.com/pricing/
-nextiva,300,3,313,XBert Premium (pricing page),"XBert Premium (pricing page): $100 a month with 100 calls included, plus 200 extra calls at $0.99, plus the Go (needed to host the phone line; XBert is an add-on) plan it needs ($15)",,https://www.nextiva.com/pricing/
-nextiva,1000,3,1006,XBert Premium (pricing page),"XBert Premium (pricing page): $100 a month with 100 calls included, plus 900 extra calls at $0.99, plus the Go (needed to host the phone line; XBert is an add-on) plan it needs ($15)",,https://www.nextiva.com/pricing/
+nextiva,100,3,115,XBert Premium,"XBert Premium: $100 a month (100 calls included), plus the Go plan it needs ($15)",,https://www.nextiva.com/pricing/
+nextiva,300,3,313,XBert Premium,"XBert Premium: $100 a month with 100 calls included, plus 200 extra calls at $0.99, plus the Go plan it needs ($15)",,https://www.nextiva.com/pricing/
+nextiva,1000,3,1006,XBert Premium,"XBert Premium: $100 a month with 100 calls included, plus 900 extra calls at $0.99, plus the Go plan it needs ($15)",,https://www.nextiva.com/pricing/
 ooma,100,3,,,not computable from published prices,,https://www.ooma.com/small-business-phone-systems/ai-answering-service-ai-receptionist/
 ooma,300,3,,,not computable from published prices,,https://www.ooma.com/small-business-phone-systems/ai-answering-service-ai-receptionist/
 ooma,1000,3,,,not computable from published prices,,https://www.ooma.com/small-business-phone-systems/ai-answering-service-ai-receptionist/
@@ -120,7 +120,7 @@ patlive,100,3,479,Live Call Answering: 300 minutes,Live Call Answering: 300 minu
 patlive,300,3,1475,Live Call Answering: 500 minutes,"Live Call Answering: 500 minutes: $759 a month with 500 minutes included, plus 400 extra minutes at $1.79",,https://www.patlive.com/pricing
 patlive,1000,3,4299,"Live Call Answering: 3,000 minutes","Live Call Answering: 3,000 minutes: $4,299 a month (3,000 minutes included)",,https://www.patlive.com/pricing
 phonely,100,3,62.5,Starter,"Starter: $50 a month with 250 minutes included, plus 50 extra minutes at $0.25",,https://www.phonely.ai/pricing
-phonely,300,3,195,Pro (card label: Professional),"Pro (card label: Professional): $150 a month with 750 minutes included, plus 150 extra minutes at $0.30",,https://www.phonely.ai/pricing
+phonely,300,3,195,Pro,"Pro: $150 a month with 750 minutes included, plus 150 extra minutes at $0.30",,https://www.phonely.ai/pricing
 phonely,1000,3,737.5,Starter,"Starter: $50 a month with 250 minutes included, plus 2,750 extra minutes at $0.25",,https://www.phonely.ai/pricing
 podium,100,3,,,not computable from published prices,,https://www.podium.com/pricing
 podium,300,3,,,not computable from published prices,,https://www.podium.com/pricing
@@ -170,9 +170,9 @@ trillet,1000,3,,,not computable from published prices,,https://www.trillet.ai/pr
 upfirst,100,3,69.95,Premium,"Premium: $59.95 a month with 90 calls included, plus 10 extra calls at $1",,https://upfirst.ai/pricing
 upfirst,300,3,159.95,Pro,Pro: $159.95 a month (300 calls included),,https://upfirst.ai/pricing
 upfirst,1000,3,579,Scale,"Scale: $299 a month with 600 calls included, plus 400 extra calls at $0.70",,https://upfirst.ai/pricing
-vapi,100,3,24.6,No Success Package (usage only),No Success Package (usage only): $0.00 a month plus 300 minutes at $0.08,"All-in rate from Vapi's own 1,000-minute estimate ($82 to $129); the model and voice you pick move it within that range.",https://vapi.ai/pricing
-vapi,300,3,73.8,No Success Package (usage only),No Success Package (usage only): $0.00 a month plus 900 minutes at $0.08,"All-in rate from Vapi's own 1,000-minute estimate ($82 to $129); the model and voice you pick move it within that range.",https://vapi.ai/pricing
-vapi,1000,3,246,No Success Package (usage only),"No Success Package (usage only): $0.00 a month plus 3,000 minutes at $0.08","All-in rate from Vapi's own 1,000-minute estimate ($82 to $129); the model and voice you pick move it within that range.",https://vapi.ai/pricing
+vapi,100,3,24.6,Pay as you go,Pay as you go: no monthly fee plus 300 minutes at $0.08,"All-in rate from Vapi's own 1,000-minute estimate ($82 to $129); the model and voice you pick move it within that range.",https://vapi.ai/pricing
+vapi,300,3,73.8,Pay as you go,Pay as you go: no monthly fee plus 900 minutes at $0.08,"All-in rate from Vapi's own 1,000-minute estimate ($82 to $129); the model and voice you pick move it within that range.",https://vapi.ai/pricing
+vapi,1000,3,246,Pay as you go,"Pay as you go: no monthly fee plus 3,000 minutes at $0.08","All-in rate from Vapi's own 1,000-minute estimate ($82 to $129); the model and voice you pick move it within that range.",https://vapi.ai/pricing
 vetrec,100,3,299,Starter,Starter: $299 a month (500 calls included),,https://vetrec.io/ai-receptionist
 vetrec,300,3,299,Starter,Starter: $299 a month (500 calls included),,https://vetrec.io/ai-receptionist
 vetrec,1000,3,499,Plus,"Plus: $499 a month (1,000 calls included)",,https://vetrec.io/ai-receptionist
