@@ -71,7 +71,7 @@ For each receptionist plan: its price, plus the stated overage beyond any includ
 
 ## Citing
 
-AIreceptionists.cc (2026). *AI receptionist pricing and integrations* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24715554
+AIreceptionists.cc (2026). *AI receptionist pricing and integrations* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24715553
 
 ## Corrections
 
