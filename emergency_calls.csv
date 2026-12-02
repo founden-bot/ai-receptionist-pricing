@@ -5,6 +5,7 @@ aircall,yes,puts the caller through,the business,,"You decide during setup when,
 allo,no,,,,,,2026-12-02
 answerconnect,no,,,,,,2026-12-02
 answering-agent,yes,puts the caller through,the business,,Urgent calls transfer live to your team.,https://answeringagent.com/blog/how-ai-detects-high-risk-calls-automatically,2026-12-02
+answering-service-care,yes,puts the caller through; dispatches the on-call tech,the business,,"Urgent plumbing, electrical, HVAC, restoration, or maintenance calls can trigger live transfers or dispatch notifications",https://answeringservicecare.com/services/ai-answering-service/,2026-12-02
 answrr,no,,,,,,2026-12-02
 avoca,yes,puts the caller through; dispatches the on-call tech,the vendor's AI,,Emergency calls get routed to your on-call tech immediately.,https://www.avoca.ai/inbound,2026-12-02
 beside,yes,puts the caller through,the business,,Transfer immediately for urgent or emergency calls,https://help.beside.com/en/articles/14645335-set-up-call-transfer-for-your-ai-receptionist,2026-12-02
@@ -26,6 +27,7 @@ marlie-ai,yes,puts the caller through; dispatches the on-call tech; alerts your 
 my-ai-front-desk,yes,puts the caller through; alerts your on-call person,,,"It asks your qualifying questions, then transfers urgent calls to the right person or sends a real-time alert with the full transcript.",https://www.myaifrontdesk.com,2026-12-02
 newo-ai,yes,puts the caller through,the vendor's AI,,"The agent works out that the call is urgent and puts it through to the person on call, and it tells the caller that is what it is doing before the transfer happens.",https://newo.ai/hvac-plumbing-ai-receptionist/,2026-12-02
 nextiva,yes,puts the caller through,,,transfers complex or emergency calls to your team with a full transcript attached.,https://www.nextiva.com/blog/ai-receptionist-home-services.html,2026-12-02
+ooma,yes,puts the caller through; alerts your on-call person,the business,AI Receptionist (the cheaper AI Answering Service flags urgent calls and notifies you),Route calls with context to human employees when escalation is needed,https://www.ooma.com/small-business-phone-systems/ai-answering-service-ai-receptionist/,2026-12-02
 patlive,yes,dispatches the on-call tech,,,"From dispatching service techs to on-call escalations, we're always available to help with your callers' emergencies.",https://www.patlive.com/,2026-12-02
 phonely,yes,puts the caller through,the vendor's AI,,"Emergency: Immediate threats to safety or property requiring rapid escalation (such as flooding, electrical fires, or gas leaks)",https://www.phonely.ai/template/phonely-building-management-template,2026-12-02
 podium,yes,dispatches the on-call tech,the business,,Voice AI turns a cold emergency into an urgent same-day dispatch in under two minutes.,https://homeservices.podium.com/features/communications,2026-12-02
