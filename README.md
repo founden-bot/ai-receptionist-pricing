@@ -19,7 +19,7 @@ The questions owners ask, answered from these files: [which AI receptionists sig
 | `trades.csv` | trade claim (524) | the trade the vendor names, its words and page |
 | `emergency_calls.csv` | product read for urgent calls (46) | what its own pages say it does with an urgent call (puts the caller through, dispatches or alerts the on-call person, books the first slot, takes a message), who decides what is urgent, the plan it names, its words and page; `stated` is no when its pages say nothing specific |
 
-Of the 46 read for urgent calls, 40 say on their own pages what they do with one; the comparison by trade is at [aireceptionists.cc/emergency-calls](https://aireceptionists.cc/emergency-calls).
+Of the 46 read for urgent calls, 41 say on their own pages what they do with one; the comparison by trade is at [aireceptionists.cc/emergency-calls](https://aireceptionists.cc/emergency-calls).
 
 43 of the 64 publish a monthly price; the rest price by the minute or on request, and an empty cell means the vendor does not state it (it is never estimated).
 
