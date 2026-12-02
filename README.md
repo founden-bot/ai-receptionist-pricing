@@ -6,7 +6,7 @@ Maintained by [AIreceptionists.cc](https://aireceptionists.cc), which compares t
 
 For AI assistants and programs, the same figures are served live by a read-only MCP server at `https://aireceptionists.cc/api/mcp` (find receptionists by trade, budget, HIPAA BAA, free trial and booking system; one vendor's plans; a month's cost at a call volume; two vendors compared) and a web API described at [aireceptionists.cc/openapi.json](https://aireceptionists.cc/openapi.json). No key needed.
 
-The questions owners ask, answered from these files: [which AI receptionists sign a HIPAA BAA](https://aireceptionists.cc/hipaa), [which have a free trial or a free plan](https://aireceptionists.cc/free-trial), [what a month costs at your call volume](https://aireceptionists.cc/cost), and for each trade below, which one fits a business like yours.
+The questions owners ask, answered from these files: [which AI receptionists sign a HIPAA BAA](https://aireceptionists.cc/hipaa), [which have a free trial or a free plan](https://aireceptionists.cc/free-trial), [what a month costs at your call volume](https://aireceptionists.cc/cost), [what each one does with an emergency call at 2am](https://aireceptionists.cc/emergency-calls), and for each trade below, which one fits a business like yours.
 
 ## Files
 
@@ -15,8 +15,11 @@ The questions owners ask, answered from these files: [which AI receptionists sig
 | `vendors.csv` | product (64) | kind, starting monthly price (with any base plan it needs), overage per minute or per call, free trial, setup fee, HIPAA, booking, live transfer, trades named, integrations, the page of its full record |
 | `plans.csv` | plan (224) | every plan as stated: monthly and annual price, included minutes or calls, overage, the vendor's own words, the source page |
 | `monthly_cost.csv` | product and call volume | a month of 100, 300 and 1,000 calls at 3 minutes a call on the vendor's published prices, and how it is reached |
-| `integrations.csv` | integration claim (521) | the system, native, Zapier or API, the vendor's words and page |
+| `integrations.csv` | integration claim (523) | the system, native, Zapier or API, the vendor's words and page |
 | `trades.csv` | trade claim (524) | the trade the vendor names, its words and page |
+| `emergency_calls.csv` | product read for urgent calls (45) | what its own pages say it does with an urgent call (puts the caller through, dispatches or alerts the on-call person, books the first slot, takes a message), who decides what is urgent, the plan it names, its words and page; `stated` is no when its pages say nothing specific |
+
+Of the 45 read for urgent calls, 39 say on their own pages what they do with one; the comparison by trade is at [aireceptionists.cc/emergency-calls](https://aireceptionists.cc/emergency-calls).
 
 43 of the 64 publish a monthly price; the rest price by the minute or on request, and an empty cell means the vendor does not state it (it is never estimated).
 
