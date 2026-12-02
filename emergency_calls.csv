@@ -16,7 +16,7 @@ dialpad,yes,puts the caller through,the business,,routing urgent calls to an on-
 dialzara,yes,dispatches the on-call tech; alerts your on-call person; books the first slot,the business,,"Yes, using your rules. You decide which situations, such as active flooding or a sewage backup, count as emergencies. Dialzara asks the questions you set, alerts your on-call plumber for emergencies and books routine work into open slots.",https://dialzara.com/industries/plumbing,2026-12-02
 goodcall,no,,,,,,2026-12-02
 goto-connect,yes,puts the caller through,,,"If urgent or a new service: The call is transferred immediately to a live person, even after hours.",https://www.goto.com/resources/case-study-ideal-partners,2026-12-02
-hatch,no,,,,,,2026-12-02
+hatch,yes,puts the caller through,the business,,"AI call handling that runs nights, weekends, and holidays. When a call needs a person, it transfers with a spoken summary.",https://www.usehatchapp.com/product/voice-ai,2026-12-02
 housecall-pro,no,,,,,,2026-12-02
 ionos-ai-receptionist,yes,puts the caller through; alerts your on-call person,the business,,"While a busy phone line cannot prioritize emergencies, your AI answering service transfers urgent calls straight to your designated emergency line or sends instant notifications.",https://www.ionos.com/momentum/ai-receptionist,2026-12-02
 jobber-receptionist,yes,puts the caller through; alerts your on-call person,the business,Plus (or the Receptionist add-on),The call will be immediately transferred to your escalation contact’s phone number.,https://help.getjobber.com/en/articles/receptionistpowered-by-jobber-ai/,2026-12-02
