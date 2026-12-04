@@ -6,7 +6,7 @@ Maintained by [AIreceptionists.cc](https://aireceptionists.cc), which compares t
 
 For AI assistants and programs, the same figures are served live by a read-only MCP server at `https://aireceptionists.cc/api/mcp` (find receptionists by trade, budget, HIPAA BAA, free trial and booking system; one vendor's plans; a month's cost at a call volume; two vendors compared) and a web API described at [aireceptionists.cc/openapi.json](https://aireceptionists.cc/openapi.json). No key needed.
 
-The questions owners ask, answered from these files: [which AI receptionists sign a HIPAA BAA](https://aireceptionists.cc/hipaa), [which have a free trial or keep your existing number](https://aireceptionists.cc/free-trial#keep-your-number), [what a month costs at your call volume](https://aireceptionists.cc/cost), [what each one does with an emergency call at 2am](https://aireceptionists.cc/emergency-calls), [which ones book directly into ServiceTitan, Jobber, Housecall Pro, Workiz, Google Calendar or Calendly](https://aireceptionists.cc/integrations) ([ServiceTitan](https://aireceptionists.cc/integrations/servicetitan#calendar-booking), [Jobber](https://aireceptionists.cc/integrations/jobber#calendar-booking), [Housecall Pro](https://aireceptionists.cc/integrations/housecall-pro#calendar-booking), [Workiz](https://aireceptionists.cc/integrations/workiz#calendar-booking), [Google Calendar](https://aireceptionists.cc/integrations/google-calendar#calendar-booking), [Calendly](https://aireceptionists.cc/integrations/calendly#calendar-booking)), and for each trade below, which one fits a business like yours.
+The questions owners ask, answered from these files: [which AI receptionists sign a HIPAA BAA](https://aireceptionists.cc/hipaa), [which have a free trial or keep your existing number](https://aireceptionists.cc/free-trial#keep-your-number), [what a month costs at your call volume](https://aireceptionists.cc/cost), [what each one does with an emergency call at 2am](https://aireceptionists.cc/emergency-calls), [which ones book directly into Jobber, Housecall Pro, Workiz, Google Calendar or Calendly](https://aireceptionists.cc/integrations), and for each trade below, which one fits a business like yours.
 
 ## Files
 
@@ -70,6 +70,77 @@ The last column is the 2am test for the trades whose calls include emergencies: 
 | Property managers | 14 | [aireceptionists.cc/for/property-management](https://aireceptionists.cc/for/property-management) | [aireceptionists.cc/emergency-calls/property-management](https://aireceptionists.cc/emergency-calls/property-management) |
 | Restaurants | 12 | [aireceptionists.cc/for/restaurants](https://aireceptionists.cc/for/restaurants) |  |
 | Insurance agencies | 12 | [aireceptionists.cc/for/insurance-agencies](https://aireceptionists.cc/for/insurance-agencies) |  |
+
+## By product
+
+Each product's plans, what a month costs at your call volume, the trades and systems it names, and the alternatives at a lower price, on its own page.
+
+| Product | Kind | Starting price | Pages read |
+|---|---|---|---|
+| [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | AI + human receptionists | $164/month | 2026-11-30 |
+| [Adit](https://aireceptionists.cc/receptionists/adit) | Built into practice software | on request | 2026-11-30 |
+| [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | AI receptionist | $109/month | 2026-12-01 |
+| [Aircall AI Receptionist](https://aireceptionists.cc/receptionists/aircall) | Phone system with AI add-on | no monthly fee, billed per use | 2026-12-01 |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | Phone system with AI add-on | $32/month on top of its base plan | 2026-12-01 |
+| [AnswerConnect](https://aireceptionists.cc/receptionists/answerconnect) | Live answering service | on request | 2026-11-30 |
+| [Answering Agent](https://aireceptionists.cc/receptionists/answering-agent) | AI receptionist | $249/month | 2026-12-01 |
+| [Answering Service Care](https://aireceptionists.cc/receptionists/answering-service-care) | AI + human receptionists | $25/month | 2026-12-01 |
+| [Answrr](https://aireceptionists.cc/receptionists/answrr) | AI receptionist | $49/month | 2026-12-01 |
+| [Arini](https://aireceptionists.cc/receptionists/arini) | AI receptionist | on request | 2026-11-30 |
+| [Avoca](https://aireceptionists.cc/receptionists/avoca) | AI + human receptionists | on request | 2026-11-30 |
+| [Beside](https://aireceptionists.cc/receptionists/beside) | Phone system with AI add-on | $29/month | 2026-12-01 |
+| [Bland AI](https://aireceptionists.cc/receptionists/bland-ai) | Build-your-own voice agent | no monthly fee, billed per use | 2026-11-30 |
+| [BookingBee](https://aireceptionists.cc/receptionists/bookingbee) | AI receptionist | $99/month | 2026-11-30 |
+| [Boulevard AI Receptionist](https://aireceptionists.cc/receptionists/boulevard) | Built into practice software | $149/month on top of its base plan | 2026-12-01 |
+| [Broccoli AI](https://aireceptionists.cc/receptionists/broccoli-ai) | AI + human receptionists | on request | 2026-11-30 |
+| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | Phone system with AI add-on | $150/month | 2026-11-30 |
+| [Clerx](https://aireceptionists.cc/receptionists/clerx) | AI receptionist | on request | 2026-11-30 |
+| [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) | Phone system with AI add-on | $99/month | 2026-12-01 |
+| [Dentina](https://aireceptionists.cc/receptionists/dentina) | AI receptionist | $299/month | 2026-11-30 |
+| [Dialpad](https://aireceptionists.cc/receptionists/dialpad) | Phone system with AI add-on | on request | 2026-11-30 |
+| [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | AI receptionist | $29/month | 2026-11-30 |
+| [ElevenLabs Agents](https://aireceptionists.cc/receptionists/elevenlabs-agents) | Build-your-own voice agent | no monthly fee, billed per use | 2026-11-30 |
+| [Goodcall](https://aireceptionists.cc/receptionists/goodcall) | Build-your-own voice agent | $79/month | 2026-11-30 |
+| [GoTo Connect AI Receptionist](https://aireceptionists.cc/receptionists/goto-connect) | Phone system with AI add-on | on request | 2026-12-01 |
+| [Hatch](https://aireceptionists.cc/receptionists/hatch) | AI + human receptionists | on request | 2026-11-30 |
+| [Housecall Pro CSR AI](https://aireceptionists.cc/receptionists/housecall-pro) | Built into practice software | on request | 2026-11-30 |
+| [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) | AI receptionist | $39/month | 2026-12-01 |
+| [Jobber Receptionist](https://aireceptionists.cc/receptionists/jobber-receptionist) | Built into practice software | $499/month | 2026-11-30 |
+| [JustCall](https://aireceptionists.cc/receptionists/justcall) | Phone system with AI add-on | $0.99/minute | 2026-11-30 |
+| [LEX Reception](https://aireceptionists.cc/receptionists/lex-reception) | Live answering service | on request | 2026-11-30 |
+| [Local Call AI](https://aireceptionists.cc/receptionists/local-call-ai) | AI receptionist | $297/month | 2026-11-30 |
+| [Loman AI](https://aireceptionists.cc/receptionists/loman-ai) | AI receptionist | on request | 2026-12-01 |
+| [Mangomint Mira](https://aireceptionists.cc/receptionists/mangomint) | Built into practice software | $500/month | 2026-12-01 |
+| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | AI receptionist | $49/month | 2026-12-01 |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | AI receptionist | $99/month | 2026-11-30 |
+| [Newo.ai](https://aireceptionists.cc/receptionists/newo-ai) | AI receptionist | no monthly fee, billed per use | 2026-12-01 |
+| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | Phone system with AI add-on | $15/month | 2026-11-30 |
+| [Ooma AI Receptionist](https://aireceptionists.cc/receptionists/ooma) | Phone system with AI add-on | $34.94/month | 2026-12-01 |
+| [PATLive](https://aireceptionists.cc/receptionists/patlive) | Live answering service | $49/month | 2026-12-01 |
+| [Phonely](https://aireceptionists.cc/receptionists/phonely) | Build-your-own voice agent | $50/month | 2026-11-30 |
+| [Podium](https://aireceptionists.cc/receptionists/podium) | Built into practice software | on request | 2026-11-30 |
+| [Popmenu AI Answering](https://aireceptionists.cc/receptionists/popmenu) | Built into practice software | $149/month | 2026-12-01 |
+| [Quo Sona](https://aireceptionists.cc/receptionists/quo) | Phone system with AI add-on | $19/month | 2026-11-30 |
+| [Retell AI](https://aireceptionists.cc/receptionists/retell-ai) | Build-your-own voice agent | no monthly fee, billed per use | 2026-11-30 |
+| [RingCentral AI Receptionist](https://aireceptionists.cc/receptionists/ringcentral) | Phone system with AI add-on | $49/month | 2026-11-30 |
+| [Rosie](https://aireceptionists.cc/receptionists/rosie) | AI receptionist | $49/month | 2026-11-30 |
+| [Ruby](https://aireceptionists.cc/receptionists/ruby) | Live answering service | $250/month | 2026-11-30 |
+| [Sameday AI](https://aireceptionists.cc/receptionists/sameday-ai) | AI receptionist | $449/month | 2026-11-30 |
+| [ServiceTitan Virtual Agent](https://aireceptionists.cc/receptionists/servicetitan-ai-virtual-agent) | Built into practice software | on request | 2026-11-30 |
+| [Slang AI](https://aireceptionists.cc/receptionists/slang-ai) | AI receptionist | on request | 2026-12-01 |
+| [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | AI + human receptionists | no monthly fee, billed per use | 2026-11-30 |
+| [Sophiie](https://aireceptionists.cc/receptionists/sophiie) | AI receptionist | on request | 2026-12-01 |
+| [Synthflow](https://aireceptionists.cc/receptionists/synthflow) | Build-your-own voice agent | on request | 2026-11-30 |
+| [Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute) | Phone system with AI add-on | $58/month | 2026-12-01 |
+| [Trillet Juney](https://aireceptionists.cc/receptionists/trillet) | AI receptionist | $49/month | 2026-12-01 |
+| [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | AI receptionist | $24.95/month | 2026-11-30 |
+| [Vapi](https://aireceptionists.cc/receptionists/vapi) | Build-your-own voice agent | no monthly fee, billed per use | 2026-11-30 |
+| [VetRec](https://aireceptionists.cc/receptionists/vetrec) | AI receptionist | $299/month | 2026-11-30 |
+| [Vida](https://aireceptionists.cc/receptionists/vida) | Build-your-own voice agent | $250/month | 2026-12-01 |
+| [Weave](https://aireceptionists.cc/receptionists/weave) | Built into practice software | on request | 2026-11-30 |
+| [Workiz Genius Answering](https://aireceptionists.cc/receptionists/workiz-genius-answering) | Built into practice software | on request | 2026-11-30 |
+| [Zenoti AI Receptionist](https://aireceptionists.cc/receptionists/zenoti-ai-receptionist) | Built into practice software | on request | 2026-11-30 |
+| [Zoom AI Receptionist](https://aireceptionists.cc/receptionists/zoom-ai-receptionist) | Phone system with AI add-on | $29.99/month | 2026-12-01 |
 
 ## Citing
 
