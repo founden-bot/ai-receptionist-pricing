@@ -17,9 +17,9 @@ The questions owners ask, answered from these files: [verified AI receptionist p
 | `monthly_cost.csv` | product and call volume | a month of 100, 300 and 1,000 calls at 3 minutes a call on the vendor's published prices, and how it is reached |
 | `integrations.csv` | integration claim (526) | the system, native, Zapier or API, the vendor's words and page |
 | `trades.csv` | trade claim (527) | the trade the vendor names, its words and page |
-| `emergency_calls.csv` | product read for urgent calls (48) | what its own pages say it does with an urgent call (puts the caller through, dispatches or alerts the on-call person, books the first slot, takes a message), who decides what is urgent, the plan it names, its words and page; `stated` is no when its pages say nothing specific |
+| `emergency_calls.csv` | product read for urgent calls (49) | what its own pages say it does with an urgent call (puts the caller through, dispatches or alerts the on-call person, books the first slot, takes a message), who decides what is urgent, the plan it names, its words and page; `stated` is no when its pages say nothing specific |
 
-Of the 48 read for urgent calls, 47 say on their own pages what they do with one; the comparison by trade is at [aireceptionists.cc/emergency-calls](https://aireceptionists.cc/emergency-calls).
+Of the 49 read for urgent calls, 48 say on their own pages what they do with one; the comparison by trade is at [aireceptionists.cc/emergency-calls](https://aireceptionists.cc/emergency-calls).
 
 44 of the 65 publish a monthly price; the rest price by the minute or on request, and an empty cell means the vendor does not state it (it is never estimated).
 
