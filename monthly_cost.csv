@@ -101,9 +101,18 @@ ionos-ai-receptionist,1000,3,99,Unlimited,Unlimited: $99 a month (no call limit 
 jobber-receptionist,100,3,499,Jobber Plus (Receptionist included),Jobber Plus (Receptionist included): $499 a month (no call limit stated),,https://www.getjobber.com/pricing/
 jobber-receptionist,300,3,499,Jobber Plus (Receptionist included),Jobber Plus (Receptionist included): $499 a month (no call limit stated),,https://www.getjobber.com/pricing/
 jobber-receptionist,1000,3,499,Jobber Plus (Receptionist included),Jobber Plus (Receptionist included): $499 a month (no call limit stated),,https://www.getjobber.com/pricing/
+jodie,100,3,49,Basic,Basic: $49 a month plus 300 minutes at $0.00,,https://heyjodie.com/en-us/pricing/
+jodie,300,3,49,Basic,Basic: $49 a month plus 900 minutes at $0.00,,https://heyjodie.com/en-us/pricing/
+jodie,1000,3,49,Basic,"Basic: $49 a month plus 3,000 minutes at $0.00",,https://heyjodie.com/en-us/pricing/
 justcall,100,3,,,not computable from published prices,,https://help.justcall.io/en/articles/10353843-ai-voice-agent-pricing-and-how-to-get-started
 justcall,300,3,,,not computable from published prices,,https://help.justcall.io/en/articles/10353843-ai-voice-agent-pricing-and-how-to-get-started
 justcall,1000,3,,,not computable from published prices,,https://help.justcall.io/en/articles/10353843-ai-voice-agent-pricing-and-how-to-get-started
+markate-kate,100,3,149.95,Owner Operator,Owner Operator: $49.95 a month plus 100 calls at $1,,https://www.markate.com/pricing
+markate-kate,300,3,349.95,Owner Operator,Owner Operator: $49.95 a month plus 300 calls at $1,,https://www.markate.com/pricing
+markate-kate,1000,3,1049.95,Owner Operator,"Owner Operator: $49.95 a month plus 1,000 calls at $1",,https://www.markate.com/pricing
+kickcall,100,3,,,not computable from published prices,,https://www.kickcall.ai/ai-receptionist
+kickcall,300,3,,,not computable from published prices,,https://www.kickcall.ai/ai-receptionist
+kickcall,1000,3,,,not computable from published prices,,https://www.kickcall.ai/ai-receptionist
 lex-reception,100,3,,,not computable from published prices,,https://www.lexreception.com/pricing
 lex-reception,300,3,,,not computable from published prices,,https://www.lexreception.com/pricing
 lex-reception,1000,3,,,not computable from published prices,,https://www.lexreception.com/pricing
@@ -164,6 +173,9 @@ posh,1000,3,5700,1000 Mixed Mins. (AI and live),"1000 Mixed Mins. (AI and live):
 quo,100,3,68,Sona credits Tier 3,"Sona credits Tier 3: $49 a month (100 calls included), plus the Quo Starter plan it needs ($19)",,https://www.quo.com/pricing
 quo,300,3,145.5,Sona credits Tier 4,"Sona credits Tier 4: $99 a month with 250 calls included, plus 50 extra calls at $0.55, plus the Quo Starter plan it needs ($19)",,https://www.quo.com/pricing
 quo,1000,3,398,Sona credits Tier 5,"Sona credits Tier 5: $199 a month with 600 calls included, plus 400 extra calls at $0.45, plus the Quo Starter plan it needs ($19)",,https://www.quo.com/pricing
+quoteiq,100,3,,,not computable from published prices,,https://myquoteiq.com/pricing/
+quoteiq,300,3,,,not computable from published prices,,https://myquoteiq.com/pricing/
+quoteiq,1000,3,,,not computable from published prices,,https://myquoteiq.com/pricing/
 retell-ai,100,3,21,Pay per minute,"300 minutes at $0.07 a minute, the lowest all-in rate stated",Plus a phone number if you use Retell's own (its calculator shows telephony at $0 with your own carrier).,https://www.retellai.com/pricing
 retell-ai,300,3,63,Pay per minute,"900 minutes at $0.07 a minute, the lowest all-in rate stated",Plus a phone number if you use Retell's own (its calculator shows telephony at $0 with your own carrier).,https://www.retellai.com/pricing
 retell-ai,1000,3,210,Pay per minute,"3,000 minutes at $0.07 a minute, the lowest all-in rate stated",Plus a phone number if you use Retell's own (its calculator shows telephony at $0 with your own carrier).,https://www.retellai.com/pricing
@@ -209,6 +221,9 @@ upfirst,1000,3,579,Scale,"Scale: $299 a month with 600 calls included, plus 400 
 vapi,100,3,24.6,Pay as you go,Pay as you go: no monthly fee plus 300 minutes at $0.08,"All-in rate from Vapi's own 1,000-minute estimate ($82 to $129); the model and voice you pick move it within that range.",https://vapi.ai/pricing
 vapi,300,3,73.8,Pay as you go,Pay as you go: no monthly fee plus 900 minutes at $0.08,"All-in rate from Vapi's own 1,000-minute estimate ($82 to $129); the model and voice you pick move it within that range.",https://vapi.ai/pricing
 vapi,1000,3,246,Pay as you go,"Pay as you go: no monthly fee plus 3,000 minutes at $0.08","All-in rate from Vapi's own 1,000-minute estimate ($82 to $129); the model and voice you pick move it within that range.",https://vapi.ai/pricing
+vendasta-ai-receptionist,100,3,,,not computable from published prices,,https://www.vendasta.com/pricing/
+vendasta-ai-receptionist,300,3,,,not computable from published prices,,https://www.vendasta.com/pricing/
+vendasta-ai-receptionist,1000,3,,,not computable from published prices,,https://www.vendasta.com/pricing/
 vetrec,100,3,299,Starter,Starter: $299 a month (500 calls included),,https://vetrec.io/ai-receptionist
 vetrec,300,3,299,Starter,Starter: $299 a month (500 calls included),,https://vetrec.io/ai-receptionist
 vetrec,1000,3,499,Plus,"Plus: $499 a month (1,000 calls included)",,https://vetrec.io/ai-receptionist
@@ -221,6 +236,9 @@ voicefleet,1000,3,,,not computable from published prices,,https://voicefleet.ai/
 weave,100,3,,,not computable from published prices,,https://www.getweave.com/plans/
 weave,300,3,,,not computable from published prices,,https://www.getweave.com/plans/
 weave,1000,3,,,not computable from published prices,,https://www.getweave.com/plans/
+webex-ai-receptionist,100,3,,,not computable from published prices,,https://blog.webex.com/collaboration/ai-receptionist-for-webex-calling-is-now-generally-available/
+webex-ai-receptionist,300,3,,,not computable from published prices,,https://blog.webex.com/collaboration/ai-receptionist-for-webex-calling-is-now-generally-available/
+webex-ai-receptionist,1000,3,,,not computable from published prices,,https://blog.webex.com/collaboration/ai-receptionist-for-webex-calling-is-now-generally-available/
 workiz-genius-answering,100,3,,,not computable from published prices,,https://www.workiz.com/pricing/
 workiz-genius-answering,300,3,,,not computable from published prices,,https://www.workiz.com/pricing/
 workiz-genius-answering,1000,3,,,not computable from published prices,,https://www.workiz.com/pricing/
