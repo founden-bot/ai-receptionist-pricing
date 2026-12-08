@@ -1,6 +1,6 @@
 # AI receptionist pricing and integrations dataset
 
-What 83 AI receptionists and AI answering services charge, which trades they say they serve, and which practice-management, field-service, legal and booking systems they say they connect to. Every figure is read from the vendor's own pages and kept with the page it is read on and the words it says it in.
+What 84 AI receptionists and AI answering services charge, which trades they say they serve, and which practice-management, field-service, legal and booking systems they say they connect to. Every figure is read from the vendor's own pages and kept with the page it is read on and the words it says it in.
 
 Maintained by [AIreceptionists.cc](https://aireceptionists.cc), which compares these products by trade. Pages read 2026-11-30 to 2026-12-08. License: CC BY 4.0 (credit AIreceptionists.cc with a link). The same files are on [aireceptionists.cc/data](https://aireceptionists.cc/data), [GitHub](https://github.com/founden-bot/ai-receptionist-pricing) and [Hugging Face](https://huggingface.co/datasets/aireceptionists/ai-receptionist-pricing).
 
@@ -12,8 +12,8 @@ The questions owners ask, answered from these files: [verified AI receptionist p
 
 | File | One row per | What it holds |
 |---|---|---|
-| `vendors.csv` | product (83) | kind, starting monthly price (with any base plan it needs), overage per minute or per call, free trial, setup fee, HIPAA, booking, live transfer, trades named, integrations, the page of its full record |
-| `plans.csv` | plan (306) | every plan as stated: monthly and annual price, included minutes or calls, overage, the vendor's own words, the source page |
+| `vendors.csv` | product (84) | kind, starting monthly price (with any base plan it needs), overage per minute or per call, free trial, setup fee, HIPAA, booking, live transfer, trades named, integrations, the page of its full record |
+| `plans.csv` | plan (309) | every plan as stated: monthly and annual price, included minutes or calls, overage, the vendor's own words, the source page |
 | `monthly_cost.csv` | product and call volume | a month of 100, 300 and 1,000 calls at 3 minutes a call on the vendor's published prices, and how it is reached |
 | `integrations.csv` | integration claim (658) | the system, native, Zapier or API, the vendor's words and page |
 | `trades.csv` | trade claim (835) | the trade the vendor names, its words and page |
@@ -21,7 +21,7 @@ The questions owners ask, answered from these files: [verified AI receptionist p
 
 Of the 50 read for urgent calls, 48 say on their own pages what they do with one; the comparison by trade is at [aireceptionists.cc/emergency-calls](https://aireceptionists.cc/emergency-calls).
 
-57 of the 83 publish a monthly price; the rest price by the minute or on request, and an empty cell means the vendor does not state it (it is never estimated).
+58 of the 84 publish a monthly price; the rest price by the minute or on request, and an empty cell means the vendor does not state it (it is never estimated).
 
 ## How a month is costed
 
@@ -122,6 +122,7 @@ Each product's plans, what a month costs at your call volume, the trades and sys
 | [ElevenLabs Agents](https://aireceptionists.cc/receptionists/elevenlabs-agents) | Build-your-own voice agent | no monthly fee, billed per use | 2026-11-30 |
 | [Goodcall](https://aireceptionists.cc/receptionists/goodcall) | Build-your-own voice agent | $79/month | 2026-11-30 |
 | [GoTo Connect AI Receptionist](https://aireceptionists.cc/receptionists/goto-connect) | Phone system with AI add-on | on request | 2026-12-01 |
+| [Grasshopper](https://aireceptionists.cc/receptionists/grasshopper) | Phone system with AI add-on | $18/month | 2026-12-08 |
 | [Hatch](https://aireceptionists.cc/receptionists/hatch) | AI + human receptionists | on request | 2026-11-30 |
 | [Heyy](https://aireceptionists.cc/receptionists/heyy) | AI receptionist | $299/month | 2026-12-05 |
 | [Housecall Pro CSR AI](https://aireceptionists.cc/receptionists/housecall-pro) | Built into practice software | on request | 2026-11-30 |
