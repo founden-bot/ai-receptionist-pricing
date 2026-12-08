@@ -1,10 +1,10 @@
 # AI receptionist pricing and integrations dataset
 
-What 65 AI receptionists and AI answering services charge, which trades they say they serve, and which practice-management, field-service, legal and booking systems they say they connect to. Every figure is read from the vendor's own pages and kept with the page it is read on and the words it says it in.
+What 77 AI receptionists and AI answering services charge, which trades they say they serve, and which practice-management, field-service, legal and booking systems they say they connect to. Every figure is read from the vendor's own pages and kept with the page it is read on and the words it says it in.
 
-Maintained by [AIreceptionists.cc](https://aireceptionists.cc), which compares these products by trade. Pages read 2026-11-30 to 2026-12-05. License: CC BY 4.0 (credit AIreceptionists.cc with a link). The same files are on [aireceptionists.cc/data](https://aireceptionists.cc/data), [GitHub](https://github.com/founden-bot/ai-receptionist-pricing) and [Hugging Face](https://huggingface.co/datasets/aireceptionists/ai-receptionist-pricing).
+Maintained by [AIreceptionists.cc](https://aireceptionists.cc), which compares these products by trade. Pages read 2026-11-30 to 2026-12-08. License: CC BY 4.0 (credit AIreceptionists.cc with a link). The same files are on [aireceptionists.cc/data](https://aireceptionists.cc/data), [GitHub](https://github.com/founden-bot/ai-receptionist-pricing) and [Hugging Face](https://huggingface.co/datasets/aireceptionists/ai-receptionist-pricing).
 
-For AI assistants and developers, the same 65-vendor dataset is served live with no API key required and CORS enabled (`*`) via a read-only Streamable HTTP MCP server at `https://aireceptionists.cc/api/mcp` and a free JSON REST API documented at [aireceptionists.cc/data](https://aireceptionists.cc/data) and [aireceptionists.cc/openapi.json](https://aireceptionists.cc/openapi.json) (`GET /api/v1/receptionists`, `/api/v1/vendors`, `/api/v1/cost`, `/api/v1/compare`, `/api/v1/trades`). See also our head-to-head partner guide: [Nextiva XBert vs Weave vs Rosie vs Ruby (2026)](https://aireceptionists.cc/blog/nextiva-vs-weave-vs-rosie-vs-ruby-2026).
+For AI assistants and programs, the same figures are served live by a read-only MCP server at `https://aireceptionists.cc/api/mcp` (find receptionists by trade, budget, HIPAA BAA, free trial and booking system; one vendor's plans; a month's cost at a call volume; two vendors compared) and a web API described at [aireceptionists.cc/openapi.json](https://aireceptionists.cc/openapi.json). No key needed.
 
 The questions owners ask, answered from these files: [verified AI receptionist promo codes, discounts and partner offers](https://aireceptionists.cc/deals), [which AI receptionists sign a HIPAA BAA](https://aireceptionists.cc/hipaa), [which have a free trial or keep your existing number](https://aireceptionists.cc/free-trial#keep-your-number), [what a month costs at your call volume](https://aireceptionists.cc/cost), [what each one does with an emergency call at 2am](https://aireceptionists.cc/emergency-calls), [which ones book directly into Jobber, Housecall Pro, Workiz, Google Calendar or Calendly](https://aireceptionists.cc/integrations), and for each trade below, which one fits a business like yours.
 
@@ -12,16 +12,16 @@ The questions owners ask, answered from these files: [verified AI receptionist p
 
 | File | One row per | What it holds |
 |---|---|---|
-| `vendors.csv` | product (65) | kind, starting monthly price (with any base plan it needs), overage per minute or per call, free trial, setup fee, HIPAA, booking, live transfer, trades named, integrations, the page of its full record |
-| `plans.csv` | plan (228) | every plan as stated: monthly and annual price, included minutes or calls, overage, the vendor's own words, the source page |
+| `vendors.csv` | product (77) | kind, starting monthly price (with any base plan it needs), overage per minute or per call, free trial, setup fee, HIPAA, booking, live transfer, trades named, integrations, the page of its full record |
+| `plans.csv` | plan (294) | every plan as stated: monthly and annual price, included minutes or calls, overage, the vendor's own words, the source page |
 | `monthly_cost.csv` | product and call volume | a month of 100, 300 and 1,000 calls at 3 minutes a call on the vendor's published prices, and how it is reached |
-| `integrations.csv` | integration claim (526) | the system, native, Zapier or API, the vendor's words and page |
-| `trades.csv` | trade claim (527) | the trade the vendor names, its words and page |
-| `emergency_calls.csv` | product read for urgent calls (49) | what its own pages say it does with an urgent call (puts the caller through, dispatches or alerts the on-call person, books the first slot, takes a message), who decides what is urgent, the plan it names, its words and page; `stated` is no when its pages say nothing specific |
+| `integrations.csv` | integration claim (621) | the system, native, Zapier or API, the vendor's words and page |
+| `trades.csv` | trade claim (689) | the trade the vendor names, its words and page |
+| `emergency_calls.csv` | product read for urgent calls (50) | what its own pages say it does with an urgent call (puts the caller through, dispatches or alerts the on-call person, books the first slot, takes a message), who decides what is urgent, the plan it names, its words and page; `stated` is no when its pages say nothing specific |
 
-Of the 49 read for urgent calls, 48 say on their own pages what they do with one; the comparison by trade is at [aireceptionists.cc/emergency-calls](https://aireceptionists.cc/emergency-calls).
+Of the 50 read for urgent calls, 48 say on their own pages what they do with one; the comparison by trade is at [aireceptionists.cc/emergency-calls](https://aireceptionists.cc/emergency-calls).
 
-44 of the 65 publish a monthly price; the rest price by the minute or on request, and an empty cell means the vendor does not state it (it is never estimated).
+54 of the 77 publish a monthly price; the rest price by the minute or on request, and an empty cell means the vendor does not state it (it is never estimated).
 
 ## How a month is costed
 
@@ -33,43 +33,48 @@ The last column is the 2am test for the trades whose calls include emergencies: 
 
 | Trade | Products that name it (or a trade that covers it) | Comparison | Emergency calls |
 |---|---|---|---|
-| Dental offices | 35 | [aireceptionists.cc/for/dental-offices](https://aireceptionists.cc/for/dental-offices) | [aireceptionists.cc/emergency-calls/dental-offices](https://aireceptionists.cc/emergency-calls/dental-offices) |
-| Medical practices | 31 | [aireceptionists.cc/for/medical-practices](https://aireceptionists.cc/for/medical-practices) | [aireceptionists.cc/emergency-calls/medical-practices](https://aireceptionists.cc/emergency-calls/medical-practices) |
-| Med spas | 16 | [aireceptionists.cc/for/med-spas](https://aireceptionists.cc/for/med-spas) |  |
-| HVAC contractors | 36 | [aireceptionists.cc/for/hvac](https://aireceptionists.cc/for/hvac) | [aireceptionists.cc/emergency-calls/hvac](https://aireceptionists.cc/emergency-calls/hvac) |
-| Plumbers | 36 | [aireceptionists.cc/for/plumbers](https://aireceptionists.cc/for/plumbers) | [aireceptionists.cc/emergency-calls/plumbers](https://aireceptionists.cc/emergency-calls/plumbers) |
-| Electricians | 33 | [aireceptionists.cc/for/electricians](https://aireceptionists.cc/for/electricians) | [aireceptionists.cc/emergency-calls/electricians](https://aireceptionists.cc/emergency-calls/electricians) |
-| Roofers | 33 | [aireceptionists.cc/for/roofers](https://aireceptionists.cc/for/roofers) | [aireceptionists.cc/emergency-calls/roofers](https://aireceptionists.cc/emergency-calls/roofers) |
-| Home service businesses | 25 | [aireceptionists.cc/for/home-services](https://aireceptionists.cc/for/home-services) | [aireceptionists.cc/emergency-calls/home-services](https://aireceptionists.cc/emergency-calls/home-services) |
-| Pest control companies | 34 | [aireceptionists.cc/for/pest-control](https://aireceptionists.cc/for/pest-control) |  |
-| Landscaping and lawn care companies | 33 | [aireceptionists.cc/for/landscaping](https://aireceptionists.cc/for/landscaping) |  |
-| Locksmiths | 32 | [aireceptionists.cc/for/locksmiths](https://aireceptionists.cc/for/locksmiths) | [aireceptionists.cc/emergency-calls/locksmiths](https://aireceptionists.cc/emergency-calls/locksmiths) |
-| Garage door companies | 31 | [aireceptionists.cc/for/garage-door](https://aireceptionists.cc/for/garage-door) | [aireceptionists.cc/emergency-calls/garage-door](https://aireceptionists.cc/emergency-calls/garage-door) |
-| Cleaning companies | 33 | [aireceptionists.cc/for/cleaning](https://aireceptionists.cc/for/cleaning) |  |
-| Water and fire restoration companies | 32 | [aireceptionists.cc/for/restoration](https://aireceptionists.cc/for/restoration) | [aireceptionists.cc/emergency-calls/restoration](https://aireceptionists.cc/emergency-calls/restoration) |
-| Junk removal companies | 30 | [aireceptionists.cc/for/junk-removal](https://aireceptionists.cc/for/junk-removal) |  |
-| Pressure washing companies | 30 | [aireceptionists.cc/for/pressure-washing](https://aireceptionists.cc/for/pressure-washing) |  |
-| Solar installers | 27 | [aireceptionists.cc/for/solar-installers](https://aireceptionists.cc/for/solar-installers) |  |
-| Flooring companies | 29 | [aireceptionists.cc/for/flooring](https://aireceptionists.cc/for/flooring) |  |
-| Tree service companies | 33 | [aireceptionists.cc/for/tree-service](https://aireceptionists.cc/for/tree-service) | [aireceptionists.cc/emergency-calls/tree-service](https://aireceptionists.cc/emergency-calls/tree-service) |
-| Fence companies | 30 | [aireceptionists.cc/for/fence-companies](https://aireceptionists.cc/for/fence-companies) |  |
-| Therapists and counselors | 33 | [aireceptionists.cc/for/therapists](https://aireceptionists.cc/for/therapists) |  |
-| Contractors and remodelers | 33 | [aireceptionists.cc/for/contractors](https://aireceptionists.cc/for/contractors) |  |
-| Appliance repair companies | 31 | [aireceptionists.cc/for/appliance-repair](https://aireceptionists.cc/for/appliance-repair) | [aireceptionists.cc/emergency-calls/appliance-repair](https://aireceptionists.cc/emergency-calls/appliance-repair) |
-| Handyman services | 31 | [aireceptionists.cc/for/handyman](https://aireceptionists.cc/for/handyman) |  |
-| Moving companies | 28 | [aireceptionists.cc/for/moving-companies](https://aireceptionists.cc/for/moving-companies) |  |
-| Towing companies | 31 | [aireceptionists.cc/for/towing](https://aireceptionists.cc/for/towing) | [aireceptionists.cc/emergency-calls/towing](https://aireceptionists.cc/emergency-calls/towing) |
-| Pool service companies | 30 | [aireceptionists.cc/for/pool-service](https://aireceptionists.cc/for/pool-service) |  |
-| Painting contractors | 28 | [aireceptionists.cc/for/painters](https://aireceptionists.cc/for/painters) |  |
-| Chiropractors | 34 | [aireceptionists.cc/for/chiropractors](https://aireceptionists.cc/for/chiropractors) |  |
-| Law firms | 29 | [aireceptionists.cc/for/law-firms](https://aireceptionists.cc/for/law-firms) | [aireceptionists.cc/emergency-calls/law-firms](https://aireceptionists.cc/emergency-calls/law-firms) |
-| Salons and spas | 14 | [aireceptionists.cc/for/salons](https://aireceptionists.cc/for/salons) |  |
-| Veterinary clinics | 12 | [aireceptionists.cc/for/veterinary-clinics](https://aireceptionists.cc/for/veterinary-clinics) | [aireceptionists.cc/emergency-calls/veterinary-clinics](https://aireceptionists.cc/emergency-calls/veterinary-clinics) |
-| Auto repair shops | 20 | [aireceptionists.cc/for/auto-repair-shops](https://aireceptionists.cc/for/auto-repair-shops) |  |
-| Real estate agents | 25 | [aireceptionists.cc/for/real-estate](https://aireceptionists.cc/for/real-estate) |  |
-| Property managers | 14 | [aireceptionists.cc/for/property-management](https://aireceptionists.cc/for/property-management) | [aireceptionists.cc/emergency-calls/property-management](https://aireceptionists.cc/emergency-calls/property-management) |
-| Restaurants | 12 | [aireceptionists.cc/for/restaurants](https://aireceptionists.cc/for/restaurants) |  |
-| Insurance agencies | 12 | [aireceptionists.cc/for/insurance-agencies](https://aireceptionists.cc/for/insurance-agencies) |  |
+| Dental offices | 44 | [aireceptionists.cc/for/dental-offices](https://aireceptionists.cc/for/dental-offices) | [aireceptionists.cc/emergency-calls/dental-offices](https://aireceptionists.cc/emergency-calls/dental-offices) |
+| Medical practices | 40 | [aireceptionists.cc/for/medical-practices](https://aireceptionists.cc/for/medical-practices) | [aireceptionists.cc/emergency-calls/medical-practices](https://aireceptionists.cc/emergency-calls/medical-practices) |
+| Med spas | 21 | [aireceptionists.cc/for/med-spas](https://aireceptionists.cc/for/med-spas) |  |
+| HVAC contractors | 44 | [aireceptionists.cc/for/hvac](https://aireceptionists.cc/for/hvac) | [aireceptionists.cc/emergency-calls/hvac](https://aireceptionists.cc/emergency-calls/hvac) |
+| Plumbers | 44 | [aireceptionists.cc/for/plumbers](https://aireceptionists.cc/for/plumbers) | [aireceptionists.cc/emergency-calls/plumbers](https://aireceptionists.cc/emergency-calls/plumbers) |
+| Electricians | 41 | [aireceptionists.cc/for/electricians](https://aireceptionists.cc/for/electricians) | [aireceptionists.cc/emergency-calls/electricians](https://aireceptionists.cc/emergency-calls/electricians) |
+| Roofers | 39 | [aireceptionists.cc/for/roofers](https://aireceptionists.cc/for/roofers) | [aireceptionists.cc/emergency-calls/roofers](https://aireceptionists.cc/emergency-calls/roofers) |
+| Home service businesses | 31 | [aireceptionists.cc/for/home-services](https://aireceptionists.cc/for/home-services) | [aireceptionists.cc/emergency-calls/home-services](https://aireceptionists.cc/emergency-calls/home-services) |
+| Pest control companies | 40 | [aireceptionists.cc/for/pest-control](https://aireceptionists.cc/for/pest-control) |  |
+| Landscaping and lawn care companies | 39 | [aireceptionists.cc/for/landscaping](https://aireceptionists.cc/for/landscaping) |  |
+| Locksmiths | 38 | [aireceptionists.cc/for/locksmiths](https://aireceptionists.cc/for/locksmiths) | [aireceptionists.cc/emergency-calls/locksmiths](https://aireceptionists.cc/emergency-calls/locksmiths) |
+| Garage door companies | 37 | [aireceptionists.cc/for/garage-door](https://aireceptionists.cc/for/garage-door) | [aireceptionists.cc/emergency-calls/garage-door](https://aireceptionists.cc/emergency-calls/garage-door) |
+| Cleaning companies | 39 | [aireceptionists.cc/for/cleaning](https://aireceptionists.cc/for/cleaning) |  |
+| Water and fire restoration companies | 38 | [aireceptionists.cc/for/restoration](https://aireceptionists.cc/for/restoration) | [aireceptionists.cc/emergency-calls/restoration](https://aireceptionists.cc/emergency-calls/restoration) |
+| Junk removal companies | 36 | [aireceptionists.cc/for/junk-removal](https://aireceptionists.cc/for/junk-removal) |  |
+| Pressure washing companies | 36 | [aireceptionists.cc/for/pressure-washing](https://aireceptionists.cc/for/pressure-washing) |  |
+| Solar installers | 33 | [aireceptionists.cc/for/solar-installers](https://aireceptionists.cc/for/solar-installers) |  |
+| Flooring companies | 35 | [aireceptionists.cc/for/flooring](https://aireceptionists.cc/for/flooring) |  |
+| Tree service companies | 39 | [aireceptionists.cc/for/tree-service](https://aireceptionists.cc/for/tree-service) | [aireceptionists.cc/emergency-calls/tree-service](https://aireceptionists.cc/emergency-calls/tree-service) |
+| Fence companies | 36 | [aireceptionists.cc/for/fence-companies](https://aireceptionists.cc/for/fence-companies) |  |
+| Therapists and counselors | 42 | [aireceptionists.cc/for/therapists](https://aireceptionists.cc/for/therapists) |  |
+| Contractors and remodelers | 39 | [aireceptionists.cc/for/contractors](https://aireceptionists.cc/for/contractors) |  |
+| Appliance repair companies | 37 | [aireceptionists.cc/for/appliance-repair](https://aireceptionists.cc/for/appliance-repair) | [aireceptionists.cc/emergency-calls/appliance-repair](https://aireceptionists.cc/emergency-calls/appliance-repair) |
+| Handyman services | 37 | [aireceptionists.cc/for/handyman](https://aireceptionists.cc/for/handyman) |  |
+| Moving companies | 34 | [aireceptionists.cc/for/moving-companies](https://aireceptionists.cc/for/moving-companies) |  |
+| Towing companies | 37 | [aireceptionists.cc/for/towing](https://aireceptionists.cc/for/towing) | [aireceptionists.cc/emergency-calls/towing](https://aireceptionists.cc/emergency-calls/towing) |
+| Pool service companies | 36 | [aireceptionists.cc/for/pool-service](https://aireceptionists.cc/for/pool-service) |  |
+| Painting contractors | 34 | [aireceptionists.cc/for/painters](https://aireceptionists.cc/for/painters) |  |
+| Chiropractors | 44 | [aireceptionists.cc/for/chiropractors](https://aireceptionists.cc/for/chiropractors) |  |
+| Law firms | 37 | [aireceptionists.cc/for/law-firms](https://aireceptionists.cc/for/law-firms) | [aireceptionists.cc/emergency-calls/law-firms](https://aireceptionists.cc/emergency-calls/law-firms) |
+| Salons and spas | 19 | [aireceptionists.cc/for/salons](https://aireceptionists.cc/for/salons) |  |
+| Veterinary clinics | 17 | [aireceptionists.cc/for/veterinary-clinics](https://aireceptionists.cc/for/veterinary-clinics) | [aireceptionists.cc/emergency-calls/veterinary-clinics](https://aireceptionists.cc/emergency-calls/veterinary-clinics) |
+| Auto repair shops | 25 | [aireceptionists.cc/for/auto-repair-shops](https://aireceptionists.cc/for/auto-repair-shops) |  |
+| Car dealerships | 27 | [aireceptionists.cc/for/car-dealerships](https://aireceptionists.cc/for/car-dealerships) |  |
+| Accounting firms | 16 | [aireceptionists.cc/for/accounting-firms](https://aireceptionists.cc/for/accounting-firms) |  |
+| Gyms and fitness studios | 8 | [aireceptionists.cc/for/gyms](https://aireceptionists.cc/for/gyms) |  |
+| Hotels and inns | 21 | [aireceptionists.cc/for/hotels](https://aireceptionists.cc/for/hotels) |  |
+| Funeral homes | 7 | [aireceptionists.cc/for/funeral-homes](https://aireceptionists.cc/for/funeral-homes) |  |
+| Real estate agents | 34 | [aireceptionists.cc/for/real-estate](https://aireceptionists.cc/for/real-estate) |  |
+| Property managers | 19 | [aireceptionists.cc/for/property-management](https://aireceptionists.cc/for/property-management) | [aireceptionists.cc/emergency-calls/property-management](https://aireceptionists.cc/emergency-calls/property-management) |
+| Restaurants | 16 | [aireceptionists.cc/for/restaurants](https://aireceptionists.cc/for/restaurants) |  |
+| Insurance agencies | 16 | [aireceptionists.cc/for/insurance-agencies](https://aireceptionists.cc/for/insurance-agencies) |  |
 
 ## By product
 
@@ -94,9 +99,12 @@ Each product's plans, what a month costs at your call volume, the trades and sys
 | [BookingBee](https://aireceptionists.cc/receptionists/bookingbee) | AI receptionist | $99/month | 2026-11-30 |
 | [Boulevard AI Receptionist](https://aireceptionists.cc/receptionists/boulevard) | Built into practice software | $149/month on top of its base plan | 2026-12-01 |
 | [Broccoli AI](https://aireceptionists.cc/receptionists/broccoli-ai) | AI + human receptionists | on request | 2026-11-30 |
+| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | AI receptionist | $19/month | 2026-12-08 |
+| [CallPad](https://aireceptionists.cc/receptionists/callpad) | AI receptionist | $150/month | 2026-12-07 |
 | [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | Phone system with AI add-on | $150/month | 2026-11-30 |
 | [Clerx](https://aireceptionists.cc/receptionists/clerx) | AI receptionist | on request | 2026-11-30 |
 | [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) | Phone system with AI add-on | $99/month | 2026-12-01 |
+| [Davinci Virtual](https://aireceptionists.cc/receptionists/davinci-virtual) | Live answering service | $129/month | 2026-12-08 |
 | [Dentina](https://aireceptionists.cc/receptionists/dentina) | AI receptionist | $299/month | 2026-11-30 |
 | [Dialpad](https://aireceptionists.cc/receptionists/dialpad) | Phone system with AI add-on | on request | 2026-11-30 |
 | [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | AI receptionist | $29/month | 2026-11-30 |
@@ -104,6 +112,7 @@ Each product's plans, what a month costs at your call volume, the trades and sys
 | [Goodcall](https://aireceptionists.cc/receptionists/goodcall) | Build-your-own voice agent | $79/month | 2026-11-30 |
 | [GoTo Connect AI Receptionist](https://aireceptionists.cc/receptionists/goto-connect) | Phone system with AI add-on | on request | 2026-12-01 |
 | [Hatch](https://aireceptionists.cc/receptionists/hatch) | AI + human receptionists | on request | 2026-11-30 |
+| [Heyy](https://aireceptionists.cc/receptionists/heyy) | AI receptionist | $299/month | 2026-12-05 |
 | [Housecall Pro CSR AI](https://aireceptionists.cc/receptionists/housecall-pro) | Built into practice software | on request | 2026-11-30 |
 | [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) | AI receptionist | $39/month | 2026-12-01 |
 | [Jobber Receptionist](https://aireceptionists.cc/receptionists/jobber-receptionist) | Built into practice software | $499/month | 2026-11-30 |
@@ -112,15 +121,21 @@ Each product's plans, what a month costs at your call volume, the trades and sys
 | [Local Call AI](https://aireceptionists.cc/receptionists/local-call-ai) | AI receptionist | $297/month | 2026-11-30 |
 | [Loman AI](https://aireceptionists.cc/receptionists/loman-ai) | AI receptionist | on request | 2026-12-01 |
 | [Mangomint Mira](https://aireceptionists.cc/receptionists/mangomint) | Built into practice software | $500/month | 2026-12-01 |
+| [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) | Live answering service | $49/month | 2026-12-08 |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | AI receptionist | $49/month | 2026-12-01 |
+| [Merrows](https://aireceptionists.cc/receptionists/merrows) | AI receptionist | $148/month | 2026-12-07 |
+| [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) | AI + human receptionists | $99/month | 2026-12-08 |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | AI receptionist | $99/month | 2026-11-30 |
 | [Newo.ai](https://aireceptionists.cc/receptionists/newo-ai) | AI receptionist | no monthly fee, billed per use | 2026-12-01 |
+| [Nexa Receptionists](https://aireceptionists.cc/receptionists/nexa) | AI + human receptionists | on request | 2026-12-08 |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | Phone system with AI add-on | $15/month | 2026-11-30 |
+| [Numa](https://aireceptionists.cc/receptionists/numa) | AI receptionist | on request | 2026-12-08 |
 | [Ooma AI Receptionist](https://aireceptionists.cc/receptionists/ooma) | Phone system with AI add-on | $34.94/month | 2026-12-01 |
 | [PATLive](https://aireceptionists.cc/receptionists/patlive) | Live answering service | $49/month | 2026-12-01 |
 | [Phonely](https://aireceptionists.cc/receptionists/phonely) | Build-your-own voice agent | $50/month | 2026-11-30 |
 | [Podium](https://aireceptionists.cc/receptionists/podium) | Built into practice software | on request | 2026-11-30 |
 | [Popmenu AI Answering](https://aireceptionists.cc/receptionists/popmenu) | Built into practice software | $149/month | 2026-12-01 |
+| [Posh Virtual Receptionists](https://aireceptionists.cc/receptionists/posh) | AI + human receptionists | $65/month | 2026-12-08 |
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | Phone system with AI add-on | $19/month | 2026-11-30 |
 | [Retell AI](https://aireceptionists.cc/receptionists/retell-ai) | Build-your-own voice agent | no monthly fee, billed per use | 2026-11-30 |
 | [RingCentral AI Receptionist](https://aireceptionists.cc/receptionists/ringcentral) | Phone system with AI add-on | $49/month | 2026-11-30 |
@@ -131,6 +146,7 @@ Each product's plans, what a month costs at your call volume, the trades and sys
 | [Slang AI](https://aireceptionists.cc/receptionists/slang-ai) | AI receptionist | on request | 2026-12-01 |
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | AI + human receptionists | no monthly fee, billed per use | 2026-11-30 |
 | [Sophiie](https://aireceptionists.cc/receptionists/sophiie) | AI receptionist | on request | 2026-12-01 |
+| [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) | Live answering service | $44/month | 2026-12-08 |
 | [Synthflow](https://aireceptionists.cc/receptionists/synthflow) | Build-your-own voice agent | on request | 2026-11-30 |
 | [Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute) | Phone system with AI add-on | $58/month | 2026-12-01 |
 | [Trillet Juney](https://aireceptionists.cc/receptionists/trillet) | AI receptionist | $49/month | 2026-12-01 |
@@ -138,6 +154,7 @@ Each product's plans, what a month costs at your call volume, the trades and sys
 | [Vapi](https://aireceptionists.cc/receptionists/vapi) | Build-your-own voice agent | no monthly fee, billed per use | 2026-11-30 |
 | [VetRec](https://aireceptionists.cc/receptionists/vetrec) | AI receptionist | $299/month | 2026-11-30 |
 | [Vida](https://aireceptionists.cc/receptionists/vida) | Build-your-own voice agent | $250/month | 2026-12-01 |
+| [VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet) | AI receptionist | $99/month | 2026-12-08 |
 | [Weave](https://aireceptionists.cc/receptionists/weave) | Built into practice software | on request | 2026-11-30 |
 | [Workiz Genius Answering](https://aireceptionists.cc/receptionists/workiz-genius-answering) | Built into practice software | on request | 2026-11-30 |
 | [Zenoti AI Receptionist](https://aireceptionists.cc/receptionists/zenoti-ai-receptionist) | Built into practice software | on request | 2026-11-30 |
