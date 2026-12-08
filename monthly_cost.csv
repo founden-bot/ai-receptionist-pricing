@@ -50,6 +50,12 @@ boulevard,1000,3,,,not computable from published prices,,https://www.joinblvd.co
 broccoli-ai,100,3,,,not computable from published prices,,https://www.broccoli.com
 broccoli-ai,300,3,,,not computable from published prices,,https://www.broccoli.com
 broccoli-ai,1000,3,,,not computable from published prices,,https://www.broccoli.com
+callagentai,100,3,120,Phone Growth,Phone Growth: $120 a month (750 minutes included),,https://callagentai.com/pricing
+callagentai,300,3,144,Phone Growth,"Phone Growth: $120 a month with 750 minutes included, plus 150 extra minutes at $0.16",,https://callagentai.com/pricing
+callagentai,1000,3,390.1,Phone Pro,"Phone Pro: $225 a month with 1,730 minutes included, plus 1,270 extra minutes at $0.13",,https://callagentai.com/pricing
+callpad,100,3,150,Basic,Basic: $150 a month (no call limit stated),,https://www.callpad.ai/pricing
+callpad,300,3,150,Basic,Basic: $150 a month (no call limit stated),,https://www.callpad.ai/pricing
+callpad,1000,3,150,Basic,Basic: $150 a month (no call limit stated),,https://www.callpad.ai/pricing
 callrail,100,3,200,Voice Assist (AI receptionist),"Voice Assist (AI receptionist): $95 a month with 50 calls included, plus 50 extra calls at $1, plus the Call Tracking / Lead Tracking plan it needs ($55)",,https://www.callrail.com/pricing
 callrail,300,3,400,Voice Assist (AI receptionist),"Voice Assist (AI receptionist): $95 a month with 50 calls included, plus 250 extra calls at $1, plus the Call Tracking / Lead Tracking plan it needs ($55)",,https://www.callrail.com/pricing
 callrail,1000,3,1100,Voice Assist (AI receptionist),"Voice Assist (AI receptionist): $95 a month with 50 calls included, plus 950 extra calls at $1, plus the Call Tracking / Lead Tracking plan it needs ($55)",,https://www.callrail.com/pricing
@@ -59,6 +65,9 @@ clerx,1000,3,,,not computable from published prices,,https://www.clerx.ai/pricin
 cloudtalk,100,3,349,"AI Specialist: 1,000 minutes","AI Specialist: 1,000 minutes: $349 a month (1,000 minutes included)",,https://www.cloudtalk.io/ai-receptionist/
 cloudtalk,300,3,349,"AI Specialist: 1,000 minutes","AI Specialist: 1,000 minutes: $349 a month (1,000 minutes included)",,https://www.cloudtalk.io/ai-receptionist/
 cloudtalk,1000,3,,,not computable from published prices,,https://www.cloudtalk.io/ai-receptionist/
+davinci-virtual,100,3,566.5,Business 50,"Business 50: $129 a month with 50 minutes included, plus 250 extra minutes at $1.75",,https://www.davincivirtual.com/live-receptionists
+davinci-virtual,300,3,1616.5,Business 50,"Business 50: $129 a month with 50 minutes included, plus 850 extra minutes at $1.75",,https://www.davincivirtual.com/live-receptionists
+davinci-virtual,1000,3,5291.5,Business 50,"Business 50: $129 a month with 50 minutes included, plus 2,950 extra minutes at $1.75",,https://www.davincivirtual.com/live-receptionists
 dentina,100,3,299,Standard (Inbound),Standard (Inbound): $299 a month (no call limit stated),,https://dentina.ai/
 dentina,300,3,299,Standard (Inbound),Standard (Inbound): $299 a month (no call limit stated),,https://dentina.ai/
 dentina,1000,3,299,Standard (Inbound),Standard (Inbound): $299 a month (no call limit stated),,https://dentina.ai/
@@ -80,6 +89,9 @@ goto-connect,1000,3,,,not computable from published prices,,https://www.goto.com
 hatch,100,3,,,not computable from published prices,,https://www.usehatchapp.com/pricing
 hatch,300,3,,,not computable from published prices,,https://www.usehatchapp.com/pricing
 hatch,1000,3,,,not computable from published prices,,https://www.usehatchapp.com/pricing
+heyy,100,3,,,not computable from published prices,,https://www.heyy.io/pricing
+heyy,300,3,,,not computable from published prices,,https://www.heyy.io/pricing
+heyy,1000,3,,,not computable from published prices,,https://www.heyy.io/pricing
 housecall-pro,100,3,,,not computable from published prices,,https://www.housecallpro.com/pricing/
 housecall-pro,300,3,,,not computable from published prices,,https://www.housecallpro.com/pricing/
 housecall-pro,1000,3,,,not computable from published prices,,https://www.housecallpro.com/pricing/
@@ -104,18 +116,33 @@ loman-ai,1000,3,,,not computable from published prices,,https://loman.ai/pricing
 mangomint,100,3,500,"Mira AI Receptionist, single location","Mira AI Receptionist, single location: $300 a month (no call limit stated), plus the Mangomint (1 location, 1 user) and its Phone line, both required plan it needs ($200)",,https://www.mangomint.com/pricing
 mangomint,300,3,500,"Mira AI Receptionist, single location","Mira AI Receptionist, single location: $300 a month (no call limit stated), plus the Mangomint (1 location, 1 user) and its Phone line, both required plan it needs ($200)",,https://www.mangomint.com/pricing
 mangomint,1000,3,500,"Mira AI Receptionist, single location","Mira AI Receptionist, single location: $300 a month (no call limit stated), plus the Mangomint (1 location, 1 user) and its Phone line, both required plan it needs ($200)",,https://www.mangomint.com/pricing
+map-communications,100,3,403,Enterprise,"Enterprise: $339 a month with 250 minutes included, plus 50 extra minutes at $1.28",,https://www.mapcommunications.com/pricing/
+map-communications,300,3,1161,Premium,"Premium: $649 a month with 500 minutes included, plus 400 extra minutes at $1.28",,https://www.mapcommunications.com/pricing/
+map-communications,1000,3,3849,Premium,"Premium: $649 a month with 500 minutes included, plus 2,500 extra minutes at $1.28",,https://www.mapcommunications.com/pricing/
 marlie-ai,100,3,66.5,Basic,"Basic: $49 a month with 250 minutes included, plus 50 extra minutes at $0.35",,https://marlie.ai/pricing
 marlie-ai,300,3,199,Pro,"Pro: $199 a month (1,000 minutes included)",,https://marlie.ai/pricing
 marlie-ai,1000,3,649,Premium,"Premium: $399 a month with 2,000 minutes included, plus 1,000 extra minutes at $0.25",,https://marlie.ai/pricing
+merrows,100,3,170.95,Starter with Voice add-on,"Starter with Voice add-on: $148 a month with 83 calls included, plus 17 extra calls at $1.35",,https://www.merrows.ai/en/pricing
+merrows,300,3,440.95,Starter with Voice add-on,"Starter with Voice add-on: $148 a month with 83 calls included, plus 217 extra calls at $1.35",,https://www.merrows.ai/en/pricing
+merrows,1000,3,1048,Scale with Voice add-on,"Scale with Voice add-on: $1,048 a month (1,166 calls included)",,https://www.merrows.ai/en/pricing
+moneypenny,100,3,199,AI Receptionist 100 calls,AI Receptionist 100 calls: $199 a month (100 calls included),,https://www.moneypenny.com/us/pricing
+moneypenny,300,3,529.5,AI Receptionist 250 calls,"AI Receptionist 250 calls: $435 a month with 250 calls included, plus 50 extra calls at $1.89",,https://www.moneypenny.com/us/pricing
+moneypenny,1000,3,1620,AI Receptionist 500 calls,"AI Receptionist 500 calls: $775 a month with 500 calls included, plus 500 extra calls at $1.69",,https://www.moneypenny.com/us/pricing
 my-ai-front-desk,100,3,124,Business-in-a-Box,"Business-in-a-Box: $99 a month with 200 minutes included, plus 100 extra minutes at $0.25",,https://www.myaifrontdesk.com/pricing
 my-ai-front-desk,300,3,274,Business-in-a-Box,"Business-in-a-Box: $99 a month with 200 minutes included, plus 700 extra minutes at $0.25",,https://www.myaifrontdesk.com/pricing
 my-ai-front-desk,1000,3,799,Business-in-a-Box,"Business-in-a-Box: $99 a month with 200 minutes included, plus 2,800 extra minutes at $0.25",,https://www.myaifrontdesk.com/pricing
 newo-ai,100,3,175,Pay As You Go,"Pay As You Go: no monthly fee with 0 calls included, plus 100 extra calls at $1.75",,https://newo.ai/pricing
 newo-ai,300,3,449,AI Receptionist,"AI Receptionist: $299 a month with 200 calls included, plus 100 extra calls at $1.50",,https://newo.ai/pricing
 newo-ai,1000,3,1499,AI Receptionist,"AI Receptionist: $299 a month with 200 calls included, plus 800 extra calls at $1.50",,https://newo.ai/pricing
+nexa,100,3,,,not computable from published prices,,https://www.nexa.com/plans/
+nexa,300,3,,,not computable from published prices,,https://www.nexa.com/plans/
+nexa,1000,3,,,not computable from published prices,,https://www.nexa.com/plans/
 nextiva,100,3,115,XBert Premium,"XBert Premium: $100 a month (100 calls included), plus the Go plan it needs ($15)",,https://www.nextiva.com/pricing/
 nextiva,300,3,313,XBert Premium,"XBert Premium: $100 a month with 100 calls included, plus 200 extra calls at $0.99, plus the Go plan it needs ($15)",,https://www.nextiva.com/pricing/
 nextiva,1000,3,1006,XBert Premium,"XBert Premium: $100 a month with 100 calls included, plus 900 extra calls at $0.99, plus the Go plan it needs ($15)",,https://www.nextiva.com/pricing/
+numa,100,3,,,not computable from published prices,,https://numa.com/terms
+numa,300,3,,,not computable from published prices,,https://numa.com/terms
+numa,1000,3,,,not computable from published prices,,https://numa.com/terms
 ooma,100,3,,,not computable from published prices,,https://www.ooma.com/small-business-phone-systems/ai-answering-service-ai-receptionist/
 ooma,300,3,,,not computable from published prices,,https://www.ooma.com/small-business-phone-systems/ai-answering-service-ai-receptionist/
 ooma,1000,3,,,not computable from published prices,,https://www.ooma.com/small-business-phone-systems/ai-answering-service-ai-receptionist/
@@ -131,6 +158,9 @@ podium,1000,3,,,not computable from published prices,,https://www.podium.com/pri
 popmenu,100,3,,,not computable from published prices,,https://get.popmenu.com/solutions/ai-phone-answering
 popmenu,300,3,,,not computable from published prices,,https://get.popmenu.com/solutions/ai-phone-answering
 popmenu,1000,3,,,not computable from published prices,,https://get.popmenu.com/solutions/ai-phone-answering
+posh,100,3,630,Luxurious AI (mixed minutes),"Luxurious AI (mixed minutes): $420 a month with 200 minutes included, plus 100 extra minutes at $2.10",,https://posh.com/pricing/
+posh,300,3,1755,Lavish AI (mixed minutes),"Lavish AI (mixed minutes): $975 a month with 500 minutes included, plus 400 extra minutes at $1.95",,https://posh.com/pricing/
+posh,1000,3,5700,1000 Mixed Mins. (AI and live),"1000 Mixed Mins. (AI and live): $1,900 a month with 1,000 minutes included, plus 2,000 extra minutes at $1.90",,https://posh.com/pricing/
 quo,100,3,68,Sona credits Tier 3,"Sona credits Tier 3: $49 a month (100 calls included), plus the Quo Starter plan it needs ($19)",,https://www.quo.com/pricing
 quo,300,3,145.5,Sona credits Tier 4,"Sona credits Tier 4: $99 a month with 250 calls included, plus 50 extra calls at $0.55, plus the Quo Starter plan it needs ($19)",,https://www.quo.com/pricing
 quo,1000,3,398,Sona credits Tier 5,"Sona credits Tier 5: $199 a month with 600 calls included, plus 400 extra calls at $0.45, plus the Quo Starter plan it needs ($19)",,https://www.quo.com/pricing
@@ -161,6 +191,9 @@ smith-ai,1000,3,2019,AI-first Pro (300 calls),"AI-first Pro (300 calls): $500 a 
 sophiie,100,3,,,not computable from published prices,,https://www.sophiie.ai/
 sophiie,300,3,,,not computable from published prices,,https://www.sophiie.ai/
 sophiie,1000,3,,,not computable from published prices,,https://www.sophiie.ai/
+specialty-answering-service,100,3,384.2,220 Minute,"220 Minute: $269 a month with 220 minutes included, plus 80 extra minutes at $1.44",,https://www.specialtyansweringservice.net/pricing/
+specialty-answering-service,300,3,1185,500 Minute,"500 Minute: $649 a month with 500 minutes included, plus 400 extra minutes at $1.34",,https://www.specialtyansweringservice.net/pricing/
+specialty-answering-service,1000,3,3524,"2,500 Minute","2,500 Minute: $2,929 a month with 2,500 minutes included, plus 500 extra minutes at $1.19",,https://www.specialtyansweringservice.net/pricing/
 synthflow,100,3,,,not computable from published prices,,https://synthflow.ai/pricing
 synthflow,300,3,,,not computable from published prices,,https://synthflow.ai/pricing
 synthflow,1000,3,,,not computable from published prices,,https://synthflow.ai/pricing
@@ -182,6 +215,9 @@ vetrec,1000,3,499,Plus,"Plus: $499 a month (1,000 calls included)",,https://vetr
 vida,100,3,295,"Starter (1 agent, usage billed)","Starter (1 agent, usage billed): $250 a month plus 300 minutes at $0.15",,https://vida.io/pricing
 vida,300,3,385,"Starter (1 agent, usage billed)","Starter (1 agent, usage billed): $250 a month plus 900 minutes at $0.15",,https://vida.io/pricing
 vida,1000,3,700,"Starter (1 agent, usage billed)","Starter (1 agent, usage billed): $250 a month plus 3,000 minutes at $0.15",,https://vida.io/pricing
+voicefleet,100,3,99,Starter,Starter: $99 a month (500 minutes included),,https://voicefleet.ai/us
+voicefleet,300,3,299,Growth,"Growth: $299 a month (1,000 minutes included)",,https://voicefleet.ai/us
+voicefleet,1000,3,,,not computable from published prices,,https://voicefleet.ai/us
 weave,100,3,,,not computable from published prices,,https://www.getweave.com/plans/
 weave,300,3,,,not computable from published prices,,https://www.getweave.com/plans/
 weave,1000,3,,,not computable from published prices,,https://www.getweave.com/plans/
