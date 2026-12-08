@@ -12,6 +12,8 @@ The questions owners ask, answered from these files: [verified AI receptionist p
 
 | File | One row per | What it holds |
 |---|---|---|
+| `benchmark.json` | structured JSON (84 vendors) | market summary, 20 trade-specific pricing benchmarks, CRM coverage matrix, and all 84 vendors' 100/300/1,000-call bills |
+| `benchmark.md` | Markdown report | citation-ready pricing tables for Dental, HVAC, Plumbing, Legal, Med Spa, and all 84 vendors |
 | `vendors.csv` | product (84) | kind, starting monthly price (with any base plan it needs), overage per minute or per call, free trial, setup fee, HIPAA, booking, live transfer, trades named, integrations, the page of its full record |
 | `plans.csv` | plan (309) | every plan as stated: monthly and annual price, included minutes or calls, overage, the vendor's own words, the source page |
 | `monthly_cost.csv` | product and call volume | a month of 100, 300 and 1,000 calls at 3 minutes a call on the vendor's published prices, and how it is reached |
