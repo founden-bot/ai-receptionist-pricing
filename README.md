@@ -16,7 +16,7 @@ The questions owners ask, answered from these files: [verified AI receptionist p
 | `plans.csv` | plan (294) | every plan as stated: monthly and annual price, included minutes or calls, overage, the vendor's own words, the source page |
 | `monthly_cost.csv` | product and call volume | a month of 100, 300 and 1,000 calls at 3 minutes a call on the vendor's published prices, and how it is reached |
 | `integrations.csv` | integration claim (621) | the system, native, Zapier or API, the vendor's words and page |
-| `trades.csv` | trade claim (689) | the trade the vendor names, its words and page |
+| `trades.csv` | trade claim (724) | the trade the vendor names, its words and page |
 | `emergency_calls.csv` | product read for urgent calls (50) | what its own pages say it does with an urgent call (puts the caller through, dispatches or alerts the on-call person, books the first slot, takes a message), who decides what is urgent, the plan it names, its words and page; `stated` is no when its pages say nothing specific |
 
 Of the 50 read for urgent calls, 48 say on their own pages what they do with one; the comparison by trade is at [aireceptionists.cc/emergency-calls](https://aireceptionists.cc/emergency-calls).
@@ -71,6 +71,12 @@ The last column is the 2am test for the trades whose calls include emergencies: 
 | Gyms and fitness studios | 8 | [aireceptionists.cc/for/gyms](https://aireceptionists.cc/for/gyms) |  |
 | Hotels and inns | 21 | [aireceptionists.cc/for/hotels](https://aireceptionists.cc/for/hotels) |  |
 | Funeral homes | 7 | [aireceptionists.cc/for/funeral-homes](https://aireceptionists.cc/for/funeral-homes) |  |
+| Churches | 6 | [aireceptionists.cc/for/churches](https://aireceptionists.cc/for/churches) |  |
+| Physical therapy clinics | 44 | [aireceptionists.cc/for/physical-therapy](https://aireceptionists.cc/for/physical-therapy) |  |
+| Mortgage brokers | 9 | [aireceptionists.cc/for/mortgage-brokers](https://aireceptionists.cc/for/mortgage-brokers) |  |
+| Financial advisors | 7 | [aireceptionists.cc/for/financial-advisors](https://aireceptionists.cc/for/financial-advisors) |  |
+| Massage therapists | 21 | [aireceptionists.cc/for/massage-therapists](https://aireceptionists.cc/for/massage-therapists) |  |
+| Pet groomers | 4 | [aireceptionists.cc/for/pet-groomers](https://aireceptionists.cc/for/pet-groomers) |  |
 | Real estate agents | 34 | [aireceptionists.cc/for/real-estate](https://aireceptionists.cc/for/real-estate) |  |
 | Property managers | 19 | [aireceptionists.cc/for/property-management](https://aireceptionists.cc/for/property-management) | [aireceptionists.cc/emergency-calls/property-management](https://aireceptionists.cc/emergency-calls/property-management) |
 | Restaurants | 16 | [aireceptionists.cc/for/restaurants](https://aireceptionists.cc/for/restaurants) |  |
