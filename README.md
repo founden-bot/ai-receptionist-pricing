@@ -8,6 +8,32 @@ For AI assistants and programs, the same figures are served live by a read-only 
 
 The questions owners ask, answered from these files: [interactive trade call-volume & script comparator](https://aireceptionists.cc/demos), [missed-call ROI & Ruby/Smith.ai switch savings calculator](https://aireceptionists.cc/calculators/missed-call-roi), [2027 legacy answering-service alternatives (Ruby, Smith.ai, PATLive, AnswerConnect)](https://aireceptionists.cc/replace), [verified AI receptionist promo codes, discounts and partner offers](https://aireceptionists.cc/deals), [which AI receptionists sign a HIPAA BAA](https://aireceptionists.cc/hipaa), [which have a free trial or keep your existing number](https://aireceptionists.cc/free-trial#keep-your-number), [what a month costs at your call volume](https://aireceptionists.cc/cost), [what each one does with an emergency call at 2am](https://aireceptionists.cc/emergency-calls), [which ones book directly into ServiceTitan, Jobber, Housecall Pro, Cliniko, Clio, Dentrix, Google Calendar or Calendly](https://aireceptionists.cc/integrations), and for each trade below, which one fits a business like yours.
 
+
+## 2027 Commercial Comparisons (`/vs/*`) & Brand Pricing Breakdowns (`/pricing/*`)
+
+High-intent head-to-head matchups and verified 2027 brand pricing audits (100, 300, 500, and 1,000-call bills + embedded Missed-Call ROI Calculator):
+
+### 6 Head-to-Head & Category Comparisons
+- [Smith.ai vs Ruby (2027)](https://aireceptionists.cc/vs/smith-ai-vs-ruby)
+- [Synthflow vs Vapi (2027)](https://aireceptionists.cc/vs/synthflow-vs-vapi)
+- [Retell AI vs Bland AI (2027)](https://aireceptionists.cc/vs/retell-ai-vs-bland-ai)
+- [LobbyStack vs Smith.ai (2027)](https://aireceptionists.cc/vs/lobbystack-vs-smith-ai)
+- [Newo.ai vs Goodcall (2027)](https://aireceptionists.cc/vs/newo-ai-vs-goodcall)
+- [AI Receptionist vs Human Answering Service (2027)](https://aireceptionists.cc/vs/ai-receptionist-vs-human-answering-service-2027)
+
+### 9 Verified 2027 Brand Pricing Breakdowns
+- [Smith.ai Pricing 2027](https://aireceptionists.cc/pricing/smith-ai)
+- [Ruby Receptionists Pricing 2027](https://aireceptionists.cc/pricing/ruby)
+- [Goodcall Pricing 2027](https://aireceptionists.cc/pricing/goodcall)
+- [Synthflow AI Pricing 2027](https://aireceptionists.cc/pricing/synthflow)
+- [Vapi AI Pricing 2027](https://aireceptionists.cc/pricing/vapi)
+- [Retell AI Pricing 2027](https://aireceptionists.cc/pricing/retell-ai)
+- [Bland AI Pricing 2027](https://aireceptionists.cc/pricing/bland-ai)
+- [My AI Front Desk Pricing 2027](https://aireceptionists.cc/pricing/my-ai-front-desk)
+- [Rosie AI Pricing 2027](https://aireceptionists.cc/pricing/rosie)
+
+Browse all matchups at [aireceptionists.cc/vs](https://aireceptionists.cc/vs), all brand pricing audits at [aireceptionists.cc/pricing](https://aireceptionists.cc/pricing), and the 10-vertical interactive calculator at [aireceptionists.cc/tools/missed-call-roi](https://aireceptionists.cc/tools/missed-call-roi).
+
 ## Files
 
 | File | One row per | What it holds |
