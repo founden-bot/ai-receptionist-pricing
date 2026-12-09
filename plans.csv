@@ -173,6 +173,9 @@ justcall,AI Voice Agent add-on (negotiated minute bundle),receptionist,yes,no,,,
 markate-kate,Owner Operator,receptionist,no,no,49.95,45.95,either,,,,1,Owner Operator: $49.95 USD per month; $45.95 USD per month billed yearly one payment $551.40.,https://www.markate.com/pricing
 lindy,Free,other,no,no,0,,monthly,,,,,Start with $50 in free credits. The free credits last 7 days.,https://www.lindy.ai/pricing
 lindy,Team,receptionist,no,no,49.99,,monthly,,,,,"Every active user in your workspace is billed, from $49.99 a month for 5,000 credits each.",https://www.lindy.ai/pricing
+lobbystack,Free,receptionist,no,no,0,0,monthly,30,,,,Free $0 No card needed,https://lobbystack.com/pricing
+lobbystack,Starter,receptionist,no,no,30,24,either,150,,0.2,,Starter $30 /mo,https://lobbystack.com/pricing
+lobbystack,Pro,receptionist,no,no,100,80,either,500,,0.18,,Pro $100 /mo,https://lobbystack.com/pricing
 local-call-ai,Standard,receptionist,no,no,297,,monthly,250,,0.35,,Standard $297 /mo 250 call minutes included. 24/7 AI receptionist in your business's voice; Appointment scheduling on your calendar; Lead qualification & call screening; Bilingual English/Spanish receptionist; Call log portal; Instant email alerts,https://getlocalcall.com/pricing
 local-call-ai,Connected,receptionist,no,no,497,,monthly,500,,0.35,,"Connected $497 /mo 500 call minutes included. Everything in Standard; CRM integration - Jobber, JobNimbus & more; Every call auto-filed as a client + job request; Instant text alerts to your on-call tech & manager; On-call schedule routing; Team accounts for your office",https://getlocalcall.com/pricing
 local-call-ai,Concierge,receptionist,no,no,750,,monthly,1000,,0.35,,"Concierge from $750 /mo 1,000 call minutes included. Everything in Connected; Recognizes returning customers mid-call; Emergency live-transfer to your on-call tech; Callers can text photos straight to your team; Monthly tuning review with a human",https://getlocalcall.com/pricing
