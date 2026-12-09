@@ -232,3 +232,9 @@ Published under CC BY 4.0 from this 121-vendor catalog, linking live to our [Mis
 - [2027 HVAC & Plumbing Missed-Call ROI Benchmark](guides/hvac-missed-call-roi-benchmark-2027.md) ([web guide](https://aireceptionists.cc/blog/hvac-missed-call-roi-benchmark-2027))
 - [2027 Dental & Medspa Missed-Call ROI & HIPAA BAA Benchmark](guides/dental-medspa-missed-call-roi-benchmark-2027.md) ([web guide](https://aireceptionists.cc/blog/dental-medspa-missed-call-roi-benchmark-2027))
 - [2027 Law Firm Missed-Call ROI & Ruby/Smith.ai Switch Benchmark](guides/law-firm-missed-call-roi-benchmark-2027.md) ([web guide](https://aireceptionists.cc/blog/law-firm-missed-call-roi-benchmark-2027))
+
+## 2027 SMB Vertical Buyer Hubs & 10-Vertical Missed-Call ROI Tool
+
+- [Interactive 10-Vertical Missed-Call Revenue Loss & AI Receptionist ROI Calculator](https://aireceptionists.cc/tools/missed-call-roi)
+- [All 10 SMB Vertical Buyer Hubs (2027)](https://aireceptionists.cc/best): [Dental](https://aireceptionists.cc/best/dental), [HVAC](https://aireceptionists.cc/best/hvac), [Plumbing](https://aireceptionists.cc/best/plumbing), [Law Firms](https://aireceptionists.cc/best/law-firms), [Medspa](https://aireceptionists.cc/best/medspa), [Roofing](https://aireceptionists.cc/best/roofing), [Real Estate](https://aireceptionists.cc/best/real-estate), [Auto Repair](https://aireceptionists.cc/best/auto-repair), [Veterinary](https://aireceptionists.cc/best/veterinary), and [Salons](https://aireceptionists.cc/best/salons)
+- Live MCP Server (`https://aireceptionists.cc/api/mcp`, `cc.aireceptionists/ai-receptionists` v2027.2.0): 7 read-only tools including `calculate_missed_call_loss` and `get_vertical_buyer_guide`.
