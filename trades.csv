@@ -392,6 +392,18 @@ kickcall,salon_spa,"Kickcall is an AI receptionist for hair salons that answers 
 kickcall,legal,"Kickcall integrates seamlessly with Lawmatics, helping law firms automate client communication, intake, and follow-ups.",https://www.kickcall.ai/integrations/lawmatics
 lex-reception,legal,The human legal answering service trusted by thousands of attorneys. Call answering and legal intake by real people 24/7.,https://www.lexreception.com/services/legal-answering-service
 lexidesk,legal,"Yes, Lexidesk is built only for law firms.",https://lexidesk.ai/pricing
+lobbystack,plumbing,By Trade: Plumbers,https://lobbystack.com/
+lobbystack,hvac,By Trade: HVAC,https://lobbystack.com/
+lobbystack,electrical,By Trade: Electricians,https://lobbystack.com/
+lobbystack,garage_door,By Trade: Garage door repair,https://lobbystack.com/
+lobbystack,appliance_repair,By Trade: Appliance repair,https://lobbystack.com/
+lobbystack,restoration,By Trade: Restoration,https://lobbystack.com/
+lobbystack,locksmith,By Trade: Locksmiths,https://lobbystack.com/
+lobbystack,roofing,By Trade: Roofing,https://lobbystack.com/
+lobbystack,property_management,By Trade: Property management,https://lobbystack.com/
+lobbystack,home_services,By Industry: Home services,https://lobbystack.com/
+lobbystack,dental,By Industry: Dental offices,https://lobbystack.com/
+lobbystack,salon_spa,By Industry: Salons and spas,https://lobbystack.com/
 local-call-ai,hvac,"Local Call AI is a flat $297/month with 250 minutes included, trained specifically on contractor workflows (HVAC, plumbing, roofing, electrical, landscaping, general contracting)",https://getlocalcall.com/hvac
 local-call-ai,plumbing,"trained specifically on contractor workflows (HVAC, plumbing, roofing, electrical, landscaping, general contracting)",https://getlocalcall.com/plumbing
 local-call-ai,electrical,"trained specifically on contractor workflows (HVAC, plumbing, roofing, electrical, landscaping, general contracting)",https://getlocalcall.com/electrical
