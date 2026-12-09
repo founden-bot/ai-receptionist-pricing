@@ -161,6 +161,9 @@ lexidesk,1000,3,,,not computable from published prices,,https://lexidesk.ai/pric
 lindy,100,3,,,not computable from published prices,,https://www.lindy.ai/pricing
 lindy,300,3,,,not computable from published prices,,https://www.lindy.ai/pricing
 lindy,1000,3,,,not computable from published prices,,https://www.lindy.ai/pricing
+lobbystack,100,3,60,Starter,"Starter: $30 a month with 150 minutes included, plus 150 extra minutes at $0.20",,https://lobbystack.com/pricing
+lobbystack,300,3,172,Pro,"Pro: $100 a month with 500 minutes included, plus 400 extra minutes at $0.18",,https://lobbystack.com/pricing
+lobbystack,1000,3,550,Pro,"Pro: $100 a month with 500 minutes included, plus 2,500 extra minutes at $0.18",,https://lobbystack.com/pricing
 local-call-ai,100,3,314.5,Standard,"Standard: $297 a month with 250 minutes included, plus 50 extra minutes at $0.35",,https://getlocalcall.com/pricing
 local-call-ai,300,3,524.5,Standard,"Standard: $297 a month with 250 minutes included, plus 650 extra minutes at $0.35",,https://getlocalcall.com/pricing
 local-call-ai,1000,3,1259.5,Standard,"Standard: $297 a month with 250 minutes included, plus 2,750 extra minutes at $0.35",,https://getlocalcall.com/pricing
