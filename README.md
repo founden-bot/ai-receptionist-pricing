@@ -224,3 +224,11 @@ AIreceptionists.cc (2027). *2027 SMB AI Receptionist Pricing & Integration Bench
 ## Corrections
 
 A figure a vendor has changed: write to the address on [aireceptionists.cc/contact](https://aireceptionists.cc/contact) with the page that states the new one.
+
+## 2027 Vertical Missed-Call ROI Benchmark Guides
+
+Published under CC BY 4.0 from this 121-vendor catalog, linking live to our [Missed-Call ROI & Ruby/Smith.ai Switch Savings Calculator](https://aireceptionists.cc/calculators/missed-call-roi) and Official MCP Registry server (`cc.aireceptionists/ai-receptionists` v2027.2.0 at `https://aireceptionists.cc/api/mcp`):
+
+- [2027 HVAC & Plumbing Missed-Call ROI Benchmark](guides/hvac-missed-call-roi-benchmark-2027.md) ([web guide](https://aireceptionists.cc/blog/hvac-missed-call-roi-benchmark-2027))
+- [2027 Dental & Medspa Missed-Call ROI & HIPAA BAA Benchmark](guides/dental-medspa-missed-call-roi-benchmark-2027.md) ([web guide](https://aireceptionists.cc/blog/dental-medspa-missed-call-roi-benchmark-2027))
+- [2027 Law Firm Missed-Call ROI & Ruby/Smith.ai Switch Benchmark](guides/law-firm-missed-call-roi-benchmark-2027.md) ([web guide](https://aireceptionists.cc/blog/law-firm-missed-call-roi-benchmark-2027))
