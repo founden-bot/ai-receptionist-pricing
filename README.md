@@ -10,6 +10,12 @@ The questions owners ask, answered from these files: [interactive trade call-vol
 
 
 
+
+## 2027 High-Ticket SMB Industry Buyer Hubs (`/industries/*` + 12-Vertical `/tools/missed-call-roi`)
+
+- [12-Vertical Missed-Call Revenue Loss & Payback-in-Days Calculator](https://aireceptionists.cc/tools/missed-call-roi): calculate monthly lost revenue and payback in days across 12 high-ticket SMB verticals against verified AI voice platforms (zero non-AI virtual phone leaks).
+- **12 High-Ticket Industry Hubs**: [HVAC & Plumbing](https://aireceptionists.cc/industries/hvac-plumbing-home-services) · [Dental & Ortho](https://aireceptionists.cc/industries/dental-orthodontic-practices) · [Personal Injury & Law](https://aireceptionists.cc/industries/personal-injury-law-firms) · [Medspas & Aesthetics](https://aireceptionists.cc/industries/med-spa-aesthetics-clinics) · [Auto Repair & Body](https://aireceptionists.cc/industries/auto-repair-body-shops) · [Real Estate & PM](https://aireceptionists.cc/industries/real-estate-property-management) · [Roofing & Restoration](https://aireceptionists.cc/industries/roofing-restoration-contractors) · [Veterinary Clinics](https://aireceptionists.cc/industries/veterinary-animal-hospitals) · [Chiro & PT](https://aireceptionists.cc/industries/chiropractic-physical-therapy) · [Accounting & CPA](https://aireceptionists.cc/industries/accounting-cpa-tax-firms) · [Insurance Agencies](https://aireceptionists.cc/industries/insurance-brokerages) · [Salons & Wellness](https://aireceptionists.cc/industries/salons-spas-wellness)
+
 ## 2027 CRM, Phone-System & White-Label Agency Hubs (`/integrations/*` + `/tools/agency-margin`)
 
 - [White-Label AI Receptionist Agency Margin Calculator](https://aireceptionists.cc/tools/agency-margin): model client count x monthly retainer vs verified per-client AI costs (75% to 92% recurring gross margin) and DIY Twilio/LLM voice-API stacks.
