@@ -1,11 +1,11 @@
-# 2027 SMB AI Receptionist Pricing & Integration Benchmark (121 Vendors)
+# 2027 SMB AI Receptionist Pricing & Integration Benchmark (122 Vendors)
 
-Published by [AIreceptionists.cc](https://aireceptionists.cc). Pages read 2026-11-30 to 2026-12-08. License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). DOI: https://doi.org/10.5281/zenodo.24715553.
+Published by [AIreceptionists.cc](https://aireceptionists.cc). Pages read 2026-11-30 to 2026-12-09. License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). DOI: https://doi.org/10.5281/zenodo.24715553.
 
 ## Key Market Findings
 
-- **Vendors benchmarked:** 121 AI receptionists, hybrid AI+human services, live answering services, and phone-system AI add-ons
-- **Published monthly pricing:** 82 of 121 publish monthly plans (the rest bill per minute or quote on request)
+- **Vendors benchmarked:** 122 AI receptionists, hybrid AI+human services, live answering services, and phone-system AI add-ons
+- **Published monthly pricing:** 83 of 122 publish monthly plans (the rest bill per minute or quote on request)
 - **Real monthly bill at 300 calls (3 min/call, overages included):** from $39/mo (RingReady), median $299/mo, up to $1,755/mo
 - **Free trials:** 52 publish a stated-length free trial
 - **HIPAA BAA:** 26 explicitly state on their pages that they sign a HIPAA Business Associate Agreement
@@ -149,7 +149,7 @@ Published monthly costs at 300 calls/month (3 minutes/call) for legacy live and 
 | Posh Virtual Receptionists | $65/mo | $1,755/mo | $5.85 | $20,592/yr | [2027 Alternatives](https://aireceptionists.cc/replace/posh) |
 | Davinci Virtual | $129/mo | $1,617/mo | $5.39 | $18,936/yr | [2027 Alternatives](https://aireceptionists.cc/replace/davinci-virtual) |
 
-## Complete 121-Vendor Pricing Table (2027)
+## Complete 122-Vendor Pricing Table (2027)
 
 | Vendor | Category | Starting | 100 Calls/mo | 300 Calls/mo | Per Call (300) | 500 Calls/mo | 1,000 Calls/mo | Free Trial | HIPAA BAA | Checked |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|---|
@@ -258,6 +258,7 @@ Published monthly costs at 300 calls/month (3 minutes/call) for legacy live and 
 | [Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute) | Phone system with AI add-on | $58/mo | $133 | $256 | $0.85 | $406 | $781 | 7d | Yes | 2026-12-01 |
 | [Trillet Juney](https://aireceptionists.cc/receptionists/trillet) | AI receptionist | $49/mo | $99 | Not stated | - | Not stated | Not stated | - | - | 2026-12-01 |
 | [Twine](https://aireceptionists.cc/receptionists/twine) | AI receptionist | Quote | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-12-08 |
+| [Unitel Voice](https://aireceptionists.cc/receptionists/unitel-voice) | Phone system with AI add-on | $9.99/mo | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-12-09 |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | AI receptionist | $24.95/mo | $70 | $160 | $0.53 | $299 | $579 | 14d | Yes | 2026-11-30 |
 | [Vapi](https://aireceptionists.cc/receptionists/vapi) | Build-your-own voice agent | $0/mo | $25 | $74 | $0.25 | $123 | $246 | - | Yes | 2026-11-30 |
 | [Vendasta AI Receptionist](https://aireceptionists.cc/receptionists/vendasta-ai-receptionist) | AI receptionist | Quote | Not stated | Not stated | - | Not stated | Not stated | 14d | - | 2026-12-08 |
@@ -285,4 +286,4 @@ Published monthly costs at 300 calls/month (3 minutes/call) for legacy live and 
 - LLM index: https://aireceptionists.cc/llms.txt (full benchmark: https://aireceptionists.cc/llms-full.txt)
 - Open CSV tables: https://aireceptionists.cc/data
 - Public read-only MCP server: https://aireceptionists.cc/api/mcp (OpenAPI: https://aireceptionists.cc/openapi.json)
-- Citation: AIreceptionists.cc (2027). *2027 SMB AI Receptionist Pricing & Integration Benchmark (121 Vendors)*. https://doi.org/10.5281/zenodo.24715553
+- Citation: AIreceptionists.cc (2027). *2027 SMB AI Receptionist Pricing & Integration Benchmark (122 Vendors)*. https://doi.org/10.5281/zenodo.24715553
