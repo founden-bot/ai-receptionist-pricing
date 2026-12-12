@@ -1,14 +1,14 @@
-# 2027 SMB AI Receptionist Pricing & Integration Benchmark (122 Vendors)
+# 2027 SMB AI Receptionist Pricing & Integration Benchmark (145 Vendors)
 
-Published by [AIreceptionists.cc](https://aireceptionists.cc). Pages read 2026-11-30 to 2026-12-09. License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). DOI: https://doi.org/10.5281/zenodo.24715553.
+Published by [AIreceptionists.cc](https://aireceptionists.cc). Pages read 2026-11-30 to 2026-12-12. License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). DOI: https://doi.org/10.5281/zenodo.24715553.
 
 ## Key Market Findings
 
-- **Vendors benchmarked:** 122 AI receptionists, hybrid AI+human services, live answering services, and phone-system AI add-ons
-- **Published monthly pricing:** 83 of 122 publish monthly plans (the rest bill per minute or quote on request)
-- **Real monthly bill at 300 calls (3 min/call, overages included):** from $39/mo (RingReady), median $299/mo, up to $1,755/mo
-- **Free trials:** 52 publish a stated-length free trial
-- **HIPAA BAA:** 26 explicitly state on their pages that they sign a HIPAA Business Associate Agreement
+- **Vendors benchmarked:** 145 AI receptionists, hybrid AI+human services, live answering services, and phone-system AI add-ons
+- **Published monthly pricing:** 105 of 145 publish monthly plans (the rest bill per minute or quote on request)
+- **Real monthly bill at 300 calls (3 min/call, overages included):** from $33/mo (KrispCall), median $287/mo, up to $1,755/mo
+- **Free trials:** 60 publish a stated-length free trial, and 2 more a trial that costs a little
+- **HIPAA BAA:** 29 explicitly state on their pages that they sign a HIPAA Business Associate Agreement
 - **2am emergency live transfer:** 36 explicitly state they transfer urgent calls live to an on-call person
 
 ## Trade-Specific Pricing Benchmark (Top 20 Local Trades)
@@ -17,101 +17,101 @@ Costs below reflect standalone ready-to-run receptionists (excluding developer v
 
 | Trade | Vendors | Lowest Plan | Lowest at 300 Calls | Median at 300 Calls | HIPAA BAA | 2am Transfer | Full Comparison |
 |---|---:|---|---|---|---:|---:|---|
-| Dental offices | 66 | $15/mo (Nextiva XBert) | $39/mo (RingReady) | $306/mo | 13 | 17 | [Compare](https://aireceptionists.cc/for/dental-offices) |
-| HVAC contractors | 66 | $15/mo (Nextiva XBert) | $39/mo (RingReady) | $349/mo | 8 | 21 | [Compare](https://aireceptionists.cc/for/hvac) |
-| Plumbers | 66 | $14/mo (AI-Receptionist.com) | $39/mo (RingReady) | $313/mo | 8 | 22 | [Compare](https://aireceptionists.cc/for/plumbers) |
-| Law firms | 55 | $15/mo (Nextiva XBert) | $39/mo (RingReady) | $299/mo | 6 | 15 | [Compare](https://aireceptionists.cc/for/law-firms) |
-| Med spas | 32 | $15/mo (Nextiva XBert) | $39/mo (RingReady) | $172/mo | 7 | 7 | [Compare](https://aireceptionists.cc/for/med-spas) |
-| Electricians | 61 | $15/mo (Nextiva XBert) | $49/mo (Jodie) | $350/mo | 8 | 20 | [Compare](https://aireceptionists.cc/for/electricians) |
-| Roofers | 60 | $15/mo (Nextiva XBert) | $39/mo (RingReady) | $349/mo | 8 | 20 | [Compare](https://aireceptionists.cc/for/roofers) |
-| Auto repair shops | 29 | $15/mo (Nextiva XBert) | $49/mo (Jodie) | $306/mo | 8 | 11 | [Compare](https://aireceptionists.cc/for/auto-repair-shops) |
-| Veterinary clinics | 21 | $14/mo (AI-Receptionist.com) | $49/mo (Jodie) | $299/mo | 6 | 7 | [Compare](https://aireceptionists.cc/for/veterinary-clinics) |
-| Real estate agents | 44 | $14/mo (AI-Receptionist.com) | $39/mo (RingReady) | $299/mo | 7 | 16 | [Compare](https://aireceptionists.cc/for/real-estate) |
-| Property managers | 27 | $15/mo (Nextiva XBert) | $49/mo (Jodie) | $257/mo | 4 | 11 | [Compare](https://aireceptionists.cc/for/property-management) |
-| Garage door companies | 57 | $15/mo (Nextiva XBert) | $49/mo (Jodie) | $350/mo | 7 | 18 | [Compare](https://aireceptionists.cc/for/garage-door) |
-| Locksmiths | 58 | $15/mo (Nextiva XBert) | $49/mo (Jodie) | $350/mo | 8 | 19 | [Compare](https://aireceptionists.cc/for/locksmiths) |
-| Towing companies | 57 | $15/mo (Nextiva XBert) | $49/mo (Jodie) | $350/mo | 9 | 19 | [Compare](https://aireceptionists.cc/for/towing) |
-| Appliance repair companies | 57 | $15/mo (Nextiva XBert) | $49/mo (Jodie) | $350/mo | 7 | 18 | [Compare](https://aireceptionists.cc/for/appliance-repair) |
-| Water and fire restoration companies | 58 | $15/mo (Nextiva XBert) | $49/mo (Jodie) | $349/mo | 7 | 18 | [Compare](https://aireceptionists.cc/for/restoration) |
-| Pest control companies | 60 | $15/mo (Nextiva XBert) | $49/mo (Jodie) | $350/mo | 9 | 20 | [Compare](https://aireceptionists.cc/for/pest-control) |
-| Restaurants | 24 | $15/mo (Nextiva XBert) | $144/mo (Call Agent AI) | $313/mo | 4 | 6 | [Compare](https://aireceptionists.cc/for/restaurants) |
-| Salons and spas | 27 | $15/mo (Nextiva XBert) | $39/mo (RingReady) | $166/mo | 5 | 6 | [Compare](https://aireceptionists.cc/for/salons) |
-| Medical practices | 58 | $15/mo (Nextiva XBert) | $49/mo (Jodie) | $349/mo | 11 | 17 | [Compare](https://aireceptionists.cc/for/medical-practices) |
+| Dental offices | 74 | $10/mo (ReceptionHQ) | $39/mo (RingReady) | $299/mo | 16 | 17 | [Compare](https://aireceptionists.cc/for/dental-offices) |
+| HVAC contractors | 81 | $10/mo (ReceptionHQ) | $33/mo (KrispCall) | $299/mo | 10 | 21 | [Compare](https://aireceptionists.cc/for/hvac) |
+| Plumbers | 81 | $10/mo (ReceptionHQ) | $33/mo (KrispCall) | $299/mo | 10 | 22 | [Compare](https://aireceptionists.cc/for/plumbers) |
+| Law firms | 61 | $10/mo (ReceptionHQ) | $39/mo (RingReady) | $270/mo | 8 | 15 | [Compare](https://aireceptionists.cc/for/law-firms) |
+| Med spas | 36 | $15/mo (Nextiva XBert) | $39/mo (RingReady) | $179/mo | 8 | 7 | [Compare](https://aireceptionists.cc/for/med-spas) |
+| Electricians | 75 | $10/mo (ReceptionHQ) | $33/mo (KrispCall) | $299/mo | 9 | 20 | [Compare](https://aireceptionists.cc/for/electricians) |
+| Roofers | 74 | $10/mo (ReceptionHQ) | $33/mo (KrispCall) | $285/mo | 9 | 20 | [Compare](https://aireceptionists.cc/for/roofers) |
+| Auto repair shops | 31 | $15/mo (Nextiva XBert) | $49/mo (Jodie) | $306/mo | 8 | 11 | [Compare](https://aireceptionists.cc/for/auto-repair-shops) |
+| Veterinary clinics | 22 | $14/mo (AI-Receptionist.com) | $49/mo (Jodie) | $299/mo | 7 | 7 | [Compare](https://aireceptionists.cc/for/veterinary-clinics) |
+| Real estate agents | 51 | $10/mo (ReceptionHQ) | $33/mo (KrispCall) | $272/mo | 9 | 16 | [Compare](https://aireceptionists.cc/for/real-estate) |
+| Property managers | 30 | $15/mo (Nextiva XBert) | $49/mo (Jodie) | $274/mo | 5 | 11 | [Compare](https://aireceptionists.cc/for/property-management) |
+| Garage door companies | 71 | $10/mo (ReceptionHQ) | $33/mo (KrispCall) | $299/mo | 8 | 18 | [Compare](https://aireceptionists.cc/for/garage-door) |
+| Locksmiths | 72 | $10/mo (ReceptionHQ) | $33/mo (KrispCall) | $306/mo | 9 | 19 | [Compare](https://aireceptionists.cc/for/locksmiths) |
+| Towing companies | 70 | $10/mo (ReceptionHQ) | $33/mo (KrispCall) | $287/mo | 10 | 19 | [Compare](https://aireceptionists.cc/for/towing) |
+| Appliance repair companies | 70 | $10/mo (ReceptionHQ) | $33/mo (KrispCall) | $285/mo | 8 | 18 | [Compare](https://aireceptionists.cc/for/appliance-repair) |
+| Water and fire restoration companies | 71 | $10/mo (ReceptionHQ) | $33/mo (KrispCall) | $270/mo | 8 | 18 | [Compare](https://aireceptionists.cc/for/restoration) |
+| Pest control companies | 74 | $10/mo (ReceptionHQ) | $33/mo (KrispCall) | $299/mo | 10 | 20 | [Compare](https://aireceptionists.cc/for/pest-control) |
+| Restaurants | 27 | $15/mo (Nextiva XBert) | $89/mo (AutomateNexus Voice) | $306/mo | 6 | 6 | [Compare](https://aireceptionists.cc/for/restaurants) |
+| Salons and spas | 30 | $15/mo (Nextiva XBert) | $39/mo (RingReady) | $179/mo | 6 | 6 | [Compare](https://aireceptionists.cc/for/salons) |
+| Medical practices | 62 | $10/mo (ReceptionHQ) | $49/mo (Jodie) | $313/mo | 14 | 17 | [Compare](https://aireceptionists.cc/for/medical-practices) |
 
 ## Top 5 Trade Benchmarks (Vendor Breakdown)
 
 ### Dental offices
 
-66 vendors explicitly name dental offices (or a covering trade). Full breakdown: https://aireceptionists.cc/for/dental-offices | Missed-call ROI calculator: https://aireceptionists.cc/missed-call-calculator/dental-offices
+74 vendors explicitly name dental offices (or a covering trade). Full breakdown: https://aireceptionists.cc/for/dental-offices | Missed-call ROI calculator: https://aireceptionists.cc/missed-call-calculator/dental-offices
 
 | Vendor | Type | Starting Price | 300 Calls/mo | Free Trial | HIPAA BAA | Key Integrations |
 |---|---|---:|---:|---:|---|---|
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | AI receptionist | $39/mo | $39/mo | 7d | - | Zapier |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | AI receptionist | $49/mo | $49/mo | 7d | - | - |
+| [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | AI receptionist | $49/mo | $89/mo | - | Yes | Google Calendar, HubSpot, Salesforce, GoHighLevel |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | AI receptionist | $19/mo | $144/mo | 7d | Yes | Zoho CRM, HubSpot, Jobber, Cal.com |
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | Phone system with AI add-on | $19/mo | $146/mo | 7d | - | HubSpot, Salesforce, Clio, Zapier |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | AI receptionist | $49/mo | $149/mo | 7d | - | Google Calendar, Calendly, Acuity Scheduling, Appointlet |
-| [Virtual Reception](https://aireceptionists.cc/receptionists/virtual-reception-ai) | AI receptionist | $49/mo | $149/mo | 7d | - | Google Calendar, AppointmentReminder.com, Zapier |
 | [Adit](https://aireceptionists.cc/receptionists/adit) | Built into practice software | Quote | Quote | - | - | AbelDent, Carestream Dental, ClearDent, Cloud9 Software |
 | [Arini](https://aireceptionists.cc/receptionists/arini) | AI receptionist | Quote | Quote | - | Yes | Dentrix Ascend |
 
 ### HVAC contractors
 
-66 vendors explicitly name hvac contractors (or a covering trade). Full breakdown: https://aireceptionists.cc/for/hvac | Missed-call ROI calculator: https://aireceptionists.cc/missed-call-calculator/hvac
+81 vendors explicitly name hvac contractors (or a covering trade). Full breakdown: https://aireceptionists.cc/for/hvac | Missed-call ROI calculator: https://aireceptionists.cc/missed-call-calculator/hvac
 
 | Vendor | Type | Starting Price | 300 Calls/mo | Free Trial | HIPAA BAA | Key Integrations |
 |---|---|---:|---:|---:|---|---|
+| [KrispCall](https://aireceptionists.cc/receptionists/krispcall) | AI receptionist | $15/mo | $33/mo | - | - | HubSpot, Salesforce, Pipedrive, Zapier |
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | AI receptionist | $39/mo | $39/mo | 7d | - | Zapier |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | AI receptionist | $49/mo | $49/mo | 7d | - | - |
+| [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | AI receptionist | $49/mo | $89/mo | - | Yes | Google Calendar, HubSpot, Salesforce, GoHighLevel |
 | [Beside](https://aireceptionists.cc/receptionists/beside) | Phone system with AI add-on | $29/mo | $99/mo | 7d | - | - |
-| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | AI receptionist | $19/mo | $144/mo | 7d | Yes | Zoho CRM, HubSpot, Jobber, Cal.com |
-| [Quo Sona](https://aireceptionists.cc/receptionists/quo) | Phone system with AI add-on | $19/mo | $146/mo | 7d | - | HubSpot, Salesforce, Clio, Zapier |
-| [Rosie](https://aireceptionists.cc/receptionists/rosie) | AI receptionist | $49/mo | $149/mo | 7d | - | Google Calendar, Calendly, Acuity Scheduling, Appointlet |
+| [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) | AI receptionist | $139/mo | $139/mo | 14d | - | Google Calendar, Calendly, Housecall Pro, ServiceTitan |
 | [AnswerForce](https://aireceptionists.cc/receptionists/answerforce) | Live answering service | Quote | Quote | - | - | ServiceTitan, Housecall Pro, Jobber, FieldPulse |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | AI + human receptionists | $164/mo | Quote | 14d | - | Clio, Lawmatics, MyCase, PracticePanther |
 
 ### Plumbers
 
-66 vendors explicitly name plumbers (or a covering trade). Full breakdown: https://aireceptionists.cc/for/plumbers | Missed-call ROI calculator: https://aireceptionists.cc/missed-call-calculator/plumbers
+81 vendors explicitly name plumbers (or a covering trade). Full breakdown: https://aireceptionists.cc/for/plumbers | Missed-call ROI calculator: https://aireceptionists.cc/missed-call-calculator/plumbers
 
 | Vendor | Type | Starting Price | 300 Calls/mo | Free Trial | HIPAA BAA | Key Integrations |
 |---|---|---:|---:|---:|---|---|
+| [KrispCall](https://aireceptionists.cc/receptionists/krispcall) | AI receptionist | $15/mo | $33/mo | - | - | HubSpot, Salesforce, Pipedrive, Zapier |
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | AI receptionist | $39/mo | $39/mo | 7d | - | Zapier |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | AI receptionist | $49/mo | $49/mo | 7d | - | - |
+| [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | AI receptionist | $49/mo | $89/mo | - | Yes | Google Calendar, HubSpot, Salesforce, GoHighLevel |
 | [Beside](https://aireceptionists.cc/receptionists/beside) | Phone system with AI add-on | $29/mo | $99/mo | 7d | - | - |
-| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | AI receptionist | $19/mo | $144/mo | 7d | Yes | Zoho CRM, HubSpot, Jobber, Cal.com |
-| [Quo Sona](https://aireceptionists.cc/receptionists/quo) | Phone system with AI add-on | $19/mo | $146/mo | 7d | - | HubSpot, Salesforce, Clio, Zapier |
-| [Rosie](https://aireceptionists.cc/receptionists/rosie) | AI receptionist | $49/mo | $149/mo | 7d | - | Google Calendar, Calendly, Acuity Scheduling, Appointlet |
+| [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) | AI receptionist | $139/mo | $139/mo | 14d | - | Google Calendar, Calendly, Housecall Pro, ServiceTitan |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | AI + human receptionists | $164/mo | Quote | 14d | - | Clio, Lawmatics, MyCase, PracticePanther |
 | [AnswerForce](https://aireceptionists.cc/receptionists/answerforce) | Live answering service | Quote | Quote | - | - | ServiceTitan, Housecall Pro, Jobber, FieldPulse |
 
 ### Law firms
 
-55 vendors explicitly name law firms (or a covering trade). Full breakdown: https://aireceptionists.cc/for/law-firms | Missed-call ROI calculator: https://aireceptionists.cc/missed-call-calculator/law-firms
+61 vendors explicitly name law firms (or a covering trade). Full breakdown: https://aireceptionists.cc/for/law-firms | Missed-call ROI calculator: https://aireceptionists.cc/missed-call-calculator/law-firms
 
 | Vendor | Type | Starting Price | 300 Calls/mo | Free Trial | HIPAA BAA | Key Integrations |
 |---|---|---:|---:|---:|---|---|
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | AI receptionist | $39/mo | $39/mo | 7d | - | Zapier |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | AI receptionist | $49/mo | $49/mo | 7d | - | - |
+| [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | AI receptionist | $49/mo | $89/mo | - | Yes | Google Calendar, HubSpot, Salesforce, GoHighLevel |
 | [Beside](https://aireceptionists.cc/receptionists/beside) | Phone system with AI add-on | $29/mo | $99/mo | 7d | - | - |
 | [Answrr](https://aireceptionists.cc/receptionists/answrr) | AI receptionist | $49/mo | $139/mo | 14d | - | - |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | AI receptionist | $19/mo | $144/mo | 7d | Yes | Zoho CRM, HubSpot, Jobber, Cal.com |
-| [Quo Sona](https://aireceptionists.cc/receptionists/quo) | Phone system with AI add-on | $19/mo | $146/mo | 7d | - | HubSpot, Salesforce, Clio, Zapier |
 | [LEX Reception](https://aireceptionists.cc/receptionists/lex-reception) | Live answering service | Quote | Quote | - | - | Clio, MyCase, LawPay, PracticePanther |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | AI + human receptionists | $164/mo | Quote | 14d | - | Clio, Lawmatics, MyCase, PracticePanther |
 
 ### Med spas
 
-32 vendors explicitly name med spas (or a covering trade). Full breakdown: https://aireceptionists.cc/for/med-spas | Missed-call ROI calculator: https://aireceptionists.cc/missed-call-calculator/med-spas
+36 vendors explicitly name med spas (or a covering trade). Full breakdown: https://aireceptionists.cc/for/med-spas | Missed-call ROI calculator: https://aireceptionists.cc/missed-call-calculator/med-spas
 
 | Vendor | Type | Starting Price | 300 Calls/mo | Free Trial | HIPAA BAA | Key Integrations |
 |---|---|---:|---:|---:|---|---|
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | AI receptionist | $39/mo | $39/mo | 7d | - | Zapier |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | AI receptionist | $49/mo | $49/mo | 7d | - | - |
 | [Beside](https://aireceptionists.cc/receptionists/beside) | Phone system with AI add-on | $29/mo | $99/mo | 7d | - | - |
+| [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) | AI receptionist | $139/mo | $139/mo | 14d | - | Google Calendar, Calendly, Housecall Pro, ServiceTitan |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | AI receptionist | $19/mo | $144/mo | 7d | Yes | Zoho CRM, HubSpot, Jobber, Cal.com |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | AI receptionist | $49/mo | $149/mo | 7d | - | Google Calendar, Calendly, Acuity Scheduling, Appointlet |
-| [Virtual Reception](https://aireceptionists.cc/receptionists/virtual-reception-ai) | AI receptionist | $49/mo | $149/mo | 7d | - | Google Calendar, AppointmentReminder.com, Zapier |
 | [Lucent](https://aireceptionists.cc/receptionists/lucent) | AI receptionist | Quote | Quote | - | Yes | Boulevard, Vagaro, Zenoti, Mangomint |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | AI + human receptionists | $164/mo | Quote | 14d | - | Clio, Lawmatics, MyCase, PracticePanther |
 
@@ -119,18 +119,18 @@ Costs below reflect standalone ready-to-run receptionists (excluding developer v
 
 | System | Vendors Reporting Integration | Integration Guide |
 |---|---:|---|
-| ServiceTitan | 19 | [https://aireceptionists.cc/integrations/servicetitan](https://aireceptionists.cc/integrations/servicetitan) |
-| Jobber | 15 | [https://aireceptionists.cc/integrations/jobber](https://aireceptionists.cc/integrations/jobber) |
-| Housecall Pro | 16 | [https://aireceptionists.cc/integrations/housecall-pro](https://aireceptionists.cc/integrations/housecall-pro) |
+| ServiceTitan | 23 | [https://aireceptionists.cc/integrations/servicetitan](https://aireceptionists.cc/integrations/servicetitan) |
+| Jobber | 19 | [https://aireceptionists.cc/integrations/jobber](https://aireceptionists.cc/integrations/jobber) |
+| Housecall Pro | 21 | [https://aireceptionists.cc/integrations/housecall-pro](https://aireceptionists.cc/integrations/housecall-pro) |
 | Workiz | 6 | [https://aireceptionists.cc/integrations/workiz](https://aireceptionists.cc/integrations/workiz) |
 | Dentrix | 9 | [https://aireceptionists.cc/integrations/dentrix](https://aireceptionists.cc/integrations/dentrix) |
 | Open Dental | 10 | [https://aireceptionists.cc/integrations/open-dental](https://aireceptionists.cc/integrations/open-dental) |
-| Clio | 17 | [https://aireceptionists.cc/integrations/clio](https://aireceptionists.cc/integrations/clio) |
+| Clio | 18 | [https://aireceptionists.cc/integrations/clio](https://aireceptionists.cc/integrations/clio) |
 | Cliniko | 1 | [https://aireceptionists.cc/integrations/cliniko](https://aireceptionists.cc/integrations/cliniko) |
 | Mindbody | 7 | [https://aireceptionists.cc/integrations/mindbody](https://aireceptionists.cc/integrations/mindbody) |
 | Boulevard | 8 | [https://aireceptionists.cc/integrations/boulevard](https://aireceptionists.cc/integrations/boulevard) |
-| Google Calendar | 52 | [https://aireceptionists.cc/integrations/google-calendar](https://aireceptionists.cc/integrations/google-calendar) |
-| Calendly | 31 | [https://aireceptionists.cc/integrations/calendly](https://aireceptionists.cc/integrations/calendly) |
+| Google Calendar | 59 | [https://aireceptionists.cc/integrations/google-calendar](https://aireceptionists.cc/integrations/google-calendar) |
+| Calendly | 34 | [https://aireceptionists.cc/integrations/calendly](https://aireceptionists.cc/integrations/calendly) |
 
 ## Legacy Answering-Service Switcher Benchmark (2027)
 
@@ -139,17 +139,17 @@ Published monthly costs at 300 calls/month (3 minutes/call) for legacy live and 
 | Legacy Service | Starting | 300 Calls/mo | Per Call | Annual Savings vs Lowest AI | Switcher Guide |
 |---|---:|---:|---:|---:|---|
 | Ruby | $250/mo | Quote | - | Depends on quote | [2027 Alternatives](https://aireceptionists.cc/replace/ruby) |
-| Smith.ai | $0/mo | $500/mo | $1.67 | $5,532/yr | [2027 Alternatives](https://aireceptionists.cc/replace/smith-ai) |
-| PATLive | $49/mo | $1,475/mo | $4.92 | $17,232/yr | [2027 Alternatives](https://aireceptionists.cc/replace/patlive) |
+| Smith.ai | $0/mo | $500/mo | $1.67 | $5,604/yr | [2027 Alternatives](https://aireceptionists.cc/replace/smith-ai) |
+| PATLive | $49/mo | $1,475/mo | $4.92 | $17,304/yr | [2027 Alternatives](https://aireceptionists.cc/replace/patlive) |
 | AnswerConnect | Quote | Quote | - | Depends on quote | [2027 Alternatives](https://aireceptionists.cc/replace/answerconnect) |
 | Abby Connect | $164/mo | Quote | - | Depends on quote | [2027 Alternatives](https://aireceptionists.cc/replace/abby-connect) |
-| MAP Communications | $49/mo | $1,161/mo | $3.87 | $13,464/yr | [2027 Alternatives](https://aireceptionists.cc/replace/map-communications) |
-| Specialty Answering Service | $44/mo | $1,185/mo | $3.95 | $13,752/yr | [2027 Alternatives](https://aireceptionists.cc/replace/specialty-answering-service) |
-| Moneypenny | $99/mo | $530/mo | $1.77 | $5,892/yr | [2027 Alternatives](https://aireceptionists.cc/replace/moneypenny) |
-| Posh Virtual Receptionists | $65/mo | $1,755/mo | $5.85 | $20,592/yr | [2027 Alternatives](https://aireceptionists.cc/replace/posh) |
-| Davinci Virtual | $129/mo | $1,617/mo | $5.39 | $18,936/yr | [2027 Alternatives](https://aireceptionists.cc/replace/davinci-virtual) |
+| MAP Communications | $49/mo | $1,161/mo | $3.87 | $13,536/yr | [2027 Alternatives](https://aireceptionists.cc/replace/map-communications) |
+| Specialty Answering Service | $44/mo | $1,185/mo | $3.95 | $13,824/yr | [2027 Alternatives](https://aireceptionists.cc/replace/specialty-answering-service) |
+| Moneypenny | $99/mo | $530/mo | $1.77 | $5,964/yr | [2027 Alternatives](https://aireceptionists.cc/replace/moneypenny) |
+| Posh Virtual Receptionists | $65/mo | $1,755/mo | $5.85 | $20,664/yr | [2027 Alternatives](https://aireceptionists.cc/replace/posh) |
+| Davinci Virtual | $129/mo | $1,617/mo | $5.39 | $19,008/yr | [2027 Alternatives](https://aireceptionists.cc/replace/davinci-virtual) |
 
-## Complete 122-Vendor Pricing Table (2027)
+## Complete 145-Vendor Pricing Table (2027)
 
 | Vendor | Category | Starting | 100 Calls/mo | 300 Calls/mo | Per Call (300) | 500 Calls/mo | 1,000 Calls/mo | Free Trial | HIPAA BAA | Checked |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|---|
@@ -160,25 +160,32 @@ Published monthly costs at 300 calls/month (3 minutes/call) for legacy live and 
 | [AI-Receptionist.com](https://aireceptionists.cc/receptionists/ai-receptionist-com) | AI receptionist | $14/mo | $64 | $199 | $0.66 | $324 | $699 | 7d | - | 2026-12-05 |
 | [Aira](https://aireceptionists.cc/receptionists/aira) | AI receptionist | $24.95/mo | $70 | $160 | $0.53 | $299 | $579 | - | - | 2026-12-08 |
 | [Aircall AI Receptionist](https://aireceptionists.cc/receptionists/aircall) | Phone system with AI add-on | $0/mo | $73 | $246 | $0.82 | $420 | $805 | - | Yes | 2026-12-01 |
+| [Alayic](https://aireceptionists.cc/receptionists/alayic) | AI receptionist | $3/mo | $114 | $246 | $0.82 | $358 | $553 | - | - | 2026-12-12 |
 | [Alert Communications](https://aireceptionists.cc/receptionists/alert-communications) | AI + human receptionists | $240/mo | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-12-08 |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | Phone system with AI add-on | $32/mo* | Not stated | Not stated | - | Not stated | Not stated | 3d | Yes | 2026-12-01 |
 | [AnswerConnect](https://aireceptionists.cc/receptionists/answerconnect) | Live answering service | Quote | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-11-30 |
 | [AnswerFirst](https://aireceptionists.cc/receptionists/answerfirst) | Live answering service | $30/mo | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-12-08 |
-| [AnswerForce](https://aireceptionists.cc/receptionists/answerforce) | Live answering service | Quote | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-11-30 |
+| [AnswerForce](https://aireceptionists.cc/receptionists/answerforce) | Live answering service | Quote | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-12-08 |
 | [Answering Agent](https://aireceptionists.cc/receptionists/answering-agent) | AI receptionist | $249/mo | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-12-01 |
 | [Answering Service Care](https://aireceptionists.cc/receptionists/answering-service-care) | AI + human receptionists | $25/mo | $210 | $585 | $1.95 | $975 | $1,950 | - | - | 2026-12-01 |
 | [AnswerNet](https://aireceptionists.cc/receptionists/answernet) | AI + human receptionists | Quote | Not stated | Not stated | - | Not stated | Not stated | 14d | - | 2026-12-08 |
 | [Answrr](https://aireceptionists.cc/receptionists/answrr) | AI receptionist | $49/mo | $62 | $139 | $0.46 | $199 | $409 | 14d | - | 2026-12-01 |
 | [Arini](https://aireceptionists.cc/receptionists/arini) | AI receptionist | Quote | Not stated | Not stated | - | Not stated | Not stated | - | Yes | 2026-11-30 |
+| [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | AI receptionist | $49/mo | $49 | $89 | $0.30 | $149 | $297 | - | Yes | 2026-12-11 |
 | [Avoca](https://aireceptionists.cc/receptionists/avoca) | AI + human receptionists | Quote | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-11-30 |
+| [BarkReply](https://aireceptionists.cc/receptionists/barkreply) | AI receptionist | $250/mo | $250 | $250 | $0.83 | $250 | $250 | - | - | 2026-12-12 |
 | [Beside](https://aireceptionists.cc/receptionists/beside) | Phone system with AI add-on | $29/mo | $99 | $99 | $0.33 | $99 | $99 | 7d | - | 2026-12-01 |
 | [Bland AI](https://aireceptionists.cc/receptionists/bland-ai) | Build-your-own voice agent | $0/mo | $42 | $126 | $0.42 | $210 | $420 | - | Yes | 2026-11-30 |
 | [BookingBee](https://aireceptionists.cc/receptionists/bookingbee) | AI receptionist | $99/mo | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-11-30 |
+| [Botpress Voice](https://aireceptionists.cc/receptionists/botpress) | AI receptionist | $189/mo | $189 | $222 | $0.74 | $352 | $677 | - | - | 2026-12-12 |
 | [Boulevard AI Receptionist](https://aireceptionists.cc/receptionists/boulevard) | Built into practice software | $149/mo* | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-12-01 |
 | [Broccoli AI](https://aireceptionists.cc/receptionists/broccoli-ai) | AI + human receptionists | Quote | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-11-30 |
+| [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | AI receptionist | $289/mo | $289 | $389 | $1.30 | Not stated | Not stated | 10d for $5 | Yes | 2026-12-11 |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | AI receptionist | $19/mo | $120 | $144 | $0.48 | $225 | $390 | 7d | Yes | 2026-12-08 |
+| [Call Crew](https://aireceptionists.cc/receptionists/call-crew) | AI receptionist | $497/mo | $497 | $497 | $1.66 | $497 | $497 | - | - | 2026-12-12 |
 | [CallPad](https://aireceptionists.cc/receptionists/callpad) | AI receptionist | $150/mo | $150 | $150 | $0.50 | $150 | $150 | 30d | Yes | 2026-12-07 |
 | [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | Phone system with AI add-on | $150/mo | $200 | $400 | $1.33 | $600 | $1,100 | 14d | - | 2026-11-30 |
+| [CallSetter AI](https://aireceptionists.cc/receptionists/callsetter-ai) | AI receptionist | $497/mo | $497 | $587 | $1.96 | $767 | $1,217 | - | - | 2026-12-11 |
 | [Clerx](https://aireceptionists.cc/receptionists/clerx) | AI receptionist | Quote | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-11-30 |
 | [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) | Phone system with AI add-on | $99/mo | $349 | $349 | $1.16 | Not stated | Not stated | 14d | - | 2026-12-01 |
 | [ConverseNow](https://aireceptionists.cc/receptionists/conversenow) | AI receptionist | Quote | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-12-08 |
@@ -186,6 +193,7 @@ Published monthly costs at 300 calls/month (3 minutes/call) for legacy live and 
 | [Dentina](https://aireceptionists.cc/receptionists/dentina) | AI receptionist | $299/mo | $299 | $299 | $1.00 | $299 | $299 | 30d | - | 2026-11-30 |
 | [Dialpad](https://aireceptionists.cc/receptionists/dialpad) | Phone system with AI add-on | Quote | Not stated | Not stated | - | Not stated | Not stated | 14d | - | 2026-11-30 |
 | [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | AI receptionist | $29/mo | $135 | $349 | $1.16 | $524 | $1,049 | 7d | - | 2026-11-30 |
+| [EchoCall](https://aireceptionists.cc/receptionists/echocall) | AI receptionist | $0/mo | $60 | $180 | $0.60 | $300 | $600 | 14d | - | 2026-12-12 |
 | [echowin](https://aireceptionists.cc/receptionists/echowin) | Build-your-own voice agent | $45/mo | $54 | $144 | $0.48 | $225 | $420 | - | - | 2026-12-08 |
 | [ElevenLabs Agents](https://aireceptionists.cc/receptionists/elevenlabs-agents) | Build-your-own voice agent | $0/mo | $24 | $72 | $0.24 | $120 | $240 | - | Yes | 2026-11-30 |
 | [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | AI + human receptionists | $0/mo | $149 | $299 | $1.00 | $474 | $999 | 14d | - | 2026-12-08 |
@@ -197,6 +205,7 @@ Published monthly costs at 300 calls/month (3 minutes/call) for legacy live and 
 | [Heyy](https://aireceptionists.cc/receptionists/heyy) | AI receptionist | $299/mo | Not stated | Not stated | - | Not stated | Not stated | 7d | - | 2026-12-05 |
 | [Hostie AI](https://aireceptionists.cc/receptionists/hostie-ai) | AI receptionist | $199/mo | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-12-08 |
 | [Housecall Pro CSR AI](https://aireceptionists.cc/receptionists/housecall-pro) | Built into practice software | Quote | Not stated | Not stated | - | Not stated | Not stated | 14d | - | 2026-11-30 |
+| [Intercom Fin Voice](https://aireceptionists.cc/receptionists/intercom) | AI receptionist | $0/mo | $199 | $597 | $1.99 | $995 | $1,990 | 14d | - | 2026-12-11 |
 | [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) | AI receptionist | $39/mo | $69 | $99 | $0.33 | $99 | $99 | 30d | - | 2026-12-01 |
 | [Jobber Receptionist](https://aireceptionists.cc/receptionists/jobber-receptionist) | Built into practice software | $499/mo | $499 | $499 | $1.66 | $499 | $499 | - | - | 2026-11-30 |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | AI receptionist | $49/mo | $49 | $49 | $0.16 | $49 | $49 | 7d | - | 2026-12-08 |
@@ -204,17 +213,24 @@ Published monthly costs at 300 calls/month (3 minutes/call) for legacy live and 
 | [Kate by Markate](https://aireceptionists.cc/receptionists/markate-kate) | Built into practice software | $49.95/mo | $150 | $350 | $1.17 | $550 | $1,050 | 14d | - | 2026-12-08 |
 | [Kea](https://aireceptionists.cc/receptionists/kea) | AI receptionist | Quote | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-12-08 |
 | [KickCall](https://aireceptionists.cc/receptionists/kickcall) | AI receptionist | Quote | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-12-08 |
+| [KrispCall](https://aireceptionists.cc/receptionists/krispcall) | AI receptionist | $15/mo | $18 | $33 | $0.11 | $48 | $85 | - | - | 2026-12-12 |
+| [Leadlock](https://aireceptionists.cc/receptionists/leadlock) | AI receptionist | $97/mo | $151 | $259 | $0.86 | $367 | $637 | 7d | - | 2026-12-12 |
+| [LeadTruffle](https://aireceptionists.cc/receptionists/leadtruffle) | AI receptionist | Quote | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-12-12 |
 | [LEX Reception](https://aireceptionists.cc/receptionists/lex-reception) | Live answering service | Quote | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-11-30 |
 | [Lexidesk](https://aireceptionists.cc/receptionists/lexidesk) | AI receptionist | Quote | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-12-08 |
 | [Lindy](https://aireceptionists.cc/receptionists/lindy) | AI receptionist | $49.99/mo | Not stated | Not stated | - | Not stated | Not stated | 7d | Yes | 2026-12-08 |
-| [LobbyStack](https://aireceptionists.cc/receptionists/lobbystack) | AI receptionist | $0/mo | $60 | $172 | $0.57 | $280 | $550 | 14d | - | 2026-11-30 |
+| [LobbyStack](https://aireceptionists.cc/receptionists/lobbystack) | AI receptionist | $0/mo | $60 | $172 | $0.57 | $280 | $550 | 14d | - | 2026-12-09 |
 | [Local Call AI](https://aireceptionists.cc/receptionists/local-call-ai) | AI receptionist | $297/mo | $315 | $525 | $1.75 | $735 | $1,260 | - | - | 2026-11-30 |
 | [Loman AI](https://aireceptionists.cc/receptionists/loman-ai) | AI receptionist | Quote | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-12-01 |
 | [Lucent](https://aireceptionists.cc/receptionists/lucent) | AI receptionist | Quote | Not stated | Not stated | - | Not stated | Not stated | - | Yes | 2026-12-08 |
+| [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) | AI receptionist | $139/mo | $139 | $139 | $0.46 | $349 | $999 | 14d | - | 2026-12-11 |
+| [MairyAI](https://aireceptionists.cc/receptionists/mairyai) | AI receptionist | $199/mo | $199 | $379 | $1.26 | $499 | $1,099 | 14d | - | 2026-12-12 |
 | [Mangomint Mira](https://aireceptionists.cc/receptionists/mangomint) | Built into practice software | $500/mo | $500 | $500 | $1.67 | $500 | $500 | - | - | 2026-12-01 |
 | [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) | Live answering service | $49/mo | $403 | $1,161 | $3.87 | $1,929 | $3,849 | 7d | - | 2026-12-08 |
+| [Maple](https://aireceptionists.cc/receptionists/maple) | AI receptionist | $150/mo | $150 | $150 | $0.50 | $150 | $150 | - | - | 2026-12-11 |
 | [Marblism](https://aireceptionists.cc/receptionists/marblism) | AI receptionist | $24/mo | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-12-08 |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | AI receptionist | $49/mo | $67 | $199 | $0.66 | $349 | $649 | 14d | - | 2026-12-01 |
+| [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | AI receptionist | $299/mo | $299 | $995 | $3.32 | $1,490 | $2,445 | - | Yes | 2026-12-11 |
 | [Merrows](https://aireceptionists.cc/receptionists/merrows) | AI receptionist | $148/mo | $171 | $441 | $1.47 | $562 | $1,048 | 14d | - | 2026-12-07 |
 | [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) | AI + human receptionists | $99/mo | $199 | $530 | $1.77 | $775 | $1,620 | - | Yes | 2026-12-08 |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | AI receptionist | $99/mo | $124 | $274 | $0.91 | $424 | $799 | 7d | Yes | 2026-11-30 |
@@ -225,8 +241,10 @@ Published monthly costs at 300 calls/month (3 minutes/call) for legacy live and 
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | AI receptionist | $199/mo | $199 | $199 | $0.66 | $199 | $199 | 7d | - | 2026-12-08 |
 | [Numa](https://aireceptionists.cc/receptionists/numa) | AI receptionist | Quote | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-12-08 |
 | [NuTalk](https://aireceptionists.cc/receptionists/nutalk) | AI receptionist | $0/mo | $65 | $215 | $0.72 | $299 | $299 | - | - | 2026-12-08 |
+| [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | AI receptionist | $49/mo | $74 | $149 | $0.50 | $344 | $494 | 14d | - | 2026-12-11 |
 | [Ooma AI Receptionist](https://aireceptionists.cc/receptionists/ooma) | Phone system with AI add-on | $34.94/mo | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-12-01 |
 | [OpenCall.ai](https://aireceptionists.cc/receptionists/opencall-ai) | AI receptionist | Quote | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-12-08 |
+| [OutboundCalls.ai](https://aireceptionists.cc/receptionists/outboundcalls-ai) | AI receptionist | $54/mo | $219 | Not stated | - | Not stated | Not stated | - | - | 2026-12-12 |
 | [PATLive](https://aireceptionists.cc/receptionists/patlive) | Live answering service | $49/mo | $479 | $1,475 | $4.92 | $2,344 | $4,299 | 14d | - | 2026-12-01 |
 | [Phonely](https://aireceptionists.cc/receptionists/phonely) | Build-your-own voice agent | $50/mo | $63 | $195 | $0.65 | $363 | $738 | - | Yes | 2026-11-30 |
 | [Podium](https://aireceptionists.cc/receptionists/podium) | Built into practice software | Quote | Not stated | Not stated | - | Not stated | Not stated | - | Yes | 2026-11-30 |
@@ -236,12 +254,14 @@ Published monthly costs at 300 calls/month (3 minutes/call) for legacy live and 
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | Phone system with AI add-on | $19/mo | $68 | $146 | $0.49 | $218 | $398 | 7d | - | 2026-11-30 |
 | [QuoteIQ](https://aireceptionists.cc/receptionists/quoteiq) | Built into practice software | $29.99/mo | Not stated | Not stated | - | Not stated | Not stated | 14d | - | 2026-12-08 |
 | [Reception](https://aireceptionists.cc/receptionists/reception-ai) | AI receptionist | $29/mo | $87 | $199 | $0.66 | $309 | $639 | 14d | - | 2026-12-08 |
-| [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) | Live answering service | $25/mo | $224 | $622 | $2.07 | $1,020 | $2,015 | 7d | - | 2026-12-08 |
+| [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) | AI + human receptionists | $10/mo | $90 | $270 | $0.90 | $450 | $2,015 | 7d | - | 2026-12-10 |
 | [Retell AI](https://aireceptionists.cc/receptionists/retell-ai) | Build-your-own voice agent | $0/mo | $21 | $63 | $0.21 | $105 | $210 | - | Yes | 2026-11-30 |
 | [Revmo](https://aireceptionists.cc/receptionists/revmo) | AI receptionist | Quote | Not stated | Not stated | - | Not stated | Not stated | - | Yes | 2026-12-08 |
 | [RingCentral AI Receptionist](https://aireceptionists.cc/receptionists/ringcentral) | Phone system with AI add-on | $49/mo | $149 | $449 | $1.50 | $749 | $1,499 | 14d | - | 2026-11-30 |
 | [Ringly](https://aireceptionists.cc/receptionists/ringly) | AI receptionist | $99/mo | $199 | $597 | $1.99 | $995 | $1,990 | - | - | 2026-12-08 |
+| [RingOperator](https://aireceptionists.cc/receptionists/ringoperator) | AI receptionist | $25/mo | $75 | $180 | $0.60 | $300 | $450 | 30d | - | 2026-12-11 |
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | AI receptionist | $39/mo | $39 | $39 | $0.13 | $39 | $39 | 7d | - | 2026-12-08 |
+| [Ringzy AI](https://aireceptionists.cc/receptionists/ringzy-ai) | AI receptionist | $39/mo | $64 | $179 | $0.60 | $299 | $449 | 7d | - | 2026-12-10 |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | AI receptionist | $49/mo | $149 | $149 | $0.50 | $299 | Not stated | 7d | - | 2026-11-30 |
 | [Ruby](https://aireceptionists.cc/receptionists/ruby) | Live answering service | $250/mo | $1,725 | Not stated | - | Not stated | Not stated | - | - | 2026-11-30 |
 | [Sameday AI](https://aireceptionists.cc/receptionists/sameday-ai) | AI receptionist | $449/mo | $449 | $789 | $2.63 | Not stated | Not stated | - | - | 2026-11-30 |
@@ -250,6 +270,7 @@ Published monthly costs at 300 calls/month (3 minutes/call) for legacy live and 
 | [Simple Phones](https://aireceptionists.cc/receptionists/simple-phones) | AI receptionist | $97/mo | $97 | Not stated | - | Not stated | Not stated | 14d | - | 2026-12-08 |
 | [Slang AI](https://aireceptionists.cc/receptionists/slang-ai) | AI receptionist | Quote | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-12-01 |
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | AI + human receptionists | $0/mo | $213 | $500 | $1.67 | $934 | $2,019 | - | - | 2026-11-30 |
+| [smrtPhone](https://aireceptionists.cc/receptionists/smrtphone) | AI receptionist | $156/mo | $306 | $606 | $2.02 | $906 | $1,656 | 14d | - | 2026-12-11 |
 | [Sonant AI](https://aireceptionists.cc/receptionists/sonant-ai) | AI receptionist | Quote | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-12-08 |
 | [Sophiie](https://aireceptionists.cc/receptionists/sophiie) | AI receptionist | Quote | Not stated | Not stated | - | Not stated | Not stated | 14d | - | 2026-12-01 |
 | [SoundHound Smart Answering](https://aireceptionists.cc/receptionists/soundhound) | AI receptionist | Quote | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-12-08 |
@@ -258,20 +279,22 @@ Published monthly costs at 300 calls/month (3 minutes/call) for legacy live and 
 | [Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute) | Phone system with AI add-on | $58/mo | $133 | $256 | $0.85 | $406 | $781 | 7d | Yes | 2026-12-01 |
 | [Trillet Juney](https://aireceptionists.cc/receptionists/trillet) | AI receptionist | $49/mo | $99 | Not stated | - | Not stated | Not stated | - | - | 2026-12-01 |
 | [Twine](https://aireceptionists.cc/receptionists/twine) | AI receptionist | Quote | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-12-08 |
-| [Unitel Voice](https://aireceptionists.cc/receptionists/unitel-voice) | Phone system with AI add-on | $9.99/mo | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-12-09 |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | AI receptionist | $24.95/mo | $70 | $160 | $0.53 | $299 | $579 | 14d | Yes | 2026-11-30 |
+| [VantaWeb](https://aireceptionists.cc/receptionists/vantaweb) | AI receptionist | $45/mo | $168 | $414 | $1.38 | $660 | $1,275 | - | - | 2026-12-11 |
 | [Vapi](https://aireceptionists.cc/receptionists/vapi) | Build-your-own voice agent | $0/mo | $25 | $74 | $0.25 | $123 | $246 | - | Yes | 2026-11-30 |
 | [Vendasta AI Receptionist](https://aireceptionists.cc/receptionists/vendasta-ai-receptionist) | AI receptionist | Quote | Not stated | Not stated | - | Not stated | Not stated | 14d | - | 2026-12-08 |
 | [VetRec](https://aireceptionists.cc/receptionists/vetrec) | AI receptionist | $299/mo | $299 | $299 | $1.00 | $299 | $499 | 7d | - | 2026-11-30 |
 | [Vida](https://aireceptionists.cc/receptionists/vida) | Build-your-own voice agent | $250/mo | $295 | $385 | $1.28 | $475 | $700 | - | Yes | 2026-12-01 |
 | [Virtual Reception](https://aireceptionists.cc/receptionists/virtual-reception-ai) | AI receptionist | $49/mo | $149 | $149 | $0.50 | $299 | Not stated | 7d | - | 2026-12-08 |
 | [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) | AI receptionist | $349/mo | $349 | $350 | $1.17 | $350 | $350 | 30d | Yes | 2026-12-08 |
-| [VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet) | AI receptionist | $99/mo | $99 | $299 | $1.00 | $599 | Not stated | 7d | - | 2026-12-08 |
+| [VoiceAI Connect](https://aireceptionists.cc/receptionists/voiceai-connect) | AI receptionist | $99/mo | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-12-12 |
+| [VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet) | AI receptionist | $99/mo | $99 | $299 | $1.00 | $599 | Not stated | 7d for $19 | - | 2026-12-08 |
 | [Weave](https://aireceptionists.cc/receptionists/weave) | Built into practice software | Quote | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-11-30 |
 | [Webex AI Receptionist (Cisco)](https://aireceptionists.cc/receptionists/webex-ai-receptionist) | Phone system with AI add-on | Quote | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-12-08 |
 | [WeLoveJoe (Joe)](https://aireceptionists.cc/receptionists/welovejoe) | AI receptionist | $69/mo | Not stated | Not stated | - | Not stated | Not stated | 7d | - | 2026-12-08 |
 | [Workiz Genius Answering](https://aireceptionists.cc/receptionists/workiz-genius-answering) | Built into practice software | Quote | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-11-30 |
 | [Yelp Host](https://aireceptionists.cc/receptionists/yelp-host) | AI receptionist | $249/mo | $249 | $249 | $0.83 | $249 | $374 | 30d | - | 2026-12-08 |
+| [YourAtlas (Atlas)](https://aireceptionists.cc/receptionists/youratlas) | AI receptionist | $499/mo | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-12-12 |
 | [Zeeg](https://aireceptionists.cc/receptionists/zeeg) | AI receptionist | $59/mo | $119 | $239 | $0.80 | $239 | $599 | 14d | - | 2026-12-08 |
 | [Zenoti AI Receptionist](https://aireceptionists.cc/receptionists/zenoti-ai-receptionist) | Built into practice software | Quote | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-11-30 |
 | [Zoom AI Receptionist](https://aireceptionists.cc/receptionists/zoom-ai-receptionist) | Phone system with AI add-on | $29.99/mo | Not stated | Not stated | - | Not stated | Not stated | - | Yes | 2026-12-01 |
@@ -286,4 +309,4 @@ Published monthly costs at 300 calls/month (3 minutes/call) for legacy live and 
 - LLM index: https://aireceptionists.cc/llms.txt (full benchmark: https://aireceptionists.cc/llms-full.txt)
 - Open CSV tables: https://aireceptionists.cc/data
 - Public read-only MCP server: https://aireceptionists.cc/api/mcp (OpenAPI: https://aireceptionists.cc/openapi.json)
-- Citation: AIreceptionists.cc (2027). *2027 SMB AI Receptionist Pricing & Integration Benchmark (122 Vendors)*. https://doi.org/10.5281/zenodo.24715553
+- Citation: AIreceptionists.cc (2027). *2027 SMB AI Receptionist Pricing & Integration Benchmark (145 Vendors)*. https://doi.org/10.5281/zenodo.24715553
