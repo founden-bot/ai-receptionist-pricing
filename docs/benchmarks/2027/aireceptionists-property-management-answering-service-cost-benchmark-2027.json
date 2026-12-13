@@ -1,0 +1,924 @@
+{
+  "edition": "2027",
+  "trade": {
+    "slug": "property-management",
+    "key": "property_management",
+    "name": "Property managers",
+    "short": "Property management",
+    "one": "a property management company",
+    "calls": "Property managers get maintenance requests (some of them emergencies at night), leasing enquiries from prospective tenants, and rent questions. After-hours maintenance calls are where a missed call costs the most.",
+    "checks": [
+      "Does it log maintenance requests into your property-management software (AppFolio, Buildium, Yardi)?",
+      "Can it tell an emergency (a leak, no heat) from a routine request and route each?",
+      "Can it book showings for leasing enquiries?",
+      "What does it cost at your call volume?"
+    ]
+  },
+  "phrase": "property management company answering service",
+  "generatedOn": "2026-12-13",
+  "readSpan": {
+    "first": "2026-11-30",
+    "last": "2026-12-12"
+  },
+  "minutesPerCall": 3,
+  "servingCount": 96,
+  "namedCount": 31,
+  "groups": [
+    {
+      "key": "ai",
+      "label": "AI receptionists",
+      "short": "AI receptionist",
+      "basis": "named",
+      "count": 15,
+      "servingCount": 59,
+      "namedCount": 15,
+      "at": [
+        {
+          "calls": 100,
+          "priced": 15,
+          "median": 119,
+          "perCall": 1.19,
+          "lowest": [
+            {
+              "slug": "automatenexus-voice",
+              "name": "AutomateNexus Voice",
+              "usd": 49,
+              "plan": "Call Catcher"
+            },
+            {
+              "slug": "jodie",
+              "name": "Jodie",
+              "usd": 49,
+              "plan": "Basic"
+            },
+            {
+              "slug": "lobbystack",
+              "name": "LobbyStack",
+              "usd": 60,
+              "plan": "Starter"
+            }
+          ]
+        },
+        {
+          "calls": 300,
+          "priced": 14,
+          "median": 185.5,
+          "perCall": 0.62,
+          "lowest": [
+            {
+              "slug": "jodie",
+              "name": "Jodie",
+              "usd": 49,
+              "plan": "Basic"
+            },
+            {
+              "slug": "automatenexus-voice",
+              "name": "AutomateNexus Voice",
+              "usd": 89,
+              "plan": "Call Catcher"
+            },
+            {
+              "slug": "callagentai",
+              "name": "Call Agent AI",
+              "usd": 144,
+              "plan": "Phone Growth"
+            }
+          ]
+        },
+        {
+          "calls": 1000,
+          "priced": 11,
+          "median": 599,
+          "perCall": 0.6,
+          "lowest": [
+            {
+              "slug": "jodie",
+              "name": "Jodie",
+              "usd": 49,
+              "plan": "Basic"
+            },
+            {
+              "slug": "automatenexus-voice",
+              "name": "AutomateNexus Voice",
+              "usd": 297,
+              "plan": "Launchpad"
+            },
+            {
+              "slug": "callagentai",
+              "name": "Call Agent AI",
+              "usd": 390.1,
+              "plan": "Phone Pro"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hybrid",
+      "label": "AI + human receptionist services",
+      "short": "AI + human",
+      "basis": "serving",
+      "count": 9,
+      "servingCount": 9,
+      "namedCount": 4,
+      "at": [
+        {
+          "calls": 100,
+          "priced": 7,
+          "median": 210,
+          "perCall": 2.1,
+          "lowest": [
+            {
+              "slug": "receptionhq",
+              "name": "ReceptionHQ",
+              "usd": 90,
+              "plan": "MyAI Receptionist 100"
+            },
+            {
+              "slug": "go-answer",
+              "name": "Go Answer",
+              "usd": 149,
+              "plan": "Growth (AI receptionist)"
+            },
+            {
+              "slug": "moneypenny",
+              "name": "Moneypenny",
+              "usd": 199,
+              "plan": "AI Receptionist 100 calls"
+            }
+          ]
+        },
+        {
+          "calls": 300,
+          "priced": 6,
+          "median": 514.75,
+          "perCall": 1.72,
+          "lowest": [
+            {
+              "slug": "receptionhq",
+              "name": "ReceptionHQ",
+              "usd": 270,
+              "plan": "MyAI Receptionist 300"
+            },
+            {
+              "slug": "go-answer",
+              "name": "Go Answer",
+              "usd": 299,
+              "plan": "Scale (AI receptionist)"
+            },
+            {
+              "slug": "smith-ai",
+              "name": "Smith.ai",
+              "usd": 500,
+              "plan": "AI-first Pro (300 calls)"
+            }
+          ]
+        },
+        {
+          "calls": 1000,
+          "priced": 6,
+          "median": 1982.5,
+          "perCall": 1.98,
+          "lowest": [
+            {
+              "slug": "go-answer",
+              "name": "Go Answer",
+              "usd": 999,
+              "plan": "Scale (AI receptionist)"
+            },
+            {
+              "slug": "moneypenny",
+              "name": "Moneypenny",
+              "usd": 1620,
+              "plan": "AI Receptionist 500 calls"
+            },
+            {
+              "slug": "answering-service-care",
+              "name": "Answering Service Care",
+              "usd": 1950,
+              "plan": "AI Enterprise"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "live",
+      "label": "Live answering services",
+      "short": "Live answering",
+      "basis": "named",
+      "count": 5,
+      "servingCount": 9,
+      "namedCount": 5,
+      "at": [
+        {
+          "calls": 100,
+          "priced": 3,
+          "median": 384.2,
+          "perCall": 3.84,
+          "lowest": [
+            {
+              "slug": "signius",
+              "name": "Signius Communications",
+              "usd": 373.75,
+              "plan": "Premier"
+            },
+            {
+              "slug": "specialty-answering-service",
+              "name": "Specialty Answering Service",
+              "usd": 384.2,
+              "plan": "220 Minute"
+            },
+            {
+              "slug": "map-communications",
+              "name": "MAP Communications",
+              "usd": 403,
+              "plan": "Enterprise"
+            }
+          ]
+        },
+        {
+          "calls": 300,
+          "priced": 3,
+          "median": 1161,
+          "perCall": 3.87,
+          "lowest": [
+            {
+              "slug": "signius",
+              "name": "Signius Communications",
+              "usd": 1123.75,
+              "plan": "Premier"
+            },
+            {
+              "slug": "map-communications",
+              "name": "MAP Communications",
+              "usd": 1161,
+              "plan": "Premium"
+            },
+            {
+              "slug": "specialty-answering-service",
+              "name": "Specialty Answering Service",
+              "usd": 1185,
+              "plan": "500 Minute"
+            }
+          ]
+        },
+        {
+          "calls": 1000,
+          "priced": 3,
+          "median": 3748.75,
+          "perCall": 3.75,
+          "lowest": [
+            {
+              "slug": "specialty-answering-service",
+              "name": "Specialty Answering Service",
+              "usd": 3524,
+              "plan": "2,500 Minute"
+            },
+            {
+              "slug": "signius",
+              "name": "Signius Communications",
+              "usd": 3748.75,
+              "plan": "Premier"
+            },
+            {
+              "slug": "map-communications",
+              "name": "MAP Communications",
+              "usd": 3849,
+              "plan": "Premium"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "addon",
+      "label": "AI add-ons to phone systems and practice software",
+      "short": "Add-on",
+      "basis": "named",
+      "count": 6,
+      "servingCount": 19,
+      "namedCount": 6,
+      "at": [
+        {
+          "calls": 100,
+          "priced": 4,
+          "median": 107,
+          "perCall": 1.07,
+          "lowest": [
+            {
+              "slug": "quo",
+              "name": "Quo Sona",
+              "usd": 68,
+              "plan": "Sona credits Tier 3"
+            },
+            {
+              "slug": "beside",
+              "name": "Beside",
+              "usd": 99,
+              "plan": "Beside Phone Unlimited"
+            },
+            {
+              "slug": "nextiva",
+              "name": "Nextiva XBert",
+              "usd": 115,
+              "plan": "XBert Premium"
+            }
+          ]
+        },
+        {
+          "calls": 300,
+          "priced": 4,
+          "median": 229.25,
+          "perCall": 0.76,
+          "lowest": [
+            {
+              "slug": "beside",
+              "name": "Beside",
+              "usd": 99,
+              "plan": "Beside Phone Unlimited"
+            },
+            {
+              "slug": "quo",
+              "name": "Quo Sona",
+              "usd": 145.5,
+              "plan": "Sona credits Tier 4"
+            },
+            {
+              "slug": "nextiva",
+              "name": "Nextiva XBert",
+              "usd": 313,
+              "plan": "XBert Premium"
+            }
+          ]
+        },
+        {
+          "calls": 1000,
+          "priced": 4,
+          "median": 702,
+          "perCall": 0.7,
+          "lowest": [
+            {
+              "slug": "beside",
+              "name": "Beside",
+              "usd": 99,
+              "plan": "Beside Phone Unlimited"
+            },
+            {
+              "slug": "quo",
+              "name": "Quo Sona",
+              "usd": 398,
+              "plan": "Sona credits Tier 5"
+            },
+            {
+              "slug": "nextiva",
+              "name": "Nextiva XBert",
+              "usd": 1006,
+              "plan": "XBert Premium"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "ratio300": 6.26,
+  "features": [
+    {
+      "label": "State they book appointments",
+      "n": 14,
+      "of": 15,
+      "pct": 93
+    },
+    {
+      "label": "State they transfer a caller to a person live",
+      "n": 15,
+      "of": 15,
+      "pct": 100
+    },
+    {
+      "label": "State they text the caller",
+      "n": 14,
+      "of": 15,
+      "pct": 93
+    },
+    {
+      "label": "Let you keep your current number",
+      "n": 15,
+      "of": 15,
+      "pct": 100
+    },
+    {
+      "label": "Offer a free trial",
+      "n": 14,
+      "of": 15,
+      "pct": 93
+    },
+    {
+      "label": "State no setup fee",
+      "n": 9,
+      "of": 15,
+      "pct": 60
+    }
+  ],
+  "systems": [
+    {
+      "slug": "appfolio",
+      "name": "AppFolio",
+      "vendors": 1
+    },
+    {
+      "slug": "yardi",
+      "name": "Yardi",
+      "vendors": 1
+    }
+  ],
+  "emergency": {
+    "call": "a tenant's leak at 2am",
+    "read": 35,
+    "silent": 2,
+    "counts": [
+      {
+        "action": "transfer",
+        "label": "Puts the caller through",
+        "n": 25
+      },
+      {
+        "action": "dispatch",
+        "label": "Dispatches the on-call tech",
+        "n": 5
+      },
+      {
+        "action": "notify",
+        "label": "Alerts your on-call person",
+        "n": 3
+      },
+      {
+        "action": "book",
+        "label": "Books the first slot",
+        "n": 0
+      },
+      {
+        "action": "message",
+        "label": "Takes a message",
+        "n": 0
+      }
+    ],
+    "checked": "2026-12-02",
+    "page": "/emergency-calls/property-management"
+  },
+  "cheapestNamed": [
+    {
+      "slug": "jodie",
+      "name": "Jodie",
+      "kind": "AI receptionist",
+      "namesTrade": true,
+      "cost": {
+        "100": 49,
+        "300": 49,
+        "1000": 49
+      },
+      "plan300": "Basic",
+      "trial": "7 days free",
+      "books": true,
+      "liveTransfer": true,
+      "checked": "2026-12-08"
+    },
+    {
+      "slug": "automatenexus-voice",
+      "name": "AutomateNexus Voice",
+      "kind": "AI receptionist",
+      "namesTrade": true,
+      "cost": {
+        "100": 49,
+        "300": 89,
+        "1000": 297
+      },
+      "plan300": "Call Catcher",
+      "trial": null,
+      "books": true,
+      "liveTransfer": true,
+      "checked": "2026-12-11"
+    },
+    {
+      "slug": "beside",
+      "name": "Beside",
+      "kind": "Phone system with AI add-on",
+      "namesTrade": true,
+      "cost": {
+        "100": 99,
+        "300": 99,
+        "1000": 99
+      },
+      "plan300": "Beside Phone Unlimited",
+      "trial": "7 days free",
+      "books": true,
+      "liveTransfer": true,
+      "checked": "2026-12-01"
+    },
+    {
+      "slug": "callagentai",
+      "name": "Call Agent AI",
+      "kind": "AI receptionist",
+      "namesTrade": true,
+      "cost": {
+        "100": 120,
+        "300": 144,
+        "1000": 390.1
+      },
+      "plan300": "Phone Growth",
+      "trial": "7 days free",
+      "books": true,
+      "liveTransfer": true,
+      "checked": "2026-12-08"
+    },
+    {
+      "slug": "quo",
+      "name": "Quo Sona",
+      "kind": "Phone system with AI add-on",
+      "namesTrade": true,
+      "cost": {
+        "100": 68,
+        "300": 145.5,
+        "1000": 398
+      },
+      "plan300": "Sona credits Tier 4",
+      "trial": "7 days free",
+      "books": null,
+      "liveTransfer": true,
+      "checked": "2026-11-30"
+    },
+    {
+      "slug": "rosie",
+      "name": "Rosie",
+      "kind": "AI receptionist",
+      "namesTrade": true,
+      "cost": {
+        "100": 149,
+        "300": 149,
+        "1000": null
+      },
+      "plan300": "Scale",
+      "trial": "7 days free",
+      "books": true,
+      "liveTransfer": true,
+      "checked": "2026-11-30"
+    },
+    {
+      "slug": "virtual-reception-ai",
+      "name": "Virtual Reception",
+      "kind": "AI receptionist",
+      "namesTrade": true,
+      "cost": {
+        "100": 149,
+        "300": 149,
+        "1000": null
+      },
+      "plan300": "Business",
+      "trial": "7 days free",
+      "books": true,
+      "liveTransfer": true,
+      "checked": "2026-12-08"
+    },
+    {
+      "slug": "upfirst",
+      "name": "Upfirst",
+      "kind": "AI receptionist",
+      "namesTrade": true,
+      "cost": {
+        "100": 69.95,
+        "300": 159.95,
+        "1000": 579
+      },
+      "plan300": "Pro",
+      "trial": "14 days free",
+      "books": true,
+      "liveTransfer": true,
+      "checked": "2026-11-30"
+    },
+    {
+      "slug": "lobbystack",
+      "name": "LobbyStack",
+      "kind": "AI receptionist",
+      "namesTrade": true,
+      "cost": {
+        "100": 60,
+        "300": 172,
+        "1000": 550
+      },
+      "plan300": "Pro",
+      "trial": "14 days free",
+      "books": true,
+      "liveTransfer": true,
+      "checked": "2026-12-09"
+    },
+    {
+      "slug": "marlie-ai",
+      "name": "Marlie AI",
+      "kind": "AI receptionist",
+      "namesTrade": true,
+      "cost": {
+        "100": 66.5,
+        "300": 199,
+        "1000": 649
+      },
+      "plan300": "Pro",
+      "trial": "14 days free",
+      "books": true,
+      "liveTransfer": true,
+      "checked": "2026-12-01"
+    },
+    {
+      "slug": "zeeg",
+      "name": "Zeeg",
+      "kind": "AI receptionist",
+      "namesTrade": true,
+      "cost": {
+        "100": 119,
+        "300": 239,
+        "1000": 599
+      },
+      "plan300": "Package M",
+      "trial": "14 days free",
+      "books": true,
+      "liveTransfer": true,
+      "checked": "2026-12-08"
+    },
+    {
+      "slug": "my-ai-front-desk",
+      "name": "My AI Front Desk",
+      "kind": "AI receptionist",
+      "namesTrade": true,
+      "cost": {
+        "100": 124,
+        "300": 274,
+        "1000": 799
+      },
+      "plan300": "Business-in-a-Box",
+      "trial": "7 days free",
+      "books": true,
+      "liveTransfer": true,
+      "checked": "2026-11-30"
+    }
+  ],
+  "live": [
+    {
+      "slug": "receptionhq",
+      "name": "ReceptionHQ",
+      "kind": "AI + human receptionists",
+      "namesTrade": false,
+      "cost": {
+        "100": 90,
+        "300": 270,
+        "1000": 2015
+      },
+      "plan300": "MyAI Receptionist 300",
+      "trial": "7 days free",
+      "books": true,
+      "liveTransfer": true,
+      "checked": "2026-12-10"
+    },
+    {
+      "slug": "go-answer",
+      "name": "Go Answer",
+      "kind": "AI + human receptionists",
+      "namesTrade": true,
+      "cost": {
+        "100": 149,
+        "300": 299,
+        "1000": 999
+      },
+      "plan300": "Scale (AI receptionist)",
+      "trial": "14 days free",
+      "books": true,
+      "liveTransfer": true,
+      "checked": "2026-12-08"
+    },
+    {
+      "slug": "smith-ai",
+      "name": "Smith.ai",
+      "kind": "AI + human receptionists",
+      "namesTrade": false,
+      "cost": {
+        "100": 212.5,
+        "300": 500,
+        "1000": 2019
+      },
+      "plan300": "AI-first Pro (300 calls)",
+      "trial": null,
+      "books": true,
+      "liveTransfer": true,
+      "checked": "2026-11-30"
+    },
+    {
+      "slug": "moneypenny",
+      "name": "Moneypenny",
+      "kind": "AI + human receptionists",
+      "namesTrade": false,
+      "cost": {
+        "100": 199,
+        "300": 529.5,
+        "1000": 1620
+      },
+      "plan300": "AI Receptionist 250 calls",
+      "trial": null,
+      "books": true,
+      "liveTransfer": true,
+      "checked": "2026-12-08"
+    },
+    {
+      "slug": "answering-service-care",
+      "name": "Answering Service Care",
+      "kind": "AI + human receptionists",
+      "namesTrade": false,
+      "cost": {
+        "100": 210,
+        "300": 585,
+        "1000": 1950
+      },
+      "plan300": "AI Enterprise",
+      "trial": null,
+      "books": null,
+      "liveTransfer": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "slug": "signius",
+      "name": "Signius Communications",
+      "kind": "Live answering service",
+      "namesTrade": true,
+      "cost": {
+        "100": 373.75,
+        "300": 1123.75,
+        "1000": 3748.75
+      },
+      "plan300": "Premier",
+      "trial": null,
+      "books": true,
+      "liveTransfer": true,
+      "checked": "2026-12-08"
+    },
+    {
+      "slug": "map-communications",
+      "name": "MAP Communications",
+      "kind": "Live answering service",
+      "namesTrade": true,
+      "cost": {
+        "100": 403,
+        "300": 1161,
+        "1000": 3849
+      },
+      "plan300": "Premium",
+      "trial": "7 days free",
+      "books": true,
+      "liveTransfer": true,
+      "checked": "2026-12-08"
+    },
+    {
+      "slug": "specialty-answering-service",
+      "name": "Specialty Answering Service",
+      "kind": "Live answering service",
+      "namesTrade": true,
+      "cost": {
+        "100": 384.2,
+        "300": 1185,
+        "1000": 3524
+      },
+      "plan300": "500 Minute",
+      "trial": "14 days free",
+      "books": true,
+      "liveTransfer": true,
+      "checked": "2026-12-08"
+    },
+    {
+      "slug": "patlive",
+      "name": "PATLive",
+      "kind": "Live answering service",
+      "namesTrade": false,
+      "cost": {
+        "100": 479,
+        "300": 1475,
+        "1000": 4299
+      },
+      "plan300": "Live Call Answering: 500 minutes",
+      "trial": "14 days free",
+      "books": true,
+      "liveTransfer": true,
+      "checked": "2026-12-01"
+    },
+    {
+      "slug": "davinci-virtual",
+      "name": "Davinci Virtual",
+      "kind": "Live answering service",
+      "namesTrade": false,
+      "cost": {
+        "100": 566.5,
+        "300": 1616.5,
+        "1000": 5291.5
+      },
+      "plan300": "Business 50",
+      "trial": null,
+      "books": true,
+      "liveTransfer": true,
+      "checked": "2026-12-08"
+    },
+    {
+      "slug": "posh",
+      "name": "Posh Virtual Receptionists",
+      "kind": "AI + human receptionists",
+      "namesTrade": true,
+      "cost": {
+        "100": 630,
+        "300": 1755,
+        "1000": 5700
+      },
+      "plan300": "Lavish AI (mixed minutes)",
+      "trial": "7 days free",
+      "books": true,
+      "liveTransfer": true,
+      "checked": "2026-12-08"
+    },
+    {
+      "slug": "abby-connect",
+      "name": "Abby Connect",
+      "kind": "AI + human receptionists",
+      "namesTrade": true,
+      "cost": {
+        "100": 1380,
+        "300": null,
+        "1000": null
+      },
+      "plan300": null,
+      "trial": "14 days free",
+      "books": true,
+      "liveTransfer": true,
+      "checked": "2026-11-30"
+    },
+    {
+      "slug": "ruby",
+      "name": "Ruby",
+      "kind": "Live answering service",
+      "namesTrade": false,
+      "cost": {
+        "100": 1725,
+        "300": null,
+        "1000": null
+      },
+      "plan300": null,
+      "trial": null,
+      "books": true,
+      "liveTransfer": null,
+      "checked": "2026-11-30"
+    }
+  ],
+  "onRequest": [
+    {
+      "slug": "answerfirst",
+      "name": "AnswerFirst",
+      "kind": "Live answering service"
+    },
+    {
+      "slug": "answerconnect",
+      "name": "AnswerConnect",
+      "kind": "Live answering service"
+    },
+    {
+      "slug": "answernet",
+      "name": "AnswerNet",
+      "kind": "AI + human receptionists"
+    },
+    {
+      "slug": "answerforce",
+      "name": "AnswerForce",
+      "kind": "Live answering service"
+    },
+    {
+      "slug": "nexa",
+      "name": "Nexa Receptionists",
+      "kind": "AI + human receptionists"
+    }
+  ],
+  "roi": {
+    "unit": "leasing or owner inquiry",
+    "missedPerWeek": 12,
+    "missedPerMonth": 52,
+    "bookingRatePct": 25,
+    "avgTicketUsd": 900,
+    "bookedPerMonth": 13,
+    "atRiskUsd": 11700,
+    "aiCoversIn": 0.21,
+    "liveCoversIn": 1.29,
+    "whyCallsMiss": "Managers are on property walk-throughs and showings when prospective tenants, owners, and after-hours maintenance emergencies call.",
+    "calculator": "/missed-call-calculator/property-management"
+  },
+  "doi": "10.5281/zenodo.24715553",
+  "page": "/for/property-management",
+  "findings": [
+    "At 300 calls a month (about 900 minutes), the median AI receptionist that names property managers on its own pages costs $186 ($0.62 a call); the median live answering service that names property managers on its own pages costs $1,161 ($3.87 a call), 6.3 times as much.",
+    "AI receptionists backed by human receptionists sit between the two: a median of $515 at 300 calls (6 priced).",
+    "The lowest AI receptionist prices at 300 calls among those naming property managers: Jodie $49, AutomateNexus Voice $89, Call Agent AI $144.",
+    "93% of the 15 AI receptionists naming property managers state they book appointments, and 100% state they can put a caller through to a person live.",
+    "The systems the trade books into that the most services state they connect to: AppFolio (1), Yardi (1).",
+    "For a tenant's leak at 2am, 25 of the 35 services whose pages we read on urgent calls say they put the caller through to a person; 2 say nothing specific about urgent calls.",
+    "With the calculator's starting assumptions (a $900 leasing or owner inquiry, 12 missed calls a week), missed calls carry about $11,700 a month; the median AI receptionist at 300 calls costs less than one leasing or owner inquiry a month."
+  ]
+}

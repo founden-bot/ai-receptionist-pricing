@@ -68,6 +68,9 @@ beside,1000,3,99,Beside Phone Unlimited,Beside Phone Unlimited: $99 a month (no 
 bland-ai,100,3,42,Start,Start: no monthly fee plus 300 minutes at $0.14,"Plus the phone line, billed separately on your own carrier or Bland's at pass-through cost.",https://www.bland.ai/pricing
 bland-ai,300,3,126,Start,Start: no monthly fee plus 900 minutes at $0.14,"Plus the phone line, billed separately on your own carrier or Bland's at pass-through cost.",https://www.bland.ai/pricing
 bland-ai,1000,3,420,Start,"Start: no monthly fee plus 3,000 minutes at $0.14","Plus the phone line, billed separately on your own carrier or Bland's at pass-through cost.",https://www.bland.ai/pricing
+booking-pro-ai,100,3,151.5,Essential,"Essential: $89 a month with 50 minutes included, plus 250 extra minutes at $0.25",,https://bookingpro.ai/pricing/
+booking-pro-ai,300,3,301.5,Essential,"Essential: $89 a month with 50 minutes included, plus 850 extra minutes at $0.25",,https://bookingpro.ai/pricing/
+booking-pro-ai,1000,3,826.5,Essential,"Essential: $89 a month with 50 minutes included, plus 2,950 extra minutes at $0.25",,https://bookingpro.ai/pricing/
 bookingbee,100,3,,,not computable from published prices,,https://www.bookingbee.ai/pricing
 bookingbee,300,3,,,not computable from published prices,,https://www.bookingbee.ai/pricing
 bookingbee,1000,3,,,not computable from published prices,,https://www.bookingbee.ai/pricing
@@ -98,6 +101,9 @@ callrail,1000,3,1100,Voice Assist (AI receptionist),"Voice Assist (AI receptioni
 callsetter-ai,100,3,497,Starter,Starter: $497 a month (600 minutes included),,https://callsetter.ai/pricing
 callsetter-ai,300,3,587,Starter,"Starter: $497 a month with 600 minutes included, plus 300 extra minutes at $0.30",,https://callsetter.ai/pricing
 callsetter-ai,1000,3,1217,Starter,"Starter: $497 a month with 600 minutes included, plus 2,400 extra minutes at $0.30",,https://callsetter.ai/pricing
+callsphere,100,3,64,Answer,"Answer: $19 a month with 0 minutes included, plus 300 extra minutes at $0.15",,https://callsphere.ai/pricing
+callsphere,300,3,154,Answer,"Answer: $19 a month with 0 minutes included, plus 900 extra minutes at $0.15",,https://callsphere.ai/pricing
+callsphere,1000,3,469,Answer,"Answer: $19 a month with 0 minutes included, plus 3,000 extra minutes at $0.15",,https://callsphere.ai/pricing
 clerx,100,3,,,not computable from published prices,,https://www.clerx.ai/pricing
 clerx,300,3,,,not computable from published prices,,https://www.clerx.ai/pricing
 clerx,1000,3,,,not computable from published prices,,https://www.clerx.ai/pricing
@@ -239,6 +245,9 @@ merrows,1000,3,1048,Scale with Voice add-on,"Scale with Voice add-on: $1,048 a m
 moneypenny,100,3,199,AI Receptionist 100 calls,AI Receptionist 100 calls: $199 a month (100 calls included),,https://www.moneypenny.com/us/pricing
 moneypenny,300,3,529.5,AI Receptionist 250 calls,"AI Receptionist 250 calls: $435 a month with 250 calls included, plus 50 extra calls at $1.89",,https://www.moneypenny.com/us/pricing
 moneypenny,1000,3,1620,AI Receptionist 500 calls,"AI Receptionist 500 calls: $775 a month with 500 calls included, plus 500 extra calls at $1.69",,https://www.moneypenny.com/us/pricing
+moosecrm,100,3,69,Starter,Starter: $69 a month (300 minutes included),,https://moosecrm.com/pricing
+moosecrm,300,3,,,not computable from published prices,,https://moosecrm.com/pricing
+moosecrm,1000,3,,,not computable from published prices,,https://moosecrm.com/pricing
 my-ai-front-desk,100,3,124,Business-in-a-Box,"Business-in-a-Box: $99 a month with 200 minutes included, plus 100 extra minutes at $0.25",,https://www.myaifrontdesk.com/pricing
 my-ai-front-desk,300,3,274,Business-in-a-Box,"Business-in-a-Box: $99 a month with 200 minutes included, plus 700 extra minutes at $0.25",,https://www.myaifrontdesk.com/pricing
 my-ai-front-desk,1000,3,799,Business-in-a-Box,"Business-in-a-Box: $99 a month with 200 minutes included, plus 2,800 extra minutes at $0.25",,https://www.myaifrontdesk.com/pricing
@@ -272,6 +281,9 @@ ooma,1000,3,,,not computable from published prices,,https://www.ooma.com/small-b
 opencall-ai,100,3,,,not computable from published prices,,https://opencall.ai
 opencall-ai,300,3,,,not computable from published prices,,https://opencall.ai
 opencall-ai,1000,3,,,not computable from published prices,,https://opencall.ai
+orangechat,100,3,149,Growth,"Growth: $149 a month (1,100 minutes included)",,https://orangechat.ai/pricing
+orangechat,300,3,149,Growth,"Growth: $149 a month (1,100 minutes included)",,https://orangechat.ai/pricing
+orangechat,1000,3,,,not computable from published prices,,https://orangechat.ai/pricing
 outboundcalls-ai,100,3,219,Pro,Pro: $219 a month (880 minutes included),,https://outboundcalls.ai/pricing
 outboundcalls-ai,300,3,,,not computable from published prices,,https://outboundcalls.ai/pricing
 outboundcalls-ai,1000,3,,,not computable from published prices,,https://outboundcalls.ai/pricing

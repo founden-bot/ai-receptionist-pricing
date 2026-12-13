@@ -194,6 +194,7 @@ bland-ai,cal-com,Cal.com,native,"Salesforce, HubSpot, Cal.com, Calendly, Notion,
 bland-ai,calendly,Calendly,native,"Salesforce, HubSpot, Cal.com, Calendly, Notion, and Slack connect from Bland's dashboard.",https://www.bland.ai/solutions/ai-receptionist
 bland-ai,,Twilio / SIP trunks,native,"Bland integrates with your existing Twilio account, with SIP trunks from any contact-center or telephony provider",https://www.bland.ai/pricing
 bland-ai,,REST API and webhooks,api,Anything else connects through Bland's REST API and webhooks,https://www.bland.ai/solutions/ai-receptionist
+booking-pro-ai,google-calendar,Google Calendar,native,Google Calendar read and write access for appointment sync.,https://bookingpro.ai/privacy/
 bookingbee,vagaro,Vagaro,native,Vagaro | Salon | Spa | BookingBee answers every call and books appointments directly into your Vagaro calendar.,https://www.bookingbee.ai/integrations
 bookingbee,boulevard,Boulevard,native,Boulevard | Calls and texts turn into Boulevard appointments,https://www.bookingbee.ai/integrations
 bookingbee,mindbody,Mindbody,native,Mindbody | Treatments booked into Mindbody while your team stays with the client in the room.,https://www.bookingbee.ai/integrations
@@ -555,6 +556,7 @@ moneypenny,salesforce,Salesforce,unclear,"Your AI Receptionist schedules appoint
 moneypenny,,Dynamics 365,unclear,"Your AI Receptionist schedules appointments and plugs into the tools you already use, from Calendly and Google Calendar to HubSpot, Salesforce and Dynamics 365. Through native integrations, Zapier or a direct link, new inquiries are captured, appointments get booked and your pipeline keeps moving.",https://www.moneypenny.com/us/ai-receptionist
 moneypenny,,Microsoft Teams,native,Our amazing people transfer customers calling your business through to you and colleagues via Microsoft Teams for seamless connectivity.,https://www.moneypenny.com/us/microsoft-teams
 moneypenny,zapier,Zapier,zapier,"Through native integrations, Zapier or a direct link, new inquiries are captured, appointments get booked and your pipeline keeps moving.",https://www.moneypenny.com/us/ai-receptionist
+moosecrm,zapier,Zapier,native,"Google Sheets, Zapier and API leads followed up by AI.",https://moosecrm.com/pricing
 my-ai-front-desk,hubspot,HubSpot,native,Push qualified leads and conversation history into HubSpot contacts and deals. / A two-way contact sync.,https://www.myaifrontdesk.com/integrations
 my-ai-front-desk,gohighlevel,GoHighLevel,native,Native GoHighLevel sync for agencies running outreach and nurture in HighLevel.,https://www.myaifrontdesk.com/integrations
 my-ai-front-desk,google-calendar,Google Calendar,native,Read availability and book events directly on Google Calendar during the call or chat.,https://www.myaifrontdesk.com/integrations
@@ -679,6 +681,7 @@ opencall-ai,athenahealth,athenahealth,native,"Books appointments, verifies insur
 opencall-ai,eclinicalworks,eClinicalWorks,native,"Schedules appointments, refills prescriptions, and processes lab result inquiries through the EMR.",https://opencall.ai
 opencall-ai,google-calendar,Google Calendar,unclear,"Conveniently organize and adjust Google Calendar events as you speak, syncing your agenda instantly with client commitments.",https://opencall.ai
 opencall-ai,,Gmail,unclear,"Send and receive emails with your agent. Communicate with customers, clients and patients.",https://opencall.ai
+orangechat,google-calendar,Google Calendar,native,Google Calendar booking and availability included on Growth and Pro plans.,https://orangechat.ai/pricing
 patlive,calendly,Calendly,native,Automated scheduling software that works with your apps Integration: Native,https://www.patlive.com/platform/integrations/
 patlive,google-calendar,Google Calendar,native,Calendar service for managing events and availability. Integration: Native,https://www.patlive.com/platform/integrations/
 patlive,,AppointmentPlus,native,Appointment scheduling software for appointment-based businesses. Integration: Native,https://www.patlive.com/platform/integrations/
