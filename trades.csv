@@ -313,6 +313,22 @@ elevenlabs-agents,medical,"Always-on, HIPAA-compliant medical call answering ser
 elevenlabs-agents,legal,"Never miss a client call. Our AI voice agents deliver professional, on-brand answering for law firms, handling intake, scheduling, payments, and follow-ups",https://elevenlabs.io/agents/law-firm-answering-service
 elevenlabs-agents,real_estate,"AI-powered answering service for real estate professionals that captures every call, qualifies leads, and delivers 24/7 availability",https://elevenlabs.io/agents/real-estate-answering-service
 elevenlabs-agents,auto,"Try our Auto Repair Shops AI answering service demo and call to hear a calm virtual receptionist handle scheduling, shop info, and urgent triage",https://elevenlabs.io/ai-answering-service/auto-repair-shops
+frontivo,dental,"24/7 AI answering service for dental offices: books cleanings and new patients, answers insurance questions. No HIPAA BAA. From $99/mo. 14-day free trial.",https://frontivo.io/industries
+frontivo,medical,"24/7 AI answering service for medical offices: books appointments, answers hours and insurance questions. No HIPAA BAA. From $99/mo. 14-day free trial.",https://frontivo.io/industries
+frontivo,med_spa,"24/7 AI receptionist for med spas: books consultations and treatments, shares prices and prep from your menu, never gives medical advice. From $99/mo.",https://frontivo.io/industries
+frontivo,hvac,"24/7 AI answering service for HVAC companies: flags no-heat and no-cool emergencies, books service calls on your calendar. From $99/mo. 14-day free trial.",https://frontivo.io/industries
+frontivo,plumbing,"24/7 AI answering service for plumbers: triages burst pipes, quotes your call-out fee, books jobs on your calendar. From $99/mo. 14-day free trial, no card.",https://frontivo.io/industries
+frontivo,electrical,"Frontivo.io answers electrical calls 24/7, gives safety guidance on sparks and outages, qualifies panel and EV-charger jobs, and books them on your calendar.",https://frontivo.io/industries
+frontivo,roofing,"Frontivo.io answers roofing calls 24/7, handles storm-surge volume, qualifies leak and insurance-claim leads, and books inspections on your calendar.",https://frontivo.io/industries
+frontivo,home_services,"Frontivo.io answers handyman calls 24/7, writes up each job list, checks it against the work you do, quotes your rates and books the visit on your calendar.",https://frontivo.io/industries
+frontivo,legal,"24/7 AI answering service for law firms: structured client intake, consultation booking, urgent-matter flags, no legal advice. From $99/mo. 14-day free trial.",https://frontivo.io/industries
+frontivo,salon_spa,"Frontivo.io answers salon and barbershop calls 24/7, books by service, notes the requested stylist, explains prices and deposits and fills last-minute gaps.",https://frontivo.io/industries
+frontivo,veterinary,"Frontivo.io answers calls to your vet clinic 24/7, books wellness and sick visits, answers pet owner questions and gives emergency callers your ER details.",https://frontivo.io/industries
+frontivo,auto,"AI answering service for auto repair shops: Frontivo.io answers auto repair calls 24/7, books service appointments, answers price and status questions, and frees your advisors for the counter.",https://frontivo.io/industries
+frontivo,real_estate,"Real estate answering service run by AI: answers calls and chats 24/7, qualifies buyers and sellers, books showings and valuations and alerts you to hot leads.",https://frontivo.io/industries
+frontivo,restaurants,"Frontivo.io answers restaurant calls 24/7: hours, menu, dietary and parking questions, reservations and large-party requests, so staff can focus on guests.",https://frontivo.io/industries
+frontivo,property_management,"Property management answering service run by AI: answers tenant, owner and leasing calls 24/7, flags maintenance emergencies, books showings and logs requests.",https://frontivo.io/industries
+frontivo,insurance,"Frontivo.io answers calls to your insurance agency 24/7, qualifies quote requests, books reviews, takes claim and policy-change messages. Try it free.",https://frontivo.io/industries
 go-answer,hvac,Round-the-Clock Excellence: Optimize Your Business with Go Answer’s HVAC Answering Service Solutions,https://www.goanswer.io/hvac-answering-service
 go-answer,plumbing,Does my plumbing business need an answering service?,https://www.goanswer.io/plumbing-answering-service
 go-answer,medical,The Ultimate Guide to Medical Answering Services,https://www.goanswer.io/medical-answering-service
@@ -650,6 +666,8 @@ ooma,medical,"Private Healthcare Practice (5-10 Employees): A busy three-physici
 ooma,property_management,"National Portfolio Property Management Firm ... The enterprise rolls out Ooma AI Receptionist across all properties to standardize call answering, route leasing calls to centralized teams, log maintenance requests automatically, and provide after-hours support.",https://www.ooma.com/small-business-phone-systems/ai-answering-service-ai-receptionist/
 opencall-ai,dental,"OpenCall connects natively to Dentrix, Athena, Eaglesoft, eClinicalWorks, and more.",https://opencall.ai
 opencall-ai,medical,"OpenCall replaces your high-churn call center roles with AI agents that answer calls and texts, follow your workflows, and connect directly to your system.",https://opencall.ai
+openvbx,medical,Healthcare Phone System with Patient Texting and an AI Receptionist,https://openvbx.app/clinics-healthcare/
+openvbx,real_estate,Real estate Call new buyer leads within a minute and book viewings.,https://openvbx.app/ai-voice-agent/
 orangechat,home_services,Join hundreds of service businesses who trust OrangeChat to handle their calls 24/7.,https://orangechat.ai/pricing
 orangechat,hvac,"Service businesses including HVAC, plumbing, roofing, clinics, and local trades.",https://orangechat.ai/
 orangechat,plumbing,"Service businesses including HVAC, plumbing, roofing, clinics, and local trades.",https://orangechat.ai/

@@ -324,6 +324,54 @@ elevenlabs-agents,hubspot,HubSpot,native,"Integrating HubSpot with conversationa
 elevenlabs-agents,zendesk,Zendesk,native,Integrating conversational AI with Zendesk enhances customer support through automated responses and 24/7 service.,https://elevenlabs.io/conversational-ai
 elevenlabs-agents,zapier,Zapier,zapier,"connect to over 8,000+ apps, including Gmail, Slack, and Salesforce",https://elevenlabs.io/conversational-ai
 elevenlabs-agents,,Twilio / SIP trunk,native,"If you connect your own provider, such as Twilio or a SIP trunk, it bills you directly.",https://elevenlabs.io/pricing/agents
+frontivo,google-calendar,Google Calendar,native,Google Calendar Bookings go straight into Google Calendar Direct connection Every plan,https://frontivo.io/integrations
+frontivo,outlook,Outlook Calendar,native,Outlook Calendar Bookings go straight into Outlook Direct connection Every plan,https://frontivo.io/integrations
+frontivo,cal-com,Cal.com,native,"Cal.com Your AI books here, using its real open times Direct connection Every plan",https://frontivo.io/integrations
+frontivo,,Wix Bookings,native,"Wix Bookings Your AI books here, using its real open times Direct connection Every plan",https://frontivo.io/integrations
+frontivo,calendly,Calendly,unclear,Calendly Your AI shares your Calendly booking page Shares your booking link Every plan,https://frontivo.io/integrations
+frontivo,acuity-scheduling,Acuity Scheduling,unclear,Acuity Scheduling Your AI shares your Acuity booking page Shares your booking link Every plan,https://frontivo.io/integrations
+frontivo,square-appointments,Square Appointments,unclear,Square Appointments Your AI shares your Square booking page Shares your booking link Every plan,https://frontivo.io/integrations
+frontivo,fresha,Fresha,unclear,Fresha Your AI shares your Fresha booking page Shares your booking link Every plan,https://frontivo.io/integrations
+frontivo,vagaro,Vagaro,unclear,Vagaro Your AI shares your Vagaro booking page Shares your booking link Every plan,https://frontivo.io/integrations
+frontivo,mindbody,Mindbody,unclear,Mindbody Your AI shares your Mindbody booking page Shares your booking link Every plan,https://frontivo.io/integrations
+frontivo,jane-app,Jane App,unclear,Jane App Your AI shares your Jane booking page Shares your booking link Every plan,https://frontivo.io/integrations
+frontivo,cliniko,Cliniko,unclear,Cliniko Your AI shares your Cliniko booking page Shares your booking link Every plan,https://frontivo.io/integrations
+frontivo,,Principle Dental,unclear,Principle Dental Your AI shares your Principle booking page Shares your booking link Every plan,https://frontivo.io/integrations
+frontivo,,ZenMaid,unclear,ZenMaid Your AI shares your ZenMaid booking form Shares your booking link Every plan,https://frontivo.io/integrations
+frontivo,opentable,OpenTable,unclear,OpenTable Your AI shares your OpenTable page Shares your booking link Every plan,https://frontivo.io/integrations
+frontivo,hubspot,HubSpot,native,HubSpot New leads and bookings go to HubSpot Direct connection Growth,https://frontivo.io/integrations
+frontivo,pipedrive,Pipedrive,native,Pipedrive New leads and bookings go to Pipedrive Direct connection Growth,https://frontivo.io/integrations
+frontivo,gohighlevel,GoHighLevel,native,GoHighLevel New leads and bookings go to GoHighLevel Direct connection Growth,https://frontivo.io/integrations
+frontivo,jobber,Jobber,zapier,Jobber New leads become Jobber clients Via Zapier Growth,https://frontivo.io/integrations
+frontivo,housecall-pro,Housecall Pro,zapier,Housecall Pro New leads become Housecall Pro customers Via Zapier Growth,https://frontivo.io/integrations
+frontivo,servicetitan,ServiceTitan,zapier,ServiceTitan New leads go to ServiceTitan Via Zapier Growth,https://frontivo.io/integrations
+frontivo,clio,Clio,zapier,Clio New enquiries become Clio contacts Via Zapier Growth,https://frontivo.io/integrations
+frontivo,follow-up-boss,Follow Up Boss,zapier,Follow Up Boss New leads go to Follow Up Boss Via Zapier Growth,https://frontivo.io/integrations
+frontivo,salesforce,Salesforce,zapier,Salesforce New leads become Salesforce leads Via Zapier Growth,https://frontivo.io/integrations
+frontivo,zoho-crm,Zoho CRM,zapier,Zoho CRM New leads become Zoho CRM leads Via Zapier Growth,https://frontivo.io/integrations
+frontivo,keap,Keap,zapier,Keap New leads become Keap contacts Via Zapier Growth,https://frontivo.io/integrations
+frontivo,,monday.com,zapier,monday.com New leads become monday.com items Via Zapier Growth,https://frontivo.io/integrations
+frontivo,,Airtable,zapier,Airtable New leads become Airtable records Via Zapier Growth,https://frontivo.io/integrations
+frontivo,,Notion,zapier,Notion New leads go to a Notion database Via Zapier Growth,https://frontivo.io/integrations
+frontivo,,Trello,zapier,Trello A Trello card for every new lead Via Zapier Growth,https://frontivo.io/integrations
+frontivo,slack,Slack,native,Slack Get new leads and bookings in Slack Direct connection Every plan,https://frontivo.io/integrations
+frontivo,,Microsoft Teams,native,Microsoft Teams Get new leads and bookings in Teams Direct connection Every plan,https://frontivo.io/integrations
+frontivo,,Google Chat,native,Google Chat Get new leads and bookings in Google Chat Direct connection Every plan,https://frontivo.io/integrations
+frontivo,,Discord,native,Discord Get new leads and bookings in Discord Direct connection Every plan,https://frontivo.io/integrations
+frontivo,,Telegram,native,Telegram Get new leads and bookings in Telegram Direct connection Every plan,https://frontivo.io/integrations
+frontivo,google-sheets,Google Sheets,native,Google Sheets Every new lead and booking in a sheet Direct connection Every plan,https://frontivo.io/integrations
+frontivo,,Mailchimp,native,Mailchimp New leads join your Mailchimp audience Direct connection Growth,https://frontivo.io/integrations
+frontivo,,Klaviyo,native,Klaviyo New leads join your Klaviyo list Direct connection Growth,https://frontivo.io/integrations
+frontivo,,Shopify,native,"Shopify Order tracking, prices and stock from Shopify Direct connection Every plan",https://frontivo.io/integrations
+frontivo,,WooCommerce,native,"WooCommerce Orders, prices and stock from WooCommerce Direct connection Every plan",https://frontivo.io/integrations
+frontivo,,Wix Stores,native,"Wix Stores Orders, prices and stock from Wix Stores Direct connection Every plan",https://frontivo.io/integrations
+frontivo,,QuickBooks Online,zapier,QuickBooks Online New leads become QuickBooks customers Via Zapier Growth,https://frontivo.io/integrations
+frontivo,,Xero,zapier,Xero New leads become Xero contacts Via Zapier Growth,https://frontivo.io/integrations
+frontivo,,Stripe,zapier,Stripe New leads become Stripe customers Via Zapier Growth,https://frontivo.io/integrations
+frontivo,,PayPal,zapier,PayPal A draft PayPal invoice for each booking Via Zapier Growth,https://frontivo.io/integrations
+frontivo,zapier,Zapier,api,"Zapier Connect thousands of apps, no code Webhooks & API Growth",https://frontivo.io/integrations
+frontivo,make,Make,api,Make Send leads and bookings into Make Webhooks & API Growth,https://frontivo.io/integrations
+frontivo,,Webhooks and API,api,"Webhooks Send events to your own software, instantly Webhooks & API Growth",https://frontivo.io/integrations
 go-answer,zapier,Zapier,zapier,Connect our answering service with your systems seamlessly. API and Zapier simplify workflows.,https://www.goanswer.io/integrations
 go-answer,servicetitan,ServiceTitan,unclear,"CRM platforms like ServiceTitan, Housecall Pro, Workiz, and Zapier",https://www.goanswer.io/hvac-answering-service
 go-answer,housecall-pro,Housecall Pro,unclear,"CRM platforms like ServiceTitan, Housecall Pro, Workiz, and Zapier",https://www.goanswer.io/hvac-answering-service
@@ -355,7 +403,7 @@ heyy,,Calendars,native,"Works with the tools you already use: Shopify, WhatsApp 
 heyy,,Twilio,native,"SMS in Heyy runs on Twilio: you bring a Twilio phone number and account, and Heyy handles inbound and outbound texting through the same Inbox as WhatsApp, Instagram, Messenger, and Live Chat.",https://docs.heyy.io/help/messaging-channels/sms/getting-started
 heyy,,REST API & Webhooks,api,"Calls an external HTTP API when the automation runs. Use this to integrate with your own systems (e.g. CRM, ticketing, webhooks) or to fetch data for use in later steps.",https://docs.heyy.io/help/automations/apps-actions
 hostie-ai,opentable,OpenTable,native,"Hostie’s virtual concierge can book, modify, or cancel reservations directly in OpenTable, all through natural conversations over the phone or via text.",https://hostie.ai/integration
-hostie-ai,,Tripleseat,native,"Capture private dining and event inquiries by phone or text with Hostie. Send qualified guest details straight to Tripleseat, even after hours.",https://hostie.ai/integration
+hostie-ai,tripleseat,Tripleseat,native,"Capture private dining and event inquiries by phone or text with Hostie. Send qualified guest details straight to Tripleseat, even after hours.",https://hostie.ai/integration
 hostie-ai,,Perfect Venue,native,"Hostie answers event inquiries by phone and text, captures guest details, and sends qualified leads to Perfect Venue so your team can follow up.",https://hostie.ai/integration
 hostie-ai,resy,Resy,native,Our integration lets you capture new reservations over the phone. We'll automatically manage and cancel reservations for you too!,https://hostie.ai/integration
 hostie-ai,tock,Tock,native,Tock is a reservation and event booking platform for restaurants and hospitality businesses. Our integration lets you capture new reservations over the phone.,https://hostie.ai/integration
@@ -402,7 +450,7 @@ markate-kate,,Markate CRM,native,Kate AI instantly saves customer details in Mar
 markate-kate,,Google Calendar / iCloud,native,Automatically export your Markate calendar with Google or iCloud,https://www.markate.com/pricing
 markate-kate,,Google Contacts,native,Integrate Markate with Google Contacts,https://www.markate.com/pricing
 markate-kate,zapier,Zapier,zapier,Connect Markate with hundreds of other apps via Zapier,https://www.markate.com/pricing
-markate-kate,,NiceJob,api,Generate more reviews with NiceJob integration,https://www.markate.com/pricing
+markate-kate,nicejob,NiceJob,api,Generate more reviews with NiceJob integration,https://www.markate.com/pricing
 markate-kate,,Responsibid,api,Automate bidding and follow-ups with Responsibid integration,https://www.markate.com/pricing
 markate-kate,square,Square,native,Square users can securely store customer credit cards for seamless future transactions.,https://www.markate.com/pricing
 kea,toast,Toast,native,"With 11+ direct POS integrations, including Toast, Square, Clover, and Olo, you can connect your menu in under 15 minutes and start taking AI orders with tickets printing instantly.",https://kea.ai
@@ -548,6 +596,8 @@ merrows,zendesk,Zendesk,native,"Escalations file Zendesk tickets with the transc
 merrows,,Gorgias,native,Handoffs create Gorgias tickets that carry the complete conversation.,https://www.merrows.ai/en/integrations
 merrows,,Gladly,native,Escalations open Gladly conversations with the full transcript and customer context attached.,https://www.merrows.ai/en/integrations
 merrows,,Kustomer,native,Escalations land on the Kustomer timeline with customer context intact.,https://www.merrows.ai/en/integrations
+millis-ai,make,Make.com,native,Integrate with Make.com for seamless automation.,https://www.millis.ai
+millis-ai,,"Any API (calendars, CRM, SaaS)",api,"Connect to any API - calendars, CRM, SaaS platforms - to make your voice agents more powerful and versatile.",https://www.millis.ai
 moneypenny,calendly,Calendly,unclear,"Your AI Receptionist schedules appointments and plugs into the tools you already use, from Calendly and Google Calendar to HubSpot, Salesforce and Dynamics 365. Through native integrations, Zapier or a direct link, new inquiries are captured, appointments get booked and your pipeline keeps moving.",https://www.moneypenny.com/us/ai-receptionist
 moneypenny,google-calendar,Google Calendar,unclear,"Your AI Receptionist schedules appointments and plugs into the tools you already use, from Calendly and Google Calendar to HubSpot, Salesforce and Dynamics 365. Through native integrations, Zapier or a direct link, new inquiries are captured, appointments get booked and your pipeline keeps moving.",https://www.moneypenny.com/us/ai-receptionist
 moneypenny,,Microsoft Bookings,unclear,"Our system inegrates with preferred booking platforms like Microsoft Bookings, Salesforce, Calendly and more so you can rest assured no appointment is missed.",https://www.moneypenny.com/us/appointment-scheduling-service
@@ -681,6 +731,10 @@ opencall-ai,athenahealth,athenahealth,native,"Books appointments, verifies insur
 opencall-ai,eclinicalworks,eClinicalWorks,native,"Schedules appointments, refills prescriptions, and processes lab result inquiries through the EMR.",https://opencall.ai
 opencall-ai,google-calendar,Google Calendar,unclear,"Conveniently organize and adjust Google Calendar events as you speak, syncing your agenda instantly with client commitments.",https://opencall.ai
 opencall-ai,,Gmail,unclear,"Send and receive emails with your agent. Communicate with customers, clients and patients.",https://opencall.ai
+openvbx,google-calendar,Google Calendar,native,"Share a booking calendar that syncs with Google Calendar and adds Google Meet, Zoom or Microsoft Teams meeting links. Reminders go out automatically, and AI bookings let the voice agent book during a call.",https://openvbx.app/crm-bookings/
+openvbx,,Twilio,native,"OpenVBX works with your own Twilio, Plivo or Telnyx account. Our team can help you set it up and connect it.",https://openvbx.app/pricing/
+openvbx,,Plivo,native,"OpenVBX works with your own Twilio, Plivo or Telnyx account. Our team can help you set it up and connect it.",https://openvbx.app/pricing/
+openvbx,,Telnyx,native,"OpenVBX works with your own Twilio, Plivo or Telnyx account. Our team can help you set it up and connect it.",https://openvbx.app/pricing/
 orangechat,google-calendar,Google Calendar,native,Google Calendar booking and availability included on Growth and Pro plans.,https://orangechat.ai/pricing
 patlive,calendly,Calendly,native,Automated scheduling software that works with your apps Integration: Native,https://www.patlive.com/platform/integrations/
 patlive,google-calendar,Google Calendar,native,Calendar service for managing events and availability. Integration: Native,https://www.patlive.com/platform/integrations/
@@ -756,7 +810,7 @@ revmo,square,Square,native,"Revmo integrates directly with Toast, Olo, Square, O
 revmo,opentable,OpenTable,native,"Revmo integrates directly with Toast, Olo, Square, OpenTable, SevenRooms, Resy, TripleSeat, and major loyalty platforms.",https://revmo.ai/industries/restaurants
 revmo,sevenrooms,SevenRooms,native,"Revmo integrates directly with Toast, Olo, Square, OpenTable, SevenRooms, Resy, TripleSeat, and major loyalty platforms.",https://revmo.ai/industries/restaurants
 revmo,resy,Resy,native,"Revmo integrates directly with Toast, Olo, Square, OpenTable, SevenRooms, Resy, TripleSeat, and major loyalty platforms.",https://revmo.ai/industries/restaurants
-revmo,,TripleSeat,native,"Revmo integrates directly with Toast, Olo, Square, OpenTable, SevenRooms, Resy, TripleSeat, and major loyalty platforms.",https://revmo.ai/industries/restaurants
+revmo,tripleseat,TripleSeat,native,"Revmo integrates directly with Toast, Olo, Square, OpenTable, SevenRooms, Resy, TripleSeat, and major loyalty platforms.",https://revmo.ai/industries/restaurants
 ringcentral,google-calendar,Google Calendar,native,"Calendar integrations: Google, Outlook, Calendly",https://www.ringcentral.com/pricing/ai-receptionist
 ringcentral,outlook,Outlook calendar,native,"Calendar integrations: Google, Outlook, Calendly",https://www.ringcentral.com/pricing/ai-receptionist
 ringcentral,calendly,Calendly,native,"Calendar integrations: Google, Outlook, Calendly",https://www.ringcentral.com/pricing/ai-receptionist
@@ -820,7 +874,7 @@ slang-ai,opentable,OpenTable,native,"This AI-powered integration allows guests t
 slang-ai,sevenrooms,SevenRooms,native,This AI-powered integration empowers guests to make reservations directly over the phone anytime.,https://www.slang.ai/sevenrooms
 slang-ai,resy,Resy,unclear,"This AI-powered integration allows guests to book, modify, and cancel reservations directly over the phone, 24/7.",https://www.slang.ai/resy
 slang-ai,,Yelp Reservations,native,"This AI-powered integration empowers guests to make Yelp reservations directly over the phone, no host needed.",https://www.slang.ai/yelp
-slang-ai,,Tripleseat,native,Slang AI automatically captures the private dining lead and automatically sends it to Tripleseat in real-time.,https://www.slang.ai/tripleseat
+slang-ai,tripleseat,Tripleseat,native,Slang AI automatically captures the private dining lead and automatically sends it to Tripleseat in real-time.,https://www.slang.ai/tripleseat
 slang-ai,,Perfect Venue,native,Slang AI automatically captures the private dining lead and automatically sends it to Perfect Venue in real-time.,https://www.slang.ai/perfect-venue
 slang-ai,,Fishbowl (guest relationship management),native,"Slang AI is partnering with leading Guest Relationship Management platform, Fishbowl, to deliver a powerful new integration",https://www.slang.ai/post/slang-ai-fishbowl-integration
 slang-ai,tock,Tock,unclear,Resy and Tock integrations in development (reach out to learn more),https://www.slang.ai/slang-ai-vs-polyai
@@ -875,7 +929,7 @@ soundhound,mindbody,Mindbody,native,"Integrations with OpenTable, Square Appoint
 soundhound,,ClubReady,native,"Integrations with OpenTable, Square Appointments, Mindbody, ClubReady, Shopify, and more let callers book an appointment or place an order before they hang up.",https://www.soundhound.com/use-cases/front-desk
 soundhound,,Shopify,native,"Integrations with OpenTable, Square Appointments, Mindbody, ClubReady, Shopify, and more let callers book an appointment or place an order before they hang up.",https://www.soundhound.com/use-cases/front-desk
 soundhound,zapier,Zapier (CRM),zapier,push leads and interactions into your CRM through Zapier.,https://www.soundhound.com/use-cases/front-desk
-soundhound,,ChowNow,native,Smart Answering will send them an SMS that routes them to the restaurant’s ChowNow ordering page,https://www.soundhound.com/newsroom/soundhound-joins-forces-with-chownow-to-ensure-restaurants-never-miss-a-call
+soundhound,chownow,ChowNow,native,Smart Answering will send them an SMS that routes them to the restaurant’s ChowNow ordering page,https://www.soundhound.com/newsroom/soundhound-joins-forces-with-chownow-to-ensure-restaurants-never-miss-a-call
 soundhound,toast,Toast,native,"SoundHound joined the Toast Partner Ecosystem, enabling Toast restaurants to deploy voice ordering over phone, kiosk, or drive-thru channels.",https://www.soundhound.com/partners
 soundhound,square,Square (POS),native,"Partners with SoundHound to integrate conversational AI with Square's POS, automating phone ordering for restaurants.",https://www.soundhound.com/partners
 synthflow,salesforce,Salesforce,native,"native connections to Salesforce, HubSpot and Zapier",https://synthflow.ai/pricing
@@ -946,7 +1000,7 @@ voicefleet,open-dental,Open Dental,api,"VoiceFleet uses the Open Dental API to r
 voicefleet,phorest,Phorest,api,"VoiceFleet reads the services, staff and free times for the Phorest branch you connect",https://voicefleet.ai/integrations/phorest
 voicefleet,,ResDiary,api,"Enter your ResDiary API username and password, your microsite name and the channel code.",https://voicefleet.ai/integrations/resdiary
 voicefleet,square-appointments,Square Appointments,api,"It connects through Square's own sign-in and reads the bookable services, team members and open times for the Square location you choose.",https://voicefleet.ai/integrations/square
-voicefleet,,SimplyBook.me,api,VoiceFleet connects to the SimplyBook.me API as one of your staff users and reads your services and free times.,https://voicefleet.ai/integrations/simplybook
+voicefleet,simplybook-me,SimplyBook.me,api,VoiceFleet connects to the SimplyBook.me API as one of your staff users and reads your services and free times.,https://voicefleet.ai/integrations/simplybook
 voicefleet,google-calendar,Google Calendar,native,Let your AI receptionist check availability and book directly into Google Calendar.,https://voicefleet.ai/integrations/google-calendar
 voicefleet,outlook,Microsoft 365 (Outlook),native,Sync bookings to Outlook so callers can schedule while your team stays focused.,https://voicefleet.ai/integrations/microsoft-365
 voicefleet,calendly,Calendly,native,Turn phone calls into confirmed Calendly bookings with fewer back-and-forths.,https://voicefleet.ai/integrations/calendly

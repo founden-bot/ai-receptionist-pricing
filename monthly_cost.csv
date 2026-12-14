@@ -134,6 +134,9 @@ echowin,1000,3,420,Volume,"Volume: $350 a month with 2,500 minutes included, plu
 elevenlabs-agents,100,3,24,Starter,"Starter: $6 a month with 75 minutes included, plus 225 extra minutes at $0.08","Plus the language model you choose and the phone line, both billed at cost.",https://elevenlabs.io/pricing/agents
 elevenlabs-agents,300,3,72,Starter,"Starter: $6 a month with 75 minutes included, plus 825 extra minutes at $0.08","Plus the language model you choose and the phone line, both billed at cost.",https://elevenlabs.io/pricing/agents
 elevenlabs-agents,1000,3,239.96,Pro,"Pro: $99 a month with 1,238 minutes included, plus 1,762 extra minutes at $0.08","Plus the language model you choose and the phone line, both billed at cost.",https://elevenlabs.io/pricing/agents
+frontivo,100,3,199,Phone Only,Phone Only: $199 a month (300 minutes included),,https://frontivo.io/pricing
+frontivo,300,3,509,Starter,"Starter: $299 a month with 300 minutes included, plus 600 extra minutes at $0.35",,https://frontivo.io/pricing
+frontivo,1000,3,1244,Starter,"Starter: $299 a month with 300 minutes included, plus 2,700 extra minutes at $0.35",,https://frontivo.io/pricing
 go-answer,100,3,149,Growth (AI receptionist),Growth (AI receptionist): $149 a month (400 minutes included),,https://www.goanswer.io/live-receptionist/pricing
 go-answer,300,3,299,Scale (AI receptionist),"Scale (AI receptionist): $299 a month (1,000 minutes included)",,https://www.goanswer.io/live-receptionist/pricing
 go-answer,1000,3,999,Scale (AI receptionist),"Scale (AI receptionist): $299 a month with 1,000 minutes included, plus 2,000 extra minutes at $0.35",,https://www.goanswer.io/live-receptionist/pricing
@@ -242,6 +245,9 @@ medreception-ai,1000,3,2445,Elite,"Elite: $1,495 a month with 2,000 minutes incl
 merrows,100,3,170.95,Starter with Voice add-on,"Starter with Voice add-on: $148 a month with 83 calls included, plus 17 extra calls at $1.35",,https://www.merrows.ai/en/pricing
 merrows,300,3,440.95,Starter with Voice add-on,"Starter with Voice add-on: $148 a month with 83 calls included, plus 217 extra calls at $1.35",,https://www.merrows.ai/en/pricing
 merrows,1000,3,1048,Scale with Voice add-on,"Scale with Voice add-on: $1,048 a month (1,166 calls included)",,https://www.merrows.ai/en/pricing
+millis-ai,100,3,6,Pay per minute,"300 minutes at $0.02 a minute, the lowest all-in rate stated",,https://docs.millis.ai/pricing
+millis-ai,300,3,18,Pay per minute,"900 minutes at $0.02 a minute, the lowest all-in rate stated",,https://docs.millis.ai/pricing
+millis-ai,1000,3,60,Pay per minute,"3,000 minutes at $0.02 a minute, the lowest all-in rate stated",,https://docs.millis.ai/pricing
 moneypenny,100,3,199,AI Receptionist 100 calls,AI Receptionist 100 calls: $199 a month (100 calls included),,https://www.moneypenny.com/us/pricing
 moneypenny,300,3,529.5,AI Receptionist 250 calls,"AI Receptionist 250 calls: $435 a month with 250 calls included, plus 50 extra calls at $1.89",,https://www.moneypenny.com/us/pricing
 moneypenny,1000,3,1620,AI Receptionist 500 calls,"AI Receptionist 500 calls: $775 a month with 500 calls included, plus 500 extra calls at $1.69",,https://www.moneypenny.com/us/pricing
@@ -281,6 +287,9 @@ ooma,1000,3,,,not computable from published prices,,https://www.ooma.com/small-b
 opencall-ai,100,3,,,not computable from published prices,,https://opencall.ai
 opencall-ai,300,3,,,not computable from published prices,,https://opencall.ai
 opencall-ai,1000,3,,,not computable from published prices,,https://opencall.ai
+openvbx,100,3,249,AI Ultimate,AI Ultimate: $249 a month (no call limit stated),"Plus the calls themselves, billed to your own Twilio, Plivo or Telnyx account at its rates.",https://openvbx.app/pricing/
+openvbx,300,3,249,AI Ultimate,AI Ultimate: $249 a month (no call limit stated),"Plus the calls themselves, billed to your own Twilio, Plivo or Telnyx account at its rates.",https://openvbx.app/pricing/
+openvbx,1000,3,249,AI Ultimate,AI Ultimate: $249 a month (no call limit stated),"Plus the calls themselves, billed to your own Twilio, Plivo or Telnyx account at its rates.",https://openvbx.app/pricing/
 orangechat,100,3,149,Growth,"Growth: $149 a month (1,100 minutes included)",,https://orangechat.ai/pricing
 orangechat,300,3,149,Growth,"Growth: $149 a month (1,100 minutes included)",,https://orangechat.ai/pricing
 orangechat,1000,3,,,not computable from published prices,,https://orangechat.ai/pricing
