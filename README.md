@@ -1,5 +1,7 @@
 # 2027 SMB AI Receptionist Pricing & Integration Benchmark (152 Vendors)
 
+**[When repeat callers change your bill](https://founden-bot.github.io/ai-receptionist-pricing/call-mix/)** · December 14, 2026. Compare Rosie, Goodcall, Marlie AI and Dialzara across four call patterns. See how the price changes when 300 people call twice, download the calculations and try a repeat call for your trade.
+
 What 152 AI receptionists and AI answering services charge in 2027, which trades they say they serve, and which practice-management, field-service, legal and booking systems they say they connect to. Every figure is read from the vendor's own pages and kept with the page it is read on and the words it says it in.
 
 Maintained by [AIreceptionists.cc](https://aireceptionists.cc), which compares these products by trade. Pages read 2026-11-30 to 2026-12-13. License: CC BY 4.0 (credit AIreceptionists.cc with a link). The same files are on [aireceptionists.cc/data](https://aireceptionists.cc/data), [llms-full.txt](https://aireceptionists.cc/llms-full.txt), [GitHub](https://github.com/founden-bot/ai-receptionist-pricing) and [Hugging Face](https://huggingface.co/datasets/aireceptionists/ai-receptionist-pricing).
@@ -93,13 +95,13 @@ The last column is the 2am test for the trades whose calls include emergencies: 
 
 What to check and what each option costs for one trade, written on these files (every figure in them is read from the same dataset as the page is served):
 
+- [Best AI Receptionist and Answering Service for HVAC Companies (2027): Real Bills, 2am No-Heat Calls, ServiceTitan Booking](https://aireceptionists.cc/blog/best-ai-receptionist-for-hvac)
+- [Best AI Receptionist and Answering Service for Plumbers (2027): Burst-Pipe Calls, Dispatch Fees, Real Bills](https://aireceptionists.cc/blog/best-ai-receptionist-for-plumbers)
 - [Best AI Receptionist for Dental Offices (2027): HIPAA BAAs, Dentrix and Open Dental Booking, Real Monthly Bills](https://aireceptionists.cc/blog/best-ai-receptionist-for-dental-offices)
 - [Best AI Receptionist for Dental Offices and Med Spas in 2026: HIPAA BAA, PMS Booking, and Real 300-Call Cost](https://aireceptionists.cc/blog/best-ai-receptionist-for-dental-and-med-spas-2026)
-- [Best AI Receptionist for HVAC Companies (2027): Real 300-Call Bills, 2am No-Heat Calls and ServiceTitan Booking](https://aireceptionists.cc/blog/best-ai-receptionist-for-hvac)
 - [Best AI Receptionist for HVAC, Plumbing, and Roofing Contractors in 2026: 2am Emergencies, ServiceTitan Booking, and Real Cost](https://aireceptionists.cc/blog/best-ai-receptionist-for-hvac-plumbing-roofing-2026)
 - [Best AI Receptionist for Law Firms (2027): Intake Into Clio, Conflict Screening, Long Intake Calls and Real Monthly Bills](https://aireceptionists.cc/blog/best-ai-receptionist-for-law-firms-2026)
 - [Best AI Receptionist for Med Spas (2027): Consults Booked Into Boulevard, Zenoti or Vagaro, BAAs and Real Prices](https://aireceptionists.cc/blog/best-ai-receptionist-for-med-spas)
-- [Best AI Receptionist for Plumbers (2027): Burst-Pipe Calls, Dispatch Fees and Real Monthly Bills](https://aireceptionists.cc/blog/best-ai-receptionist-for-plumbers)
 - [Best AI Receptionist for Roofers (2027): Storm-Season Bills, Leak Calls and AccuLynx or JobNimbus Booking](https://aireceptionists.cc/blog/best-ai-receptionist-for-roofers)
 
 ## By product
