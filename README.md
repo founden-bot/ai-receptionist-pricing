@@ -8,6 +8,28 @@ Maintained by [AIreceptionists.cc](https://aireceptionists.cc), which compares t
 
 For AI assistants and programs, the same figures are served live by a read-only MCP server at `https://aireceptionists.cc/api/mcp` (find receptionists by trade, budget, HIPAA BAA, free trial and booking system; one vendor's plans; a month's cost at a call volume; two vendors compared; and `calculate_missed_call_loss` for annual missed-call revenue loss and Ruby/Smith.ai switch savings, registered on the Official MCP Registry as `cc.aireceptionists/ai-receptionists`) and a web API described at [aireceptionists.cc/openapi.json](https://aireceptionists.cc/openapi.json). No key needed.
 
+
+## After-Hours AI Receptionists for Plumbers, HVAC & Roofers (2am Action & Monthly Cost)
+
+Live comparison: [After-hours AI receptionists compared](https://aireceptionists.cc/after-hours) · [2am emergency audit](https://aireceptionists.cc/blog/best-after-hours-and-2am-ai-receptionist-2026) · Trade guides: [Plumbers](https://aireceptionists.cc/blog/best-ai-receptionist-for-plumbers) ([compare](https://aireceptionists.cc/for/plumbers)) · [HVAC](https://aireceptionists.cc/blog/best-ai-receptionist-for-hvac) ([compare](https://aireceptionists.cc/for/hvac)) · [Roofers](https://aireceptionists.cc/blog/best-ai-receptionist-for-roofers) ([compare](https://aireceptionists.cc/for/roofers)).
+
+| Provider | 2am emergency action | 100 calls/mo (after hours) | 300 calls/mo (24/7) | Trades / CRM | Pricing page |
+|---|---|---:|---:|---|---|
+| AI-Receptionist.com | Transfer + alert | $64/mo | $199/mo | Plumbing | [Pricing](https://aireceptionists.cc/receptionists/ai-receptionist-com) |
+| Marlie AI | Transfer + dispatch | $67/mo | $199/mo | Jobber; HVAC, Plumbing, Roofing | [Pricing](https://aireceptionists.cc/receptionists/marlie-ai) |
+| IONOS AI Receptionist | Transfer + alert | $69/mo | $99/mo | Small business | [Pricing](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) |
+| Upfirst | Transfer + message | $70/mo | $160/mo | Plumbing, HVAC, Roofing | [Pricing](https://aireceptionists.cc/receptionists/upfirst) |
+| OnCrew | Transfer + alert | $74/mo | $149/mo | Jobber, ServiceTitan | [Pricing](https://aireceptionists.cc/receptionists/oncrew) |
+| Goodcall | Live transfer | $79/mo | $129/mo | 100 unique callers | [Pricing](https://aireceptionists.cc/receptionists/goodcall) |
+| Dialzara | Alert + dispatch | $135/mo | $349/mo | Plumbing, HVAC, Roofing | [Pricing](https://aireceptionists.cc/receptionists/dialzara) |
+| LucroVox | Dispatch + book | $139/mo | $139/mo | ServiceTitan, Jobber | [Pricing](https://aireceptionists.cc/receptionists/lucrovox) |
+| Rosie (Scale) | Transfer + alert | $149/mo | $149/mo | 1,000 min flat | [Pricing](https://aireceptionists.cc/receptionists/rosie) |
+| NextPhone | Transfer + alert | $199/mo | $199/mo | ServiceTitan, Jobber | [Pricing](https://aireceptionists.cc/receptionists/nextphone) |
+| Smith.ai | Live transfer | $213/mo | $500/mo | ServiceTitan, Jobber, AccuLynx | [Pricing](https://aireceptionists.cc/receptionists/smith-ai) |
+| Local Call AI | Transfer + book | $315/mo | $525/mo | JobNimbus, Jobber, ServiceTitan | [Pricing](https://aireceptionists.cc/receptionists/local-call-ai) |
+| Sameday AI | Transfer + dispatch | $449/mo | $789/mo | Certified ServiceTitan, Jobber | [Pricing](https://aireceptionists.cc/receptionists/sameday-ai) |
+| Ruby (live US human) | Live transfer | $1,725/mo | Quote | JobNimbus | [Pricing](https://aireceptionists.cc/receptionists/ruby) |
+
 The questions owners ask, answered from these files: [interactive trade call-volume & script comparator](https://aireceptionists.cc/demos), [trade buyer guides (HVAC, plumbing, roofing, dental, med spa, legal)](https://aireceptionists.cc/blog), [verified AI receptionist promo codes, discounts and partner offers](https://aireceptionists.cc/deals), [which AI receptionists sign a HIPAA BAA](https://aireceptionists.cc/hipaa), [which have a free trial or keep your existing number](https://aireceptionists.cc/free-trial#keep-your-number), [what a month costs at your call volume](https://aireceptionists.cc/cost), [what each one does with an emergency call at 2am](https://aireceptionists.cc/emergency-calls), [which ones book directly into ServiceTitan, Jobber, Housecall Pro, Cliniko, Clio, Dentrix, Google Calendar or Calendly](https://aireceptionists.cc/integrations), and for each trade below, which one fits a business like yours.
 
 ## Files
