@@ -8,7 +8,7 @@ Maintained by [AIreceptionists.cc](https://aireceptionists.cc), which compares t
 
 For AI assistants and programs, the same figures are served live by a read-only MCP server at `https://aireceptionists.cc/api/mcp` (find receptionists by trade, budget, HIPAA BAA, free trial and booking system; one vendor's plans; a month's cost at a call volume; two vendors compared; and `calculate_missed_call_loss` for annual missed-call revenue loss and Ruby/Smith.ai switch savings, registered on the Official MCP Registry as `cc.aireceptionists/ai-receptionists`) and a web API described at [aireceptionists.cc/openapi.json](https://aireceptionists.cc/openapi.json). No key needed.
 
-The questions owners ask, answered from these files: [interactive trade call-volume & script comparator](https://aireceptionists.cc/demos), [missed-call ROI & Ruby/Smith.ai switch savings calculator](https://aireceptionists.cc/calculators/missed-call-roi), [2027 legacy answering-service alternatives (Ruby, Smith.ai, PATLive, AnswerConnect)](https://aireceptionists.cc/replace), [verified AI receptionist promo codes, discounts and partner offers](https://aireceptionists.cc/deals), [which AI receptionists sign a HIPAA BAA](https://aireceptionists.cc/hipaa), [which have a free trial or keep your existing number](https://aireceptionists.cc/free-trial#keep-your-number), [what a month costs at your call volume](https://aireceptionists.cc/cost), [what each one does with an emergency call at 2am](https://aireceptionists.cc/emergency-calls), [which ones book directly into ServiceTitan, Jobber, Housecall Pro, Cliniko, Clio, Dentrix, Google Calendar or Calendly](https://aireceptionists.cc/integrations), and for each trade below, which one fits a business like yours.
+The questions owners ask, answered from these files: [interactive trade call-volume & script comparator](https://aireceptionists.cc/demos), [trade buyer guides (HVAC, plumbing, roofing, dental, med spa, legal)](https://aireceptionists.cc/blog), [verified AI receptionist promo codes, discounts and partner offers](https://aireceptionists.cc/deals), [which AI receptionists sign a HIPAA BAA](https://aireceptionists.cc/hipaa), [which have a free trial or keep your existing number](https://aireceptionists.cc/free-trial#keep-your-number), [what a month costs at your call volume](https://aireceptionists.cc/cost), [what each one does with an emergency call at 2am](https://aireceptionists.cc/emergency-calls), [which ones book directly into ServiceTitan, Jobber, Housecall Pro, Cliniko, Clio, Dentrix, Google Calendar or Calendly](https://aireceptionists.cc/integrations), and for each trade below, which one fits a business like yours.
 
 ## Files
 
@@ -95,14 +95,14 @@ The last column is the 2am test for the trades whose calls include emergencies: 
 
 What to check and what each option costs for one trade, written on these files (every figure in them is read from the same dataset as the page is served):
 
-- [Best AI Receptionist and Answering Service for HVAC Companies (2027): Real Bills, 2am No-Heat Calls, ServiceTitan Booking](https://aireceptionists.cc/blog/best-ai-receptionist-for-hvac)
-- [Best AI Receptionist and Answering Service for Plumbers (2027): Burst-Pipe Calls, Dispatch Fees, Real Bills](https://aireceptionists.cc/blog/best-ai-receptionist-for-plumbers)
-- [Best AI Receptionist for Dental Offices (2027): HIPAA BAAs, Dentrix and Open Dental Booking, Real Monthly Bills](https://aireceptionists.cc/blog/best-ai-receptionist-for-dental-offices)
+- [Best AI Receptionist and Answering Service for HVAC Companies: Real Bills, 2am No-Heat Calls, ServiceTitan Booking](https://aireceptionists.cc/blog/best-ai-receptionist-for-hvac)
+- [Best AI Receptionist and Answering Service for Plumbers: Burst-Pipe Calls, Dispatch Fees, Real Bills](https://aireceptionists.cc/blog/best-ai-receptionist-for-plumbers)
+- [Best AI Receptionist for Dental Offices: HIPAA BAAs, Dentrix and Open Dental Booking, Real Monthly Bills](https://aireceptionists.cc/blog/best-ai-receptionist-for-dental-offices)
 - [Best AI Receptionist for Dental Offices and Med Spas in 2026: HIPAA BAA, PMS Booking, and Real 300-Call Cost](https://aireceptionists.cc/blog/best-ai-receptionist-for-dental-and-med-spas-2026)
 - [Best AI Receptionist for HVAC, Plumbing, and Roofing Contractors in 2026: 2am Emergencies, ServiceTitan Booking, and Real Cost](https://aireceptionists.cc/blog/best-ai-receptionist-for-hvac-plumbing-roofing-2026)
-- [Best AI Receptionist for Law Firms (2027): Intake Into Clio, Conflict Screening, Long Intake Calls and Real Monthly Bills](https://aireceptionists.cc/blog/best-ai-receptionist-for-law-firms-2026)
-- [Best AI Receptionist for Med Spas (2027): Consults Booked Into Boulevard, Zenoti or Vagaro, BAAs and Real Prices](https://aireceptionists.cc/blog/best-ai-receptionist-for-med-spas)
-- [Best AI Receptionist for Roofers (2027): Storm-Season Bills, Leak Calls and AccuLynx or JobNimbus Booking](https://aireceptionists.cc/blog/best-ai-receptionist-for-roofers)
+- [Best AI Receptionist for Law Firms: Intake Into Clio, Conflict Screening, Long Intake Calls and Real Monthly Bills](https://aireceptionists.cc/blog/best-ai-receptionist-for-law-firms-2026)
+- [Best AI Receptionist for Med Spas: Consults Booked Into Boulevard, Zenoti or Vagaro, BAAs and Real Prices](https://aireceptionists.cc/blog/best-ai-receptionist-for-med-spas)
+- [Best AI Receptionist for Roofers: Storm-Season Bills, Leak Calls and AccuLynx or JobNimbus Booking](https://aireceptionists.cc/blog/best-ai-receptionist-for-roofers)
 
 ## By product
 
