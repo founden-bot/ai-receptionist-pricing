@@ -365,6 +365,9 @@ signius,1000,3,3748.75,Premier,"Premier: $280 a month with 225 minutes included,
 simple-phones,100,3,97,100 calls,100 calls: $97 a month (100 calls included),,https://www.simplephones.ai/pricing
 simple-phones,300,3,,,not computable from published prices,,https://www.simplephones.ai/pricing
 simple-phones,1000,3,,,not computable from published prices,,https://www.simplephones.ai/pricing
+skipcalls,100,3,29.99,Starter,Starter: $29.99 a month (200 calls included),,https://skipcalls.com/pricing
+skipcalls,300,3,49.99,PRO,PRO: $49.99 a month (350 calls included),,https://skipcalls.com/pricing
+skipcalls,1000,3,509,Business,"Business: $129 a month with 1,000 minutes included, plus 2,000 extra minutes at $0.19",,https://skipcalls.com/pricing
 slang-ai,100,3,,,not computable from published prices,,https://www.slang.ai/pricing
 slang-ai,300,3,,,not computable from published prices,,https://www.slang.ai/pricing
 slang-ai,1000,3,,,not computable from published prices,,https://www.slang.ai/pricing
@@ -443,9 +446,9 @@ workiz-genius-answering,1000,3,,,not computable from published prices,,https://w
 yelp-host,100,3,249,Yelp Host Basic,Yelp Host Basic: $249 a month (500 calls included),,https://business.yelp.com/restaurants/yelp-restaurants-pricing/
 yelp-host,300,3,249,Yelp Host Basic,Yelp Host Basic: $249 a month (500 calls included),,https://business.yelp.com/restaurants/yelp-restaurants-pricing/
 yelp-host,1000,3,374,Yelp Host Basic,"Yelp Host Basic: $249 a month with 500 calls included, plus 500 extra calls at $0.25",,https://business.yelp.com/restaurants/yelp-restaurants-pricing/
-youratlas,100,3,,,not computable from published prices,,https://www.youratlas.com/all-in?plan=monthly
-youratlas,300,3,,,not computable from published prices,,https://www.youratlas.com/all-in?plan=monthly
-youratlas,1000,3,,,not computable from published prices,,https://www.youratlas.com/all-in?plan=monthly
+youratlas,100,3,499,Atlas All-In Monthly,"Atlas All-In Monthly: $499 a month with 50,000 credits included. Inbound calls use 9,000 credits at 30 per minute",,https://www.youratlas.com/all-in?plan=monthly
+youratlas,300,3,499,Atlas All-In Monthly,"Atlas All-In Monthly: $499 a month with 50,000 credits included. Inbound calls use 27,000 credits at 30 per minute",,https://www.youratlas.com/all-in?plan=monthly
+youratlas,1000,3,899,Atlas All-In Monthly,"Atlas All-In Monthly: $499 a month with 50,000 credits included. Inbound calls use 90,000 credits at 30 per minute, requiring 4 refills of 10,000 credits at $100 per refill",,https://www.youratlas.com/all-in?plan=monthly
 zeeg,100,3,119,Package S,Package S: $119 a month (750 minutes included),,https://zeeg.me/en/pricing
 zeeg,300,3,239,Package M,"Package M: $239 a month (1,550 minutes included)",,https://zeeg.me/en/pricing
 zeeg,1000,3,599,Package XL,"Package XL: $599 a month (4,400 minutes included)",,https://zeeg.me/en/pricing

@@ -833,7 +833,7 @@ ringready,housecall-pro,Housecall Pro,unclear,"Calendly, HouseCallPro, Square, o
 ringready,zapier,Zapier,native,Webhooks + Zapier,https://www.ring-ready.com/
 ringzy-ai,google-calendar,Google Calendar,native,Google Calendar integration included on Pro and Enterprise plans.,https://ringzy.ai/pricing
 ringzy-ai,zapier,Zapier,zapier,Zapier and Outbound Webhooks included on Pro and Enterprise plans.,https://ringzy.ai/pricing
-rosie,google-calendar,Google Calendar,native,V1 always schedules to your default calendar.,https://heyrosie.com/support/en/articles/12872287-scheduling-google-calendar-integration
+rosie,google-calendar,Google Calendar,native,"Each scenario can book into a different calendar, so you can send different kinds of appointments to different calendars.",https://heyrosie.com/support/en/articles/12872287-scheduling-google-calendar-integration
 rosie,calendly,Calendly,native,Requires a paid Calendly account and is available on the Rosie Scale Plan or higher,https://heyrosie.com/support/en/articles/12998554-scheduling-calendly-integration
 rosie,acuity-scheduling,Acuity Scheduling,native,Direct scheduling is only available with a paid Acuity account (Premium subscription or higher).,https://heyrosie.com/support/en/articles/13162068-scheduling-acuity-integration
 rosie,appointlet,Appointlet,native,"At this time, only individual scheduling pages are supported.",https://heyrosie.com/support/en/articles/13134186-scheduling-appointlet-integration
@@ -870,6 +870,28 @@ signius,,OpenPhone,unclear,"The best phone system, super-powered for business. O
 simple-phones,zapier,Zapier,zapier,"We can also work with popular tools like Zapier, so when a customer provides information, we can send a webhook in a format structured to your needs.",https://www.simplephones.ai
 simple-phones,,Customer's own CRM or back end (built by the vendor's team),unclear,"Yes, whether you have a very popular CRM, or something that is completely homemade, our team can dive in and figure out how to make it work with your back end",https://www.simplephones.ai
 simple-phones,,Calendar (not named on the page),unclear,which can book an appointment in a calendar,https://www.simplephones.ai
+skipcalls,google-calendar,Google Calendar,native,Automatically book appointments directly into your Google Calendar. SkipCalls checks availability and schedules meetings without double-booking.,https://skipcalls.com/
+skipcalls,outlook,Outlook Calendar,native,"books appointments into Google Calendar, Outlook, Calendly or Jobber",https://skipcalls.com/
+skipcalls,apple-calendar,Apple Calendar,native,Integrations: Calendars 8. Apple Calendar,https://skipcalls.com/
+skipcalls,calendly,Calendly,native,"books appointments into Google Calendar, Outlook, Calendly or Jobber",https://skipcalls.com/
+skipcalls,cal-com,Cal.com,native,Integrations: Calendars 8. Cal.com,https://skipcalls.com/
+skipcalls,,TidyCal,native,Integrations: Calendars 8. TidyCal,https://skipcalls.com/
+skipcalls,jobber,Jobber,native,"books appointments into Google Calendar, Outlook, Calendly or Jobber",https://skipcalls.com/
+skipcalls,housecall-pro,Housecall Pro,native,Integrations: All 22. Housecall Pro,https://skipcalls.com/
+skipcalls,square,Square,native,Integrations: All 22. Square,https://skipcalls.com/
+skipcalls,hubspot,HubSpot,native,Integrations: CRM 7. HubSpot,https://skipcalls.com/
+skipcalls,salesforce,Salesforce,native,Integrations: CRM 7. Salesforce,https://skipcalls.com/
+skipcalls,gohighlevel,GoHighLevel,native,Integrations: CRM 7. GoHighLevel,https://skipcalls.com/
+skipcalls,kvcore,kvCORE,native,Integrations: CRM 7. kvCORE,https://skipcalls.com/
+skipcalls,follow-up-boss,Follow Up Boss,native,Integrations: CRM 7. Follow Up Boss,https://skipcalls.com/
+skipcalls,,Angi Leads,native,Integrations: All 22. Angi Leads,https://skipcalls.com/
+skipcalls,slack,Slack,native,Integrations: Messaging 3. Slack,https://skipcalls.com/
+skipcalls,,Telegram,native,Integrations: Messaging 3. Telegram,https://skipcalls.com/
+skipcalls,,Discord,native,Integrations: Messaging 3. Discord,https://skipcalls.com/
+skipcalls,zapier,Zapier,native,Integrations: Automation 4. Zapier,https://skipcalls.com/
+skipcalls,make,Make,native,Integrations: Automation 4. Make.com,https://skipcalls.com/
+skipcalls,n8n,n8n,native,Integrations: Automation 4. n8n,https://skipcalls.com/
+skipcalls,google-sheets,Google Sheets,native,Integrations: Automation 4. Google Sheets,https://skipcalls.com/
 slang-ai,opentable,OpenTable,native,"This AI-powered integration allows guests to book, modify, and cancel reservations directly over the phone, 24/7.",https://www.slang.ai/opentable
 slang-ai,sevenrooms,SevenRooms,native,This AI-powered integration empowers guests to make reservations directly over the phone anytime.,https://www.slang.ai/sevenrooms
 slang-ai,resy,Resy,unclear,"This AI-powered integration allows guests to book, modify, and cancel reservations directly over the phone, 24/7.",https://www.slang.ai/resy
