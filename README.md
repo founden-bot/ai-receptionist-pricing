@@ -296,3 +296,10 @@ AIreceptionists.cc (2027). *2027 SMB AI Receptionist Pricing & Integration Bench
 ## Corrections
 
 A figure a vendor has changed: write to the address on [aireceptionists.cc/contact](https://aireceptionists.cc/contact) with the page that states the new one.
+
+
+## Live AI Receptionist Demo Phone Numbers (33 Callable Lines, Dec 2026)
+
+- Interactive filterable directory: https://founden-bot.github.io/ai-receptionist-pricing/demos/
+- Full live demo & web-demo finder on AIreceptionists.cc: https://aireceptionists.cc/demo
+- Machine-readable files: `demo_lines.csv` and `demo_lines.json` (33 verified vendor-published AI demo numbers including OnCrew `(213) 319-5075`, SkipCalls `+1 (888) 884-9511`, BarkReply `(304) 501-8732`, Quo `(888) 297-7662`, and Allo `888-298-ALLO`).
