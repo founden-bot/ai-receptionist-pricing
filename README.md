@@ -3,6 +3,8 @@
 
 ![2027 SMB AI Receptionist 300-Call Monthly Pricing Benchmark](https://aireceptionists.cc/embed/pricing-index.svg)
 
+**[2027 SMB Missed-Call ROI Calculator & Zero-Cookie Embed Kit](https://founden-bot.github.io/ai-receptionist-pricing/embed-kit/)** · December 19, 2026. Calculate monthly and annual lost revenue from missed calls across 13 local-service verticals (HVAC, plumbing, roofing, dental, medspa, law firms, real estate, auto repair) against live published AI receptionist plans, copy a shareable audit URL ([interactive calculator](https://aireceptionists.cc/tools/missed-call-roi?utm_source=github_readme&utm_medium=open_dataset&utm_campaign=q1-2027-buyers)), or embed a zero-script HTML card straight into trade newsletters and agency client sites ([verified Q1 2027 reader deals](https://aireceptionists.cc/deals?utm_source=github_readme&utm_medium=open_dataset&utm_campaign=q1-2027-buyers)).
+
 **[When repeat callers change your bill](https://founden-bot.github.io/ai-receptionist-pricing/call-mix/)** · December 14, 2026. Compare Rosie, Goodcall, Marlie AI and Dialzara across four call patterns. See how the price changes when 300 people call twice, download the calculations and try a repeat call for your trade.
 
 What 153 AI receptionists and AI answering services charge in 2027, which trades they say they serve, and which practice-management, field-service, legal and booking systems they say they connect to. Every figure is read from the vendor's own pages and kept with the page it is read on and the words it says it in.
