@@ -1,5 +1,7 @@
 # 2027 SMB AI Receptionist Pricing & Trade Missed-Call ROI Benchmark (155 Vendors)
 
+[![founden-bot/ai-receptionist-pricing MCP server](https://glama.ai/mcp/servers/founden-bot/ai-receptionist-pricing/badges/score.svg)](https://glama.ai/mcp/servers/founden-bot/ai-receptionist-pricing)
+
 **Published by [AIreceptionists.cc](https://aireceptionists.cc)** | **Updated:** December 19, 2026 (Q1 2027 Edition) | **License:** CC BY 4.0 | **Remote MCP Server:** `https://aireceptionists.cc/mcp` (free, read-only, 20 tools, no auth)
 
 This open benchmark audits **155 AI phone receptionists, hybrid AI+human answering services, VoIP AI add-ons, and legacy live answering services** (113 publish monthly pricing; **median 300-call bill $299/month**; 30 explicitly state a signed HIPAA BAA; 69 explicitly state 2am live emergency call transfer). Every plan, overage charge, trial length, BAA statement, 2am escalation rule, and CRM integration is read directly from each vendor's own public pages and dated. Unstated fields are null, never estimated.
