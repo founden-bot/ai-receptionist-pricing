@@ -1,5 +1,8 @@
 # 2027 SMB AI Receptionist Pricing & Integration Benchmark (153 Vendors)
 
+
+![2027 SMB AI Receptionist 300-Call Monthly Pricing Benchmark](https://aireceptionists.cc/embed/pricing-index.svg)
+
 **[When repeat callers change your bill](https://founden-bot.github.io/ai-receptionist-pricing/call-mix/)** · December 14, 2026. Compare Rosie, Goodcall, Marlie AI and Dialzara across four call patterns. See how the price changes when 300 people call twice, download the calculations and try a repeat call for your trade.
 
 What 153 AI receptionists and AI answering services charge in 2027, which trades they say they serve, and which practice-management, field-service, legal and booking systems they say they connect to. Every figure is read from the vendor's own pages and kept with the page it is read on and the words it says it in.
