@@ -44,6 +44,18 @@ agentzap,towing,AI Towing Dispatcher. Never miss an emergency call again.,https:
 agentzap,insurance,AI Receptionist for Insurance. Never miss a quote request.,https://agentzap.ai/industries/insurance
 agentzap,fitness,AI Receptionist for Gyms & Fitness Studios. Never lose a member to hold times.,https://agentzap.ai/industries/gym
 agentzap,hotels,"AI Receptionist for Hotels & Hospitality. 24/7 reservations, guest services & concierge.",https://agentzap.ai/industries/hospitality
+ai-phone-360,hvac,AI Receptionist for HVAC,https://www.aiphone360.com/industries/hvac
+ai-phone-360,plumbing,Plumber Answering Service,https://www.aiphone360.com/industries/plumbing
+ai-phone-360,dental,AI Receptionist for Dental Practices,https://www.aiphone360.com/industries/dental
+ai-phone-360,medical,Medical Answering Service,https://www.aiphone360.com/industries/medical
+ai-phone-360,legal,AI Receptionist for Law Firms,https://www.aiphone360.com/industries/law
+ai-phone-360,real_estate,AI Receptionist for Real Estate,https://www.aiphone360.com/industries/realestate
+ai-phone-360,auto,AI Receptionist for Auto Repair Shops,https://www.aiphone360.com/industries/auto
+ai-phone-360,salon_spa,AI Receptionist for Salons & Med Spas,https://www.aiphone360.com/industries/salon
+ai-phone-360,med_spa,AI Receptionist for Salons & Med Spas,https://www.aiphone360.com/industries/salon
+ai-phone-360,restaurants,AI Receptionist for Restaurants,https://www.aiphone360.com/industries/restaurant
+ai-phone-360,roofing,AI Receptionist for Roofing Contractors,https://www.aiphone360.com/industries/roofing
+ai-phone-360,veterinary,AI Receptionist for Veterinary Clinics,https://www.aiphone360.com/industries/vet
 ai-recepts,medical,"HIPAA-aware call handling, appointment booking, and patient intake.",https://airecepts.com/industries
 ai-recepts,dental,"Fill your schedule, reduce no-shows, and handle insurance questions.",https://airecepts.com/industries
 ai-recepts,legal,"Qualify leads, book consultations, and never miss a potential client.",https://airecepts.com/industries
@@ -170,6 +182,15 @@ beside,insurance,AI Receptionist for Insurance Agencies,https://www.beside.com/i
 beside,landscaping,AI Receptionist for Landscapers,https://www.beside.com/industries/landscapers
 beside,property_management,AI Receptionist for Property Managers,https://www.beside.com/industries/property-managers
 beside,nail_salons,AI Receptionist for Nail Salons,https://www.beside.com/industries/nail-salons
+bigly-sales,home_services,Industries: Home Services,https://biglysales.com/ai-receptionist/
+bigly-sales,insurance,"Partners refer businesses in Insurance, Mortgage, Loans, Debt Settlement, Credit Repair",https://biglysales.com/affiliates/
+bigly-sales,mortgage,"Partners refer businesses in Insurance, Mortgage, Loans, Debt Settlement, Credit Repair",https://biglysales.com/affiliates/
+bigly-sales,real_estate,Industries: Real Estate,https://biglysales.com/ai-receptionist/
+bigly-sales,legal,Industries: Legal Services,https://biglysales.com/ai-receptionist/
+bigly-sales,medical,Industries: Healthcare,https://biglysales.com/ai-receptionist/
+bigly-sales,car_dealerships,Industries: Dealerships,https://biglysales.com/ai-receptionist/
+bigly-sales,financial_advisors,Industries: Financial Services,https://biglysales.com/ai-receptionist/
+bigly-sales,roofing,I need someone to look at my roof this week.,https://biglysales.com/ai-receptionist/
 bland-ai,chiropractic,Chiropractic answering service | Bland AI,https://www.bland.ai/solutions/chiropractic-answering-service
 bland-ai,garage_door,Garage door answering service | Bland AI,https://www.bland.ai/solutions/garage-door-answering-service
 bland-ai,landscaping,Landscaping answering service | Bland AI,https://www.bland.ai/solutions/landscaping-answering-service
@@ -193,6 +214,7 @@ bookingbee,salon_spa,"Whether you run a salon, spa, med spa, or barbershop, it n
 bookingbee,med_spa,AI Receptionist for Med Spas | Run your med spa efficiently with AI-powered scheduling,https://www.bookingbee.ai/
 bookingbee,barbershops,AI Receptionist for Barbers - Smarter Barbershop Solutions,https://bookingbee.ai/solutions/ai-receptionist-for-barbers/
 bookingbee,nail_salons,AI Receptionist for Nail Salons - Never Miss a Call,https://bookingbee.ai/solutions/ai-receptionist-for-nail-salons/
+bookipi-ai-receptionist,restaurants,"You can choose 'General', which is suitable for all industries, or 'Restaurant', which offers a more specialized setup for dining, kiosk, and takeaway management.",https://bookipi.com/guides/how-to-create-your-bookipi-ai-receptionist/
 boulevard,med_spa,"Med Spa Software for Booking, EMR & Practice Management",https://www.joinblvd.com/medical-spa-software
 boulevard,salon_spa,"Salon Software for Booking, POS & Client Management",https://www.joinblvd.com/salon-software
 boulevard,salon_spa,"Spa Management Software for Booking, Scheduling & Payments",https://www.joinblvd.com/spa-software
@@ -425,6 +447,27 @@ housecall-pro,hvac,"Electrical, HVAC, Handyman, Landscaping, Home Cleaning, Pool
 housecall-pro,plumbing,,https://www.housecallpro.com/paid-affiliates/
 housecall-pro,electrical,,https://www.housecallpro.com/paid-affiliates/
 housecall-pro,home_services,Housecall Pro is a top-rated platform helping home service Pros manage every aspect of their business.,https://www.housecallpro.com/features/ai-team/csr-ai/
+instantresponse-ai,plumbing,"Industries: Plumbers, HVAC, Electricians, Roofing, General Contractors, Cleaning, Garage Door Repair, Locksmiths, Water Damage Restoration",https://www.instantresponse.ai/ai-receptionist
+instantresponse-ai,hvac,"Industries: Plumbers, HVAC, Electricians, Roofing, General Contractors, Cleaning, Garage Door Repair, Locksmiths, Water Damage Restoration",https://www.instantresponse.ai/ai-receptionist
+instantresponse-ai,electrical,"Industries: Plumbers, HVAC, Electricians, Roofing, General Contractors, Cleaning, Garage Door Repair, Locksmiths, Water Damage Restoration",https://www.instantresponse.ai/ai-receptionist
+instantresponse-ai,roofing,"Industries: Plumbers, HVAC, Electricians, Roofing, General Contractors, Cleaning, Garage Door Repair, Locksmiths, Water Damage Restoration",https://www.instantresponse.ai/ai-receptionist
+instantresponse-ai,home_services,An AI receptionist for contractors and service businesses.,https://www.instantresponse.ai/ai-receptionist
+instantresponse-ai,cleaning,"Industries: Plumbers, HVAC, Electricians, Roofing, General Contractors, Cleaning, Garage Door Repair, Locksmiths, Water Damage Restoration",https://www.instantresponse.ai/ai-receptionist
+instantresponse-ai,garage_door,"Industries: Plumbers, HVAC, Electricians, Roofing, General Contractors, Cleaning, Garage Door Repair, Locksmiths, Water Damage Restoration",https://www.instantresponse.ai/ai-receptionist
+instantresponse-ai,locksmith,"Industries: Plumbers, HVAC, Electricians, Roofing, General Contractors, Cleaning, Garage Door Repair, Locksmiths, Water Damage Restoration",https://www.instantresponse.ai/ai-receptionist
+instantresponse-ai,restoration,"Industries: Plumbers, HVAC, Electricians, Roofing, General Contractors, Cleaning, Garage Door Repair, Locksmiths, Water Damage Restoration",https://www.instantresponse.ai/ai-receptionist
+izee-ai,legal,AI Receptionist for Law Firms,https://izee.ai/ai-receptionist/law-firms
+izee-ai,hvac,AI Receptionist for HVAC Companies,https://izee.ai/ai-receptionist/hvac
+izee-ai,dental,AI Receptionist for Dental Practices,https://izee.ai/ai-receptionist/dental
+izee-ai,med_spa,AI Receptionist for Med Spas,https://izee.ai/ai-receptionist/med-spas
+izee-ai,solar,AI Receptionist for Solar Installation Companies,https://izee.ai/ai-receptionist/solar
+izee-ai,roofing,AI Receptionist for Roofing Contractors,https://izee.ai/ai-receptionist/roofing
+izee-ai,plumbing,AI Receptionist for Plumbers & Electricians,https://izee.ai/ai-receptionist/plumbers-electricians
+izee-ai,real_estate,AI Receptionist for Real Estate Teams,https://izee.ai/ai-receptionist/real-estate
+izee-ai,auto,AI Receptionist for Auto Dealerships & Shops,https://izee.ai/ai-receptionist/auto-dealerships
+izee-ai,veterinary,AI Receptionist for Veterinary Clinics,https://izee.ai/ai-receptionist/veterinary
+izee-ai,home_services,AI Receptionist for Garage Door & Locksmith Companies,https://izee.ai/ai-receptionist/garage-door-locksmith
+izee-ai,electrical,AI Receptionist for Plumbers & Electricians,https://izee.ai/ai-receptionist/plumbers-electricians
 jobber-receptionist,home_services,A virtual receptionist for home service businesses that never clocks out.,https://www.getjobber.com/features/ai-receptionist/
 jodie,dental,AI Receptionist for Dental Offices,https://heyjodie.com/en-us/industries/dentists/
 jodie,medical,AI Medical Receptionist for Doctor's Offices,https://heyjodie.com/en-us/industries/doctors/
@@ -663,6 +706,16 @@ netic,hvac,"Cybernetic Labs, Inc. (dba as “Netic”) provides an agentic AI co
 netic,plumbing,"Cybernetic Labs, Inc. (dba as “Netic”) provides an agentic AI communication platform to essential services businesses, such as HVAC, plumbing, and electrical contractors.",https://www.netic.ai/terms-of-service
 netic,electrical,"Cybernetic Labs, Inc. (dba as “Netic”) provides an agentic AI communication platform to essential services businesses, such as HVAC, plumbing, and electrical contractors.",https://www.netic.ai/terms-of-service
 netic,home_services,Netic is the end-to-end AI revenue engine for enterprises in essential services.,https://www.netic.ai/industries-home-service
+neverclosed-ai,dental,AI Phone Agent for Dental Offices,https://neverclosed.ai/dental-offices.html
+neverclosed-ai,medical,AI Phone Agent for Medical Practices,https://neverclosed.ai/doctors-offices.html
+neverclosed-ai,veterinary,AI Phone Agent for Veterinary Clinics,https://neverclosed.ai/veterinary.html
+neverclosed-ai,auto,AI Phone Agent for Auto Repair Shops,https://neverclosed.ai/auto-repair.html
+neverclosed-ai,hvac,AI Phone Agent for HVAC & Plumbing,https://neverclosed.ai/hvac-plumbing.html
+neverclosed-ai,plumbing,AI Phone Agent for HVAC & Plumbing,https://neverclosed.ai/hvac-plumbing.html
+neverclosed-ai,salon_spa,AI Phone Agent for Salons & Spas,https://neverclosed.ai/salons-spas.html
+neverclosed-ai,real_estate,AI Phone Agent for Real Estate,https://neverclosed.ai/real-estate.html
+neverclosed-ai,restaurants,AI Phone Agent for Restaurants,https://neverclosed.ai/restaurants.html
+neverclosed-ai,hotels,AI Phone Agent for Hotels,https://neverclosed.ai/hotels.html
 newo-ai,dental,Dental & Orthodontic AI Receptionist | Newo,https://newo.ai/industries/dental-orthodontics
 newo-ai,medical,Voice AI for Healthcare Contact Centers | Newo,https://newo.ai/industries/healthcare
 newo-ai,home_services,"Newo answers your line, works out what the job actually is, and books it into Housecall Pro, ServiceM8, or whichever system your team already runs.",https://newo.ai/industries/home-services
@@ -774,6 +827,21 @@ posh,home_services,24/7 Answering Service for Contractors - Posh,https://posh.co
 posh,hotels,Restaurant And Hotel Answering Service,https://posh.com/industry/hospitality-answering-service/
 posh,financial_advisors,Answering Service for Investors & Planners | Available 24/7,https://posh.com/industry/wealth-management-answering-service/
 puppilot,veterinary,The AI front office and phone system for vet clinics.,https://puppilot.co/
+quickvoc,plumbing,Plumbing answering service,https://www.quickvoc.com/industries
+quickvoc,hvac,HVAC software,https://www.quickvoc.com/industries
+quickvoc,electrical,Electrician software,https://www.quickvoc.com/industries
+quickvoc,locksmith,Locksmith software,https://www.quickvoc.com/industries
+quickvoc,towing,Towing software,https://www.quickvoc.com/industries
+quickvoc,roofing,Roofing CRM,https://www.quickvoc.com/industries
+quickvoc,painting,Painting contractor software,https://www.quickvoc.com/industries
+quickvoc,moving,Moving company software,https://www.quickvoc.com/industries
+quickvoc,cleaning,Cleaning business software,https://www.quickvoc.com/industries
+quickvoc,landscaping,Landscaping software,https://www.quickvoc.com/industries
+quickvoc,pool_service,Pool service software,https://www.quickvoc.com/industries
+quickvoc,pest_control,Pest control software,https://www.quickvoc.com/industries
+quickvoc,dental,Dental answering service,https://www.quickvoc.com/industries
+quickvoc,salon_spa,AI receptionist for salons,https://www.quickvoc.com/industries
+quickvoc,auto,Auto repair shop software,https://www.quickvoc.com/industries
 quo,home_services,"Business phone for home services ... When Quo connects to your CRM and job management tools, like Jobber, every call, text, and voicemail is logged automatically.",https://www.quo.com/solutions/home-services
 quo,legal,"Automatically sync client matter details to Clio, MyCase, or PracticePanther through Zapier, Make, or the Quo API.",https://www.quo.com/solutions/law-firms
 quo,medical,"Quo is the shared phone and messaging system built for healthcare teams, so every call, text, and voicemail lives in one HIPAA-ready inbox.",https://www.quo.com/solutions/healthcare
@@ -833,6 +901,7 @@ ringcentral,real_estate,capture buyer leads and schedule property showings,https
 ringcentral,accounting,"Smart, reliable VoIP for accounting firms",https://www.ringcentral.com/solutions/industry/accounting
 ringcentral,nonprofits,AI-Powered Communication Solution for Nonprofits & NGOs,https://www.ringcentral.com/solutions/industry/nonprofit
 ringcentral,schools,"Phone, Messaging & Meetings for K-12 Schools and Districts",https://www.ringcentral.com/office/industry-solutions/k12-schools-and-districts.html
+ringfoods,restaurants,"RingFoods is the AI voice agent that answers your restaurant's phone 24/7 - reservations, orders and questions, handled.",https://www.ringfoods.com/
 ringoperator,salon_spa,"a 24/7 AI answering service for salons, clinics, trades and every operator who can't stop to pick up",https://www.ringoperator.com/
 ringoperator,medical,"a 24/7 AI answering service for salons, clinics, trades and every operator who can't stop to pick up",https://www.ringoperator.com/
 ringoperator,home_services,"a 24/7 AI answering service for salons, clinics, trades and every operator who can't stop to pick up",https://www.ringoperator.com/
@@ -918,6 +987,20 @@ servicetitan-ai-virtual-agent,plumbing,"Mechanical, Refrigeration, Plumbing, Ele
 servicetitan-ai-virtual-agent,electrical,,https://www.servicetitan.com/referrals/partner
 servicetitan-ai-virtual-agent,roofing,,https://www.servicetitan.com/referrals/partner
 servicetitan-ai-virtual-agent,home_services,This AI voice agent is designed for residential home services companies in the US and Canada who use The Essentials + The Works Packages and have an active Basic Phone integration or Phones Pro.,https://help.servicetitan.com/v1/docs/ai-voice-agent-for-basic-phones-and-phones-pro-faq.md
+sharrk,hvac,The AI receptionist HVAC contractors actually trust.,https://sharrk.io/ai-receptionist-for-hvac
+sharrk,plumbing,The AI receptionist plumbers wish they'd hired years ago.,https://sharrk.io/ai-receptionist-for-plumbing
+sharrk,roofing,The AI receptionist built for storm-chase roofers.,https://sharrk.io/ai-receptionist-for-roofing
+sharrk,home_services,"Sharrk answers panel upgrades, EV charger installs, and outage calls in seconds, qualifies scope on the phone, and books the site visit",https://sharrk.io/ai-receptionist-for-electrical
+sharrk,home_services,"Sharrk answers spring-rush estimate calls day or night, asks about lot size and scope, and books the on-site walkthrough",https://sharrk.io/ai-receptionist-for-landscaping
+sharrk,home_services,"asks what the caller is seeing and where, shares your pricing if you've set it, and books the first treatment or inspection on the same call",https://sharrk.io/ai-receptionist-for-pest-control
+sharrk,home_services,"Sharrk answers broken-spring calls day or night, tells callers your trip fee",https://sharrk.io/ai-receptionist-for-garage-doors
+sharrk,home_services,"asks about the home and the kind of clean, shares your pricing if you've set it, and books the first clean or walkthrough",https://sharrk.io/ai-receptionist-for-cleaning
+sharrk,home_services,"books the consultation or site survey, and sends your team the details",https://sharrk.io/ai-receptionist-for-solar
+sharrk,home_services,"asks about interior or exterior, the size of the job and prep needs, then books the walkthrough",https://sharrk.io/ai-receptionist-for-painting
+sharrk,legal,"runs your intake questions, books the consultation on your calendar and sends your team the details",https://sharrk.io/ai-receptionist-for-law-firms
+sharrk,med_spa,books consultations and treatments straight onto your calendar,https://sharrk.io/ai-receptionist-for-med-spas
+sharrk,real_estate,answers questions about your listings and books showings and listing appointments,https://sharrk.io/ai-receptionist-for-real-estate
+sharrk,auto,"books service appointments, answers questions about your services and hours",https://sharrk.io/ai-receptionist-for-auto-repair
 signius,medical,"Signius Communications specializes in answering services for medical offices, dental offices, hospitals and other healthcare environments.",https://signius.com/industries/healthcare-answering-service/
 signius,dental,"Signius Communications specializes in answering services for medical offices, dental offices, hospitals and other healthcare environments.",https://signius.com/industries/healthcare-answering-service/
 signius,legal,Answering Service For Attorneys & Law Offices,https://signius.com/industries/attorneys-answering-service/
@@ -1139,8 +1222,15 @@ virtual-reception-ai,veterinary,Your Front Desk Can't Be Everywhere,https://virt
 virtual-reception-ai,medical,Every Missed Call Is a Lost Patient,https://virtualreception.ai/ai-reception/book-appointments-for-clinics
 virtual-reception-ai,real_estate,Every Missed Call Is a Lost Deal,https://virtualreception.ai/ai-reception/book-appointments-for-real-estate
 virtual-reception-ai,property_management,Your Phone Never Stops Ringing,https://virtualreception.ai/ai-reception/book-appointments-for-property-management
+virtualpbx,medical,Healthcare organizations experience a heavy influx of patient calls and appointments,https://www.virtualpbx.com/industries/healthcare/
+virtualpbx,legal,VirtualPBX has served hundreds of legal offices.,https://www.virtualpbx.com/industries/legal-services/
+virtualpbx,restaurants,VirtualPBX is a cloud-based business phone system for restaurants that helps callers reach the right person faster,https://www.virtualpbx.com/industries/restaurants/
 viva-ai,dental,"Viva resolves calls: it answers insurance and provider questions, books the appointment into your PMS while the patient is on the line, sends intake forms, and transfers to staff when needed.",https://www.getviva.ai/
 voiceai-connect,home_services,Paste any local business's website and talk to its AI receptionist in about a minute.,https://www.myvoiceaiconnect.com/pricing
+voicecon,salon_spa,"Appointment booking: ""Clinics, salons, home services""",https://voicecon.ai/use-cases
+voicecon,home_services,"Appointment booking: ""Clinics, salons, home services""",https://voicecon.ai/use-cases
+voicecon,restaurants,"Order status: ""Retail, restaurants, logistics""",https://voicecon.ai/use-cases
+voicecon,real_estate,"Lead qualification: ""Sales teams, agencies, real estate""",https://voicecon.ai/use-cases
 voicefleet,dental,Answer every patient call while reception helps people at the desk or when the clinic is closed,https://voicefleet.ai/for/dental-practices
 voicefleet,medical,"Give patients a calm, immediate answer instead of hold queues",https://voicefleet.ai/for/medical-clinics
 voicefleet,hvac,"Keep heating, boiler, and air-conditioning enquiries covered through peak winter and summer demand without missing emergency jobs.",https://voicefleet.ai/for/hvac-services
@@ -1191,6 +1281,20 @@ zeeg,electrical,A 24/7 electrician answering service that puts emergencies throu
 zeeg,home_services,"Zeeg answers your business's calls around the clock, puts emergencies through and books on-site visits straight into your calendar.",https://zeeg.me/en/ai-phone-agent/trade-businesses
 zeeg,property_management,"Zeeg answers tenant calls, takes down damage reports and books viewings.",https://zeeg.me/en/ai-phone-agent/property-management
 zeeg,insurance,"Zeeg answers your brokerage's calls around the clock, takes claim reports and books consultations straight into your calendar.",https://zeeg.me/en/ai-phone-agent/insurance
+zenop,salon_spa,AI Receptionist for Salons: Stop Losing Clients to Voicemail,https://thezenop.com/for-salons
+zenop,med_spa,AI Receptionist for Med Spas,https://thezenop.com/for-med-spas
+zenop,veterinary,AI Receptionist for Veterinary Clinics,https://thezenop.com/for-veterinary-clinics
+zenop,auto,AI Receptionist for Auto Repair Shops,https://thezenop.com/for-auto-repair
+zenop,pest_control,AI Receptionist for Pest Control,https://thezenop.com/for-pest-control
+zenop,moving,AI Receptionist for Moving Companies,https://thezenop.com/for-moving-companies
+zenop,hvac,"Home service providers (plumbers, electricians, HVAC, roofers, cleaners)",https://thezenop.com/about
+zenop,plumbing,"Home service providers (plumbers, electricians, HVAC, roofers, cleaners)",https://thezenop.com/about
+zenop,electrical,"Home service providers (plumbers, electricians, HVAC, roofers, cleaners)",https://thezenop.com/about
+zenop,roofing,"Home service providers (plumbers, electricians, HVAC, roofers, cleaners)",https://thezenop.com/about
+zenop,dental,"Health and wellness (dentists, chiropractors, med spas, fitness studios)",https://thezenop.com/about
+zenop,real_estate,"Professional services (accountants, consultants, insurance agents, real estate agents)",https://thezenop.com/about
+zenop,insurance,"Professional services (accountants, consultants, insurance agents, real estate agents)",https://thezenop.com/about
+zenop,restaurants,"Food and hospitality (restaurants, caterers, event venues)",https://thezenop.com/about
 zenoti-ai-receptionist,med_spa,"Zenoti AI Receptionist is an AI front desk for salons, spas and medspas that answers missed and after-hours calls 24/7, then books, reschedules and confirms appointments by voice or text.",https://www.zenoti.com/ai-receptionist
 zenoti-ai-receptionist,salon_spa,"AI front desk for salons, spas and medspas",https://www.zenoti.com/ai-receptionist
 zoom-ai-receptionist,hotels,AI Receptionist for Hospitality | Zoom,https://www.zoom.com/en/products/voip-phone/features/ai-receptionist/hospitality/

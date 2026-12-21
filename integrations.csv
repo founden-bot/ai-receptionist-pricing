@@ -69,6 +69,12 @@ agentzap,ezlynx,EZLynx,native,"AgentZap answers, captures their coverage needs a
 agentzap,applied-epic,Applied Epic,native,"AgentZap answers your agency phone 24/7, captures claims, COI requests, and policy inquiries, all synced to Applied Epic.",https://agentzap.ai/integrations/applied-epic
 agentzap,ams360,AMS360,native,"AgentZap answers your agency phone 24/7, captures claims, COI requests, and policy inquiries, all synced to Vertafore AMS360.",https://agentzap.ai/integrations/ams360
 agentzap,agencyzoom,AgencyZoom,native,AgentZap answers your agency phone 24/7 and feeds every lead directly into your AgencyZoom sales pipeline.,https://agentzap.ai/integrations/agencyzoom
+ai-phone-360,google-calendar,Google Calendar,native,AI checks your calendar availability and books appointments during calls. Two-way sync keeps everything up to date.,https://www.aiphone360.com/integrations
+ai-phone-360,hubspot,HubSpot,native,"Two-way CRM sync. AI reads deal stages and lifecycle info during calls, and pushes call notes back to HubSpot automatically.",https://www.aiphone360.com/integrations
+ai-phone-360,salesforce,Salesforce,native,AI reads your Salesforce deals and contact records during calls. Call notes are pushed back automatically after every conversation.,https://www.aiphone360.com/integrations
+ai-phone-360,,Shopify,native,"AI sees order history, total spend, and customer tags so when a customer calls, it already knows their purchase context.",https://www.aiphone360.com/integrations
+ai-phone-360,zendesk,Zendesk,native,AI reads open tickets and creates new ones after every call.,https://www.aiphone360.com/integrations
+ai-phone-360,,Zoom,native,AI creates Zoom meeting links and shares them instantly via SMS when an appointment requires a video call.,https://www.aiphone360.com/integrations
 ai-recepts,google-calendar,Google Calendar,native,Google Calendar sync,https://airecepts.com/pricing
 ai-recepts,outlook,Outlook,native,Integrates with Google Calendar and Outlook. Custom scheduling system integrations available on Enterprise plan.,https://airecepts.com/industries/dental
 ai-receptionist-com,google-calendar,Google Calendar,native,"The AI checks your free times while the caller is on the line and books, moves and cancels appointments in your Google Calendar.",https://ai-receptionist.com/integrations/
@@ -224,6 +230,12 @@ beside,square,Square,zapier,Beside uses Zapier to connect with this app and hund
 beside,zapier,Zapier,zapier,Beside uses Zapier to connect with this app and hundreds of others.,https://www.beside.com/integration/zapier
 beside,,Zoho Flow,zapier,Beside uses Zapier to connect with this app and hundreds of others.,https://www.beside.com/integration/zoho-flow
 beside,zoho-crm,Zoho CRM,unclear,"Zoho CRM Included Automatically sync contacts and log calls, summaries, and outcomes into Zoho.",https://www.beside.com/phone/pricing
+bigly-sales,hubspot,HubSpot,native,"Works with the CRM you already run: HubSpot, Salesforce, Zoho CRM, Pipedrive, GoHighLevel, monday CRM, Close, Follow Up Boss, Keap, ActiveCampaign, Freshsales, Dynamics 365",https://biglysales.com/crm-integrations/
+bigly-sales,salesforce,Salesforce,native,"Works with the CRM you already run: HubSpot, Salesforce, Zoho CRM, Pipedrive, GoHighLevel, monday CRM, Close, Follow Up Boss, Keap, ActiveCampaign, Freshsales, Dynamics 365",https://biglysales.com/crm-integrations/
+bigly-sales,gohighlevel,GoHighLevel,native,"Works with the CRM you already run: HubSpot, Salesforce, Zoho CRM, Pipedrive, GoHighLevel, monday CRM, Close, Follow Up Boss, Keap, ActiveCampaign, Freshsales, Dynamics 365",https://biglysales.com/crm-integrations/
+bigly-sales,pipedrive,Pipedrive,native,"Works with the CRM you already run: HubSpot, Salesforce, Zoho CRM, Pipedrive, GoHighLevel, monday CRM, Close, Follow Up Boss, Keap, ActiveCampaign, Freshsales, Dynamics 365",https://biglysales.com/crm-integrations/
+bigly-sales,follow-up-boss,Follow Up Boss,native,"Works with the CRM you already run: HubSpot, Salesforce, Zoho CRM, Pipedrive, GoHighLevel, monday CRM, Close, Follow Up Boss, Keap, ActiveCampaign, Freshsales, Dynamics 365",https://biglysales.com/crm-integrations/
+bigly-sales,zapier,Zapier,zapier,"we integrate directly with the CRM's API or webhooks, and Zapier or Make cover the long tail.",https://biglysales.com/crm-integrations/
 bland-ai,salesforce,Salesforce,native,"Salesforce, HubSpot, Cal.com, Calendly, Notion, and Slack connect from Bland's dashboard.",https://www.bland.ai/solutions/ai-receptionist
 bland-ai,hubspot,HubSpot,native,"Salesforce, HubSpot, Cal.com, Calendly, Notion, and Slack connect from Bland's dashboard.",https://www.bland.ai/solutions/ai-receptionist
 bland-ai,cal-com,Cal.com,native,"Salesforce, HubSpot, Cal.com, Calendly, Notion, and Slack connect from Bland's dashboard.",https://www.bland.ai/solutions/ai-receptionist
@@ -241,6 +253,8 @@ bookingbee,square-appointments,Square Appointments,native,"Square Appointments |
 bookingbee,,Booker,native,Booker | After-hours and overflow calls turn into confirmed Booker appointments,https://www.bookingbee.ai/integrations
 bookingbee,setmore,Setmore,native,SetMore | Booking requests from calls and messages flow straight into SetMore,https://www.bookingbee.ai/integrations
 bookingbee,,BookmeBeauty,native,BookmeBeauty | Booking requests from calls and messages flow straight into BookmeBeauty,https://www.bookingbee.ai/integrations
+bookipi-ai-receptionist,,Bookipi Scheduler,native,"When turned on, the receptionist will automatically add appointments to your Bookipi Scheduler. If disabled, it will only record the appointment details without scheduling them.",https://bookipi.com/guides/bookipi-ai-receptionist-faqs/
+bookipi-ai-receptionist,zapier,Zapier,native,You can choose triggers such as 'New Call' or 'Booking Complete' to initiate workflows in your connected apps.,https://bookipi.com/guides/how-to-connect-zapier-with-bookipi-ai-receptionist/
 botpress,,Twilio,native,On the phone: Customers call any number you own in Twilio.,https://botpress.com/voice
 botpress,hubspot,HubSpot,native,"Integrate Intercom, Zendesk, HubSpot, Salesforce.",https://botpress.com/pricing
 botpress,salesforce,Salesforce,native,"Integrate Intercom, Zendesk, HubSpot, Salesforce.",https://botpress.com/pricing
@@ -469,6 +483,12 @@ hostie-ai,square,Square,native,Automatically place pickup orders through calls a
 hostie-ai,,Stream,native,"Hostie’s integration with Stream allows restaurants to take phone and text orders automatically in their own brand voice, then route those orders directly into the restaurant’s POS.",https://hostie.ai/integration
 hostie-ai,toast,Toast,unclear,"We connect with major platforms across reservations, POS, ordering, and guest management including OpenTable, Resy, Toast, Square, and more.",https://hostie.ai/faq
 housecall-pro,housecall-pro,Housecall Pro,native,"CSR AI is built into Housecall Pro, so your team, jobs, and tools work in sync. ... CSR AI uses your existing Housecall Pro account info including your available services, business hours, availability and more to book jobs the same way you would.",https://www.housecallpro.com/features/ai-team/csr-ai/
+instantresponse-ai,workiz,Workiz,native,Native Workiz integration: leads are created in Workiz with the Job Source you map per channel. Included on every plan.,https://www.instantresponse.ai/integrations
+instantresponse-ai,zapier,Zapier,zapier,"Send leads to ServiceTitan, Housecall Pro, Jobber, GoHighLevel and thousands of other apps, or to your own webhook.",https://www.instantresponse.ai/integrations
+instantresponse-ai,servicetitan,ServiceTitan,zapier,"Zapier and webhooks (ServiceTitan, Housecall Pro, Jobber, GoHighLevel and more)",https://www.instantresponse.ai/integrations
+instantresponse-ai,housecall-pro,Housecall Pro,zapier,"Zapier and webhooks (ServiceTitan, Housecall Pro, Jobber, GoHighLevel and more)",https://www.instantresponse.ai/integrations
+instantresponse-ai,jobber,Jobber,zapier,"Zapier and webhooks (ServiceTitan, Housecall Pro, Jobber, GoHighLevel and more)",https://www.instantresponse.ai/integrations
+instantresponse-ai,gohighlevel,GoHighLevel,zapier,"Zapier and webhooks (ServiceTitan, Housecall Pro, Jobber, GoHighLevel and more)",https://www.instantresponse.ai/integrations
 intercom,salesforce,Salesforce,native,"Add Fin to your existing setup Including: Salesforce, Freshdesk, HubSpot, Zendesk, and more",https://fin.ai/voice
 intercom,hubspot,HubSpot,native,"Add Fin to your existing setup Including: Salesforce, Freshdesk, HubSpot, Zendesk, and more",https://fin.ai/voice
 intercom,zendesk,Zendesk,native,"Add Fin to your existing setup Including: Salesforce, Freshdesk, HubSpot, Zendesk, and more",https://fin.ai/voice
@@ -488,6 +508,8 @@ ionos-ai-receptionist,calendly,Calendly,native,"Compatible with Google Calendar,
 ionos-ai-receptionist,,"HubSpot, Salesforce, Zendesk (CRM and support tools)",api,"Connect your AI receptionist to CRM and support tools like HubSpot, Salesforce, or Zendesk via API access and integrations.",https://www.ionos.com/momentum/ai-receptionist
 ionos-ai-receptionist,,Make and n8n,api,"connect your Make or n8n instances to pass call summaries, customer intents, and contact info directly into internal pipelines",https://www.ionos.com/momentum/ai-receptionist
 ionos-ai-receptionist,,Custom API access (Unlimited plan),api,"On the Unlimited plan, transfer this data directly into your internal tools via API access.",https://www.ionos.com/momentum/ai-receptionist
+izee-ai,,Customer calendar (no product named),unclear,"Real-time calendar sync. No double bookings, ever.",https://izee.ai/products/ai-receptionist
+izee-ai,,CRM (no product named),unclear,All details sync to your CRM.,https://izee.ai/products/ai-receptionist
 jobber-receptionist,jobber,Jobber,native,Books jobs into your schedule (using your online booking settings). Cancels and reschedules appointments. Rescheduling requires online booking to be enabled. Creates requests and follow-up tasks.,https://help.getjobber.com/en/articles/receptionistpowered-by-jobber-ai/
 jobber-receptionist,,Jobber CRM data,native,Receptionist is ready on day one using the data already in your Jobber account. ... It files everything in your field service CRM so nothing needs to be re-entered.,https://www.getjobber.com/features/ai-receptionist/
 jodie,servicem8,ServiceM8,unclear,"Finds callers and their jobs in ServiceM8, and raises job cards to book.",https://heyjodie.com/en-us/industries/hvac/
@@ -717,6 +739,29 @@ netic,,Pool Brain,unclear,Pool service software.,https://www.netic.ai/integratio
 netic,salesforce,Salesforce,unclear,CRM. Books and updates customer records.,https://www.netic.ai/integrations
 netic,,Microsoft Dynamics 365,unclear,CRM and business software.,https://www.netic.ai/integrations
 netic,,LeadPerfection,unclear,Lead management and CRM for home improvement companies.,https://www.netic.ai/integrations
+neverclosed-ai,,FareHarbor,api,"Deep integration with FareHarbor's API. Real-time availability, instant booking creation, automatic calendar sync.",https://neverclosed.ai/platforms.html
+neverclosed-ai,,Rezdy,unclear,"Full Rezdy integration for availability checks, booking management and customer data sync across channels.",https://neverclosed.ai/platforms.html
+neverclosed-ai,,Peek Pro,unclear,"Connect directly to Peek Pro for seamless booking flow. Availability, pricing and reservations all in sync.",https://neverclosed.ai/platforms.html
+neverclosed-ai,,Checkfront,api,"Checkfront API integration for real-time inventory, booking creation and automated confirmation emails.",https://neverclosed.ai/platforms.html
+neverclosed-ai,,Xola,unclear,"Xola integration supporting availability, bookings, capacity management and automated guest communications.",https://neverclosed.ai/platforms.html
+neverclosed-ai,,Ventrata,api,"Ventrata integration via OCTO API for attractions, sightseeing and tour operators. Real-time availability and direct booking.",https://neverclosed.ai/platforms.html
+neverclosed-ai,,Cloudbeds,unclear,"Complete hospitality management platform with PMS, channel manager, booking engine and revenue management.",https://neverclosed.ai/platforms.html
+neverclosed-ai,opentable,OpenTable,unclear,The industry-leading restaurant reservation platform with millions of diners and table management.,https://neverclosed.ai/platforms.html
+neverclosed-ai,dentrix,Dentrix,unclear,"Books appointments directly into Dentrix, Eaglesoft, Open Dental or your system. Respects operatory schedules, provider hours and appointment types.",https://neverclosed.ai/dental-offices.html
+neverclosed-ai,eaglesoft,Eaglesoft,unclear,"Books appointments directly into Dentrix, Eaglesoft, Open Dental or your system. Respects operatory schedules, provider hours and appointment types.",https://neverclosed.ai/dental-offices.html
+neverclosed-ai,open-dental,Open Dental,unclear,"Books appointments directly into Dentrix, Eaglesoft, Open Dental or your system. Respects operatory schedules, provider hours and appointment types.",https://neverclosed.ai/dental-offices.html
+neverclosed-ai,athenahealth,athenahealth,unclear,"Books appointments directly into athenahealth, Epic, Cerner, eClinicalWorks or your system. Respects provider schedules and appointment types.",https://neverclosed.ai/doctors-offices.html
+neverclosed-ai,epic,Epic,unclear,"Books appointments directly into athenahealth, Epic, Cerner, eClinicalWorks or your system. Respects provider schedules and appointment types.",https://neverclosed.ai/doctors-offices.html
+neverclosed-ai,servicetitan,ServiceTitan,unclear,"Books appointments directly into ServiceTitan, Housecall Pro, Jobber or your system. No double-entry, no callbacks required.",https://neverclosed.ai/hvac-plumbing.html
+neverclosed-ai,housecall-pro,Housecall Pro,unclear,"Books appointments directly into ServiceTitan, Housecall Pro, Jobber or your system. No double-entry, no callbacks required.",https://neverclosed.ai/hvac-plumbing.html
+neverclosed-ai,jobber,Jobber,unclear,"Books appointments directly into ServiceTitan, Housecall Pro, Jobber or your system. No double-entry, no callbacks required.",https://neverclosed.ai/hvac-plumbing.html
+neverclosed-ai,vagaro,Vagaro,unclear,"Books appointments directly into Vagaro, Mindbody, Fresha or your system. Respects each provider's schedule, specialties and service durations.",https://neverclosed.ai/salons-spas.html
+neverclosed-ai,mindbody,Mindbody,unclear,"Books appointments directly into Vagaro, Mindbody, Fresha or your system. Respects each provider's schedule, specialties and service durations.",https://neverclosed.ai/salons-spas.html
+neverclosed-ai,fresha,Fresha,unclear,"Books appointments directly into Vagaro, Mindbody, Fresha or your system. Respects each provider's schedule, specialties and service durations.",https://neverclosed.ai/salons-spas.html
+neverclosed-ai,,IDEXX Neo,unclear,"Yes. We integrate with IDEXX Neo, eVetPractice, Cornerstone, AVImark, Shepherd, Digitail and most major veterinary practice management systems.",https://neverclosed.ai/veterinary.html
+neverclosed-ai,tekmetric,Tekmetric,unclear,"Yes. We integrate with Shop-Ware, Mitchell 1, ALLDATA, Tekmetric, Shop Boss, R.O. Writer and most major auto repair shop management systems.",https://neverclosed.ai/auto-repair.html
+neverclosed-ai,follow-up-boss,Follow Up Boss,unclear,"Yes. We integrate with Follow Up Boss, kvCORE, BoomTown, Sierra Interactive, Chime, LionDesk and most major real estate CRMs. Leads go directly into your system with full notes.",https://neverclosed.ai/real-estate.html
+neverclosed-ai,,Stripe,unclear,Send secure Stripe payment links via SMS during calls. Works with your existing Stripe account or ours.,https://neverclosed.ai/features.html
 newo-ai,,"Practice software, calendars, CRM and field service",unclear,"25+ integrations across practice software, calendars, CRM and field service.",https://newo.ai/ai-receptionist
 newo-ai,open-dental,Open Dental,unclear,Open Dental | Open-source dental practice management software.,https://newo.ai/integrations
 newo-ai,dentrix,Dentrix,unclear,Dentrix | Comprehensive dental practice management software.,https://newo.ai/integrations
@@ -890,6 +935,10 @@ puppilot,,Instinct,unclear,PupPilot connects to your PIMS in real time,https://p
 puppilot,weave,Weave,unclear,Client messages and check-in queues reach PupPilot.,https://puppilot.co/integrations
 puppilot,hubspot,HubSpot,unclear,Callers are matched to their contact record.,https://puppilot.co/integrations
 puppilot,salesforce,Salesforce,unclear,Callers are matched to their contact record.,https://puppilot.co/integrations
+quickvoc,housecall-pro,Housecall Pro,native,"Integrations you choose to connect: Google Calendar (QuickVOC adds and updates the appointments it books), Google Local Services Ads, Thumbtack, Housecall Pro and Telegram alerts.",https://www.quickvoc.com/terms
+quickvoc,google-calendar,Google Calendar,native,Google Calendar (QuickVOC adds and updates the appointments it books),https://www.quickvoc.com/terms
+quickvoc,,Stripe,native,"Stripe: Customers pay online, money to your bank",https://www.quickvoc.com/
+quickvoc,,QuickBooks Online,native,"the QuickBooks Online section was added on December 9, 2026",https://www.quickvoc.com/terms
 quo,hubspot,HubSpot,native,Business: HubSpot and Salesforce integrations,https://www.quo.com/pricing
 quo,salesforce,Salesforce,native,Business: HubSpot and Salesforce integrations,https://www.quo.com/pricing
 quo,jobber,Jobber,unclear,"When Quo connects to your CRM and job management tools, like Jobber, every call, text, and voicemail is logged automatically.",https://www.quo.com/solutions/home-services
@@ -925,6 +974,13 @@ ringcentral,zoho-crm,Zoho,native,"CRM integrations: Salesforce, Zoho, HubSpot",h
 ringcentral,hubspot,HubSpot,native,"CRM integrations: Salesforce, Zoho, HubSpot",https://www.ringcentral.com/pricing/ai-receptionist
 ringcentral,,Shopify,unclear,Ecommerce integrations*** Shopify ... *** Coming soon.,https://www.ringcentral.com/pricing/ai-receptionist
 ringcentral,,WhatsApp,unclear,Messaging integrations*** Whatsapp ... *** Coming soon.,https://www.ringcentral.com/pricing/ai-receptionist
+ringfoods,google-calendar,Google Calendar,native,Link Google Calendar & Phone. Connect your Google Calendar for real-time availability,https://www.ringfoods.com/
+ringfoods,square,Square POS,native,"Works seamlessly with Square, Clover, Toast, and Lightspeed. ... (Professional & Enterprise plans)",https://www.ringfoods.com/
+ringfoods,clover,Clover POS,native,"Works seamlessly with Square, Clover, Toast, and Lightspeed. ... (Professional & Enterprise plans)",https://www.ringfoods.com/
+ringfoods,toast,Toast POS,native,"Works seamlessly with Square, Clover, Toast, and Lightspeed. ... (Professional & Enterprise plans)",https://www.ringfoods.com/
+ringfoods,,Lightspeed POS,native,"Works seamlessly with Square, Clover, Toast, and Lightspeed. ... (Professional & Enterprise plans)",https://www.ringfoods.com/
+ringfoods,opentable,OpenTable,unclear,Works With What You Already Use ... OpenTable (listed with no description),https://www.ringfoods.com/
+ringfoods,,Gmail,unclear,Works With What You Already Use ... Gmail (listed with no description),https://www.ringfoods.com/
 ringly,,Shopify,native,"Seth looks up the order, checks the caller is the customer, and can cancel the order, start a return or answer product questions.",https://www.ringly.io/integrations
 ringly,,Gorgias,native,"A call that needs a person becomes a Gorgias ticket, with the full transcript and a summary attached.",https://www.ringly.io/integrations
 ringly,zendesk,Zendesk,native,Seth files a Zendesk ticket with the full transcript and a summary whenever a call needs a person.,https://www.ringly.io/integrations
@@ -989,6 +1045,14 @@ sameday-ai,,"Yelp, Thumbtack, Angi, Google Ads",unclear,"Google Ads, Google Loca
 sameday-ai,,"Phone systems (incl. ServiceTitan Phones Pro, SIP)",native,"Forward calls from ServiceTitan Phones Pro, a SIP transfer, or your phone provider.",https://sameday.ai/integration/servicetitan
 servicetitan-ai-virtual-agent,servicetitan,ServiceTitan,native,"The AI Virtual Agent uses real-time ServiceTitan data - such as customer records, addresses, job types, and availability - combined with your business rules to confirm details and schedule jobs correctly. ... AI Virtual Agent is natively built into ServiceTitan, eliminating the need for third-party add-ons or complex integrations.",https://www.servicetitan.com/features/pro/contact-center/voice-agents
 servicetitan-ai-virtual-agent,,ServiceTitan Phones Pro / Basic Phones,native,"The AI Voice Agent for Basic Phones and Phones Pro ... books new jobs (including after hours), confirms and reschedules appointments, recognizes memberships, communicates dispatch fees, and escalates calls to a live agent.",https://help.servicetitan.com/v1/docs/ai-voice-agent-for-basic-phones-and-phones-pro-faq.md
+sharrk,servicetitan,ServiceTitan,unclear,"Sharrk's AI books straight into Sharrk's built-in calendar, ServiceTitan, Calendly or Cal.com.",https://sharrk.io/ai-receptionist
+sharrk,jobber,Jobber,unclear,"Sharrk connects with ServiceTitan, Jobber, Angi, Thumbtack, Networx, Google Calendar, Calendly and Cal.com, plus custom webhooks, web forms and API connections.",https://sharrk.io/
+sharrk,,Angi,unclear,"Sharrk connects with ServiceTitan, Jobber, Angi, Thumbtack, Networx, Google Calendar, Calendly and Cal.com, plus custom webhooks, web forms and API connections.",https://sharrk.io/
+sharrk,,Thumbtack,unclear,"Sharrk connects with ServiceTitan, Jobber, Angi, Thumbtack, Networx, Google Calendar, Calendly and Cal.com, plus custom webhooks, web forms and API connections.",https://sharrk.io/
+sharrk,,Networx,unclear,"Sharrk connects with ServiceTitan, Jobber, Angi, Thumbtack, Networx, Google Calendar, Calendly and Cal.com, plus custom webhooks, web forms and API connections.",https://sharrk.io/
+sharrk,google-calendar,Google Calendar,unclear,"Sharrk connects with ServiceTitan, Jobber, Angi, Thumbtack, Networx, Google Calendar, Calendly and Cal.com, plus custom webhooks, web forms and API connections.",https://sharrk.io/
+sharrk,calendly,Calendly,unclear,"Sharrk's AI books straight into Sharrk's built-in calendar, ServiceTitan, Calendly or Cal.com.",https://sharrk.io/ai-receptionist
+sharrk,cal-com,Cal.com,unclear,"Sharrk's AI books straight into Sharrk's built-in calendar, ServiceTitan, Calendly or Cal.com.",https://sharrk.io/ai-receptionist
 signius,google-calendar,Google Calendar,unclear,Here are some of the popular scheduling platforms we integrate with: Google Calendar Calendly Setmore,https://signius.com/answering-service/virtual-receptionist/
 signius,calendly,Calendly,unclear,Here are some of the popular scheduling platforms we integrate with: Google Calendar Calendly Setmore,https://signius.com/answering-service/virtual-receptionist/
 signius,setmore,Setmore,unclear,Here are some of the popular scheduling platforms we integrate with: Google Calendar Calendly Setmore,https://signius.com/answering-service/virtual-receptionist/
@@ -1155,6 +1219,7 @@ vida,,Computer use (agent works inside your own software),unclear,Computer use U
 virtual-reception-ai,google-calendar,Google Calendar,native,It books appointments straight into Google Calendar or AppointmentReminder.com while the caller is on the line.,https://virtualreception.ai/pricing
 virtual-reception-ai,,AppointmentReminder.com,native,It books appointments straight into Google Calendar or AppointmentReminder.com while the caller is on the line.,https://virtualreception.ai/pricing
 virtual-reception-ai,zapier,Zapier,native,You can also connect it to thousands of other apps through Zapier.,https://virtualreception.ai/pricing
+virtualpbx,zapier,Zapier,zapier,Connect Apps With Zapier & Webhooks,https://www.virtualpbx.com/pricing/
 viva-ai,dentrix-ascend,Dentrix Ascend,native,"PMS integrations: Henry Schein Dentrix Ascend (official partner), CareStack, Cloud9, Open Dental, Eaglesoft",https://www.getviva.ai/llms.txt
 viva-ai,,CareStack,native,"PMS integrations: Henry Schein Dentrix Ascend (official partner), CareStack, Cloud9, Open Dental, Eaglesoft",https://www.getviva.ai/llms.txt
 viva-ai,,Cloud9,native,"PMS integrations: Henry Schein Dentrix Ascend (official partner), CareStack, Cloud9, Open Dental, Eaglesoft",https://www.getviva.ai/llms.txt
@@ -1162,6 +1227,40 @@ viva-ai,open-dental,Open Dental,native,"PMS integrations: Henry Schein Dentrix A
 viva-ai,eaglesoft,Eaglesoft,native,"PMS integrations: Henry Schein Dentrix Ascend (official partner), CareStack, Cloud9, Open Dental, Eaglesoft",https://www.getviva.ai/llms.txt
 voiceai-connect,make,Make,native,"Built on enterprise infrastructure ... Make, n8n, Google, Stripe, Square",https://www.myvoiceaiconnect.com/pricing
 voiceai-connect,square,Square,native,"Built on enterprise infrastructure ... Stripe, Square, Google",https://www.myvoiceaiconnect.com/pricing
+voicecon,hubspot,HubSpot,native,"""CRM & sales"" group lists HubSpot; page says ""Popular apps like HubSpot, Google, Slack and Notion connect in one click with OAuth.""",https://voicecon.ai/integrations
+voicecon,pipedrive,Pipedrive,unclear,"""CRM & sales"" group lists Pipedrive; page says ""Popular apps like HubSpot, Google, Slack and Notion connect in one click with OAuth.""",https://voicecon.ai/integrations
+voicecon,gohighlevel,GoHighLevel,unclear,"""CRM & sales"" group lists GoHighLevel; page says ""Popular apps like HubSpot, Google, Slack and Notion connect in one click with OAuth.""",https://voicecon.ai/integrations
+voicecon,google-calendar,Google Calendar,native,"""Scheduling"" group lists Google Calendar; page says ""Popular apps like HubSpot, Google, Slack and Notion connect in one click with OAuth.""",https://voicecon.ai/integrations
+voicecon,calendly,Calendly,unclear,"""Scheduling"" group lists Calendly; page says ""Popular apps like HubSpot, Google, Slack and Notion connect in one click with OAuth.""",https://voicecon.ai/integrations
+voicecon,cal-com,Cal.com,unclear,"""Scheduling"" group lists Cal.com; page says ""Popular apps like HubSpot, Google, Slack and Notion connect in one click with OAuth.""",https://voicecon.ai/integrations
+voicecon,slack,Slack,native,"""Messaging & telephony"" group lists Slack; page says ""Popular apps like HubSpot, Google, Slack and Notion connect in one click with OAuth.""",https://voicecon.ai/integrations
+voicecon,,Microsoft Teams,unclear,"""Messaging & telephony"" group lists Microsoft Teams; page says ""Popular apps like HubSpot, Google, Slack and Notion connect in one click with OAuth.""",https://voicecon.ai/integrations
+voicecon,,WhatsApp,unclear,"""Messaging & telephony"" group lists WhatsApp; page says ""Popular apps like HubSpot, Google, Slack and Notion connect in one click with OAuth.""",https://voicecon.ai/integrations
+voicecon,,Twilio,unclear,"""Messaging & telephony"" group lists Twilio; page says ""Popular apps like HubSpot, Google, Slack and Notion connect in one click with OAuth.""",https://voicecon.ai/integrations
+voicecon,,Telnyx,unclear,"""Messaging & telephony"" group lists Telnyx; page says ""Popular apps like HubSpot, Google, Slack and Notion connect in one click with OAuth.""",https://voicecon.ai/integrations
+voicecon,,Vonage,unclear,"""Messaging & telephony"" group lists Vonage; page says ""Popular apps like HubSpot, Google, Slack and Notion connect in one click with OAuth.""",https://voicecon.ai/integrations
+voicecon,,SendGrid,unclear,"""Messaging & telephony"" group lists SendGrid; page says ""Popular apps like HubSpot, Google, Slack and Notion connect in one click with OAuth.""",https://voicecon.ai/integrations
+voicecon,,Gmail,unclear,"""Messaging & telephony"" group lists Gmail; page says ""Popular apps like HubSpot, Google, Slack and Notion connect in one click with OAuth.""",https://voicecon.ai/integrations
+voicecon,outlook,Outlook,unclear,"""Messaging & telephony"" group lists Outlook; page says ""Popular apps like HubSpot, Google, Slack and Notion connect in one click with OAuth.""",https://voicecon.ai/integrations
+voicecon,,Custom SMTP,unclear,"""Messaging & telephony"" group lists Custom SMTP; page says ""Popular apps like HubSpot, Google, Slack and Notion connect in one click with OAuth.""",https://voicecon.ai/integrations
+voicecon,zendesk,Zendesk,unclear,"""Support"" group lists Zendesk; page says ""Popular apps like HubSpot, Google, Slack and Notion connect in one click with OAuth.""",https://voicecon.ai/integrations
+voicecon,,Intercom,unclear,"""Support"" group lists Intercom; page says ""Popular apps like HubSpot, Google, Slack and Notion connect in one click with OAuth.""",https://voicecon.ai/integrations
+voicecon,google-sheets,Google Sheets,unclear,"""Productivity"" group lists Google Sheets; page says ""Popular apps like HubSpot, Google, Slack and Notion connect in one click with OAuth.""",https://voicecon.ai/integrations
+voicecon,,Google Drive,unclear,"""Productivity"" group lists Google Drive; page says ""Popular apps like HubSpot, Google, Slack and Notion connect in one click with OAuth.""",https://voicecon.ai/integrations
+voicecon,,Notion,native,"""Productivity"" group lists Notion; page says ""Popular apps like HubSpot, Google, Slack and Notion connect in one click with OAuth.""",https://voicecon.ai/integrations
+voicecon,,Airtable,unclear,"""Productivity"" group lists Airtable; page says ""Popular apps like HubSpot, Google, Slack and Notion connect in one click with OAuth.""",https://voicecon.ai/integrations
+voicecon,clickup,ClickUp,unclear,"""Productivity"" group lists ClickUp; page says ""Popular apps like HubSpot, Google, Slack and Notion connect in one click with OAuth.""",https://voicecon.ai/integrations
+voicecon,,Monday.com,unclear,"""Productivity"" group lists Monday.com; page says ""Popular apps like HubSpot, Google, Slack and Notion connect in one click with OAuth.""",https://voicecon.ai/integrations
+voicecon,,Trello,unclear,"""Productivity"" group lists Trello; page says ""Popular apps like HubSpot, Google, Slack and Notion connect in one click with OAuth.""",https://voicecon.ai/integrations
+voicecon,zapier,Zapier,unclear,"""Automation"" group lists Zapier; page says ""Popular apps like HubSpot, Google, Slack and Notion connect in one click with OAuth.""",https://voicecon.ai/integrations
+voicecon,make,Make,unclear,"""Automation"" group lists Make; page says ""Popular apps like HubSpot, Google, Slack and Notion connect in one click with OAuth.""",https://voicecon.ai/integrations
+voicecon,,AWS S3,unclear,"""Storage & data"" group lists AWS S3; page says ""Popular apps like HubSpot, Google, Slack and Notion connect in one click with OAuth.""",https://voicecon.ai/integrations
+voicecon,,Google Cloud Storage,unclear,"""Storage & data"" group lists Google Cloud Storage; page says ""Popular apps like HubSpot, Google, Slack and Notion connect in one click with OAuth.""",https://voicecon.ai/integrations
+voicecon,,Azure Blob Storage,unclear,"""Storage & data"" group lists Azure Blob Storage; page says ""Popular apps like HubSpot, Google, Slack and Notion connect in one click with OAuth.""",https://voicecon.ai/integrations
+voicecon,,Cloudflare R2,unclear,"""Storage & data"" group lists Cloudflare R2; page says ""Popular apps like HubSpot, Google, Slack and Notion connect in one click with OAuth.""",https://voicecon.ai/integrations
+voicecon,,Supabase,unclear,"""Storage & data"" group lists Supabase; page says ""Popular apps like HubSpot, Google, Slack and Notion connect in one click with OAuth.""",https://voicecon.ai/integrations
+voicecon,,Stripe,unclear,"""Payments & monitoring"" group lists Stripe; page says ""Popular apps like HubSpot, Google, Slack and Notion connect in one click with OAuth.""",https://voicecon.ai/integrations
+voicecon,,Langfuse,unclear,"""Payments & monitoring"" group lists Langfuse; page says ""Popular apps like HubSpot, Google, Slack and Notion connect in one click with OAuth.""",https://voicecon.ai/integrations
 voicefleet,open-dental,Open Dental,api,"VoiceFleet uses the Open Dental API to read your appointment types, providers and open slots",https://voicefleet.ai/integrations/open-dental
 voicefleet,phorest,Phorest,api,"VoiceFleet reads the services, staff and free times for the Phorest branch you connect",https://voicefleet.ai/integrations/phorest
 voicefleet,,ResDiary,api,"Enter your ResDiary API username and password, your microsite name and the channel code.",https://voicefleet.ai/integrations/resdiary
@@ -1198,6 +1297,9 @@ zeeg,pipedrive,Pipedrive,native,"Every call, booking and form lands on the conta
 zeeg,salesforce,Salesforce,native,"Every call, booking and form lands on the contact, synced with HubSpot, Pipedrive and Salesforce.",https://zeeg.me/en/about-us
 zeeg,zapier,Zapier,native,Zapier,https://zeeg.me/en/pricing
 zeeg,,Webhook / API (call data to your CRM),api,Call data sent to your CRM or webhook,https://zeeg.me/en/pricing
+zenop,google-calendar,Google Calendar,native,"ZenOp integrates with Google Calendar and checks your real-time availability during the call. It books appointments directly, sends confirmation details to the caller via SMS, and the event shows up on your calendar instantly.",https://thezenop.com/faq
+zenop,zapier,Zapier,zapier,"Connect ZenOp to 8,000+ apps. Push leads to HubSpot, Pipedrive, Salesforce, Slack, Sheets",https://thezenop.com/comparison
+zenop,gohighlevel,GoHighLevel,api,Webhook into GHL so call data lands where you expect,https://thezenop.com/for-gohighlevel-agencies
 zenoti-ai-receptionist,zenoti,Zenoti,native,"AI Receptionist ... all attributed to AI Receptionist in Zenoti. Books single or multiple services, while considering provider preferences and schedules",https://www.zenoti.com/ai-receptionist
 zoom-ai-receptionist,google-calendar,Google Calendar,native,"Calendar integrations with Zoom Scheduler, Google, Microsoft, and Calendly",https://www.zoom.com/en/products/voip-phone/features/ai-receptionist/
 zoom-ai-receptionist,,Microsoft calendar (Outlook),native,"Calendar integrations with Zoom Scheduler, Google, Microsoft, and Calendly",https://www.zoom.com/en/products/voip-phone/features/ai-receptionist/
