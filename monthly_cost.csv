@@ -2,9 +2,9 @@ vendor,calls_a_month,minutes_per_call,usd_month,plan,how,billed_on_top,source
 9th-island-ai,100,3,,,not computable from published prices,,https://9thislandai.com/pricing
 9th-island-ai,300,3,,,not computable from published prices,,https://9thislandai.com/pricing
 9th-island-ai,1000,3,,,not computable from published prices,,https://9thislandai.com/pricing
-abby-connect,100,3,1380,Growth,"Growth: $1,380 a month (500 minutes included)","Figures count every minute as a full Abby Minute; Abby counts a minute its AI handles alone as half an Abby Minute, so a month the AI mostly answers costs less.",https://www.abby.com/pricing/
-abby-connect,300,3,,,not computable from published prices,,https://www.abby.com/pricing/
-abby-connect,1000,3,,,not computable from published prices,,https://www.abby.com/pricing/
+abby-connect,100,3,492,Starter (its AI answers),"Starter (its AI answers): $164 a month with 100 minutes included, plus 200 extra minutes at $1.64","Extra minutes are billed at the plan's own rate, which we work out as its price divided by its minutes. Its AI uses half an Abby Minute a minute and a person a whole one, so a plan covers twice as many AI minutes.",https://www.abby.com/pricing/
+abby-connect,300,3,1348,Professional (its AI answers),"Professional (its AI answers): $599 a month with 400 minutes included, plus 500 extra minutes at $1.50","Extra minutes are billed at the plan's own rate, which we work out as its price divided by its minutes. Its AI uses half an Abby Minute a minute and a person a whole one, so a plan covers twice as many AI minutes.",https://www.abby.com/pricing/
+abby-connect,1000,3,4140,Growth (its AI answers),"Growth (its AI answers): $1,380 a month with 1,000 minutes included, plus 2,000 extra minutes at $1.38","Extra minutes are billed at the plan's own rate, which we work out as its price divided by its minutes. Its AI uses half an Abby Minute a minute and a person a whole one, so a plan covers twice as many AI minutes.",https://www.abby.com/pricing/
 adit,100,3,,,not computable from published prices,,https://adit.com/pricing
 adit,300,3,,,not computable from published prices,,https://adit.com/pricing
 adit,1000,3,,,not computable from published prices,,https://adit.com/pricing
@@ -23,9 +23,9 @@ ai-receptionist-com,1000,3,699,Business,"Business: $199 a month with 1,000 minut
 aira,100,3,69.95,Premium,"Premium: $59.95 a month with 90 calls included, plus 10 extra calls at $1",,https://www.getaira.io/receptionist/pricing
 aira,300,3,159.95,Pro,Pro: $159.95 a month (300 calls included),,https://www.getaira.io/receptionist/pricing
 aira,1000,3,579,Scale,"Scale: $299 a month with 600 calls included, plus 400 extra calls at $0.70",,https://www.getaira.io/receptionist/pricing
-aircall,100,3,72.5,AI Voice Agents: pay as you go,"AI Voice Agents: pay as you go: no monthly fee with 50 minutes included, plus 250 extra minutes at $0.29",,https://aircall.io/pricing/
-aircall,300,3,246.5,AI Voice Agents: pay as you go,"AI Voice Agents: pay as you go: no monthly fee with 50 minutes included, plus 850 extra minutes at $0.29",,https://aircall.io/pricing/
-aircall,1000,3,805,"AI Receptionist: 3,500 minute bundle","AI Receptionist: 3,500 minute bundle: $805 a month (3,500 minutes included)",,https://aircall.io/pricing/
+aircall,100,3,99,"AI Voice Agents: standalone, from $99 per month","AI Voice Agents: standalone, from $99 per month: $99 a month (341 minutes included)",Its price page states a $99 a month minimum for the receptionist without an Aircall phone system. We read that as covering its first 341 minutes at the page's $0.29 a minute. The minute bundles need a yearly commitment.,https://aircall.io/pricing/
+aircall,300,3,250,"AI Receptionist: 1,000 minute bundle","AI Receptionist: 1,000 minute bundle: $250 a month (1,000 minutes included)",Its price page states a $99 a month minimum for the receptionist without an Aircall phone system. We read that as covering its first 341 minutes at the page's $0.29 a minute. The minute bundles need a yearly commitment.,https://aircall.io/pricing/
+aircall,1000,3,805,"AI Receptionist: 3,500 minute bundle","AI Receptionist: 3,500 minute bundle: $805 a month (3,500 minutes included)",Its price page states a $99 a month minimum for the receptionist without an Aircall phone system. We read that as covering its first 341 minutes at the page's $0.29 a minute. The minute bundles need a yearly commitment.,https://aircall.io/pricing/
 alayic,100,3,114,Growth,Growth: $114 a month (300 minutes included),,https://www.alayic.com/pricing-for-ai-voice-agents
 alayic,300,3,246,Growth,"Growth: $114 a month with 300 minutes included, plus 600 extra minutes at $0.22",,https://www.alayic.com/pricing-for-ai-voice-agents
 alayic,1000,3,553,Scale,"Scale: $254 a month with 700 minutes included, plus 2,300 extra minutes at $0.13",,https://www.alayic.com/pricing-for-ai-voice-agents
@@ -35,9 +35,9 @@ alert-communications,1000,3,,,not computable from published prices,,https://www.
 alivo,100,3,,,not computable from published prices,,https://www.alivo.ai/demo
 alivo,300,3,,,not computable from published prices,,https://www.alivo.ai/demo
 alivo,1000,3,,,not computable from published prices,,https://www.alivo.ai/demo
-allo,100,3,,,not computable from published prices,,https://www.withallo.com/pricing
-allo,300,3,,,not computable from published prices,,https://www.withallo.com/pricing
-allo,1000,3,,,not computable from published prices,,https://www.withallo.com/pricing
+allo,100,3,90,"AI Receptionist (add-on, per agent)","AI Receptionist (add-on, per agent): $45 a month (no call limit stated), plus the Business (per seat) plan it needs ($45)",,https://www.withallo.com/pricing
+allo,300,3,90,"AI Receptionist (add-on, per agent)","AI Receptionist (add-on, per agent): $45 a month (no call limit stated), plus the Business (per seat) plan it needs ($45)",,https://www.withallo.com/pricing
+allo,1000,3,90,"AI Receptionist (add-on, per agent)","AI Receptionist (add-on, per agent): $45 a month (no call limit stated), plus the Business (per seat) plan it needs ($45)",,https://www.withallo.com/pricing
 aloware,100,3,499,AI Bot Plan,"AI Bot Plan: $499 a month (2,400 minutes included)",,https://aloware.com/pricing
 aloware,300,3,499,AI Bot Plan,"AI Bot Plan: $499 a month (2,400 minutes included)",,https://aloware.com/pricing
 aloware,1000,3,559,AI Bot Plan,"AI Bot Plan: $499 a month with 2,400 minutes included, plus 600 extra minutes at $0.10",,https://aloware.com/pricing
@@ -74,9 +74,9 @@ automatenexus-voice,1000,3,297,Launchpad,"Launchpad: $197 a month with 2,000 min
 avoca,100,3,,,not computable from published prices,,https://www.avoca.ai/demo
 avoca,300,3,,,not computable from published prices,,https://www.avoca.ai/demo
 avoca,1000,3,,,not computable from published prices,,https://www.avoca.ai/demo
-barkreply,100,3,250,Single Location,Single Location: $250 a month (no call limit stated),,https://barkreply.com/
-barkreply,300,3,250,Single Location,Single Location: $250 a month (no call limit stated),,https://barkreply.com/
-barkreply,1000,3,250,Single Location,Single Location: $250 a month (no call limit stated),,https://barkreply.com/
+barkreply,100,3,99,Starter,Starter: $99 a month (no call limit stated),,https://barkreply.com/
+barkreply,300,3,99,Starter,Starter: $99 a month (no call limit stated),,https://barkreply.com/
+barkreply,1000,3,99,Starter,Starter: $99 a month (no call limit stated),,https://barkreply.com/
 beside,100,3,99,Beside Phone Unlimited,Beside Phone Unlimited: $99 a month (no call limit stated),,https://www.beside.com/phone/pricing
 beside,300,3,99,Beside Phone Unlimited,Beside Phone Unlimited: $99 a month (no call limit stated),,https://www.beside.com/phone/pricing
 beside,1000,3,99,Beside Phone Unlimited,Beside Phone Unlimited: $99 a month (no call limit stated),,https://www.beside.com/phone/pricing
@@ -200,17 +200,17 @@ housecall-pro,1000,3,,,not computable from published prices,,https://www.houseca
 instantresponse-ai,100,3,396,Starter,"Starter: $99 a month with 0 minutes included, plus 300 extra minutes at $0.99",,https://www.instantresponse.ai/pricing
 instantresponse-ai,300,3,990,Starter,"Starter: $99 a month with 0 minutes included, plus 900 extra minutes at $0.99",,https://www.instantresponse.ai/pricing
 instantresponse-ai,1000,3,3069,Starter,"Starter: $99 a month with 0 minutes included, plus 3,000 extra minutes at $0.99",,https://www.instantresponse.ai/pricing
-intercom,100,3,199,Standalone (existing helpdesk),Standalone (existing helpdesk): no monthly fee plus 100 calls at $1.99,Intercom Phone numbers and call minutes are billed at list price on top of the $1.99 per resolved voice outcome.,https://www.intercom.com/pricing
-intercom,300,3,597,Standalone (existing helpdesk),Standalone (existing helpdesk): no monthly fee plus 300 calls at $1.99,Intercom Phone numbers and call minutes are billed at list price on top of the $1.99 per resolved voice outcome.,https://www.intercom.com/pricing
-intercom,1000,3,1990,Standalone (existing helpdesk),"Standalone (existing helpdesk): no monthly fee plus 1,000 calls at $1.99",Intercom Phone numbers and call minutes are billed at list price on top of the $1.99 per resolved voice outcome.,https://www.intercom.com/pricing
+intercom,100,3,200.24,Standalone (existing helpdesk),"Standalone (existing helpdesk): $49 a month with 24 calls included, plus 76 extra calls at $1.99","Intercom Phone numbers and call minutes are billed at list price on top of the $1.99 per resolved voice outcome. With a helpdesk other than Intercom's there is a $49 a month minimum, which we read as covering 24 voice outcomes.",https://www.intercom.com/pricing
+intercom,300,3,598.24,Standalone (existing helpdesk),"Standalone (existing helpdesk): $49 a month with 24 calls included, plus 276 extra calls at $1.99","Intercom Phone numbers and call minutes are billed at list price on top of the $1.99 per resolved voice outcome. With a helpdesk other than Intercom's there is a $49 a month minimum, which we read as covering 24 voice outcomes.",https://www.intercom.com/pricing
+intercom,1000,3,1991.24,Standalone (existing helpdesk),"Standalone (existing helpdesk): $49 a month with 24 calls included, plus 976 extra calls at $1.99","Intercom Phone numbers and call minutes are billed at list price on top of the $1.99 per resolved voice outcome. With a helpdesk other than Intercom's there is a $49 a month minimum, which we read as covering 24 voice outcomes.",https://www.intercom.com/pricing
 ionos-ai-receptionist,100,3,69,Flex Pro,Flex Pro: $69 a month (100 calls included),,https://www.ionos.com/momentum/ai-receptionist
 ionos-ai-receptionist,300,3,99,Unlimited,Unlimited: $99 a month (no call limit stated),,https://www.ionos.com/momentum/ai-receptionist
 ionos-ai-receptionist,1000,3,99,Unlimited,Unlimited: $99 a month (no call limit stated),,https://www.ionos.com/momentum/ai-receptionist
 izee-ai,100,3,124,Growth,"Growth: $99 a month with 1,000 credits included. Inbound calls use 1,200 credits at 4 per minute, requiring 1 refill of 250 credits at $25 per refill",,https://izee.ai/pricing/
 izee-ai,300,3,324,Scale,"Scale: $249 a month with 3,000 credits included. Inbound calls use 3,600 credits at 4 per minute, requiring 3 refills of 250 credits at $25 per refill",,https://izee.ai/pricing/
 izee-ai,1000,3,1149,Scale,"Scale: $249 a month with 3,000 credits included. Inbound calls use 12,000 credits at 4 per minute, requiring 36 refills of 250 credits at $25 per refill",,https://izee.ai/pricing/
-jobber-receptionist,100,3,499,Jobber Plus (Receptionist included),Jobber Plus (Receptionist included): $499 a month (no call limit stated),,https://www.getjobber.com/pricing/
-jobber-receptionist,300,3,499,Jobber Plus (Receptionist included),Jobber Plus (Receptionist included): $499 a month (no call limit stated),,https://www.getjobber.com/pricing/
+jobber-receptionist,100,3,148,"AI Receptionist add-on (for Core, Connect, Grow)","AI Receptionist add-on (for Core, Connect, Grow): $99 a month (100 calls included), plus the Jobber Core plan it needs ($49)",,https://www.getjobber.com/pricing/
+jobber-receptionist,300,3,306,"AI Receptionist add-on (for Core, Connect, Grow)","AI Receptionist add-on (for Core, Connect, Grow): $99 a month with 100 calls included, plus 200 extra calls at $0.79, plus the Jobber Core plan it needs ($49)",,https://www.getjobber.com/pricing/
 jobber-receptionist,1000,3,499,Jobber Plus (Receptionist included),Jobber Plus (Receptionist included): $499 a month (no call limit stated),,https://www.getjobber.com/pricing/
 jodie,100,3,49,Basic,Basic: $49 a month plus 300 minutes at $0.00,,https://heyjodie.com/en-us/pricing/
 jodie,300,3,49,Basic,Basic: $49 a month plus 900 minutes at $0.00,,https://heyjodie.com/en-us/pricing/
@@ -302,8 +302,8 @@ millis-ai,1000,3,60,Pay per minute,"3,000 minutes at $0.02 a minute, the lowest 
 moneypenny,100,3,199,AI Receptionist 100 calls,AI Receptionist 100 calls: $199 a month (100 calls included),,https://www.moneypenny.com/us/pricing
 moneypenny,300,3,529.5,AI Receptionist 250 calls,"AI Receptionist 250 calls: $435 a month with 250 calls included, plus 50 extra calls at $1.89",,https://www.moneypenny.com/us/pricing
 moneypenny,1000,3,1620,AI Receptionist 500 calls,"AI Receptionist 500 calls: $775 a month with 500 calls included, plus 500 extra calls at $1.69",,https://www.moneypenny.com/us/pricing
-moosecrm,100,3,69,Starter,Starter: $69 a month (300 minutes included),,https://moosecrm.com/pricing
-moosecrm,300,3,,,not computable from published prices,,https://moosecrm.com/pricing
+moosecrm,100,3,69,Starter,Starter: $69 a month (900 minutes included),"The hours past a plan's own (5, 7 or 9) are paid with its included AI tokens, so using those tokens elsewhere leaves less for calls. An AI number on the free plan has a one-time $10 setup.",https://moosecrm.com/pricing
+moosecrm,300,3,69,Starter,Starter: $69 a month (900 minutes included),"The hours past a plan's own (5, 7 or 9) are paid with its included AI tokens, so using those tokens elsewhere leaves less for calls. An AI number on the free plan has a one-time $10 setup.",https://moosecrm.com/pricing
 moosecrm,1000,3,,,not computable from published prices,,https://moosecrm.com/pricing
 my-ai-front-desk,100,3,124,Business-in-a-Box,"Business-in-a-Box: $99 a month with 200 minutes included, plus 100 extra minutes at $0.25",,https://www.myaifrontdesk.com/pricing
 my-ai-front-desk,300,3,274,Business-in-a-Box,"Business-in-a-Box: $99 a month with 200 minutes included, plus 700 extra minutes at $0.25",,https://www.myaifrontdesk.com/pricing
