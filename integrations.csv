@@ -352,6 +352,11 @@ cloudtalk,zendesk,Zendesk,unclear,INTEGRATIONS Salesforce Zendesk HubSpot Pipedr
 cloudtalk,pipedrive,Pipedrive,unclear,INTEGRATIONS Salesforce Zendesk HubSpot Pipedrive Zoho CRM Gong Zapier Freshdesk Help Scout Intercom,https://www.cloudtalk.io/ai-receptionist/
 cloudtalk,zoho-crm,Zoho CRM,unclear,INTEGRATIONS Salesforce Zendesk HubSpot Pipedrive Zoho CRM Gong Zapier Freshdesk Help Scout Intercom,https://www.cloudtalk.io/ai-receptionist/
 cloudtalk,zapier,Zapier,unclear,INTEGRATIONS Salesforce Zendesk HubSpot Pipedrive Zoho CRM Gong Zapier Freshdesk Help Scout Intercom,https://www.cloudtalk.io/ai-receptionist/
+consio,,Shopify,native,"Install Consio and sync orders, customers, products, and inventory. Your AI phone agent sees the same data your team does, updated in real time.",https://www.consio.ai/solutions/shopify-ai-phone-agent
+consio,,Klaviyo,native,Klaviyo segment sync,https://www.consio.ai/pricing
+consio,,Gorgias,native,Helpdesk integrations (Gorgias listed in consio.ai/integrations/gorgias),https://www.consio.ai/integrations/gorgias
+consio,zendesk,Zendesk,native,Helpdesk integrations (Zendesk listed in consio.ai/integrations/zendesk),https://www.consio.ai/integrations/zendesk
+consio,,Recharge,native,Recharge integration listed at consio.ai/integrations/recharge,https://www.consio.ai/integrations/recharge
 davinci-virtual,google-calendar,Google Calendar,unclear,Davinci virtual live receptionists are proficient in many widely-used calendars like Google Calendar and Outlook,https://www.davincivirtual.com/live-receptionists/details/appointment-scheduling
 davinci-virtual,outlook,Outlook,unclear,Davinci virtual live receptionists are proficient in many widely-used calendars like Google Calendar and Outlook,https://www.davincivirtual.com/live-receptionists/details/appointment-scheduling
 davinci-virtual,,Davinci web-based calendar (included),native,Our receptionists use a web-based calendar that you will have access to view in real time. It's your choice if you'd like to begin using the complimentary calendar we include with the system or if you'd like to continue using your current working calendar.,https://www.davincivirtual.com/faq/receptionist-services

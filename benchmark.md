@@ -1,12 +1,12 @@
-# 2027 SMB AI Receptionist Pricing & Trade Missed-Call ROI Benchmark (184 Vendors)
+# 2027 SMB AI Receptionist Pricing & Trade Missed-Call ROI Benchmark (185 Vendors)
 
-Published by [AIreceptionists.cc](https://aireceptionists.cc). Pages read 2026-11-30 to 2026-12-21. License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). DOI: https://doi.org/10.5281/zenodo.24715553.
+Published by [AIreceptionists.cc](https://aireceptionists.cc). Pages read 2026-11-30 to 2026-12-22. License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). DOI: https://doi.org/10.5281/zenodo.24715553.
 
 ## Key Market Findings
 
-- **Vendors benchmarked:** 184 AI receptionists, hybrid AI+human services, live answering services, and phone-system AI add-ons
-- **Published monthly pricing:** 133 of 184 publish monthly plans (the rest bill per minute or quote on request)
-- **Real monthly bill at 300 calls (3 min/call, overages included):** from $39/mo (RingReady), median $281/mo, up to $1,755/mo
+- **Vendors benchmarked:** 185 AI receptionists, hybrid AI+human services, live answering services, and phone-system AI add-ons
+- **Published monthly pricing:** 134 of 185 publish monthly plans (the rest bill per minute or quote on request)
+- **Real monthly bill at 300 calls (3 min/call, overages included):** from $39/mo (RingReady), median $274/mo, up to $1,755/mo
 - **Free trials:** 80 publish a stated-length free trial, and 4 more a trial that costs a little
 - **HIPAA BAA:** 34 explicitly state on their pages that they sign a HIPAA Business Associate Agreement
 - **2am emergency live transfer:** 69 explicitly state they transfer urgent calls live to an on-call person
@@ -29,7 +29,7 @@ Worked starting scenarios (editable by each shop owner in the calculator) pairin
 | Veterinary clinics | 12 | $250 | 45% | $70,152/yr | $299/mo | 2 | 2d | [Compare](https://aireceptionists.cc/for/veterinary-clinics) |
 | Locksmiths | 10 | $225 | 50% | $58,452/yr | $337/mo | 2 | 3d | [Compare](https://aireceptionists.cc/for/locksmiths) |
 | Garage door companies | 10 | $450 | 40% | $93,528/yr | $337/mo | 1 | 2d | [Compare](https://aireceptionists.cc/for/garage-door) |
-| tree-service | 8 | $1,200 | 30% | $149,640/yr | $281/mo | 1 | 1d | [Compare](https://aireceptionists.cc/for/tree-service) |
+| tree-service | 8 | $1,200 | 30% | $149,640/yr | $274/mo | 1 | 1d | [Compare](https://aireceptionists.cc/for/tree-service) |
 | Appliance repair companies | 10 | $300 | 40% | $62,352/yr | $324/mo | 2 | 2d | [Compare](https://aireceptionists.cc/for/appliance-repair) |
 | Towing companies | 12 | $200 | 55% | $68,592/yr | $319/mo | 2 | 2d | [Compare](https://aireceptionists.cc/for/towing) |
 | Pest control companies | 10 | $350 | 40% | $72,744/yr | $337/mo | 1 | 2d | [Compare](https://aireceptionists.cc/for/pest-control) |
@@ -172,7 +172,7 @@ Published monthly costs at 300 calls/month (3 minutes/call) for legacy live and 
 | Posh Virtual Receptionists | $65/mo | $1,755/mo | $5.85 | $20,592/yr | [2027 Alternatives](https://aireceptionists.cc/replace/posh) |
 | Davinci Virtual | $129/mo | $1,617/mo | $5.39 | $18,936/yr | [2027 Alternatives](https://aireceptionists.cc/replace/davinci-virtual) |
 
-## Complete 184-Vendor Pricing Table (2027)
+## Complete 185-Vendor Pricing Table (2027)
 
 | Vendor | Category | Starting | 100 Calls/mo | 300 Calls/mo | Per Call (300) | 500 Calls/mo | 1,000 Calls/mo | Free Trial | HIPAA BAA | Checked |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|---|
@@ -222,6 +222,7 @@ Published monthly costs at 300 calls/month (3 minutes/call) for legacy live and 
 | [CaseGen.ai](https://aireceptionists.cc/receptionists/casegen-ai) | AI receptionist | Quote | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-12-20 |
 | [Clerx](https://aireceptionists.cc/receptionists/clerx) | AI receptionist | Quote | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-11-30 |
 | [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) | Phone system with AI add-on | $99/mo | $159 | $239 | $0.80 | $499 | $999 | 14d | - | 2026-12-21 |
+| [Consio](https://aireceptionists.cc/receptionists/consio) | AI receptionist | $30/mo | $99 | $267 | $0.89 | $398 | $780 | - | - | 2026-12-22 |
 | [ConverseNow](https://aireceptionists.cc/receptionists/conversenow) | AI receptionist | Quote | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-12-08 |
 | [Davinci Virtual](https://aireceptionists.cc/receptionists/davinci-virtual) | Live answering service | $129/mo | $567 | $1,617 | $5.39 | $2,667 | $5,292 | - | - | 2026-12-08 |
 | [Dentina](https://aireceptionists.cc/receptionists/dentina) | AI receptionist | $299/mo | $299 | $299 | $1.00 | $299 | $299 | 30d | - | 2026-11-30 |
@@ -371,4 +372,4 @@ Published monthly costs at 300 calls/month (3 minutes/call) for legacy live and 
 - LLM index: https://aireceptionists.cc/llms.txt (full benchmark: https://aireceptionists.cc/llms-full.txt)
 - Open CSV tables: https://aireceptionists.cc/data
 - Public read-only MCP server: https://aireceptionists.cc/mcp (OpenAPI: https://aireceptionists.cc/openapi.json)
-- Citation: AIreceptionists.cc (2027). *2027 SMB AI Receptionist Pricing & Integration Benchmark (184 Vendors)*. https://doi.org/10.5281/zenodo.24715553
+- Citation: AIreceptionists.cc (2027). *2027 SMB AI Receptionist Pricing & Integration Benchmark (185 Vendors)*. https://doi.org/10.5281/zenodo.24715553

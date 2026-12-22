@@ -1,6 +1,6 @@
 {
   "schema_version": "2027.02",
-  "title": "2027 SMB AI Receptionist Pricing & Trade Missed-Call ROI Benchmark (184 Vendors)",
+  "title": "2027 SMB AI Receptionist Pricing & Trade Missed-Call ROI Benchmark (185 Vendors)",
   "publisher": "AIreceptionists.cc",
   "canonical_url": "https://aireceptionists.cc/data/benchmark.json",
   "markdown_url": "https://aireceptionists.cc/data/benchmark.md",
@@ -12,15 +12,15 @@
   "openapi_url": "https://aireceptionists.cc/openapi.json",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "doi": "https://doi.org/10.5281/zenodo.24715553",
-  "vendor_count": 184,
+  "vendor_count": 185,
   "pages_read": {
     "first": "2026-11-30",
-    "last": "2026-12-21"
+    "last": "2026-12-22"
   },
   "methodology": "Every price, plan, overage rate, HIPAA BAA claim, emergency-call rule, trade claim, and integration is read directly from the vendor's own public pages and stored with the source URL and date read. Monthly costs at 100, 300, 500, and 1,000 calls (3 minutes per call) include any required base phone/software plan plus published overages. Unstated fields are null and never estimated. Missed-call ROI rows use editable starting shop scenarios explicitly labeled as worked examples.",
   "market_summary": {
-    "total_vendors": 184,
-    "vendors_with_public_monthly_pricing": 133,
+    "total_vendors": 185,
+    "vendors_with_public_monthly_pricing": 134,
     "vendors_with_free_trial": 80,
     "vendors_with_paid_trial": 4,
     "vendors_stating_hipaa_baa": 34,
@@ -29,7 +29,7 @@
     "cheapest_monthly_plan_vendor": "Alayic",
     "cheapest_300_calls_usd": 39,
     "cheapest_300_calls_vendor": "RingReady",
-    "median_300_calls_usd": 281,
+    "median_300_calls_usd": 274,
     "max_300_calls_usd": 1755
   },
   "missed_call_roi_benchmarks": [
@@ -249,7 +249,7 @@
       "recoverable_jobs_per_month": 11,
       "monthly_lost_revenue_usd": 12470,
       "annual_lost_revenue_usd": 149640,
-      "median_ai_300_calls_usd": 281,
+      "median_ai_300_calls_usd": 274,
       "break_even_jobs_per_month": 1,
       "estimated_payback_days": 1,
       "comparison_url": "https://aireceptionists.cc/for/tree-service"
@@ -5843,6 +5843,39 @@
       "checked_date": "2026-12-21",
       "source_url": "https://www.cloudtalk.io/ai-receptionist/",
       "canonical_url": "https://aireceptionists.cc/receptionists/cloudtalk"
+    },
+    {
+      "slug": "consio",
+      "name": "Consio",
+      "kind": "ai-receptionist",
+      "kind_label": "AI receptionist",
+      "starting_monthly_usd": 30,
+      "add_on_only": false,
+      "usage_usd_per_minute": 0.28,
+      "cost_100_calls_usd": 99,
+      "cost_300_calls_usd": 267,
+      "per_call_300_usd": 0.89,
+      "cost_500_calls_usd": 398,
+      "cost_1000_calls_usd": 780,
+      "overage_per_minute_usd": 0.26,
+      "overage_per_call_usd": null,
+      "free_trial_days": null,
+      "paid_trial": null,
+      "hipaa_baa": false,
+      "emergency_2am_live_transfer": false,
+      "emergency_2am_actions": [],
+      "trades": [],
+      "general_smb": true,
+      "native_integrations": [
+        "Shopify",
+        "Klaviyo",
+        "Gorgias",
+        "Zendesk",
+        "Recharge"
+      ],
+      "checked_date": "2026-12-22",
+      "source_url": "https://www.consio.ai/pricing",
+      "canonical_url": "https://aireceptionists.cc/receptionists/consio"
     },
     {
       "slug": "conversenow",
