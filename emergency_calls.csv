@@ -27,6 +27,7 @@ call-crew,yes,puts the caller through,the business,,You set the rules and it rou
 callrail,yes,puts the caller through; alerts your on-call person,the vendor's AI,,"Voice Assist captured the details, recognized the urgency, notified the emergency team, and transferred the caller to the dedicated emergency line.",https://www.voiceassist.callrail.com/home-services,2026-12-02
 callsetter-ai,no,,,,,,2026-12-14
 callsphere,yes,dispatches the on-call tech,the business,,"Your triage rules decide what pages the on-call and what waits for morning, and the page carries the address and the symptom, not just a callback number",https://callsphere.ai/industries/hvac,2026-12-14
+clara,yes,puts the caller through; alerts your on-call person,the business,Clara Pro,"Clara listens for the words that mean it can't wait: a leak, no heat, a lockout. Your phone rings before Clara takes a message.",https://heyitsclara.com/us/features/call-transfers/,2026-12-22
 clerx,no,,,,,,2026-12-14
 cloudtalk,yes,alerts your on-call person,,,"It captures the caller's address and problem, routes the emergency to your on-call process, and makes sure the lead is never sitting in a voicemail box overnight.",https://www.cloudtalk.io/hvac-ai-answering-service/,2026-12-02
 davinci-virtual,no,,,,,,2026-12-14

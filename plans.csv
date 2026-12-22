@@ -151,6 +151,8 @@ callsetter-ai,Enterprise,receptionist,no,no,1997,,monthly,,,0.3,,"Enterprise For
 callsphere,Answer,receptionist,no,no,19,15,monthly,0,,0.15,,"Answer: $19/mo billed monthly plus at-cost usage (~$0.15/min inbound), 57+ languages, HIPAA BAA.",https://callsphere.ai/pricing
 callsphere,Act,receptionist,no,no,49,39,monthly,0,,0.15,,"Act: $49/mo billed monthly plus at-cost usage (~$0.15/min inbound), bookings, CRM updates, direct call transfers.",https://callsphere.ai/pricing
 callsphere,Orchestrate,receptionist,no,no,99,79,monthly,0,,0.15,,"Orchestrate: $99/mo billed monthly plus at-cost usage (~$0.15/min inbound), warm transfers, dispatch and on-call escalation.",https://callsphere.ai/pricing
+clara,Clara,receptionist,no,yes,39.99,33.25,monthly,,,,,"$39.99 /month, or $399 billed yearly",https://heyitsclara.com/us/pricing/
+clara,Clara Pro,receptionist,no,yes,69.99,58.25,monthly,,,,,"$69.99 /month, or $699 billed yearly",https://heyitsclara.com/us/pricing/
 cloudtalk,AI Receptionist: 200 minutes,receptionist,no,no,99,79,either,200,,,,"Get 50 minutes free, then upgrade to $79/month for 200 minutes, billed annually ($99/month billed monthly).",https://www.cloudtalk.io/ai-receptionist/
 cloudtalk,AI Receptionist: first 50 minutes free (once),other,no,no,0,,monthly,50,,,,Start free with 50 minutes,https://www.cloudtalk.io/ai-receptionist/
 cloudtalk,AI Receptionist: 500 minutes,receptionist,no,no,,159,annual,500,,,,"500 min, €199 | 21 Dec 2026, US Dollars (cloudtalk.io/ai-voice-agent-pricing, ""Pay annually (20% off)""): ""500 min, $159""; ""12-month commitment.""",https://www.cloudtalk.io/ai-receptionist/

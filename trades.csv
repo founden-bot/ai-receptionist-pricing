@@ -282,6 +282,28 @@ callsphere,home_services,"Bookings, orders, intake, CRM updates, warm transfers,
 callsphere,hvac,"Warm transfers, dispatch and on-call escalation on Orchestrate.",https://callsphere.ai/pricing
 callsphere,legal,"Client intake, message-taking, direct call transfers, and transcripts.",https://callsphere.ai/pricing
 casegen-ai,legal,"CaseGen's AI receptionists and intake agents are built specifically for law firms, delivering 24/7 coverage with no breaks or missed opportunities.",https://www.casegen.ai/
+clara,plumbing,,https://heyitsclara.com/us/industries/plumbers/
+clara,electrical,,https://heyitsclara.com/us/industries/electricians/
+clara,hvac,,https://heyitsclara.com/us/industries/hvac/
+clara,roofing,,https://heyitsclara.com/us/industries/roofers/
+clara,home_services,,https://heyitsclara.com/us/industries/builders/
+clara,construction,,https://heyitsclara.com/us/industries/builders/
+clara,landscaping,,https://heyitsclara.com/us/industries/landscaping/
+clara,auto,,https://heyitsclara.com/us/industries/car-repair/
+clara,painting,,https://heyitsclara.com/us/industries/painters/
+clara,handyman,,https://heyitsclara.com/us/industries/handyman-services/
+clara,locksmith,,https://heyitsclara.com/us/industries/locksmiths/
+clara,cleaning,,https://heyitsclara.com/us/industries/cleaning-services/
+clara,moving,,https://heyitsclara.com/us/industries/removals/
+clara,salon_spa,,https://heyitsclara.com/us/industries/beauty-salons/
+clara,massage,,https://heyitsclara.com/us/industries/massage-therapists/
+clara,pet_grooming,,https://heyitsclara.com/us/industries/dog-groomers/
+clara,fitness,,https://heyitsclara.com/us/industries/personal-trainers/
+clara,accounting,,https://heyitsclara.com/us/industries/accountants/
+clara,legal,,https://heyitsclara.com/us/industries/lawyers/
+clara,real_estate,,https://heyitsclara.com/us/industries/estate-agents/
+clara,insurance,,https://heyitsclara.com/us/industries/insurance-brokers/
+clara,financial_advisors,,https://heyitsclara.com/us/industries/financial-advisers/
 clerx,legal,"Clerx - 24/7 AI Intake for Law Firms | Calls, Chat & SMS",https://www.clerx.ai/
 cloudtalk,dental,"Dental AI Phone Answering Service: Every Patient Call Answered, Even at 2AM",https://www.cloudtalk.io/dental-ai-answering-service/
 cloudtalk,hvac,The HVAC Answering Service That Picks Up When Your Techs Can’t,https://www.cloudtalk.io/hvac-ai-answering-service/
