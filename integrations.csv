@@ -882,6 +882,8 @@ patlive,setmore,SetMore,native,Online scheduling tool with booking and reminders
 patlive,,AgileCRM,native,"CRM platform combining sales, marketing, and service tools. Integration: Native",https://www.patlive.com/platform/integrations/
 patlive,,Freshsales,native,Sales-focused CRM with built-in calling and lead scoring. Integration: Native,https://www.patlive.com/platform/integrations/
 patlive,appfolio,AppFolio,zapier,An automated property management software for portfolio management Integration: Zapier,https://www.patlive.com/platform/integrations/
+phone-com,google-calendar,Google Calendar,native,It connects to Google Calendar or Microsoft Outlook and books based on your availability.,https://www.phone.com/ai-receptionist/
+phone-com,outlook,Outlook calendar,native,It connects to Google Calendar or Microsoft Outlook and books based on your availability.,https://www.phone.com/ai-receptionist/
 phonely,google-calendar,Google Calendar,native,Calendars | Google Calendar | Learn More,https://www.phonely.ai/integration
 phonely,outlook,Microsoft Outlook,native,Email Messaging | Microsoft Outlook | Learn More,https://www.phonely.ai/integration
 phonely,hubspot,HubSpot,native,CRM | HubSpot | Learn More,https://www.phonely.ai/integration

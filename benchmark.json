@@ -1,6 +1,6 @@
 {
   "schema_version": "2027.02",
-  "title": "2027 SMB AI Receptionist Pricing & Trade Missed-Call ROI Benchmark (185 Vendors)",
+  "title": "2027 SMB AI Receptionist Pricing & Trade Missed-Call ROI Benchmark (186 Vendors)",
   "publisher": "AIreceptionists.cc",
   "canonical_url": "https://aireceptionists.cc/data/benchmark.json",
   "markdown_url": "https://aireceptionists.cc/data/benchmark.md",
@@ -12,24 +12,24 @@
   "openapi_url": "https://aireceptionists.cc/openapi.json",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "doi": "https://doi.org/10.5281/zenodo.24715553",
-  "vendor_count": 185,
+  "vendor_count": 186,
   "pages_read": {
     "first": "2026-11-30",
     "last": "2026-12-22"
   },
   "methodology": "Every price, plan, overage rate, HIPAA BAA claim, emergency-call rule, trade claim, and integration is read directly from the vendor's own public pages and stored with the source URL and date read. Monthly costs at 100, 300, 500, and 1,000 calls (3 minutes per call) include any required base phone/software plan plus published overages. Unstated fields are null and never estimated. Missed-call ROI rows use editable starting shop scenarios explicitly labeled as worked examples.",
   "market_summary": {
-    "total_vendors": 185,
-    "vendors_with_public_monthly_pricing": 134,
+    "total_vendors": 186,
+    "vendors_with_public_monthly_pricing": 135,
     "vendors_with_free_trial": 80,
     "vendors_with_paid_trial": 4,
-    "vendors_stating_hipaa_baa": 34,
+    "vendors_stating_hipaa_baa": 35,
     "vendors_with_2am_live_transfer": 69,
     "cheapest_monthly_plan_usd": 3,
     "cheapest_monthly_plan_vendor": "Alayic",
     "cheapest_300_calls_usd": 39,
     "cheapest_300_calls_vendor": "RingReady",
-    "median_300_calls_usd": 274,
+    "median_300_calls_usd": 281,
     "max_300_calls_usd": 1755
   },
   "missed_call_roi_benchmarks": [
@@ -96,7 +96,7 @@
       "recoverable_jobs_per_month": 21,
       "monthly_lost_revenue_usd": 10392,
       "annual_lost_revenue_usd": 124704,
-      "median_ai_300_calls_usd": 274,
+      "median_ai_300_calls_usd": 287,
       "break_even_jobs_per_month": 1,
       "estimated_payback_days": 1,
       "comparison_url": "https://aireceptionists.cc/for/dental-offices"
@@ -249,7 +249,7 @@
       "recoverable_jobs_per_month": 11,
       "monthly_lost_revenue_usd": 12470,
       "annual_lost_revenue_usd": 149640,
-      "median_ai_300_calls_usd": 274,
+      "median_ai_300_calls_usd": 281,
       "break_even_jobs_per_month": 1,
       "estimated_payback_days": 1,
       "comparison_url": "https://aireceptionists.cc/for/tree-service"
@@ -314,18 +314,18 @@
       "comparison_url": "https://aireceptionists.cc/for/dental-offices",
       "missed_call_roi_url": "https://aireceptionists.cc/missed-call-calculator/dental-offices",
       "emergency_calls_url": "https://aireceptionists.cc/emergency-calls/dental-offices",
-      "vendors_naming_trade": 91,
-      "hipaa_baa_vendors": 21,
+      "vendors_naming_trade": 92,
+      "hipaa_baa_vendors": 22,
       "live_transfer_2am_vendors": 37,
       "lowest_starting_monthly_usd": 10,
       "lowest_starting_vendor": "ReceptionHQ",
       "lowest_300_calls_usd": 39,
       "lowest_300_calls_vendor": "RingReady",
-      "median_300_calls_usd": 274,
+      "median_300_calls_usd": 287,
       "top_systems": [
         {
           "name": "Google Calendar",
-          "vendor_count": 50
+          "vendor_count": 51
         },
         {
           "name": "Zapier",
@@ -3585,18 +3585,18 @@
       "comparison_url": "https://aireceptionists.cc/for/medical-practices",
       "missed_call_roi_url": "https://aireceptionists.cc/missed-call-calculator/medical-practices",
       "emergency_calls_url": "https://aireceptionists.cc/emergency-calls/medical-practices",
-      "vendors_naming_trade": 73,
-      "hipaa_baa_vendors": 17,
+      "vendors_naming_trade": 74,
+      "hipaa_baa_vendors": 18,
       "live_transfer_2am_vendors": 32,
       "lowest_starting_monthly_usd": 10,
       "lowest_starting_vendor": "ReceptionHQ",
       "lowest_300_calls_usd": 49,
       "lowest_300_calls_vendor": "Jodie",
-      "median_300_calls_usd": 272,
+      "median_300_calls_usd": 274,
       "top_systems": [
         {
           "name": "Google Calendar",
-          "vendor_count": 43
+          "vendor_count": 44
         },
         {
           "name": "HubSpot",
@@ -3812,7 +3812,7 @@
     {
       "slug": "google-calendar",
       "name": "Google Calendar",
-      "vendor_count": 75,
+      "vendor_count": 76,
       "integration_url": "https://aireceptionists.cc/integrations/google-calendar"
     },
     {
@@ -8745,6 +8745,38 @@
       "checked_date": "2026-12-01",
       "source_url": "https://www.patlive.com/pricing",
       "canonical_url": "https://aireceptionists.cc/receptionists/patlive"
+    },
+    {
+      "slug": "phone-com",
+      "name": "Phone.com AI Receptionist",
+      "kind": "phone-system",
+      "kind_label": "Phone system with AI add-on",
+      "starting_monthly_usd": 67.99,
+      "add_on_only": false,
+      "usage_usd_per_minute": null,
+      "cost_100_calls_usd": 168,
+      "cost_300_calls_usd": 468,
+      "per_call_300_usd": 1.56,
+      "cost_500_calls_usd": 768,
+      "cost_1000_calls_usd": 1518,
+      "overage_per_minute_usd": 0.5,
+      "overage_per_call_usd": null,
+      "free_trial_days": null,
+      "paid_trial": null,
+      "hipaa_baa": true,
+      "emergency_2am_live_transfer": false,
+      "emergency_2am_actions": [],
+      "trades": [
+        "medical"
+      ],
+      "general_smb": true,
+      "native_integrations": [
+        "Google Calendar",
+        "Microsoft Outlook"
+      ],
+      "checked_date": "2026-12-22",
+      "source_url": "https://www.phone.com/ai-receptionist/",
+      "canonical_url": "https://aireceptionists.cc/receptionists/phone-com"
     },
     {
       "slug": "phonely",
