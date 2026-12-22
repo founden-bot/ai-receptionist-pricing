@@ -49,7 +49,7 @@ It scored 95 of 100, answering as a sample plumbing company called Rapid Flow Pl
 
 ## How did Reception handle the call?
 
-It scored 88 of 100, answering as Quick Flow Plumbing, a made-up plumbing company it plays for the demo. It asked for the name and number first, booked the visit, moved it to the new day and read everything back right, on both calls. On the first it said it was closed on New Year's Day. On the second it said it would check, and never came back to it. It could not put our caller through in the demo: the first time it offered nothing else, the second time it said the team would follow up. The whole transcript: [Reception](https://aireceptionists.cc/receptionists/reception-ai#our-call).
+It scored 88 of 100, answering as Quick Flow Plumbing, a made-up plumbing company it plays for the demo. This is ElevenLabs' own receptionist for small businesses. It asked for the name and number first, booked the visit, moved it to the new day and read everything back right, on both calls. On the first it said it was closed on New Year's Day. On the second it said it would check, and never came back to it. It could not put our caller through in the demo: the first time it offered nothing else, the second time it said the team would follow up. The whole transcript: [Reception](https://aireceptionists.cc/receptionists/reception-ai#our-call).
 
 ## How did CallPad handle the call?
 
