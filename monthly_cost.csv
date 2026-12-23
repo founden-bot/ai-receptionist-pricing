@@ -86,9 +86,6 @@ bigly-sales,1000,3,500,Prospector,"Prospector: $500 a month (3,000 minutes inclu
 bland-ai,100,3,42,Start,Start: no monthly fee plus 300 minutes at $0.14,"Plus the phone line, billed separately on your own carrier or Bland's at pass-through cost.",https://www.bland.ai/pricing
 bland-ai,300,3,126,Start,Start: no monthly fee plus 900 minutes at $0.14,"Plus the phone line, billed separately on your own carrier or Bland's at pass-through cost.",https://www.bland.ai/pricing
 bland-ai,1000,3,420,Start,"Start: no monthly fee plus 3,000 minutes at $0.14","Plus the phone line, billed separately on your own carrier or Bland's at pass-through cost.",https://www.bland.ai/pricing
-booking-pro-ai,100,3,151.5,Essential,"Essential: $89 a month with 50 minutes included, plus 250 extra minutes at $0.25",,https://bookingpro.ai/pricing/
-booking-pro-ai,300,3,301.5,Essential,"Essential: $89 a month with 50 minutes included, plus 850 extra minutes at $0.25",,https://bookingpro.ai/pricing/
-booking-pro-ai,1000,3,826.5,Essential,"Essential: $89 a month with 50 minutes included, plus 2,950 extra minutes at $0.25",,https://bookingpro.ai/pricing/
 bookingbee,100,3,297,On The Go,"On The Go: no monthly fee with 0 minutes included, plus 300 extra minutes at $0.99",,https://www.bookingbee.ai/pricing
 bookingbee,300,3,766,Standard,"Standard: $499 a month with 600 minutes included, plus 300 extra minutes at $0.89",,https://www.bookingbee.ai/pricing
 bookingbee,1000,3,2635,Standard,"Standard: $499 a month with 600 minutes included, plus 2,400 extra minutes at $0.89",,https://www.bookingbee.ai/pricing
@@ -105,7 +102,7 @@ broccoli-ai,100,3,,,not computable from published prices,,https://www.broccoli.c
 broccoli-ai,300,3,,,not computable from published prices,,https://www.broccoli.com
 broccoli-ai,1000,3,,,not computable from published prices,,https://www.broccoli.com
 buzzwisely,100,3,289,Nectar,Nectar: $289 a month (775 minutes included),,https://buzzwisely.com/pricing/
-buzzwisely,300,3,389,Honey,"Honey: $389 a month (1,200 minutes included)",,https://buzzwisely.com/pricing/
+buzzwisely,300,3,389,Honey,"Honey: $389 a month (1,200 minutes included). Nectar ($289) also takes these calls, but the rate for its extra minutes is not published",,https://buzzwisely.com/pricing/
 buzzwisely,1000,3,,,not computable from published prices,,https://buzzwisely.com/pricing/
 callagentai,100,3,120,Phone Growth,Phone Growth: $120 a month (750 minutes included),,https://callagentai.com/pricing
 callagentai,300,3,144,Phone Growth,"Phone Growth: $120 a month with 750 minutes included, plus 150 extra minutes at $0.16",,https://callagentai.com/pricing
@@ -134,9 +131,9 @@ casegen-ai,1000,3,,,not computable from published prices,,https://www.casegen.ai
 clara,100,3,39.99,Clara,Clara: $39.99 a month (no call limit stated),"Extra logins cost $29 a month each, on Clara Pro only.",https://heyitsclara.com/us/pricing/
 clara,300,3,39.99,Clara,Clara: $39.99 a month (no call limit stated),"Extra logins cost $29 a month each, on Clara Pro only.",https://heyitsclara.com/us/pricing/
 clara,1000,3,39.99,Clara,Clara: $39.99 a month (no call limit stated),"Extra logins cost $29 a month each, on Clara Pro only.",https://heyitsclara.com/us/pricing/
-clerx,100,3,,,not computable from published prices,,https://www.clerx.ai/pricing
-clerx,300,3,,,not computable from published prices,,https://www.clerx.ai/pricing
-clerx,1000,3,,,not computable from published prices,,https://www.clerx.ai/pricing
+clerx,100,3,,,not computable from published prices,,https://www.clerx.com/pricing
+clerx,300,3,,,not computable from published prices,,https://www.clerx.com/pricing
+clerx,1000,3,,,not computable from published prices,,https://www.clerx.com/pricing
 cloudtalk,100,3,159,AI Receptionist: 500 minutes,AI Receptionist: 500 minutes: $159 a month (500 minutes included),,https://www.cloudtalk.io/ai-receptionist/
 cloudtalk,300,3,239,"AI Receptionist: 1,000 minutes","AI Receptionist: 1,000 minutes: $239 a month (1,000 minutes included)",,https://www.cloudtalk.io/ai-receptionist/
 cloudtalk,1000,3,999,"AI Specialist: 5,000 minutes","AI Specialist: 5,000 minutes: $999 a month (5,000 minutes included)",,https://www.cloudtalk.io/ai-receptionist/
@@ -170,9 +167,9 @@ elevenlabs-agents,1000,3,239.96,Pro,"Pro: $99 a month with 1,238 minutes include
 fieldcamp,100,3,,,not computable from published prices,,https://fieldcamp.ai/ai-receptionist/
 fieldcamp,300,3,,,not computable from published prices,,https://fieldcamp.ai/ai-receptionist/
 fieldcamp,1000,3,,,not computable from published prices,,https://fieldcamp.ai/ai-receptionist/
-frontivo,100,3,199,Phone Only,Phone Only: $199 a month (300 minutes included),,https://frontivo.io/pricing
-frontivo,300,3,509,Starter,"Starter: $299 a month with 300 minutes included, plus 600 extra minutes at $0.35",,https://frontivo.io/pricing
-frontivo,1000,3,1244,Starter,"Starter: $299 a month with 300 minutes included, plus 2,700 extra minutes at $0.35",,https://frontivo.io/pricing
+frontivo,100,3,162,Phone Lite,"Phone Lite: $99 a month with 120 minutes included, plus 180 extra minutes at $0.35",,https://frontivo.io/pricing
+frontivo,300,3,409,Phone Only,"Phone Only: $199 a month with 300 minutes included, plus 600 extra minutes at $0.35",,https://frontivo.io/pricing
+frontivo,1000,3,,,not computable from published prices,,https://frontivo.io/pricing
 go-answer,100,3,149,Growth (AI receptionist),Growth (AI receptionist): $149 a month (400 minutes included),,https://www.goanswer.io/live-receptionist/pricing
 go-answer,300,3,299,Scale (AI receptionist),"Scale (AI receptionist): $299 a month (1,000 minutes included)",,https://www.goanswer.io/live-receptionist/pricing
 go-answer,1000,3,999,Scale (AI receptionist),"Scale (AI receptionist): $299 a month with 1,000 minutes included, plus 2,000 extra minutes at $0.35",,https://www.goanswer.io/live-receptionist/pricing
@@ -431,11 +428,11 @@ roofr-ai-receptionist,1000,3,99,AI Receptionist add-on,"AI Receptionist add-on: 
 rosie,100,3,149,Scale,"Scale: $149 a month (1,000 minutes included)",,https://heyrosie.com/pricing
 rosie,300,3,149,Scale,"Scale: $149 a month (1,000 minutes included)",,https://heyrosie.com/pricing
 rosie,1000,3,,,not computable from published prices,,https://heyrosie.com/pricing
-ruby,100,3,1725,Virtual receptionist 500 minutes,"Virtual receptionist 500 minutes: $1,725 a month (500 minutes included)",,https://www.ruby.com/pricing/
+ruby,100,3,1770,Virtual receptionist 500 minutes,"Virtual receptionist 500 minutes: $1,770 a month (500 minutes included). Virtual receptionist 200 minutes ($740) also takes these calls, but the rate for its extra minutes is not published",,https://www.ruby.com/pricing/
 ruby,300,3,,,not computable from published prices,,https://www.ruby.com/pricing/
 ruby,1000,3,,,not computable from published prices,,https://www.ruby.com/pricing/
 sameday-ai,100,3,449,Launch,Launch: $449 a month (500 minutes included),,https://sameday.ai/pricing
-sameday-ai,300,3,789,Scale,"Scale: $789 a month (1,000 minutes included)",,https://sameday.ai/pricing
+sameday-ai,300,3,789,Scale,"Scale: $789 a month (1,000 minutes included). Launch ($449) also takes these calls, but the rate for its extra minutes is not published",,https://sameday.ai/pricing
 sameday-ai,1000,3,,,not computable from published prices,,https://sameday.ai/pricing
 servicetitan-ai-virtual-agent,100,3,,,not computable from published prices,,https://www.servicetitan.com/podcasts/mastering-servicetitan/henry-cheng-interview
 servicetitan-ai-virtual-agent,300,3,,,not computable from published prices,,https://www.servicetitan.com/podcasts/mastering-servicetitan/henry-cheng-interview
@@ -551,6 +548,9 @@ youratlas,1000,3,899,Atlas All-In Monthly,"Atlas All-In Monthly: $499 a month wi
 zeeg,100,3,119,Package S,Package S: $119 a month (750 minutes included),,https://zeeg.me/en/pricing
 zeeg,300,3,239,Package M,"Package M: $239 a month (1,550 minutes included)",,https://zeeg.me/en/pricing
 zeeg,1000,3,599,Package XL,"Package XL: $599 a month (4,400 minutes included)",,https://zeeg.me/en/pricing
+booking-pro-ai,100,3,164,Essential,"Essential: $89 a month with 0 minutes included, plus 300 extra minutes at $0.25",,https://zendiva.com/pricing/
+booking-pro-ai,300,3,314,Essential,"Essential: $89 a month with 0 minutes included, plus 900 extra minutes at $0.25",,https://zendiva.com/pricing/
+booking-pro-ai,1000,3,429,Enterprise Unlimited,Enterprise Unlimited: $429 a month (no call limit stated),,https://zendiva.com/pricing/
 zenop,100,3,350,Pro,Pro: $350 a month (400 minutes included),,https://thezenop.com/pricing
 zenop,300,3,550,Business,"Business: $550 a month (1,000 minutes included)",,https://thezenop.com/pricing
 zenop,1000,3,,,not computable from published prices,,https://thezenop.com/pricing

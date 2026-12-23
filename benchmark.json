@@ -15,7 +15,7 @@
   "vendor_count": 187,
   "pages_read": {
     "first": "2026-11-30",
-    "last": "2026-12-22"
+    "last": "2026-12-23"
   },
   "methodology": "Every price, plan, overage rate, HIPAA BAA claim, emergency-call rule, trade claim, and integration is read directly from the vendor's own public pages and stored with the source URL and date read. Monthly costs at 100, 300, 500, and 1,000 calls (3 minutes per call) include any required base phone/software plan plus published overages. Unstated fields are null and never estimated. Missed-call ROI rows use editable starting shop scenarios explicitly labeled as worked examples.",
   "market_summary": {
@@ -2008,7 +2008,7 @@
           "slug": "ruby",
           "name": "Ruby",
           "kind_label": "Live answering service",
-          "starting_monthly_usd": 250,
+          "starting_monthly_usd": 255,
           "cost_300_calls_usd": null,
           "free_trial_days": null,
           "paid_trial": null,
@@ -3864,7 +3864,7 @@
       "slug": "ruby",
       "name": "Ruby",
       "kind_label": "Live answering service",
-      "starting_monthly_usd": 250,
+      "starting_monthly_usd": 255,
       "cost_300_calls_usd": null,
       "per_call_300_usd": null,
       "annual_savings_vs_lowest_ai_usd": null,
@@ -4310,7 +4310,7 @@
         "Google Calendar",
         "SIP / VoIP PBX"
       ],
-      "checked_date": "2026-12-05",
+      "checked_date": "2026-12-23",
       "source_url": "https://ai-receptionist.com/pricing/",
       "canonical_url": "https://aireceptionists.cc/receptionists/ai-receptionist-com"
     },
@@ -4479,7 +4479,7 @@
       "trades": [
         "roofing"
       ],
-      "general_smb": true,
+      "general_smb": false,
       "native_integrations": [
         "JobNimbus",
         "Housecall Pro",
@@ -4963,7 +4963,7 @@
       "trades": [
         "auto"
       ],
-      "general_smb": true,
+      "general_smb": false,
       "native_integrations": [
         "AutoLeap calendar",
         "AutoLeap customer database (SuperCallerID)"
@@ -5018,7 +5018,7 @@
         "Zapier",
         "Make"
       ],
-      "checked_date": "2026-12-11",
+      "checked_date": "2026-12-23",
       "source_url": "https://automatenexusvoice.com/pricing",
       "canonical_url": "https://aireceptionists.cc/receptionists/automatenexus-voice"
     },
@@ -5178,7 +5178,7 @@
         "Pipedrive",
         "Follow Up Boss"
       ],
-      "checked_date": "2026-12-21",
+      "checked_date": "2026-12-23",
       "source_url": "https://biglysales.com/pricing/",
       "canonical_url": "https://aireceptionists.cc/receptionists/bigly-sales"
     },
@@ -5231,41 +5231,6 @@
       "checked_date": "2026-11-30",
       "source_url": "https://www.bland.ai/pricing",
       "canonical_url": "https://aireceptionists.cc/receptionists/bland-ai"
-    },
-    {
-      "slug": "booking-pro-ai",
-      "name": "Booking Pro AI",
-      "kind": "ai-receptionist",
-      "kind_label": "AI receptionist",
-      "starting_monthly_usd": 89,
-      "add_on_only": false,
-      "usage_usd_per_minute": 0.25,
-      "cost_100_calls_usd": 152,
-      "cost_300_calls_usd": 302,
-      "per_call_300_usd": 1.01,
-      "cost_500_calls_usd": 452,
-      "cost_1000_calls_usd": 827,
-      "overage_per_minute_usd": 0.25,
-      "overage_per_call_usd": null,
-      "free_trial_days": 14,
-      "paid_trial": null,
-      "hipaa_baa": false,
-      "emergency_2am_live_transfer": false,
-      "emergency_2am_actions": [],
-      "trades": [
-        "salon_spa",
-        "barbershops",
-        "nail_salons",
-        "massage",
-        "med_spa"
-      ],
-      "general_smb": true,
-      "native_integrations": [
-        "Google Calendar"
-      ],
-      "checked_date": "2026-12-12",
-      "source_url": "https://bookingpro.ai/pricing/",
-      "canonical_url": "https://aireceptionists.cc/receptionists/booking-pro-ai"
     },
     {
       "slug": "bookingbee",
@@ -5377,7 +5342,7 @@
         "GoHighLevel",
         "Zoho CRM"
       ],
-      "checked_date": "2026-12-12",
+      "checked_date": "2026-12-23",
       "source_url": "https://botpress.com/pricing",
       "canonical_url": "https://aireceptionists.cc/receptionists/botpress"
     },
@@ -5594,7 +5559,7 @@
       ],
       "general_smb": false,
       "native_integrations": [],
-      "checked_date": "2026-12-12",
+      "checked_date": "2026-12-23",
       "source_url": "https://callcrewhq.com/pricing",
       "canonical_url": "https://aireceptionists.cc/receptionists/call-crew"
     },
@@ -5637,7 +5602,7 @@
         "Stripe",
         "Square"
       ],
-      "checked_date": "2026-12-21",
+      "checked_date": "2026-12-23",
       "source_url": "https://getcallbook.com/pricing",
       "canonical_url": "https://aireceptionists.cc/receptionists/callbook"
     },
@@ -5764,7 +5729,7 @@
       ],
       "general_smb": true,
       "native_integrations": [],
-      "checked_date": "2026-12-11",
+      "checked_date": "2026-12-23",
       "source_url": "https://callsetter.ai/pricing",
       "canonical_url": "https://aireceptionists.cc/receptionists/callsetter-ai"
     },
@@ -5810,7 +5775,7 @@
         "Pipedrive",
         "Zendesk"
       ],
-      "checked_date": "2026-12-12",
+      "checked_date": "2026-12-23",
       "source_url": "https://callsphere.ai/pricing",
       "canonical_url": "https://aireceptionists.cc/receptionists/callsphere"
     },
@@ -5837,7 +5802,7 @@
       "trades": [
         "legal"
       ],
-      "general_smb": true,
+      "general_smb": false,
       "native_integrations": [],
       "checked_date": "2026-12-20",
       "source_url": "https://www.casegen.ai/pricing/",
@@ -5941,7 +5906,7 @@
         "GoHighLevel"
       ],
       "checked_date": "2026-11-30",
-      "source_url": "https://www.clerx.ai/pricing",
+      "source_url": "https://www.clerx.com/pricing",
       "canonical_url": "https://aireceptionists.cc/receptionists/clerx"
     },
     {
@@ -6014,7 +5979,7 @@
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
       "trades": [],
-      "general_smb": true,
+      "general_smb": false,
       "native_integrations": [
         "Shopify",
         "Klaviyo",
@@ -6278,7 +6243,7 @@
       "trades": [],
       "general_smb": true,
       "native_integrations": [],
-      "checked_date": "2026-12-12",
+      "checked_date": "2026-12-23",
       "source_url": "https://echocall.de/en/pricing",
       "canonical_url": "https://aireceptionists.cc/receptionists/echocall"
     },
@@ -6382,7 +6347,7 @@
         "property_management",
         "home_services"
       ],
-      "general_smb": true,
+      "general_smb": false,
       "native_integrations": [
         "Jobber",
         "ServiceTrade",
@@ -6405,11 +6370,11 @@
       "starting_monthly_usd": 99,
       "add_on_only": false,
       "usage_usd_per_minute": 0.35,
-      "cost_100_calls_usd": 199,
-      "cost_300_calls_usd": 509,
-      "per_call_300_usd": 1.7,
-      "cost_500_calls_usd": 719,
-      "cost_1000_calls_usd": 1244,
+      "cost_100_calls_usd": 162,
+      "cost_300_calls_usd": 409,
+      "per_call_300_usd": 1.36,
+      "cost_500_calls_usd": null,
+      "cost_1000_calls_usd": null,
       "overage_per_minute_usd": 0.35,
       "overage_per_call_usd": null,
       "free_trial_days": 14,
@@ -6570,7 +6535,7 @@
         "GoHighLevel",
         "Zapier"
       ],
-      "checked_date": "2026-11-30",
+      "checked_date": "2026-12-23",
       "source_url": "https://www.goodcall.com/pricing",
       "canonical_url": "https://aireceptionists.cc/receptionists/goodcall"
     },
@@ -6673,7 +6638,7 @@
         "HubSpot",
         "Salesforce"
       ],
-      "checked_date": "2026-11-30",
+      "checked_date": "2026-12-23",
       "source_url": "https://www.usehatchapp.com/pricing",
       "canonical_url": "https://aireceptionists.cc/receptionists/hatch"
     },
@@ -7007,7 +6972,7 @@
         "Jobber",
         "Jobber CRM data"
       ],
-      "checked_date": "2026-11-30",
+      "checked_date": "2026-12-23",
       "source_url": "https://www.getjobber.com/pricing/",
       "canonical_url": "https://aireceptionists.cc/receptionists/jobber-receptionist"
     },
@@ -7081,7 +7046,7 @@
         "Microsoft Outlook",
         "Zapier"
       ],
-      "checked_date": "2026-12-08",
+      "checked_date": "2026-12-23",
       "source_url": "https://heyjodie.com/en-us/pricing/",
       "canonical_url": "https://aireceptionists.cc/receptionists/jodie"
     },
@@ -7168,7 +7133,7 @@
       "trades": [
         "home_services"
       ],
-      "general_smb": true,
+      "general_smb": false,
       "native_integrations": [
         "Markate CRM",
         "Google Calendar / iCloud",
@@ -7245,7 +7210,7 @@
         "salon_spa",
         "legal"
       ],
-      "general_smb": true,
+      "general_smb": false,
       "native_integrations": [],
       "checked_date": "2026-12-08",
       "source_url": "https://www.kickcall.ai/ai-receptionist",
@@ -7311,7 +7276,7 @@
         "hvac",
         "plumbing"
       ],
-      "general_smb": true,
+      "general_smb": false,
       "native_integrations": [
         "ServiceTitan"
       ],
@@ -7434,7 +7399,7 @@
       "trades": [
         "legal"
       ],
-      "general_smb": true,
+      "general_smb": false,
       "native_integrations": [
         "Filevine",
         "PracticePanther",
@@ -7926,7 +7891,7 @@
         "HubSpot",
         "Salesforce"
       ],
-      "checked_date": "2026-12-12",
+      "checked_date": "2026-12-23",
       "source_url": "https://mairyai.com/pricing",
       "canonical_url": "https://aireceptionists.cc/receptionists/mairyai"
     },
@@ -8198,13 +8163,13 @@
       "trades": [
         "medical"
       ],
-      "general_smb": true,
+      "general_smb": false,
       "native_integrations": [
         "ModMed",
         "eClinicalWorks",
         "athenahealth"
       ],
-      "checked_date": "2026-12-11",
+      "checked_date": "2026-12-23",
       "source_url": "https://www.medreception.ai/pricing",
       "canonical_url": "https://aireceptionists.cc/receptionists/medreception-ai"
     },
@@ -8274,7 +8239,7 @@
       "native_integrations": [
         "Make"
       ],
-      "checked_date": "2026-12-13",
+      "checked_date": "2026-12-23",
       "source_url": "https://docs.millis.ai/pricing",
       "canonical_url": "https://aireceptionists.cc/receptionists/millis-ai"
     },
@@ -8725,7 +8690,7 @@
       "trades": [
         "car_dealerships"
       ],
-      "general_smb": true,
+      "general_smb": false,
       "native_integrations": [],
       "checked_date": "2026-12-08",
       "source_url": "https://numa.com/terms",
@@ -8808,7 +8773,7 @@
         "Zapier",
         "Workiz"
       ],
-      "checked_date": "2026-12-11",
+      "checked_date": "2026-12-23",
       "source_url": "https://oncrew.ai/",
       "canonical_url": "https://aireceptionists.cc/receptionists/oncrew"
     },
@@ -9057,7 +9022,7 @@
         "Google Calendar",
         "Microsoft Outlook"
       ],
-      "checked_date": "2026-12-22",
+      "checked_date": "2026-12-23",
       "source_url": "https://www.phone.com/ai-receptionist/",
       "canonical_url": "https://aireceptionists.cc/receptionists/phone-com"
     },
@@ -9146,7 +9111,7 @@
         "roofing",
         "home_services"
       ],
-      "general_smb": true,
+      "general_smb": false,
       "native_integrations": [
         "Jobber",
         "Housecall Pro",
@@ -9345,7 +9310,7 @@
       "trades": [
         "veterinary"
       ],
-      "general_smb": true,
+      "general_smb": false,
       "native_integrations": [],
       "checked_date": "2026-12-20",
       "source_url": "https://puppilot.co/pricing",
@@ -9503,7 +9468,7 @@
         "Stripe",
         "Whop"
       ],
-      "checked_date": "2026-12-08",
+      "checked_date": "2026-12-23",
       "source_url": "https://myquoteiq.com/pricing/",
       "canonical_url": "https://aireceptionists.cc/receptionists/quoteiq"
     },
@@ -9907,7 +9872,7 @@
       "native_integrations": [
         "Google Calendar"
       ],
-      "checked_date": "2026-12-10",
+      "checked_date": "2026-12-23",
       "source_url": "https://ringzy.ai/pricing",
       "canonical_url": "https://aireceptionists.cc/receptionists/ringzy-ai"
     },
@@ -9934,7 +9899,7 @@
       "trades": [
         "dental"
       ],
-      "general_smb": true,
+      "general_smb": false,
       "native_integrations": [
         "ABELDent",
         "athenahealth",
@@ -10013,7 +9978,7 @@
       "trades": [
         "roofing"
       ],
-      "general_smb": true,
+      "general_smb": false,
       "native_integrations": [
         "Roofr CRM",
         "Roofr Instant Estimates"
@@ -10081,7 +10046,7 @@
         "Zapier",
         "Shopify"
       ],
-      "checked_date": "2026-11-30",
+      "checked_date": "2026-12-23",
       "source_url": "https://heyrosie.com/pricing",
       "canonical_url": "https://aireceptionists.cc/receptionists/rosie"
     },
@@ -10090,10 +10055,10 @@
       "name": "Ruby",
       "kind": "human-answering",
       "kind_label": "Live answering service",
-      "starting_monthly_usd": 250,
+      "starting_monthly_usd": 255,
       "add_on_only": false,
       "usage_usd_per_minute": null,
-      "cost_100_calls_usd": 1725,
+      "cost_100_calls_usd": 1770,
       "cost_300_calls_usd": null,
       "per_call_300_usd": null,
       "cost_500_calls_usd": null,
@@ -10135,7 +10100,7 @@
         "Keap",
         "Zendesk"
       ],
-      "checked_date": "2026-11-30",
+      "checked_date": "2026-12-23",
       "source_url": "https://www.ruby.com/pricing/",
       "canonical_url": "https://aireceptionists.cc/receptionists/ruby"
     },
@@ -10900,7 +10865,7 @@
       "trades": [
         "auto"
       ],
-      "general_smb": true,
+      "general_smb": false,
       "native_integrations": [
         "Torque360 scheduler and repair orders",
         "Torque360 repair order status lookup"
@@ -11515,7 +11480,7 @@
         "Calendly",
         "Cal.com"
       ],
-      "checked_date": "2026-12-08",
+      "checked_date": "2026-12-23",
       "source_url": "https://voicefleet.ai/us",
       "canonical_url": "https://aireceptionists.cc/receptionists/voicefleet"
     },
@@ -11550,7 +11515,7 @@
       ],
       "general_smb": false,
       "native_integrations": [],
-      "checked_date": "2026-11-30",
+      "checked_date": "2026-12-23",
       "source_url": "https://www.getweave.com/plans/",
       "canonical_url": "https://aireceptionists.cc/receptionists/weave"
     },
@@ -11725,7 +11690,7 @@
       ],
       "general_smb": true,
       "native_integrations": [],
-      "checked_date": "2026-12-15",
+      "checked_date": "2026-12-23",
       "source_url": "https://www.youratlas.com/all-in?plan=monthly",
       "canonical_url": "https://aireceptionists.cc/receptionists/youratlas"
     },
@@ -11773,6 +11738,41 @@
       "checked_date": "2026-12-08",
       "source_url": "https://zeeg.me/en/pricing",
       "canonical_url": "https://aireceptionists.cc/receptionists/zeeg"
+    },
+    {
+      "slug": "booking-pro-ai",
+      "name": "Zendiva",
+      "kind": "ai-receptionist",
+      "kind_label": "AI receptionist",
+      "starting_monthly_usd": 89,
+      "add_on_only": false,
+      "usage_usd_per_minute": 0.25,
+      "cost_100_calls_usd": 164,
+      "cost_300_calls_usd": 314,
+      "per_call_300_usd": 1.05,
+      "cost_500_calls_usd": 429,
+      "cost_1000_calls_usd": 429,
+      "overage_per_minute_usd": 0.25,
+      "overage_per_call_usd": null,
+      "free_trial_days": 14,
+      "paid_trial": null,
+      "hipaa_baa": false,
+      "emergency_2am_live_transfer": false,
+      "emergency_2am_actions": [],
+      "trades": [
+        "salon_spa",
+        "barbershops",
+        "nail_salons",
+        "massage",
+        "med_spa"
+      ],
+      "general_smb": false,
+      "native_integrations": [
+        "Google Calendar"
+      ],
+      "checked_date": "2026-12-23",
+      "source_url": "https://zendiva.com/pricing/",
+      "canonical_url": "https://aireceptionists.cc/receptionists/booking-pro-ai"
     },
     {
       "slug": "zenop",

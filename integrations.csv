@@ -302,7 +302,6 @@ bland-ai,cal-com,Cal.com,native,"Salesforce, HubSpot, Cal.com, Calendly, Notion,
 bland-ai,calendly,Calendly,native,"Salesforce, HubSpot, Cal.com, Calendly, Notion, and Slack connect from Bland's dashboard.",https://www.bland.ai/solutions/ai-receptionist
 bland-ai,,Twilio / SIP trunks,native,"Bland integrates with your existing Twilio account, with SIP trunks from any contact-center or telephony provider",https://www.bland.ai/pricing
 bland-ai,,REST API and webhooks,api,Anything else connects through Bland's REST API and webhooks,https://www.bland.ai/solutions/ai-receptionist
-booking-pro-ai,google-calendar,Google Calendar,native,Google Calendar read and write access for appointment sync.,https://bookingpro.ai/privacy/
 bookingbee,vagaro,Vagaro,native,Vagaro | Salon | Spa | BookingBee answers every call and books appointments directly into your Vagaro calendar.,https://www.bookingbee.ai/integrations
 bookingbee,boulevard,Boulevard,native,Boulevard | Calls and texts turn into Boulevard appointments,https://www.bookingbee.ai/integrations
 bookingbee,mindbody,Mindbody,native,Mindbody | Treatments booked into Mindbody while your team stays with the client in the room.,https://www.bookingbee.ai/integrations
@@ -410,22 +409,22 @@ casegen-ai,lawmatics,Lawmatics,unclear,Lawmatics Integration,https://www.casegen
 casegen-ai,,8am,unclear,8am™,https://www.casegen.ai/integration/8am/
 casegen-ai,zapier,Zapier,unclear,Zapier Integration,https://www.casegen.ai/integration/zapier/
 casegen-ai,google-sheets,Google Sheets,unclear,Google Sheets Integration,https://www.casegen.ai/integration/google-sheet/
-clerx,,Clio Grow and Clio Manage,native,Clio Grow (intake CRM) and Clio Manage (practice management). Clerx syncs new leads and existing-client calls into both.,https://www.clerx.ai/integrations
-clerx,mycase,MyCase,native,MyCase | CMS | Comprehensive legal practice management software,https://www.clerx.ai/integrations
-clerx,lawmatics,Lawmatics,native,Lawmatics | CMS | Legal CRM and marketing automation platform,https://www.clerx.ai/integrations
-clerx,filevine,Filevine,native,Filevine | CMS | Legal case management and business analytics platform,https://www.clerx.ai/integrations
-clerx,practicepanther,PracticePanther,native,PracticePanther | CMS | Legal practice management software,https://www.clerx.ai/integrations
-clerx,smokeball,Smokeball,native,Smokeball | CMS | Legal practice management software with automated time tracking,https://www.clerx.ai/integrations
-clerx,casepeer,CASEpeer,native,CasePeer | CMS | Legal case management software designed for personal injury law firms,https://www.clerx.ai/integrations
-clerx,docketwise,Docketwise,native,DocketWise | CMS | Immigration case management software,https://www.clerx.ai/integrations
-clerx,,Lawcus,native,Lawcus | CMS,https://www.clerx.ai/integrations
-clerx,,Lead Docket,native,Lead Docket | CMS,https://www.clerx.ai/integrations
-clerx,salesforce,Salesforce,native,Salesforce | CRM,https://www.clerx.ai/integrations
-clerx,hubspot,HubSpot,native,HubSpot | CRM,https://www.clerx.ai/integrations
-clerx,google-calendar,Google Calendar,native,Google Calendar | Scheduling,https://www.clerx.ai/integrations
-clerx,,Microsoft Bookings,native,Microsoft Bookings | Scheduling,https://www.clerx.ai/integrations
-clerx,calendly,Calendly,native,Calendly | Scheduling,https://www.clerx.ai/integrations
-clerx,acuity-scheduling,Acuity Scheduling,native,Acuity Scheduling | Scheduling,https://www.clerx.ai/integrations
+clerx,,Clio Grow and Clio Manage,native,Clio Grow (intake CRM) and Clio Manage (practice management). Clerx syncs new leads and existing-client calls into both.,https://www.clerx.com/integrations
+clerx,mycase,MyCase,native,MyCase | CMS | Comprehensive legal practice management software,https://www.clerx.com/integrations
+clerx,lawmatics,Lawmatics,native,Lawmatics | CMS | Legal CRM and marketing automation platform,https://www.clerx.com/integrations
+clerx,filevine,Filevine,native,Filevine | CMS | Legal case management and business analytics platform,https://www.clerx.com/integrations
+clerx,practicepanther,PracticePanther,native,PracticePanther | CMS | Legal practice management software,https://www.clerx.com/integrations
+clerx,smokeball,Smokeball,native,Smokeball | CMS | Legal practice management software with automated time tracking,https://www.clerx.com/integrations
+clerx,casepeer,CASEpeer,native,CasePeer | CMS | Legal case management software designed for personal injury law firms,https://www.clerx.com/integrations
+clerx,docketwise,Docketwise,native,DocketWise | CMS | Immigration case management software,https://www.clerx.com/integrations
+clerx,,Lawcus,native,Lawcus | CMS,https://www.clerx.com/integrations
+clerx,,Lead Docket,native,Lead Docket | CMS,https://www.clerx.com/integrations
+clerx,salesforce,Salesforce,native,Salesforce | CRM,https://www.clerx.com/integrations
+clerx,hubspot,HubSpot,native,HubSpot | CRM,https://www.clerx.com/integrations
+clerx,google-calendar,Google Calendar,native,Google Calendar | Scheduling,https://www.clerx.com/integrations
+clerx,,Microsoft Bookings,native,Microsoft Bookings | Scheduling,https://www.clerx.com/integrations
+clerx,calendly,Calendly,native,Calendly | Scheduling,https://www.clerx.com/integrations
+clerx,acuity-scheduling,Acuity Scheduling,native,Acuity Scheduling | Scheduling,https://www.clerx.com/integrations
 clerx,clio,Clio,native,Clerx syncs new leads and existing-client calls into both.,https://www.clerx.com/integrations
 clerx,gohighlevel,GoHighLevel,native,"Clerx adds new leads as contacts, logs every call and chat, and creates a task for each message.",https://www.clerx.com/integrations
 cloudtalk,google-calendar,Google Calendar,native,"Books appointments in Google Calendar, Outlook, Calendly, or Cal.com",https://www.cloudtalk.io/ai-receptionist/
@@ -1605,6 +1604,7 @@ zeeg,pipedrive,Pipedrive,native,"Every call, booking and form lands on the conta
 zeeg,salesforce,Salesforce,native,"Every call, booking and form lands on the contact, synced with HubSpot, Pipedrive and Salesforce.",https://zeeg.me/en/about-us
 zeeg,zapier,Zapier,native,Zapier,https://zeeg.me/en/pricing
 zeeg,,Webhook / API (call data to your CRM),api,Call data sent to your CRM or webhook,https://zeeg.me/en/pricing
+booking-pro-ai,google-calendar,Google Calendar,native,Google Calendar sync: Included on every plan,https://zendiva.com/pricing/
 zenop,google-calendar,Google Calendar,native,"ZenOp integrates with Google Calendar and checks your real-time availability during the call. It books appointments directly, sends confirmation details to the caller via SMS, and the event shows up on your calendar instantly.",https://thezenop.com/faq
 zenop,zapier,Zapier,zapier,"Connect ZenOp to 8,000+ apps. Push leads to HubSpot, Pipedrive, Salesforce, Slack, Sheets",https://thezenop.com/comparison
 zenop,gohighlevel,GoHighLevel,api,Webhook into GHL so call data lands where you expect,https://thezenop.com/for-gohighlevel-agencies

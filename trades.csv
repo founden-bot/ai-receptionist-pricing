@@ -205,11 +205,6 @@ bland-ai,accounting,Accountant answering service for accounting firms,https://ww
 bland-ai,hotels,Hotel answering service for front desk calls,https://www.bland.ai/ai-answering-service/hotel-answering-service
 bland-ai,funeral_homes,Funeral home answering service for calls from families,https://www.bland.ai/solutions/funeral-home-answering-service
 bland-ai,nonprofits,Nonprofit answering service,https://www.bland.ai/solutions/nonprofit-answering-service
-booking-pro-ai,salon_spa,"AI-Native Salon & Spa Software for salons, spas, and barbershops.",https://bookingpro.ai/
-booking-pro-ai,barbershops,"For salons, spas, and barbershops.",https://bookingpro.ai/
-booking-pro-ai,nail_salons,"Salon owners, barbers, spa managers, and service businesses.",https://bookingpro.ai/affiliates/
-booking-pro-ai,massage,"Built for salons, spas, wellness, and appointment-based service businesses.",https://bookingpro.ai/
-booking-pro-ai,med_spa,"Built for salons, spas, and wellness practices.",https://bookingpro.ai/
 bookingbee,salon_spa,"Whether you run a salon, spa, med spa, or barbershop, it never misses a client call",https://www.bookingbee.ai/
 bookingbee,med_spa,AI Receptionist for Med Spas | Run your med spa efficiently with AI-powered scheduling,https://www.bookingbee.ai/
 bookingbee,barbershops,AI Receptionist for Barbers - Smarter Barbershop Solutions,https://bookingbee.ai/solutions/ai-receptionist-for-barbers/
@@ -304,7 +299,7 @@ clara,legal,,https://heyitsclara.com/us/industries/lawyers/
 clara,real_estate,,https://heyitsclara.com/us/industries/estate-agents/
 clara,insurance,,https://heyitsclara.com/us/industries/insurance-brokers/
 clara,financial_advisors,,https://heyitsclara.com/us/industries/financial-advisers/
-clerx,legal,"Clerx - 24/7 AI Intake for Law Firms | Calls, Chat & SMS",https://www.clerx.ai/
+clerx,legal,"Clerx - 24/7 AI Intake for Law Firms | Calls, Chat & SMS",https://www.clerx.com/
 cloudtalk,dental,"Dental AI Phone Answering Service: Every Patient Call Answered, Even at 2AM",https://www.cloudtalk.io/dental-ai-answering-service/
 cloudtalk,hvac,The HVAC Answering Service That Picks Up When Your Techs Can’t,https://www.cloudtalk.io/hvac-ai-answering-service/
 cloudtalk,legal,"Every Client Call Answered, Qualified, Routed, and Never Lost After Hours",https://www.cloudtalk.io/law-firm-ai-answering-service/
@@ -1313,6 +1308,11 @@ zeeg,electrical,A 24/7 electrician answering service that puts emergencies throu
 zeeg,home_services,"Zeeg answers your business's calls around the clock, puts emergencies through and books on-site visits straight into your calendar.",https://zeeg.me/en/ai-phone-agent/trade-businesses
 zeeg,property_management,"Zeeg answers tenant calls, takes down damage reports and books viewings.",https://zeeg.me/en/ai-phone-agent/property-management
 zeeg,insurance,"Zeeg answers your brokerage's calls around the clock, takes claim reports and books consultations straight into your calendar.",https://zeeg.me/en/ai-phone-agent/insurance
+booking-pro-ai,salon_spa,"Salon, spa and med spa management software",https://zendiva.com/
+booking-pro-ai,barbershops,"Industries: Hair salons, Barbershops, Nail salons, Lash and brow studios",https://zendiva.com/pricing/
+booking-pro-ai,nail_salons,"Industries: Hair salons, Barbershops, Nail salons, Lash and brow studios",https://zendiva.com/pricing/
+booking-pro-ai,massage,"Wellness: Med spas, Spas, Massage studios, Wellness centers",https://zendiva.com/pricing/
+booking-pro-ai,med_spa,"Salon, spa and med spa management software",https://zendiva.com/
 zenop,salon_spa,AI Receptionist for Salons: Stop Losing Clients to Voicemail,https://thezenop.com/for-salons
 zenop,med_spa,AI Receptionist for Med Spas,https://thezenop.com/for-med-spas
 zenop,veterinary,AI Receptionist for Veterinary Clinics,https://thezenop.com/for-veterinary-clinics
