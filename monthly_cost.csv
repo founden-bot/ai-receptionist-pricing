@@ -215,9 +215,9 @@ izee-ai,1000,3,1149,Scale,"Scale: $249 a month with 3,000 credits included. Inbo
 jobber-receptionist,100,3,148,"AI Receptionist add-on (for Core, Connect, Grow)","AI Receptionist add-on (for Core, Connect, Grow): $99 a month (100 calls included), plus the Jobber Core plan it needs ($49)",,https://www.getjobber.com/pricing/
 jobber-receptionist,300,3,306,"AI Receptionist add-on (for Core, Connect, Grow)","AI Receptionist add-on (for Core, Connect, Grow): $99 a month with 100 calls included, plus 200 extra calls at $0.79, plus the Jobber Core plan it needs ($49)",,https://www.getjobber.com/pricing/
 jobber-receptionist,1000,3,499,Jobber Plus (Receptionist included),Jobber Plus (Receptionist included): $499 a month (no call limit stated),,https://www.getjobber.com/pricing/
-jodie,100,3,49,Basic,Basic: $49 a month plus 300 minutes at $0.00,,https://heyjodie.com/en-us/pricing/
-jodie,300,3,49,Basic,Basic: $49 a month plus 900 minutes at $0.00,,https://heyjodie.com/en-us/pricing/
-jodie,1000,3,49,Basic,"Basic: $49 a month plus 3,000 minutes at $0.00",,https://heyjodie.com/en-us/pricing/
+jodie,100,3,49,Basic,"Basic: $49 a month, every minute included",,https://heyjodie.com/en-us/pricing/
+jodie,300,3,49,Basic,"Basic: $49 a month, every minute included",,https://heyjodie.com/en-us/pricing/
+jodie,1000,3,49,Basic,"Basic: $49 a month, every minute included",,https://heyjodie.com/en-us/pricing/
 justcall,100,3,,,not computable from published prices,,https://help.justcall.io/en/articles/10353843-ai-voice-agent-pricing-and-how-to-get-started
 justcall,300,3,,,not computable from published prices,,https://help.justcall.io/en/articles/10353843-ai-voice-agent-pricing-and-how-to-get-started
 justcall,1000,3,,,not computable from published prices,,https://help.justcall.io/en/articles/10353843-ai-voice-agent-pricing-and-how-to-get-started
@@ -425,9 +425,9 @@ rondah,1000,3,,,not computable from published prices,,https://www.rondah.ai/pric
 roof-ai-lead-recovery,100,3,,,not computable from published prices,,https://www.roofaileadrecovery.com/
 roof-ai-lead-recovery,300,3,,,not computable from published prices,,https://www.roofaileadrecovery.com/
 roof-ai-lead-recovery,1000,3,,,not computable from published prices,,https://www.roofaileadrecovery.com/
-roofr-ai-receptionist,100,3,99,AI Receptionist add-on,"AI Receptionist add-on: $99 a month with 200 minutes included, plus 100 extra minutes at $0.00",,https://roofr.com/ai-receptionist
-roofr-ai-receptionist,300,3,99,AI Receptionist add-on,"AI Receptionist add-on: $99 a month with 200 minutes included, plus 700 extra minutes at $0.00",,https://roofr.com/ai-receptionist
-roofr-ai-receptionist,1000,3,99,AI Receptionist add-on,"AI Receptionist add-on: $99 a month with 200 minutes included, plus 2,800 extra minutes at $0.00",,https://roofr.com/ai-receptionist
+roofr-ai-receptionist,100,3,99,AI Receptionist add-on,"AI Receptionist add-on: $99 a month with 200 minutes included, and no charge for more",,https://roofr.com/ai-receptionist
+roofr-ai-receptionist,300,3,99,AI Receptionist add-on,"AI Receptionist add-on: $99 a month with 200 minutes included, and no charge for more",,https://roofr.com/ai-receptionist
+roofr-ai-receptionist,1000,3,99,AI Receptionist add-on,"AI Receptionist add-on: $99 a month with 200 minutes included, and no charge for more",,https://roofr.com/ai-receptionist
 rosie,100,3,149,Scale,"Scale: $149 a month (1,000 minutes included)",,https://heyrosie.com/pricing
 rosie,300,3,149,Scale,"Scale: $149 a month (1,000 minutes included)",,https://heyrosie.com/pricing
 rosie,1000,3,,,not computable from published prices,,https://heyrosie.com/pricing

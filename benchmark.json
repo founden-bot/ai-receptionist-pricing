@@ -325,23 +325,23 @@
       "top_systems": [
         {
           "name": "Google Calendar",
-          "vendor_count": 51
-        },
-        {
-          "name": "Zapier",
-          "vendor_count": 40
+          "vendor_count": 58
         },
         {
           "name": "HubSpot",
-          "vendor_count": 36
+          "vendor_count": 43
+        },
+        {
+          "name": "Zapier",
+          "vendor_count": 41
         },
         {
           "name": "Salesforce",
-          "vendor_count": 34
+          "vendor_count": 37
         },
         {
           "name": "Calendly",
-          "vendor_count": 29
+          "vendor_count": 33
         }
       ],
       "featured_vendors": [
@@ -356,7 +356,10 @@
           "hipaa_baa": false,
           "emergency_2am_live_transfer": false,
           "native_integrations": [
-            "Zapier"
+            "Zapier",
+            "ServiceTitan",
+            "Jobber",
+            "Clio"
           ],
           "canonical_url": "https://aireceptionists.cc/receptionists/ringready"
         },
@@ -370,7 +373,12 @@
           "paid_trial": null,
           "hipaa_baa": false,
           "emergency_2am_live_transfer": true,
-          "native_integrations": [],
+          "native_integrations": [
+            "ServiceM8",
+            "GorillaDesk",
+            "HubSpot",
+            "Zoho CRM"
+          ],
           "canonical_url": "https://aireceptionists.cc/receptionists/jodie"
         },
         {
@@ -419,7 +427,8 @@
           "native_integrations": [
             "Clio",
             "JobNimbus",
-            "AgencyZoom"
+            "AgencyZoom",
+            "Dentrix"
           ],
           "canonical_url": "https://aireceptionists.cc/receptionists/allo"
         },
@@ -492,23 +501,23 @@
       "top_systems": [
         {
           "name": "Google Calendar",
-          "vendor_count": 57
+          "vendor_count": 68
         },
         {
           "name": "Zapier",
-          "vendor_count": 45
+          "vendor_count": 46
         },
         {
           "name": "HubSpot",
-          "vendor_count": 36
+          "vendor_count": 43
         },
         {
           "name": "Salesforce",
-          "vendor_count": 36
+          "vendor_count": 41
         },
         {
           "name": "Calendly",
-          "vendor_count": 33
+          "vendor_count": 37
         }
       ],
       "featured_vendors": [
@@ -523,7 +532,10 @@
           "hipaa_baa": false,
           "emergency_2am_live_transfer": false,
           "native_integrations": [
-            "Zapier"
+            "Zapier",
+            "ServiceTitan",
+            "Jobber",
+            "Clio"
           ],
           "canonical_url": "https://aireceptionists.cc/receptionists/ringready"
         },
@@ -550,7 +562,12 @@
           "paid_trial": null,
           "hipaa_baa": false,
           "emergency_2am_live_transfer": true,
-          "native_integrations": [],
+          "native_integrations": [
+            "ServiceM8",
+            "GorillaDesk",
+            "HubSpot",
+            "Zoho CRM"
+          ],
           "canonical_url": "https://aireceptionists.cc/receptionists/jodie"
         },
         {
@@ -655,23 +672,23 @@
       "top_systems": [
         {
           "name": "Google Calendar",
-          "vendor_count": 57
+          "vendor_count": 68
         },
         {
           "name": "Zapier",
-          "vendor_count": 45
+          "vendor_count": 46
         },
         {
           "name": "HubSpot",
-          "vendor_count": 35
+          "vendor_count": 43
         },
         {
           "name": "Salesforce",
-          "vendor_count": 35
+          "vendor_count": 41
         },
         {
           "name": "Calendly",
-          "vendor_count": 32
+          "vendor_count": 37
         }
       ],
       "featured_vendors": [
@@ -686,7 +703,10 @@
           "hipaa_baa": false,
           "emergency_2am_live_transfer": false,
           "native_integrations": [
-            "Zapier"
+            "Zapier",
+            "ServiceTitan",
+            "Jobber",
+            "Clio"
           ],
           "canonical_url": "https://aireceptionists.cc/receptionists/ringready"
         },
@@ -713,7 +733,12 @@
           "paid_trial": null,
           "hipaa_baa": false,
           "emergency_2am_live_transfer": true,
-          "native_integrations": [],
+          "native_integrations": [
+            "ServiceM8",
+            "GorillaDesk",
+            "HubSpot",
+            "Zoho CRM"
+          ],
           "canonical_url": "https://aireceptionists.cc/receptionists/jodie"
         },
         {
@@ -786,17 +811,22 @@
           "canonical_url": "https://aireceptionists.cc/receptionists/answerforce"
         },
         {
-          "slug": "answerfirst",
-          "name": "AnswerFirst",
-          "kind_label": "Live answering service",
-          "starting_monthly_usd": 30,
+          "slug": "leadtruffle",
+          "name": "LeadTruffle",
+          "kind_label": "AI receptionist",
+          "starting_monthly_usd": null,
           "cost_300_calls_usd": null,
           "free_trial_days": null,
           "paid_trial": null,
           "hipaa_baa": false,
-          "emergency_2am_live_transfer": false,
-          "native_integrations": [],
-          "canonical_url": "https://aireceptionists.cc/receptionists/answerfirst"
+          "emergency_2am_live_transfer": true,
+          "native_integrations": [
+            "ServiceTitan",
+            "Housecall Pro",
+            "Jobber",
+            "Workiz"
+          ],
+          "canonical_url": "https://aireceptionists.cc/receptionists/leadtruffle"
         }
       ]
     },
@@ -818,23 +848,23 @@
       "top_systems": [
         {
           "name": "Google Calendar",
-          "vendor_count": 45
-        },
-        {
-          "name": "Zapier",
-          "vendor_count": 40
+          "vendor_count": 51
         },
         {
           "name": "HubSpot",
-          "vendor_count": 38
+          "vendor_count": 42
+        },
+        {
+          "name": "Zapier",
+          "vendor_count": 41
         },
         {
           "name": "Salesforce",
-          "vendor_count": 36
+          "vendor_count": 40
         },
         {
           "name": "Calendly",
-          "vendor_count": 32
+          "vendor_count": 35
         }
       ],
       "featured_vendors": [
@@ -849,7 +879,10 @@
           "hipaa_baa": false,
           "emergency_2am_live_transfer": false,
           "native_integrations": [
-            "Zapier"
+            "Zapier",
+            "ServiceTitan",
+            "Jobber",
+            "Clio"
           ],
           "canonical_url": "https://aireceptionists.cc/receptionists/ringready"
         },
@@ -876,7 +909,12 @@
           "paid_trial": null,
           "hipaa_baa": false,
           "emergency_2am_live_transfer": true,
-          "native_integrations": [],
+          "native_integrations": [
+            "ServiceM8",
+            "GorillaDesk",
+            "HubSpot",
+            "Zoho CRM"
+          ],
           "canonical_url": "https://aireceptionists.cc/receptionists/jodie"
         },
         {
@@ -949,22 +987,22 @@
           "canonical_url": "https://aireceptionists.cc/receptionists/lex-reception"
         },
         {
-          "slug": "clerx",
-          "name": "Clerx",
+          "slug": "lexidesk",
+          "name": "Lexidesk",
           "kind_label": "AI receptionist",
           "starting_monthly_usd": null,
           "cost_300_calls_usd": null,
           "free_trial_days": null,
           "paid_trial": null,
           "hipaa_baa": false,
-          "emergency_2am_live_transfer": false,
+          "emergency_2am_live_transfer": true,
           "native_integrations": [
-            "Clio Grow and Clio Manage",
-            "MyCase",
+            "Clio",
             "Lawmatics",
-            "Filevine"
+            "HubSpot",
+            "Actionstep"
           ],
-          "canonical_url": "https://aireceptionists.cc/receptionists/clerx"
+          "canonical_url": "https://aireceptionists.cc/receptionists/lexidesk"
         }
       ]
     },
@@ -986,23 +1024,23 @@
       "top_systems": [
         {
           "name": "Google Calendar",
-          "vendor_count": 33
+          "vendor_count": 36
         },
         {
           "name": "Zapier",
-          "vendor_count": 26
+          "vendor_count": 27
         },
         {
           "name": "Calendly",
-          "vendor_count": 18
+          "vendor_count": 19
         },
         {
           "name": "HubSpot",
-          "vendor_count": 13
+          "vendor_count": 16
         },
         {
           "name": "Salesforce",
-          "vendor_count": 13
+          "vendor_count": 14
         }
       ],
       "featured_vendors": [
@@ -1017,7 +1055,10 @@
           "hipaa_baa": false,
           "emergency_2am_live_transfer": false,
           "native_integrations": [
-            "Zapier"
+            "Zapier",
+            "ServiceTitan",
+            "Jobber",
+            "Clio"
           ],
           "canonical_url": "https://aireceptionists.cc/receptionists/ringready"
         },
@@ -1044,7 +1085,12 @@
           "paid_trial": null,
           "hipaa_baa": false,
           "emergency_2am_live_transfer": true,
-          "native_integrations": [],
+          "native_integrations": [
+            "ServiceM8",
+            "GorillaDesk",
+            "HubSpot",
+            "Zoho CRM"
+          ],
           "canonical_url": "https://aireceptionists.cc/receptionists/jodie"
         },
         {
@@ -1093,7 +1139,8 @@
           "native_integrations": [
             "Clio",
             "JobNimbus",
-            "AgencyZoom"
+            "AgencyZoom",
+            "Dentrix"
           ],
           "canonical_url": "https://aireceptionists.cc/receptionists/allo"
         },
@@ -1148,23 +1195,23 @@
       "top_systems": [
         {
           "name": "Google Calendar",
-          "vendor_count": 51
+          "vendor_count": 61
         },
         {
           "name": "Zapier",
-          "vendor_count": 40
-        },
-        {
-          "name": "Salesforce",
-          "vendor_count": 31
+          "vendor_count": 41
         },
         {
           "name": "HubSpot",
-          "vendor_count": 30
+          "vendor_count": 37
+        },
+        {
+          "name": "Salesforce",
+          "vendor_count": 36
         },
         {
           "name": "Calendly",
-          "vendor_count": 29
+          "vendor_count": 33
         }
       ],
       "featured_vendors": [
@@ -1191,7 +1238,12 @@
           "paid_trial": null,
           "hipaa_baa": false,
           "emergency_2am_live_transfer": true,
-          "native_integrations": [],
+          "native_integrations": [
+            "ServiceM8",
+            "GorillaDesk",
+            "HubSpot",
+            "Zoho CRM"
+          ],
           "canonical_url": "https://aireceptionists.cc/receptionists/jodie"
         },
         {
@@ -1258,7 +1310,8 @@
           "native_integrations": [
             "Clio",
             "JobNimbus",
-            "AgencyZoom"
+            "AgencyZoom",
+            "Dentrix"
           ],
           "canonical_url": "https://aireceptionists.cc/receptionists/allo"
         },
@@ -1313,23 +1366,23 @@
       "top_systems": [
         {
           "name": "Google Calendar",
-          "vendor_count": 51
+          "vendor_count": 62
         },
         {
           "name": "Zapier",
-          "vendor_count": 42
+          "vendor_count": 43
         },
         {
           "name": "HubSpot",
-          "vendor_count": 32
+          "vendor_count": 39
         },
         {
           "name": "Salesforce",
-          "vendor_count": 32
+          "vendor_count": 37
         },
         {
           "name": "ServiceTitan",
-          "vendor_count": 30
+          "vendor_count": 34
         }
       ],
       "featured_vendors": [
@@ -1344,7 +1397,10 @@
           "hipaa_baa": false,
           "emergency_2am_live_transfer": false,
           "native_integrations": [
-            "Zapier"
+            "Zapier",
+            "ServiceTitan",
+            "Jobber",
+            "Clio"
           ],
           "canonical_url": "https://aireceptionists.cc/receptionists/ringready"
         },
@@ -1371,7 +1427,12 @@
           "paid_trial": null,
           "hipaa_baa": false,
           "emergency_2am_live_transfer": true,
-          "native_integrations": [],
+          "native_integrations": [
+            "ServiceM8",
+            "GorillaDesk",
+            "HubSpot",
+            "Zoho CRM"
+          ],
           "canonical_url": "https://aireceptionists.cc/receptionists/jodie"
         },
         {
@@ -1426,6 +1487,24 @@
           "canonical_url": "https://aireceptionists.cc/receptionists/automatenexus-voice"
         },
         {
+          "slug": "hatch",
+          "name": "Hatch",
+          "kind_label": "AI + human receptionists",
+          "starting_monthly_usd": null,
+          "cost_300_calls_usd": null,
+          "free_trial_days": null,
+          "paid_trial": null,
+          "hipaa_baa": false,
+          "emergency_2am_live_transfer": true,
+          "native_integrations": [
+            "ServiceTitan",
+            "Google Calendar",
+            "Calendly",
+            "HubSpot"
+          ],
+          "canonical_url": "https://aireceptionists.cc/receptionists/hatch"
+        },
+        {
           "slug": "alivo",
           "name": "Alivo",
           "kind_label": "AI receptionist",
@@ -1442,21 +1521,6 @@
             "LEAP"
           ],
           "canonical_url": "https://aireceptionists.cc/receptionists/alivo"
-        },
-        {
-          "slug": "hatch",
-          "name": "Hatch",
-          "kind_label": "AI + human receptionists",
-          "starting_monthly_usd": null,
-          "cost_300_calls_usd": null,
-          "free_trial_days": null,
-          "paid_trial": null,
-          "hipaa_baa": false,
-          "emergency_2am_live_transfer": true,
-          "native_integrations": [
-            "ServiceTitan"
-          ],
-          "canonical_url": "https://aireceptionists.cc/receptionists/hatch"
         }
       ]
     },
@@ -1478,23 +1542,23 @@
       "top_systems": [
         {
           "name": "Google Calendar",
-          "vendor_count": 27
+          "vendor_count": 29
         },
         {
           "name": "Zapier",
-          "vendor_count": 19
+          "vendor_count": 20
         },
         {
           "name": "Calendly",
-          "vendor_count": 15
+          "vendor_count": 16
         },
         {
           "name": "HubSpot",
-          "vendor_count": 14
+          "vendor_count": 16
         },
         {
           "name": "Salesforce",
-          "vendor_count": 13
+          "vendor_count": 14
         }
       ],
       "featured_vendors": [
@@ -1521,7 +1585,12 @@
           "paid_trial": null,
           "hipaa_baa": false,
           "emergency_2am_live_transfer": true,
-          "native_integrations": [],
+          "native_integrations": [
+            "ServiceM8",
+            "GorillaDesk",
+            "HubSpot",
+            "Zoho CRM"
+          ],
           "canonical_url": "https://aireceptionists.cc/receptionists/jodie"
         },
         {
@@ -1537,7 +1606,8 @@
           "native_integrations": [
             "Clio",
             "JobNimbus",
-            "AgencyZoom"
+            "AgencyZoom",
+            "Dentrix"
           ],
           "canonical_url": "https://aireceptionists.cc/receptionists/allo"
         },
@@ -1641,23 +1711,23 @@
       "top_systems": [
         {
           "name": "Google Calendar",
-          "vendor_count": 18
+          "vendor_count": 20
         },
         {
           "name": "Zapier",
-          "vendor_count": 16
+          "vendor_count": 17
         },
         {
           "name": "HubSpot",
-          "vendor_count": 10
+          "vendor_count": 13
         },
         {
           "name": "Salesforce",
-          "vendor_count": 10
+          "vendor_count": 12
         },
         {
           "name": "Calendly",
-          "vendor_count": 8
+          "vendor_count": 10
         }
       ],
       "featured_vendors": [
@@ -1671,7 +1741,12 @@
           "paid_trial": null,
           "hipaa_baa": false,
           "emergency_2am_live_transfer": true,
-          "native_integrations": [],
+          "native_integrations": [
+            "ServiceM8",
+            "GorillaDesk",
+            "HubSpot",
+            "Zoho CRM"
+          ],
           "canonical_url": "https://aireceptionists.cc/receptionists/jodie"
         },
         {
@@ -1705,7 +1780,8 @@
           "native_integrations": [
             "Clio",
             "JobNimbus",
-            "AgencyZoom"
+            "AgencyZoom",
+            "Dentrix"
           ],
           "canonical_url": "https://aireceptionists.cc/receptionists/allo"
         },
@@ -1808,23 +1884,23 @@
       "top_systems": [
         {
           "name": "Google Calendar",
-          "vendor_count": 43
+          "vendor_count": 48
         },
         {
           "name": "Zapier",
-          "vendor_count": 39
+          "vendor_count": 40
         },
         {
           "name": "HubSpot",
-          "vendor_count": 33
+          "vendor_count": 39
         },
         {
           "name": "Salesforce",
-          "vendor_count": 32
+          "vendor_count": 36
         },
         {
           "name": "Calendly",
-          "vendor_count": 29
+          "vendor_count": 31
         }
       ],
       "featured_vendors": [
@@ -1839,7 +1915,10 @@
           "hipaa_baa": false,
           "emergency_2am_live_transfer": false,
           "native_integrations": [
-            "Zapier"
+            "Zapier",
+            "ServiceTitan",
+            "Jobber",
+            "Clio"
           ],
           "canonical_url": "https://aireceptionists.cc/receptionists/ringready"
         },
@@ -1866,7 +1945,12 @@
           "paid_trial": null,
           "hipaa_baa": false,
           "emergency_2am_live_transfer": true,
-          "native_integrations": [],
+          "native_integrations": [
+            "ServiceM8",
+            "GorillaDesk",
+            "HubSpot",
+            "Zoho CRM"
+          ],
           "canonical_url": "https://aireceptionists.cc/receptionists/jodie"
         },
         {
@@ -1933,27 +2017,28 @@
           "native_integrations": [
             "Clio",
             "Grasshopper",
-            "Zapier"
+            "Zapier",
+            "MyCase"
           ],
           "canonical_url": "https://aireceptionists.cc/receptionists/ruby"
         },
         {
-          "slug": "answerforce",
-          "name": "AnswerForce",
-          "kind_label": "Live answering service",
+          "slug": "justcall",
+          "name": "JustCall",
+          "kind_label": "Phone system with AI add-on",
           "starting_monthly_usd": null,
           "cost_300_calls_usd": null,
-          "free_trial_days": null,
+          "free_trial_days": 14,
           "paid_trial": null,
           "hipaa_baa": false,
           "emergency_2am_live_transfer": false,
           "native_integrations": [
-            "ServiceTitan",
-            "Housecall Pro",
-            "Jobber",
-            "FieldPulse"
+            "Google Calendar",
+            "Microsoft Outlook",
+            "Calendly",
+            "HubSpot"
           ],
-          "canonical_url": "https://aireceptionists.cc/receptionists/answerforce"
+          "canonical_url": "https://aireceptionists.cc/receptionists/justcall"
         }
       ]
     },
@@ -1974,24 +2059,24 @@
       "median_300_calls_usd": 257,
       "top_systems": [
         {
-          "name": "Zapier",
-          "vendor_count": 24
-        },
-        {
           "name": "Google Calendar",
-          "vendor_count": 22
+          "vendor_count": 26
         },
         {
-          "name": "Salesforce",
-          "vendor_count": 20
+          "name": "Zapier",
+          "vendor_count": 25
         },
         {
           "name": "HubSpot",
-          "vendor_count": 19
+          "vendor_count": 23
+        },
+        {
+          "name": "Salesforce",
+          "vendor_count": 22
         },
         {
           "name": "Calendly",
-          "vendor_count": 13
+          "vendor_count": 14
         }
       ],
       "featured_vendors": [
@@ -2005,7 +2090,12 @@
           "paid_trial": null,
           "hipaa_baa": false,
           "emergency_2am_live_transfer": true,
-          "native_integrations": [],
+          "native_integrations": [
+            "ServiceM8",
+            "GorillaDesk",
+            "HubSpot",
+            "Zoho CRM"
+          ],
           "canonical_url": "https://aireceptionists.cc/receptionists/jodie"
         },
         {
@@ -2072,7 +2162,8 @@
           "native_integrations": [
             "Clio",
             "JobNimbus",
-            "AgencyZoom"
+            "AgencyZoom",
+            "Dentrix"
           ],
           "canonical_url": "https://aireceptionists.cc/receptionists/allo"
         },
@@ -2138,23 +2229,23 @@
       "top_systems": [
         {
           "name": "Google Calendar",
-          "vendor_count": 46
+          "vendor_count": 56
         },
         {
           "name": "Zapier",
+          "vendor_count": 38
+        },
+        {
+          "name": "HubSpot",
           "vendor_count": 37
         },
         {
           "name": "Salesforce",
-          "vendor_count": 31
-        },
-        {
-          "name": "HubSpot",
-          "vendor_count": 30
+          "vendor_count": 36
         },
         {
           "name": "Calendly",
-          "vendor_count": 28
+          "vendor_count": 32
         }
       ],
       "featured_vendors": [
@@ -2181,7 +2272,12 @@
           "paid_trial": null,
           "hipaa_baa": false,
           "emergency_2am_live_transfer": true,
-          "native_integrations": [],
+          "native_integrations": [
+            "ServiceM8",
+            "GorillaDesk",
+            "HubSpot",
+            "Zoho CRM"
+          ],
           "canonical_url": "https://aireceptionists.cc/receptionists/jodie"
         },
         {
@@ -2248,7 +2344,8 @@
           "native_integrations": [
             "Clio",
             "JobNimbus",
-            "AgencyZoom"
+            "AgencyZoom",
+            "Dentrix"
           ],
           "canonical_url": "https://aireceptionists.cc/receptionists/allo"
         },
@@ -2307,23 +2404,23 @@
       "top_systems": [
         {
           "name": "Google Calendar",
-          "vendor_count": 49
+          "vendor_count": 59
         },
         {
           "name": "Zapier",
-          "vendor_count": 38
+          "vendor_count": 39
         },
         {
           "name": "HubSpot",
-          "vendor_count": 30
+          "vendor_count": 37
         },
         {
           "name": "Salesforce",
-          "vendor_count": 30
+          "vendor_count": 35
         },
         {
           "name": "Calendly",
-          "vendor_count": 29
+          "vendor_count": 33
         }
       ],
       "featured_vendors": [
@@ -2350,7 +2447,12 @@
           "paid_trial": null,
           "hipaa_baa": false,
           "emergency_2am_live_transfer": true,
-          "native_integrations": [],
+          "native_integrations": [
+            "ServiceM8",
+            "GorillaDesk",
+            "HubSpot",
+            "Zoho CRM"
+          ],
           "canonical_url": "https://aireceptionists.cc/receptionists/jodie"
         },
         {
@@ -2417,7 +2519,8 @@
           "native_integrations": [
             "Clio",
             "JobNimbus",
-            "AgencyZoom"
+            "AgencyZoom",
+            "Dentrix"
           ],
           "canonical_url": "https://aireceptionists.cc/receptionists/allo"
         },
@@ -2440,19 +2543,22 @@
           "canonical_url": "https://aireceptionists.cc/receptionists/trillet"
         },
         {
-          "slug": "workiz-genius-answering",
-          "name": "Workiz Genius Answering",
-          "kind_label": "Built into practice software",
+          "slug": "sophiie",
+          "name": "Sophiie",
+          "kind_label": "AI receptionist",
           "starting_monthly_usd": null,
           "cost_300_calls_usd": null,
-          "free_trial_days": null,
+          "free_trial_days": 14,
           "paid_trial": null,
           "hipaa_baa": false,
           "emergency_2am_live_transfer": false,
           "native_integrations": [
-            "Workiz"
+            "ServiceM8",
+            "simPRO",
+            "Ascora",
+            "Google Calendar"
           ],
-          "canonical_url": "https://aireceptionists.cc/receptionists/workiz-genius-answering"
+          "canonical_url": "https://aireceptionists.cc/receptionists/sophiie"
         }
       ]
     },
@@ -2474,23 +2580,23 @@
       "top_systems": [
         {
           "name": "Google Calendar",
-          "vendor_count": 47
+          "vendor_count": 57
         },
         {
           "name": "Zapier",
-          "vendor_count": 38
+          "vendor_count": 39
         },
         {
           "name": "HubSpot",
-          "vendor_count": 31
+          "vendor_count": 38
         },
         {
           "name": "Salesforce",
-          "vendor_count": 31
+          "vendor_count": 36
         },
         {
           "name": "Calendly",
-          "vendor_count": 29
+          "vendor_count": 33
         }
       ],
       "featured_vendors": [
@@ -2517,7 +2623,12 @@
           "paid_trial": null,
           "hipaa_baa": false,
           "emergency_2am_live_transfer": true,
-          "native_integrations": [],
+          "native_integrations": [
+            "ServiceM8",
+            "GorillaDesk",
+            "HubSpot",
+            "Zoho CRM"
+          ],
           "canonical_url": "https://aireceptionists.cc/receptionists/jodie"
         },
         {
@@ -2584,7 +2695,8 @@
           "native_integrations": [
             "Clio",
             "JobNimbus",
-            "AgencyZoom"
+            "AgencyZoom",
+            "Dentrix"
           ],
           "canonical_url": "https://aireceptionists.cc/receptionists/allo"
         },
@@ -2641,23 +2753,23 @@
       "top_systems": [
         {
           "name": "Google Calendar",
-          "vendor_count": 46
+          "vendor_count": 56
         },
         {
           "name": "Zapier",
-          "vendor_count": 38
+          "vendor_count": 39
         },
         {
           "name": "HubSpot",
-          "vendor_count": 30
+          "vendor_count": 37
         },
         {
           "name": "Salesforce",
-          "vendor_count": 30
+          "vendor_count": 35
         },
         {
           "name": "Calendly",
-          "vendor_count": 28
+          "vendor_count": 32
         }
       ],
       "featured_vendors": [
@@ -2684,7 +2796,12 @@
           "paid_trial": null,
           "hipaa_baa": false,
           "emergency_2am_live_transfer": true,
-          "native_integrations": [],
+          "native_integrations": [
+            "ServiceM8",
+            "GorillaDesk",
+            "HubSpot",
+            "Zoho CRM"
+          ],
           "canonical_url": "https://aireceptionists.cc/receptionists/jodie"
         },
         {
@@ -2751,7 +2868,8 @@
           "native_integrations": [
             "Clio",
             "JobNimbus",
-            "AgencyZoom"
+            "AgencyZoom",
+            "Dentrix"
           ],
           "canonical_url": "https://aireceptionists.cc/receptionists/allo"
         },
@@ -2774,19 +2892,22 @@
           "canonical_url": "https://aireceptionists.cc/receptionists/trillet"
         },
         {
-          "slug": "workiz-genius-answering",
-          "name": "Workiz Genius Answering",
-          "kind_label": "Built into practice software",
+          "slug": "sophiie",
+          "name": "Sophiie",
+          "kind_label": "AI receptionist",
           "starting_monthly_usd": null,
           "cost_300_calls_usd": null,
-          "free_trial_days": null,
+          "free_trial_days": 14,
           "paid_trial": null,
           "hipaa_baa": false,
           "emergency_2am_live_transfer": false,
           "native_integrations": [
-            "Workiz"
+            "ServiceM8",
+            "simPRO",
+            "Ascora",
+            "Google Calendar"
           ],
-          "canonical_url": "https://aireceptionists.cc/receptionists/workiz-genius-answering"
+          "canonical_url": "https://aireceptionists.cc/receptionists/sophiie"
         }
       ]
     },
@@ -2808,23 +2929,23 @@
       "top_systems": [
         {
           "name": "Google Calendar",
-          "vendor_count": 46
+          "vendor_count": 56
         },
         {
           "name": "Zapier",
-          "vendor_count": 38
+          "vendor_count": 39
         },
         {
           "name": "HubSpot",
-          "vendor_count": 30
+          "vendor_count": 37
         },
         {
           "name": "Salesforce",
-          "vendor_count": 30
+          "vendor_count": 35
         },
         {
           "name": "Calendly",
-          "vendor_count": 28
+          "vendor_count": 32
         }
       ],
       "featured_vendors": [
@@ -2851,7 +2972,12 @@
           "paid_trial": null,
           "hipaa_baa": false,
           "emergency_2am_live_transfer": true,
-          "native_integrations": [],
+          "native_integrations": [
+            "ServiceM8",
+            "GorillaDesk",
+            "HubSpot",
+            "Zoho CRM"
+          ],
           "canonical_url": "https://aireceptionists.cc/receptionists/jodie"
         },
         {
@@ -2918,7 +3044,8 @@
           "native_integrations": [
             "Clio",
             "JobNimbus",
-            "AgencyZoom"
+            "AgencyZoom",
+            "Dentrix"
           ],
           "canonical_url": "https://aireceptionists.cc/receptionists/allo"
         },
@@ -2978,23 +3105,23 @@
       "top_systems": [
         {
           "name": "Google Calendar",
-          "vendor_count": 51
+          "vendor_count": 61
         },
         {
           "name": "Zapier",
-          "vendor_count": 40
-        },
-        {
-          "name": "Salesforce",
-          "vendor_count": 32
+          "vendor_count": 41
         },
         {
           "name": "HubSpot",
-          "vendor_count": 31
+          "vendor_count": 38
+        },
+        {
+          "name": "Salesforce",
+          "vendor_count": 37
         },
         {
           "name": "Calendly",
-          "vendor_count": 29
+          "vendor_count": 33
         }
       ],
       "featured_vendors": [
@@ -3021,7 +3148,12 @@
           "paid_trial": null,
           "hipaa_baa": false,
           "emergency_2am_live_transfer": true,
-          "native_integrations": [],
+          "native_integrations": [
+            "ServiceM8",
+            "GorillaDesk",
+            "HubSpot",
+            "Zoho CRM"
+          ],
           "canonical_url": "https://aireceptionists.cc/receptionists/jodie"
         },
         {
@@ -3088,7 +3220,8 @@
           "native_integrations": [
             "Clio",
             "JobNimbus",
-            "AgencyZoom"
+            "AgencyZoom",
+            "Dentrix"
           ],
           "canonical_url": "https://aireceptionists.cc/receptionists/allo"
         },
@@ -3121,7 +3254,10 @@
           "hipaa_baa": false,
           "emergency_2am_live_transfer": true,
           "native_integrations": [
-            "ServiceTitan"
+            "ServiceTitan",
+            "Google Calendar",
+            "Calendly",
+            "HubSpot"
           ],
           "canonical_url": "https://aireceptionists.cc/receptionists/hatch"
         }
@@ -3145,7 +3281,7 @@
       "top_systems": [
         {
           "name": "Google Calendar",
-          "vendor_count": 18
+          "vendor_count": 19
         },
         {
           "name": "Zapier",
@@ -3153,15 +3289,15 @@
         },
         {
           "name": "Calendly",
-          "vendor_count": 13
+          "vendor_count": 14
         },
         {
           "name": "HubSpot",
-          "vendor_count": 13
+          "vendor_count": 14
         },
         {
           "name": "Salesforce",
-          "vendor_count": 13
+          "vendor_count": 14
         }
       ],
       "featured_vendors": [
@@ -3196,7 +3332,8 @@
           "native_integrations": [
             "Clio",
             "JobNimbus",
-            "AgencyZoom"
+            "AgencyZoom",
+            "Dentrix"
           ],
           "canonical_url": "https://aireceptionists.cc/receptionists/allo"
         },
@@ -3323,23 +3460,23 @@
       "top_systems": [
         {
           "name": "Google Calendar",
-          "vendor_count": 30
+          "vendor_count": 33
         },
         {
           "name": "Zapier",
-          "vendor_count": 23
+          "vendor_count": 24
         },
         {
           "name": "Calendly",
-          "vendor_count": 15
+          "vendor_count": 16
         },
         {
           "name": "HubSpot",
-          "vendor_count": 12
+          "vendor_count": 14
         },
         {
-          "name": "Salesforce",
-          "vendor_count": 12
+          "name": "Microsoft Outlook",
+          "vendor_count": 13
         }
       ],
       "featured_vendors": [
@@ -3354,7 +3491,10 @@
           "hipaa_baa": false,
           "emergency_2am_live_transfer": false,
           "native_integrations": [
-            "Zapier"
+            "Zapier",
+            "ServiceTitan",
+            "Jobber",
+            "Clio"
           ],
           "canonical_url": "https://aireceptionists.cc/receptionists/ringready"
         },
@@ -3381,7 +3521,12 @@
           "paid_trial": null,
           "hipaa_baa": false,
           "emergency_2am_live_transfer": true,
-          "native_integrations": [],
+          "native_integrations": [
+            "ServiceM8",
+            "GorillaDesk",
+            "HubSpot",
+            "Zoho CRM"
+          ],
           "canonical_url": "https://aireceptionists.cc/receptionists/jodie"
         },
         {
@@ -3415,7 +3560,8 @@
           "native_integrations": [
             "Clio",
             "JobNimbus",
-            "AgencyZoom"
+            "AgencyZoom",
+            "Dentrix"
           ],
           "canonical_url": "https://aireceptionists.cc/receptionists/allo"
         },
@@ -3485,23 +3631,23 @@
       "top_systems": [
         {
           "name": "Google Calendar",
-          "vendor_count": 44
+          "vendor_count": 48
         },
         {
           "name": "HubSpot",
-          "vendor_count": 35
-        },
-        {
-          "name": "Zapier",
-          "vendor_count": 35
+          "vendor_count": 40
         },
         {
           "name": "Salesforce",
-          "vendor_count": 34
+          "vendor_count": 36
+        },
+        {
+          "name": "Zapier",
+          "vendor_count": 36
         },
         {
           "name": "Calendly",
-          "vendor_count": 26
+          "vendor_count": 30
         }
       ],
       "featured_vendors": [
@@ -3515,7 +3661,12 @@
           "paid_trial": null,
           "hipaa_baa": false,
           "emergency_2am_live_transfer": true,
-          "native_integrations": [],
+          "native_integrations": [
+            "ServiceM8",
+            "GorillaDesk",
+            "HubSpot",
+            "Zoho CRM"
+          ],
           "canonical_url": "https://aireceptionists.cc/receptionists/jodie"
         },
         {
@@ -3564,7 +3715,8 @@
           "native_integrations": [
             "Clio",
             "JobNimbus",
-            "AgencyZoom"
+            "AgencyZoom",
+            "Dentrix"
           ],
           "canonical_url": "https://aireceptionists.cc/receptionists/allo"
         },
@@ -3637,43 +3789,43 @@
     {
       "slug": "servicetitan",
       "name": "ServiceTitan",
-      "vendor_count": 33,
+      "vendor_count": 39,
       "integration_url": "https://aireceptionists.cc/integrations/servicetitan"
     },
     {
       "slug": "jobber",
       "name": "Jobber",
-      "vendor_count": 28,
+      "vendor_count": 35,
       "integration_url": "https://aireceptionists.cc/integrations/jobber"
     },
     {
       "slug": "housecall-pro",
       "name": "Housecall Pro",
-      "vendor_count": 30,
+      "vendor_count": 33,
       "integration_url": "https://aireceptionists.cc/integrations/housecall-pro"
     },
     {
       "slug": "workiz",
       "name": "Workiz",
-      "vendor_count": 7,
+      "vendor_count": 9,
       "integration_url": "https://aireceptionists.cc/integrations/workiz"
     },
     {
       "slug": "dentrix",
       "name": "Dentrix",
-      "vendor_count": 13,
+      "vendor_count": 17,
       "integration_url": "https://aireceptionists.cc/integrations/dentrix"
     },
     {
       "slug": "open-dental",
       "name": "Open Dental",
-      "vendor_count": 14,
+      "vendor_count": 18,
       "integration_url": "https://aireceptionists.cc/integrations/open-dental"
     },
     {
       "slug": "clio",
       "name": "Clio",
-      "vendor_count": 22,
+      "vendor_count": 30,
       "integration_url": "https://aireceptionists.cc/integrations/clio"
     },
     {
@@ -3685,7 +3837,7 @@
     {
       "slug": "mindbody",
       "name": "Mindbody",
-      "vendor_count": 9,
+      "vendor_count": 10,
       "integration_url": "https://aireceptionists.cc/integrations/mindbody"
     },
     {
@@ -3697,13 +3849,13 @@
     {
       "slug": "google-calendar",
       "name": "Google Calendar",
-      "vendor_count": 76,
+      "vendor_count": 89,
       "integration_url": "https://aireceptionists.cc/integrations/google-calendar"
     },
     {
       "slug": "calendly",
       "name": "Calendly",
-      "vendor_count": 43,
+      "vendor_count": 50,
       "integration_url": "https://aireceptionists.cc/integrations/calendly"
     }
   ],
@@ -4231,7 +4383,8 @@
         "Calendly",
         "Zendesk",
         "Shopify",
-        "Stripe"
+        "Stripe",
+        "Salesmsg"
       ],
       "checked_date": "2026-12-22",
       "source_url": "https://aircall.io/pricing/",
@@ -4389,7 +4542,28 @@
       "native_integrations": [
         "Clio",
         "JobNimbus",
-        "AgencyZoom"
+        "AgencyZoom",
+        "Dentrix",
+        "Open Dental",
+        "Curve Dental",
+        "athenahealth",
+        "eClinicalWorks",
+        "ModMed",
+        "Jobber",
+        "Follow Up Boss",
+        "Google Calendar",
+        "Microsoft Outlook",
+        "Calendly",
+        "Cal.com",
+        "HubSpot",
+        "Salesforce",
+        "GoHighLevel",
+        "Zoho CRM",
+        "Pipedrive",
+        "Close",
+        "Copper",
+        "Keap",
+        "Zendesk"
       ],
       "checked_date": "2026-12-22",
       "source_url": "https://www.withallo.com/pricing",
@@ -4490,7 +4664,11 @@
         "ServiceMinder",
         "Zapier",
         "Google Sheets",
-        "Slack"
+        "Slack",
+        "PracticePanther",
+        "Microsoft Outlook",
+        "Keap",
+        "Zendesk"
       ],
       "checked_date": "2026-11-30",
       "source_url": "https://www.answerconnect.com/view-pricing",
@@ -4582,7 +4760,11 @@
         "QuickBooks",
         "Google Calendar",
         "Setmore",
-        "Zapier"
+        "Zapier",
+        "ServiceMinder",
+        "Zoho CRM",
+        "Pipedrive",
+        "Keap"
       ],
       "checked_date": "2026-12-08",
       "source_url": "https://www.answerforce.com/answering-services",
@@ -5122,7 +5304,8 @@
         "Square Appointments",
         "Booker",
         "Setmore",
-        "BookmeBeauty"
+        "BookmeBeauty",
+        "Square"
       ],
       "checked_date": "2026-12-21",
       "source_url": "https://www.bookingbee.ai/pricing",
@@ -5185,7 +5368,14 @@
       "native_integrations": [
         "Twilio",
         "HubSpot",
-        "Salesforce"
+        "Salesforce",
+        "Google Calendar",
+        "Calendly",
+        "Cal.com",
+        "LiveChat",
+        "ClickUp",
+        "GoHighLevel",
+        "Zoho CRM"
       ],
       "checked_date": "2026-12-12",
       "source_url": "https://botpress.com/pricing",
@@ -5309,7 +5499,13 @@
       "general_smb": true,
       "native_integrations": [
         "Google Calendar",
-        "Calendly"
+        "Calendly",
+        "Dentrix",
+        "Dentrix Ascend",
+        "Eaglesoft",
+        "Open Dental",
+        "Curve Dental",
+        "Dolphin Management"
       ],
       "checked_date": "2026-12-11",
       "source_url": "https://buzzwisely.com/pricing/",
@@ -5602,7 +5798,18 @@
         "legal"
       ],
       "general_smb": true,
-      "native_integrations": [],
+      "native_integrations": [
+        "SimplePractice",
+        "ServiceTitan",
+        "Square",
+        "Google Calendar",
+        "Calendly",
+        "HubSpot",
+        "Salesforce",
+        "Zoho CRM",
+        "Pipedrive",
+        "Zendesk"
+      ],
       "checked_date": "2026-12-12",
       "source_url": "https://callsphere.ai/pricing",
       "canonical_url": "https://aireceptionists.cc/receptionists/callsphere"
@@ -5729,7 +5936,9 @@
         "Google Calendar",
         "Microsoft Bookings",
         "Calendly",
-        "Acuity Scheduling"
+        "Acuity Scheduling",
+        "Clio",
+        "GoHighLevel"
       ],
       "checked_date": "2026-11-30",
       "source_url": "https://www.clerx.ai/pricing",
@@ -5776,7 +5985,9 @@
         "Google Calendar",
         "Microsoft Outlook",
         "Calendly",
-        "Cal.com"
+        "Cal.com",
+        "GoHighLevel",
+        "Close"
       ],
       "checked_date": "2026-12-21",
       "source_url": "https://www.cloudtalk.io/ai-receptionist/",
@@ -5964,7 +6175,8 @@
       "native_integrations": [
         "Salesforce",
         "HubSpot",
-        "Zoho CRM"
+        "Zoho CRM",
+        "Zendesk"
       ],
       "checked_date": "2026-11-30",
       "source_url": "https://www.dialpad.com/pricing/",
@@ -6177,7 +6389,9 @@
         "Housecall Pro",
         "Salesforce",
         "Dynamics 365",
-        "Twilio / Telnyx / Plivo / Vonage / Cloudonix / Asterisk PBX"
+        "Twilio / Telnyx / Plivo / Vonage / Cloudonix / Asterisk PBX",
+        "Google Calendar",
+        "Microsoft Outlook"
       ],
       "checked_date": "2026-12-20",
       "source_url": "https://fieldcamp.ai/ai-receptionist/",
@@ -6384,7 +6598,12 @@
       ],
       "trades": [],
       "general_smb": true,
-      "native_integrations": [],
+      "native_integrations": [
+        "athenahealth",
+        "CDK Global",
+        "Tekion",
+        "Salesforce"
+      ],
       "checked_date": "2026-12-01",
       "source_url": "https://www.goto.com/pricing/connect",
       "canonical_url": "https://aireceptionists.cc/receptionists/goto-connect"
@@ -6448,7 +6667,11 @@
       ],
       "general_smb": false,
       "native_integrations": [
-        "ServiceTitan"
+        "ServiceTitan",
+        "Google Calendar",
+        "Calendly",
+        "HubSpot",
+        "Salesforce"
       ],
       "checked_date": "2026-11-30",
       "source_url": "https://www.usehatchapp.com/pricing",
@@ -6669,7 +6892,10 @@
         "Genesys",
         "Five9",
         "8x8",
-        "Mitel"
+        "Mitel",
+        "Cal.com",
+        "ClickUp",
+        "Pipedrive"
       ],
       "checked_date": "2026-12-22",
       "source_url": "https://www.intercom.com/pricing",
@@ -6844,7 +7070,17 @@
         "pet_grooming"
       ],
       "general_smb": true,
-      "native_integrations": [],
+      "native_integrations": [
+        "ServiceM8",
+        "GorillaDesk",
+        "HubSpot",
+        "Zoho CRM",
+        "Pipedrive",
+        "GoHighLevel",
+        "Google Calendar",
+        "Microsoft Outlook",
+        "Zapier"
+      ],
       "checked_date": "2026-12-08",
       "source_url": "https://heyjodie.com/en-us/pricing/",
       "canonical_url": "https://aireceptionists.cc/receptionists/jodie"
@@ -6895,7 +7131,15 @@
         "HubSpot",
         "Salesforce",
         "Pipedrive",
-        "Zoho CRM"
+        "Zoho CRM",
+        "ServiceTitan",
+        "Jobber",
+        "Follow Up Boss",
+        "GoHighLevel",
+        "Close",
+        "Copper",
+        "Keap",
+        "Zendesk"
       ],
       "checked_date": "2026-11-30",
       "source_url": "https://help.justcall.io/en/articles/10353843-ai-voice-agent-pricing-and-how-to-get-started",
@@ -6929,7 +7173,8 @@
         "Markate CRM",
         "Google Calendar / iCloud",
         "Google Contacts",
-        "Square"
+        "Square",
+        "Google Calendar"
       ],
       "checked_date": "2026-12-08",
       "source_url": "https://www.markate.com/pricing",
@@ -7113,7 +7358,9 @@
         "NexHealth",
         "Cal.com",
         "Calendly",
-        "Pipedrive"
+        "Pipedrive",
+        "Square Appointments",
+        "Zoho CRM"
       ],
       "checked_date": "2026-12-12",
       "source_url": "https://www.leadlock.ai/pricing",
@@ -7151,7 +7398,14 @@
       "native_integrations": [
         "ServiceTitan",
         "Housecall Pro",
-        "Jobber"
+        "Jobber",
+        "Workiz",
+        "ServiceMinder",
+        "AccuLynx",
+        "JobNimbus",
+        "Google Calendar",
+        "HubSpot",
+        "Pipedrive"
       ],
       "checked_date": "2026-12-12",
       "source_url": "https://www.leadtruffle.co/pricing/",
@@ -7181,7 +7435,15 @@
         "legal"
       ],
       "general_smb": true,
-      "native_integrations": [],
+      "native_integrations": [
+        "Filevine",
+        "PracticePanther",
+        "Smokeball",
+        "LawPay",
+        "YouCanBookMe",
+        "Setmore",
+        "Keap"
+      ],
       "checked_date": "2026-12-20",
       "source_url": "https://legalclerk.ai/pricing",
       "canonical_url": "https://aireceptionists.cc/receptionists/legalclerk-ai"
@@ -7225,7 +7487,12 @@
         "Rocket Matter",
         "Docketwise",
         "Salesforce",
-        "HubSpot"
+        "HubSpot",
+        "Acuity Scheduling",
+        "Zoho CRM",
+        "Pipedrive",
+        "Keap",
+        "Zendesk"
       ],
       "checked_date": "2026-11-30",
       "source_url": "https://www.lexreception.com/pricing",
@@ -7263,7 +7530,12 @@
         "HubSpot",
         "Actionstep",
         "GoHighLevel",
-        "CallRail"
+        "CallRail",
+        "MyCase",
+        "Filevine",
+        "PracticePanther",
+        "Smokeball",
+        "Rocket Matter"
       ],
       "checked_date": "2026-12-08",
       "source_url": "https://lexidesk.ai/pricing",
@@ -7336,7 +7608,14 @@
         "Monday.com",
         "Google Calendar",
         "Calendly",
-        "Microsoft Outlook"
+        "Microsoft Outlook",
+        "eClinicalWorks",
+        "Jobber",
+        "Clio",
+        "Smokeball",
+        "Square",
+        "Apple Calendar",
+        "Zendesk"
       ],
       "checked_date": "2026-12-20",
       "source_url": "https://www.lippy.ai/pricing",
@@ -7518,7 +7797,10 @@
         "Mangomint",
         "Jane",
         "Pabau",
-        "Aesthetic Record"
+        "Aesthetic Record",
+        "Moxie",
+        "HubSpot",
+        "GoHighLevel"
       ],
       "checked_date": "2026-12-08",
       "source_url": "https://lucent.beauty/ai-phone-answering",
@@ -7594,7 +7876,17 @@
         "real_estate"
       ],
       "general_smb": true,
-      "native_integrations": [],
+      "native_integrations": [
+        "AppFolio",
+        "Follow Up Boss",
+        "Square",
+        "Google Calendar",
+        "Setmore",
+        "HubSpot",
+        "Salesforce",
+        "GoHighLevel",
+        "Zoho CRM"
+      ],
       "checked_date": "2026-12-20",
       "source_url": "https://lumitalk.ai/pricing",
       "canonical_url": "https://aireceptionists.cc/receptionists/lumitalk"
@@ -7628,7 +7920,11 @@
       ],
       "general_smb": true,
       "native_integrations": [
-        "Rentec Direct"
+        "Rentec Direct",
+        "Google Calendar",
+        "Microsoft Outlook",
+        "HubSpot",
+        "Salesforce"
       ],
       "checked_date": "2026-12-12",
       "source_url": "https://mairyai.com/pricing",
@@ -7850,7 +8146,28 @@
         "Calendly",
         "Google Calendar",
         "Housecall Pro",
-        "Jobber"
+        "Jobber",
+        "Moxie",
+        "FieldPulse",
+        "AccuLynx",
+        "JobNimbus",
+        "ServiceM8",
+        "Thryv",
+        "PracticePanther",
+        "CASEpeer",
+        "Square Appointments",
+        "Shopmonkey",
+        "EZLynx",
+        "AgencyZoom",
+        "Buildium",
+        "Follow Up Boss",
+        "Square",
+        "WhatConverts",
+        "Zoho CRM",
+        "Pipedrive",
+        "Close",
+        "Copper",
+        "Keap"
       ],
       "checked_date": "2026-12-01",
       "source_url": "https://marlie.ai/pricing",
@@ -8319,7 +8636,25 @@
         "Cal.com",
         "Housecall Pro",
         "Zoho CRM",
-        "Zapier"
+        "Zapier",
+        "athenahealth",
+        "eClinicalWorks",
+        "Epic",
+        "ModMed",
+        "Jobber",
+        "ServiceM8",
+        "Clio",
+        "AgencyZoom",
+        "Square",
+        "Clover",
+        "Acuity Scheduling",
+        "FreshBooks",
+        "CompanyCam",
+        "GoHighLevel",
+        "Pipedrive",
+        "Close",
+        "Copper",
+        "Zendesk"
       ],
       "checked_date": "2026-12-21",
       "source_url": "https://www.nextiva.com/pricing/",
@@ -8470,7 +8805,8 @@
       "native_integrations": [
         "Google Calendar",
         "Cal.com",
-        "Zapier"
+        "Zapier",
+        "Workiz"
       ],
       "checked_date": "2026-12-11",
       "source_url": "https://oncrew.ai/",
@@ -9102,7 +9438,12 @@
         "HubSpot",
         "Salesforce",
         "Clio",
-        "Zapier"
+        "Zapier",
+        "Housecall Pro",
+        "JobTread",
+        "GoHighLevel",
+        "Zoho CRM",
+        "Pipedrive"
       ],
       "checked_date": "2026-11-30",
       "source_url": "https://www.quo.com/pricing",
@@ -9278,7 +9619,10 @@
         "HubSpot",
         "Salesforce",
         "GoHighLevel",
-        "Twilio, Vonage, Telnyx, Genesys, Five9, Amazon Connect"
+        "Twilio, Vonage, Telnyx, Genesys, Five9, Amazon Connect",
+        "Calendly",
+        "Zoho CRM",
+        "Zendesk"
       ],
       "checked_date": "2026-11-30",
       "source_url": "https://www.retellai.com/pricing",
@@ -9363,7 +9707,8 @@
         "Calendly",
         "Salesforce",
         "Zoho CRM",
-        "HubSpot"
+        "HubSpot",
+        "Zendesk"
       ],
       "checked_date": "2026-11-30",
       "source_url": "https://www.ringcentral.com/pricing/ai-receptionist",
@@ -9517,7 +9862,10 @@
       ],
       "general_smb": true,
       "native_integrations": [
-        "Zapier"
+        "Zapier",
+        "ServiceTitan",
+        "Jobber",
+        "Clio"
       ],
       "checked_date": "2026-12-08",
       "source_url": "https://www.ring-ready.com/pricing",
@@ -9780,7 +10128,12 @@
       "native_integrations": [
         "Clio",
         "Grasshopper",
-        "Zapier"
+        "Zapier",
+        "MyCase",
+        "Rocket Matter",
+        "Zoho CRM",
+        "Keap",
+        "Zendesk"
       ],
       "checked_date": "2026-11-30",
       "source_url": "https://www.ruby.com/pricing/",
@@ -10072,7 +10425,10 @@
         "Zapier",
         "Make",
         "n8n",
-        "Google Sheets"
+        "Google Sheets",
+        "JobNimbus",
+        "Square Appointments",
+        "Shopmonkey"
       ],
       "checked_date": "2026-12-16",
       "source_url": "https://skipcalls.com/pricing",
@@ -10196,7 +10552,9 @@
         "property_management"
       ],
       "general_smb": false,
-      "native_integrations": [],
+      "native_integrations": [
+        "HubSpot"
+      ],
       "checked_date": "2026-12-11",
       "source_url": "https://www.smrtphone.io/pricing/",
       "canonical_url": "https://aireceptionists.cc/receptionists/smrtphone"
@@ -10236,7 +10594,8 @@
         "Shopify",
         "Zendesk and Freshdesk",
         "Google Sheets",
-        "WhatsApp and LINE"
+        "WhatsApp and LINE",
+        "Zendesk"
       ],
       "checked_date": "2026-12-20",
       "source_url": "https://solvea.cx/pricing",
@@ -10340,7 +10699,9 @@
         "Google Business Profile",
         "Facebook Messenger",
         "Instagram",
-        "Meta for Business"
+        "Meta for Business",
+        "Housecall Pro",
+        "Apple Calendar"
       ],
       "checked_date": "2026-12-01",
       "source_url": "https://www.sophiie.ai/",
@@ -10467,7 +10828,9 @@
         "Salesforce",
         "HubSpot",
         "Zapier",
-        "Cal.com"
+        "Cal.com",
+        "GoHighLevel",
+        "Zendesk"
       ],
       "checked_date": "2026-11-30",
       "source_url": "https://synthflow.ai/pricing",
@@ -10817,7 +11180,13 @@
       "trades": [],
       "general_smb": true,
       "native_integrations": [
-        "Google Calendar, Outlook and Microsoft calendar"
+        "Google Calendar, Outlook and Microsoft calendar",
+        "ServiceTitan",
+        "Clio",
+        "Microsoft Outlook",
+        "Kixie",
+        "HubSpot",
+        "Salesforce"
       ],
       "checked_date": "2026-12-08",
       "source_url": "https://www.vendasta.com/pricing/",
