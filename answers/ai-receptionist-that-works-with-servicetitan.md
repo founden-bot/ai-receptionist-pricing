@@ -1,0 +1,48 @@
+# AI receptionists that work with ServiceTitan: 45 compared by monthly bill (December 2026)
+
+**Short answer.** 45 AI receptionists and answering services say on their own pages that they connect to ServiceTitan, 24 of them directly. For 300 calls a month, the lowest bills among the direct ones are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) ($139), each on a plan that includes the connection. ServiceTitan sells an AI receptionist of its own, Virtual Agent. From $2.75 a call, less at higher volume. It answers incoming calls and books and moves jobs against your live ServiceTitan schedule.
+
+## What each says about ServiceTitan
+
+| Receptionist | 300 calls a month | Connection | In its own words |
+| --- | ---: | --- | --- |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | Direct | "Push qualified leads into ServiceTitan without a CSR." ([source](https://www.ring-ready.com/integrations)) |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Direct | "ServiceTitan CRM" ([source](https://www.withallo.com/partners/connect)) |
+| [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) | $139 | Direct | "We integrate with Google Calendar, Calendly, HousecallPro, ServiceTitan, Jobber, and most popular CRMs." ([source](https://lucrovox.com/pricing)) |
+| [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $184 | Direct | "Book jobs, dispatch technicians, and sync customer records with ServiceTitan for HVAC and trades." ([source](https://callsphere.ai/integrations)) |
+| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $299 | Direct | "the call lands in Jobber, ServiceTitan or Housecall Pro with the summary" ([source](https://www.getnextphone.com/answering-service-for-plumbers)) |
+| [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Direct | "B Boulevard S ServiceTitan HP Housecall Pro J Jobber" ([source](https://buzzwisely.com/integrations)) |
+| [Call Crew](https://aireceptionists.cc/receptionists/call-crew) | $497 | Direct | "AI Answering Service for ServiceTitan Users / Call Crew" ([source](https://callcrewhq.com/integrations/servicetitan)) |
+| [Sameday AI](https://aireceptionists.cc/receptionists/sameday-ai) | $789 | Direct | "Sameday is a Certified ServiceTitan app. On a booked call it writes the customer and the job into ServiceTitan so dispatch and the technician see it without a second entr" ([source](https://sameday.ai/integration/servicetitan)) |
+| [Lace AI](https://aireceptionists.cc/receptionists/lace-ai) | $891 | Direct | "The AI CSR connects directly with ServiceTitan to access job types, technician skills, schedules, and availability." ([source](https://help.lace.ai/articles/8563125890-ai-csr-frequently-asked-questions-faq)) |
+| [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "ServiceTitan / CRM & Sales" ([source](https://www.abby.com/integrations/)) |
+| [AnswerForce](https://aireceptionists.cc/receptionists/answerforce) | Quote only | Direct | "ServiceTitan Call and chat data added easily to your contacts." ([source](https://www.answerforce.com/integrations)) |
+| [AnswerNet](https://aireceptionists.cc/receptionists/answernet) | Quote only | Direct | "integrate seamlessly with top field service platforms like Jobber, Housecall Pro, ServiceTitan and others" ([source](https://answernet.com/industries/contractors/)) |
+| [Avoca](https://aireceptionists.cc/receptionists/avoca) | Quote only | Direct | "Avoca AI connects directly with ServiceTitan to automate how service businesses capture, book, and manage jobs. Jobs appear on your ServiceTitan board instantly - custome" ([source](https://www.avoca.ai/integrations/servicetitan)) |
+| [Broccoli AI](https://aireceptionists.cc/receptionists/broccoli-ai) | Quote only | Direct | "Yes. Broccoli is a ServiceTitan certified partner and books jobs straight onto your schedule." ([source](https://www.broccoli.com/compare/broccoli-vs-avoca)) |
+| [Hatch](https://aireceptionists.cc/receptionists/hatch) | Quote only | Direct | "Hatch is a certified app in the ServiceTitan App Marketplace. The integration syncs customer and job records both ways ... Hatch also books appointments in ServiceTitan u" ([source](https://www.usehatchapp.com/product/voice-ai)) |
+| [JustCall](https://aireceptionists.cc/receptionists/justcall) | Quote only | Direct | "Field service management with call tracking." ([source](https://justcall.io/integration/)) |
+| [LeadTruffle](https://aireceptionists.cc/receptionists/leadtruffle) | Quote only | Direct | "AI CRM booking integrations (Jobber, Housecall Pro, ServiceTitan, & more)" ([source](https://www.leadtruffle.co/pricing/)) |
+| [Netic](https://aireceptionists.cc/receptionists/netic) | Quote only | Direct | "Certified Application. Reads customer history and writes bookings in real time." ([source](https://www.netic.ai/integrations)) |
+| [PLMBR](https://aireceptionists.cc/receptionists/plmbr) | Quote only | Direct | "Answers every call as your company, gives prices from your price list and books the job in ServiceTitan with the customer and the location." ([source](https://plmbr.app/integrations/servicetitan)) |
+| [Podium](https://aireceptionists.cc/receptionists/podium) | Quote only | Direct | "Automated HVAC Texting: New ServiceTitan, Housecall Pro & ServiceFusion Integration Features" ([source](https://www.podium.com/webinars/automated-hvac-texting-new-servicetitan-housecall-pro-and-servicefusion-integration-features)) |
+| [ServiceTitan Virtual Agent](https://aireceptionists.cc/receptionists/servicetitan-ai-virtual-agent) | Quote only | Direct | "The AI Virtual Agent uses real-time ServiceTitan data - such as customer records, addresses, job types, and availability - combined with your business rules to confirm de" ([source](https://www.servicetitan.com/features/pro/virtual-agent)) |
+| [Synthflow](https://aireceptionists.cc/receptionists/synthflow) | Quote only | Direct | "ServiceTitan Software platform for managing a service business." ([source](https://synthflow.ai/integrations)) |
+| [Trillet Juney](https://aireceptionists.cc/receptionists/trillet) | Quote only | Direct | "ServiceTitan is a native connector on Agency" ([source](https://www.trillet.ai/plans)) |
+| [Vendasta AI Receptionist](https://aireceptionists.cc/receptionists/vendasta-ai-receptionist) | Quote only | Direct | "Connecting it to Vendasta brings that job and customer data into your marketing automation workflows." ([source](https://www.vendasta.com/integrations/)) |
+
+Also: Leadlock (API), AI-Receptionist.com (Zapier), Aira (Zapier), Frontivo.io (Zapier), InstantResponse.AI (Zapier), OnCrew (Zapier), Ruby (Zapier), AgentZap, Alivo, AnswerFirst, Go Answer, Lippy, Local Call AI, LumiTalk, NeverClosed.AI, Nextiva XBert, Retell AI, Sharrk, SignpostAI, Smith.ai and Twine.
+
+## Before you pay
+
+A connection can mean very different things: some receptionists book the visit in ServiceTitan while the caller is on the line, others only save the caller or the call summary afterwards. Ask to see a booking from a test call land in your own ServiceTitan account, and ask which plan that needs.
+
+Every one of them with its plans: [aireceptionists.cc/integrations/servicetitan](https://aireceptionists.cc/integrations/servicetitan). As a table: [integrations.csv](../integrations.csv).
+
+## How the bills are worked out
+
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-24. Nobody pays for a place: the order is the bill.
+
+Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

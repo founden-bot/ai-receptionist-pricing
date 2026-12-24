@@ -1,0 +1,43 @@
+# Best AI receptionist for med spas: real monthly bills compared (December 2026)
+
+**Short answer.** 50 AI receptionists and answering services say on their own pages that they serve med spas. For 300 calls a month, the lowest bills on a plan with a signed HIPAA agreement (BAA) are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($140), [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) ($144) and [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150). If your bookings live in Boulevard, start with the ones that connect to it directly: [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389). On our identical test call, CallPad scored 79 and Call Agent AI scored 66 of 100.
+
+Med spa calls are mostly consultations and price questions for treatments like injectables, laser and body contouring, from people comparing two or three clinics at once. The clinic that answers and books the consultation first usually wins the client.
+
+## What each costs med spas
+
+| Receptionist | 100 calls | 300 calls | 600 calls | Names med spas? | Connects directly to |
+| --- | ---: | ---: | ---: | --- | --- |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $140 | $140 | $140 | A wider trade |  |
+| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $120 | $144 | $234 | Yes |  |
+| [CallPad](https://aireceptionists.cc/receptionists/callpad) | $150 | $150 | $150 | Yes | Boulevard, Zenoti, Mindbody |
+| [NeverClosed.AI](https://aireceptionists.cc/receptionists/neverclosed-ai) | $250 | $250 | $250 | A wider trade |  |
+| [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $289 | $389 |  | A wider trade | Boulevard, Mindbody |
+| [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $237 | $633 | $1,109 | Yes | Zenoti, Mindbody, Mangomint |
+
+44 do not state a BAA or do not publish a price. All of them, with free trials and what each books into: [aireceptionists.cc/for/med-spas](https://aireceptionists.cc/for/med-spas).
+
+## By the software you already use
+
+The bill for 300 calls a month on the cheapest plan with that connection and a signed BAA, direct connections only.
+
+- **Boulevard:** [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389).
+- **Zenoti:** [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150) and [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633).
+- **Mindbody:** [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150), [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389) and [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633).
+- **Vagaro:** [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150).
+- **Mangomint:** [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633).
+
+## What to ask before you sign
+
+1. Does it book consultations straight into your booking system (Boulevard, Zenoti, Mindbody, Vagaro, Aesthetic Record)?
+2. Can it quote your own treatment prices and say what needs a consultation first?
+3. Will it sign a BAA if the calls carry medical history?
+4. Can it text a deposit or intake form link while the caller is still on the line?
+
+## How the bills are worked out
+
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-24. Nobody pays for a place: the order is the bill.
+
+Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

@@ -1,0 +1,39 @@
+# AI receptionists that work with athenahealth: 18 compared by monthly bill (December 2026)
+
+**Short answer.** 18 AI receptionists and answering services say on their own pages that they connect to athenahealth, 15 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) ($298) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), each on a plan that includes the connection.
+
+## What each says about athenahealth
+
+| Receptionist | 300 calls a month | Connection | In its own words |
+| --- | ---: | --- | --- |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Direct | "Your AI receptionist recognizes athenahealth patients by phone and books or cancels appointments in your athenahealth schedule" ([source](https://www.withallo.com/integrations)) |
+| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Direct | "Connect NEXT with athenahealth to bring patient verification, scheduling, and call transcriptions into one connected workflow." ([source](https://www.nextiva.com/integrations)) |
+| [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Direct | "A Athenahealth OH Oracle Health N NextGen" ([source](https://buzzwisely.com/integrations)) |
+| [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Direct | "athenahealth Scheduling and patient workflows for athenahealth clinics." ([source](https://www.lippy.ai/integrations)) |
+| [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "athenahealth AI Receptionist / Medical Practice Phone Answering" ([source](https://agentzap.ai/integrations/athenahealth)) |
+| [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $1,094 | Direct | "See live EMR integrations (ECW, Athena, others)" ([source](https://www.medreception.ai/)) |
+| [Dialpad](https://aireceptionists.cc/receptionists/dialpad) | Quote only | Direct | "For practices and outpatient centers on AthenaHealth, the NovelVox Agent Accelerator brings AthenaHealth patient data directly into Dialpad." ([source](https://www.dialpad.com/blog/ehr-integration-that-transforms-patient-communication/)) |
+| [GoTo Connect AI Receptionist](https://aireceptionists.cc/receptionists/goto-connect) | Quote only | Direct | "Book, reschedule, and cancel appointments 24/7 straight into athenaOne, with AI call summaries, patient contact sync, screen pop, click-to-call, and text reminders, all c" ([source](https://www.goto.com/integrations)) |
+| [KickCall](https://aireceptionists.cc/receptionists/kickcall) | Quote only | Direct | "AI Receptionist for athenahealth (athenaOne)" ([source](https://www.kickcall.ai/integrations/athenahealth-ehr)) |
+| [OpenCall.ai](https://aireceptionists.cc/receptionists/opencall-ai) | Quote only | Direct | "Books appointments, verifies insurance eligibility, and processes prior authorizations directly in the EHR." ([source](https://opencall.ai)) |
+| [Podium](https://aireceptionists.cc/receptionists/podium) | Quote only | Direct | "Athenahealth Integration - Podium AI Employee" ([source](https://www.podium.com/guides/athenahealth)) |
+| [Rondah](https://aireceptionists.cc/receptionists/rondah) | Quote only | Direct | "Our integrations directory lists ABELDent, athenahealth, CareStack, Cloud 9, Curve, Denticon, Dentitek, Dentrix, Dentrix Ascend, Dentrix Enterprise, Dolphin, Eaglesoft, O" ([source](https://www.rondah.ai/pricing)) |
+| [Synthflow](https://aireceptionists.cc/receptionists/synthflow) | Quote only | Direct | "AthenaOne Healthcare CRM for clinical and operational efficiency." ([source](https://synthflow.ai/integrations)) |
+| [Vida](https://aireceptionists.cc/receptionists/vida) | $385 | Direct | "Use athenahealth in supported patient scheduling workflows" ([source](https://vida.io/docs/integrations/athena)) |
+| [Weave](https://aireceptionists.cc/receptionists/weave) | Quote only | Direct | "the enhanced authorized integration between athenaOne and Weave" ([source](https://www.getweave.com/athena-one-weave-integration/)) |
+
+Also: Hello Patient, MAP Communications and NeverClosed.AI.
+
+## Before you pay
+
+A connection can mean very different things: some receptionists book the visit in athenahealth while the caller is on the line, others only save the caller or the call summary afterwards. Ask to see a booking from a test call land in your own athenahealth account, and ask which plan that needs.
+
+Every one of them with its plans: [aireceptionists.cc/integrations/athenahealth](https://aireceptionists.cc/integrations/athenahealth). As a table: [integrations.csv](../integrations.csv).
+
+## How the bills are worked out
+
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-24. Nobody pays for a place: the order is the bill.
+
+Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

@@ -1,0 +1,34 @@
+# AI receptionists that work with ServiceM8: 15 compared by monthly bill (December 2026)
+
+**Short answer.** 15 AI receptionists and answering services say on their own pages that they connect to ServiceM8, 10 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Jodie](https://aireceptionists.cc/receptionists/jodie) ($99) and [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), each on a plan that includes the connection. ServiceM8 sells an AI receptionist of its own, ServiceM8 Phone Agent. Included in ServiceM8 Phone from $32 a month with 500 call minutes (Connect Plus), then 3 cents a minute. It answers calls during the day, after hours or in place of voicemail, handles common questions and passes urgent ones to your team.
+
+## What each says about ServiceM8
+
+| Receptionist | 300 calls a month | Connection | In its own words |
+| --- | ---: | --- | --- |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Direct | "ServiceM8 CRM" ([source](https://www.withallo.com/partners/connect)) |
+| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $99 | Direct | "Finds callers and their jobs in ServiceM8, and raises job cards to book." ([source](https://heyjodie.com/en-us/integrations/servicem8/)) |
+| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Direct | "Connect your CRM so every call, text, and chat Rosie handles gets logged on the right customer automatically." ([source](https://heyrosie.com/support/en/articles/16419280-crm-integrations)) |
+| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Direct | "Marlie AI answers every inbound call 24/7, qualifies the work, and creates Clients and Jobs in ServiceM8" ([source](https://www.marlie.ai/integrations)) |
+| [Leadlock](https://aireceptionists.cc/receptionists/leadlock) | $259 | Direct | "ServiceM8 ... work out of the box." ([source](https://www.leadlock.ai/about)) |
+| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Direct | "Dispatchers using NEXT and XBert AI find the client, create the job, and book the visit in ServiceM8 while the customer is still on the phone." ([source](https://www.nextiva.com/integrations)) |
+| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $299 | Direct | "ServiceM8 AI Receptionist & Answering Service, 24/7" ([source](https://www.getnextphone.com/integrations/servicem8)) |
+| [Call Crew](https://aireceptionists.cc/receptionists/call-crew) | $497 | Direct | "Field service software ServiceTitan Housecall Pro Jobber ServiceM8 Workiz FieldPulse Service Fusion" ([source](https://callcrewhq.com/integrations)) |
+| [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "ServiceM8 Calendar & Scheduling" ([source](https://www.abby.com/integrations)) |
+| [Sophiie](https://aireceptionists.cc/receptionists/sophiie) | Quote only | Direct | "Deep two-way sync: booking, scheduling, quoting and invoicing in ServiceM8." ([source](https://www.sophiie.ai/integrations)) |
+
+Also: AgentZap (API), OnCrew (Zapier), LumiTalk, Newo.ai and Trillet Juney.
+
+## Before you pay
+
+A connection can mean very different things: some receptionists book the visit in ServiceM8 while the caller is on the line, others only save the caller or the call summary afterwards. Ask to see a booking from a test call land in your own ServiceM8 account, and ask which plan that needs.
+
+Every one of them with its plans: [aireceptionists.cc/integrations/servicem8](https://aireceptionists.cc/integrations/servicem8). As a table: [integrations.csv](../integrations.csv).
+
+## How the bills are worked out
+
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-24. Nobody pays for a place: the order is the bill.
+
+Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

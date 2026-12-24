@@ -1,0 +1,36 @@
+# AI receptionists that work with Dentrix: 22 compared by monthly bill (December 2026)
+
+**Short answer.** 22 AI receptionists and answering services say on their own pages that they connect to Dentrix, 12 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Dentina](https://aireceptionists.cc/receptionists/dentina) ($299) and [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) ($350), each on a plan that includes the connection.
+
+## What each says about Dentrix
+
+| Receptionist | 300 calls a month | Connection | In its own words |
+| --- | ---: | --- | --- |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Direct | "Your AI receptionist recognizes Dentrix patients by phone, books or cancels appointments and saves each call summary in the patient's record" ([source](https://www.withallo.com/integrations)) |
+| [Dentina](https://aireceptionists.cc/receptionists/dentina) | $299 | Direct | "Open Dental, Dentrix, Dentrix Ascend, Dentrix Enterprise, Eaglesoft, Curve, Denticon, Cloud9, Dolphin, OrthoTrac, and PracticeWorks / every booking, reschedule, and cance" ([source](https://dentina.ai/)) |
+| [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) | $350 | Direct | "Native integration with every major dental PMS: Dentrix & Dentrix Ascend" ([source](https://www.getviva.ai/integrations)) |
+| [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Direct | "Books the visit straight into Dentrix or Dentrix Ascend during the call, and confirms, reschedules and cancels visits at any hour." ([source](https://buzzwisely.com/industries/dental/integrations/)) |
+| [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "Dentrix Dental practice management by Henry Schein." ([source](https://agentzap.ai/integrations)) |
+| [Adit](https://aireceptionists.cc/receptionists/adit) | Quote only | Direct | "Adit has developed custom, direct integrations with each of the below EHRs/PMS" ([source](https://adit.com/integrations)) |
+| [KickCall](https://aireceptionists.cc/receptionists/kickcall) | Quote only | Direct | "Kickcall's AI Front Desk integrates with Dentrix via NexHealth" ([source](https://www.kickcall.ai/integrations/dentrix)) |
+| [OpenCall.ai](https://aireceptionists.cc/receptionists/opencall-ai) | Quote only | Direct | "Schedules appointments while checking insurance maximums and sends pre-appointment forms automatically." ([source](https://opencall.ai)) |
+| [PolyAI](https://aireceptionists.cc/receptionists/polyai) | $199 | Direct | "Dentrix" ([source](https://poly.ai/integrations)) |
+| [Rondah](https://aireceptionists.cc/receptionists/rondah) | Quote only | Direct | "Our integrations directory lists ABELDent, athenahealth, CareStack, Cloud 9, Curve, Denticon, Dentitek, Dentrix, Dentrix Ascend, Dentrix Enterprise, Dolphin, Eaglesoft, O" ([source](https://www.rondah.ai/pricing)) |
+| [Synthflow](https://aireceptionists.cc/receptionists/synthflow) | Quote only | Direct | "Dentrix CRM for clinical and dental practices." ([source](https://synthflow.ai/integrations)) |
+| [Vendasta AI Receptionist](https://aireceptionists.cc/receptionists/vendasta-ai-receptionist) | Quote only | Direct | "Dentrix Integration / Vendasta" ([source](https://www.vendasta.com/integration/dentrix/)) |
+
+Also: Arini (API), Goodcall (API), LumiTalk (API), 9th Island AI (Nova), Jodie, Lippy, NeverClosed.AI, Newo.ai, Retell AI and Weave.
+
+## Before you pay
+
+A connection can mean very different things: some receptionists book the visit in Dentrix while the caller is on the line, others only save the caller or the call summary afterwards. Ask to see a booking from a test call land in your own Dentrix account, and ask which plan that needs.
+
+Every one of them with its plans: [aireceptionists.cc/integrations/dentrix](https://aireceptionists.cc/integrations/dentrix). As a table: [integrations.csv](../integrations.csv).
+
+## How the bills are worked out
+
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-24. Nobody pays for a place: the order is the bill.
+
+Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

@@ -1,0 +1,32 @@
+# AI receptionists that work with eClinicalWorks: 10 compared by monthly bill (December 2026)
+
+**Short answer.** 10 AI receptionists and answering services say on their own pages that they connect to eClinicalWorks, 8 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) ($298) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), each on a plan that includes the connection.
+
+## What each says about eClinicalWorks
+
+| Receptionist | 300 calls a month | Connection | In its own words |
+| --- | ---: | --- | --- |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Direct | "Your AI receptionist recognizes eClinicalWorks patients by phone and books or cancels appointments in your eClinicalWorks schedule" ([source](https://www.withallo.com/integrations)) |
+| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Direct | "Bring eClinicalWorks patient data into Nextiva Contact Center so practices answer patients faster and cut follow-up calls." ([source](https://www.nextiva.com/integrations)) |
+| [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Direct | "T Tab32 A Adit E Epic E eClinicalWorks A Athenahealth" ([source](https://buzzwisely.com/integrations)) |
+| [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Direct | "Book visits and sync call outcomes with eClinicalWorks." ([source](https://www.lippy.ai/integrations)) |
+| [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "eClinicalWorks AI receptionist for eClinicalWorks medical practices." ([source](https://agentzap.ai/integrations)) |
+| [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $1,094 | Direct | "See live EMR integrations (ECW, Athena, others)" ([source](https://www.medreception.ai/)) |
+| [KickCall](https://aireceptionists.cc/receptionists/kickcall) | Quote only | Direct | "AI Receptionist for eClinicalWorks EHR" ([source](https://www.kickcall.ai/integrations/eclinicalworks)) |
+| [OpenCall.ai](https://aireceptionists.cc/receptionists/opencall-ai) | Quote only | Direct | "Schedules appointments, refills prescriptions, and processes lab result inquiries through the EMR." ([source](https://opencall.ai)) |
+
+Also: Hello Patient and Retell AI.
+
+## Before you pay
+
+A connection can mean very different things: some receptionists book the visit in eClinicalWorks while the caller is on the line, others only save the caller or the call summary afterwards. Ask to see a booking from a test call land in your own eClinicalWorks account, and ask which plan that needs.
+
+Every one of them with its plans: [aireceptionists.cc/integrations/eclinicalworks](https://aireceptionists.cc/integrations/eclinicalworks). As a table: [integrations.csv](../integrations.csv).
+
+## How the bills are worked out
+
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-24. Nobody pays for a place: the order is the bill.
+
+Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

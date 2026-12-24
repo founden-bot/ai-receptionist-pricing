@@ -71,12 +71,12 @@ Costs below reflect standalone ready-to-run receptionists (excluding developer v
 |---|---|---:|---:|---:|---|---|
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | AI receptionist | $39/mo | $39/mo | 7d | - | Zapier, ServiceTitan, Jobber, Clio |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | AI receptionist | $49/mo | $49/mo | 7d | - | ServiceM8, GorillaDesk, HubSpot, Zoho CRM |
-| [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | AI receptionist | $5/mo | $69/mo | - | - | Zapier |
+| [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | AI receptionist | $5/mo | $69/mo | - | - | Zapier, Google Sheets |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | AI receptionist | $49/mo | $89/mo | - | Yes | Google Calendar, HubSpot, Salesforce, GoHighLevel |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | Phone system with AI add-on | $90/mo | $90/mo | 3d | Yes | Clio, JobNimbus, AgencyZoom, Dentrix |
 | [VirtualPBX](https://aireceptionists.cc/receptionists/virtualpbx) | Phone system with AI add-on | $99/mo | $99/mo | 14d | - | - |
+| [KickCall](https://aireceptionists.cc/receptionists/kickcall) | AI receptionist | Quote | Quote | - | - | Dentrix, Eaglesoft, Denticon, Dolphin Management |
 | [Rondah](https://aireceptionists.cc/receptionists/rondah) | AI receptionist | $600/mo | Quote | 30d | Yes | ABELDent, athenahealth, CareStack, Cloud 9 |
-| [Adit](https://aireceptionists.cc/receptionists/adit) | Built into practice software | Quote | Quote | - | - | AbelDent, Carestream Dental, ClearDent, Cloud9 Software |
 
 ### HVAC contractors
 
@@ -88,10 +88,10 @@ Costs below reflect standalone ready-to-run receptionists (excluding developer v
 | [Clara](https://aireceptionists.cc/receptionists/clara) | AI receptionist | $39.99/mo | $40/mo | 7d | - | - |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | AI receptionist | $49/mo | $49/mo | 7d | - | ServiceM8, GorillaDesk, HubSpot, Zoho CRM |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | AI receptionist | $29.99/mo | $50/mo | 7d | - | Google Calendar, Microsoft Outlook, Apple Calendar, Calendly |
-| [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | AI receptionist | $5/mo | $69/mo | - | - | Zapier |
+| [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | AI receptionist | $5/mo | $69/mo | - | - | Zapier, Google Sheets |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | AI receptionist | $49/mo | $89/mo | - | Yes | Google Calendar, HubSpot, Salesforce, GoHighLevel |
-| [Broccoli AI](https://aireceptionists.cc/receptionists/broccoli-ai) | AI + human receptionists | Quote | Quote | - | - | ServiceTitan, Housecall Pro, AccuLynx |
 | [AnswerForce](https://aireceptionists.cc/receptionists/answerforce) | Live answering service | Quote | Quote | - | - | ServiceTitan, Housecall Pro, Jobber, FieldPulse |
+| [Broccoli AI](https://aireceptionists.cc/receptionists/broccoli-ai) | AI + human receptionists | Quote | Quote | - | - | ServiceTitan, Housecall Pro, AccuLynx |
 
 ### Plumbers
 
@@ -103,10 +103,10 @@ Costs below reflect standalone ready-to-run receptionists (excluding developer v
 | [Clara](https://aireceptionists.cc/receptionists/clara) | AI receptionist | $39.99/mo | $40/mo | 7d | - | - |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | AI receptionist | $49/mo | $49/mo | 7d | - | ServiceM8, GorillaDesk, HubSpot, Zoho CRM |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | AI receptionist | $29.99/mo | $50/mo | 7d | - | Google Calendar, Microsoft Outlook, Apple Calendar, Calendly |
-| [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | AI receptionist | $5/mo | $69/mo | - | - | Zapier |
+| [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | AI receptionist | $5/mo | $69/mo | - | - | Zapier, Google Sheets |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | AI receptionist | $49/mo | $89/mo | - | Yes | Google Calendar, HubSpot, Salesforce, GoHighLevel |
-| [Broccoli AI](https://aireceptionists.cc/receptionists/broccoli-ai) | AI + human receptionists | Quote | Quote | - | - | ServiceTitan, Housecall Pro, AccuLynx |
 | [AnswerForce](https://aireceptionists.cc/receptionists/answerforce) | Live answering service | Quote | Quote | - | - | ServiceTitan, Housecall Pro, Jobber, FieldPulse |
+| [Broccoli AI](https://aireceptionists.cc/receptionists/broccoli-ai) | AI + human receptionists | Quote | Quote | - | - | ServiceTitan, Housecall Pro, AccuLynx |
 
 ### Law firms
 
@@ -118,7 +118,7 @@ Costs below reflect standalone ready-to-run receptionists (excluding developer v
 | [Clara](https://aireceptionists.cc/receptionists/clara) | AI receptionist | $39.99/mo | $40/mo | 7d | - | - |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | AI receptionist | $49/mo | $49/mo | 7d | - | ServiceM8, GorillaDesk, HubSpot, Zoho CRM |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | AI receptionist | $29.99/mo | $50/mo | 7d | - | Google Calendar, Microsoft Outlook, Apple Calendar, Calendly |
-| [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | AI receptionist | $5/mo | $69/mo | - | - | Zapier |
+| [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | AI receptionist | $5/mo | $69/mo | - | - | Zapier, Google Sheets |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | AI receptionist | $49/mo | $89/mo | - | Yes | Google Calendar, HubSpot, Salesforce, GoHighLevel |
 | [LEX Reception](https://aireceptionists.cc/receptionists/lex-reception) | Live answering service | Quote | Quote | 30d | - | Clio, MyCase, LawPay, PracticePanther |
 | [Lexidesk](https://aireceptionists.cc/receptionists/lexidesk) | AI receptionist | Quote | Quote | - | - | Clio, Lawmatics, HubSpot, Actionstep |
@@ -133,27 +133,27 @@ Costs below reflect standalone ready-to-run receptionists (excluding developer v
 | [Clara](https://aireceptionists.cc/receptionists/clara) | AI receptionist | $39.99/mo | $40/mo | 7d | - | - |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | AI receptionist | $49/mo | $49/mo | 7d | - | ServiceM8, GorillaDesk, HubSpot, Zoho CRM |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | AI receptionist | $29.99/mo | $50/mo | 7d | - | Google Calendar, Microsoft Outlook, Apple Calendar, Calendly |
-| [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | AI receptionist | $5/mo | $69/mo | - | - | Zapier |
+| [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | AI receptionist | $5/mo | $69/mo | - | - | Zapier, Google Sheets |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | Phone system with AI add-on | $90/mo | $90/mo | 3d | Yes | Clio, JobNimbus, AgencyZoom, Dentrix |
 | [Lucent](https://aireceptionists.cc/receptionists/lucent) | AI receptionist | Quote | Quote | - | Yes | Boulevard, Vagaro, Zenoti, Mangomint |
-| [Weave](https://aireceptionists.cc/receptionists/weave) | Built into practice software | Quote | Quote | - | - | - |
+| [KickCall](https://aireceptionists.cc/receptionists/kickcall) | AI receptionist | Quote | Quote | - | - | Dentrix, Eaglesoft, Denticon, Dolphin Management |
 
 ## Calendar & CRM Integration Coverage
 
 | System | Vendors Reporting Integration | Integration Guide |
 |---|---:|---|
-| ServiceTitan | 39 | [https://aireceptionists.cc/integrations/servicetitan](https://aireceptionists.cc/integrations/servicetitan) |
-| Jobber | 37 | [https://aireceptionists.cc/integrations/jobber](https://aireceptionists.cc/integrations/jobber) |
-| Housecall Pro | 34 | [https://aireceptionists.cc/integrations/housecall-pro](https://aireceptionists.cc/integrations/housecall-pro) |
-| Workiz | 10 | [https://aireceptionists.cc/integrations/workiz](https://aireceptionists.cc/integrations/workiz) |
-| Dentrix | 17 | [https://aireceptionists.cc/integrations/dentrix](https://aireceptionists.cc/integrations/dentrix) |
-| Open Dental | 18 | [https://aireceptionists.cc/integrations/open-dental](https://aireceptionists.cc/integrations/open-dental) |
-| Clio | 30 | [https://aireceptionists.cc/integrations/clio](https://aireceptionists.cc/integrations/clio) |
-| Cliniko | 2 | [https://aireceptionists.cc/integrations/cliniko](https://aireceptionists.cc/integrations/cliniko) |
-| Mindbody | 10 | [https://aireceptionists.cc/integrations/mindbody](https://aireceptionists.cc/integrations/mindbody) |
-| Boulevard | 8 | [https://aireceptionists.cc/integrations/boulevard](https://aireceptionists.cc/integrations/boulevard) |
-| Google Calendar | 91 | [https://aireceptionists.cc/integrations/google-calendar](https://aireceptionists.cc/integrations/google-calendar) |
-| Calendly | 50 | [https://aireceptionists.cc/integrations/calendly](https://aireceptionists.cc/integrations/calendly) |
+| ServiceTitan | 45 | [https://aireceptionists.cc/integrations/servicetitan](https://aireceptionists.cc/integrations/servicetitan) |
+| Jobber | 47 | [https://aireceptionists.cc/integrations/jobber](https://aireceptionists.cc/integrations/jobber) |
+| Housecall Pro | 42 | [https://aireceptionists.cc/integrations/housecall-pro](https://aireceptionists.cc/integrations/housecall-pro) |
+| Workiz | 15 | [https://aireceptionists.cc/integrations/workiz](https://aireceptionists.cc/integrations/workiz) |
+| Dentrix | 22 | [https://aireceptionists.cc/integrations/dentrix](https://aireceptionists.cc/integrations/dentrix) |
+| Open Dental | 19 | [https://aireceptionists.cc/integrations/open-dental](https://aireceptionists.cc/integrations/open-dental) |
+| Clio | 37 | [https://aireceptionists.cc/integrations/clio](https://aireceptionists.cc/integrations/clio) |
+| Cliniko | 6 | [https://aireceptionists.cc/integrations/cliniko](https://aireceptionists.cc/integrations/cliniko) |
+| Mindbody | 14 | [https://aireceptionists.cc/integrations/mindbody](https://aireceptionists.cc/integrations/mindbody) |
+| Boulevard | 13 | [https://aireceptionists.cc/integrations/boulevard](https://aireceptionists.cc/integrations/boulevard) |
+| Google Calendar | 109 | [https://aireceptionists.cc/integrations/google-calendar](https://aireceptionists.cc/integrations/google-calendar) |
+| Calendly | 62 | [https://aireceptionists.cc/integrations/calendly](https://aireceptionists.cc/integrations/calendly) |
 
 ## Legacy Answering-Service Switcher Benchmark (2027)
 
