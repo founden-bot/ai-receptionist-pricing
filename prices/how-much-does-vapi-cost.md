@@ -27,27 +27,29 @@ Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fe
 
 ## Closest ones that cost less for the same month
 
-The 3 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
+| [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | None of the same |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | None of the same |
 | [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $69 | None of the same |
 
 ## More about Vapi
 
 ### Is Vapi cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Vapi's lowest plan comes to $74 a month on its published prices. Of the 10 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, Millis AI, $18) and 7 cost more. Across every kind of product, 8 of 92 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Vapi](https://aireceptionists.cc/receptionists/vapi/alternatives).
-
-### Is Vapi or Abby Connect cheaper?
-
-At 300 calls a month of about 3 minutes, Vapi costs less: $74 a month against $1,348 for Abby Connect, on their published prices (read Nov 30, 2026 and Dec 22, 2026). At another volume the order can change. [Abby Connect vs Vapi, side by side](https://aireceptionists.cc/compare/abby-connect-vs-vapi).
+At 300 calls a month of about 3 minutes, Vapi's lowest plan comes to $74 a month on its published prices. Of the 10 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, Millis AI, $18) and 7 cost more. Across every kind of product, 8 of 95 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Vapi](https://aireceptionists.cc/receptionists/vapi/alternatives).
 
 ### Is Vapi or AgentZap cheaper?
 
 At 300 calls a month of about 3 minutes, Vapi costs less: $74 a month against $633 for AgentZap, on their published prices (read Nov 30, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Vapi, side by side](https://aireceptionists.cc/compare/agentzap-vs-vapi).
+
+### Is Vapi or Aira cheaper?
+
+At 300 calls a month of about 3 minutes, Vapi costs less: $74 a month against $160 for Aira, on their published prices (read Nov 30, 2026 and Dec 8, 2026). At another volume the order can change. [Aira vs Vapi, side by side](https://aireceptionists.cc/compare/aira-vs-vapi).
 
 ### Does Vapi have a free trial?
 
@@ -67,11 +69,11 @@ Vapi's pages say nothing specific about urgent or emergency calls. Ask in the de
 
 ### What kinds of business is Vapi for?
 
-Vapi names one trade on its own pages: dental offices. It also sells to any small business.
+Vapi names 4 trades on its own pages: dental offices, medical practices, therapists and counselors and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to Vapi?
 
-132 other AI receptionists and answering services serve the same trades or any small business. Vapi alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+138 other AI receptionists and answering services serve the same trades or any small business. Vapi alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -43,9 +43,9 @@ Beside's lowest published plan, Beside Phone Baseline, is $29 a month, $348 a ye
 
 At 300 calls a month of about 3 minutes, Beside's lowest plan comes to $99 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Allo AI Receptionist, $90) and 11 cost more. Across every kind of product, 11 of 102 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Beside](https://aireceptionists.cc/receptionists/beside/alternatives).
 
-### Is Beside or Jodie cheaper?
+### Is Beside or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $99 for Beside, on their published prices (read Dec 1, 2026 and Dec 23, 2026). At another volume the order can change. [Beside vs Jodie, side by side](https://aireceptionists.cc/compare/beside-vs-jodie).
+At 300 calls a month of about 3 minutes, Beside costs less: $99 a month against $633 for AgentZap, on their published prices (read Dec 1, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Beside, side by side](https://aireceptionists.cc/compare/agentzap-vs-beside).
 
 ### Is Beside or Marlie AI cheaper?
 

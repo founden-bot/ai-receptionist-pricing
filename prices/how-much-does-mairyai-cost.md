@@ -29,10 +29,10 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | HubSpot, Google Calendar, Microsoft Outlook |
-| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, HubSpot, Salesforce |
-| [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | Google Calendar, HubSpot, Salesforce |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Microsoft Outlook, HubSpot, Salesforce |
-| [Zeeg](https://aireceptionists.cc/receptionists/zeeg) | $239 | Google Calendar, HubSpot, Salesforce |
+| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, HubSpot |
+| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, HubSpot, Microsoft Outlook, Salesforce |
+| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Microsoft Outlook |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | HubSpot, Google Calendar, Microsoft Outlook |
 
 ## More about MairyAI
 
@@ -42,15 +42,15 @@ MairyAI's lowest published plan, Starter, is $199 a month, $2,388 a year. At 300
 
 ### Is MairyAI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, MairyAI's lowest plan comes to $379 a month on its published prices. Of the 58 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 43 cost less (the lowest, RingReady, $39) and 15 cost more. Across every kind of product, 67 of 97 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MairyAI](https://aireceptionists.cc/receptionists/mairyai/alternatives).
+At 300 calls a month of about 3 minutes, MairyAI's lowest plan comes to $379 a month on its published prices. Of the 60 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 43 cost less (the lowest, RingReady, $39) and 17 cost more. Across every kind of product, 70 of 102 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MairyAI](https://aireceptionists.cc/receptionists/mairyai/alternatives).
 
-### Is MairyAI or AutomateNexus Voice cheaper?
+### Is MairyAI or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, AutomateNexus Voice costs less: $89 a month against $379 for MairyAI, on their published prices (read Dec 23, 2026 and Dec 23, 2026). At another volume the order can change. [AutomateNexus Voice vs MairyAI, side by side](https://aireceptionists.cc/compare/automatenexus-voice-vs-mairyai).
+At 300 calls a month of about 3 minutes, MairyAI costs less: $379 a month against $633 for AgentZap, on their published prices (read Dec 23, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs MairyAI, side by side](https://aireceptionists.cc/compare/agentzap-vs-mairyai).
 
-### Is MairyAI or Call Agent AI cheaper?
+### Is MairyAI or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $379 for MairyAI, on their published prices (read Dec 23, 2026 and Dec 8, 2026). At another volume the order can change. [Call Agent AI vs MairyAI, side by side](https://aireceptionists.cc/compare/callagentai-vs-mairyai).
+At 300 calls a month of about 3 minutes, MairyAI costs less: $379 a month against $409 for Frontivo.io, on their published prices (read Dec 23, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs MairyAI, side by side](https://aireceptionists.cc/compare/frontivo-vs-mairyai).
 
 ### Does MairyAI have a promo code or discount?
 
@@ -74,11 +74,11 @@ MairyAI says it connects to Rentec Direct, Google Calendar, Microsoft Outlook, H
 
 ### What kinds of business is MairyAI for?
 
-MairyAI names 3 trades on its own pages: home service businesses, real estate agents and property managers. It also sells to any small business.
+MairyAI names 11 trades on its own pages: HVAC contractors, plumbers, electricians, roofers, home service businesses, pest control companies, landscaping and lawn care companies, contractors and remodelers, auto repair shops, real estate agents and property managers. It also sells to any small business.
 
 ### What are the alternatives to MairyAI?
 
-138 other AI receptionists and answering services serve the same trades or any small business. MairyAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+147 other AI receptionists and answering services serve the same trades or any small business. MairyAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

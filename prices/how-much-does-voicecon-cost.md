@@ -46,15 +46,15 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Is Voicecon cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Voicecon's lowest plan comes to $117 a month on its published prices. Of the 10 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 4 cost less (the lowest, Millis AI, $18) and 6 cost more. Across every kind of product, 14 of 105 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Voicecon](https://aireceptionists.cc/receptionists/voicecon/alternatives).
+At 300 calls a month of about 3 minutes, Voicecon's lowest plan comes to $117 a month on its published prices. Of the 10 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 4 cost less (the lowest, Millis AI, $18) and 6 cost more. Across every kind of product, 14 of 106 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Voicecon](https://aireceptionists.cc/receptionists/voicecon/alternatives).
+
+### Is Voicecon or Aira cheaper?
+
+At 300 calls a month of about 3 minutes, Voicecon costs less: $117 a month against $160 for Aira, on their published prices (read Dec 21, 2026 and Dec 8, 2026). At another volume the order can change. [Aira vs Voicecon, side by side](https://aireceptionists.cc/compare/aira-vs-voicecon).
 
 ### Is Voicecon or Allo AI Receptionist cheaper?
 
 At 300 calls a month of about 3 minutes, Allo AI Receptionist costs less: $90 a month against $117 for Voicecon, on their published prices (read Dec 21, 2026 and Dec 22, 2026). At another volume the order can change. [Allo AI Receptionist vs Voicecon, side by side](https://aireceptionists.cc/compare/allo-vs-voicecon).
-
-### Is Voicecon or Call Agent AI cheaper?
-
-At 300 calls a month of about 3 minutes, Voicecon costs less: $117 a month against $144 for Call Agent AI, on their published prices (read Dec 21, 2026 and Dec 8, 2026). At another volume the order can change. [Call Agent AI vs Voicecon, side by side](https://aireceptionists.cc/compare/callagentai-vs-voicecon).
 
 ### Does Voicecon have a free trial?
 
@@ -74,7 +74,7 @@ Voicecon names 4 trades on its own pages: home service businesses, salons and sp
 
 ### What are the alternatives to Voicecon?
 
-155 other AI receptionists and answering services serve the same trades or any small business. Voicecon alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+156 other AI receptionists and answering services serve the same trades or any small business. Voicecon alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

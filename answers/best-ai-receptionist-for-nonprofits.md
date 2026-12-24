@@ -1,6 +1,6 @@
 # Best AI receptionist for nonprofits: real monthly bills compared (December 2026)
 
-**Short answer.** 11 AI receptionists and answering services say on their own pages that they serve nonprofits. For 300 calls a month, the lowest bills are [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160), [AI-Receptionist.com](https://aireceptionists.cc/receptionists/ai-receptionist-com) ($199) and [Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute) ($256). If your bookings live in Salesforce, start with the ones that connect to it directly: [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($160). If a caller must be able to reach a person outside your team, look at [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) ($1,185) and [PATLive](https://aireceptionists.cc/receptionists/patlive) ($1,475).
+**Short answer.** 17 AI receptionists and answering services say on their own pages that they serve nonprofits. For 300 calls a month, the lowest bills are [VirtualPBX](https://aireceptionists.cc/receptionists/virtualpbx) ($99), [Aira](https://aireceptionists.cc/receptionists/aira) ($160) and [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160). If your bookings live in Salesforce, start with the ones that connect to it directly: [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($160). If a caller must be able to reach a person outside your team, look at [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) ($1,161), [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) ($1,185) and [PATLive](https://aireceptionists.cc/receptionists/patlive) ($1,475).
 
 A nonprofit's calls are donors asking about a gift or a receipt, volunteers signing up or changing a shift, and people asking for the help the organization gives, often more calls than a small staff can answer.
 
@@ -8,16 +8,21 @@ A nonprofit's calls are donors asking about a gift or a receipt, volunteers sign
 
 | Receptionist | 100 calls | 300 calls | 600 calls | Names nonprofits? | Connects directly to |
 | --- | ---: | ---: | ---: | --- | --- |
+| [VirtualPBX](https://aireceptionists.cc/receptionists/virtualpbx) | $99 | $99 | $99 | Yes |  |
+| [Aira](https://aireceptionists.cc/receptionists/aira) | $70 | $160 | $299 | Yes |  |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $70 | $160 | $299 | Yes | Google Calendar, Microsoft Outlook |
 | [AI-Receptionist.com](https://aireceptionists.cc/receptionists/ai-receptionist-com) | $64 | $199 | $399 | Yes | Google Calendar |
+| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | $199 | $199 | Yes | Salesforce, HubSpot, Google Calendar |
+| [Aircall AI Receptionist](https://aireceptionists.cc/receptionists/aircall) | $99 | $250 | $522 | Yes | Salesforce, HubSpot |
 | [Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute) | $133 | $256 | $481 | Yes | Google Calendar, Microsoft Outlook |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $100 | $298 | $595 | Yes | Google Calendar, Microsoft Outlook |
 | [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $135 | $349 | $629 | Yes | Salesforce, HubSpot, Google Calendar |
 | [RingCentral AI Receptionist](https://aireceptionists.cc/receptionists/ringcentral) | $149 | $449 | $899 | Yes | Salesforce, HubSpot, Google Calendar |
+| [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) | $403 | $1,161 | $2,313 | Yes |  |
 | [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) | $384 | $1,185 | $2,231 | Yes |  |
 | [PATLive](https://aireceptionists.cc/receptionists/patlive) | $479 | $1,475 | $2,851 | Yes | Google Calendar |
 
-3 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/nonprofits](https://aireceptionists.cc/for/nonprofits).
+4 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/nonprofits](https://aireceptionists.cc/for/nonprofits).
 
 ## By the software you already use
 

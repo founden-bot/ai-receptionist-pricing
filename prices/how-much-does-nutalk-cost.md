@@ -37,22 +37,22 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | HubSpot, Google Calendar, Microsoft Outlook |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, Cal.com, HubSpot |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Microsoft Outlook, Cal.com, HubSpot |
-| [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | Google Calendar, Microsoft Outlook, Cal.com, HubSpot |
-| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, HubSpot, Microsoft Outlook, Cal.com |
+| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | HubSpot, Cal.com |
+| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, HubSpot |
 
 ## More about NuTalk
 
 ### Is NuTalk cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, NuTalk's lowest plan comes to $215 a month on its published prices. Of the 55 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 28 cost less (the lowest, RingReady, $39) and 27 cost more. Across every kind of product, 42 of 92 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than NuTalk](https://aireceptionists.cc/receptionists/nutalk/alternatives).
+At 300 calls a month of about 3 minutes, NuTalk's lowest plan comes to $215 a month on its published prices. Of the 67 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 29 cost less (the lowest, RingReady, $39) and 38 cost more. Across every kind of product, 43 of 104 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than NuTalk](https://aireceptionists.cc/receptionists/nutalk/alternatives).
 
-### Is NuTalk or AgentZap cheaper?
+### Is NuTalk or Call Agent AI cheaper?
 
-At 300 calls a month of about 3 minutes, NuTalk costs less: $215 a month against $633 for AgentZap, on their published prices (read Dec 8, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs NuTalk, side by side](https://aireceptionists.cc/compare/agentzap-vs-nutalk).
+At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $215 for NuTalk, on their published prices (read Dec 8, 2026 and Dec 8, 2026). At another volume the order can change. [Call Agent AI vs NuTalk, side by side](https://aireceptionists.cc/compare/callagentai-vs-nutalk).
 
-### Is NuTalk or AI Phone 360 cheaper?
+### Is NuTalk or CallSetter AI cheaper?
 
-At 300 calls a month of about 3 minutes, NuTalk costs less: $215 a month against $266 for AI Phone 360, on their published prices (read Dec 8, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs NuTalk, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-nutalk).
+At 300 calls a month of about 3 minutes, NuTalk costs less: $215 a month against $587 for CallSetter AI, on their published prices (read Dec 8, 2026 and Dec 23, 2026). At another volume the order can change. [CallSetter AI vs NuTalk, side by side](https://aireceptionists.cc/compare/callsetter-ai-vs-nutalk).
 
 ### Does NuTalk have a free trial?
 
@@ -72,11 +72,11 @@ NuTalk says it connects to HubSpot, Kommo, Google Calendar, Microsoft Outlook, C
 
 ### What kinds of business is NuTalk for?
 
-NuTalk names one trade on its own pages: dental offices. It also sells to any small business.
+NuTalk names 9 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, law firms, real estate agents, property managers, restaurants and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to NuTalk?
 
-132 other AI receptionists and answering services serve the same trades or any small business. NuTalk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+168 other AI receptionists and answering services serve the same trades or any small business. NuTalk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

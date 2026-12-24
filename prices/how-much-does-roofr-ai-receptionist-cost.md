@@ -72,7 +72,7 @@ Roofr AI Receptionist names one trade on its own pages: roofers.
 
 ### What are the alternatives to Roofr AI Receptionist?
 
-135 other AI receptionists and answering services serve the same trades. Roofr AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+136 other AI receptionists and answering services serve the same trades. Roofr AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

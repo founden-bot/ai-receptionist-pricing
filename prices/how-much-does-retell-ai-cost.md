@@ -36,15 +36,15 @@ The 4 that serve the most of the same trades and connect to the most of the same
 
 ### Is Retell AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Retell AI's lowest plan comes to $63 a month on its published prices. Of the 10 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Millis AI, $18) and 9 cost more. Across every kind of product, 5 of 100 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Retell AI](https://aireceptionists.cc/receptionists/retell-ai/alternatives).
+At 300 calls a month of about 3 minutes, Retell AI's lowest plan comes to $63 a month on its published prices. Of the 10 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Millis AI, $18) and 9 cost more. Across every kind of product, 5 of 102 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Retell AI](https://aireceptionists.cc/receptionists/retell-ai/alternatives).
 
-### Is Retell AI or Nextiva XBert cheaper?
+### Is Retell AI or Aira cheaper?
 
-At 300 calls a month of about 3 minutes, Retell AI costs less: $63 a month against $298 for Nextiva XBert, on their published prices (read Dec 24, 2026 and Dec 24, 2026). At another volume the order can change. [Nextiva XBert vs Retell AI, side by side](https://aireceptionists.cc/compare/nextiva-vs-retell-ai).
+At 300 calls a month of about 3 minutes, Retell AI costs less: $63 a month against $160 for Aira, on their published prices (read Dec 24, 2026 and Dec 8, 2026). At another volume the order can change. [Aira vs Retell AI, side by side](https://aireceptionists.cc/compare/aira-vs-retell-ai).
 
-### Is Retell AI or Davinci Virtual cheaper?
+### Is Retell AI or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Retell AI costs less: $63 a month against $1,617 for Davinci Virtual, on their published prices (read Dec 24, 2026 and Dec 8, 2026). At another volume the order can change. [Davinci Virtual vs Retell AI, side by side](https://aireceptionists.cc/compare/davinci-virtual-vs-retell-ai).
+At 300 calls a month of about 3 minutes, Retell AI costs less: $63 a month against $633 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Retell AI, side by side](https://aireceptionists.cc/compare/agentzap-vs-retell-ai).
 
 ### Does Retell AI have a free trial?
 
@@ -64,11 +64,11 @@ Retell AI says it connects to Cal.com, Google Calendar, HubSpot, Salesforce, GoH
 
 ### What kinds of business is Retell AI for?
 
-Retell AI names 6 trades on its own pages: dental offices, medical practices, home service businesses, law firms, hotels and inns and nonprofits. It also sells to any small business.
+Retell AI names 8 trades on its own pages: dental offices, medical practices, home service businesses, law firms, hotels and inns, financial advisors, nonprofits and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to Retell AI?
 
-155 other AI receptionists and answering services serve the same trades or any small business. Retell AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+159 other AI receptionists and answering services serve the same trades or any small business. Retell AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

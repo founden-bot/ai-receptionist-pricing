@@ -48,11 +48,11 @@ AutomateNexus Voice's lowest published plan, Call Catcher, is $49 a month, $588 
 
 ### Is AutomateNexus Voice cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, AutomateNexus Voice's lowest plan comes to $89 a month on its published prices. Of the 68 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 5 cost less (the lowest, RingReady, $39) and 63 cost more. Across every kind of product, 9 of 107 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice/alternatives).
+At 300 calls a month of about 3 minutes, AutomateNexus Voice's lowest plan comes to $89 a month on its published prices. Of the 69 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 5 cost less (the lowest, RingReady, $39) and 64 cost more. Across every kind of product, 9 of 108 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice/alternatives).
 
-### Is AutomateNexus Voice or Call Agent AI cheaper?
+### Is AutomateNexus Voice or Bland AI cheaper?
 
-At 300 calls a month of about 3 minutes, AutomateNexus Voice costs less: $89 a month against $144 for Call Agent AI, on their published prices (read Dec 23, 2026 and Dec 8, 2026). At another volume the order can change. [AutomateNexus Voice vs Call Agent AI, side by side](https://aireceptionists.cc/compare/automatenexus-voice-vs-callagentai).
+At 300 calls a month of about 3 minutes, AutomateNexus Voice costs less: $89 a month against $126 for Bland AI, on their published prices (read Dec 23, 2026 and Dec 24, 2026). At another volume the order can change. [AutomateNexus Voice vs Bland AI, side by side](https://aireceptionists.cc/compare/automatenexus-voice-vs-bland-ai).
 
 ### Is AutomateNexus Voice or Frontivo.io cheaper?
 
@@ -80,7 +80,7 @@ AutomateNexus Voice names 12 trades on its own pages: dental offices, medical pr
 
 ### What are the alternatives to AutomateNexus Voice?
 
-171 other AI receptionists and answering services serve the same trades or any small business. AutomateNexus Voice alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+174 other AI receptionists and answering services serve the same trades or any small business. AutomateNexus Voice alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -8,11 +8,11 @@ What 300 calls a month cost at AnswerForce cannot be worked out from its pages. 
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | $299 | Clio, HubSpot, Zoho CRM, Pipedrive |
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | Jobber, Clio, Zapier, Thryv |
 | [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) | $530 | Clio, Zoho CRM, Pipedrive, Keap |
+| [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) | $1,161 | None of the same |
+| [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) | $1,185 | None of the same |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Clio, ServiceTitan, Jobber, Housecall Pro |
-| [Posh Virtual Receptionists](https://aireceptionists.cc/receptionists/posh) | $1,755 | Clio, HubSpot |
 
 ## More about AnswerForce
 
@@ -34,11 +34,11 @@ AnswerForce says it connects to ServiceTitan, Housecall Pro, Jobber, FieldPulse,
 
 ### What kinds of business is AnswerForce for?
 
-AnswerForce names 9 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, electricians, home service businesses, water and fire restoration companies, law firms and real estate agents. It also sells to any small business.
+AnswerForce names 22 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, electricians, roofers, home service businesses, pest control companies, landscaping and lawn care companies, locksmiths, garage door companies, cleaning companies, water and fire restoration companies, solar installers, flooring companies, contractors and remodelers, appliance repair companies, handyman services, painting contractors, law firms, real estate agents and schools. It also sells to any small business.
 
 ### What are the alternatives to AnswerForce?
 
-158 other AI receptionists and answering services serve the same trades or any small business. AnswerForce alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+162 other AI receptionists and answering services serve the same trades or any small business. AnswerForce alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

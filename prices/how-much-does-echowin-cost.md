@@ -29,11 +29,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar, Microsoft Outlook |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, Square |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Microsoft Outlook |
-| [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) | $139 | Google Calendar |
 
 ## More about echowin
 
@@ -43,15 +43,15 @@ echowin's lowest published plan, Launch, is $45 a month, $540 a year. At 300 cal
 
 ### Is echowin cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, echowin's lowest plan comes to $144 a month on its published prices. Of the 10 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 7 cost less (the lowest, Millis AI, $18) and 3 cost more. Across every kind of product, 20 of 101 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than echowin](https://aireceptionists.cc/receptionists/echowin/alternatives).
+At 300 calls a month of about 3 minutes, echowin's lowest plan comes to $144 a month on its published prices. Of the 10 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 7 cost less (the lowest, Millis AI, $18) and 3 cost more. Across every kind of product, 20 of 103 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than echowin](https://aireceptionists.cc/receptionists/echowin/alternatives).
+
+### Is echowin or AgentZap cheaper?
+
+At 300 calls a month of about 3 minutes, echowin costs less: $144 a month against $633 for AgentZap, on their published prices (read Dec 8, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs echowin, side by side](https://aireceptionists.cc/compare/agentzap-vs-echowin).
 
 ### Is echowin or Call Agent AI cheaper?
 
 At 300 calls a month of about 3 minutes, both come to $144 a month on their published prices (read Dec 8, 2026 and Dec 8, 2026). [Call Agent AI vs echowin, side by side](https://aireceptionists.cc/compare/callagentai-vs-echowin).
-
-### Is echowin or Clara cheaper?
-
-At 300 calls a month of about 3 minutes, Clara costs less: $40 a month against $144 for echowin, on their published prices (read Dec 8, 2026 and Dec 22, 2026). At another volume the order can change. [Clara vs echowin, side by side](https://aireceptionists.cc/compare/clara-vs-echowin).
 
 ### Does echowin have a free trial?
 
@@ -75,11 +75,11 @@ echowin says it connects to Google Calendar, GoHighLevel, Zapier, Claude Code / 
 
 ### What kinds of business is echowin for?
 
-echowin names 3 trades on its own pages: roofers, home service businesses and auto repair shops. It also sells to any small business.
+echowin names 5 trades on its own pages: roofers, home service businesses, law firms, auto repair shops and real estate agents. It also sells to any small business.
 
 ### What are the alternatives to echowin?
 
-145 other AI receptionists and answering services serve the same trades or any small business. echowin alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+154 other AI receptionists and answering services serve the same trades or any small business. echowin alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

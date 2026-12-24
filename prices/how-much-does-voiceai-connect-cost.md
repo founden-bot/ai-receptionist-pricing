@@ -28,10 +28,10 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
-| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | None of the same |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Square, Make |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | Make |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $154 | Square |
+| [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | Make |
 
 ## More about VoiceAI Connect
 
@@ -41,15 +41,15 @@ VoiceAI Connect's lowest published plan, Professional, is $99 a month, $1,188 a 
 
 ### Is VoiceAI Connect cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, VoiceAI Connect's lowest plan comes to $189 a month on its published prices. Of the 57 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 22 cost less (the lowest, RingReady, $39) and 35 cost more. Across every kind of product, 34 of 96 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VoiceAI Connect](https://aireceptionists.cc/receptionists/voiceai-connect/alternatives).
+At 300 calls a month of about 3 minutes, VoiceAI Connect's lowest plan comes to $189 a month on its published prices. Of the 58 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 22 cost less (the lowest, RingReady, $39) and 36 cost more. Across every kind of product, 34 of 97 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VoiceAI Connect](https://aireceptionists.cc/receptionists/voiceai-connect/alternatives).
+
+### Is VoiceAI Connect or AgentZap cheaper?
+
+At 300 calls a month of about 3 minutes, VoiceAI Connect costs less: $189 a month against $633 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs VoiceAI Connect, side by side](https://aireceptionists.cc/compare/agentzap-vs-voiceai-connect).
 
 ### Is VoiceAI Connect or Aira cheaper?
 
 At 300 calls a month of about 3 minutes, Aira costs less: $160 a month against $189 for VoiceAI Connect, on their published prices (read Dec 24, 2026 and Dec 8, 2026). At another volume the order can change. [Aira vs VoiceAI Connect, side by side](https://aireceptionists.cc/compare/aira-vs-voiceai-connect).
-
-### Is VoiceAI Connect or AutomateNexus Voice cheaper?
-
-At 300 calls a month of about 3 minutes, AutomateNexus Voice costs less: $89 a month against $189 for VoiceAI Connect, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [AutomateNexus Voice vs VoiceAI Connect, side by side](https://aireceptionists.cc/compare/automatenexus-voice-vs-voiceai-connect).
 
 ### Does VoiceAI Connect have a free trial?
 
@@ -73,7 +73,7 @@ VoiceAI Connect names one trade on its own pages: home service businesses. It al
 
 ### What are the alternatives to VoiceAI Connect?
 
-137 other AI receptionists and answering services serve the same trades or any small business. VoiceAI Connect alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+138 other AI receptionists and answering services serve the same trades or any small business. VoiceAI Connect alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

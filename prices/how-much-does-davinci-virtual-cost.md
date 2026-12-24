@@ -34,7 +34,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | None of the same |
+| [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | $299 | None of the same |
 | [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) | $530 | None of the same |
 | [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) | $1,161 | None of the same |
 | [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) | $1,185 | None of the same |
@@ -50,13 +50,13 @@ Davinci Virtual's lowest published plan, Business 50, is $129 a month, $1,548 a 
 
 At 300 calls a month of about 3 minutes, Davinci Virtual's lowest plan comes to $1,617 a month on its published prices. Of the 4 other live answering services that serve the same trades whose prices can be worked out at that volume, 4 cost less (the lowest, Signius Communications, $1,124) and 0 cost more. Across every kind of product, 101 of 102 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Davinci Virtual](https://aireceptionists.cc/receptionists/davinci-virtual/alternatives).
 
-### Is Davinci Virtual or Marlie AI cheaper?
+### Is Davinci Virtual or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Marlie AI costs less: $199 a month against $1,617 for Davinci Virtual, on their published prices (read Dec 8, 2026 and Dec 1, 2026). At another volume the order can change. [Davinci Virtual vs Marlie AI, side by side](https://aireceptionists.cc/compare/davinci-virtual-vs-marlie-ai).
+At 300 calls a month of about 3 minutes, AgentZap costs less: $633 a month against $1,617 for Davinci Virtual, on their published prices (read Dec 8, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Davinci Virtual, side by side](https://aireceptionists.cc/compare/agentzap-vs-davinci-virtual).
 
-### Is Davinci Virtual or Moneypenny cheaper?
+### Is Davinci Virtual or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Moneypenny costs less: $530 a month against $1,617 for Davinci Virtual, on their published prices (read Dec 8, 2026 and Dec 8, 2026). At another volume the order can change. [Davinci Virtual vs Moneypenny, side by side](https://aireceptionists.cc/compare/davinci-virtual-vs-moneypenny).
+At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $1,617 for Davinci Virtual, on their published prices (read Dec 8, 2026 and Dec 13, 2026). At another volume the order can change. [Davinci Virtual vs Frontivo.io, side by side](https://aireceptionists.cc/compare/davinci-virtual-vs-frontivo).
 
 ### Does Davinci Virtual have a free trial?
 
@@ -76,11 +76,11 @@ Davinci Virtual says it connects to Google Calendar, Microsoft Outlook, Davinci 
 
 ### What kinds of business is Davinci Virtual for?
 
-Davinci Virtual names 10 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, home service businesses, law firms, accounting firms, hotels and inns, real estate agents and IT companies and MSPs. It also sells to any small business.
+Davinci Virtual names 12 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, home service businesses, law firms, accounting firms, hotels and inns, real estate agents, property managers, IT companies and MSPs and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to Davinci Virtual?
 
-158 other AI receptionists and answering services serve the same trades or any small business. Davinci Virtual alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+160 other AI receptionists and answering services serve the same trades or any small business. Davinci Virtual alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

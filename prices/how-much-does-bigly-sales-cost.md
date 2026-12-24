@@ -31,9 +31,9 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | HubSpot, Zoho CRM, Pipedrive, GoHighLevel |
-| [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | HubSpot, Salesforce, GoHighLevel |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | HubSpot, Salesforce, GoHighLevel, Follow Up Boss |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Follow Up Boss, HubSpot, Salesforce, GoHighLevel |
-| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | Zoho CRM, HubSpot |
+| [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $146 | HubSpot, Salesforce, GoHighLevel, Zoho CRM |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | HubSpot, GoHighLevel, Pipedrive, Zoho CRM |
 
 ## More about Bigly Sales
@@ -46,13 +46,13 @@ Bigly Sales' lowest published plan, Scout, is $99 a month, $1,188 a year; billed
 
 At 300 calls a month of about 3 minutes, Bigly Sales' lowest plan comes to $179 a month on its published prices. Of the 61 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 18 cost less (the lowest, RingReady, $39) and 42 cost more. Across every kind of product, 31 of 101 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Bigly Sales](https://aireceptionists.cc/receptionists/bigly-sales/alternatives).
 
+### Is Bigly Sales or Frontivo.io cheaper?
+
+At 300 calls a month of about 3 minutes, Bigly Sales costs less: $179 a month against $409 for Frontivo.io, on their published prices (read Dec 23, 2026 and Dec 13, 2026). At another volume the order can change. [Bigly Sales vs Frontivo.io, side by side](https://aireceptionists.cc/compare/bigly-sales-vs-frontivo).
+
 ### Is Bigly Sales or Marlie AI cheaper?
 
 At 300 calls a month of about 3 minutes, Bigly Sales costs less: $179 a month against $199 for Marlie AI, on their published prices (read Dec 23, 2026 and Dec 1, 2026). At another volume the order can change. [Bigly Sales vs Marlie AI, side by side](https://aireceptionists.cc/compare/bigly-sales-vs-marlie-ai).
-
-### Is Bigly Sales or Smith.ai cheaper?
-
-At 300 calls a month of about 3 minutes, Bigly Sales costs less: $179 a month against $500 for Smith.ai, on their published prices (read Dec 23, 2026 and Dec 21, 2026). At another volume the order can change. [Bigly Sales vs Smith.ai, side by side](https://aireceptionists.cc/compare/bigly-sales-vs-smith-ai).
 
 ### Does Bigly Sales have a free trial?
 
@@ -76,7 +76,7 @@ Bigly Sales names 9 trades on its own pages: medical practices, roofers, home se
 
 ### What are the alternatives to Bigly Sales?
 
-158 other AI receptionists and answering services serve the same trades or any small business. Bigly Sales alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+159 other AI receptionists and answering services serve the same trades or any small business. Bigly Sales alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

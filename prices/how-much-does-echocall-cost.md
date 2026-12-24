@@ -26,25 +26,25 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
+| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | HubSpot, Google Calendar, Microsoft Outlook, Zapier |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, Calendly, Cal.com |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | Google Calendar, HubSpot, Salesforce, Zapier |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Microsoft Outlook, Calendly, Cal.com |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $154 | Google Calendar, Calendly, HubSpot, Salesforce |
-| [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Calendly, Google Calendar, Microsoft Outlook, Zapier |
 
 ## More about EchoCall
 
 ### Is EchoCall cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, EchoCall's lowest plan comes to $180 a month on its published prices. Of the 53 other AI receptionists that serve any small business whose prices can be worked out at that volume, 20 cost less (the lowest, RingReady, $39) and 32 cost more. Across every kind of product, 32 of 90 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than EchoCall](https://aireceptionists.cc/receptionists/echocall/alternatives).
+At 300 calls a month of about 3 minutes, EchoCall's lowest plan comes to $180 a month on its published prices. Of the 60 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 20 cost less (the lowest, RingReady, $39) and 39 cost more. Across every kind of product, 32 of 99 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than EchoCall](https://aireceptionists.cc/receptionists/echocall/alternatives).
 
 ### Is EchoCall or AgentZap cheaper?
 
 At 300 calls a month of about 3 minutes, EchoCall costs less: $180 a month against $633 for AgentZap, on their published prices (read Dec 23, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs EchoCall, side by side](https://aireceptionists.cc/compare/agentzap-vs-echocall).
 
-### Is EchoCall or AI Phone 360 cheaper?
+### Is EchoCall or Aira cheaper?
 
-At 300 calls a month of about 3 minutes, EchoCall costs less: $180 a month against $266 for AI Phone 360, on their published prices (read Dec 23, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs EchoCall, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-echocall).
+At 300 calls a month of about 3 minutes, Aira costs less: $160 a month against $180 for EchoCall, on their published prices (read Dec 23, 2026 and Dec 8, 2026). At another volume the order can change. [Aira vs EchoCall, side by side](https://aireceptionists.cc/compare/aira-vs-echocall).
 
 ### Does EchoCall have a promo code or discount?
 
@@ -64,11 +64,11 @@ EchoCall says it connects to Google Calendar, Microsoft Outlook, Calendly, Cal.c
 
 ### What kinds of business is EchoCall for?
 
-EchoCall sells to any small business and names no trade in particular.
+EchoCall names 5 trades on its own pages: medical practices, home service businesses, hotels and inns, real estate agents and property managers. It also sells to any small business.
 
 ### What are the alternatives to EchoCall?
 
-122 other AI receptionists and answering services serve the same trades or any small business. EchoCall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+147 other AI receptionists and answering services serve the same trades or any small business. EchoCall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

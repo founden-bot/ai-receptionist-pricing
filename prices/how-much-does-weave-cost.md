@@ -17,11 +17,11 @@ What 300 calls a month cost at Weave cannot be worked out from its pages. The 5 
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $69 | None of the same |
-| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | None of the same |
-| [AI Phone 360](https://aireceptionists.cc/receptionists/ai-phone-360) | $266 | None of the same |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
 | [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $409 | None of the same |
+| [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | athenahealth |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | athenahealth |
+| [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $995 | athenahealth |
 
 ## More about Weave
 
@@ -47,11 +47,11 @@ Weave says it connects to Dentrix, Eaglesoft, Open Dental, Denticon, Boulevard, 
 
 ### What kinds of business is Weave for?
 
-Weave names 5 trades on its own pages: dental offices, medical practices, med spas, veterinary clinics and physical therapy clinics.
+Weave names 6 trades on its own pages: dental offices, medical practices, med spas, therapists and counselors, veterinary clinics and physical therapy clinics.
 
 ### What are the alternatives to Weave?
 
-142 other AI receptionists and answering services serve the same trades. Weave alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+145 other AI receptionists and answering services serve the same trades. Weave alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

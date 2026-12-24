@@ -34,9 +34,9 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | AgencyZoom, Dentrix, Open Dental, Curve Dental |
-| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Calendly, Google Calendar, Housecall Pro, Jobber |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, HubSpot, Zapier, Jobber |
-| [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Google Calendar, Calendly, Dentrix, Eaglesoft |
+| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Calendly, Google Calendar, Housecall Pro, Jobber |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | HubSpot, GoHighLevel, Google Calendar, Microsoft Outlook |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Open Dental, ModMed, HubSpot, GoHighLevel |
 
 ## More about AgentZap
@@ -47,15 +47,15 @@ AgentZap's lowest published plan, Starter, is $109 a month, $1,308 a year. At 30
 
 ### Is AgentZap cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, AgentZap's lowest plan comes to $633 a month on its published prices. Of the 68 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 63 cost less (the lowest, RingReady, $39) and 5 cost more. Across every kind of product, 97 of 109 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AgentZap](https://aireceptionists.cc/receptionists/agentzap/alternatives).
+At 300 calls a month of about 3 minutes, AgentZap's lowest plan comes to $633 a month on its published prices. Of the 69 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 64 cost less (the lowest, RingReady, $39) and 5 cost more. Across every kind of product, 100 of 112 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AgentZap](https://aireceptionists.cc/receptionists/agentzap/alternatives).
 
-### Is AgentZap or Goodcall cheaper?
+### Is AgentZap or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Goodcall costs less: $129 a month against $633 for AgentZap, on their published prices (read Dec 1, 2026 and Dec 23, 2026). At another volume the order can change. [AgentZap vs Goodcall, side by side](https://aireceptionists.cc/compare/agentzap-vs-goodcall).
+At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $633 for AgentZap, on their published prices (read Dec 1, 2026 and Dec 13, 2026). At another volume the order can change. [AgentZap vs Frontivo.io, side by side](https://aireceptionists.cc/compare/agentzap-vs-frontivo).
 
-### Is AgentZap or Jodie cheaper?
+### Is AgentZap or My AI Front Desk cheaper?
 
-At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $633 for AgentZap, on their published prices (read Dec 1, 2026 and Dec 23, 2026). At another volume the order can change. [AgentZap vs Jodie, side by side](https://aireceptionists.cc/compare/agentzap-vs-jodie).
+At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $274 a month against $633 for AgentZap, on their published prices (read Dec 1, 2026 and Nov 30, 2026). At another volume the order can change. [AgentZap vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/agentzap-vs-my-ai-front-desk).
 
 ### Does AgentZap have a free trial?
 
@@ -79,11 +79,11 @@ AgentZap says it connects to Google Calendar, Microsoft Outlook, Calendly, Vagar
 
 ### What kinds of business is AgentZap for?
 
-AgentZap names 24 trades on its own pages: dental offices, medical practices, med spas, HVAC contractors, plumbers, electricians, roofers, pest control companies, landscaping and lawn care companies, locksmiths, cleaning companies, therapists and counselors, moving companies, towing companies, painting contractors, chiropractors, law firms, salons and spas, veterinary clinics, auto repair shops, gyms and fitness studios, hotels and inns, real estate agents and insurance agencies. It also sells to any small business.
+AgentZap names 38 trades on its own pages: dental offices, medical practices, med spas, HVAC contractors, plumbers, electricians, roofers, home service businesses, pest control companies, landscaping and lawn care companies, locksmiths, cleaning companies, solar installers, flooring companies, therapists and counselors, contractors and remodelers, moving companies, towing companies, pool service companies, painting contractors, chiropractors, law firms, salons and spas, veterinary clinics, auto repair shops, accounting firms, gyms and fitness studios, hotels and inns, mortgage brokers, financial advisors, barbershops, nail salons, pet groomers, real estate agents, property managers, schools, IT companies and MSPs and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to AgentZap?
 
-171 other AI receptionists and answering services serve the same trades or any small business. AgentZap alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+175 other AI receptionists and answering services serve the same trades or any small business. AgentZap alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

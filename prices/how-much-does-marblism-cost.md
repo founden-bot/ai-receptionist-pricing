@@ -20,7 +20,7 @@ What 300 calls a month cost at Marblism cannot be worked out from its pages. The
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Microsoft Outlook |
 | [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $149 | Google Calendar, Microsoft Outlook |
-| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Microsoft Outlook |
+| [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | Google Calendar, Microsoft Outlook |
 
 ## More about Marblism
 
@@ -58,7 +58,7 @@ Marblism names one trade on its own pages: home service businesses. It also sell
 
 ### What are the alternatives to Marblism?
 
-137 other AI receptionists and answering services serve the same trades or any small business. Marblism alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+138 other AI receptionists and answering services serve the same trades or any small business. Marblism alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

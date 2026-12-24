@@ -8,11 +8,11 @@ What 300 calls a month cost at Workiz Genius Answering cannot be worked out from
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar, Zapier |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | Zapier |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Google Calendar, Zapier |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar |
 | [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $349 | Google Calendar, Zapier |
-| [Local Call AI](https://aireceptionists.cc/receptionists/local-call-ai) | $525 | Google Calendar |
+| [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $409 | Google Calendar |
 
 ## More about Workiz Genius Answering
 
@@ -42,7 +42,7 @@ Workiz Genius Answering names 18 trades on its own pages: HVAC contractors, plum
 
 ### What are the alternatives to Workiz Genius Answering?
 
-140 other AI receptionists and answering services serve the same trades. Workiz Genius Answering alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+141 other AI receptionists and answering services serve the same trades. Workiz Genius Answering alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

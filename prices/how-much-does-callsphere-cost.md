@@ -37,8 +37,8 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | --- | ---: | --- |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | HubSpot, Zoho CRM, Pipedrive, Google Calendar |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Calendly, Square, HubSpot |
-| [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | Google Calendar, HubSpot, Salesforce |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Calendly, HubSpot, Salesforce |
+| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | Zoho CRM, HubSpot |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Calendly, HubSpot, Pipedrive |
 
 ## More about CallSphere
@@ -49,15 +49,15 @@ CallSphere's lowest published plan, Answer, is $19 a month, $228 a year; billed 
 
 ### Is CallSphere cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, CallSphere's lowest plan comes to $154 a month on its published prices. Of the 62 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 14 cost less (the lowest, RingReady, $39) and 48 cost more. Across every kind of product, 26 of 101 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CallSphere](https://aireceptionists.cc/receptionists/callsphere/alternatives).
+At 300 calls a month of about 3 minutes, CallSphere's lowest plan comes to $154 a month on its published prices. Of the 70 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 16 cost less (the lowest, RingReady, $39) and 54 cost more. Across every kind of product, 28 of 110 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CallSphere](https://aireceptionists.cc/receptionists/callsphere/alternatives).
 
-### Is CallSphere or AutomateNexus Voice cheaper?
+### Is CallSphere or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, AutomateNexus Voice costs less: $89 a month against $154 for CallSphere, on their published prices (read Dec 23, 2026 and Dec 23, 2026). At another volume the order can change. [AutomateNexus Voice vs CallSphere, side by side](https://aireceptionists.cc/compare/automatenexus-voice-vs-callsphere).
+At 300 calls a month of about 3 minutes, CallSphere costs less: $154 a month against $409 for Frontivo.io, on their published prices (read Dec 23, 2026 and Dec 13, 2026). At another volume the order can change. [CallSphere vs Frontivo.io, side by side](https://aireceptionists.cc/compare/callsphere-vs-frontivo).
 
-### Is CallSphere or Call Agent AI cheaper?
+### Is CallSphere or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $154 for CallSphere, on their published prices (read Dec 23, 2026 and Dec 8, 2026). At another volume the order can change. [Call Agent AI vs CallSphere, side by side](https://aireceptionists.cc/compare/callagentai-vs-callsphere).
+At 300 calls a month of about 3 minutes, CallSphere costs less: $154 a month against $633 for AgentZap, on their published prices (read Dec 23, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs CallSphere, side by side](https://aireceptionists.cc/compare/agentzap-vs-callsphere).
 
 ### Does CallSphere have a promo code or discount?
 
@@ -81,11 +81,11 @@ CallSphere says it connects to SimplePractice, ServiceTitan, Square, Google Cale
 
 ### What kinds of business is CallSphere for?
 
-CallSphere names 5 trades on its own pages: dental offices, medical practices, HVAC contractors, home service businesses and law firms. It also sells to any small business.
+CallSphere names 13 trades on its own pages: dental offices, medical practices, HVAC contractors, home service businesses, therapists and counselors, law firms, salons and spas, hotels and inns, financial advisors, real estate agents, restaurants, IT companies and MSPs and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to CallSphere?
 
-157 other AI receptionists and answering services serve the same trades or any small business. CallSphere alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+176 other AI receptionists and answering services serve the same trades or any small business. CallSphere alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

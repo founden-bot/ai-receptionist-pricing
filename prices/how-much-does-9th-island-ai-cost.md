@@ -25,11 +25,11 @@ What 300 calls a month cost at 9th Island AI (Nova) cannot be worked out from it
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | None of the same |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
 | [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $69 | None of the same |
-| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | None of the same |
-| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | None of the same |
-| [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | None of the same |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | None of the same |
+| [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $409 | None of the same |
+| [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | None of the same |
 
 ## More about 9th Island AI (Nova)
 
@@ -59,7 +59,7 @@ Yes: 9th Island AI (Nova) states a 30-day free trial, and its plans then start a
 
 ### What are the alternatives to 9th Island AI (Nova)?
 
-146 other AI receptionists and answering services serve the same trades. 9th Island AI (Nova) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+149 other AI receptionists and answering services serve the same trades. 9th Island AI (Nova) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

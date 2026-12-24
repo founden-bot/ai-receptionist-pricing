@@ -27,10 +27,10 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Calendly, Cal.com, HubSpot, Salesforce |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Clio, Calendly, Cal.com, HubSpot |
-| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Calendly, Zapier, HubSpot, GoHighLevel |
-| [Bigly Sales](https://aireceptionists.cc/receptionists/bigly-sales) | $179 | HubSpot, Salesforce, GoHighLevel, Pipedrive |
-| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Calendly, Zoho CRM, Pipedrive, Slack |
+| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Clio, HubSpot, Zapier, Calendly |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | HubSpot, GoHighLevel, Cal.com, Slack |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Calendly, Cal.com, Zoho CRM, Zapier |
 
 ## More about Aloware
@@ -41,15 +41,15 @@ Aloware's lowest published plan, AloAi Voice Agent (add-on to a seat plan), is $
 
 ### Is Aloware cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Aloware's lowest plan comes to $449 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 11 cost less (the lowest, Allo AI Receptionist, $90) and 1 cost more. Across every kind of product, 78 of 102 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Aloware](https://aireceptionists.cc/receptionists/aloware/alternatives).
+At 300 calls a month of about 3 minutes, Aloware's lowest plan comes to $449 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 11 cost less (the lowest, Allo AI Receptionist, $90) and 1 cost more. Across every kind of product, 78 of 103 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Aloware](https://aireceptionists.cc/receptionists/aloware/alternatives).
 
-### Is Aloware or Marlie AI cheaper?
+### Is Aloware or Talkroute AI Receptionist cheaper?
 
-At 300 calls a month of about 3 minutes, Marlie AI costs less: $199 a month against $449 for Aloware, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [Aloware vs Marlie AI, side by side](https://aireceptionists.cc/compare/aloware-vs-marlie-ai).
+At 300 calls a month of about 3 minutes, Talkroute AI Receptionist costs less: $256 a month against $449 for Aloware, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [Aloware vs Talkroute AI Receptionist, side by side](https://aireceptionists.cc/compare/aloware-vs-talkroute).
 
-### Is Aloware or Bigly Sales cheaper?
+### Is Aloware or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Bigly Sales costs less: $179 a month against $449 for Aloware, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [Aloware vs Bigly Sales, side by side](https://aireceptionists.cc/compare/aloware-vs-bigly-sales).
+At 300 calls a month of about 3 minutes, Aloware costs less: $449 a month against $633 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Aloware, side by side](https://aireceptionists.cc/compare/agentzap-vs-aloware).
 
 ### Does Aloware have a promo code or discount?
 
@@ -69,11 +69,11 @@ Aloware says it connects to HubSpot, Salesforce, Pipedrive, GoHighLevel, Zoho CR
 
 ### What kinds of business is Aloware for?
 
-Aloware names 10 trades on its own pages: home service businesses, law firms, car dealerships, hotels and inns, mortgage brokers, financial advisors, real estate agents, restaurants, schools and insurance agencies. It also sells to any small business.
+Aloware names 11 trades on its own pages: home service businesses, solar installers, law firms, car dealerships, hotels and inns, mortgage brokers, financial advisors, real estate agents, restaurants, schools and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to Aloware?
 
-158 other AI receptionists and answering services serve the same trades or any small business. Aloware alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+160 other AI receptionists and answering services serve the same trades or any small business. Aloware alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

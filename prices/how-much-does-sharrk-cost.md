@@ -18,11 +18,11 @@ What 300 calls a month cost at Sharrk cannot be worked out from its pages. The 5
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
-| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | None of the same |
+| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | None of the same |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | None of the same |
-| [iZee AI](https://aireceptionists.cc/receptionists/izee-ai) | $324 | None of the same |
-| [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $409 | None of the same |
+| [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | None of the same |
+| [CallSetter AI](https://aireceptionists.cc/receptionists/callsetter-ai) | $587 | None of the same |
+| [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | None of the same |
 
 ## More about Sharrk
 
@@ -44,11 +44,11 @@ Sharrk says it connects to ServiceTitan, Jobber, Angi, Thumbtack, Networx, Googl
 
 ### What kinds of business is Sharrk for?
 
-Sharrk names 8 trades on its own pages: med spas, HVAC contractors, plumbers, roofers, home service businesses, law firms, auto repair shops and real estate agents. It also sells to any small business.
+Sharrk names 15 trades on its own pages: med spas, HVAC contractors, plumbers, electricians, roofers, home service businesses, pest control companies, landscaping and lawn care companies, garage door companies, cleaning companies, solar installers, painting contractors, law firms, auto repair shops and real estate agents. It also sells to any small business.
 
 ### What are the alternatives to Sharrk?
 
-162 other AI receptionists and answering services serve the same trades or any small business. Sharrk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+164 other AI receptionists and answering services serve the same trades or any small business. Sharrk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

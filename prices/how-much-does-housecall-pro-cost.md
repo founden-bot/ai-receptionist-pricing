@@ -16,8 +16,8 @@ What 300 calls a month cost at Housecall Pro CSR AI cannot be worked out from it
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Zapier |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Housecall Pro, Zapier |
+| [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $146 | Zapier, Housecall Pro |
 | [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $149 | Housecall Pro, Zapier |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Zapier, Housecall Pro |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Housecall Pro, Zapier, CompanyCam |
@@ -50,7 +50,7 @@ Housecall Pro CSR AI names 4 trades on its own pages: HVAC contractors, plumbers
 
 ### What are the alternatives to Housecall Pro CSR AI?
 
-139 other AI receptionists and answering services serve the same trades. Housecall Pro CSR AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+140 other AI receptionists and answering services serve the same trades. Housecall Pro CSR AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

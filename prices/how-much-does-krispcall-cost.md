@@ -38,11 +38,11 @@ KrispCall says it connects to HubSpot, Salesforce, Pipedrive, Zapier, Jobber, Cl
 
 ### What kinds of business is KrispCall for?
 
-KrispCall names 2 trades on its own pages: home service businesses and real estate agents. It also sells to any small business.
+KrispCall names 8 trades on its own pages: medical practices, home service businesses, accounting firms, real estate agents, restaurants, nonprofits, schools and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to KrispCall?
 
-138 other AI receptionists and answering services serve the same trades or any small business. KrispCall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+158 other AI receptionists and answering services serve the same trades or any small business. KrispCall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

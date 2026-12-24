@@ -27,11 +27,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
+| [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | None of the same |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | None of the same |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | None of the same |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | None of the same |
-| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | None of the same |
-| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | None of the same |
 
 ## More about VetRec
 
@@ -41,7 +41,7 @@ VetRec's lowest published plan, Starter, is $299 a month, $3,588 a year. At 300 
 
 ### Is VetRec cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, VetRec's lowest plan comes to $299 a month on its published prices. Of the 54 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 38 cost less (the lowest, RingReady, $39) and 14 cost more. Across every kind of product, 59 of 91 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VetRec](https://aireceptionists.cc/receptionists/vetrec/alternatives).
+At 300 calls a month of about 3 minutes, VetRec's lowest plan comes to $299 a month on its published prices. Of the 55 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 38 cost less (the lowest, RingReady, $39) and 15 cost more. Across every kind of product, 59 of 92 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VetRec](https://aireceptionists.cc/receptionists/vetrec/alternatives).
 
 ### Is VetRec or AgentZap cheaper?
 
@@ -77,7 +77,7 @@ VetRec names one trade on its own pages: veterinary clinics.
 
 ### What are the alternatives to VetRec?
 
-126 other AI receptionists and answering services serve the same trades. VetRec alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+127 other AI receptionists and answering services serve the same trades. VetRec alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -1,6 +1,6 @@
 # Best AI receptionist for IT companies and MSPs: real monthly bills compared (December 2026)
 
-**Short answer.** 8 AI receptionists and answering services say on their own pages that they serve IT companies and MSPs. For 300 calls a month, the lowest bills are [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199), [Dialzara](https://aireceptionists.cc/receptionists/dialzara) ($349) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). If your bookings live in Zendesk, start with the ones that connect to it directly: [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [EchoCall](https://aireceptionists.cc/receptionists/echocall) ($180) and [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($184). If a caller must be able to reach a person outside your team, look at [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500) and [Davinci Virtual](https://aireceptionists.cc/receptionists/davinci-virtual) ($1,617).
+**Short answer.** 12 AI receptionists and answering services say on their own pages that they serve IT companies and MSPs. For 300 calls a month, the lowest bills are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($154) and [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199). If your bookings live in Zendesk, start with the ones that connect to it directly: [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [EchoCall](https://aireceptionists.cc/receptionists/echocall) ($180) and [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($184). If a caller must be able to reach a person outside your team, look at [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500) and [Davinci Virtual](https://aireceptionists.cc/receptionists/davinci-virtual) ($1,617). On our identical test call, CallSphere scored 75 of 100.
 
 An IT company's calls are clients reporting an outage or a locked account, new support requests, and prospects asking about managed plans, and an outage call after hours cannot wait for the morning.
 
@@ -8,9 +8,13 @@ An IT company's calls are clients reporting an outage or a locked account, new s
 
 | Receptionist | 100 calls | 300 calls | 600 calls | Names IT companies and MSPs? | Connects directly to |
 | --- | ---: | ---: | ---: | --- | --- |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | $39 | $39 | Yes | Slack |
+| [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $64 | $154 | $289 | Yes | Zendesk, HubSpot, Salesforce |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $67 | $199 | $399 | Yes | Zendesk, Slack |
 | [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $135 | $349 | $629 | Yes | HubSpot, Salesforce, Slack |
+| [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $162 | $409 |  | Yes | HubSpot, Slack |
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $213 | $500 | $1,151 | Yes | Slack |
+| [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $237 | $633 | $1,109 | Yes | Zendesk, HubSpot, Salesforce |
 | [Davinci Virtual](https://aireceptionists.cc/receptionists/davinci-virtual) | $567 | $1,617 | $3,192 | Yes |  |
 
 4 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/msps](https://aireceptionists.cc/for/msps).

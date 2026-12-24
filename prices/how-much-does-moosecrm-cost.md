@@ -43,13 +43,13 @@ MooseCRM's lowest published plan, Free plan with an AI number, is $5 a month, $6
 
 At 300 calls a month of about 3 minutes, MooseCRM's lowest plan comes to $69 a month on its published prices. Of the 66 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 4 cost less (the lowest, RingReady, $39) and 62 cost more. Across every kind of product, 6 of 106 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MooseCRM](https://aireceptionists.cc/receptionists/moosecrm/alternatives).
 
-### Is MooseCRM or Marlie AI cheaper?
+### Is MooseCRM or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, MooseCRM costs less: $69 a month against $199 for Marlie AI, on their published prices (read Dec 22, 2026 and Dec 1, 2026). At another volume the order can change. [Marlie AI vs MooseCRM, side by side](https://aireceptionists.cc/compare/marlie-ai-vs-moosecrm).
+At 300 calls a month of about 3 minutes, MooseCRM costs less: $69 a month against $409 for Frontivo.io, on their published prices (read Dec 22, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs MooseCRM, side by side](https://aireceptionists.cc/compare/frontivo-vs-moosecrm).
 
-### Is MooseCRM or Dialzara cheaper?
+### Is MooseCRM or My AI Front Desk cheaper?
 
-At 300 calls a month of about 3 minutes, MooseCRM costs less: $69 a month against $349 for Dialzara, on their published prices (read Dec 22, 2026 and Nov 30, 2026). At another volume the order can change. [Dialzara vs MooseCRM, side by side](https://aireceptionists.cc/compare/dialzara-vs-moosecrm).
+At 300 calls a month of about 3 minutes, MooseCRM costs less: $69 a month against $274 for My AI Front Desk, on their published prices (read Dec 22, 2026 and Nov 30, 2026). At another volume the order can change. [MooseCRM vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/moosecrm-vs-my-ai-front-desk).
 
 ### Does MooseCRM have a free trial?
 

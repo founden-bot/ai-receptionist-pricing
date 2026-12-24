@@ -18,7 +18,7 @@ What 300 calls a month cost at Synthflow cannot be worked out from its pages. Th
 | --- | ---: | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Cal.com, Jobber, Housecall Pro |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Dentrix, athenahealth, Jobber, Follow Up Boss |
-| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Zapier, Jobber, Housecall Pro |
+| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Housecall Pro, Jobber, Follow Up Boss |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Google Calendar, Cal.com, Housecall Pro, Zoho CRM |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Google Calendar, Dentrix, athenahealth, Housecall Pro |
 
@@ -42,11 +42,11 @@ Synthflow says it connects to Salesforce, HubSpot, Zapier, Cal.com, Zoom / RingC
 
 ### What kinds of business is Synthflow for?
 
-Synthflow names 6 trades on its own pages: medical practices, home service businesses, law firms, hotels and inns, mortgage brokers and real estate agents. It also sells to any small business.
+Synthflow names 13 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, home service businesses, solar installers, law firms, car dealerships, hotels and inns, mortgage brokers, real estate agents, restaurants and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to Synthflow?
 
-151 other AI receptionists and answering services serve the same trades or any small business. Synthflow alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+171 other AI receptionists and answering services serve the same trades or any small business. Synthflow alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

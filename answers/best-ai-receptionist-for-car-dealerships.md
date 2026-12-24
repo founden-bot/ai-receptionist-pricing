@@ -1,6 +1,6 @@
 # Best AI receptionist for car dealerships: real monthly bills compared (December 2026)
 
-**Short answer.** 47 AI receptionists and answering services say on their own pages that they serve car dealerships. For 300 calls a month, the lowest bills are [Clara](https://aireceptionists.cc/receptionists/clara) ($40), [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49) and [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89). If your bookings live in CDK Global, start with the ones that connect to it directly: [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450). If a caller must be able to reach a person outside your team, look at [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500), [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) ($530) and [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) ($1,185). On our identical test call, ElevenLabs Agents scored 98, QuickVOC scored 98 and VoiceFleet scored 95 of 100.
+**Short answer.** 58 AI receptionists and answering services say on their own pages that they serve car dealerships. For 300 calls a month, the lowest bills are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Clara](https://aireceptionists.cc/receptionists/clara) ($40) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49). If your bookings live in CDK Global, start with the ones that connect to it directly: [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450). If a caller must be able to reach a person outside your team, look at [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500), [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) ($530) and [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) ($1,161). On our identical test call, ElevenLabs Agents scored 98, QuickVOC scored 98 and VoiceFleet scored 95 of 100.
 
 A dealership's phones carry service-lane bookings, questions about a car on the lot, and status calls about a car in for service, split across sales, service and parts. A service booking or a sales lead that rings out at lunch or after hours usually calls the next dealer.
 
@@ -8,8 +8,10 @@ A dealership's phones carry service-lane bookings, questions about a car on the 
 
 | Receptionist | 100 calls | 300 calls | 600 calls | Names car dealerships? | Connects directly to |
 | --- | ---: | ---: | ---: | --- | --- |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | $39 | $39 | A wider trade |  |
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | $40 | $40 | A wider trade |  |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | $49 | $49 | A wider trade |  |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $30 | $50 | $281 | A wider trade |  |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $49 | $89 | $179 | Yes |  |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | $90 | $90 | A wider trade |  |
 | [Answrr](https://aireceptionists.cc/receptionists/answrr) | $62 | $139 | $229 | Yes |  |
@@ -20,11 +22,9 @@ A dealership's phones carry service-lane bookings, questions about a car on the 
 | [Bigly Sales](https://aireceptionists.cc/receptionists/bigly-sales) | $99 | $179 | $359 | Yes |  |
 | [RingOperator](https://aireceptionists.cc/receptionists/ringoperator) | $75 | $180 | $300 | A wider trade |  |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $67 | $199 | $399 | Yes |  |
-| [Reception](https://aireceptionists.cc/receptionists/reception-ai) | $87 | $199 | $375 | A wider trade |  |
-| [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) | $159 | $239 | $559 | Yes |  |
-| [Answering Agent](https://aireceptionists.cc/receptionists/answering-agent) | $249 | $249 | $249 | A wider trade |  |
+| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | $199 | $199 | A wider trade |  |
 
-19 more have a published price. 13 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/car-dealerships](https://aireceptionists.cc/for/car-dealerships).
+26 more have a published price. 17 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/car-dealerships](https://aireceptionists.cc/for/car-dealerships).
 
 ## By the software you already use
 

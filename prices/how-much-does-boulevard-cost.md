@@ -22,8 +22,8 @@ What 300 calls a month cost at Boulevard AI Receptionist cannot be worked out fr
 | --- | ---: | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Apple Calendar, Zapier |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Google Calendar, Zapier |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | Google Calendar, Zapier |
 | [Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai) | $314 | Google Calendar |
-| [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $349 | Google Calendar, Zapier |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Google Calendar, Apple Calendar, Zapier |
 
 ## More about Boulevard AI Receptionist
@@ -50,7 +50,7 @@ Boulevard AI Receptionist names 3 trades on its own pages: med spas, salons and 
 
 ### What are the alternatives to Boulevard AI Receptionist?
 
-132 other AI receptionists and answering services serve the same trades. Boulevard AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+135 other AI receptionists and answering services serve the same trades. Boulevard AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

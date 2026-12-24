@@ -32,10 +32,10 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | Zapier, Slack |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | HubSpot, Pipedrive, Google Calendar, Microsoft Outlook |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, HubSpot, Salesforce |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Microsoft Outlook, HubSpot, Salesforce |
-| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Zapier, HubSpot, Pipedrive |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Google Calendar, Microsoft Outlook, Zapier |
 
 ## More about Phonely
@@ -48,13 +48,13 @@ Phonely's lowest published plan, Starter, is $50 a month, $600 a year; billed an
 
 At 300 calls a month of about 3 minutes, Phonely's lowest plan comes to $195 a month on its published prices. Of the 10 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 8 cost less (the lowest, Millis AI, $18) and 2 cost more. Across every kind of product, 37 of 110 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Phonely](https://aireceptionists.cc/receptionists/phonely/alternatives).
 
-### Is Phonely or Marlie AI cheaper?
+### Is Phonely or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Phonely costs less: $195 a month against $199 for Marlie AI, on their published prices (read Nov 30, 2026 and Dec 1, 2026). At another volume the order can change. [Marlie AI vs Phonely, side by side](https://aireceptionists.cc/compare/marlie-ai-vs-phonely).
+At 300 calls a month of about 3 minutes, Phonely costs less: $195 a month against $633 for AgentZap, on their published prices (read Nov 30, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Phonely, side by side](https://aireceptionists.cc/compare/agentzap-vs-phonely).
 
-### Is Phonely or Dialzara cheaper?
+### Is Phonely or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Phonely costs less: $195 a month against $349 for Dialzara, on their published prices (read Nov 30, 2026 and Nov 30, 2026). At another volume the order can change. [Dialzara vs Phonely, side by side](https://aireceptionists.cc/compare/dialzara-vs-phonely).
+At 300 calls a month of about 3 minutes, Phonely costs less: $195 a month against $409 for Frontivo.io, on their published prices (read Nov 30, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs Phonely, side by side](https://aireceptionists.cc/compare/frontivo-vs-phonely).
 
 ### Does Phonely have a free trial?
 
@@ -78,7 +78,7 @@ Phonely names 18 trades on its own pages: dental offices, medical practices, plu
 
 ### What are the alternatives to Phonely?
 
-171 other AI receptionists and answering services serve the same trades or any small business. Phonely alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+172 other AI receptionists and answering services serve the same trades or any small business. Phonely alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

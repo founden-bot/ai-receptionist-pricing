@@ -19,8 +19,8 @@ What 300 calls a month cost at Sophiie cannot be worked out from its pages. The 
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | ServiceM8, Google Calendar, Microsoft Outlook |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Google Calendar, Microsoft Outlook |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Housecall Pro, ServiceM8, Microsoft Outlook |
-| [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $349 | Google Calendar, Microsoft Outlook |
-| [Local Call AI](https://aireceptionists.cc/receptionists/local-call-ai) | $525 | Google Calendar, Microsoft Outlook |
+| [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $409 | Google Calendar, Microsoft Outlook |
+| [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Google Calendar, Microsoft Outlook, Apple Calendar, Housecall Pro |
 
 ## More about Sophiie
 
@@ -42,11 +42,11 @@ Sophiie says it connects to ServiceM8, simPRO, Ascora, Google Calendar, Microsof
 
 ### What kinds of business is Sophiie for?
 
-Sophiie names 22 trades on its own pages: medical practices, HVAC contractors, plumbers, electricians, roofers, pest control companies, landscaping and lawn care companies, locksmiths, cleaning companies, water and fire restoration companies, junk removal companies, pressure washing companies, flooring companies, tree service companies, fence companies, contractors and remodelers, appliance repair companies, handyman services, pool service companies, painting contractors, law firms and auto repair shops. It also sells to any small business.
+Sophiie names 23 trades on its own pages: medical practices, HVAC contractors, plumbers, electricians, roofers, home service businesses, pest control companies, landscaping and lawn care companies, locksmiths, cleaning companies, water and fire restoration companies, junk removal companies, pressure washing companies, flooring companies, tree service companies, fence companies, contractors and remodelers, appliance repair companies, handyman services, pool service companies, painting contractors, law firms and auto repair shops. It also sells to any small business.
 
 ### What are the alternatives to Sophiie?
 
-157 other AI receptionists and answering services serve the same trades or any small business. Sophiie alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+160 other AI receptionists and answering services serve the same trades or any small business. Sophiie alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

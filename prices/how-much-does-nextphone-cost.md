@@ -32,11 +32,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | Zapier, ServiceTitan, Jobber, Clio |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | ServiceM8, HubSpot, Zoho CRM, Pipedrive |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, Calendly, Cal.com |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Clio, Jobber, Follow Up Boss, Google Calendar |
-| [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $146 | HubSpot, Salesforce, Clio, Zapier |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Calendly, Acuity Scheduling, Zapier |
+| [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Clio, Acuity Scheduling, Calendly, Google Calendar |
 
 ## More about NextPhone
 
@@ -46,15 +46,15 @@ NextPhone's lowest published plan, Pro, is $199 a month, $2,388 a year; billed a
 
 ### Is NextPhone cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, NextPhone's lowest plan comes to $199 a month on its published prices. Of the 59 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 23 cost less (the lowest, RingReady, $39) and 33 cost more. Across every kind of product, 36 of 96 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than NextPhone](https://aireceptionists.cc/receptionists/nextphone/alternatives).
+At 300 calls a month of about 3 minutes, NextPhone's lowest plan comes to $199 a month on its published prices. Of the 68 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 26 cost less (the lowest, RingReady, $39) and 39 cost more. Across every kind of product, 41 of 109 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than NextPhone](https://aireceptionists.cc/receptionists/nextphone/alternatives).
 
-### Is NextPhone or AgentZap cheaper?
+### Is NextPhone or Upfirst cheaper?
 
-At 300 calls a month of about 3 minutes, NextPhone costs less: $199 a month against $633 for AgentZap, on their published prices (read Dec 8, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs NextPhone, side by side](https://aireceptionists.cc/compare/agentzap-vs-nextphone).
+At 300 calls a month of about 3 minutes, Upfirst costs less: $160 a month against $199 for NextPhone, on their published prices (read Dec 8, 2026 and Nov 30, 2026). At another volume the order can change. [NextPhone vs Upfirst, side by side](https://aireceptionists.cc/compare/nextphone-vs-upfirst).
 
-### Is NextPhone or AI Phone 360 cheaper?
+### Is NextPhone or Dialzara cheaper?
 
-At 300 calls a month of about 3 minutes, NextPhone costs less: $199 a month against $266 for AI Phone 360, on their published prices (read Dec 8, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs NextPhone, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-nextphone).
+At 300 calls a month of about 3 minutes, NextPhone costs less: $199 a month against $349 for Dialzara, on their published prices (read Dec 8, 2026 and Nov 30, 2026). At another volume the order can change. [Dialzara vs NextPhone, side by side](https://aireceptionists.cc/compare/dialzara-vs-nextphone).
 
 ### Does NextPhone have a free trial?
 
@@ -74,11 +74,11 @@ NextPhone says it connects to Google Calendar, Clio, HubSpot, Zapier, Jobber, Se
 
 ### What kinds of business is NextPhone for?
 
-NextPhone names 3 trades on its own pages: HVAC contractors, plumbers and law firms. It also sells to any small business.
+NextPhone names 34 trades on its own pages: HVAC contractors, plumbers, electricians, roofers, pest control companies, landscaping and lawn care companies, garage door companies, cleaning companies, junk removal companies, tree service companies, contractors and remodelers, appliance repair companies, handyman services, moving companies, towing companies, pool service companies, painting contractors, law firms, salons and spas, auto repair shops, accounting firms, gyms and fitness studios, hotels and inns, funeral homes, churches, financial advisors, nail salons, pet groomers, real estate agents, property managers, restaurants, nonprofits, schools and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to NextPhone?
 
-145 other AI receptionists and answering services serve the same trades or any small business. NextPhone alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+170 other AI receptionists and answering services serve the same trades or any small business. NextPhone alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

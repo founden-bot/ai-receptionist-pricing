@@ -32,11 +32,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | ServiceM8, Zoho CRM, Pipedrive, GoHighLevel |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Clio, AgencyZoom, athenahealth, eClinicalWorks |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Calendly, Acuity Scheduling, Zapier |
-| [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Clio, Acuity Scheduling, Calendly, Google Calendar |
+| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, Clio, Zapier, Jobber |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Calendly, Google Calendar, Housecall Pro, Jobber |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | GoHighLevel, Google Calendar, Microsoft Outlook, Cal.com |
 
 ## More about Nextiva XBert
 
@@ -46,15 +46,15 @@ Yes: XBert. XBert answers calls, texts and chats, books appointments and hands o
 
 ### Is Nextiva XBert cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Nextiva XBert's lowest plan comes to $298 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 9 cost less (the lowest, Allo AI Receptionist, $90) and 4 cost more. Across every kind of product, 63 of 112 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva/alternatives).
+At 300 calls a month of about 3 minutes, Nextiva XBert's lowest plan comes to $298 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 9 cost less (the lowest, Allo AI Receptionist, $90) and 4 cost more. Across every kind of product, 64 of 113 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva/alternatives).
 
-### Is Nextiva XBert or Jodie cheaper?
+### Is Nextiva XBert or Bland AI cheaper?
 
-At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $298 for Nextiva XBert, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [Jodie vs Nextiva XBert, side by side](https://aireceptionists.cc/compare/jodie-vs-nextiva).
+At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $298 for Nextiva XBert, on their published prices (read Dec 24, 2026 and Dec 24, 2026). At another volume the order can change. [Bland AI vs Nextiva XBert, side by side](https://aireceptionists.cc/compare/bland-ai-vs-nextiva).
 
-### Is Nextiva XBert or Rosie cheaper?
+### Is Nextiva XBert or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Rosie costs less: $149 a month against $298 for Nextiva XBert, on their published prices (read Dec 24, 2026 and Dec 24, 2026). At another volume the order can change. [Nextiva XBert vs Rosie, side by side](https://aireceptionists.cc/compare/nextiva-vs-rosie).
+At 300 calls a month of about 3 minutes, Nextiva XBert costs less: $298 a month against $409 for Frontivo.io, on their published prices (read Dec 24, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs Nextiva XBert, side by side](https://aireceptionists.cc/compare/frontivo-vs-nextiva).
 
 ### Does Nextiva XBert have a promo code or discount?
 
@@ -82,11 +82,11 @@ Nextiva XBert says it connects to Google Calendar, Calendly, Cal.com, Housecall 
 
 ### What kinds of business is Nextiva XBert for?
 
-Nextiva XBert names 19 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, electricians, home service businesses, landscaping and lawn care companies, handyman services, law firms, salons and spas, auto repair shops, accounting firms, gyms and fitness studios, hotels and inns, real estate agents, property managers, restaurants, nonprofits and insurance agencies. It also sells to any small business.
+Nextiva XBert names 21 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, electricians, roofers, home service businesses, landscaping and lawn care companies, handyman services, law firms, salons and spas, auto repair shops, accounting firms, gyms and fitness studios, hotels and inns, real estate agents, property managers, restaurants, nonprofits, schools and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to Nextiva XBert?
 
-177 other AI receptionists and answering services serve the same trades or any small business. Nextiva XBert alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+181 other AI receptionists and answering services serve the same trades or any small business. Nextiva XBert alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

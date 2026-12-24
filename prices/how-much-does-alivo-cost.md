@@ -10,9 +10,9 @@ What 300 calls a month cost at Alivo cannot be worked out from its pages. The 5 
 | --- | ---: | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Jobber, Housecall Pro, GoHighLevel |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Zapier, Jobber, Housecall Pro |
-| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Housecall Pro, Jobber, JobNimbus |
+| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, Zapier, Jobber, Housecall Pro |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Google Calendar, Housecall Pro, Zapier, Jobber |
-| [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Google Calendar, Housecall Pro, Jobber, GoHighLevel |
+| [Local Call AI](https://aireceptionists.cc/receptionists/local-call-ai) | $525 | Jobber, JobNimbus, Google Calendar, GoHighLevel |
 
 ## More about Alivo
 
@@ -30,11 +30,11 @@ Alivo says it connects to JobNimbus, Housecall Pro, Jobber, ServiceTitan, LEAP, 
 
 ### What kinds of business is Alivo for?
 
-Alivo names one trade on its own pages: roofers.
+Alivo names 2 trades on its own pages: roofers and fence companies.
 
 ### What are the alternatives to Alivo?
 
-135 other AI receptionists and answering services serve the same trades. Alivo alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+136 other AI receptionists and answering services serve the same trades. Alivo alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

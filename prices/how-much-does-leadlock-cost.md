@@ -35,8 +35,8 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | ServiceM8, Zoho CRM, Pipedrive, GoHighLevel |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Calendly, Cal.com, Jobber, Housecall Pro |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Calendly, Jobber, Housecall Pro, ServiceM8 |
-| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Calendly, Housecall Pro, Jobber, ServiceM8 |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Clio, Jobber, Housecall Pro, ServiceM8 |
+| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Calendly, Housecall Pro, Jobber, ServiceM8 |
 
 ## More about Leadlock
 
@@ -46,15 +46,15 @@ Leadlock's lowest published plan, Starter, is $97 a month, $1,164 a year. At 300
 
 ### Is Leadlock cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Leadlock's lowest plan comes to $259 a month on its published prices. Of the 61 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 35 cost less (the lowest, RingReady, $39) and 26 cost more. Across every kind of product, 53 of 100 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Leadlock](https://aireceptionists.cc/receptionists/leadlock/alternatives).
+At 300 calls a month of about 3 minutes, Leadlock's lowest plan comes to $259 a month on its published prices. Of the 63 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 35 cost less (the lowest, RingReady, $39) and 28 cost more. Across every kind of product, 54 of 103 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Leadlock](https://aireceptionists.cc/receptionists/leadlock/alternatives).
 
-### Is Leadlock or Call Agent AI cheaper?
+### Is Leadlock or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $259 for Leadlock, on their published prices (read Dec 12, 2026 and Dec 8, 2026). At another volume the order can change. [Call Agent AI vs Leadlock, side by side](https://aireceptionists.cc/compare/callagentai-vs-leadlock).
+At 300 calls a month of about 3 minutes, Leadlock costs less: $259 a month against $633 for AgentZap, on their published prices (read Dec 12, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Leadlock, side by side](https://aireceptionists.cc/compare/agentzap-vs-leadlock).
 
-### Is Leadlock or Frontivo.io cheaper?
+### Is Leadlock or CallSetter AI cheaper?
 
-At 300 calls a month of about 3 minutes, Leadlock costs less: $259 a month against $409 for Frontivo.io, on their published prices (read Dec 12, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs Leadlock, side by side](https://aireceptionists.cc/compare/frontivo-vs-leadlock).
+At 300 calls a month of about 3 minutes, Leadlock costs less: $259 a month against $587 for CallSetter AI, on their published prices (read Dec 12, 2026 and Dec 23, 2026). At another volume the order can change. [CallSetter AI vs Leadlock, side by side](https://aireceptionists.cc/compare/callsetter-ai-vs-leadlock).
 
 ### Does Leadlock have a free trial?
 
@@ -74,11 +74,11 @@ Leadlock says it connects to ServiceTitan, GoHighLevel, Jobber, Housecall Pro, S
 
 ### What kinds of business is Leadlock for?
 
-Leadlock names 6 trades on its own pages: dental offices, HVAC contractors, plumbers, electricians, home service businesses and law firms. It also sells to any small business.
+Leadlock names 9 trades on its own pages: dental offices, HVAC contractors, plumbers, electricians, roofers, home service businesses, pest control companies, landscaping and lawn care companies and law firms. It also sells to any small business.
 
 ### What are the alternatives to Leadlock?
 
-155 other AI receptionists and answering services serve the same trades or any small business. Leadlock alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+160 other AI receptionists and answering services serve the same trades or any small business. Leadlock alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

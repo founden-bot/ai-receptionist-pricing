@@ -1,6 +1,6 @@
 # Best AI receptionist for tree service companies: real monthly bills compared (December 2026)
 
-**Short answer.** 94 AI receptionists and answering services say on their own pages that they serve tree service companies. For 300 calls a month, the lowest bills are [Clara](https://aireceptionists.cc/receptionists/clara) ($40), [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49) and [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50). If your bookings live in Jobber, start with the ones that connect to it directly: [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, QuickVOC scored 98, OrangeChat scored 95 and Reception scored 88 of 100.
+**Short answer.** 103 AI receptionists and answering services say on their own pages that they serve tree service companies. For 300 calls a month, the lowest bills are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Clara](https://aireceptionists.cc/receptionists/clara) ($40) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49). If your bookings live in Jobber, start with the ones that connect to it directly: [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, QuickVOC scored 98, OrangeChat scored 95 and VoiceFleet scored 95 of 100.
 
 Tree service calls are quotes for a removal or a trim, storm damage with a tree on a roof or a driveway, and stump grinding. After a storm the phone rings faster than any crew can answer, and the homeowner books the first company that picks up.
 
@@ -8,9 +8,10 @@ Tree service calls are quotes for a removal or a trim, storm damage with a tree 
 
 | Receptionist | 100 calls | 300 calls | 600 calls | Names tree service companies? | Connects directly to |
 | --- | ---: | ---: | ---: | --- | --- |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | $39 | $39 | Yes | Jobber, ServiceTitan |
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | $40 | $40 | A wider trade |  |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | $49 | $49 | Yes |  |
-| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $30 | $50 | $281 | A wider trade | Jobber, Housecall Pro |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $30 | $50 | $281 | Yes | Jobber, Housecall Pro |
 | [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $69 | $69 |  | A wider trade |  |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $49 | $89 | $179 | A wider trade |  |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | $90 | $90 | A wider trade | Jobber, ServiceTitan |
@@ -22,9 +23,8 @@ Tree service calls are quotes for a removal or a trim, storm damage with a tree 
 | [OrangeChat](https://aireceptionists.cc/receptionists/orangechat) | $74 | $149 | $299 | A wider trade |  |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | $149 | $299 | A wider trade | Jobber, Housecall Pro, Workiz |
 | [Virtual Reception](https://aireceptionists.cc/receptionists/virtual-reception-ai) | $149 | $149 | $299 | A wider trade |  |
-| [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $64 | $154 | $289 | A wider trade | ServiceTitan |
 
-42 more have a published price. 37 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/tree-service](https://aireceptionists.cc/for/tree-service).
+51 more have a published price. 37 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/tree-service](https://aireceptionists.cc/for/tree-service).
 
 ## By the software you already use
 

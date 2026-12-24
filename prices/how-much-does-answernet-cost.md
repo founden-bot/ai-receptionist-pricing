@@ -10,8 +10,8 @@ What 300 calls a month cost at AnswerNet cannot be worked out from its pages. Th
 | --- | ---: | --- |
 | [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | $299 | HubSpot, Zoho CRM, Zendesk |
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | Jobber |
-| [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) | $530 | Zoho CRM |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Acuity Scheduling, ServiceTitan, Jobber, Housecall Pro |
+| [PATLive](https://aireceptionists.cc/receptionists/patlive) | $1,475 | Calendly, Google Calendar, Jobber |
 | [Posh Virtual Receptionists](https://aireceptionists.cc/receptionists/posh) | $1,755 | HubSpot |
 
 ## More about AnswerNet
@@ -34,11 +34,11 @@ AnswerNet says it connects to Salesforce, HubSpot, Zoho CRM, Pipedrive, ServiceT
 
 ### What kinds of business is AnswerNet for?
 
-AnswerNet names 8 trades on its own pages: medical practices, HVAC contractors, plumbers, roofers, home service businesses, law firms, property managers and insurance agencies. It also sells to any small business.
+AnswerNet names 10 trades on its own pages: medical practices, HVAC contractors, plumbers, roofers, home service businesses, contractors and remodelers, law firms, financial advisors, property managers and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to AnswerNet?
 
-157 other AI receptionists and answering services serve the same trades or any small business. AnswerNet alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+158 other AI receptionists and answering services serve the same trades or any small business. AnswerNet alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

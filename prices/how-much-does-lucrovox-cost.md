@@ -32,7 +32,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Calendly, Jobber, Housecall Pro |
-| [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $69 | None of the same |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Jobber, Google Calendar, Calendly, ServiceTitan |
 
 ## More about LucroVox
 
@@ -42,15 +42,15 @@ LucroVox's lowest published plan, Starter, is $139 a month, $1,668 a year. At 30
 
 ### Is LucroVox cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, LucroVox's lowest plan comes to $139 a month on its published prices. Of the 61 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 7 cost less (the lowest, RingReady, $39) and 53 cost more. Across every kind of product, 18 of 102 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than LucroVox](https://aireceptionists.cc/receptionists/lucrovox/alternatives).
+At 300 calls a month of about 3 minutes, LucroVox's lowest plan comes to $139 a month on its published prices. Of the 63 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 7 cost less (the lowest, RingReady, $39) and 55 cost more. Across every kind of product, 18 of 104 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than LucroVox](https://aireceptionists.cc/receptionists/lucrovox/alternatives).
+
+### Is LucroVox or AgentZap cheaper?
+
+At 300 calls a month of about 3 minutes, LucroVox costs less: $139 a month against $633 for AgentZap, on their published prices (read Dec 11, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs LucroVox, side by side](https://aireceptionists.cc/compare/agentzap-vs-lucrovox).
 
 ### Is LucroVox or Call Agent AI cheaper?
 
 At 300 calls a month of about 3 minutes, LucroVox costs less: $139 a month against $144 for Call Agent AI, on their published prices (read Dec 11, 2026 and Dec 8, 2026). At another volume the order can change. [Call Agent AI vs LucroVox, side by side](https://aireceptionists.cc/compare/callagentai-vs-lucrovox).
-
-### Is LucroVox or Frontivo.io cheaper?
-
-At 300 calls a month of about 3 minutes, LucroVox costs less: $139 a month against $409 for Frontivo.io, on their published prices (read Dec 11, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs LucroVox, side by side](https://aireceptionists.cc/compare/frontivo-vs-lucrovox).
 
 ### Does LucroVox have a free trial?
 
@@ -74,7 +74,7 @@ LucroVox names 6 trades on its own pages: med spas, HVAC contractors, plumbers, 
 
 ### What are the alternatives to LucroVox?
 
-152 other AI receptionists and answering services serve the same trades or any small business. LucroVox alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+155 other AI receptionists and answering services serve the same trades or any small business. LucroVox alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -1,6 +1,6 @@
 # Best AI receptionist for flooring companies: real monthly bills compared (December 2026)
 
-**Short answer.** 88 AI receptionists and answering services say on their own pages that they serve flooring companies. For 300 calls a month, the lowest bills are [Clara](https://aireceptionists.cc/receptionists/clara) ($40), [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49) and [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50). If your bookings live in Jobber, start with the ones that connect to it directly: [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, OrangeChat scored 95, Reception scored 88 and CallSphere scored 75 of 100.
+**Short answer.** 96 AI receptionists and answering services say on their own pages that they serve flooring companies. For 300 calls a month, the lowest bills are [Clara](https://aireceptionists.cc/receptionists/clara) ($40), [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49) and [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50). If your bookings live in Jobber, start with the ones that connect to it directly: [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, OrangeChat scored 95, VoiceFleet scored 95 and Reception scored 88 of 100.
 
 Flooring calls are homeowners asking for a measure and an estimate, questions about materials and showroom hours, and customers checking an install date. The first company to book the measure usually wins the job.
 
@@ -17,14 +17,14 @@ Flooring calls are homeowners asking for a measure and an estimate, questions ab
 | [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) | $139 | $139 | $349 | A wider trade | Jobber, Housecall Pro, ServiceTitan |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $120 | $144 | $234 | A wider trade | Jobber, HubSpot |
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $68 | $146 | $218 | A wider trade | Housecall Pro, HubSpot |
-| [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $74 | $149 | $349 | A wider trade | Housecall Pro |
+| [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $74 | $149 | $349 | Yes | Housecall Pro |
 | [OrangeChat](https://aireceptionists.cc/receptionists/orangechat) | $74 | $149 | $299 | A wider trade |  |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | $149 | $299 | A wider trade | Jobber, Housecall Pro, JobNimbus |
 | [Virtual Reception](https://aireceptionists.cc/receptionists/virtual-reception-ai) | $149 | $149 | $299 | A wider trade |  |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $64 | $154 | $289 | A wider trade | ServiceTitan, HubSpot |
-| [Aira](https://aireceptionists.cc/receptionists/aira) | $70 | $160 | $299 | A wider trade |  |
+| [Aira](https://aireceptionists.cc/receptionists/aira) | $70 | $160 | $299 | Yes |  |
 
-38 more have a published price. 35 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/flooring](https://aireceptionists.cc/for/flooring).
+45 more have a published price. 36 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/flooring](https://aireceptionists.cc/for/flooring).
 
 ## By the software you already use
 

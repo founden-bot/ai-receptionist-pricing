@@ -8,11 +8,11 @@ What 300 calls a month cost at Susco Solutions cannot be worked out from its pag
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | HubSpot |
-| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | HubSpot, Salesforce |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | HubSpot, Salesforce |
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $146 | HubSpot, Salesforce |
 | [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $349 | HubSpot, Salesforce |
+| [RingCentral AI Receptionist](https://aireceptionists.cc/receptionists/ringcentral) | $449 | Salesforce, HubSpot |
+| [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | HubSpot, Salesforce |
 
 ## More about Susco Solutions
 
@@ -34,11 +34,11 @@ Susco Solutions says it connects to Procore, HubSpot, Salesforce, according to i
 
 ### What kinds of business is Susco Solutions for?
 
-Susco Solutions names one trade on its own pages: contractors and remodelers.
+Susco Solutions names 2 trades on its own pages: medical practices and contractors and remodelers.
 
 ### What are the alternatives to Susco Solutions?
 
-125 other AI receptionists and answering services serve the same trades. Susco Solutions alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+133 other AI receptionists and answering services serve the same trades. Susco Solutions alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

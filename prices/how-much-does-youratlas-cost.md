@@ -41,15 +41,15 @@ YourAtlas (Atlas)'s lowest published plan, AI Sales Department (self-serve), is 
 
 ### Is YourAtlas (Atlas) cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, YourAtlas (Atlas)'s lowest plan comes to $499 a month on its published prices. Of the 57 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 50 cost less (the lowest, RingReady, $39) and 7 cost more. Across every kind of product, 79 of 96 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than YourAtlas (Atlas)](https://aireceptionists.cc/receptionists/youratlas/alternatives).
+At 300 calls a month of about 3 minutes, YourAtlas (Atlas)'s lowest plan comes to $499 a month on its published prices. Of the 58 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 50 cost less (the lowest, RingReady, $39) and 8 cost more. Across every kind of product, 79 of 97 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than YourAtlas (Atlas)](https://aireceptionists.cc/receptionists/youratlas/alternatives).
+
+### Is YourAtlas (Atlas) or AgentZap cheaper?
+
+At 300 calls a month of about 3 minutes, YourAtlas (Atlas) costs less: $499 a month against $633 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs YourAtlas (Atlas), side by side](https://aireceptionists.cc/compare/agentzap-vs-youratlas).
 
 ### Is YourAtlas (Atlas) or Aira cheaper?
 
 At 300 calls a month of about 3 minutes, Aira costs less: $160 a month against $499 for YourAtlas (Atlas), on their published prices (read Dec 24, 2026 and Dec 8, 2026). At another volume the order can change. [Aira vs YourAtlas (Atlas), side by side](https://aireceptionists.cc/compare/aira-vs-youratlas).
-
-### Is YourAtlas (Atlas) or AutomateNexus Voice cheaper?
-
-At 300 calls a month of about 3 minutes, AutomateNexus Voice costs less: $89 a month against $499 for YourAtlas (Atlas), on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [AutomateNexus Voice vs YourAtlas (Atlas), side by side](https://aireceptionists.cc/compare/automatenexus-voice-vs-youratlas).
 
 ### Does YourAtlas (Atlas) have a free trial?
 
@@ -73,7 +73,7 @@ YourAtlas (Atlas) names one trade on its own pages: home service businesses. It 
 
 ### What are the alternatives to YourAtlas (Atlas)?
 
-137 other AI receptionists and answering services serve the same trades or any small business. YourAtlas (Atlas) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+138 other AI receptionists and answering services serve the same trades or any small business. YourAtlas (Atlas) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

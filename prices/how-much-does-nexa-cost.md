@@ -19,8 +19,8 @@ What 300 calls a month cost at Nexa Receptionists cannot be worked out from its 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | None of the same |
-| [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) | $530 | None of the same |
 | [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) | $1,161 | None of the same |
+| [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) | $1,185 | None of the same |
 | [PATLive](https://aireceptionists.cc/receptionists/patlive) | $1,475 | Calendly |
 | [Posh Virtual Receptionists](https://aireceptionists.cc/receptionists/posh) | $1,755 | None of the same |
 
@@ -44,11 +44,11 @@ Nexa Receptionists says it connects to Calendly, according to its own pages (rea
 
 ### What kinds of business is Nexa Receptionists for?
 
-Nexa Receptionists names 5 trades on its own pages: medical practices, roofers, home service businesses, law firms and real estate agents. It also sells to any small business.
+Nexa Receptionists names 20 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, electricians, roofers, home service businesses, pest control companies, cleaning companies, water and fire restoration companies, solar installers, contractors and remodelers, law firms, salons and spas, hotels and inns, massage therapists, real estate agents, property managers, restaurants and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to Nexa Receptionists?
 
-156 other AI receptionists and answering services serve the same trades or any small business. Nexa Receptionists alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+179 other AI receptionists and answering services serve the same trades or any small business. Nexa Receptionists alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

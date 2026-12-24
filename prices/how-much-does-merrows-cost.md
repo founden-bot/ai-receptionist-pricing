@@ -33,9 +33,9 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Zendesk |
-| [Maple](https://aireceptionists.cc/receptionists/maple) | $150 | Toast, Square |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Square, Shopmonkey |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Shopmonkey, Square, Zendesk |
+| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Mindbody, Toast |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Square, Zendesk |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Mindbody, Toast, Zendesk |
 

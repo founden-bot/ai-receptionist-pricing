@@ -29,11 +29,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar |
-| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Apple Calendar, Square |
-| [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) | $139 | Google Calendar |
-| [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $149 | Google Calendar |
+| [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Google Calendar |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Square |
+| [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $349 | Google Calendar |
 
 ## More about Callbook
 
@@ -43,15 +43,15 @@ Callbook's lowest published plan, Solo, is $149 a month, $1,788 a year. At 300 c
 
 ### Is Callbook cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Callbook's lowest plan comes to $359 a month on its published prices. Of the 58 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 42 cost less (the lowest, RingReady, $39) and 16 cost more. Across every kind of product, 67 of 98 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Callbook](https://aireceptionists.cc/receptionists/callbook/alternatives).
+At 300 calls a month of about 3 minutes, Callbook's lowest plan comes to $359 a month on its published prices. Of the 63 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 44 cost less (the lowest, RingReady, $39) and 19 cost more. Across every kind of product, 69 of 104 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Callbook](https://aireceptionists.cc/receptionists/callbook/alternatives).
 
-### Is Callbook or Call Agent AI cheaper?
+### Is Callbook or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $359 for Callbook, on their published prices (read Dec 23, 2026 and Dec 8, 2026). At another volume the order can change. [Call Agent AI vs Callbook, side by side](https://aireceptionists.cc/compare/callagentai-vs-callbook).
+At 300 calls a month of about 3 minutes, Callbook costs less: $359 a month against $409 for Frontivo.io, on their published prices (read Dec 23, 2026 and Dec 13, 2026). At another volume the order can change. [Callbook vs Frontivo.io, side by side](https://aireceptionists.cc/compare/callbook-vs-frontivo).
 
-### Is Callbook or Clara cheaper?
+### Is Callbook or Lippy cheaper?
 
-At 300 calls a month of about 3 minutes, Clara costs less: $40 a month against $359 for Callbook, on their published prices (read Dec 23, 2026 and Dec 22, 2026). At another volume the order can change. [Callbook vs Clara, side by side](https://aireceptionists.cc/compare/callbook-vs-clara).
+At 300 calls a month of about 3 minutes, Callbook costs less: $359 a month against $450 for Lippy, on their published prices (read Dec 23, 2026 and Dec 20, 2026). At another volume the order can change. [Callbook vs Lippy, side by side](https://aireceptionists.cc/compare/callbook-vs-lippy).
 
 ### Does Callbook have a promo code or discount?
 
@@ -71,11 +71,11 @@ Callbook says it connects to Google Calendar, Apple Calendar, QuickBooks, Stripe
 
 ### What kinds of business is Callbook for?
 
-Callbook names 5 trades on its own pages: HVAC contractors, plumbers, electricians, roofers and home service businesses.
+Callbook names 22 trades on its own pages: medical practices, HVAC contractors, plumbers, electricians, roofers, home service businesses, pest control companies, landscaping and lawn care companies, locksmiths, garage door companies, cleaning companies, junk removal companies, tree service companies, contractors and remodelers, appliance repair companies, handyman services, moving companies, towing companies, pool service companies, painting contractors, salons and spas and real estate agents.
 
 ### What are the alternatives to Callbook?
 
-142 other AI receptionists and answering services serve the same trades. Callbook alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+157 other AI receptionists and answering services serve the same trades. Callbook alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -1,6 +1,6 @@
 # Best AI receptionist for salons and spas: real monthly bills compared (December 2026)
 
-**Short answer.** 41 AI receptionists and answering services say on their own pages that they serve salons and spas. For 300 calls a month, the lowest bills are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Clara](https://aireceptionists.cc/receptionists/clara) ($40) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49). If your bookings live in Vagaro, start with the ones that connect to it directly: [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299) and [LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai) ($400). If a caller must be able to reach a person outside your team, look at [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) ($1,185), [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348) and [Posh Virtual Receptionists](https://aireceptionists.cc/receptionists/posh) ($1,755). On our identical test call, QuickVOC scored 98, VoiceFleet scored 95 and Reception scored 88 of 100.
+**Short answer.** 54 AI receptionists and answering services say on their own pages that they serve salons and spas. For 300 calls a month, the lowest bills are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Clara](https://aireceptionists.cc/receptionists/clara) ($40) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49). If your bookings live in Vagaro, start with the ones that connect to it directly: [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299) and [LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai) ($400). If a caller must be able to reach a person outside your team, look at [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) ($1,161), [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) ($1,185) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348). On our identical test call, QuickVOC scored 98, VoiceFleet scored 95 and Reception scored 88 of 100.
 
 Salon and spa calls are bookings, reschedules and price questions, most of them while every stylist or therapist has their hands full. A call that is not answered is often a booking made somewhere else.
 
@@ -15,16 +15,16 @@ Salon and spa calls are bookings, reschedules and price questions, most of them 
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | $90 | $90 | Yes |  |
 | [Beside](https://aireceptionists.cc/receptionists/beside) | $99 | $99 | $99 | Yes |  |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $120 | $144 | $234 | Yes |  |
+| [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $68 | $146 | $218 | Yes |  |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | $149 | $299 | Yes |  |
 | [Virtual Reception](https://aireceptionists.cc/receptionists/virtual-reception-ai) | $149 | $149 | $299 | Yes |  |
 | [CallPad](https://aireceptionists.cc/receptionists/callpad) | $150 | $150 | $150 | Yes | Vagaro, Boulevard, Mindbody |
+| [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $64 | $154 | $289 | Yes |  |
 | [Aira](https://aireceptionists.cc/receptionists/aira) | $70 | $160 | $299 | Yes |  |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $70 | $160 | $299 | Yes | Square Appointments |
 | [LobbyStack](https://aireceptionists.cc/receptionists/lobbystack) | $60 | $172 | $334 | Yes |  |
-| [Ringzy AI](https://aireceptionists.cc/receptionists/ringzy-ai) | $64 | $179 | $299 | Yes |  |
-| [RingOperator](https://aireceptionists.cc/receptionists/ringoperator) | $75 | $180 | $300 | Yes |  |
 
-19 more have a published price. 7 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/salons](https://aireceptionists.cc/for/salons).
+30 more have a published price. 9 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/salons](https://aireceptionists.cc/for/salons).
 
 ## By the software you already use
 

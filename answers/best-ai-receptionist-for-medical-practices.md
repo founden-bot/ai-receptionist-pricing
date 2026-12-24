@@ -1,6 +1,6 @@
 # Best AI receptionist for medical practices: real monthly bills compared (December 2026)
 
-**Short answer.** 74 AI receptionists and answering services say on their own pages that they serve medical practices. For 300 calls a month, the lowest bills on a plan with a signed HIPAA agreement (BAA) are [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($140) and [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) ($144). If your bookings live in athenahealth, start with the ones that connect to it directly: [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($140), [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389) and [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633). If a caller must be able to reach a person outside your team, look at [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) ($530). On our identical test call, ElevenLabs Agents scored 98, CallSphere scored 75 and Call Agent AI scored 66 of 100.
+**Short answer.** 88 AI receptionists and answering services say on their own pages that they serve medical practices. For 300 calls a month, the lowest bills on a plan with a signed HIPAA agreement (BAA) are [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($140) and [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) ($144). If your bookings live in athenahealth, start with the ones that connect to it directly: [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($140), [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389) and [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633). If a caller must be able to reach a person outside your team, look at [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) ($530). On our identical test call, ElevenLabs Agents scored 98, OrangeChat scored 95 and CallSphere scored 75 of 100.
 
 A clinic's phone carries appointment requests, refill and results questions, referrals and the occasional urgent call that must reach a person. Front desks lose most calls at opening time and during lunch, when every line rings at once.
 
@@ -11,9 +11,11 @@ A clinic's phone carries appointment requests, refill and results questions, ref
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $49 | $89 | $179 | Yes |  |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $140 | $140 | $140 | Yes | athenahealth, eClinicalWorks |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $120 | $144 | $234 | Yes |  |
+| [OrangeChat](https://aireceptionists.cc/receptionists/orangechat) | $74 | $149 | $299 | Yes |  |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $64 | $154 | $289 | Yes | SimplePractice |
 | [NeverClosed.AI](https://aireceptionists.cc/receptionists/neverclosed-ai) | $250 | $250 | $250 | Yes |  |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $124 | $274 | $499 | Yes |  |
+| [Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute) | $173 | $296 | $521 | Yes |  |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $289 | $389 |  | Yes | athenahealth, Tebra, DrChrono |
 | [Newo.ai](https://aireceptionists.cc/receptionists/newo-ai) | $175 | $449 | $899 | Yes |  |
 | [Phone.com AI Receptionist](https://aireceptionists.cc/receptionists/phone-com) | $168 | $468 | $918 | Yes |  |
@@ -21,7 +23,7 @@ A clinic's phone carries appointment requests, refill and results questions, ref
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $237 | $633 | $1,109 | Yes | athenahealth, Tebra, DrChrono |
 | [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $495 | $995 | $1,495 | Yes | athenahealth, eClinicalWorks, Jane |
 
-62 do not state a BAA or do not publish a price. All of them, with free trials and what each books into: [aireceptionists.cc/for/medical-practices](https://aireceptionists.cc/for/medical-practices).
+74 do not state a BAA or do not publish a price. All of them, with free trials and what each books into: [aireceptionists.cc/for/medical-practices](https://aireceptionists.cc/for/medical-practices).
 
 ## By the software you already use
 

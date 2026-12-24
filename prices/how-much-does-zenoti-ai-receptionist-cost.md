@@ -8,11 +8,11 @@ What 300 calls a month cost at Zenoti AI Receptionist cannot be worked out from 
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | None of the same |
 | [CallPad](https://aireceptionists.cc/receptionists/callpad) | $150 | Zenoti |
-| [AI Phone 360](https://aireceptionists.cc/receptionists/ai-phone-360) | $266 | None of the same |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | None of the same |
+| [Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai) | $314 | None of the same |
+| [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $409 | None of the same |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Zenoti |
-| [BookingBee](https://aireceptionists.cc/receptionists/bookingbee) | $766 | Zenoti |
 
 ## More about Zenoti AI Receptionist
 
@@ -34,11 +34,11 @@ Zenoti AI Receptionist says it connects to Zenoti, according to its own pages (r
 
 ### What kinds of business is Zenoti AI Receptionist for?
 
-Zenoti AI Receptionist names 2 trades on its own pages: med spas and salons and spas.
+Zenoti AI Receptionist names 3 trades on its own pages: med spas, salons and spas and gyms and fitness studios.
 
 ### What are the alternatives to Zenoti AI Receptionist?
 
-132 other AI receptionists and answering services serve the same trades. Zenoti AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+135 other AI receptionists and answering services serve the same trades. Zenoti AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

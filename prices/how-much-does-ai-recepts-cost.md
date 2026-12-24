@@ -35,10 +35,10 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar, Microsoft Outlook |
-| [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | Google Calendar |
-| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar |
-| [Virtual Reception](https://aireceptionists.cc/receptionists/virtual-reception-ai) | $149 | Google Calendar |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Microsoft Outlook |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Google Calendar, Microsoft Outlook |
+| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Microsoft Outlook |
 
 ## More about AI Recepts
 
@@ -48,15 +48,15 @@ AI Recepts' lowest published plan, Starter, is $69 a month, $828 a year. At 300 
 
 ### Is AI Recepts cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, AI Recepts' lowest plan comes to $219 a month on its published prices. Of the 66 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 30 cost less (the lowest, RingReady, $39) and 36 cost more. Across every kind of product, 44 of 104 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AI Recepts](https://aireceptionists.cc/receptionists/ai-recepts/alternatives).
+At 300 calls a month of about 3 minutes, AI Recepts' lowest plan comes to $219 a month on its published prices. Of the 70 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 31 cost less (the lowest, RingReady, $39) and 39 cost more. Across every kind of product, 45 of 108 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AI Recepts](https://aireceptionists.cc/receptionists/ai-recepts/alternatives).
 
-### Is AI Recepts or AgentZap cheaper?
+### Is AI Recepts or Bland AI cheaper?
 
-At 300 calls a month of about 3 minutes, AI Recepts costs less: $219 a month against $633 for AgentZap, on their published prices (read Dec 21, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs AI Recepts, side by side](https://aireceptionists.cc/compare/agentzap-vs-ai-recepts).
+At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $219 for AI Recepts, on their published prices (read Dec 21, 2026 and Dec 24, 2026). At another volume the order can change. [AI Recepts vs Bland AI, side by side](https://aireceptionists.cc/compare/ai-recepts-vs-bland-ai).
 
-### Is AI Recepts or Nextiva XBert cheaper?
+### Is AI Recepts or Dialzara cheaper?
 
-At 300 calls a month of about 3 minutes, AI Recepts costs less: $219 a month against $298 for Nextiva XBert, on their published prices (read Dec 21, 2026 and Dec 24, 2026). At another volume the order can change. [AI Recepts vs Nextiva XBert, side by side](https://aireceptionists.cc/compare/ai-recepts-vs-nextiva).
+At 300 calls a month of about 3 minutes, AI Recepts costs less: $219 a month against $349 for Dialzara, on their published prices (read Dec 21, 2026 and Nov 30, 2026). At another volume the order can change. [AI Recepts vs Dialzara, side by side](https://aireceptionists.cc/compare/ai-recepts-vs-dialzara).
 
 ### Does AI Recepts have a free trial?
 
@@ -76,11 +76,11 @@ AI Recepts says it connects to Google Calendar, Microsoft Outlook, according to 
 
 ### What kinds of business is AI Recepts for?
 
-AI Recepts names 8 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, law firms, salons and spas, gyms and fitness studios and real estate agents. It also sells to any small business.
+AI Recepts names 9 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, law firms, salons and spas, gyms and fitness studios, real estate agents and restaurants. It also sells to any small business.
 
 ### What are the alternatives to AI Recepts?
 
-162 other AI receptionists and answering services serve the same trades or any small business. AI Recepts alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+173 other AI receptionists and answering services serve the same trades or any small business. AI Recepts alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

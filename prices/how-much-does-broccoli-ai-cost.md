@@ -8,11 +8,11 @@ What 300 calls a month cost at Broccoli AI cannot be worked out from its pages. 
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
+| [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) | $270 | None of the same |
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | None of the same |
-| [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) | $530 | None of the same |
 | [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) | $1,161 | None of the same |
+| [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) | $1,185 | None of the same |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | ServiceTitan, Housecall Pro |
-| [Posh Virtual Receptionists](https://aireceptionists.cc/receptionists/posh) | $1,755 | None of the same |
 
 ## More about Broccoli AI
 
@@ -34,11 +34,11 @@ Broccoli AI says it connects to ServiceTitan, Housecall Pro, AccuLynx, Salesforc
 
 ### What kinds of business is Broccoli AI for?
 
-Broccoli AI names 7 trades on its own pages: HVAC contractors, plumbers, electricians, roofers, pest control companies, garage door companies and cleaning companies.
+Broccoli AI names 8 trades on its own pages: HVAC contractors, plumbers, electricians, roofers, pest control companies, garage door companies, cleaning companies and solar installers.
 
 ### What are the alternatives to Broccoli AI?
 
-140 other AI receptionists and answering services serve the same trades. Broccoli AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+141 other AI receptionists and answering services serve the same trades. Broccoli AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

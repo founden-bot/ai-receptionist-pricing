@@ -38,11 +38,11 @@ OpenCall.ai says it connects to Dentrix, Eaglesoft, Cloud9, Dolphin Management, 
 
 ### What kinds of business is OpenCall.ai for?
 
-OpenCall.ai names 2 trades on its own pages: dental offices and medical practices.
+OpenCall.ai names 3 trades on its own pages: dental offices, medical practices and therapists and counselors.
 
 ### What are the alternatives to OpenCall.ai?
 
-134 other AI receptionists and answering services serve the same trades. OpenCall.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+137 other AI receptionists and answering services serve the same trades. OpenCall.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

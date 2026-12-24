@@ -41,7 +41,7 @@ LegalClerk.ai's lowest published plan, Unlimited Calls, is $400 a month, $4,800 
 
 ### Is LegalClerk.ai cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, LegalClerk.ai's lowest plan comes to $400 a month on its published prices. Of the 54 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 44 cost less (the lowest, RingReady, $39) and 10 cost more. Across every kind of product, 67 of 91 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai/alternatives).
+At 300 calls a month of about 3 minutes, LegalClerk.ai's lowest plan comes to $400 a month on its published prices. Of the 55 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 44 cost less (the lowest, RingReady, $39) and 11 cost more. Across every kind of product, 67 of 92 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai/alternatives).
 
 ### Is LegalClerk.ai or AgentZap cheaper?
 
@@ -69,7 +69,7 @@ LegalClerk.ai names one trade on its own pages: law firms.
 
 ### What are the alternatives to LegalClerk.ai?
 
-130 other AI receptionists and answering services serve the same trades. LegalClerk.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+131 other AI receptionists and answering services serve the same trades. LegalClerk.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

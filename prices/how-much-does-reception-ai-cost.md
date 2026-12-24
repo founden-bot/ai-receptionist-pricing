@@ -42,11 +42,11 @@ Reception's lowest published plan, Basic, is $29 a month, $348 a year; billed an
 
 ### Is Reception cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Reception's lowest plan comes to $199 a month on its published prices. Of the 64 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 24 cost less (the lowest, RingReady, $39) and 37 cost more. Across every kind of product, 38 of 106 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Reception](https://aireceptionists.cc/receptionists/reception-ai/alternatives).
+At 300 calls a month of about 3 minutes, Reception's lowest plan comes to $199 a month on its published prices. Of the 68 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 24 cost less (the lowest, RingReady, $39) and 41 cost more. Across every kind of product, 39 of 111 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Reception](https://aireceptionists.cc/receptionists/reception-ai/alternatives).
 
-### Is Reception or Allo AI Receptionist cheaper?
+### Is Reception or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Allo AI Receptionist costs less: $90 a month against $199 for Reception, on their published prices (read Dec 24, 2026 and Dec 22, 2026). At another volume the order can change. [Allo AI Receptionist vs Reception, side by side](https://aireceptionists.cc/compare/allo-vs-reception-ai).
+At 300 calls a month of about 3 minutes, Reception costs less: $199 a month against $633 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Reception, side by side](https://aireceptionists.cc/compare/agentzap-vs-reception-ai).
 
 ### Is Reception or Call Agent AI cheaper?
 
@@ -70,11 +70,11 @@ Reception says it connects to Google Calendar, Calendly, Zapier, Cal.com, HubSpo
 
 ### What kinds of business is Reception for?
 
-Reception names 6 trades on its own pages: medical practices, home service businesses, law firms, salons and spas, auto repair shops and real estate agents. It also sells to any small business.
+Reception names 13 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, electricians, roofers, home service businesses, law firms, salons and spas, veterinary clinics, auto repair shops, real estate agents and property managers. It also sells to any small business.
 
 ### What are the alternatives to Reception?
 
-160 other AI receptionists and answering services serve the same trades or any small business. Reception alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+173 other AI receptionists and answering services serve the same trades or any small business. Reception alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

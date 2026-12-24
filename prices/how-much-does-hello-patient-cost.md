@@ -8,11 +8,11 @@ What 300 calls a month cost at Hello Patient cannot be worked out from its pages
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | None of the same |
-| [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | None of the same |
-| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | None of the same |
-| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | None of the same |
-| [Virtual Reception](https://aireceptionists.cc/receptionists/virtual-reception-ai) | $149 | None of the same |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | None of the same |
+| [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $409 | None of the same |
+| [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | None of the same |
+| [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | None of the same |
 
 ## More about Hello Patient
 
@@ -38,11 +38,11 @@ Hello Patient says it connects to athenahealth, eClinicalWorks, ModMed, NextGen,
 
 ### What kinds of business is Hello Patient for?
 
-Hello Patient names 3 trades on its own pages: dental offices, medical practices and veterinary clinics.
+Hello Patient names 5 trades on its own pages: dental offices, medical practices, med spas, therapists and counselors and veterinary clinics.
 
 ### What are the alternatives to Hello Patient?
 
-136 other AI receptionists and answering services serve the same trades. Hello Patient alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+145 other AI receptionists and answering services serve the same trades. Hello Patient alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

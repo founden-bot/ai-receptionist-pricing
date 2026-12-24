@@ -25,10 +25,10 @@ What 300 calls a month cost at Trillet Juney cannot be worked out from its pages
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | GoHighLevel, Google Calendar, Microsoft Outlook |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | ServiceTitan |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Google Calendar, Microsoft Outlook |
-| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Microsoft Outlook |
-| [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $349 | Google Calendar, Microsoft Outlook |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | GoHighLevel, Google Calendar, Microsoft Outlook, Cal.com |
+| [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $409 | Google Calendar, Microsoft Outlook, Cal.com, GoHighLevel |
 | [Local Call AI](https://aireceptionists.cc/receptionists/local-call-ai) | $525 | Google Calendar, Microsoft Outlook, Cal.com, GoHighLevel |
 
 ## More about Trillet Juney
@@ -55,7 +55,7 @@ Trillet Juney says it connects to ServiceTitan, GoHighLevel, Google Calendar, Ca
 
 ### What kinds of business is Trillet Juney for?
 
-Trillet Juney names 25 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, electricians, roofers, pest control companies, landscaping and lawn care companies, locksmiths, garage door companies, cleaning companies, water and fire restoration companies, junk removal companies, pressure washing companies, fence companies, therapists and counselors, contractors and remodelers, appliance repair companies, handyman services, pool service companies, law firms, veterinary clinics, auto repair shops, massage therapists and real estate agents. It also sells to any small business.
+Trillet Juney names 27 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, electricians, roofers, pest control companies, landscaping and lawn care companies, locksmiths, garage door companies, cleaning companies, water and fire restoration companies, junk removal companies, pressure washing companies, tree service companies, fence companies, therapists and counselors, contractors and remodelers, appliance repair companies, handyman services, pool service companies, law firms, veterinary clinics, auto repair shops, physical therapy clinics, massage therapists and real estate agents. It also sells to any small business.
 
 ### What are the alternatives to Trillet Juney?
 

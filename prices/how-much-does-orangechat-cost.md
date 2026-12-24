@@ -35,9 +35,9 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | --- | ---: | --- |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar |
-| [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $69 | None of the same |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | Google Calendar |
-| [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) | $139 | Google Calendar |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar |
+| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | None of the same |
 
 ## More about OrangeChat
 
@@ -47,11 +47,11 @@ OrangeChat's lowest published plan, Starter, is $49 a month, $588 a year. At 300
 
 ### Is OrangeChat cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, OrangeChat's lowest plan comes to $149 a month on its published prices. Of the 60 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 10 cost less (the lowest, RingReady, $39) and 47 cost more. Across every kind of product, 22 of 99 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than OrangeChat](https://aireceptionists.cc/receptionists/orangechat/alternatives).
+At 300 calls a month of about 3 minutes, OrangeChat's lowest plan comes to $149 a month on its published prices. Of the 62 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 10 cost less (the lowest, RingReady, $39) and 49 cost more. Across every kind of product, 23 of 102 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than OrangeChat](https://aireceptionists.cc/receptionists/orangechat/alternatives).
 
-### Is OrangeChat or AutomateNexus Voice cheaper?
+### Is OrangeChat or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, AutomateNexus Voice costs less: $89 a month against $149 for OrangeChat, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [AutomateNexus Voice vs OrangeChat, side by side](https://aireceptionists.cc/compare/automatenexus-voice-vs-orangechat).
+At 300 calls a month of about 3 minutes, OrangeChat costs less: $149 a month against $633 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs OrangeChat, side by side](https://aireceptionists.cc/compare/agentzap-vs-orangechat).
 
 ### Is OrangeChat or Call Agent AI cheaper?
 
@@ -83,11 +83,11 @@ OrangeChat says it connects to Google Calendar, according to its own pages (read
 
 ### What kinds of business is OrangeChat for?
 
-OrangeChat names 4 trades on its own pages: dental offices, HVAC contractors, plumbers and home service businesses. It also sells to any small business.
+OrangeChat names 6 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, roofers and home service businesses. It also sells to any small business.
 
 ### What are the alternatives to OrangeChat?
 
-149 other AI receptionists and answering services serve the same trades or any small business. OrangeChat alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+156 other AI receptionists and answering services serve the same trades or any small business. OrangeChat alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

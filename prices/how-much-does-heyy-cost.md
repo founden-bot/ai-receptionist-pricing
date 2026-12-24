@@ -17,11 +17,11 @@ What 300 calls a month cost at Heyy cannot be worked out from its pages. The 5 t
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | None of the same |
 | [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $69 | None of the same |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | None of the same |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | None of the same |
-| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | None of the same |
 
 ## More about Heyy
 
@@ -55,7 +55,7 @@ Heyy names 3 trades on its own pages: medical practices, real estate agents and 
 
 ### What are the alternatives to Heyy?
 
-131 other AI receptionists and answering services serve the same trades or any small business. Heyy alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+134 other AI receptionists and answering services serve the same trades or any small business. Heyy alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

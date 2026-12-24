@@ -27,25 +27,25 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | Google Calendar |
-| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Housecall Pro |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Housecall Pro, Square Appointments |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Housecall Pro, Square Appointments |
-| [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) | $239 | Google Calendar |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | Google Calendar |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Google Calendar, Housecall Pro |
+| [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $409 | Google Calendar |
 
 ## More about Newo.ai
 
 ### Is Newo.ai cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Newo.ai's lowest plan comes to $449 a month on its published prices. Of the 64 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 53 cost less (the lowest, RingReady, $39) and 11 cost more. Across every kind of product, 79 of 103 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Newo.ai](https://aireceptionists.cc/receptionists/newo-ai/alternatives).
+At 300 calls a month of about 3 minutes, Newo.ai's lowest plan comes to $449 a month on its published prices. Of the 67 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 54 cost less (the lowest, RingReady, $39) and 13 cost more. Across every kind of product, 80 of 106 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Newo.ai](https://aireceptionists.cc/receptionists/newo-ai/alternatives).
 
-### Is Newo.ai or Goodcall cheaper?
+### Is Newo.ai or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Goodcall costs less: $129 a month against $449 for Newo.ai, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [Goodcall vs Newo.ai, side by side](https://aireceptionists.cc/compare/goodcall-vs-newo-ai).
+At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $449 for Newo.ai, on their published prices (read Dec 24, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs Newo.ai, side by side](https://aireceptionists.cc/compare/frontivo-vs-newo-ai).
 
-### Is Newo.ai or Nextiva XBert cheaper?
+### Is Newo.ai or My AI Front Desk cheaper?
 
-At 300 calls a month of about 3 minutes, Nextiva XBert costs less: $298 a month against $449 for Newo.ai, on their published prices (read Dec 24, 2026 and Dec 24, 2026). At another volume the order can change. [Newo.ai vs Nextiva XBert, side by side](https://aireceptionists.cc/compare/newo-ai-vs-nextiva).
+At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $274 a month against $449 for Newo.ai, on their published prices (read Dec 24, 2026 and Nov 30, 2026). At another volume the order can change. [My AI Front Desk vs Newo.ai, side by side](https://aireceptionists.cc/compare/my-ai-front-desk-vs-newo-ai).
 
 ### Does Newo.ai have a free trial?
 
@@ -69,11 +69,11 @@ Newo.ai says it connects to Practice software, calendars, CRM and field service,
 
 ### What kinds of business is Newo.ai for?
 
-Newo.ai names 6 trades on its own pages: dental offices, medical practices, home service businesses, gyms and fitness studios, hotels and inns and restaurants. It also sells to any small business.
+Newo.ai names 7 trades on its own pages: dental offices, medical practices, home service businesses, gyms and fitness studios, hotels and inns, financial advisors and restaurants. It also sells to any small business.
 
 ### What are the alternatives to Newo.ai?
 
-159 other AI receptionists and answering services serve the same trades or any small business. Newo.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+164 other AI receptionists and answering services serve the same trades or any small business. Newo.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

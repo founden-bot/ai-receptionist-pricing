@@ -25,10 +25,10 @@ What 300 calls a month cost at QuoteIQ cannot be worked out from its pages. The 
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Google Calendar |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar |
-| [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $349 | Google Calendar |
 | [Local Call AI](https://aireceptionists.cc/receptionists/local-call-ai) | $525 | Google Calendar |
 
 ## More about QuoteIQ
@@ -67,7 +67,7 @@ QuoteIQ names 23 trades on its own pages: HVAC contractors, plumbers, electricia
 
 ### What are the alternatives to QuoteIQ?
 
-144 other AI receptionists and answering services serve the same trades or any small business. QuoteIQ alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+146 other AI receptionists and answering services serve the same trades or any small business. QuoteIQ alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

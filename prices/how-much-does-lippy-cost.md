@@ -31,11 +31,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Clio, Open Dental, athenahealth, eClinicalWorks |
-| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, Clio, HubSpot, Jobber |
+| [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Clio, Calendly, Google Calendar, Microsoft Outlook |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Calendly, Google Calendar, Housecall Pro, Jobber |
-| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Google Calendar, Calendly, Housecall Pro, athenahealth |
-| [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Google Calendar, Calendly, Open Dental, athenahealth |
+| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, Clio, HubSpot, Jobber |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | HubSpot, GoHighLevel, Google Calendar, Microsoft Outlook |
+| [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $409 | Google Calendar, Microsoft Outlook, HubSpot, GoHighLevel |
 
 ## More about Lippy
 
@@ -45,15 +45,15 @@ Lippy's lowest published plan, Solo, is $185 a month, $2,220 a year; billed annu
 
 ### Is Lippy cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Lippy's lowest plan comes to $450 a month on its published prices. Of the 67 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 54 cost less (the lowest, RingReady, $39) and 13 cost more. Across every kind of product, 84 of 109 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Lippy](https://aireceptionists.cc/receptionists/lippy/alternatives).
-
-### Is Lippy or Call Agent AI cheaper?
-
-At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $450 for Lippy, on their published prices (read Dec 20, 2026 and Dec 8, 2026). At another volume the order can change. [Call Agent AI vs Lippy, side by side](https://aireceptionists.cc/compare/callagentai-vs-lippy).
+At 300 calls a month of about 3 minutes, Lippy's lowest plan comes to $450 a month on its published prices. Of the 68 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 55 cost less (the lowest, RingReady, $39) and 13 cost more. Across every kind of product, 86 of 111 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Lippy](https://aireceptionists.cc/receptionists/lippy/alternatives).
 
 ### Is Lippy or Frontivo.io cheaper?
 
 At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $450 for Lippy, on their published prices (read Dec 20, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs Lippy, side by side](https://aireceptionists.cc/compare/frontivo-vs-lippy).
+
+### Is Lippy or RingReady cheaper?
+
+At 300 calls a month of about 3 minutes, RingReady costs less: $39 a month against $450 for Lippy, on their published prices (read Dec 20, 2026 and Dec 8, 2026). At another volume the order can change. [Lippy vs RingReady, side by side](https://aireceptionists.cc/compare/lippy-vs-ringready).
 
 ### Does Lippy have a free trial?
 
@@ -73,11 +73,11 @@ Lippy says it connects to Open Dental, Dentrix, Eaglesoft, Curve Dental, Weave, 
 
 ### What kinds of business is Lippy for?
 
-Lippy names 8 trades on its own pages: dental offices, medical practices, HVAC contractors, home service businesses, law firms, salons and spas, auto repair shops and real estate agents. It also sells to any small business.
+Lippy names 37 trades on its own pages: dental offices, medical practices, med spas, HVAC contractors, plumbers, electricians, roofers, home service businesses, pest control companies, landscaping and lawn care companies, locksmiths, garage door companies, cleaning companies, junk removal companies, solar installers, flooring companies, tree service companies, therapists and counselors, contractors and remodelers, appliance repair companies, handyman services, moving companies, towing companies, pool service companies, chiropractors, law firms, salons and spas, veterinary clinics, auto repair shops, accounting firms, funeral homes, physical therapy clinics, mortgage brokers, barbershops, real estate agents, property managers and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to Lippy?
 
-167 other AI receptionists and answering services serve the same trades or any small business. Lippy alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+174 other AI receptionists and answering services serve the same trades or any small business. Lippy alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

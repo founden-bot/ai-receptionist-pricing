@@ -22,6 +22,18 @@ Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fe
 | 300 | $246 | Growth: $114 a month with 300 minutes included, plus 600 extra minutes at $0.22 |
 | 600 | $397 | Scale: $254 a month with 700 minutes included, plus 1,100 extra minutes at $0.13 |
 
+## Closest ones that cost less for the same month
+
+The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $154 | None of the same |
+| [Aira](https://aireceptionists.cc/receptionists/aira) | $160 | None of the same |
+| [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | None of the same |
+| [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | None of the same |
+| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | None of the same |
+
 ## More about Alayic
 
 ### How much does Alayic cost a year?
@@ -30,15 +42,15 @@ Alayic's lowest published plan, Pay As You Go, is $3 a month, $36 a year. At 300
 
 ### Is Alayic cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Alayic's lowest plan comes to $246 a month on its published prices. Of the 53 other AI receptionists that serve any small business whose prices can be worked out at that volume, 32 cost less (the lowest, RingReady, $39) and 21 cost more. Across every kind of product, 47 of 90 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Alayic](https://aireceptionists.cc/receptionists/alayic/alternatives).
+At 300 calls a month of about 3 minutes, Alayic's lowest plan comes to $246 a month on its published prices. Of the 53 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 32 cost less (the lowest, RingReady, $39) and 21 cost more. Across every kind of product, 47 of 90 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Alayic](https://aireceptionists.cc/receptionists/alayic/alternatives).
 
 ### Is Alayic or AgentZap cheaper?
 
 At 300 calls a month of about 3 minutes, Alayic costs less: $246 a month against $633 for AgentZap, on their published prices (read Dec 12, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Alayic, side by side](https://aireceptionists.cc/compare/agentzap-vs-alayic).
 
-### Is Alayic or AI Phone 360 cheaper?
+### Is Alayic or Aira cheaper?
 
-At 300 calls a month of about 3 minutes, Alayic costs less: $246 a month against $266 for AI Phone 360, on their published prices (read Dec 12, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs Alayic, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-alayic).
+At 300 calls a month of about 3 minutes, Aira costs less: $160 a month against $246 for Alayic, on their published prices (read Dec 12, 2026 and Dec 8, 2026). At another volume the order can change. [Aira vs Alayic, side by side](https://aireceptionists.cc/compare/aira-vs-alayic).
 
 ### Does Alayic have a free trial?
 
@@ -50,7 +62,7 @@ The pages of Alayic we read say nothing about HIPAA or a business associate agre
 
 ### What kinds of business is Alayic for?
 
-Alayic sells to any small business and names no trade in particular.
+Alayic names one trade on its own pages: hotels and inns. It also sells to any small business.
 
 ### What are the alternatives to Alayic?
 

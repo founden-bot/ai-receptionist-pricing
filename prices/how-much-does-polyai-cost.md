@@ -36,9 +36,9 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, Calendly, HubSpot |
-| [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | Google Calendar, HubSpot, Salesforce |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Dentrix, ModMed, Google Calendar, Microsoft Outlook |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $154 | Google Calendar, Calendly, HubSpot, Salesforce |
+| [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Calendly, Google Calendar, Microsoft Outlook |
 | [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | Google Calendar, Microsoft Outlook, Calendly, HubSpot |
 
 ## More about PolyAI
@@ -49,15 +49,15 @@ PolyAI's lowest published plan, Essentials, is $49 a month, $588 a year. At 300 
 
 ### Is PolyAI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, PolyAI's lowest plan comes to $199 a month on its published prices. Of the 10 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 9 cost less (the lowest, Millis AI, $18) and 1 cost more. Across every kind of product, 37 of 95 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than PolyAI](https://aireceptionists.cc/receptionists/polyai/alternatives).
+At 300 calls a month of about 3 minutes, PolyAI's lowest plan comes to $199 a month on its published prices. Of the 10 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 9 cost less (the lowest, Millis AI, $18) and 1 cost more. Across every kind of product, 37 of 97 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than PolyAI](https://aireceptionists.cc/receptionists/polyai/alternatives).
 
-### Is PolyAI or CloudTalk AI Receptionist cheaper?
+### Is PolyAI or Aira cheaper?
 
-At 300 calls a month of about 3 minutes, PolyAI costs less: $199 a month against $239 for CloudTalk AI Receptionist, on their published prices (read Dec 8, 2026 and Dec 24, 2026). At another volume the order can change. [CloudTalk AI Receptionist vs PolyAI, side by side](https://aireceptionists.cc/compare/cloudtalk-vs-polyai).
+At 300 calls a month of about 3 minutes, Aira costs less: $160 a month against $199 for PolyAI, on their published prices (read Dec 8, 2026 and Dec 8, 2026). At another volume the order can change. [Aira vs PolyAI, side by side](https://aireceptionists.cc/compare/aira-vs-polyai).
 
-### Is PolyAI or Goodcall cheaper?
+### Is PolyAI or Bland AI cheaper?
 
-At 300 calls a month of about 3 minutes, Goodcall costs less: $129 a month against $199 for PolyAI, on their published prices (read Dec 8, 2026 and Dec 23, 2026). At another volume the order can change. [Goodcall vs PolyAI, side by side](https://aireceptionists.cc/compare/goodcall-vs-polyai).
+At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $199 for PolyAI, on their published prices (read Dec 8, 2026 and Dec 24, 2026). At another volume the order can change. [Bland AI vs PolyAI, side by side](https://aireceptionists.cc/compare/bland-ai-vs-polyai).
 
 ### Does PolyAI have a free trial?
 
@@ -77,11 +77,11 @@ PolyAI says it connects to Google Calendar, Calendly, Gmail, Google Drive, Slack
 
 ### What kinds of business is PolyAI for?
 
-PolyAI names 3 trades on its own pages: medical practices, hotels and inns and restaurants. It also sells to any small business.
+PolyAI names 4 trades on its own pages: medical practices, therapists and counselors, hotels and inns and restaurants. It also sells to any small business.
 
 ### What are the alternatives to PolyAI?
 
-139 other AI receptionists and answering services serve the same trades or any small business. PolyAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+142 other AI receptionists and answering services serve the same trades or any small business. PolyAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

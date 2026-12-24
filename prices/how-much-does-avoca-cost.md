@@ -8,11 +8,11 @@ What 300 calls a month cost at Avoca cannot be worked out from its pages. The 5 
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | $299 | HubSpot |
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | Jobber |
 | [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) | $1,161 | None of the same |
+| [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) | $1,185 | None of the same |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | ServiceTitan, Jobber, Workiz, Google Calendar |
-| [Posh Virtual Receptionists](https://aireceptionists.cc/receptionists/posh) | $1,755 | HubSpot |
+| [PATLive](https://aireceptionists.cc/receptionists/patlive) | $1,475 | Google Calendar, Jobber |
 
 ## More about Avoca
 
@@ -34,11 +34,11 @@ Avoca says it connects to ServiceTitan, Jobber, Workiz, Tekmetric, Shopmonkey, G
 
 ### What kinds of business is Avoca for?
 
-Avoca names 8 trades on its own pages: HVAC contractors, plumbers, electricians, roofers, home service businesses, pest control companies, garage door companies and water and fire restoration companies.
+Avoca names 10 trades on its own pages: HVAC contractors, plumbers, electricians, roofers, home service businesses, pest control companies, garage door companies, water and fire restoration companies, pool service companies and car dealerships.
 
 ### What are the alternatives to Avoca?
 
-142 other AI receptionists and answering services serve the same trades. Avoca alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+144 other AI receptionists and answering services serve the same trades. Avoca alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

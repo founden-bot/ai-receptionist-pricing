@@ -8,11 +8,11 @@ What 300 calls a month cost at Twine cannot be worked out from its pages. The 5 
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Zapier |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Zapier |
+| [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $146 | Zapier |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Zapier |
-| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Zapier |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | Zapier |
 
 ## More about Twine
 
@@ -38,7 +38,7 @@ Twine names 4 trades on its own pages: home service businesses, law firms, salon
 
 ### What are the alternatives to Twine?
 
-151 other AI receptionists and answering services serve the same trades or any small business. Twine alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+153 other AI receptionists and answering services serve the same trades or any small business. Twine alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

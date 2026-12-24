@@ -16,11 +16,11 @@ What 300 calls a month cost at Popmenu AI Answering cannot be worked out from it
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | None of the same |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | None of the same |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | None of the same |
 | [VirtualPBX](https://aireceptionists.cc/receptionists/virtualpbx) | $99 | None of the same |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | None of the same |
-| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | None of the same |
 
 ## More about Popmenu AI Answering
 

@@ -28,11 +28,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | None of the same |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | None of the same |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | None of the same |
-| [VirtualPBX](https://aireceptionists.cc/receptionists/virtualpbx) | $99 | None of the same |
-| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | None of the same |
 | [Maple](https://aireceptionists.cc/receptionists/maple) | $150 | OpenTable |
+| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | OpenTable |
 
 ## More about Yelp Host
 
@@ -52,9 +52,9 @@ At 300 calls a month of about 3 minutes, Yelp Host's lowest plan comes to $249 a
 
 At 300 calls a month of about 3 minutes, Yelp Host costs less: $249 a month against $266 for AI Phone 360, on their published prices (read Dec 8, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs Yelp Host, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-yelp-host).
 
-### Is Yelp Host or AutomateNexus Voice cheaper?
+### Is Yelp Host or AI Recepts cheaper?
 
-At 300 calls a month of about 3 minutes, AutomateNexus Voice costs less: $89 a month against $249 for Yelp Host, on their published prices (read Dec 8, 2026 and Dec 23, 2026). At another volume the order can change. [AutomateNexus Voice vs Yelp Host, side by side](https://aireceptionists.cc/compare/automatenexus-voice-vs-yelp-host).
+At 300 calls a month of about 3 minutes, AI Recepts costs less: $219 a month against $249 for Yelp Host, on their published prices (read Dec 8, 2026 and Dec 21, 2026). At another volume the order can change. [AI Recepts vs Yelp Host, side by side](https://aireceptionists.cc/compare/ai-recepts-vs-yelp-host).
 
 ### Does Yelp Host have a free trial?
 

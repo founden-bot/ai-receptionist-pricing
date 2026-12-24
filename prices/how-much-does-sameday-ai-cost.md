@@ -27,10 +27,10 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | None of the same |
-| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Jobber, Housecall Pro |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | ServiceTitan, Jobber |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Housecall Pro, Jobber, FieldPulse |
-| [Local Call AI](https://aireceptionists.cc/receptionists/local-call-ai) | $525 | Jobber |
+| [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Jobber, Housecall Pro |
+| [Call Crew](https://aireceptionists.cc/receptionists/call-crew) | $497 | ServiceTitan, Housecall Pro, Jobber, Service Fusion |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Housecall Pro, Jobber, Service Fusion, FieldPulse |
 
 ## More about Sameday AI
@@ -41,15 +41,15 @@ Sameday AI's lowest published plan, Launch, is $449 a month, $5,388 a year. At 3
 
 ### Is Sameday AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Sameday AI's lowest plan comes to $789 a month on its published prices. Of the 58 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 56 cost less (the lowest, RingReady, $39) and 2 cost more. Across every kind of product, 89 of 98 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Sameday AI](https://aireceptionists.cc/receptionists/sameday-ai/alternatives).
+At 300 calls a month of about 3 minutes, Sameday AI's lowest plan comes to $789 a month on its published prices. Of the 59 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 57 cost less (the lowest, RingReady, $39) and 2 cost more. Across every kind of product, 90 of 99 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Sameday AI](https://aireceptionists.cc/receptionists/sameday-ai/alternatives).
+
+### Is Sameday AI or CallSetter AI cheaper?
+
+At 300 calls a month of about 3 minutes, CallSetter AI costs less: $587 a month against $789 for Sameday AI, on their published prices (read Nov 30, 2026 and Dec 23, 2026). At another volume the order can change. [CallSetter AI vs Sameday AI, side by side](https://aireceptionists.cc/compare/callsetter-ai-vs-sameday-ai).
 
 ### Is Sameday AI or Marlie AI cheaper?
 
 At 300 calls a month of about 3 minutes, Marlie AI costs less: $199 a month against $789 for Sameday AI, on their published prices (read Nov 30, 2026 and Dec 1, 2026). At another volume the order can change. [Marlie AI vs Sameday AI, side by side](https://aireceptionists.cc/compare/marlie-ai-vs-sameday-ai).
-
-### Is Sameday AI or Jodie cheaper?
-
-At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $789 for Sameday AI, on their published prices (read Nov 30, 2026 and Dec 23, 2026). At another volume the order can change. [Jodie vs Sameday AI, side by side](https://aireceptionists.cc/compare/jodie-vs-sameday-ai).
 
 ### Does Sameday AI have a free trial?
 
@@ -73,7 +73,7 @@ Sameday AI names 12 trades on its own pages: HVAC contractors, plumbers, electri
 
 ### What are the alternatives to Sameday AI?
 
-142 other AI receptionists and answering services serve the same trades. Sameday AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+143 other AI receptionists and answering services serve the same trades. Sameday AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

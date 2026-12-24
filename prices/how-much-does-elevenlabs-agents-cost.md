@@ -41,15 +41,15 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Is ElevenLabs Agents cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, ElevenLabs Agents' lowest plan comes to $72 a month on its published prices. Of the 10 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 2 cost less (the lowest, Millis AI, $18) and 8 cost more. Across every kind of product, 7 of 96 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than ElevenLabs Agents](https://aireceptionists.cc/receptionists/elevenlabs-agents/alternatives).
+At 300 calls a month of about 3 minutes, ElevenLabs Agents' lowest plan comes to $72 a month on its published prices. Of the 10 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 2 cost less (the lowest, Millis AI, $18) and 8 cost more. Across every kind of product, 7 of 101 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than ElevenLabs Agents](https://aireceptionists.cc/receptionists/elevenlabs-agents/alternatives).
 
 ### Is ElevenLabs Agents or AgentZap cheaper?
 
 At 300 calls a month of about 3 minutes, ElevenLabs Agents costs less: $72 a month against $633 for AgentZap, on their published prices (read Nov 30, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs ElevenLabs Agents, side by side](https://aireceptionists.cc/compare/agentzap-vs-elevenlabs-agents).
 
-### Is ElevenLabs Agents or AI Phone 360 cheaper?
+### Is ElevenLabs Agents or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, ElevenLabs Agents costs less: $72 a month against $266 for AI Phone 360, on their published prices (read Nov 30, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs ElevenLabs Agents, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-elevenlabs-agents).
+At 300 calls a month of about 3 minutes, ElevenLabs Agents costs less: $72 a month against $409 for Frontivo.io, on their published prices (read Nov 30, 2026 and Dec 13, 2026). At another volume the order can change. [ElevenLabs Agents vs Frontivo.io, side by side](https://aireceptionists.cc/compare/elevenlabs-agents-vs-frontivo).
 
 ### Does ElevenLabs Agents have a free trial?
 
@@ -73,11 +73,11 @@ ElevenLabs Agents says it connects to Cal.com, HubSpot, Zendesk, Zapier, Twilio 
 
 ### What kinds of business is ElevenLabs Agents for?
 
-ElevenLabs Agents names 4 trades on its own pages: medical practices, law firms, auto repair shops and real estate agents. It also sells to any small business.
+ElevenLabs Agents names 7 trades on its own pages: medical practices, plumbers, law firms, auto repair shops, hotels and inns, real estate agents and property managers. It also sells to any small business.
 
 ### What are the alternatives to ElevenLabs Agents?
 
-139 other AI receptionists and answering services serve the same trades or any small business. ElevenLabs Agents alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+154 other AI receptionists and answering services serve the same trades or any small business. ElevenLabs Agents alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

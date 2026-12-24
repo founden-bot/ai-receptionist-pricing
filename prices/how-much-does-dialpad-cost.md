@@ -22,10 +22,10 @@ What 300 calls a month cost at Dialpad cannot be worked out from its pages. The 
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Clio, athenahealth, Google Calendar, HubSpot |
+| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, Clio, HubSpot, Zapier |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Google Calendar, Zoho CRM, Zapier, athenahealth |
 | [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $349 | Google Calendar, Zapier, HubSpot, Salesforce |
-| [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Google Calendar, athenahealth, Epic, Clio |
-| [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | HubSpot, Salesforce, Google Calendar, Clio |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Google Calendar, athenahealth, HubSpot, Salesforce |
 
 ## More about Dialpad
@@ -52,11 +52,11 @@ Dialpad says it connects to Salesforce, HubSpot, Zoho CRM, Zendesk, athenahealth
 
 ### What kinds of business is Dialpad for?
 
-Dialpad names 10 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, law firms, auto repair shops, car dealerships, hotels and inns, real estate agents and restaurants. It also sells to any small business.
+Dialpad names 12 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, law firms, auto repair shops, car dealerships, hotels and inns, real estate agents, restaurants, schools and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to Dialpad?
 
-169 other AI receptionists and answering services serve the same trades or any small business. Dialpad alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+171 other AI receptionists and answering services serve the same trades or any small business. Dialpad alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

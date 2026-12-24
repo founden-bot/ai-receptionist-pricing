@@ -23,10 +23,10 @@ What 300 calls a month cost at Hostie AI cannot be worked out from its pages. Th
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Square |
 | [Maple](https://aireceptionists.cc/receptionists/maple) | $150 | Square, OpenTable |
+| [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $154 | Square |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | OpenTable, Resy, SevenRooms |
-| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Square |
-| [Yelp Host](https://aireceptionists.cc/receptionists/yelp-host) | $249 | OpenTable |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | OpenTable, Resy, SevenRooms, Tock |
 
 ## More about Hostie AI

@@ -8,9 +8,9 @@ What 300 calls a month cost at LumiTalk cannot be worked out from its pages. The
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Square, HubSpot, Salesforce |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Follow Up Boss, Google Calendar, HubSpot, Salesforce |
-| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, HubSpot, GoHighLevel, Zoho CRM |
+| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | HubSpot, Zoho CRM, GoHighLevel, Google Calendar |
+| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Follow Up Boss, Square, Zoho CRM |
+| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, HubSpot, Follow Up Boss, Setmore |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | HubSpot, GoHighLevel, Salesforce, Google Calendar |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Google Calendar, Follow Up Boss, Square, HubSpot |
 
@@ -34,11 +34,11 @@ LumiTalk says it connects to Dentrix, Eaglesoft, Open Dental, Curve Dental, Dent
 
 ### What kinds of business is LumiTalk for?
 
-LumiTalk names 4 trades on its own pages: dental offices, home service businesses, law firms and real estate agents. It also sells to any small business.
+LumiTalk names 18 trades on its own pages: dental offices, HVAC contractors, plumbers, electricians, roofers, home service businesses, pest control companies, landscaping and lawn care companies, garage door companies, water and fire restoration companies, handyman services, law firms, auto repair shops, car dealerships, accounting firms, financial advisors, real estate agents and property managers. It also sells to any small business.
 
 ### What are the alternatives to LumiTalk?
 
-154 other AI receptionists and answering services serve the same trades or any small business. LumiTalk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+164 other AI receptionists and answering services serve the same trades or any small business. LumiTalk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

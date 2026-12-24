@@ -1,6 +1,6 @@
 # Best AI receptionist for therapists and counselors: real monthly bills compared (December 2026)
 
-**Short answer.** 76 AI receptionists and answering services say on their own pages that they serve therapists and counselors. For 300 calls a month, the lowest bills on a plan with a signed HIPAA agreement (BAA) are [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($140) and [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) ($144). If your bookings live in SimplePractice, start with the ones that connect to it directly: [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($184). If a caller must be able to reach a person outside your team, look at [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) ($530). On our identical test call, ElevenLabs Agents scored 98, CallSphere scored 75 and Call Agent AI scored 66 of 100.
+**Short answer.** 89 AI receptionists and answering services say on their own pages that they serve therapists and counselors. For 300 calls a month, the lowest bills on a plan with a signed HIPAA agreement (BAA) are [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($140) and [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) ($144). If your bookings live in SimplePractice, start with the ones that connect to it directly: [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($184). If a caller must be able to reach a person outside your team, look at [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) ($530). On our identical test call, ElevenLabs Agents scored 98, OrangeChat scored 95 and CallSphere scored 75 of 100.
 
 A therapy practice's phone is new clients asking whether you have openings and take their insurance, current clients moving a session, and the occasional caller in crisis who must reach help at once. Most therapists are in session when it rings.
 
@@ -11,17 +11,19 @@ A therapy practice's phone is new clients asking whether you have openings and t
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $49 | $89 | $179 | A wider trade |  |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $140 | $140 | $140 | A wider trade | athenahealth |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $120 | $144 | $234 | A wider trade |  |
-| [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $64 | $154 | $289 | A wider trade | SimplePractice |
+| [OrangeChat](https://aireceptionists.cc/receptionists/orangechat) | $74 | $149 | $299 | A wider trade |  |
+| [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $64 | $154 | $289 | Yes | SimplePractice |
 | [NeverClosed.AI](https://aireceptionists.cc/receptionists/neverclosed-ai) | $250 | $250 | $250 | A wider trade |  |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $124 | $274 | $499 | Yes |  |
+| [Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute) | $173 | $296 | $521 | Yes |  |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $289 | $389 |  | A wider trade | Tebra, athenahealth |
 | [Newo.ai](https://aireceptionists.cc/receptionists/newo-ai) | $175 | $449 | $899 | A wider trade |  |
 | [Phone.com AI Receptionist](https://aireceptionists.cc/receptionists/phone-com) | $168 | $468 | $918 | A wider trade |  |
 | [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) | $199 | $530 | $944 | A wider trade |  |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $237 | $633 | $1,109 | Yes | Jane, Tebra, athenahealth |
-| [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $495 | $995 | $1,495 | A wider trade | Jane, athenahealth |
+| [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $495 | $995 | $1,495 | Yes | Jane, athenahealth |
 
-64 do not state a BAA or do not publish a price. All of them, with free trials and what each books into: [aireceptionists.cc/for/therapists](https://aireceptionists.cc/for/therapists).
+75 do not state a BAA or do not publish a price. All of them, with free trials and what each books into: [aireceptionists.cc/for/therapists](https://aireceptionists.cc/for/therapists).
 
 ## By the software you already use
 

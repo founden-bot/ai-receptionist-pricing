@@ -47,13 +47,13 @@ Moneypenny's lowest published plan, AI Receptionist 50 calls, is $99 a month, $1
 
 At 300 calls a month of about 3 minutes, Moneypenny's lowest plan comes to $530 a month on its published prices. Of the 6 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, ReceptionHQ, $270) and 3 cost more. Across every kind of product, 90 of 107 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Moneypenny](https://aireceptionists.cc/receptionists/moneypenny/alternatives).
 
-### Is Moneypenny or Rosie cheaper?
+### Is Moneypenny or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Rosie costs less: $149 a month against $530 for Moneypenny, on their published prices (read Dec 8, 2026 and Dec 24, 2026). At another volume the order can change. [Moneypenny vs Rosie, side by side](https://aireceptionists.cc/compare/moneypenny-vs-rosie).
+At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $530 for Moneypenny, on their published prices (read Dec 8, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs Moneypenny, side by side](https://aireceptionists.cc/compare/frontivo-vs-moneypenny).
 
-### Is Moneypenny or Call Agent AI cheaper?
+### Is Moneypenny or My AI Front Desk cheaper?
 
-At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $530 for Moneypenny, on their published prices (read Dec 8, 2026 and Dec 8, 2026). At another volume the order can change. [Call Agent AI vs Moneypenny, side by side](https://aireceptionists.cc/compare/callagentai-vs-moneypenny).
+At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $274 a month against $530 for Moneypenny, on their published prices (read Dec 8, 2026 and Nov 30, 2026). At another volume the order can change. [Moneypenny vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/moneypenny-vs-my-ai-front-desk).
 
 ### Does Moneypenny have a free trial?
 
@@ -81,7 +81,7 @@ Moneypenny names 13 trades on its own pages: dental offices, medical practices, 
 
 ### What are the alternatives to Moneypenny?
 
-166 other AI receptionists and answering services serve the same trades or any small business. Moneypenny alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+167 other AI receptionists and answering services serve the same trades or any small business. Moneypenny alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

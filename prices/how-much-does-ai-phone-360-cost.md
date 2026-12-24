@@ -28,8 +28,8 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | HubSpot, Google Calendar |
-| [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | Google Calendar, HubSpot, Salesforce |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, HubSpot, Salesforce |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, HubSpot, Salesforce, Zendesk |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | HubSpot |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, HubSpot |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Zendesk |
@@ -70,11 +70,11 @@ AI Phone 360 says it connects to Google Calendar, HubSpot, Salesforce, Shopify, 
 
 ### What kinds of business is AI Phone 360 for?
 
-AI Phone 360 names 12 trades on its own pages: dental offices, medical practices, med spas, HVAC contractors, plumbers, roofers, law firms, salons and spas, veterinary clinics, auto repair shops, real estate agents and restaurants. It also sells to any small business.
+AI Phone 360 names 13 trades on its own pages: dental offices, medical practices, med spas, HVAC contractors, plumbers, roofers, law firms, salons and spas, veterinary clinics, auto repair shops, real estate agents, property managers and restaurants. It also sells to any small business.
 
 ### What are the alternatives to AI Phone 360?
 
-179 other AI receptionists and answering services serve the same trades or any small business. AI Phone 360 alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+180 other AI receptionists and answering services serve the same trades or any small business. AI Phone 360 alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

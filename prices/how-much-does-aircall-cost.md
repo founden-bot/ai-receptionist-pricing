@@ -35,8 +35,8 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | --- | ---: | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Calendly, Jobber, HubSpot, Salesforce |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Jobber, Calendly, HubSpot, Salesforce |
-| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Calendly, Jobber, HubSpot, GoHighLevel |
-| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Calendly, Jobber, Zendesk, Slack |
+| [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $154 | Calendly, HubSpot, Salesforce, Zendesk |
+| [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | Calendly, HubSpot, Salesforce, Zendesk |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | HubSpot, Jobber, Calendly, Salesforce |
 
 ## More about Aircall AI Receptionist
@@ -51,15 +51,15 @@ Aircall AI Receptionist's lowest published plan, AI Voice Agents: standalone, fr
 
 ### Is Aircall AI Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Aircall AI Receptionist's lowest plan comes to $250 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 6 cost less (the lowest, Allo AI Receptionist, $90) and 7 cost more. Across every kind of product, 50 of 92 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Aircall AI Receptionist](https://aireceptionists.cc/receptionists/aircall/alternatives).
+At 300 calls a month of about 3 minutes, Aircall AI Receptionist's lowest plan comes to $250 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 6 cost less (the lowest, Allo AI Receptionist, $90) and 7 cost more. Across every kind of product, 50 of 94 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Aircall AI Receptionist](https://aireceptionists.cc/receptionists/aircall/alternatives).
 
-### Is Aircall AI Receptionist or AgentZap cheaper?
+### Is Aircall AI Receptionist or Aira cheaper?
 
-At 300 calls a month of about 3 minutes, Aircall AI Receptionist costs less: $250 a month against $633 for AgentZap, on their published prices (read Dec 22, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Aircall AI Receptionist, side by side](https://aireceptionists.cc/compare/agentzap-vs-aircall).
+At 300 calls a month of about 3 minutes, Aira costs less: $160 a month against $250 for Aircall AI Receptionist, on their published prices (read Dec 22, 2026 and Dec 8, 2026). At another volume the order can change. [Aira vs Aircall AI Receptionist, side by side](https://aireceptionists.cc/compare/aira-vs-aircall).
 
-### Is Aircall AI Receptionist or CloudTalk AI Receptionist cheaper?
+### Is Aircall AI Receptionist or Bland AI cheaper?
 
-At 300 calls a month of about 3 minutes, CloudTalk AI Receptionist costs less: $239 a month against $250 for Aircall AI Receptionist, on their published prices (read Dec 22, 2026 and Dec 24, 2026). At another volume the order can change. [Aircall AI Receptionist vs CloudTalk AI Receptionist, side by side](https://aireceptionists.cc/compare/aircall-vs-cloudtalk).
+At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $250 for Aircall AI Receptionist, on their published prices (read Dec 22, 2026 and Dec 24, 2026). At another volume the order can change. [Aircall AI Receptionist vs Bland AI, side by side](https://aireceptionists.cc/compare/aircall-vs-bland-ai).
 
 ### Does Aircall AI Receptionist have a free trial?
 
@@ -79,11 +79,11 @@ Aircall AI Receptionist says it connects to HubSpot, Salesforce, Calendly, Zende
 
 ### What kinds of business is Aircall AI Receptionist for?
 
-Aircall AI Receptionist names 3 trades on its own pages: medical practices, hotels and inns and real estate agents. It also sells to any small business.
+Aircall AI Receptionist names 4 trades on its own pages: medical practices, hotels and inns, real estate agents and nonprofits. It also sells to any small business.
 
 ### What are the alternatives to Aircall AI Receptionist?
 
-130 other AI receptionists and answering services serve the same trades or any small business. Aircall AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+133 other AI receptionists and answering services serve the same trades or any small business. Aircall AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

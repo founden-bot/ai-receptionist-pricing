@@ -58,7 +58,7 @@ Ooma AI Receptionist names 2 trades on its own pages: medical practices and prop
 
 ### What are the alternatives to Ooma AI Receptionist?
 
-131 other AI receptionists and answering services serve the same trades or any small business. Ooma AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+134 other AI receptionists and answering services serve the same trades or any small business. Ooma AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

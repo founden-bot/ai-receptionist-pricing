@@ -34,9 +34,9 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | --- | ---: | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Square |
 | [Maple](https://aireceptionists.cc/receptionists/maple) | $150 | Toast, Square, Clover |
+| [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $154 | Square, Google Calendar |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Square |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Google Calendar, Square, Clover |
-| [VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet) | $299 | Google Calendar, Square |
 
 ## More about RingFoods
 
@@ -52,9 +52,9 @@ At 300 calls a month of about 3 minutes, RingFoods' lowest plan comes to $300 a 
 
 At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266 a month against $300 for RingFoods, on their published prices (read Dec 21, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs RingFoods, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-ringfoods).
 
-### Is RingFoods or AutomateNexus Voice cheaper?
+### Is RingFoods or AI Recepts cheaper?
 
-At 300 calls a month of about 3 minutes, AutomateNexus Voice costs less: $89 a month against $300 for RingFoods, on their published prices (read Dec 21, 2026 and Dec 23, 2026). At another volume the order can change. [AutomateNexus Voice vs RingFoods, side by side](https://aireceptionists.cc/compare/automatenexus-voice-vs-ringfoods).
+At 300 calls a month of about 3 minutes, AI Recepts costs less: $219 a month against $300 for RingFoods, on their published prices (read Dec 21, 2026 and Dec 21, 2026). At another volume the order can change. [AI Recepts vs RingFoods, side by side](https://aireceptionists.cc/compare/ai-recepts-vs-ringfoods).
 
 ### Does RingFoods have a free trial?
 

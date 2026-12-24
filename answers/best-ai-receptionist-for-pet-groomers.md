@@ -1,6 +1,6 @@
 # Best AI receptionist for pet groomers: real monthly bills compared (December 2026)
 
-**Short answer.** 8 AI receptionists and answering services say on their own pages that they serve pet groomers. For 300 calls a month, the lowest bills are [Clara](https://aireceptionists.cc/receptionists/clara) ($40), [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49) and [BarkReply](https://aireceptionists.cc/receptionists/barkreply) ($99). If your bookings live in Square Appointments, start with the ones that connect to it directly: [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150) and [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160).
+**Short answer.** 17 AI receptionists and answering services say on their own pages that they serve pet groomers. For 300 calls a month, the lowest bills are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Clara](https://aireceptionists.cc/receptionists/clara) ($40) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49). If your bookings live in Square Appointments, start with the ones that connect to it directly: [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150) and [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160).
 
 A groomer's calls are owners booking or moving a groom, asking what a breed costs and when their dog will be ready, mostly while both hands are on a dog. A new client who reaches voicemail usually books with the next groomer on the list.
 
@@ -8,15 +8,23 @@ A groomer's calls are owners booking or moving a groom, asking what a breed cost
 
 | Receptionist | 100 calls | 300 calls | 600 calls | Names pet groomers? | Connects directly to |
 | --- | ---: | ---: | ---: | --- | --- |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | $39 | $39 | Yes | Zapier |
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | $40 | $40 | Yes |  |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | $49 | $49 | Yes | Google Calendar, Zapier |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $30 | $50 | $281 | Yes | Square Appointments, Google Calendar, Calendly |
 | [BarkReply](https://aireceptionists.cc/receptionists/barkreply) | $99 | $99 | $99 | Yes |  |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | $149 | $299 | Yes | Google Calendar, Calendly, Zapier |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $70 | $160 | $299 | Yes | Square Appointments, Google Calendar, Calendly |
 | [AI-Receptionist.com](https://aireceptionists.cc/receptionists/ai-receptionist-com) | $64 | $199 | $399 | Yes | Google Calendar |
+| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $67 | $199 | $399 | Yes | Square Appointments, Google Calendar, Calendly |
+| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | $199 | $199 | Yes | Square Appointments, Google Calendar, Calendly |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $124 | $274 | $499 | Yes | Google Calendar, Zapier |
+| [Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai) | $164 | $314 | $429 | Yes | Google Calendar |
 | [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $135 | $349 | $629 | Yes | Google Calendar, Zapier |
+| [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $162 | $409 |  | Yes | Google Calendar |
+| [VantaWeb](https://aireceptionists.cc/receptionists/vantaweb) | $168 | $414 | $783 | Yes | Google Calendar |
 
-1 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/pet-groomers](https://aireceptionists.cc/for/pet-groomers).
+1 more have a published price. 1 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/pet-groomers](https://aireceptionists.cc/for/pet-groomers).
 
 ## By the software you already use
 

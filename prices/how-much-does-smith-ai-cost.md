@@ -46,13 +46,13 @@ Smith.ai's lowest published plan, AI-first Basic, is $50 a month, $600 a year. A
 
 At 300 calls a month of about 3 minutes, Smith.ai's lowest plan comes to $500 a month on its published prices. Of the 6 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 2 cost less (the lowest, ReceptionHQ, $270) and 4 cost more. Across every kind of product, 87 of 106 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Smith.ai](https://aireceptionists.cc/receptionists/smith-ai/alternatives).
 
-### Is Smith.ai or Marlie AI cheaper?
+### Is Smith.ai or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Marlie AI costs less: $199 a month against $500 for Smith.ai, on their published prices (read Dec 21, 2026 and Dec 1, 2026). At another volume the order can change. [Marlie AI vs Smith.ai, side by side](https://aireceptionists.cc/compare/marlie-ai-vs-smith-ai).
+At 300 calls a month of about 3 minutes, Smith.ai costs less: $500 a month against $633 for AgentZap, on their published prices (read Dec 21, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Smith.ai, side by side](https://aireceptionists.cc/compare/agentzap-vs-smith-ai).
 
-### Is Smith.ai or Goodcall cheaper?
+### Is Smith.ai or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Goodcall costs less: $129 a month against $500 for Smith.ai, on their published prices (read Dec 21, 2026 and Dec 23, 2026). At another volume the order can change. [Goodcall vs Smith.ai, side by side](https://aireceptionists.cc/compare/goodcall-vs-smith-ai).
+At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $500 for Smith.ai, on their published prices (read Dec 21, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs Smith.ai, side by side](https://aireceptionists.cc/compare/frontivo-vs-smith-ai).
 
 ### Does Smith.ai have a free trial?
 
@@ -76,7 +76,7 @@ Smith.ai names 21 trades on its own pages: medical practices, HVAC contractors, 
 
 ### What are the alternatives to Smith.ai?
 
-165 other AI receptionists and answering services serve the same trades or any small business. Smith.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+166 other AI receptionists and answering services serve the same trades or any small business. Smith.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

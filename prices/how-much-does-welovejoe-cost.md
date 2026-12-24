@@ -26,7 +26,7 @@ What 300 calls a month cost at WeLoveJoe (Joe) cannot be worked out from its pag
 | [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | Google Calendar, Microsoft Outlook, HubSpot, Salesforce |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, HubSpot, Zapier, Microsoft Outlook |
 | [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $349 | Google Calendar, Zapier, Make, Microsoft Outlook |
-| [Intercom Fin Voice](https://aireceptionists.cc/receptionists/intercom) | $598 | Salesforce, HubSpot, Slack, ClickUp |
+| [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Google Calendar, Microsoft Outlook, HubSpot, Salesforce |
 
 ## More about WeLoveJoe (Joe)
 
@@ -56,7 +56,7 @@ WeLoveJoe (Joe) names one trade on its own pages: home service businesses. It al
 
 ### What are the alternatives to WeLoveJoe (Joe)?
 
-137 other AI receptionists and answering services serve the same trades or any small business. WeLoveJoe (Joe) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+138 other AI receptionists and answering services serve the same trades or any small business. WeLoveJoe (Joe) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

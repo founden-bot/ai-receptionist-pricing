@@ -18,7 +18,7 @@ What 300 calls a month cost at Slang AI cannot be worked out from its pages. The
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | None of the same |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | None of the same |
 | [Maple](https://aireceptionists.cc/receptionists/maple) | $150 | OpenTable |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | OpenTable, SevenRooms |
 | [Yelp Host](https://aireceptionists.cc/receptionists/yelp-host) | $249 | OpenTable |

@@ -1,6 +1,6 @@
 # Best AI receptionist for med spas: real monthly bills compared (December 2026)
 
-**Short answer.** 50 AI receptionists and answering services say on their own pages that they serve med spas. For 300 calls a month, the lowest bills on a plan with a signed HIPAA agreement (BAA) are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($140), [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) ($144) and [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150). If your bookings live in Boulevard, start with the ones that connect to it directly: [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389). On our identical test call, CallPad scored 79 and Call Agent AI scored 66 of 100.
+**Short answer.** 64 AI receptionists and answering services say on their own pages that they serve med spas. For 300 calls a month, the lowest bills on a plan with a signed HIPAA agreement (BAA) are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($140), [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) ($144) and [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150). If your bookings live in Boulevard, start with the ones that connect to it directly: [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389). On our identical test call, CallPad scored 79, CallSphere scored 75 and Call Agent AI scored 66 of 100.
 
 Med spa calls are mostly consultations and price questions for treatments like injectables, laser and body contouring, from people comparing two or three clinics at once. The clinic that answers and books the consultation first usually wins the client.
 
@@ -8,14 +8,18 @@ Med spa calls are mostly consultations and price questions for treatments like i
 
 | Receptionist | 100 calls | 300 calls | 600 calls | Names med spas? | Connects directly to |
 | --- | ---: | ---: | ---: | --- | --- |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $140 | $140 | $140 | A wider trade |  |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $140 | $140 | $140 | Yes |  |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $120 | $144 | $234 | Yes |  |
 | [CallPad](https://aireceptionists.cc/receptionists/callpad) | $150 | $150 | $150 | Yes | Boulevard, Zenoti, Mindbody |
+| [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $64 | $154 | $289 | A wider trade |  |
 | [NeverClosed.AI](https://aireceptionists.cc/receptionists/neverclosed-ai) | $250 | $250 | $250 | A wider trade |  |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $124 | $274 | $499 | Yes |  |
+| [Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute) | $173 | $296 | $521 | A wider trade |  |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $289 | $389 |  | A wider trade | Boulevard, Mindbody |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $237 | $633 | $1,109 | Yes | Zenoti, Mindbody, Mangomint |
+| [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $495 | $995 | $1,495 | Yes |  |
 
-44 do not state a BAA or do not publish a price. All of them, with free trials and what each books into: [aireceptionists.cc/for/med-spas](https://aireceptionists.cc/for/med-spas).
+54 do not state a BAA or do not publish a price. All of them, with free trials and what each books into: [aireceptionists.cc/for/med-spas](https://aireceptionists.cc/for/med-spas).
 
 ## By the software you already use
 

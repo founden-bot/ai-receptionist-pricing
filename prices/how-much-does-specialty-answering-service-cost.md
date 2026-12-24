@@ -33,10 +33,10 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
+| [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) | $270 | None of the same |
 | [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | $299 | None of the same |
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | None of the same |
 | [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) | $530 | None of the same |
-| [Signius Communications](https://aireceptionists.cc/receptionists/signius) | $1,124 | None of the same |
 | [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) | $1,161 | None of the same |
 
 ## More about Specialty Answering Service
@@ -47,15 +47,15 @@ Specialty Answering Service's lowest published plan, Economy, is $44 a month, $5
 
 ### Is Specialty Answering Service cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Specialty Answering Service's lowest plan comes to $1,185 a month on its published prices. Of the 4 other live answering services that serve the same trades whose prices can be worked out at that volume, 2 cost less (the lowest, Signius Communications, $1,124) and 2 cost more. Across every kind of product, 104 of 108 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service/alternatives).
+At 300 calls a month of about 3 minutes, Specialty Answering Service's lowest plan comes to $1,185 a month on its published prices. Of the 4 other live answering services that serve the same trades whose prices can be worked out at that volume, 2 cost less (the lowest, Signius Communications, $1,124) and 2 cost more. Across every kind of product, 105 of 109 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service/alternatives).
+
+### Is Specialty Answering Service or Bland AI cheaper?
+
+At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $1,185 for Specialty Answering Service, on their published prices (read Dec 8, 2026 and Dec 24, 2026). At another volume the order can change. [Bland AI vs Specialty Answering Service, side by side](https://aireceptionists.cc/compare/bland-ai-vs-specialty-answering-service).
 
 ### Is Specialty Answering Service or Dialzara cheaper?
 
 At 300 calls a month of about 3 minutes, Dialzara costs less: $349 a month against $1,185 for Specialty Answering Service, on their published prices (read Dec 8, 2026 and Nov 30, 2026). At another volume the order can change. [Dialzara vs Specialty Answering Service, side by side](https://aireceptionists.cc/compare/dialzara-vs-specialty-answering-service).
-
-### Is Specialty Answering Service or Goodcall cheaper?
-
-At 300 calls a month of about 3 minutes, Goodcall costs less: $129 a month against $1,185 for Specialty Answering Service, on their published prices (read Dec 8, 2026 and Dec 23, 2026). At another volume the order can change. [Goodcall vs Specialty Answering Service, side by side](https://aireceptionists.cc/compare/goodcall-vs-specialty-answering-service).
 
 ### Does Specialty Answering Service have a free trial?
 
@@ -71,11 +71,11 @@ Specialty Answering Service's own pages say it dispatches the on-call tech and a
 
 ### What kinds of business is Specialty Answering Service for?
 
-Specialty Answering Service names 17 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, electricians, law firms, salons and spas, veterinary clinics, auto repair shops, car dealerships, accounting firms, hotels and inns, funeral homes, churches, real estate agents, property managers and nonprofits. It also sells to any small business.
+Specialty Answering Service names 26 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, electricians, roofers, pest control companies, landscaping and lawn care companies, locksmiths, cleaning companies, water and fire restoration companies, therapists and counselors, contractors and remodelers, law firms, salons and spas, veterinary clinics, auto repair shops, car dealerships, accounting firms, hotels and inns, funeral homes, churches, real estate agents, property managers, nonprofits and schools. It also sells to any small business.
 
 ### What are the alternatives to Specialty Answering Service?
 
-168 other AI receptionists and answering services serve the same trades or any small business. Specialty Answering Service alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+172 other AI receptionists and answering services serve the same trades or any small business. Specialty Answering Service alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

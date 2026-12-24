@@ -30,7 +30,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, HubSpot, Salesforce, GoHighLevel |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | Google Calendar, HubSpot, Salesforce, GoHighLevel |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, HubSpot, Salesforce, GoHighLevel |
-| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, HubSpot, GoHighLevel |
+| [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | HubSpot, GoHighLevel, Salesforce, Google Calendar |
 
 ## More about smrtPhone
 
@@ -40,15 +40,15 @@ smrtPhone's lowest published plan, Phone Receptionist + Standard seat, is $156 a
 
 ### Is smrtPhone cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, smrtPhone's lowest plan comes to $606 a month on its published prices. Of the 54 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 52 cost less (the lowest, RingReady, $39) and 2 cost more. Across every kind of product, 82 of 91 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than smrtPhone](https://aireceptionists.cc/receptionists/smrtphone/alternatives).
+At 300 calls a month of about 3 minutes, smrtPhone's lowest plan comes to $606 a month on its published prices. Of the 59 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 55 cost less (the lowest, RingReady, $39) and 4 cost more. Across every kind of product, 87 of 98 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than smrtPhone](https://aireceptionists.cc/receptionists/smrtphone/alternatives).
 
-### Is smrtPhone or AutomateNexus Voice cheaper?
+### Is smrtPhone or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, AutomateNexus Voice costs less: $89 a month against $606 for smrtPhone, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [AutomateNexus Voice vs smrtPhone, side by side](https://aireceptionists.cc/compare/automatenexus-voice-vs-smrtphone).
+At 300 calls a month of about 3 minutes, smrtPhone costs less: $606 a month against $633 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs smrtPhone, side by side](https://aireceptionists.cc/compare/agentzap-vs-smrtphone).
 
-### Is smrtPhone or Call Agent AI cheaper?
+### Is smrtPhone or CallSetter AI cheaper?
 
-At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $606 for smrtPhone, on their published prices (read Dec 24, 2026 and Dec 8, 2026). At another volume the order can change. [Call Agent AI vs smrtPhone, side by side](https://aireceptionists.cc/compare/callagentai-vs-smrtphone).
+At 300 calls a month of about 3 minutes, CallSetter AI costs less: $587 a month against $606 for smrtPhone, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [CallSetter AI vs smrtPhone, side by side](https://aireceptionists.cc/compare/callsetter-ai-vs-smrtphone).
 
 ### Does smrtPhone have a promo code or discount?
 
@@ -72,11 +72,11 @@ smrtPhone says it connects to HubSpot, Salesforce, GoHighLevel, Google Calendar,
 
 ### What kinds of business is smrtPhone for?
 
-smrtPhone names 2 trades on its own pages: real estate agents and property managers.
+smrtPhone names 4 trades on its own pages: home service businesses, solar installers, real estate agents and property managers.
 
 ### What are the alternatives to smrtPhone?
 
-124 other AI receptionists and answering services serve the same trades. smrtPhone alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+140 other AI receptionists and answering services serve the same trades. smrtPhone alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

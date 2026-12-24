@@ -9,7 +9,7 @@ What 300 calls a month cost at Arini cannot be worked out from its pages. The 5 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
-| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | None of the same |
+| [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
 | [Dentina](https://aireceptionists.cc/receptionists/dentina) | $299 | Dentrix Ascend |
 | [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) | $350 | Dentrix Ascend |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Dentrix Ascend |
@@ -38,7 +38,7 @@ Arini names one trade on its own pages: dental offices.
 
 ### What are the alternatives to Arini?
 
-132 other AI receptionists and answering services serve the same trades. Arini alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+134 other AI receptionists and answering services serve the same trades. Arini alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

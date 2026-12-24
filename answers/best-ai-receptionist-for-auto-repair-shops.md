@@ -1,6 +1,6 @@
 # Best AI receptionist for auto repair shops: real monthly bills compared (December 2026)
 
-**Short answer.** 42 AI receptionists and answering services say on their own pages that they serve auto repair shops. For 300 calls a month, the lowest bills are [Clara](https://aireceptionists.cc/receptionists/clara) ($40), [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90). If your bookings live in Tekmetric, start with the ones that connect to it directly: [Merrows](https://aireceptionists.cc/receptionists/merrows) ($441), [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450) and [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633). If a caller must be able to reach a person outside your team, look at [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500), [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) ($530) and [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) ($1,185). On our identical test call, ElevenLabs Agents scored 98, QuickVOC scored 98 and VoiceFleet scored 95 of 100.
+**Short answer.** 49 AI receptionists and answering services say on their own pages that they serve auto repair shops. For 300 calls a month, the lowest bills are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Clara](https://aireceptionists.cc/receptionists/clara) ($40) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49). If your bookings live in Tekmetric, start with the ones that connect to it directly: [Merrows](https://aireceptionists.cc/receptionists/merrows) ($441), [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450) and [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633). If a caller must be able to reach a person outside your team, look at [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500), [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) ($530) and [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) ($1,161). On our identical test call, ElevenLabs Agents scored 98, QuickVOC scored 98 and VoiceFleet scored 95 of 100.
 
 Auto shop calls are appointment requests, status checks on a car already in the bay, and price questions, most of them while the service writer is with a customer at the counter.
 
@@ -8,8 +8,10 @@ Auto shop calls are appointment requests, status checks on a car already in the 
 
 | Receptionist | 100 calls | 300 calls | 600 calls | Names auto repair shops? | Connects directly to |
 | --- | ---: | ---: | ---: | --- | --- |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | $39 | $39 | Yes |  |
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | $40 | $40 | Yes |  |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | $49 | $49 | Yes |  |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $30 | $50 | $281 | Yes | Shopmonkey |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | $90 | $90 | Yes |  |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $120 | $144 | $234 | Yes |  |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | $149 | $299 | Yes |  |
@@ -17,14 +19,12 @@ Auto shop calls are appointment requests, status checks on a car already in the 
 | [AutoLeap AIR](https://aireceptionists.cc/receptionists/autoleap-air) | $99 | $174 | $274 | Yes |  |
 | [RingOperator](https://aireceptionists.cc/receptionists/ringoperator) | $75 | $180 | $300 | Yes |  |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $67 | $199 | $399 | Yes | Shopmonkey |
+| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | $199 | $199 | Yes |  |
 | [Reception](https://aireceptionists.cc/receptionists/reception-ai) | $87 | $199 | $375 | Yes |  |
 | [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) | $159 | $239 | $559 | Yes |  |
 | [Answering Agent](https://aireceptionists.cc/receptionists/answering-agent) | $249 | $249 | $249 | Yes |  |
-| [NeverClosed.AI](https://aireceptionists.cc/receptionists/neverclosed-ai) | $250 | $250 | $250 | Yes |  |
-| [AI Phone 360](https://aireceptionists.cc/receptionists/ai-phone-360) | $116 | $266 | $470 | Yes |  |
-| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $124 | $274 | $499 | Yes |  |
 
-15 more have a published price. 12 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/auto-repair-shops](https://aireceptionists.cc/for/auto-repair-shops).
+21 more have a published price. 13 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/auto-repair-shops](https://aireceptionists.cc/for/auto-repair-shops).
 
 ## By the software you already use
 

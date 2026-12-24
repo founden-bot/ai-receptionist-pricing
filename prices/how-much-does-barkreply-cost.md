@@ -23,10 +23,11 @@ Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fe
 
 ## Closest ones that cost less for the same month
 
-The 3 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+The 4 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | None of the same |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Square |
@@ -39,15 +40,15 @@ BarkReply's lowest published plan, Starter, is $99 a month, $1,188 a year. At 30
 
 ### Is BarkReply cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, BarkReply's lowest plan comes to $99 a month on its published prices. Of the 54 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 6 cost less (the lowest, RingReady, $39) and 47 cost more. Across every kind of product, 11 of 91 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than BarkReply](https://aireceptionists.cc/receptionists/barkreply/alternatives).
+At 300 calls a month of about 3 minutes, BarkReply's lowest plan comes to $99 a month on its published prices. Of the 55 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 6 cost less (the lowest, RingReady, $39) and 48 cost more. Across every kind of product, 11 of 92 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than BarkReply](https://aireceptionists.cc/receptionists/barkreply/alternatives).
+
+### Is BarkReply or AgentZap cheaper?
+
+At 300 calls a month of about 3 minutes, BarkReply costs less: $99 a month against $633 for AgentZap, on their published prices (read Dec 22, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs BarkReply, side by side](https://aireceptionists.cc/compare/agentzap-vs-barkreply).
 
 ### Is BarkReply or AI-Receptionist.com cheaper?
 
 At 300 calls a month of about 3 minutes, BarkReply costs less: $99 a month against $199 for AI-Receptionist.com, on their published prices (read Dec 22, 2026 and Dec 23, 2026). At another volume the order can change. [AI-Receptionist.com vs BarkReply, side by side](https://aireceptionists.cc/compare/ai-receptionist-com-vs-barkreply).
-
-### Is BarkReply or Clara cheaper?
-
-At 300 calls a month of about 3 minutes, Clara costs less: $40 a month against $99 for BarkReply, on their published prices (read Dec 22, 2026 and Dec 22, 2026). At another volume the order can change. [BarkReply vs Clara, side by side](https://aireceptionists.cc/compare/barkreply-vs-clara).
 
 ### Does BarkReply have a free trial?
 
@@ -71,7 +72,7 @@ BarkReply names one trade on its own pages: pet groomers.
 
 ### What are the alternatives to BarkReply?
 
-123 other AI receptionists and answering services serve the same trades. BarkReply alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+124 other AI receptionists and answering services serve the same trades. BarkReply alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

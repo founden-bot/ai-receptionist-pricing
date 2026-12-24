@@ -33,11 +33,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | Zapier, Jobber |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | ServiceM8, HubSpot, Zoho CRM, Pipedrive |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Calendly, Jobber, Housecall Pro |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | JobNimbus, AgencyZoom, Jobber, Follow Up Boss |
-| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | Zoho CRM, HubSpot, Jobber |
+| [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $146 | HubSpot, Zapier, Housecall Pro, JobTread |
 
 ## More about Rosie
 
@@ -49,13 +49,13 @@ Rosie's lowest published plan, Professional, is $49 a month, $588 a year; billed
 
 At 300 calls a month of about 3 minutes, Rosie's lowest plan comes to $149 a month on its published prices. Of the 72 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 11 cost less (the lowest, RingReady, $39) and 58 cost more. Across every kind of product, 24 of 115 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Rosie](https://aireceptionists.cc/receptionists/rosie/alternatives).
 
-### Is Rosie or Jodie cheaper?
+### Is Rosie or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $149 for Rosie, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [Jodie vs Rosie, side by side](https://aireceptionists.cc/compare/jodie-vs-rosie).
+At 300 calls a month of about 3 minutes, Rosie costs less: $149 a month against $409 for Frontivo.io, on their published prices (read Dec 24, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs Rosie, side by side](https://aireceptionists.cc/compare/frontivo-vs-rosie).
 
-### Is Rosie or Dialzara cheaper?
+### Is Rosie or My AI Front Desk cheaper?
 
-At 300 calls a month of about 3 minutes, Rosie costs less: $149 a month against $349 for Dialzara, on their published prices (read Dec 24, 2026 and Nov 30, 2026). At another volume the order can change. [Dialzara vs Rosie, side by side](https://aireceptionists.cc/compare/dialzara-vs-rosie).
+At 300 calls a month of about 3 minutes, Rosie costs less: $149 a month against $274 for My AI Front Desk, on their published prices (read Dec 24, 2026 and Nov 30, 2026). At another volume the order can change. [My AI Front Desk vs Rosie, side by side](https://aireceptionists.cc/compare/my-ai-front-desk-vs-rosie).
 
 ### Does Rosie have a promo code or discount?
 

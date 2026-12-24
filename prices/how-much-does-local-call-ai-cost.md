@@ -34,11 +34,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | Jobber |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | GoHighLevel, Google Calendar, Microsoft Outlook |
-| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Jobber, JobTread, JobNimbus |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Google Calendar, Microsoft Outlook |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Jobber, AccuLynx, JobNimbus |
-| [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $349 | Google Calendar, Microsoft Outlook |
+| [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | GoHighLevel, Google Calendar, Microsoft Outlook, Jobber |
 
 ## More about Local Call AI
 
@@ -48,15 +48,15 @@ Local Call AI's lowest published plan, Standard, is $297 a month, $3,564 a year.
 
 ### Is Local Call AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Local Call AI's lowest plan comes to $525 a month on its published prices. Of the 58 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 51 cost less (the lowest, RingReady, $39) and 7 cost more. Across every kind of product, 80 of 96 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Local Call AI](https://aireceptionists.cc/receptionists/local-call-ai/alternatives).
+At 300 calls a month of about 3 minutes, Local Call AI's lowest plan comes to $525 a month on its published prices. Of the 64 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 55 cost less (the lowest, RingReady, $39) and 9 cost more. Across every kind of product, 84 of 102 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Local Call AI](https://aireceptionists.cc/receptionists/local-call-ai/alternatives).
 
 ### Is Local Call AI or Upfirst cheaper?
 
 At 300 calls a month of about 3 minutes, Upfirst costs less: $160 a month against $525 for Local Call AI, on their published prices (read Nov 30, 2026 and Nov 30, 2026). At another volume the order can change. [Local Call AI vs Upfirst, side by side](https://aireceptionists.cc/compare/local-call-ai-vs-upfirst).
 
-### Is Local Call AI or Jodie cheaper?
+### Is Local Call AI or RingReady cheaper?
 
-At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $525 for Local Call AI, on their published prices (read Nov 30, 2026 and Dec 23, 2026). At another volume the order can change. [Jodie vs Local Call AI, side by side](https://aireceptionists.cc/compare/jodie-vs-local-call-ai).
+At 300 calls a month of about 3 minutes, RingReady costs less: $39 a month against $525 for Local Call AI, on their published prices (read Nov 30, 2026 and Dec 8, 2026). At another volume the order can change. [Local Call AI vs RingReady, side by side](https://aireceptionists.cc/compare/local-call-ai-vs-ringready).
 
 ### Does Local Call AI have a free trial?
 
@@ -80,11 +80,11 @@ Local Call AI says it connects to Jobber, ServiceTitan, Workiz, FieldEdge, Servi
 
 ### What kinds of business is Local Call AI for?
 
-Local Call AI names 21 trades on its own pages: HVAC contractors, plumbers, electricians, roofers, pest control companies, landscaping and lawn care companies, locksmiths, garage door companies, cleaning companies, water and fire restoration companies, junk removal companies, pressure washing companies, solar installers, flooring companies, tree service companies, fence companies, contractors and remodelers, appliance repair companies, handyman services, towing companies and pool service companies.
+Local Call AI names 27 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, electricians, roofers, pest control companies, landscaping and lawn care companies, locksmiths, garage door companies, cleaning companies, water and fire restoration companies, junk removal companies, pressure washing companies, solar installers, flooring companies, tree service companies, fence companies, contractors and remodelers, appliance repair companies, handyman services, towing companies, pool service companies, law firms, veterinary clinics, real estate agents and property managers.
 
 ### What are the alternatives to Local Call AI?
 
-141 other AI receptionists and answering services serve the same trades. Local Call AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+162 other AI receptionists and answering services serve the same trades. Local Call AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

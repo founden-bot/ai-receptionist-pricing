@@ -29,8 +29,8 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [CallPad](https://aireceptionists.cc/receptionists/callpad) | $150 | Zenoti, Vagaro, Meevo, Mindbody |
-| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Square Appointments, Square |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Boulevard, Mindbody, Vagaro, Square Appointments |
+| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Square Appointments, Square |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Square, Boulevard, Mindbody, Vagaro |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Zenoti, Mindbody, Square Appointments, Square |
 
@@ -38,15 +38,15 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Is BookingBee cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, BookingBee's lowest plan comes to $766 a month on its published prices. Of the 56 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 55 cost less (the lowest, RingReady, $39) and 1 cost more. Across every kind of product, 86 of 94 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than BookingBee](https://aireceptionists.cc/receptionists/bookingbee/alternatives).
+At 300 calls a month of about 3 minutes, BookingBee's lowest plan comes to $766 a month on its published prices. Of the 58 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 56 cost less (the lowest, RingReady, $39) and 2 cost more. Across every kind of product, 87 of 96 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than BookingBee](https://aireceptionists.cc/receptionists/bookingbee/alternatives).
+
+### Is BookingBee or AgentZap cheaper?
+
+At 300 calls a month of about 3 minutes, AgentZap costs less: $633 a month against $766 for BookingBee, on their published prices (read Dec 21, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs BookingBee, side by side](https://aireceptionists.cc/compare/agentzap-vs-bookingbee).
 
 ### Is BookingBee or Zendiva cheaper?
 
 At 300 calls a month of about 3 minutes, Zendiva costs less: $314 a month against $766 for BookingBee, on their published prices (read Dec 21, 2026 and Dec 23, 2026). At another volume the order can change. [Zendiva vs BookingBee, side by side](https://aireceptionists.cc/compare/booking-pro-ai-vs-bookingbee).
-
-### Is BookingBee or Marlie AI cheaper?
-
-At 300 calls a month of about 3 minutes, Marlie AI costs less: $199 a month against $766 for BookingBee, on their published prices (read Dec 21, 2026 and Dec 1, 2026). At another volume the order can change. [BookingBee vs Marlie AI, side by side](https://aireceptionists.cc/compare/bookingbee-vs-marlie-ai).
 
 ### Does BookingBee have a free trial?
 
@@ -66,7 +66,7 @@ BookingBee names 4 trades on its own pages: med spas, salons and spas, barbersho
 
 ### What are the alternatives to BookingBee?
 
-132 other AI receptionists and answering services serve the same trades. BookingBee alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+135 other AI receptionists and answering services serve the same trades. BookingBee alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

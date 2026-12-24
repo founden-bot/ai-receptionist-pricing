@@ -28,11 +28,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | None of the same |
-| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | None of the same |
-| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | None of the same |
+| [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | None of the same |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | None of the same |
-| [iZee AI](https://aireceptionists.cc/receptionists/izee-ai) | $324 | None of the same |
+| [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $409 | None of the same |
 
 ## More about CallSetter AI
 
@@ -42,15 +42,15 @@ CallSetter AI's lowest published plan, Starter, is $497 a month, $5,964 a year. 
 
 ### Is CallSetter AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, CallSetter AI's lowest plan comes to $587 a month on its published prices. Of the 61 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 56 cost less (the lowest, RingReady, $39) and 5 cost more. Across every kind of product, 89 of 101 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CallSetter AI](https://aireceptionists.cc/receptionists/callsetter-ai/alternatives).
+At 300 calls a month of about 3 minutes, CallSetter AI's lowest plan comes to $587 a month on its published prices. Of the 70 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 62 cost less (the lowest, RingReady, $39) and 8 cost more. Across every kind of product, 96 of 111 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CallSetter AI](https://aireceptionists.cc/receptionists/callsetter-ai/alternatives).
 
-### Is CallSetter AI or iZee AI cheaper?
+### Is CallSetter AI or Marlie AI cheaper?
 
-At 300 calls a month of about 3 minutes, iZee AI costs less: $324 a month against $587 for CallSetter AI, on their published prices (read Dec 23, 2026 and Dec 21, 2026). At another volume the order can change. [CallSetter AI vs iZee AI, side by side](https://aireceptionists.cc/compare/callsetter-ai-vs-izee-ai).
+At 300 calls a month of about 3 minutes, Marlie AI costs less: $199 a month against $587 for CallSetter AI, on their published prices (read Dec 23, 2026 and Dec 1, 2026). At another volume the order can change. [CallSetter AI vs Marlie AI, side by side](https://aireceptionists.cc/compare/callsetter-ai-vs-marlie-ai).
 
-### Is CallSetter AI or Jodie cheaper?
+### Is CallSetter AI or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $587 for CallSetter AI, on their published prices (read Dec 23, 2026 and Dec 23, 2026). At another volume the order can change. [CallSetter AI vs Jodie, side by side](https://aireceptionists.cc/compare/callsetter-ai-vs-jodie).
+At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $587 for CallSetter AI, on their published prices (read Dec 23, 2026 and Dec 13, 2026). At another volume the order can change. [CallSetter AI vs Frontivo.io, side by side](https://aireceptionists.cc/compare/callsetter-ai-vs-frontivo).
 
 ### Does CallSetter AI have a free trial?
 
@@ -70,11 +70,11 @@ CallSetter AI says it connects to Your CRM (500+ CRMs and tools), according to i
 
 ### What kinds of business is CallSetter AI for?
 
-CallSetter AI names 7 trades on its own pages: dental offices, HVAC contractors, plumbers, roofers, home service businesses, solar installers and law firms. It also sells to any small business.
+CallSetter AI names 33 trades on its own pages: dental offices, medical practices, med spas, HVAC contractors, plumbers, electricians, roofers, home service businesses, pest control companies, landscaping and lawn care companies, locksmiths, garage door companies, cleaning companies, water and fire restoration companies, pressure washing companies, solar installers, flooring companies, tree service companies, contractors and remodelers, appliance repair companies, handyman services, towing companies, pool service companies, painting contractors, chiropractors, law firms, salons and spas, car dealerships, accounting firms, real estate agents, property managers, restaurants and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to CallSetter AI?
 
-158 other AI receptionists and answering services serve the same trades or any small business. CallSetter AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+180 other AI receptionists and answering services serve the same trades or any small business. CallSetter AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

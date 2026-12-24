@@ -50,15 +50,15 @@ VirtualPBX's lowest published plan, Smarter Voice + AI, is $99 a month, $1,188 a
 
 ### Is VirtualPBX cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, VirtualPBX's lowest plan comes to $99 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Allo AI Receptionist, $90) and 11 cost more. Across every kind of product, 11 of 96 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VirtualPBX](https://aireceptionists.cc/receptionists/virtualpbx/alternatives).
+At 300 calls a month of about 3 minutes, VirtualPBX's lowest plan comes to $99 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Allo AI Receptionist, $90) and 11 cost more. Across every kind of product, 11 of 99 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VirtualPBX](https://aireceptionists.cc/receptionists/virtualpbx/alternatives).
 
-### Is VirtualPBX or AI Phone 360 cheaper?
+### Is VirtualPBX or Aira cheaper?
 
-At 300 calls a month of about 3 minutes, VirtualPBX costs less: $99 a month against $266 for AI Phone 360, on their published prices (read Dec 21, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs VirtualPBX, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-virtualpbx).
+At 300 calls a month of about 3 minutes, VirtualPBX costs less: $99 a month against $160 for Aira, on their published prices (read Dec 21, 2026 and Dec 8, 2026). At another volume the order can change. [Aira vs VirtualPBX, side by side](https://aireceptionists.cc/compare/aira-vs-virtualpbx).
 
-### Is VirtualPBX or Allo AI Receptionist cheaper?
+### Is VirtualPBX or Bland AI cheaper?
 
-At 300 calls a month of about 3 minutes, Allo AI Receptionist costs less: $90 a month against $99 for VirtualPBX, on their published prices (read Dec 21, 2026 and Dec 22, 2026). At another volume the order can change. [Allo AI Receptionist vs VirtualPBX, side by side](https://aireceptionists.cc/compare/allo-vs-virtualpbx).
+At 300 calls a month of about 3 minutes, VirtualPBX costs less: $99 a month against $126 for Bland AI, on their published prices (read Dec 21, 2026 and Dec 24, 2026). At another volume the order can change. [Bland AI vs VirtualPBX, side by side](https://aireceptionists.cc/compare/bland-ai-vs-virtualpbx).
 
 ### Does VirtualPBX have a free trial?
 
@@ -78,11 +78,11 @@ VirtualPBX says it connects to Zapier, according to its own pages (read Dec 21, 
 
 ### What kinds of business is VirtualPBX for?
 
-VirtualPBX names 3 trades on its own pages: medical practices, law firms and restaurants. It also sells to any small business.
+VirtualPBX names 6 trades on its own pages: medical practices, contractors and remodelers, law firms, real estate agents, restaurants and nonprofits. It also sells to any small business.
 
 ### What are the alternatives to VirtualPBX?
 
-145 other AI receptionists and answering services serve the same trades or any small business. VirtualPBX alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+150 other AI receptionists and answering services serve the same trades or any small business. VirtualPBX alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

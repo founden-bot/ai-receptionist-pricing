@@ -46,11 +46,11 @@ Jobber Receptionist's lowest published plan, AI Receptionist add-on (for Core, C
 
 ### Is Jobber Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Jobber Receptionist's lowest plan comes to $306 a month on its published prices. Of the 1 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 0 cost less and 1 cost more. Across every kind of product, 62 of 96 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Jobber Receptionist](https://aireceptionists.cc/receptionists/jobber-receptionist/alternatives).
+At 300 calls a month of about 3 minutes, Jobber Receptionist's lowest plan comes to $306 a month on its published prices. Of the 1 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 0 cost less and 1 cost more. Across every kind of product, 62 of 97 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Jobber Receptionist](https://aireceptionists.cc/receptionists/jobber-receptionist/alternatives).
 
-### Is Jobber Receptionist or Aira cheaper?
+### Is Jobber Receptionist or Abby Connect cheaper?
 
-At 300 calls a month of about 3 minutes, Aira costs less: $160 a month against $306 for Jobber Receptionist, on their published prices (read Dec 23, 2026 and Dec 8, 2026). At another volume the order can change. [Aira vs Jobber Receptionist, side by side](https://aireceptionists.cc/compare/aira-vs-jobber-receptionist).
+At 300 calls a month of about 3 minutes, Jobber Receptionist costs less: $306 a month against $1,348 for Abby Connect, on their published prices (read Dec 23, 2026 and Dec 22, 2026). At another volume the order can change. [Abby Connect vs Jobber Receptionist, side by side](https://aireceptionists.cc/compare/abby-connect-vs-jobber-receptionist).
 
 ### Is Jobber Receptionist or Kate by Markate cheaper?
 
@@ -82,7 +82,7 @@ Jobber Receptionist names one trade on its own pages: home service businesses.
 
 ### What are the alternatives to Jobber Receptionist?
 
-137 other AI receptionists and answering services serve the same trades. Jobber Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+138 other AI receptionists and answering services serve the same trades. Jobber Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

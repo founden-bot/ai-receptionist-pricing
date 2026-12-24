@@ -8,9 +8,9 @@ What 300 calls a month cost at LeadTruffle cannot be worked out from its pages. 
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Jobber, Housecall Pro, JobNimbus |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Housecall Pro, Jobber, AccuLynx |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, HubSpot, Jobber, ServiceTitan |
+| [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | HubSpot, Google Calendar, Jobber, Housecall Pro |
 | [Call Crew](https://aireceptionists.cc/receptionists/call-crew) | $497 | ServiceTitan, Housecall Pro, Jobber, Workiz |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Google Calendar, Housecall Pro, Jobber, Workiz |
 
@@ -38,11 +38,11 @@ LeadTruffle says it connects to ServiceTitan, Housecall Pro, Jobber, Workiz, Ser
 
 ### What kinds of business is LeadTruffle for?
 
-LeadTruffle names 3 trades on its own pages: HVAC contractors, plumbers and home service businesses.
+LeadTruffle names 10 trades on its own pages: HVAC contractors, plumbers, electricians, roofers, home service businesses, landscaping and lawn care companies, junk removal companies, pressure washing companies, tree service companies and moving companies.
 
 ### What are the alternatives to LeadTruffle?
 
-139 other AI receptionists and answering services serve the same trades. LeadTruffle alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+143 other AI receptionists and answering services serve the same trades. LeadTruffle alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -26,10 +26,10 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | Zapier, Slack |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | HubSpot, Pipedrive, GoHighLevel, Google Calendar |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Microsoft Outlook, Cal.com, HubSpot |
-| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Zapier, HubSpot, GoHighLevel |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Google Calendar, Microsoft Outlook, Zapier |
+| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, HubSpot, Zapier, Microsoft Outlook |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, EZLynx, Buildium, Pipedrive |
 
 ## More about My AI Front Desk
@@ -40,15 +40,15 @@ My AI Front Desk's lowest published plan, Business-in-a-Box, is $99 a month, $1,
 
 ### Is My AI Front Desk cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, My AI Front Desk's lowest plan comes to $274 a month on its published prices. Of the 60 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 38 cost less (the lowest, RingReady, $39) and 22 cost more. Across every kind of product, 58 of 99 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk/alternatives).
+At 300 calls a month of about 3 minutes, My AI Front Desk's lowest plan comes to $274 a month on its published prices. Of the 72 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 41 cost less (the lowest, RingReady, $39) and 31 cost more. Across every kind of product, 62 of 115 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk/alternatives).
+
+### Is My AI Front Desk or Frontivo.io cheaper?
+
+At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $274 a month against $409 for Frontivo.io, on their published prices (read Nov 30, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/frontivo-vs-my-ai-front-desk).
 
 ### Is My AI Front Desk or Upfirst cheaper?
 
 At 300 calls a month of about 3 minutes, Upfirst costs less: $160 a month against $274 for My AI Front Desk, on their published prices (read Nov 30, 2026 and Nov 30, 2026). At another volume the order can change. [My AI Front Desk vs Upfirst, side by side](https://aireceptionists.cc/compare/my-ai-front-desk-vs-upfirst).
-
-### Is My AI Front Desk or Jodie cheaper?
-
-At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $274 for My AI Front Desk, on their published prices (read Nov 30, 2026 and Dec 23, 2026). At another volume the order can change. [Jodie vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/jodie-vs-my-ai-front-desk).
 
 ### Does My AI Front Desk have a free trial?
 
@@ -68,11 +68,11 @@ My AI Front Desk says it connects to HubSpot, GoHighLevel, Google Calendar, Micr
 
 ### What kinds of business is My AI Front Desk for?
 
-My AI Front Desk names 23 trades on its own pages: medical practices, pest control companies, landscaping and lawn care companies, cleaning companies, junk removal companies, pressure washing companies, tree service companies, fence companies, therapists and counselors, handyman services, towing companies, painting contractors, chiropractors, law firms, auto repair shops, accounting firms, gyms and fitness studios, hotels and inns, churches, mortgage brokers, financial advisors, real estate agents and property managers. It also sells to any small business.
+My AI Front Desk names 42 trades on its own pages: dental offices, medical practices, med spas, HVAC contractors, plumbers, electricians, roofers, home service businesses, pest control companies, landscaping and lawn care companies, cleaning companies, junk removal companies, pressure washing companies, tree service companies, fence companies, therapists and counselors, contractors and remodelers, handyman services, moving companies, towing companies, pool service companies, painting contractors, chiropractors, law firms, salons and spas, veterinary clinics, auto repair shops, accounting firms, gyms and fitness studios, hotels and inns, funeral homes, churches, mortgage brokers, financial advisors, massage therapists, barbershops, nail salons, pet groomers, real estate agents, property managers, restaurants and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to My AI Front Desk?
 
-148 other AI receptionists and answering services serve the same trades or any small business. My AI Front Desk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+184 other AI receptionists and answering services serve the same trades or any small business. My AI Front Desk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

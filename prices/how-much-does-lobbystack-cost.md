@@ -34,8 +34,8 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | --- | ---: | --- |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar, Zapier |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Calendly, Cal.com, Zapier |
-| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Calendly, Zapier |
 | [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $149 | Google Calendar, Cal.com, Zapier |
+| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Calendly, Zapier |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Calendly, Google Calendar, Zapier |
 
 ## More about LobbyStack
@@ -46,15 +46,15 @@ LobbyStack's lowest published plan, Starter, is $30 a month, $360 a year; billed
 
 ### Is LobbyStack cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, LobbyStack's lowest plan comes to $172 a month on its published prices. Of the 64 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 18 cost less (the lowest, RingReady, $39) and 46 cost more. Across every kind of product, 31 of 105 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than LobbyStack](https://aireceptionists.cc/receptionists/lobbystack/alternatives).
+At 300 calls a month of about 3 minutes, LobbyStack's lowest plan comes to $172 a month on its published prices. Of the 65 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 18 cost less (the lowest, RingReady, $39) and 47 cost more. Across every kind of product, 31 of 106 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than LobbyStack](https://aireceptionists.cc/receptionists/lobbystack/alternatives).
 
-### Is LobbyStack or Dialzara cheaper?
+### Is LobbyStack or Bland AI cheaper?
 
-At 300 calls a month of about 3 minutes, LobbyStack costs less: $172 a month against $349 for Dialzara, on their published prices (read Dec 22, 2026 and Nov 30, 2026). At another volume the order can change. [Dialzara vs LobbyStack, side by side](https://aireceptionists.cc/compare/dialzara-vs-lobbystack).
+At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $172 for LobbyStack, on their published prices (read Dec 22, 2026 and Dec 24, 2026). At another volume the order can change. [Bland AI vs LobbyStack, side by side](https://aireceptionists.cc/compare/bland-ai-vs-lobbystack).
 
-### Is LobbyStack or Jodie cheaper?
+### Is LobbyStack or CallSetter AI cheaper?
 
-At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $172 for LobbyStack, on their published prices (read Dec 22, 2026 and Dec 23, 2026). At another volume the order can change. [Jodie vs LobbyStack, side by side](https://aireceptionists.cc/compare/jodie-vs-lobbystack).
+At 300 calls a month of about 3 minutes, LobbyStack costs less: $172 a month against $587 for CallSetter AI, on their published prices (read Dec 22, 2026 and Dec 23, 2026). At another volume the order can change. [CallSetter AI vs LobbyStack, side by side](https://aireceptionists.cc/compare/callsetter-ai-vs-lobbystack).
 
 ### Does LobbyStack have a free trial?
 
@@ -78,7 +78,7 @@ LobbyStack names 12 trades on its own pages: dental offices, HVAC contractors, p
 
 ### What are the alternatives to LobbyStack?
 
-159 other AI receptionists and answering services serve the same trades or any small business. LobbyStack alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+160 other AI receptionists and answering services serve the same trades or any small business. LobbyStack alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

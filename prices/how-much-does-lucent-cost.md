@@ -8,9 +8,9 @@ What 300 calls a month cost at Lucent cannot be worked out from its pages. The 5
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | HubSpot, GoHighLevel |
 | [CallPad](https://aireceptionists.cc/receptionists/callpad) | $150 | Zenoti, Vagaro, Boulevard |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | HubSpot, Boulevard, Vagaro, GoHighLevel |
-| [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $409 | HubSpot, GoHighLevel |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | HubSpot, GoHighLevel, Boulevard, Aesthetic Record |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Jane, Zenoti, Mangomint, HubSpot |
 
@@ -38,7 +38,7 @@ Lucent names 2 trades on its own pages: medical practices and med spas.
 
 ### What are the alternatives to Lucent?
 
-135 other AI receptionists and answering services serve the same trades. Lucent alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+138 other AI receptionists and answering services serve the same trades. Lucent alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

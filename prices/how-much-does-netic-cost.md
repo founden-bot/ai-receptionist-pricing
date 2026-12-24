@@ -9,10 +9,10 @@ What 300 calls a month cost at Netic cannot be worked out from its pages. The 5 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Zoho CRM |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Zoho CRM, ServiceTitan |
 | [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) | $139 | ServiceTitan |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | Zoho CRM |
-| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Zoho CRM |
-| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Zoho CRM |
+| [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $146 | Zoho CRM |
 
 ## More about Netic
 
@@ -38,7 +38,7 @@ Netic names 4 trades on its own pages: HVAC contractors, plumbers, electricians 
 
 ### What are the alternatives to Netic?
 
-139 other AI receptionists and answering services serve the same trades. Netic alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+140 other AI receptionists and answering services serve the same trades. Netic alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

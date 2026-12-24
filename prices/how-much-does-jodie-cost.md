@@ -50,13 +50,13 @@ Jodie's lowest published plan, Basic, is $49 a month, $588 a year. At 300 calls 
 
 At 300 calls a month of about 3 minutes, Jodie's lowest plan comes to $49 a month on its published prices. Of the 69 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 2 cost less (the lowest, RingReady, $39) and 67 cost more. Across every kind of product, 3 of 112 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Jodie](https://aireceptionists.cc/receptionists/jodie/alternatives).
 
+### Is Jodie or Frontivo.io cheaper?
+
+At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $409 for Frontivo.io, on their published prices (read Dec 23, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs Jodie, side by side](https://aireceptionists.cc/compare/frontivo-vs-jodie).
+
 ### Is Jodie or Upfirst cheaper?
 
 At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $160 for Upfirst, on their published prices (read Dec 23, 2026 and Nov 30, 2026). At another volume the order can change. [Jodie vs Upfirst, side by side](https://aireceptionists.cc/compare/jodie-vs-upfirst).
-
-### Is Jodie or Marlie AI cheaper?
-
-At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $199 for Marlie AI, on their published prices (read Dec 23, 2026 and Dec 1, 2026). At another volume the order can change. [Jodie vs Marlie AI, side by side](https://aireceptionists.cc/compare/jodie-vs-marlie-ai).
 
 ### Does Jodie have a promo code or discount?
 
@@ -80,7 +80,7 @@ Jodie says it connects to ServiceM8, GorillaDesk, HubSpot, Zoho CRM, Pipedrive, 
 
 ### What kinds of business is Jodie for?
 
-Jodie names 34 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, electricians, roofers, home service businesses, pest control companies, landscaping and lawn care companies, locksmiths, garage door companies, cleaning companies, solar installers, flooring companies, tree service companies, fence companies, therapists and counselors, contractors and remodelers, appliance repair companies, handyman services, towing companies, pool service companies, painting contractors, chiropractors, law firms, salons and spas, veterinary clinics, auto repair shops, accounting firms, financial advisors, pet groomers, real estate agents, property managers and insurance agencies. It also sells to any small business.
+Jodie names 35 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, electricians, roofers, home service businesses, pest control companies, landscaping and lawn care companies, locksmiths, garage door companies, cleaning companies, solar installers, flooring companies, tree service companies, fence companies, therapists and counselors, contractors and remodelers, appliance repair companies, handyman services, towing companies, pool service companies, painting contractors, chiropractors, law firms, salons and spas, veterinary clinics, auto repair shops, accounting firms, gyms and fitness studios, financial advisors, pet groomers, real estate agents, property managers and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to Jodie?
 

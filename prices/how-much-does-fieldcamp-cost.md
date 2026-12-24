@@ -16,11 +16,11 @@ What 300 calls a month cost at FieldCamp cannot be worked out from its pages. Th
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar, Microsoft Outlook |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, Jobber, Housecall Pro |
-| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Jobber, Housecall Pro |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Housecall Pro, Jobber, Microsoft Outlook |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Google Calendar, Housecall Pro, Jobber, Microsoft Outlook |
+| [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Google Calendar, Microsoft Outlook, Jobber, Housecall Pro |
+| [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Google Calendar, Microsoft Outlook, Housecall Pro, Jobber |
 
 ## More about FieldCamp
 

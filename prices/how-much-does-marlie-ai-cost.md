@@ -34,10 +34,10 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | Jobber, Slack |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | ServiceM8, Zoho CRM, Pipedrive, Google Calendar |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, Calendly, Jobber |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | JobNimbus, AgencyZoom, Jobber, Follow Up Boss |
-| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Calendly, Jobber, Housecall Pro |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Calendly, Google Calendar, Microsoft Outlook, Square Appointments |
 
 ## More about Marlie AI
@@ -48,15 +48,15 @@ Marlie AI's lowest published plan, Basic, is $49 a month, $588 a year. At 300 ca
 
 ### Is Marlie AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Marlie AI's lowest plan comes to $199 a month on its published prices. Of the 70 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 25 cost less (the lowest, RingReady, $39) and 42 cost more. Across every kind of product, 40 of 113 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai/alternatives).
+At 300 calls a month of about 3 minutes, Marlie AI's lowest plan comes to $199 a month on its published prices. Of the 71 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 26 cost less (the lowest, RingReady, $39) and 42 cost more. Across every kind of product, 41 of 114 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai/alternatives).
 
-### Is Marlie AI or Goodcall cheaper?
+### Is Marlie AI or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Goodcall costs less: $129 a month against $199 for Marlie AI, on their published prices (read Dec 1, 2026 and Dec 23, 2026). At another volume the order can change. [Goodcall vs Marlie AI, side by side](https://aireceptionists.cc/compare/goodcall-vs-marlie-ai).
+At 300 calls a month of about 3 minutes, Marlie AI costs less: $199 a month against $409 for Frontivo.io, on their published prices (read Dec 1, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs Marlie AI, side by side](https://aireceptionists.cc/compare/frontivo-vs-marlie-ai).
 
-### Is Marlie AI or Jodie cheaper?
+### Is Marlie AI or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $199 for Marlie AI, on their published prices (read Dec 1, 2026 and Dec 23, 2026). At another volume the order can change. [Jodie vs Marlie AI, side by side](https://aireceptionists.cc/compare/jodie-vs-marlie-ai).
+At 300 calls a month of about 3 minutes, Marlie AI costs less: $199 a month against $633 for AgentZap, on their published prices (read Dec 1, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Marlie AI, side by side](https://aireceptionists.cc/compare/agentzap-vs-marlie-ai).
 
 ### Does Marlie AI have a promo code or discount?
 
@@ -84,11 +84,11 @@ Marlie AI says it connects to Calendly, Google Calendar, Housecall Pro, Jobber, 
 
 ### What kinds of business is Marlie AI for?
 
-Marlie AI names 37 trades on its own pages: dental offices, medical practices, med spas, HVAC contractors, plumbers, electricians, roofers, home service businesses, pest control companies, landscaping and lawn care companies, locksmiths, garage door companies, cleaning companies, water and fire restoration companies, pressure washing companies, solar installers, flooring companies, tree service companies, contractors and remodelers, appliance repair companies, moving companies, towing companies, pool service companies, painting contractors, law firms, auto repair shops, car dealerships, accounting firms, mortgage brokers, financial advisors, barbershops, nail salons, real estate agents, property managers, restaurants, IT companies and MSPs and insurance agencies. It also sells to any small business.
+Marlie AI names 39 trades on its own pages: dental offices, medical practices, med spas, HVAC contractors, plumbers, electricians, roofers, home service businesses, pest control companies, landscaping and lawn care companies, locksmiths, garage door companies, cleaning companies, water and fire restoration companies, pressure washing companies, solar installers, flooring companies, tree service companies, contractors and remodelers, appliance repair companies, moving companies, towing companies, pool service companies, painting contractors, law firms, salons and spas, auto repair shops, car dealerships, accounting firms, mortgage brokers, financial advisors, barbershops, nail salons, pet groomers, real estate agents, property managers, restaurants, IT companies and MSPs and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to Marlie AI?
 
-182 other AI receptionists and answering services serve the same trades or any small business. Marlie AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+183 other AI receptionists and answering services serve the same trades or any small business. Marlie AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -35,10 +35,10 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | Zapier, Slack |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | HubSpot, Zoho CRM, Pipedrive, Google Calendar |
-| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Zapier, HubSpot, Pipedrive |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Google Calendar, Microsoft Outlook, Zapier, Make |
-| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Zoho CRM, Pipedrive, Microsoft Outlook |
+| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, HubSpot, Zapier, Microsoft Outlook |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | HubSpot, Google Calendar, Microsoft Outlook, Slack |
 
 ## More about Dialzara
@@ -55,9 +55,9 @@ At 300 calls a month of about 3 minutes, Dialzara's lowest plan comes to $349 a 
 
 At 300 calls a month of about 3 minutes, Upfirst costs less: $160 a month against $349 for Dialzara, on their published prices (read Nov 30, 2026 and Nov 30, 2026). At another volume the order can change. [Dialzara vs Upfirst, side by side](https://aireceptionists.cc/compare/dialzara-vs-upfirst).
 
-### Is Dialzara or Goodcall cheaper?
+### Is Dialzara or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Goodcall costs less: $129 a month against $349 for Dialzara, on their published prices (read Nov 30, 2026 and Dec 23, 2026). At another volume the order can change. [Dialzara vs Goodcall, side by side](https://aireceptionists.cc/compare/dialzara-vs-goodcall).
+At 300 calls a month of about 3 minutes, Dialzara costs less: $349 a month against $409 for Frontivo.io, on their published prices (read Nov 30, 2026 and Dec 13, 2026). At another volume the order can change. [Dialzara vs Frontivo.io, side by side](https://aireceptionists.cc/compare/dialzara-vs-frontivo).
 
 ### Does Dialzara have a free trial?
 
@@ -81,7 +81,7 @@ Dialzara says it connects to Google Calendar, Microsoft Outlook calendar, Zapier
 
 ### What kinds of business is Dialzara for?
 
-Dialzara names 36 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, electricians, roofers, pest control companies, locksmiths, garage door companies, cleaning companies, water and fire restoration companies, flooring companies, therapists and counselors, contractors and remodelers, appliance repair companies, handyman services, moving companies, towing companies, pool service companies, chiropractors, law firms, salons and spas, veterinary clinics, auto repair shops, funeral homes, churches, mortgage brokers, massage therapists, barbershops, pet groomers, real estate agents, property managers, restaurants, nonprofits, IT companies and MSPs and insurance agencies. It also sells to any small business.
+Dialzara names 42 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, electricians, roofers, pest control companies, locksmiths, garage door companies, cleaning companies, water and fire restoration companies, junk removal companies, flooring companies, tree service companies, therapists and counselors, contractors and remodelers, appliance repair companies, handyman services, moving companies, towing companies, pool service companies, painting contractors, chiropractors, law firms, salons and spas, veterinary clinics, auto repair shops, accounting firms, gyms and fitness studios, funeral homes, churches, mortgage brokers, massage therapists, barbershops, pet groomers, real estate agents, property managers, restaurants, nonprofits, schools, IT companies and MSPs and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to Dialzara?
 

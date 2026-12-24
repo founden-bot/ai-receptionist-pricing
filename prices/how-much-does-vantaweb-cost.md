@@ -33,7 +33,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Google Calendar |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar |
-| [QuickVOC](https://aireceptionists.cc/receptionists/quickvoc) | $299 | Google Calendar |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | Google Calendar |
 | [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $349 | Google Calendar |
 
 ## More about VantaWeb
@@ -44,15 +44,15 @@ VantaWeb's lowest published plan, Pay per use, is $45 a month, $540 a year. At 3
 
 ### Is VantaWeb cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, VantaWeb's lowest plan comes to $414 a month on its published prices. Of the 61 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 48 cost less (the lowest, RingReady, $39) and 13 cost more. Across every kind of product, 75 of 101 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VantaWeb](https://aireceptionists.cc/receptionists/vantaweb/alternatives).
+At 300 calls a month of about 3 minutes, VantaWeb's lowest plan comes to $414 a month on its published prices. Of the 68 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 52 cost less (the lowest, RingReady, $39) and 16 cost more. Across every kind of product, 79 of 109 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VantaWeb](https://aireceptionists.cc/receptionists/vantaweb/alternatives).
 
-### Is VantaWeb or Jodie cheaper?
+### Is VantaWeb or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $414 for VantaWeb, on their published prices (read Dec 11, 2026 and Dec 23, 2026). At another volume the order can change. [Jodie vs VantaWeb, side by side](https://aireceptionists.cc/compare/jodie-vs-vantaweb).
+At 300 calls a month of about 3 minutes, VantaWeb costs less: $414 a month against $633 for AgentZap, on their published prices (read Dec 11, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs VantaWeb, side by side](https://aireceptionists.cc/compare/agentzap-vs-vantaweb).
 
-### Is VantaWeb or Marlie AI cheaper?
+### Is VantaWeb or Upfirst cheaper?
 
-At 300 calls a month of about 3 minutes, Marlie AI costs less: $199 a month against $414 for VantaWeb, on their published prices (read Dec 11, 2026 and Dec 1, 2026). At another volume the order can change. [Marlie AI vs VantaWeb, side by side](https://aireceptionists.cc/compare/marlie-ai-vs-vantaweb).
+At 300 calls a month of about 3 minutes, Upfirst costs less: $160 a month against $414 for VantaWeb, on their published prices (read Dec 11, 2026 and Nov 30, 2026). At another volume the order can change. [Upfirst vs VantaWeb, side by side](https://aireceptionists.cc/compare/upfirst-vs-vantaweb).
 
 ### Does VantaWeb have a free trial?
 
@@ -72,11 +72,11 @@ VantaWeb says it connects to Google Calendar, according to its own pages (read D
 
 ### What kinds of business is VantaWeb for?
 
-VantaWeb names 11 trades on its own pages: dental offices, HVAC contractors, plumbers, electricians, roofers, pest control companies, landscaping and lawn care companies, locksmiths, garage door companies, cleaning companies and auto repair shops. It also sells to any small business.
+VantaWeb names 23 trades on its own pages: dental offices, HVAC contractors, plumbers, electricians, roofers, pest control companies, landscaping and lawn care companies, locksmiths, garage door companies, cleaning companies, solar installers, moving companies, towing companies, pool service companies, salons and spas, veterinary clinics, auto repair shops, accounting firms, gyms and fitness studios, barbershops, pet groomers, real estate agents and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to VantaWeb?
 
-153 other AI receptionists and answering services serve the same trades or any small business. VantaWeb alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+165 other AI receptionists and answering services serve the same trades or any small business. VantaWeb alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

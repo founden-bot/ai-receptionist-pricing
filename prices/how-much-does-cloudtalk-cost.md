@@ -32,11 +32,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | GoHighLevel, Google Calendar, Microsoft Outlook |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, Calendly, Cal.com |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Microsoft Outlook, Calendly, Cal.com |
-| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Calendly, GoHighLevel |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Calendly, Google Calendar, Microsoft Outlook |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Calendly, Google Calendar, Close, Copper |
+| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, Microsoft Outlook, Calendly, Cal.com |
 
 ## More about CloudTalk AI Receptionist
 
@@ -52,13 +52,13 @@ CloudTalk AI Receptionist's lowest published plan, AI Receptionist: 200 minutes,
 
 At 300 calls a month of about 3 minutes, CloudTalk AI Receptionist's lowest plan comes to $239 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 4 cost less (the lowest, Allo AI Receptionist, $90) and 9 cost more. Across every kind of product, 47 of 106 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk/alternatives).
 
-### Is CloudTalk AI Receptionist or Marlie AI cheaper?
+### Is CloudTalk AI Receptionist or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Marlie AI costs less: $199 a month against $239 for CloudTalk AI Receptionist, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [CloudTalk AI Receptionist vs Marlie AI, side by side](https://aireceptionists.cc/compare/cloudtalk-vs-marlie-ai).
+At 300 calls a month of about 3 minutes, CloudTalk AI Receptionist costs less: $239 a month against $409 for Frontivo.io, on their published prices (read Dec 24, 2026 and Dec 13, 2026). At another volume the order can change. [CloudTalk AI Receptionist vs Frontivo.io, side by side](https://aireceptionists.cc/compare/cloudtalk-vs-frontivo).
 
-### Is CloudTalk AI Receptionist or Dialzara cheaper?
+### Is CloudTalk AI Receptionist or MAP Communications cheaper?
 
-At 300 calls a month of about 3 minutes, CloudTalk AI Receptionist costs less: $239 a month against $349 for Dialzara, on their published prices (read Dec 24, 2026 and Nov 30, 2026). At another volume the order can change. [CloudTalk AI Receptionist vs Dialzara, side by side](https://aireceptionists.cc/compare/cloudtalk-vs-dialzara).
+At 300 calls a month of about 3 minutes, CloudTalk AI Receptionist costs less: $239 a month against $1,161 for MAP Communications, on their published prices (read Dec 24, 2026 and Dec 8, 2026). At another volume the order can change. [CloudTalk AI Receptionist vs MAP Communications, side by side](https://aireceptionists.cc/compare/cloudtalk-vs-map-communications).
 
 ### Does CloudTalk AI Receptionist have a free trial?
 

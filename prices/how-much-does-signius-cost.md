@@ -41,15 +41,15 @@ Signius Communications' lowest published plan, Starter, is $45 a month, $540 a y
 
 ### Is Signius Communications cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Signius Communications' lowest plan comes to $1,124 a month on its published prices. Of the 4 other live answering services that serve the same trades whose prices can be worked out at that volume, 0 cost less and 4 cost more. Across every kind of product, 95 of 101 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Signius Communications](https://aireceptionists.cc/receptionists/signius/alternatives).
+At 300 calls a month of about 3 minutes, Signius Communications' lowest plan comes to $1,124 a month on its published prices. Of the 4 other live answering services that serve the same trades whose prices can be worked out at that volume, 0 cost less and 4 cost more. Across every kind of product, 96 of 102 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Signius Communications](https://aireceptionists.cc/receptionists/signius/alternatives).
 
-### Is Signius Communications or AutomateNexus Voice cheaper?
+### Is Signius Communications or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, AutomateNexus Voice costs less: $89 a month against $1,124 for Signius Communications, on their published prices (read Dec 8, 2026 and Dec 23, 2026). At another volume the order can change. [AutomateNexus Voice vs Signius Communications, side by side](https://aireceptionists.cc/compare/automatenexus-voice-vs-signius).
+At 300 calls a month of about 3 minutes, AgentZap costs less: $633 a month against $1,124 for Signius Communications, on their published prices (read Dec 8, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Signius Communications, side by side](https://aireceptionists.cc/compare/agentzap-vs-signius).
 
-### Is Signius Communications or Call Agent AI cheaper?
+### Is Signius Communications or Aira cheaper?
 
-At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $1,124 for Signius Communications, on their published prices (read Dec 8, 2026 and Dec 8, 2026). At another volume the order can change. [Call Agent AI vs Signius Communications, side by side](https://aireceptionists.cc/compare/callagentai-vs-signius).
+At 300 calls a month of about 3 minutes, Aira costs less: $160 a month against $1,124 for Signius Communications, on their published prices (read Dec 8, 2026 and Dec 8, 2026). At another volume the order can change. [Aira vs Signius Communications, side by side](https://aireceptionists.cc/compare/aira-vs-signius).
 
 ### Does Signius Communications have a free trial?
 
@@ -69,11 +69,11 @@ Signius Communications says it connects to Google Calendar, Calendly, Setmore, O
 
 ### What kinds of business is Signius Communications for?
 
-Signius Communications names 6 trades on its own pages: dental offices, medical practices, home service businesses, law firms, real estate agents and property managers. It also sells to any small business.
+Signius Communications names 7 trades on its own pages: dental offices, medical practices, home service businesses, contractors and remodelers, law firms, real estate agents and property managers. It also sells to any small business.
 
 ### What are the alternatives to Signius Communications?
 
-156 other AI receptionists and answering services serve the same trades or any small business. Signius Communications alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+158 other AI receptionists and answering services serve the same trades or any small business. Signius Communications alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -9,9 +9,9 @@ What 300 calls a month cost at PLMBR cannot be worked out from its pages. The 5 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, Jobber, Housecall Pro |
-| [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) | $139 | Google Calendar, Housecall Pro, ServiceTitan, Jobber |
-| [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $149 | Google Calendar, Housecall Pro, Microsoft Outlook |
-| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Housecall Pro, Jobber, Microsoft Outlook |
+| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, Jobber, ServiceTitan, Housecall Pro |
+| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Google Calendar, Housecall Pro, Jobber, Microsoft Outlook |
+| [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Google Calendar, Microsoft Outlook, Jobber, Housecall Pro |
 | [Call Crew](https://aireceptionists.cc/receptionists/call-crew) | $497 | ServiceTitan, Housecall Pro, Jobber, Google Calendar |
 
 ## More about PLMBR
@@ -30,11 +30,11 @@ PLMBR says it connects to Jobber, Housecall Pro, ServiceTitan, QuickBooks, Googl
 
 ### What kinds of business is PLMBR for?
 
-PLMBR names 5 trades on its own pages: HVAC contractors, plumbers, electricians, roofers and home service businesses.
+PLMBR names 6 trades on its own pages: HVAC contractors, plumbers, electricians, roofers, home service businesses and handyman services.
 
 ### What are the alternatives to PLMBR?
 
-142 other AI receptionists and answering services serve the same trades. PLMBR alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+143 other AI receptionists and answering services serve the same trades. PLMBR alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -28,9 +28,9 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | --- | ---: | --- |
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | None of the same |
-| [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $69 | None of the same |
-| [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | None of the same |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | None of the same |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | None of the same |
+| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | None of the same |
 
 ## More about Answering Agent
 
@@ -46,9 +46,9 @@ At 300 calls a month of about 3 minutes, Answering Agent's lowest plan comes to 
 
 At 300 calls a month of about 3 minutes, Clara costs less: $40 a month against $249 for Answering Agent, on their published prices (read Dec 24, 2026 and Dec 22, 2026). At another volume the order can change. [Answering Agent vs Clara, side by side](https://aireceptionists.cc/compare/answering-agent-vs-clara).
 
-### Is Answering Agent or Upfirst cheaper?
+### Is Answering Agent or Dialzara cheaper?
 
-At 300 calls a month of about 3 minutes, Upfirst costs less: $160 a month against $249 for Answering Agent, on their published prices (read Dec 24, 2026 and Nov 30, 2026). At another volume the order can change. [Answering Agent vs Upfirst, side by side](https://aireceptionists.cc/compare/answering-agent-vs-upfirst).
+At 300 calls a month of about 3 minutes, Answering Agent costs less: $249 a month against $349 for Dialzara, on their published prices (read Dec 24, 2026 and Nov 30, 2026). At another volume the order can change. [Answering Agent vs Dialzara, side by side](https://aireceptionists.cc/compare/answering-agent-vs-dialzara).
 
 ### Does Answering Agent have a free trial?
 
@@ -76,7 +76,7 @@ Answering Agent names 3 trades on its own pages: auto repair shops, gyms and fit
 
 ### What are the alternatives to Answering Agent?
 
-128 other AI receptionists and answering services serve the same trades or any small business. Answering Agent alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+129 other AI receptionists and answering services serve the same trades or any small business. Answering Agent alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

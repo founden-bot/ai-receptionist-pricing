@@ -26,11 +26,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | Google Calendar |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar |
-| [Virtual Reception](https://aireceptionists.cc/receptionists/virtual-reception-ai) | $149 | Google Calendar |
+| [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $154 | Google Calendar |
+| [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) | $239 | Google Calendar |
 
 ## More about OpenVBX
 
@@ -40,15 +40,15 @@ OpenVBX's lowest published plan, AI Ultimate, is $249 a month, $2,988 a year. At
 
 ### Is OpenVBX cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, OpenVBX's lowest plan comes to $249 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 5 cost less (the lowest, Allo AI Receptionist, $90) and 8 cost more. Across every kind of product, 48 of 92 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than OpenVBX](https://aireceptionists.cc/receptionists/openvbx/alternatives).
+At 300 calls a month of about 3 minutes, OpenVBX's lowest plan comes to $249 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 5 cost less (the lowest, Allo AI Receptionist, $90) and 8 cost more. Across every kind of product, 49 of 104 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than OpenVBX](https://aireceptionists.cc/receptionists/openvbx/alternatives).
 
-### Is OpenVBX or Abby Connect cheaper?
+### Is OpenVBX or Aira cheaper?
 
-At 300 calls a month of about 3 minutes, OpenVBX costs less: $249 a month against $1,348 for Abby Connect, on their published prices (read Dec 13, 2026 and Dec 22, 2026). At another volume the order can change. [Abby Connect vs OpenVBX, side by side](https://aireceptionists.cc/compare/abby-connect-vs-openvbx).
+At 300 calls a month of about 3 minutes, Aira costs less: $160 a month against $249 for OpenVBX, on their published prices (read Dec 13, 2026 and Dec 8, 2026). At another volume the order can change. [Aira vs OpenVBX, side by side](https://aireceptionists.cc/compare/aira-vs-openvbx).
 
-### Is OpenVBX or Aircall AI Receptionist cheaper?
+### Is OpenVBX or CloudTalk AI Receptionist cheaper?
 
-At 300 calls a month of about 3 minutes, OpenVBX costs less: $249 a month against $250 for Aircall AI Receptionist, on their published prices (read Dec 13, 2026 and Dec 22, 2026). At another volume the order can change. [Aircall AI Receptionist vs OpenVBX, side by side](https://aireceptionists.cc/compare/aircall-vs-openvbx).
+At 300 calls a month of about 3 minutes, CloudTalk AI Receptionist costs less: $239 a month against $249 for OpenVBX, on their published prices (read Dec 13, 2026 and Dec 24, 2026). At another volume the order can change. [CloudTalk AI Receptionist vs OpenVBX, side by side](https://aireceptionists.cc/compare/cloudtalk-vs-openvbx).
 
 ### Does OpenVBX have a free trial?
 
@@ -68,11 +68,11 @@ OpenVBX says it connects to Google Calendar, Twilio, Plivo, Telnyx, according to
 
 ### What kinds of business is OpenVBX for?
 
-OpenVBX names 2 trades on its own pages: medical practices and real estate agents. It also sells to any small business.
+OpenVBX names 7 trades on its own pages: dental offices, medical practices, HVAC contractors, law firms, real estate agents, restaurants and schools. It also sells to any small business.
 
 ### What are the alternatives to OpenVBX?
 
-130 other AI receptionists and answering services serve the same trades or any small business. OpenVBX alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+167 other AI receptionists and answering services serve the same trades or any small business. OpenVBX alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

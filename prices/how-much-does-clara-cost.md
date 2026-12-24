@@ -42,15 +42,15 @@ Clara's lowest published plan, Clara, is $40 a month, $480 a year; billed annual
 
 ### Is Clara cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Clara's lowest plan comes to $40 a month on its published prices. Of the 65 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, RingReady, $39) and 64 cost more. Across every kind of product, 2 of 108 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Clara](https://aireceptionists.cc/receptionists/clara/alternatives).
+At 300 calls a month of about 3 minutes, Clara's lowest plan comes to $40 a month on its published prices. Of the 69 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, RingReady, $39) and 68 cost more. Across every kind of product, 2 of 112 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Clara](https://aireceptionists.cc/receptionists/clara/alternatives).
 
-### Is Clara or Jodie cheaper?
+### Is Clara or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Clara costs less: $40 a month against $49 for Jodie, on their published prices (read Dec 22, 2026 and Dec 23, 2026). At another volume the order can change. [Clara vs Jodie, side by side](https://aireceptionists.cc/compare/clara-vs-jodie).
+At 300 calls a month of about 3 minutes, Clara costs less: $40 a month against $409 for Frontivo.io, on their published prices (read Dec 22, 2026 and Dec 13, 2026). At another volume the order can change. [Clara vs Frontivo.io, side by side](https://aireceptionists.cc/compare/clara-vs-frontivo).
 
-### Is Clara or Upfirst cheaper?
+### Is Clara or My AI Front Desk cheaper?
 
-At 300 calls a month of about 3 minutes, Clara costs less: $40 a month against $160 for Upfirst, on their published prices (read Dec 22, 2026 and Nov 30, 2026). At another volume the order can change. [Clara vs Upfirst, side by side](https://aireceptionists.cc/compare/clara-vs-upfirst).
+At 300 calls a month of about 3 minutes, Clara costs less: $40 a month against $274 for My AI Front Desk, on their published prices (read Dec 22, 2026 and Nov 30, 2026). At another volume the order can change. [Clara vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/clara-vs-my-ai-front-desk).
 
 ### Does Clara have a free trial?
 
@@ -66,11 +66,11 @@ Clara's own pages say it puts the caller through and alerts your on-call person 
 
 ### What kinds of business is Clara for?
 
-Clara names 22 trades on its own pages: HVAC contractors, plumbers, electricians, roofers, home service businesses, landscaping and lawn care companies, locksmiths, cleaning companies, contractors and remodelers, handyman services, moving companies, painting contractors, law firms, salons and spas, auto repair shops, accounting firms, gyms and fitness studios, financial advisors, massage therapists, pet groomers, real estate agents and insurance agencies. It also sells to any small business.
+Clara names 27 trades on its own pages: dental offices, HVAC contractors, plumbers, electricians, roofers, home service businesses, landscaping and lawn care companies, locksmiths, cleaning companies, contractors and remodelers, handyman services, moving companies, painting contractors, chiropractors, law firms, salons and spas, veterinary clinics, auto repair shops, accounting firms, gyms and fitness studios, physical therapy clinics, financial advisors, massage therapists, nail salons, pet groomers, real estate agents and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to Clara?
 
-163 other AI receptionists and answering services serve the same trades or any small business. Clara alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+174 other AI receptionists and answering services serve the same trades or any small business. Clara alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

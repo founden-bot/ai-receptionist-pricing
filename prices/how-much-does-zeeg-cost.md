@@ -32,10 +32,10 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | HubSpot, Pipedrive, Google Calendar, Zapier |
-| [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | Google Calendar, HubSpot, Salesforce, Zapier |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, HubSpot, Salesforce, Zapier |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, HubSpot, Salesforce, Pipedrive |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Zapier, HubSpot, Pipedrive |
-| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Pipedrive |
+| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, HubSpot, Zapier, Salesforce |
 
 ## More about Zeeg
 
@@ -45,11 +45,11 @@ Zeeg's lowest published plan, Package XS, is $59 a month, $708 a year; billed an
 
 ### Is Zeeg cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Zeeg's lowest plan comes to $239 a month on its published prices. Of the 63 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 31 cost less (the lowest, RingReady, $39) and 32 cost more. Across every kind of product, 45 of 102 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Zeeg](https://aireceptionists.cc/receptionists/zeeg/alternatives).
+At 300 calls a month of about 3 minutes, Zeeg's lowest plan comes to $239 a month on its published prices. Of the 64 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 31 cost less (the lowest, RingReady, $39) and 33 cost more. Across every kind of product, 45 of 103 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Zeeg](https://aireceptionists.cc/receptionists/zeeg/alternatives).
 
-### Is Zeeg or Call Agent AI cheaper?
+### Is Zeeg or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $239 for Zeeg, on their published prices (read Dec 8, 2026 and Dec 8, 2026). At another volume the order can change. [Call Agent AI vs Zeeg, side by side](https://aireceptionists.cc/compare/callagentai-vs-zeeg).
+At 300 calls a month of about 3 minutes, Zeeg costs less: $239 a month against $633 for AgentZap, on their published prices (read Dec 8, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Zeeg, side by side](https://aireceptionists.cc/compare/agentzap-vs-zeeg).
 
 ### Is Zeeg or Frontivo.io cheaper?
 
@@ -81,11 +81,11 @@ Zeeg says it connects to Google Calendar, Microsoft (Outlook) Calendar, HubSpot,
 
 ### What kinds of business is Zeeg for?
 
-Zeeg names 8 trades on its own pages: dental offices, medical practices, electricians, home service businesses, law firms, real estate agents, property managers and insurance agencies. It also sells to any small business.
+Zeeg names 10 trades on its own pages: dental offices, medical practices, electricians, home service businesses, law firms, gyms and fitness studios, financial advisors, real estate agents, property managers and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to Zeeg?
 
-159 other AI receptionists and answering services serve the same trades or any small business. Zeeg alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+162 other AI receptionists and answering services serve the same trades or any small business. Zeeg alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

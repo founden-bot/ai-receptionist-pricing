@@ -41,10 +41,10 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | Jobber |
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | HubSpot, Zoho CRM |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Cal.com, Jobber, HubSpot, Google Sheets |
-| [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $69 | Google Sheets |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Jobber, Cal.com, HubSpot, Zoho CRM |
 
 ## More about Call Agent AI
@@ -61,9 +61,9 @@ At 300 calls a month of about 3 minutes, Call Agent AI's lowest plan comes to $1
 
 At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $409 for Frontivo.io, on their published prices (read Dec 8, 2026 and Dec 13, 2026). At another volume the order can change. [Call Agent AI vs Frontivo.io, side by side](https://aireceptionists.cc/compare/callagentai-vs-frontivo).
 
-### Is Call Agent AI or Rosie cheaper?
+### Is Call Agent AI or My AI Front Desk cheaper?
 
-At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $149 for Rosie, on their published prices (read Dec 8, 2026 and Dec 24, 2026). At another volume the order can change. [Call Agent AI vs Rosie, side by side](https://aireceptionists.cc/compare/callagentai-vs-rosie).
+At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $274 for My AI Front Desk, on their published prices (read Dec 8, 2026 and Nov 30, 2026). At another volume the order can change. [Call Agent AI vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/callagentai-vs-my-ai-front-desk).
 
 ### Does Call Agent AI have a free trial?
 
@@ -87,11 +87,11 @@ Call Agent AI says it connects to Zoho CRM, HubSpot, Jobber, Cal.com, Google Cal
 
 ### What kinds of business is Call Agent AI for?
 
-Call Agent AI names 17 trades on its own pages: dental offices, medical practices, med spas, HVAC contractors, plumbers, electricians, roofers, home service businesses, law firms, salons and spas, veterinary clinics, auto repair shops, accounting firms, real estate agents, property managers, restaurants and insurance agencies. It also sells to any small business.
+Call Agent AI names 18 trades on its own pages: dental offices, medical practices, med spas, HVAC contractors, plumbers, electricians, roofers, home service businesses, landscaping and lawn care companies, law firms, salons and spas, veterinary clinics, auto repair shops, accounting firms, real estate agents, property managers, restaurants and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to Call Agent AI?
 
-182 other AI receptionists and answering services serve the same trades or any small business. Call Agent AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+183 other AI receptionists and answering services serve the same trades or any small business. Call Agent AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

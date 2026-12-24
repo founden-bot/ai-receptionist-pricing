@@ -39,15 +39,15 @@ ReceptionHQ's lowest published plan, MyAI Receptionist 10, is $10 a month, $120 
 
 ### Is ReceptionHQ cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, ReceptionHQ's lowest plan comes to $270 a month on its published prices. Of the 6 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 0 cost less and 6 cost more. Across every kind of product, 55 of 99 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq/alternatives).
+At 300 calls a month of about 3 minutes, ReceptionHQ's lowest plan comes to $270 a month on its published prices. Of the 6 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 0 cost less and 6 cost more. Across every kind of product, 56 of 101 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq/alternatives).
 
-### Is ReceptionHQ or Aira cheaper?
+### Is ReceptionHQ or Bland AI cheaper?
 
-At 300 calls a month of about 3 minutes, Aira costs less: $160 a month against $270 for ReceptionHQ, on their published prices (read Dec 10, 2026 and Dec 8, 2026). At another volume the order can change. [Aira vs ReceptionHQ, side by side](https://aireceptionists.cc/compare/aira-vs-receptionhq).
+At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $270 for ReceptionHQ, on their published prices (read Dec 10, 2026 and Dec 24, 2026). At another volume the order can change. [Bland AI vs ReceptionHQ, side by side](https://aireceptionists.cc/compare/bland-ai-vs-receptionhq).
 
-### Is ReceptionHQ or Allo AI Receptionist cheaper?
+### Is ReceptionHQ or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Allo AI Receptionist costs less: $90 a month against $270 for ReceptionHQ, on their published prices (read Dec 10, 2026 and Dec 22, 2026). At another volume the order can change. [Allo AI Receptionist vs ReceptionHQ, side by side](https://aireceptionists.cc/compare/allo-vs-receptionhq).
+At 300 calls a month of about 3 minutes, ReceptionHQ costs less: $270 a month against $409 for Frontivo.io, on their published prices (read Dec 10, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs ReceptionHQ, side by side](https://aireceptionists.cc/compare/frontivo-vs-receptionhq).
 
 ### Does ReceptionHQ have a free trial?
 
@@ -63,11 +63,11 @@ ReceptionHQ's own pages say it takes a message when a call is urgent: "Depending
 
 ### What kinds of business is ReceptionHQ for?
 
-ReceptionHQ names 4 trades on its own pages: medical practices, home service businesses, law firms and real estate agents. It also sells to any small business.
+ReceptionHQ names 9 trades on its own pages: medical practices, HVAC contractors, plumbers, electricians, roofers, home service businesses, law firms, funeral homes and real estate agents. It also sells to any small business.
 
 ### What are the alternatives to ReceptionHQ?
 
-151 other AI receptionists and answering services serve the same trades or any small business. ReceptionHQ alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+157 other AI receptionists and answering services serve the same trades or any small business. ReceptionHQ alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

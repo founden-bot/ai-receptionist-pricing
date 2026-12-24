@@ -28,11 +28,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | Zapier |
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar, Microsoft Outlook, Zapier |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, Cal.com, Housecall Pro |
-| [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) | $139 | Google Calendar, Housecall Pro |
-| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | Cal.com |
+| [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $146 | Zapier, Housecall Pro |
 
 ## More about OnCrew
 
@@ -42,15 +42,15 @@ OnCrew's lowest published plan, Starter, is $49 a month, $588 a year; billed ann
 
 ### Is OnCrew cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, OnCrew's lowest plan comes to $149 a month on its published prices. Of the 58 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 10 cost less (the lowest, RingReady, $39) and 45 cost more. Across every kind of product, 23 of 98 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than OnCrew](https://aireceptionists.cc/receptionists/oncrew/alternatives).
+At 300 calls a month of about 3 minutes, OnCrew's lowest plan comes to $149 a month on its published prices. Of the 59 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 10 cost less (the lowest, RingReady, $39) and 46 cost more. Across every kind of product, 23 of 99 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than OnCrew](https://aireceptionists.cc/receptionists/oncrew/alternatives).
+
+### Is OnCrew or CallSetter AI cheaper?
+
+At 300 calls a month of about 3 minutes, OnCrew costs less: $149 a month against $587 for CallSetter AI, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [CallSetter AI vs OnCrew, side by side](https://aireceptionists.cc/compare/callsetter-ai-vs-oncrew).
 
 ### Is OnCrew or Marlie AI cheaper?
 
 At 300 calls a month of about 3 minutes, OnCrew costs less: $149 a month against $199 for Marlie AI, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [Marlie AI vs OnCrew, side by side](https://aireceptionists.cc/compare/marlie-ai-vs-oncrew).
-
-### Is OnCrew or Dialzara cheaper?
-
-At 300 calls a month of about 3 minutes, OnCrew costs less: $149 a month against $349 for Dialzara, on their published prices (read Dec 24, 2026 and Nov 30, 2026). At another volume the order can change. [Dialzara vs OnCrew, side by side](https://aireceptionists.cc/compare/dialzara-vs-oncrew).
 
 ### Does OnCrew have a promo code or discount?
 
@@ -78,11 +78,11 @@ OnCrew says it connects to Google Calendar, Cal.com, Housecall Pro, Jobber, Serv
 
 ### What kinds of business is OnCrew for?
 
-OnCrew names 9 trades on its own pages: HVAC contractors, plumbers, electricians, roofers, home service businesses, pest control companies, garage door companies, water and fire restoration companies and appliance repair companies. It also sells to any small business.
+OnCrew names 15 trades on its own pages: HVAC contractors, plumbers, electricians, roofers, home service businesses, pest control companies, landscaping and lawn care companies, locksmiths, garage door companies, water and fire restoration companies, flooring companies, contractors and remodelers, appliance repair companies, painting contractors and property managers. It also sells to any small business.
 
 ### What are the alternatives to OnCrew?
 
-142 other AI receptionists and answering services serve the same trades or any small business. OnCrew alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+144 other AI receptionists and answering services serve the same trades or any small business. OnCrew alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

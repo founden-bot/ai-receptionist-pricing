@@ -33,11 +33,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | None of the same |
-| [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $149 | Workiz |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Workiz |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | None of the same |
-| [Sameday AI](https://aireceptionists.cc/receptionists/sameday-ai) | $789 | None of the same |
+| [CallSetter AI](https://aireceptionists.cc/receptionists/callsetter-ai) | $587 | None of the same |
 
 ## More about InstantResponse.AI
 
@@ -47,15 +47,15 @@ InstantResponse.AI's lowest published plan, Starter, is $99 a month, $1,188 a ye
 
 ### Is InstantResponse.AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, InstantResponse.AI's lowest plan comes to $990 a month on its published prices. Of the 58 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 58 cost less (the lowest, RingReady, $39) and 0 cost more. Across every kind of product, 91 of 98 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than InstantResponse.AI](https://aireceptionists.cc/receptionists/instantresponse-ai/alternatives).
+At 300 calls a month of about 3 minutes, InstantResponse.AI's lowest plan comes to $990 a month on its published prices. Of the 66 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 65 cost less (the lowest, RingReady, $39) and 1 cost more. Across every kind of product, 99 of 107 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than InstantResponse.AI](https://aireceptionists.cc/receptionists/instantresponse-ai/alternatives).
 
-### Is InstantResponse.AI or Marlie AI cheaper?
+### Is InstantResponse.AI or Bland AI cheaper?
 
-At 300 calls a month of about 3 minutes, Marlie AI costs less: $199 a month against $990 for InstantResponse.AI, on their published prices (read Dec 21, 2026 and Dec 1, 2026). At another volume the order can change. [InstantResponse.AI vs Marlie AI, side by side](https://aireceptionists.cc/compare/instantresponse-ai-vs-marlie-ai).
+At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $990 for InstantResponse.AI, on their published prices (read Dec 21, 2026 and Dec 24, 2026). At another volume the order can change. [Bland AI vs InstantResponse.AI, side by side](https://aireceptionists.cc/compare/bland-ai-vs-instantresponse-ai).
 
-### Is InstantResponse.AI or Sameday AI cheaper?
+### Is InstantResponse.AI or CallSetter AI cheaper?
 
-At 300 calls a month of about 3 minutes, Sameday AI costs less: $789 a month against $990 for InstantResponse.AI, on their published prices (read Dec 21, 2026 and Nov 30, 2026). At another volume the order can change. [InstantResponse.AI vs Sameday AI, side by side](https://aireceptionists.cc/compare/instantresponse-ai-vs-sameday-ai).
+At 300 calls a month of about 3 minutes, CallSetter AI costs less: $587 a month against $990 for InstantResponse.AI, on their published prices (read Dec 21, 2026 and Dec 23, 2026). At another volume the order can change. [CallSetter AI vs InstantResponse.AI, side by side](https://aireceptionists.cc/compare/callsetter-ai-vs-instantresponse-ai).
 
 ### Does InstantResponse.AI have a free trial?
 
@@ -71,11 +71,11 @@ InstantResponse.AI says it connects to Workiz, Zapier, ServiceTitan, Housecall P
 
 ### What kinds of business is InstantResponse.AI for?
 
-InstantResponse.AI names 9 trades on its own pages: HVAC contractors, plumbers, electricians, roofers, home service businesses, locksmiths, garage door companies, cleaning companies and water and fire restoration companies. It also sells to any small business.
+InstantResponse.AI names 16 trades on its own pages: dental offices, HVAC contractors, plumbers, electricians, roofers, home service businesses, pest control companies, locksmiths, garage door companies, cleaning companies, water and fire restoration companies, contractors and remodelers, law firms, salons and spas, accounting firms and real estate agents. It also sells to any small business.
 
 ### What are the alternatives to InstantResponse.AI?
 
-142 other AI receptionists and answering services serve the same trades or any small business. InstantResponse.AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+167 other AI receptionists and answering services serve the same trades or any small business. InstantResponse.AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

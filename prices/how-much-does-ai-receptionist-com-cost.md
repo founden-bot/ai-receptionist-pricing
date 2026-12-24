@@ -33,9 +33,9 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar |
-| [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | Google Calendar |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Google Calendar |
 
@@ -47,15 +47,15 @@ AI-Receptionist.com's lowest published plan, Essential, is $14 a month, $168 a y
 
 ### Is AI-Receptionist.com cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, AI-Receptionist.com's lowest plan comes to $199 a month on its published prices. Of the 61 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 24 cost less (the lowest, RingReady, $39) and 34 cost more. Across every kind of product, 37 of 98 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AI-Receptionist.com](https://aireceptionists.cc/receptionists/ai-receptionist-com/alternatives).
+At 300 calls a month of about 3 minutes, AI-Receptionist.com's lowest plan comes to $199 a month on its published prices. Of the 62 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 24 cost less (the lowest, RingReady, $39) and 35 cost more. Across every kind of product, 37 of 99 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AI-Receptionist.com](https://aireceptionists.cc/receptionists/ai-receptionist-com/alternatives).
 
 ### Is AI-Receptionist.com or Dialzara cheaper?
 
 At 300 calls a month of about 3 minutes, AI-Receptionist.com costs less: $199 a month against $349 for Dialzara, on their published prices (read Dec 23, 2026 and Nov 30, 2026). At another volume the order can change. [AI-Receptionist.com vs Dialzara, side by side](https://aireceptionists.cc/compare/ai-receptionist-com-vs-dialzara).
 
-### Is AI-Receptionist.com or Goodcall cheaper?
+### Is AI-Receptionist.com or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Goodcall costs less: $129 a month against $199 for AI-Receptionist.com, on their published prices (read Dec 23, 2026 and Dec 23, 2026). At another volume the order can change. [AI-Receptionist.com vs Goodcall, side by side](https://aireceptionists.cc/compare/ai-receptionist-com-vs-goodcall).
+At 300 calls a month of about 3 minutes, AI-Receptionist.com costs less: $199 a month against $633 for AgentZap, on their published prices (read Dec 23, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs AI-Receptionist.com, side by side](https://aireceptionists.cc/compare/agentzap-vs-ai-receptionist-com).
 
 ### Does AI-Receptionist.com have a free trial?
 
@@ -83,7 +83,7 @@ AI-Receptionist.com names 7 trades on its own pages: plumbers, veterinary clinic
 
 ### What are the alternatives to AI-Receptionist.com?
 
-142 other AI receptionists and answering services serve the same trades or any small business. AI-Receptionist.com alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+143 other AI receptionists and answering services serve the same trades or any small business. AI-Receptionist.com alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

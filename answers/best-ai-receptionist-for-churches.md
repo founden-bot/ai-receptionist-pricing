@@ -1,6 +1,6 @@
 # Best AI receptionist for churches: real monthly bills compared (December 2026)
 
-**Short answer.** 6 AI receptionists and answering services say on their own pages that they serve churches. For 300 calls a month, the lowest bills are [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160), [Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute) ($256) and [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) ($274). If your bookings live in Google Calendar, start with the ones that connect to it directly: [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90). If a caller must be able to reach a person outside your team, look at [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) ($1,185).
+**Short answer.** 9 AI receptionists and answering services say on their own pages that they serve churches. For 300 calls a month, the lowest bills are [Aira](https://aireceptionists.cc/receptionists/aira) ($160), [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160) and [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($199). If your bookings live in Google Calendar, start with the ones that connect to it directly: [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90). If a caller must be able to reach a person outside your team, look at [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) ($1,161) and [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) ($1,185).
 
 A church's phone carries service times and directions, requests for a pastor (some of them pastoral emergencies at night), and calls about weddings, funerals, baptisms and events, often to an office staffed a few hours a week.
 
@@ -8,10 +8,13 @@ A church's phone carries service times and directions, requests for a pastor (so
 
 | Receptionist | 100 calls | 300 calls | 600 calls | Names churches? | Connects directly to |
 | --- | ---: | ---: | ---: | --- | --- |
+| [Aira](https://aireceptionists.cc/receptionists/aira) | $70 | $160 | $299 | Yes |  |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $70 | $160 | $299 | Yes | Google Calendar, Microsoft Outlook, Calendly |
+| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | $199 | $199 | Yes | Google Calendar, Microsoft Outlook, Calendly |
 | [Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute) | $133 | $256 | $481 | Yes | Google Calendar, Microsoft Outlook |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $124 | $274 | $499 | Yes | Google Calendar, Microsoft Outlook, Zapier |
 | [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $135 | $349 | $629 | Yes | Google Calendar, Microsoft Outlook, Zapier |
+| [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) | $403 | $1,161 | $2,313 | Yes |  |
 | [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) | $384 | $1,185 | $2,231 | Yes |  |
 
 1 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/churches](https://aireceptionists.cc/for/churches).

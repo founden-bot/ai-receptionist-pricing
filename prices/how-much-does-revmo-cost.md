@@ -8,11 +8,11 @@ What 300 calls a month cost at Revmo cannot be worked out from its pages. The 5 
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | None of the same |
-| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | None of the same |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Square |
+| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | OpenTable, Resy, Toast, SevenRooms |
+| [Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute) | $256 | None of the same |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Square |
-| [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | OpenTable, Resy, Toast, SevenRooms |
+| [VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet) | $299 | Square |
 
 ## More about Revmo
 
@@ -34,11 +34,11 @@ Revmo says it connects to Toast, Olo, Square, OpenTable, SevenRooms, Resy, Tripl
 
 ### What kinds of business is Revmo for?
 
-Revmo names 4 trades on its own pages: medical practices, home service businesses, auto repair shops and restaurants. It also sells to any small business.
+Revmo names 6 trades on its own pages: medical practices, home service businesses, auto repair shops, car dealerships, property managers and restaurants. It also sells to any small business.
 
 ### What are the alternatives to Revmo?
 
-156 other AI receptionists and answering services serve the same trades or any small business. Revmo alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+160 other AI receptionists and answering services serve the same trades or any small business. Revmo alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

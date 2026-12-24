@@ -34,10 +34,10 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | Zapier, Clio |
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar, Microsoft Outlook, Zapier |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, Calendly, Zapier |
-| [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $69 | Zapier |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Calendly, Acuity Scheduling, Zapier |
 
 ## More about Upfirst
@@ -48,15 +48,15 @@ Upfirst's lowest published plan, Starter, is $25 a month, $299 a year; billed an
 
 ### Is Upfirst cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Upfirst's lowest plan comes to $160 a month on its published prices. Of the 66 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 17 cost less (the lowest, RingReady, $39) and 48 cost more. Across every kind of product, 30 of 107 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Upfirst](https://aireceptionists.cc/receptionists/upfirst/alternatives).
+At 300 calls a month of about 3 minutes, Upfirst's lowest plan comes to $160 a month on its published prices. Of the 72 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 18 cost less (the lowest, RingReady, $39) and 53 cost more. Across every kind of product, 31 of 113 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Upfirst](https://aireceptionists.cc/receptionists/upfirst/alternatives).
 
 ### Is Upfirst or Dialzara cheaper?
 
 At 300 calls a month of about 3 minutes, Upfirst costs less: $160 a month against $349 for Dialzara, on their published prices (read Nov 30, 2026 and Nov 30, 2026). At another volume the order can change. [Dialzara vs Upfirst, side by side](https://aireceptionists.cc/compare/dialzara-vs-upfirst).
 
-### Is Upfirst or Goodcall cheaper?
+### Is Upfirst or My AI Front Desk cheaper?
 
-At 300 calls a month of about 3 minutes, Goodcall costs less: $129 a month against $160 for Upfirst, on their published prices (read Nov 30, 2026 and Dec 23, 2026). At another volume the order can change. [Goodcall vs Upfirst, side by side](https://aireceptionists.cc/compare/goodcall-vs-upfirst).
+At 300 calls a month of about 3 minutes, Upfirst costs less: $160 a month against $274 for My AI Front Desk, on their published prices (read Nov 30, 2026 and Nov 30, 2026). At another volume the order can change. [My AI Front Desk vs Upfirst, side by side](https://aireceptionists.cc/compare/my-ai-front-desk-vs-upfirst).
 
 ### Does Upfirst have a free trial?
 
@@ -80,11 +80,11 @@ Upfirst says it connects to Clio, Lawmatics, MyCase, Vagaro, Acuity Scheduling, 
 
 ### What kinds of business is Upfirst for?
 
-Upfirst names 40 trades on its own pages: HVAC contractors, plumbers, electricians, roofers, pest control companies, landscaping and lawn care companies, locksmiths, garage door companies, cleaning companies, water and fire restoration companies, junk removal companies, pressure washing companies, solar installers, flooring companies, tree service companies, fence companies, therapists and counselors, contractors and remodelers, appliance repair companies, handyman services, moving companies, towing companies, pool service companies, chiropractors, law firms, salons and spas, veterinary clinics, auto repair shops, gyms and fitness studios, hotels and inns, funeral homes, churches, mortgage brokers, massage therapists, barbershops, pet groomers, real estate agents, property managers, nonprofits and insurance agencies. It also sells to any small business.
+Upfirst names 44 trades on its own pages: dental offices, HVAC contractors, plumbers, electricians, roofers, pest control companies, landscaping and lawn care companies, locksmiths, garage door companies, cleaning companies, water and fire restoration companies, junk removal companies, pressure washing companies, solar installers, flooring companies, tree service companies, fence companies, therapists and counselors, contractors and remodelers, appliance repair companies, handyman services, moving companies, towing companies, pool service companies, painting contractors, chiropractors, law firms, salons and spas, veterinary clinics, auto repair shops, gyms and fitness studios, hotels and inns, funeral homes, churches, mortgage brokers, massage therapists, barbershops, pet groomers, real estate agents, property managers, restaurants, nonprofits, schools and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to Upfirst?
 
-166 other AI receptionists and answering services serve the same trades or any small business. Upfirst alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+181 other AI receptionists and answering services serve the same trades or any small business. Upfirst alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

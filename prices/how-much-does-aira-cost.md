@@ -33,11 +33,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
+| [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | None of the same |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | None of the same |
-| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | None of the same |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | None of the same |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | None of the same |
-| [Virtual Reception](https://aireceptionists.cc/receptionists/virtual-reception-ai) | $149 | None of the same |
 
 ## More about Aira
 
@@ -47,15 +47,15 @@ Aira's lowest published plan, Starter, is $25 a month, $299 a year; billed annua
 
 ### Is Aira cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Aira's lowest plan comes to $160 a month on its published prices. Of the 63 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 16 cost less (the lowest, RingReady, $39) and 46 cost more. Across every kind of product, 28 of 103 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Aira](https://aireceptionists.cc/receptionists/aira/alternatives).
+At 300 calls a month of about 3 minutes, Aira's lowest plan comes to $160 a month on its published prices. Of the 71 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 17 cost less (the lowest, RingReady, $39) and 53 cost more. Across every kind of product, 30 of 112 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Aira](https://aireceptionists.cc/receptionists/aira/alternatives).
 
-### Is Aira or Call Agent AI cheaper?
+### Is Aira or Dialzara cheaper?
 
-At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $160 for Aira, on their published prices (read Dec 8, 2026 and Dec 8, 2026). At another volume the order can change. [Aira vs Call Agent AI, side by side](https://aireceptionists.cc/compare/aira-vs-callagentai).
+At 300 calls a month of about 3 minutes, Aira costs less: $160 a month against $349 for Dialzara, on their published prices (read Dec 8, 2026 and Nov 30, 2026). At another volume the order can change. [Aira vs Dialzara, side by side](https://aireceptionists.cc/compare/aira-vs-dialzara).
 
-### Is Aira or Frontivo.io cheaper?
+### Is Aira or My AI Front Desk cheaper?
 
-At 300 calls a month of about 3 minutes, Aira costs less: $160 a month against $409 for Frontivo.io, on their published prices (read Dec 8, 2026 and Dec 13, 2026). At another volume the order can change. [Aira vs Frontivo.io, side by side](https://aireceptionists.cc/compare/aira-vs-frontivo).
+At 300 calls a month of about 3 minutes, Aira costs less: $160 a month against $274 for My AI Front Desk, on their published prices (read Dec 8, 2026 and Nov 30, 2026). At another volume the order can change. [Aira vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/aira-vs-my-ai-front-desk).
 
 ### Does Aira have a free trial?
 
@@ -75,11 +75,11 @@ Aira says it connects to ServiceTitan, Housecall Pro, Jobber, AccuLynx, FieldEdg
 
 ### What kinds of business is Aira for?
 
-Aira names 5 trades on its own pages: medical practices, home service businesses, law firms, salons and spas and real estate agents. It also sells to any small business.
+Aira names 38 trades on its own pages: dental offices, medical practices, HVAC contractors, electricians, roofers, home service businesses, pest control companies, landscaping and lawn care companies, locksmiths, garage door companies, cleaning companies, junk removal companies, flooring companies, tree service companies, therapists and counselors, contractors and remodelers, handyman services, moving companies, towing companies, painting contractors, chiropractors, law firms, salons and spas, veterinary clinics, accounting firms, hotels and inns, funeral homes, churches, mortgage brokers, financial advisors, massage therapists, nail salons, real estate agents, property managers, restaurants, nonprofits, schools and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to Aira?
 
-157 other AI receptionists and answering services serve the same trades or any small business. Aira alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+181 other AI receptionists and answering services serve the same trades or any small business. Aira alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

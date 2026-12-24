@@ -41,9 +41,9 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | --- | ---: | --- |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar, Microsoft Outlook |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Google Calendar, Microsoft Outlook |
+| [Aira](https://aireceptionists.cc/receptionists/aira) | $160 | None of the same |
+| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, Microsoft Outlook |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Microsoft Outlook |
-| [AI-Receptionist.com](https://aireceptionists.cc/receptionists/ai-receptionist-com) | $199 | Google Calendar |
-| [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) | $239 | Google Calendar, Microsoft Outlook |
 
 ## More about Talkroute AI Receptionist
 
@@ -57,15 +57,15 @@ Talkroute AI Receptionist's lowest published plan, AI Receptionist Pay as You Go
 
 ### Is Talkroute AI Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Talkroute AI Receptionist's lowest plan comes to $256 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 7 cost less (the lowest, Allo AI Receptionist, $90) and 6 cost more. Across every kind of product, 52 of 90 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute/alternatives).
+At 300 calls a month of about 3 minutes, Talkroute AI Receptionist's lowest plan comes to $256 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 7 cost less (the lowest, Allo AI Receptionist, $90) and 6 cost more. Across every kind of product, 57 of 111 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute/alternatives).
 
-### Is Talkroute AI Receptionist or Goodcall cheaper?
+### Is Talkroute AI Receptionist or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Goodcall costs less: $129 a month against $256 for Talkroute AI Receptionist, on their published prices (read Dec 1, 2026 and Dec 23, 2026). At another volume the order can change. [Goodcall vs Talkroute AI Receptionist, side by side](https://aireceptionists.cc/compare/goodcall-vs-talkroute).
+At 300 calls a month of about 3 minutes, Talkroute AI Receptionist costs less: $256 a month against $409 for Frontivo.io, on their published prices (read Dec 1, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs Talkroute AI Receptionist, side by side](https://aireceptionists.cc/compare/frontivo-vs-talkroute).
 
-### Is Talkroute AI Receptionist or My AI Front Desk cheaper?
+### Is Talkroute AI Receptionist or MAP Communications cheaper?
 
-At 300 calls a month of about 3 minutes, Talkroute AI Receptionist costs less: $256 a month against $274 for My AI Front Desk, on their published prices (read Dec 1, 2026 and Nov 30, 2026). At another volume the order can change. [My AI Front Desk vs Talkroute AI Receptionist, side by side](https://aireceptionists.cc/compare/my-ai-front-desk-vs-talkroute).
+At 300 calls a month of about 3 minutes, Talkroute AI Receptionist costs less: $256 a month against $1,161 for MAP Communications, on their published prices (read Dec 1, 2026 and Dec 8, 2026). At another volume the order can change. [MAP Communications vs Talkroute AI Receptionist, side by side](https://aireceptionists.cc/compare/map-communications-vs-talkroute).
 
 ### Does Talkroute AI Receptionist have a free trial?
 
@@ -85,11 +85,11 @@ Talkroute AI Receptionist says it connects to Google Calendar, Microsoft Outlook
 
 ### What kinds of business is Talkroute AI Receptionist for?
 
-Talkroute AI Receptionist names 8 trades on its own pages: accounting firms, gyms and fitness studios, hotels and inns, churches, mortgage brokers, financial advisors, nonprofits and schools. It also sells to any small business.
+Talkroute AI Receptionist names 26 trades on its own pages: medical practices, HVAC contractors, plumbers, electricians, roofers, home service businesses, tree service companies, therapists and counselors, contractors and remodelers, towing companies, law firms, salons and spas, auto repair shops, car dealerships, accounting firms, gyms and fitness studios, hotels and inns, churches, mortgage brokers, financial advisors, real estate agents, property managers, restaurants, nonprofits, schools and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to Talkroute AI Receptionist?
 
-122 other AI receptionists and answering services serve the same trades or any small business. Talkroute AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+177 other AI receptionists and answering services serve the same trades or any small business. Talkroute AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

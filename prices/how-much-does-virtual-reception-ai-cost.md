@@ -34,9 +34,9 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | Zapier |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar, Zapier |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Zapier |
-| [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $69 | Zapier |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | Google Calendar, Zapier |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | None of the same |
 
@@ -50,13 +50,13 @@ Virtual Reception's lowest published plan, Answering Service, is $49 a month, $5
 
 At 300 calls a month of about 3 minutes, Virtual Reception's lowest plan comes to $149 a month on its published prices. Of the 67 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 10 cost less (the lowest, RingReady, $39) and 54 cost more. Across every kind of product, 23 of 108 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Virtual Reception](https://aireceptionists.cc/receptionists/virtual-reception-ai/alternatives).
 
+### Is Virtual Reception or AgentZap cheaper?
+
+At 300 calls a month of about 3 minutes, Virtual Reception costs less: $149 a month against $633 for AgentZap, on their published prices (read Dec 8, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Virtual Reception, side by side](https://aireceptionists.cc/compare/agentzap-vs-virtual-reception-ai).
+
 ### Is Virtual Reception or Call Agent AI cheaper?
 
 At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $149 for Virtual Reception, on their published prices (read Dec 8, 2026 and Dec 8, 2026). At another volume the order can change. [Call Agent AI vs Virtual Reception, side by side](https://aireceptionists.cc/compare/callagentai-vs-virtual-reception-ai).
-
-### Is Virtual Reception or Frontivo.io cheaper?
-
-At 300 calls a month of about 3 minutes, Virtual Reception costs less: $149 a month against $409 for Frontivo.io, on their published prices (read Dec 8, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs Virtual Reception, side by side](https://aireceptionists.cc/compare/frontivo-vs-virtual-reception-ai).
 
 ### Does Virtual Reception have a free trial?
 
@@ -84,7 +84,7 @@ Virtual Reception names 12 trades on its own pages: dental offices, medical prac
 
 ### What are the alternatives to Virtual Reception?
 
-169 other AI receptionists and answering services serve the same trades or any small business. Virtual Reception alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+170 other AI receptionists and answering services serve the same trades or any small business. Virtual Reception alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

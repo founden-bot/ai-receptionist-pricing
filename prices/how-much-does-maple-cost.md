@@ -54,9 +54,9 @@ At 300 calls a month of about 3 minutes, Maple's lowest plan comes to $150 a mon
 
 At 300 calls a month of about 3 minutes, Maple costs less: $150 a month against $266 for AI Phone 360, on their published prices (read Dec 11, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs Maple, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-maple).
 
-### Is Maple or AutomateNexus Voice cheaper?
+### Is Maple or AI Recepts cheaper?
 
-At 300 calls a month of about 3 minutes, AutomateNexus Voice costs less: $89 a month against $150 for Maple, on their published prices (read Dec 11, 2026 and Dec 23, 2026). At another volume the order can change. [AutomateNexus Voice vs Maple, side by side](https://aireceptionists.cc/compare/automatenexus-voice-vs-maple).
+At 300 calls a month of about 3 minutes, Maple costs less: $150 a month against $219 for AI Recepts, on their published prices (read Dec 11, 2026 and Dec 21, 2026). At another volume the order can change. [AI Recepts vs Maple, side by side](https://aireceptionists.cc/compare/ai-recepts-vs-maple).
 
 ### Does Maple have a free trial?
 

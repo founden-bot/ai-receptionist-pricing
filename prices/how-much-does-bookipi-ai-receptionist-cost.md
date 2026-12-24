@@ -25,11 +25,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | Zapier |
-| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Zapier |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Zapier |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | Zapier |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Zapier |
+| [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Zapier |
+| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Zapier |
 
 ## More about Bookipi AI Receptionist
 
@@ -45,9 +45,9 @@ At 300 calls a month of about 3 minutes, Bookipi AI Receptionist's lowest plan c
 
 At 300 calls a month of about 3 minutes, Bookipi AI Receptionist costs less: $200 a month against $266 for AI Phone 360, on their published prices (read Dec 21, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs Bookipi AI Receptionist, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-bookipi-ai-receptionist).
 
-### Is Bookipi AI Receptionist or AutomateNexus Voice cheaper?
+### Is Bookipi AI Receptionist or AI Recepts cheaper?
 
-At 300 calls a month of about 3 minutes, AutomateNexus Voice costs less: $89 a month against $200 for Bookipi AI Receptionist, on their published prices (read Dec 21, 2026 and Dec 23, 2026). At another volume the order can change. [AutomateNexus Voice vs Bookipi AI Receptionist, side by side](https://aireceptionists.cc/compare/automatenexus-voice-vs-bookipi-ai-receptionist).
+At 300 calls a month of about 3 minutes, Bookipi AI Receptionist costs less: $200 a month against $219 for AI Recepts, on their published prices (read Dec 21, 2026 and Dec 21, 2026). At another volume the order can change. [AI Recepts vs Bookipi AI Receptionist, side by side](https://aireceptionists.cc/compare/ai-recepts-vs-bookipi-ai-receptionist).
 
 ### Does Bookipi AI Receptionist have a free trial?
 

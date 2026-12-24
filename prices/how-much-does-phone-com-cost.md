@@ -29,9 +29,9 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | --- | ---: | --- |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar, Microsoft Outlook |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Microsoft Outlook |
+| [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | Google Calendar, Microsoft Outlook |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Microsoft Outlook |
-| [AI Recepts](https://aireceptionists.cc/receptionists/ai-recepts) | $219 | Google Calendar, Microsoft Outlook |
-| [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) | $239 | Google Calendar, Microsoft Outlook |
+| [NuTalk](https://aireceptionists.cc/receptionists/nutalk) | $215 | Google Calendar, Microsoft Outlook |
 
 ## More about Phone.com AI Receptionist
 
@@ -45,7 +45,7 @@ Phone.com AI Receptionist's lowest published plan, 100-minute add-on, is $68 a m
 
 ### Is Phone.com AI Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Phone.com AI Receptionist's lowest plan comes to $468 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 13 cost less (the lowest, Allo AI Receptionist, $90) and 0 cost more. Across every kind of product, 74 of 91 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Phone.com AI Receptionist](https://aireceptionists.cc/receptionists/phone-com/alternatives).
+At 300 calls a month of about 3 minutes, Phone.com AI Receptionist's lowest plan comes to $468 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 13 cost less (the lowest, Allo AI Receptionist, $90) and 0 cost more. Across every kind of product, 75 of 93 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Phone.com AI Receptionist](https://aireceptionists.cc/receptionists/phone-com/alternatives).
 
 ### Is Phone.com AI Receptionist or Aircall AI Receptionist cheaper?
 
@@ -77,7 +77,7 @@ Phone.com AI Receptionist names one trade on its own pages: medical practices. I
 
 ### What are the alternatives to Phone.com AI Receptionist?
 
-129 other AI receptionists and answering services serve the same trades or any small business. Phone.com AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+132 other AI receptionists and answering services serve the same trades or any small business. Phone.com AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

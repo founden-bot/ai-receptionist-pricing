@@ -48,15 +48,15 @@ Abby Connect's lowest published plan, Starter, is $164 a month, $1,968 a year. A
 
 ### Is Abby Connect cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Abby Connect's lowest plan comes to $1,348 a month on its published prices. Of the 6 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 5 cost less (the lowest, ReceptionHQ, $270) and 1 cost more. Across every kind of product, 101 of 104 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Abby Connect](https://aireceptionists.cc/receptionists/abby-connect/alternatives).
+At 300 calls a month of about 3 minutes, Abby Connect's lowest plan comes to $1,348 a month on its published prices. Of the 6 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 5 cost less (the lowest, ReceptionHQ, $270) and 1 cost more. Across every kind of product, 103 of 106 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Abby Connect](https://aireceptionists.cc/receptionists/abby-connect/alternatives).
 
-### Is Abby Connect or Call Agent AI cheaper?
+### Is Abby Connect or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $1,348 for Abby Connect, on their published prices (read Dec 22, 2026 and Dec 8, 2026). At another volume the order can change. [Abby Connect vs Call Agent AI, side by side](https://aireceptionists.cc/compare/abby-connect-vs-callagentai).
+At 300 calls a month of about 3 minutes, AgentZap costs less: $633 a month against $1,348 for Abby Connect, on their published prices (read Dec 22, 2026 and Dec 1, 2026). At another volume the order can change. [Abby Connect vs AgentZap, side by side](https://aireceptionists.cc/compare/abby-connect-vs-agentzap).
 
-### Is Abby Connect or Jodie cheaper?
+### Is Abby Connect or Allo AI Receptionist cheaper?
 
-At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $1,348 for Abby Connect, on their published prices (read Dec 22, 2026 and Dec 23, 2026). At another volume the order can change. [Abby Connect vs Jodie, side by side](https://aireceptionists.cc/compare/abby-connect-vs-jodie).
+At 300 calls a month of about 3 minutes, Allo AI Receptionist costs less: $90 a month against $1,348 for Abby Connect, on their published prices (read Dec 22, 2026 and Dec 22, 2026). At another volume the order can change. [Abby Connect vs Allo AI Receptionist, side by side](https://aireceptionists.cc/compare/abby-connect-vs-allo).
 
 ### Does Abby Connect have a promo code or discount?
 
@@ -80,11 +80,11 @@ Abby Connect says it connects to Clio, Lawmatics, MyCase, PracticePanther, Smoke
 
 ### What kinds of business is Abby Connect for?
 
-Abby Connect names 11 trades on its own pages: dental offices, medical practices, med spas, HVAC contractors, plumbers, chiropractors, law firms, salons and spas, accounting firms, real estate agents and property managers. It also sells to any small business.
+Abby Connect names 13 trades on its own pages: dental offices, medical practices, med spas, HVAC contractors, plumbers, home service businesses, chiropractors, law firms, salons and spas, accounting firms, financial advisors, real estate agents and property managers. It also sells to any small business.
 
 ### What are the alternatives to Abby Connect?
 
-162 other AI receptionists and answering services serve the same trades or any small business. Abby Connect alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+165 other AI receptionists and answering services serve the same trades or any small business. Abby Connect alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

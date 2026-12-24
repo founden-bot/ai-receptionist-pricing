@@ -38,11 +38,11 @@ AnswerConnect says it connects to Clio, Salesforce, HubSpot, Zoho CRM, Pipedrive
 
 ### What kinds of business is AnswerConnect for?
 
-AnswerConnect names 9 trades on its own pages: dental offices, medical practices, home service businesses, contractors and remodelers, law firms, hotels and inns, real estate agents, property managers and IT companies and MSPs. It also sells to any small business.
+AnswerConnect names 12 trades on its own pages: dental offices, medical practices, home service businesses, contractors and remodelers, law firms, accounting firms, hotels and inns, funeral homes, real estate agents, property managers, IT companies and MSPs and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to AnswerConnect?
 
-158 other AI receptionists and answering services serve the same trades or any small business. AnswerConnect alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+159 other AI receptionists and answering services serve the same trades or any small business. AnswerConnect alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

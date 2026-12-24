@@ -27,9 +27,9 @@ What 300 calls a month cost at Ruby cannot be worked out from its pages. The 5 t
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | $299 | Clio, Zoho CRM, Zendesk |
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | Clio, Zapier, MyCase, Rocket Matter |
-| [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) | $530 | Clio, Zoho CRM, Keap |
+| [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) | $1,161 | None of the same |
+| [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) | $1,185 | None of the same |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Clio, MyCase, Rocket Matter, Zapier |
 | [Posh Virtual Receptionists](https://aireceptionists.cc/receptionists/posh) | $1,755 | Clio |
 
@@ -61,11 +61,11 @@ Ruby says it connects to Clio, Grasshopper, Zapier, Calendly, Google Calendar, F
 
 ### What kinds of business is Ruby for?
 
-Ruby names 15 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, electricians, roofers, home service businesses, pest control companies, landscaping and lawn care companies, therapists and counselors, chiropractors, law firms, accounting firms, financial advisors and real estate agents. It also sells to any small business.
+Ruby names 20 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, electricians, roofers, home service businesses, pest control companies, landscaping and lawn care companies, therapists and counselors, contractors and remodelers, chiropractors, law firms, veterinary clinics, accounting firms, financial advisors, real estate agents, property managers, schools and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to Ruby?
 
-162 other AI receptionists and answering services serve the same trades or any small business. Ruby alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+166 other AI receptionists and answering services serve the same trades or any small business. Ruby alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

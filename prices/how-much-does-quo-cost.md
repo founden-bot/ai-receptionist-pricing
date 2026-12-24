@@ -37,11 +37,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | Zapier, Clio, Slack |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | HubSpot, Zoho CRM, Pipedrive, GoHighLevel |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Housecall Pro, HubSpot, Salesforce, GoHighLevel |
-| [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $69 | Zapier |
-| [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | HubSpot, Salesforce, GoHighLevel, Zapier |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Clio, HubSpot, Salesforce, GoHighLevel |
+| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | Zoho CRM, HubSpot |
 
 ## More about Quo Sona
 
@@ -55,15 +55,15 @@ Quo Sona's lowest published plan, Sona credits Tier 1 (free, included in every Q
 
 ### Is Quo Sona cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Quo Sona's lowest plan comes to $146 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, Allo AI Receptionist, $90) and 10 cost more. Across every kind of product, 21 of 101 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Quo Sona](https://aireceptionists.cc/receptionists/quo/alternatives).
+At 300 calls a month of about 3 minutes, Quo Sona's lowest plan comes to $146 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, Allo AI Receptionist, $90) and 10 cost more. Across every kind of product, 22 of 105 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Quo Sona](https://aireceptionists.cc/receptionists/quo/alternatives).
 
-### Is Quo Sona or Jodie cheaper?
+### Is Quo Sona or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $146 for Quo Sona, on their published prices (read Nov 30, 2026 and Dec 23, 2026). At another volume the order can change. [Jodie vs Quo Sona, side by side](https://aireceptionists.cc/compare/jodie-vs-quo).
+At 300 calls a month of about 3 minutes, Quo Sona costs less: $146 a month against $633 for AgentZap, on their published prices (read Nov 30, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Quo Sona, side by side](https://aireceptionists.cc/compare/agentzap-vs-quo).
 
-### Is Quo Sona or Marlie AI cheaper?
+### Is Quo Sona or Aira cheaper?
 
-At 300 calls a month of about 3 minutes, Quo Sona costs less: $146 a month against $199 for Marlie AI, on their published prices (read Nov 30, 2026 and Dec 1, 2026). At another volume the order can change. [Marlie AI vs Quo Sona, side by side](https://aireceptionists.cc/compare/marlie-ai-vs-quo).
+At 300 calls a month of about 3 minutes, Quo Sona costs less: $146 a month against $160 for Aira, on their published prices (read Nov 30, 2026 and Dec 8, 2026). At another volume the order can change. [Aira vs Quo Sona, side by side](https://aireceptionists.cc/compare/aira-vs-quo).
 
 ### Does Quo Sona have a free trial?
 
@@ -87,11 +87,11 @@ Quo Sona says it connects to HubSpot, Salesforce, Jobber, Clio, MyCase, Zapier, 
 
 ### What kinds of business is Quo Sona for?
 
-Quo Sona names 10 trades on its own pages: medical practices, home service businesses, pest control companies, landscaping and lawn care companies, cleaning companies, contractors and remodelers, chiropractors, law firms, accounting firms and property managers. It also sells to any small business.
+Quo Sona names 18 trades on its own pages: medical practices, HVAC contractors, plumbers, electricians, roofers, home service businesses, pest control companies, landscaping and lawn care companies, cleaning companies, contractors and remodelers, chiropractors, law firms, salons and spas, accounting firms, real estate agents, property managers, schools and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to Quo Sona?
 
-156 other AI receptionists and answering services serve the same trades or any small business. Quo Sona alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+165 other AI receptionists and answering services serve the same trades or any small business. Quo Sona alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -16,11 +16,11 @@ What 300 calls a month cost at Solvea cannot be worked out from its pages. The 5
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | HubSpot, Google Calendar |
-| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, HubSpot, Slack, Google Sheets |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, HubSpot, Zendesk, Google Sheets |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Zendesk, Slack, Google Sheets |
 | [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $409 | Google Calendar, HubSpot, Slack, Google Sheets |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | HubSpot, Google Calendar, Zendesk, Slack |
+| [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Google Calendar, HubSpot, Zendesk, Slack |
 
 ## More about Solvea
 
@@ -42,11 +42,11 @@ Solvea says it connects to Google Calendar, HubSpot, Shopify, Zendesk and Freshd
 
 ### What kinds of business is Solvea for?
 
-Solvea names 6 trades on its own pages: dental offices, medical practices, HVAC contractors, home service businesses, law firms and property managers. It also sells to any small business.
+Solvea names 7 trades on its own pages: dental offices, medical practices, HVAC contractors, home service businesses, law firms, property managers and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to Solvea?
 
-158 other AI receptionists and answering services serve the same trades or any small business. Solvea alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+160 other AI receptionists and answering services serve the same trades or any small business. Solvea alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 
