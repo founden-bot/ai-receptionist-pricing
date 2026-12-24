@@ -38,9 +38,9 @@ alivo,1000,3,,,not computable from published prices,,https://www.alivo.ai/demo
 allo,100,3,90,"AI Receptionist (add-on, per agent)","AI Receptionist (add-on, per agent): $45 a month (no call limit stated), plus the Business (per seat) plan it needs ($45)",,https://www.withallo.com/pricing
 allo,300,3,90,"AI Receptionist (add-on, per agent)","AI Receptionist (add-on, per agent): $45 a month (no call limit stated), plus the Business (per seat) plan it needs ($45)",,https://www.withallo.com/pricing
 allo,1000,3,90,"AI Receptionist (add-on, per agent)","AI Receptionist (add-on, per agent): $45 a month (no call limit stated), plus the Business (per seat) plan it needs ($45)",,https://www.withallo.com/pricing
-aloware,100,3,499,AI Bot Plan,"AI Bot Plan: $499 a month (2,400 minutes included)",,https://aloware.com/pricing
-aloware,300,3,499,AI Bot Plan,"AI Bot Plan: $499 a month (2,400 minutes included)",,https://aloware.com/pricing
-aloware,1000,3,559,AI Bot Plan,"AI Bot Plan: $499 a month with 2,400 minutes included, plus 600 extra minutes at $0.10",,https://aloware.com/pricing
+aloware,100,3,449,AloAi Voice Agent (add-on to a seat plan),"AloAi Voice Agent (add-on to a seat plan): $250 a month (2,500 minutes included), plus the 3-user package plan it needs ($199)",,https://aloware.com/pricing
+aloware,300,3,449,AloAi Voice Agent (add-on to a seat plan),"AloAi Voice Agent (add-on to a seat plan): $250 a month (2,500 minutes included), plus the 3-user package plan it needs ($199)",,https://aloware.com/pricing
+aloware,1000,3,499,AloAi Voice Agent (add-on to a seat plan),"AloAi Voice Agent (add-on to a seat plan): $250 a month with 2,500 minutes included, plus 500 extra minutes at $0.10, plus the 3-user package plan it needs ($199)",,https://aloware.com/pricing
 answerconnect,100,3,,,not computable from published prices,,https://www.answerconnect.com/view-pricing
 answerconnect,300,3,,,not computable from published prices,,https://www.answerconnect.com/view-pricing
 answerconnect,1000,3,,,not computable from published prices,,https://www.answerconnect.com/view-pricing
@@ -50,9 +50,9 @@ answerfirst,1000,3,,,not computable from published prices,,https://answerfirst.c
 answerforce,100,3,,,not computable from published prices,,https://www.answerforce.com/answering-services
 answerforce,300,3,,,not computable from published prices,,https://www.answerforce.com/answering-services
 answerforce,1000,3,,,not computable from published prices,,https://www.answerforce.com/answering-services
-answering-agent,100,3,,,not computable from published prices,,https://answeringagent.com/pricing
-answering-agent,300,3,,,not computable from published prices,,https://answeringagent.com/pricing
-answering-agent,1000,3,,,not computable from published prices,,https://answeringagent.com/pricing
+answering-agent,100,3,249,One location,One location: $249 a month (no call limit stated),,https://answeringagent.com/pricing
+answering-agent,300,3,249,One location,One location: $249 a month (no call limit stated),,https://answeringagent.com/pricing
+answering-agent,1000,3,249,One location,One location: $249 a month (no call limit stated),,https://answeringagent.com/pricing
 answering-service-care,100,3,210,AI Pro,"AI Pro: $175 a month with 250 minutes included, plus 50 extra minutes at $0.70",,https://www.answeringservicecare.com/pricing/
 answering-service-care,300,3,585,AI Enterprise,"AI Enterprise: $325 a month with 500 minutes included, plus 400 extra minutes at $0.65",,https://www.answeringservicecare.com/pricing/
 answering-service-care,1000,3,1950,AI Enterprise,"AI Enterprise: $325 a month with 500 minutes included, plus 2,500 extra minutes at $0.65",,https://www.answeringservicecare.com/pricing/
@@ -92,9 +92,9 @@ bookingbee,1000,3,2635,Standard,"Standard: $499 a month with 600 minutes include
 bookipi-ai-receptionist,100,3,199.99,AI Receptionist,AI Receptionist: $199.99 a month (500 calls included),,https://bookipi.com/pricing/
 bookipi-ai-receptionist,300,3,199.99,AI Receptionist,AI Receptionist: $199.99 a month (500 calls included),,https://bookipi.com/pricing/
 bookipi-ai-receptionist,1000,3,,,not computable from published prices,,https://bookipi.com/pricing/
-botpress,100,3,189,Plus,Plus: $189 a month (250 calls included),,https://botpress.com/pricing
-botpress,300,3,221.5,Plus,"Plus: $189 a month with 250 calls included, plus 50 extra calls at $0.65",,https://botpress.com/pricing
-botpress,1000,3,676.5,Plus,"Plus: $189 a month with 250 calls included, plus 750 extra calls at $0.65",,https://botpress.com/pricing
+botpress,100,3,,,not computable from published prices,,https://botpress.com/pricing
+botpress,300,3,,,not computable from published prices,,https://botpress.com/pricing
+botpress,1000,3,,,not computable from published prices,,https://botpress.com/pricing
 boulevard,100,3,,,not computable from published prices,,https://www.joinblvd.com/pricing
 boulevard,300,3,,,not computable from published prices,,https://www.joinblvd.com/pricing
 boulevard,1000,3,,,not computable from published prices,,https://www.joinblvd.com/pricing
@@ -134,9 +134,9 @@ clara,1000,3,39.99,Clara,Clara: $39.99 a month (no call limit stated),"Extra log
 clerx,100,3,,,not computable from published prices,,https://www.clerx.com/pricing
 clerx,300,3,,,not computable from published prices,,https://www.clerx.com/pricing
 clerx,1000,3,,,not computable from published prices,,https://www.clerx.com/pricing
-cloudtalk,100,3,159,AI Receptionist: 500 minutes,AI Receptionist: 500 minutes: $159 a month (500 minutes included),,https://www.cloudtalk.io/ai-receptionist/
-cloudtalk,300,3,239,"AI Receptionist: 1,000 minutes","AI Receptionist: 1,000 minutes: $239 a month (1,000 minutes included)",,https://www.cloudtalk.io/ai-receptionist/
-cloudtalk,1000,3,999,"AI Specialist: 5,000 minutes","AI Specialist: 5,000 minutes: $999 a month (5,000 minutes included)",,https://www.cloudtalk.io/ai-receptionist/
+cloudtalk,100,3,159,AI Receptionist: 500 minutes,AI Receptionist: 500 minutes: $159 a month (500 minutes included),"US and Canada add an 11% cost recovery fee on top of the listed price (Canada from 2 December 2026), plus tax.",https://www.cloudtalk.io/ai-receptionist/
+cloudtalk,300,3,239,"AI Receptionist: 1,000 minutes","AI Receptionist: 1,000 minutes: $239 a month (1,000 minutes included)","US and Canada add an 11% cost recovery fee on top of the listed price (Canada from 2 December 2026), plus tax.",https://www.cloudtalk.io/ai-receptionist/
+cloudtalk,1000,3,999,"AI Specialist: 5,000 minutes","AI Specialist: 5,000 minutes: $999 a month (5,000 minutes included)","US and Canada add an 11% cost recovery fee on top of the listed price (Canada from 2 December 2026), plus tax.",https://www.cloudtalk.io/ai-receptionist/
 consio,100,3,99.16,$30 Entry Plan,"$30 Entry Plan: $30 a month with 53 minutes included, plus 247 extra minutes at $0.28",,https://www.consio.ai/pricing
 consio,300,3,267.16,$30 Entry Plan,"$30 Entry Plan: $30 a month with 53 minutes included, plus 847 extra minutes at $0.28",,https://www.consio.ai/pricing
 consio,1000,3,780.17,$300 Volume Plan,"$300 Volume Plan: $300 a month with 1,117 minutes included, plus 1,883 extra minutes at $0.26",,https://www.consio.ai/pricing
@@ -320,9 +320,9 @@ newo-ai,1000,3,1499,AI Receptionist,"AI Receptionist: $299 a month with 200 call
 nexa,100,3,,,not computable from published prices,,https://www.nexa.com/plans/
 nexa,300,3,,,not computable from published prices,,https://www.nexa.com/plans/
 nexa,1000,3,,,not computable from published prices,,https://www.nexa.com/plans/
-nextiva,100,3,115,XBert Premium,"XBert Premium: $100 a month (100 calls included), plus the Go plan it needs ($15)",,https://www.nextiva.com/pricing/
-nextiva,300,3,313,XBert Premium,"XBert Premium: $100 a month with 100 calls included, plus 200 extra calls at $0.99, plus the Go plan it needs ($15)",,https://www.nextiva.com/pricing/
-nextiva,1000,3,1006,XBert Premium,"XBert Premium: $100 a month with 100 calls included, plus 900 extra calls at $0.99, plus the Go plan it needs ($15)",,https://www.nextiva.com/pricing/
+nextiva,100,3,100,XBert Premium,XBert Premium: $100 a month (100 calls included),,https://www.nextiva.com/pricing/
+nextiva,300,3,298,XBert Premium,"XBert Premium: $100 a month with 100 calls included, plus 200 extra calls at $0.99",,https://www.nextiva.com/pricing/
+nextiva,1000,3,991,XBert Premium,"XBert Premium: $100 a month with 100 calls included, plus 900 extra calls at $0.99",,https://www.nextiva.com/pricing/
 nextphone,100,3,199,Pro,Pro: $199 a month (no call limit stated),,https://www.getnextphone.com/pricing
 nextphone,300,3,199,Pro,Pro: $199 a month (no call limit stated),,https://www.getnextphone.com/pricing
 nextphone,1000,3,199,Pro,Pro: $199 a month (no call limit stated),,https://www.getnextphone.com/pricing
@@ -344,11 +344,11 @@ opencall-ai,1000,3,,,not computable from published prices,,https://opencall.ai
 openvbx,100,3,249,AI Ultimate,AI Ultimate: $249 a month (no call limit stated),"Plus the calls themselves, billed to your own Twilio, Plivo or Telnyx account at its rates.",https://openvbx.app/pricing/
 openvbx,300,3,249,AI Ultimate,AI Ultimate: $249 a month (no call limit stated),"Plus the calls themselves, billed to your own Twilio, Plivo or Telnyx account at its rates.",https://openvbx.app/pricing/
 openvbx,1000,3,249,AI Ultimate,AI Ultimate: $249 a month (no call limit stated),"Plus the calls themselves, billed to your own Twilio, Plivo or Telnyx account at its rates.",https://openvbx.app/pricing/
-orangechat,100,3,149,Growth,"Growth: $149 a month (1,100 minutes included)",,https://orangechat.ai/pricing
+orangechat,100,3,74,Starter,"Starter: $49 a month with 250 minutes included, plus 50 extra minutes at $0.50",,https://orangechat.ai/pricing
 orangechat,300,3,149,Growth,"Growth: $149 a month (1,100 minutes included)",,https://orangechat.ai/pricing
-orangechat,1000,3,,,not computable from published prices,,https://orangechat.ai/pricing
-outboundcalls-ai,100,3,79,Solo,"Solo: $54 a month with 200 minutes included, plus 100 extra minutes at $0.25",,https://outboundcalls.ai/pricing
-outboundcalls-ai,300,3,224,Pro,"Pro: $219 a month with 880 minutes included, plus 20 extra minutes at $0.25",,https://outboundcalls.ai/pricing
+orangechat,1000,3,649,Pro,"Pro: $299 a month with 2,300 minutes included, plus 700 extra minutes at $0.50",,https://orangechat.ai/pricing
+outboundcalls-ai,100,3,84,Solo,"Solo: $59 a month with 200 minutes included, plus 100 extra minutes at $0.25",,https://outboundcalls.ai/pricing
+outboundcalls-ai,300,3,234,Solo,"Solo: $59 a month with 200 minutes included, plus 700 extra minutes at $0.25",,https://outboundcalls.ai/pricing
 outboundcalls-ai,1000,3,729,Business,"Business: $549 a month with 2,280 minutes included, plus 720 extra minutes at $0.25",,https://outboundcalls.ai/pricing
 patlive,100,3,479,Live Call Answering: 300 minutes,Live Call Answering: 300 minutes: $479 a month (300 minutes included),,https://www.patlive.com/pricing
 patlive,300,3,1475,Live Call Answering: 500 minutes,"Live Call Answering: 500 minutes: $759 a month with 500 minutes included, plus 400 extra minutes at $1.79",,https://www.patlive.com/pricing
@@ -476,15 +476,18 @@ soundhound,1000,3,,,not computable from published prices,,https://www.soundhound
 specialty-answering-service,100,3,384.2,220 Minute,"220 Minute: $269 a month with 220 minutes included, plus 80 extra minutes at $1.44",,https://www.specialtyansweringservice.net/pricing/
 specialty-answering-service,300,3,1185,500 Minute,"500 Minute: $649 a month with 500 minutes included, plus 400 extra minutes at $1.34",,https://www.specialtyansweringservice.net/pricing/
 specialty-answering-service,1000,3,3524,"2,500 Minute","2,500 Minute: $2,929 a month with 2,500 minutes included, plus 500 extra minutes at $1.19",,https://www.specialtyansweringservice.net/pricing/
+susco,100,3,,,not computable from published prices,,https://suscosolutions.com/solutions/ai-voice-sms-agents/
+susco,300,3,,,not computable from published prices,,https://suscosolutions.com/solutions/ai-voice-sms-agents/
+susco,1000,3,,,not computable from published prices,,https://suscosolutions.com/solutions/ai-voice-sms-agents/
 synthflow,100,3,,,not computable from published prices,,https://synthflow.ai/pricing
 synthflow,300,3,,,not computable from published prices,,https://synthflow.ai/pricing
 synthflow,1000,3,,,not computable from published prices,,https://synthflow.ai/pricing
 talkroute,100,3,133,AI Receptionist Growth,"AI Receptionist Growth: $99 a month with 250 minutes included, plus 50 extra minutes at $0.30, plus the Business Phone Basic plan it needs ($19)",,https://talkroute.com/pricing/
 talkroute,300,3,255.5,AI Receptionist Scale,"AI Receptionist Scale: $199 a month with 750 minutes included, plus 150 extra minutes at $0.25, plus the Business Phone Basic plan it needs ($19)",,https://talkroute.com/pricing/
 talkroute,1000,3,780.5,AI Receptionist Scale,"AI Receptionist Scale: $199 a month with 750 minutes included, plus 2,250 extra minutes at $0.25, plus the Business Phone Basic plan it needs ($19)",,https://talkroute.com/pricing/
-torque360-ai-receptionist,100,3,139.98,Starter,"Starter: $49.99 a month (350 minutes included), plus the Torque360 shop software (required) plan it needs ($89.99)",,https://www.torque360.co/ai-receptionist
-torque360-ai-receptionist,300,3,238.98,Growth,"Growth: $148.99 a month (1,100 minutes included), plus the Torque360 shop software (required) plan it needs ($89.99)",,https://www.torque360.co/ai-receptionist
-torque360-ai-receptionist,1000,3,561.98,Growth,"Growth: $148.99 a month with 1,100 minutes included, plus 1,900 extra minutes at $0.17, plus the Torque360 shop software (required) plan it needs ($89.99)",,https://www.torque360.co/ai-receptionist
+torque360-ai-receptionist,100,3,198.99,Starter,"Starter: $49.99 a month (350 minutes included), plus the Torque360 shop software (required) plan it needs ($149)",,https://www.torque360.co/ai-receptionist
+torque360-ai-receptionist,300,3,297.99,Growth,"Growth: $148.99 a month (1,100 minutes included), plus the Torque360 shop software (required) plan it needs ($149)",,https://www.torque360.co/ai-receptionist
+torque360-ai-receptionist,1000,3,620.99,Growth,"Growth: $148.99 a month with 1,100 minutes included, plus 1,900 extra minutes at $0.17, plus the Torque360 shop software (required) plan it needs ($149)",,https://www.torque360.co/ai-receptionist
 trillet,100,3,99,Juney Pro,Juney Pro: $99 a month (800 minutes included),,https://www.trillet.ai/pricing
 trillet,300,3,,,not computable from published prices,,https://www.trillet.ai/pricing
 trillet,1000,3,,,not computable from published prices,,https://www.trillet.ai/pricing
@@ -518,9 +521,9 @@ virtualpbx,1000,3,99,Smarter Voice + AI,Smarter Voice + AI: $99 a month (no call
 viva-ai,100,3,349,Gold,Gold: $349 a month (400 minutes included),,https://www.getviva.ai/
 viva-ai,300,3,350,Unlimited,Unlimited: $350 a month (no call limit stated),,https://www.getviva.ai/
 viva-ai,1000,3,350,Unlimited,Unlimited: $350 a month (no call limit stated),,https://www.getviva.ai/
-voiceai-connect,100,3,,,not computable from published prices,,https://www.myvoiceaiconnect.com/pricing
-voiceai-connect,300,3,,,not computable from published prices,,https://www.myvoiceaiconnect.com/pricing
-voiceai-connect,1000,3,,,not computable from published prices,,https://www.myvoiceaiconnect.com/pricing
+voiceai-connect,100,3,129,Professional,"Professional: $99 a month with 0 minutes included, plus 300 extra minutes at $0.10","A fee per active client a month is added: $9.99 on Professional, $0 on Scale.",https://www.myvoiceaiconnect.com/ai-receptionist-agency-pricing
+voiceai-connect,300,3,189,Professional,"Professional: $99 a month with 0 minutes included, plus 900 extra minutes at $0.10","A fee per active client a month is added: $9.99 on Professional, $0 on Scale.",https://www.myvoiceaiconnect.com/ai-receptionist-agency-pricing
+voiceai-connect,1000,3,399,Professional,"Professional: $99 a month with 0 minutes included, plus 3,000 extra minutes at $0.10","A fee per active client a month is added: $9.99 on Professional, $0 on Scale.",https://www.myvoiceaiconnect.com/ai-receptionist-agency-pricing
 voicecon,100,3,39,Pay As You Go,"Pay As You Go: no monthly fee with 0 minutes included, plus 300 extra minutes at $0.13",,https://voicecon.ai/pricing
 voicecon,300,3,117,Pay As You Go,"Pay As You Go: no monthly fee with 0 minutes included, plus 900 extra minutes at $0.13",,https://voicecon.ai/pricing
 voicecon,1000,3,390,Pay As You Go,"Pay As You Go: no monthly fee with 0 minutes included, plus 3,000 extra minutes at $0.13",,https://voicecon.ai/pricing
@@ -542,7 +545,7 @@ workiz-genius-answering,1000,3,,,not computable from published prices,,https://w
 yelp-host,100,3,249,Yelp Host Basic,Yelp Host Basic: $249 a month (500 calls included),,https://business.yelp.com/restaurants/yelp-restaurants-pricing/
 yelp-host,300,3,249,Yelp Host Basic,Yelp Host Basic: $249 a month (500 calls included),,https://business.yelp.com/restaurants/yelp-restaurants-pricing/
 yelp-host,1000,3,374,Yelp Host Basic,"Yelp Host Basic: $249 a month with 500 calls included, plus 500 extra calls at $0.25",,https://business.yelp.com/restaurants/yelp-restaurants-pricing/
-youratlas,100,3,499,Atlas All-In Monthly,"Atlas All-In Monthly: $499 a month with 50,000 credits included. Inbound calls use 9,000 credits at 30 per minute",,https://www.youratlas.com/all-in?plan=monthly
+youratlas,100,3,99,AI Sales Department (self-serve),AI Sales Department (self-serve): $99 a month (333 minutes included),,https://www.youratlas.com/all-in?plan=monthly
 youratlas,300,3,499,Atlas All-In Monthly,"Atlas All-In Monthly: $499 a month with 50,000 credits included. Inbound calls use 27,000 credits at 30 per minute",,https://www.youratlas.com/all-in?plan=monthly
 youratlas,1000,3,899,Atlas All-In Monthly,"Atlas All-In Monthly: $499 a month with 50,000 credits included. Inbound calls use 90,000 credits at 30 per minute, requiring 4 refills of 10,000 credits at $100 per refill",,https://www.youratlas.com/all-in?plan=monthly
 zeeg,100,3,119,Package S,Package S: $119 a month (750 minutes included),,https://zeeg.me/en/pricing

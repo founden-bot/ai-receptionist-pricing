@@ -334,6 +334,11 @@ broccoli-ai,housecall-pro,Housecall Pro,native,"It also integrates natively with
 broccoli-ai,acculynx,AccuLynx,native,"It also integrates natively with Housecall Pro, AccuLynx and many more.",https://www.broccoli.com/compare/broccoli-vs-avoca
 broccoli-ai,salesforce,Salesforce,unclear,"Book jobs and sync every call straight into ServiceTitan, Salesforce, AccuLynx, Housecall Pro, and more.",https://www.broccoli.com
 broccoli-ai,,Google Local Services Ads,unclear,Google LSA,https://www.broccoli.com
+broccoli-ai,jobber,Jobber,unclear,"AccuLynx, FieldEdge, FieldPulse, Housecall Pro, HubSpot, Jobber, JobNimbus, Leap, Podium, Salesforce, SERA, Service Fusion, ServiceTitan, SimPRO, or Successware",https://www.broccoli.com/demo-offer-terms
+broccoli-ai,fieldedge,FieldEdge,unclear,"AccuLynx, FieldEdge, FieldPulse, Housecall Pro, HubSpot, Jobber, JobNimbus, Leap, Podium, Salesforce, SERA, Service Fusion, ServiceTitan, SimPRO, or Successware",https://www.broccoli.com/demo-offer-terms
+broccoli-ai,fieldpulse,FieldPulse,unclear,"AccuLynx, FieldEdge, FieldPulse, Housecall Pro, HubSpot, Jobber, JobNimbus, Leap, Podium, Salesforce, SERA, Service Fusion, ServiceTitan, SimPRO, or Successware",https://www.broccoli.com/demo-offer-terms
+broccoli-ai,service-fusion,Service Fusion,unclear,"AccuLynx, FieldEdge, FieldPulse, Housecall Pro, HubSpot, Jobber, JobNimbus, Leap, Podium, Salesforce, SERA, Service Fusion, ServiceTitan, SimPRO, or Successware",https://www.broccoli.com/demo-offer-terms
+broccoli-ai,hubspot,HubSpot,unclear,"AccuLynx, FieldEdge, FieldPulse, Housecall Pro, HubSpot, Jobber, JobNimbus, Leap, Podium, Salesforce, SERA, Service Fusion, ServiceTitan, SimPRO, or Successware",https://www.broccoli.com/demo-offer-terms
 buzzwisely,follow-up-boss,Follow Up Boss,unclear,"Custom integration with native platforms (Followup Boss, HouseCall Pro, HubSpot, Salesforce, Vagaro, and more)",https://buzzwisely.com/pricing/
 buzzwisely,housecall-pro,Housecall Pro,unclear,"Custom integration with native platforms (Followup Boss, HouseCall Pro, HubSpot, Salesforce, Vagaro, and more)",https://buzzwisely.com/pricing/
 buzzwisely,hubspot,HubSpot,unclear,"Custom integration with native platforms (Followup Boss, HouseCall Pro, HubSpot, Salesforce, Vagaro, and more)",https://buzzwisely.com/pricing/
@@ -1009,7 +1014,7 @@ newo-ai,,Syrve,unclear,Syrve | All-in-one restaurant management and POS platform
 newo-ai,toast,Toast,unclear,Toast | Restaurant point of sale and online ordering platform.,https://newo.ai/integrations
 newo-ai,square,Square,unclear,"Square | Point-of-sale and payments platform for retail, restaurant, and service businesses.",https://newo.ai/integrations
 newo-ai,sevenrooms,SevenRooms,unclear,SevenRooms | Reservation and guest experience platform for restaurants.,https://newo.ai/integrations
-newo-ai,housecall-pro,Housecall Pro,unclear,"Housecall Pro | Business management software for home service companies: scheduling, dispatching, invoicing, payments.",https://newo.ai/integrations
+newo-ai,housecall-pro,Housecall Pro,native,Connect Housecall Pro to your AI Employee to enable automated appointment scheduling and cancellation directly inside your Housecall Pro account. Prerequisites: Housecall Pro MAX subscription and API key.,https://help.newo.ai/en/articles/13786208-housecall-pro-integration
 newo-ai,servicem8,ServiceM8,unclear,ServiceM8 | A cloud-based job management platform widely used by home services businesses.,https://newo.ai/integrations
 newo-ai,boulevard,Boulevard,unclear,"Boulevard | Booking and client management for salons, spas and medspas.",https://newo.ai/integrations
 newo-ai,calendly,Calendly,unclear,Calendly | Simplified scheduling software for faster meetings and appointments.,https://newo.ai/integrations
@@ -1028,6 +1033,7 @@ newo-ai,,FoodHub,unclear,FoodHub | Point of sale and online ordering built for t
 newo-ai,,Lightspeed,unclear,"Lightspeed | Point of sale and payments for restaurants, bars and retail.",https://newo.ai/integrations
 newo-ai,,WhatsApp,unclear,"WhatsApp | A free, end-to-end encrypted messaging app for text, voice, and video communication, owned by Meta.",https://newo.ai/integrations
 newo-ai,,Instagram,unclear,"Instagram | A visual-first social media platform for sharing photos, videos, and Stories, also owned by Meta.",https://newo.ai/integrations
+newo-ai,google-calendar,Google Calendar,native,This integration cannot check available slots. It can only schedule a meeting at the time a user requests.,https://help.newo.ai/en/articles/13786202-google-calendar-integration
 nextiva,google-calendar,Google Calendar,native,"Live (No Cost): Google Calendar, Calendly, Cal.com, Zoho, Telegram, Housecall Pro",https://www.nextiva.com/products/xbert.html
 nextiva,calendly,Calendly,native,"Live (No Cost): Google Calendar, Calendly, Cal.com, Zoho, Telegram, Housecall Pro",https://www.nextiva.com/products/xbert.html
 nextiva,cal-com,Cal.com,native,"Live (No Cost): Google Calendar, Calendly, Cal.com, Zoho, Telegram, Housecall Pro",https://www.nextiva.com/products/xbert.html
@@ -1091,13 +1097,13 @@ nutalk,,WhatsApp Business Platform,native,The same agent answers on the official
 nutalk,zapier,Zapier,unclear,Zapier,https://www.nutalk.ai/en
 oncrew,google-calendar,Google Calendar,native,Job booking on your Google Calendar and email job summaries,https://oncrew.ai/
 oncrew,cal-com,Cal.com,native,"Works with Google Calendar, Cal.com, Universal .ics, Housecall Pro, Jobber, ServiceTitan",https://oncrew.ai/
-oncrew,housecall-pro,Housecall Pro,unclear,"Works with Google Calendar, Cal.com, Universal .ics, Housecall Pro, Jobber, ServiceTitan",https://oncrew.ai/
-oncrew,jobber,Jobber,unclear,"Works with Google Calendar, Cal.com, Universal .ics, Housecall Pro, Jobber, ServiceTitan",https://oncrew.ai/
-oncrew,servicetitan,ServiceTitan,unclear,"Works with Google Calendar, Cal.com, Universal .ics, Housecall Pro, Jobber, ServiceTitan",https://oncrew.ai/
-oncrew,fieldedge,FieldEdge,unclear,"Google Calendar, Cal.com, Universal .ics, Housecall Pro, FieldEdge & Service Fusion",https://oncrew.ai/
-oncrew,service-fusion,Service Fusion,unclear,"Google Calendar, Cal.com, Universal .ics, Housecall Pro, FieldEdge & Service Fusion",https://oncrew.ai/
+oncrew,housecall-pro,Housecall Pro,native,Housecall Pro (MAX plan): matches or creates the customer with notifications off and opens a lead tagged OnCrew.,https://oncrew.ai/help/integrations-and-webhooks
+oncrew,jobber,Jobber,zapier,"Each completed call posts structured caller fields, summary and urgency to Zapier, Make, ServiceTitan, Jobber, AccuLynx, ServiceM8 or your own endpoint",https://oncrew.ai/help/integrations-and-webhooks
+oncrew,servicetitan,ServiceTitan,zapier,"Each completed call posts structured caller fields, summary and urgency to Zapier, Make, ServiceTitan, Jobber, AccuLynx, ServiceM8 or your own endpoint",https://oncrew.ai/help/integrations-and-webhooks
+oncrew,fieldedge,FieldEdge,native,Connect built-in field-service software: FieldEdge (REST API v1 key),https://oncrew.ai/help/integrations-and-webhooks
+oncrew,service-fusion,Service Fusion,native,"Connect Housecall Pro, FieldEdge, Service Fusion & Zapier",https://oncrew.ai/help/integrations-and-webhooks
 oncrew,zapier,Zapier,native,Google Calendar 2-way booking + field-software webhook & Zapier sync,https://oncrew.ai/
-oncrew,workiz,Workiz,native,"Connects from your dashboard: a client and one unscheduled lead, with the call note. Workiz lists its API with every plan",https://oncrew.ai/answering-service-integrations
+oncrew,workiz,Workiz,native,Workiz: connects via your API key to send new clients and leads directly from every answered call.,https://oncrew.ai/help/integrations-and-webhooks
 oncrew,successware,Successware,zapier,"Send structured 24/7 HVAC, plumbing, and electrical call intake into Successware workflows via OnCrew's webhook export, Zapier, Make",https://oncrew.ai/answering-service-integrations
 oncrew,fieldpulse,FieldPulse,zapier,"Deliver structured HVAC, plumbing, electrical, and general contractor intake into FieldPulse through OnCrew's webhook export, Zapier, Make",https://oncrew.ai/answering-service-integrations
 oncrew,acculynx,AccuLynx,zapier,"Send every real roofing call through Zapier, Make, or webhook export into AccuLynx",https://oncrew.ai/answering-service-integrations
@@ -1222,6 +1228,8 @@ quoteiq,,Whop,native,Customer Financing (via Stripe or Whop),https://myquoteiq.c
 reception-ai,google-calendar,Google Calendar,native,"Google Calendar, Calendly, Zapier, webhooks, custom MCP servers, and bringing your own Twilio or SIP trunk are on every plan, including the free trial.",https://www.reception.ai/pricing
 reception-ai,calendly,Calendly,native,"Google Calendar, Calendly, Zapier, webhooks, custom MCP servers, and bringing your own Twilio or SIP trunk are on every plan, including the free trial.",https://www.reception.ai/pricing
 reception-ai,zapier,Zapier,native,"Google Calendar, Calendly, Zapier, webhooks, custom MCP servers, and bringing your own Twilio or SIP trunk are on every plan, including the free trial.",https://www.reception.ai/pricing
+reception-ai,cal-com,Cal.com,native,"Books appointments straight into Google Calendar, Calendly, or Cal.com",https://www.reception.ai/
+reception-ai,hubspot,HubSpot,unclear,logs every call on the matching HubSpot contact,https://www.reception.ai/
 retell-ai,cal-com,Cal.com,native,The agent checks live availability and writes the appointment into Cal.com or Google Calendar during the call,https://www.retellai.com/ai-receptionist
 retell-ai,google-calendar,Google Calendar,native,books into Cal.com or Google Calendar during the call,https://www.retellai.com/ai-receptionist
 retell-ai,hubspot,HubSpot,native,"Connect HubSpot, Salesforce, Go High Level, Cal.com, and Google Calendar natively",https://www.retellai.com/ai-receptionist
@@ -1308,6 +1316,19 @@ rosie,acuity-scheduling,Acuity Scheduling,native,Direct scheduling is only avail
 rosie,appointlet,Appointlet,native,"At this time, only individual scheduling pages are supported.",https://heyrosie.com/support/en/articles/13134186-scheduling-appointlet-integration
 rosie,zapier,Zapier,native,"Zapier integration - connect to 1,000+ apps",https://heyrosie.com/pricing
 rosie,,Shopify,native,,https://heyrosie.com/features/shopify
+rosie,jobber,Jobber,native,"Connect your CRM so every call, text, and chat Rosie handles gets logged on the right customer automatically.",https://heyrosie.com/support/en/articles/16419280-crm-integrations
+rosie,housecall-pro,Housecall Pro,native,"Connect your CRM so every call, text, and chat Rosie handles gets logged on the right customer automatically.",https://heyrosie.com/support/en/articles/16419280-crm-integrations
+rosie,servicem8,ServiceM8,native,"Connect your CRM so every call, text, and chat Rosie handles gets logged on the right customer automatically.",https://heyrosie.com/support/en/articles/16419280-crm-integrations
+rosie,jobtread,JobTread,native,"Connect your CRM so every call, text, and chat Rosie handles gets logged on the right customer automatically.",https://heyrosie.com/support/en/articles/16419280-crm-integrations
+rosie,jobnimbus,JobNimbus,native,"Connect your CRM so every call, text, and chat Rosie handles gets logged on the right customer automatically.",https://heyrosie.com/support/en/articles/16419280-crm-integrations
+rosie,kickserv,Kickserv,native,"Connect your CRM so every call, text, and chat Rosie handles gets logged on the right customer automatically.",https://heyrosie.com/support/en/articles/16419280-crm-integrations
+rosie,workiz,Workiz,native,"Connect your CRM so every call, text, and chat Rosie handles gets logged on the right customer automatically.",https://heyrosie.com/support/en/articles/16419280-crm-integrations
+rosie,hubspot,HubSpot,native,"Connect your CRM so every call, text, and chat Rosie handles gets logged on the right customer automatically.",https://heyrosie.com/support/en/articles/16419280-crm-integrations
+rosie,gohighlevel,GoHighLevel,native,GoHighLevel connects once and does two jobs: Rosie books appointments into your GoHighLevel calendars and logs every call on the right contact.,https://heyrosie.com/support/en/articles/12998658-scheduling-integrations
+rosie,pipedrive,Pipedrive,native,"Connect your CRM so every call, text, and chat Rosie handles gets logged on the right customer automatically.",https://heyrosie.com/support/en/articles/16419280-crm-integrations
+rosie,zoho-crm,Zoho CRM,native,"Connect your CRM so every call, text, and chat Rosie handles gets logged on the right customer automatically.",https://heyrosie.com/support/en/articles/16419280-crm-integrations
+rosie,agencyzoom,AgencyZoom,native,"Connect your CRM so every call, text, and chat Rosie handles gets logged on the right customer automatically.",https://heyrosie.com/support/en/articles/16419280-crm-integrations
+rosie,follow-up-boss,Follow Up Boss,native,"Connect your CRM so every call, text, and chat Rosie handles gets logged on the right customer automatically.",https://heyrosie.com/support/en/articles/16419280-crm-integrations
 ruby,clio,Clio,native,"In addition to our native integrations with solutions such as Clio and Grasshopper, Ruby's Zapier-powered integrations empower you to create virtually any kind of automation",https://www.ruby.com/solutions/integrations/
 ruby,,Grasshopper,native,In addition to our native integrations with solutions such as Clio and Grasshopper,https://www.ruby.com/solutions/integrations/
 ruby,zapier,Zapier,native,Ruby's Zapier-powered integrations empower you to create virtually any kind of automation you can imagine on thousands of apps.,https://www.ruby.com/zapier-integration/
@@ -1335,7 +1356,7 @@ sameday-ai,,FieldRoutes,native,"FieldRoutes: Creates the customer, the subscript
 sameday-ai,,Google Local Services Ads,unclear,Google Local Services,https://sameday.ai/integrations
 sameday-ai,,"Yelp, Thumbtack, Angi, Google Ads",unclear,"Google Ads, Google Local Services, Yelp, Thumbtack, Angi",https://sameday.ai/integrations
 sameday-ai,,"Phone systems (incl. ServiceTitan Phones Pro, SIP)",native,"Forward calls from ServiceTitan Phones Pro, a SIP transfer, or your phone provider.",https://sameday.ai/integration/servicetitan
-servicetitan-ai-virtual-agent,servicetitan,ServiceTitan,native,"The AI Virtual Agent uses real-time ServiceTitan data - such as customer records, addresses, job types, and availability - combined with your business rules to confirm details and schedule jobs correctly. ... AI Virtual Agent is natively built into ServiceTitan, eliminating the need for third-party add-ons or complex integrations.",https://www.servicetitan.com/features/pro/contact-center/voice-agents
+servicetitan-ai-virtual-agent,servicetitan,ServiceTitan,native,"The AI Virtual Agent uses real-time ServiceTitan data - such as customer records, addresses, job types, and availability - combined with your business rules to confirm details and schedule jobs correctly. ... AI Virtual Agent is natively built into ServiceTitan, eliminating the need for third-party add-ons or complex integrations.",https://www.servicetitan.com/features/pro/virtual-agent
 servicetitan-ai-virtual-agent,,ServiceTitan Phones Pro / Basic Phones,native,"The AI Voice Agent for Basic Phones and Phones Pro ... books new jobs (including after hours), confirms and reschedules appointments, recognizes memberships, communicates dispatch fees, and escalates calls to a live agent.",https://help.servicetitan.com/v1/docs/ai-voice-agent-for-basic-phones-and-phones-pro-faq.md
 sharrk,servicetitan,ServiceTitan,unclear,"Sharrk's AI books straight into Sharrk's built-in calendar, ServiceTitan, Calendly or Cal.com.",https://sharrk.io/ai-receptionist
 sharrk,jobber,Jobber,unclear,"Sharrk connects with ServiceTitan, Jobber, Angi, Thumbtack, Networx, Google Calendar, Calendly and Cal.com, plus custom webhooks, web forms and API connections.",https://sharrk.io/
@@ -1409,8 +1430,10 @@ smith-ai,google-calendar,Google Calendar,unclear,Appointments scheduled by Smith
 smith-ai,zapier,Zapier,native,Connect Smith.ai's Virtual Receptionists to Zapier,https://smith.ai/integrates-with/zapier
 smith-ai,,3CX,unclear,3CX offers a flexible and powerful business phone system.,https://smith.ai/integrations
 smith-ai,,8x8,unclear,"A business phone system that delivers affordable, cloud-based voice, video, messaging, and contact center solutions.",https://smith.ai/integrations
-smrtphone,,Your CRM,unclear,"Calls, texts, AI agents, and your CRM - running together.",https://www.smrtphone.io/pricing/
-smrtphone,hubspot,HubSpot,native,"Calling, texting and smrtDialer from your HubSpot workflows. Now on the HubSpot Marketplace.",https://www.smrtphone.io/integrations/podio-phone-integration/
+smrtphone,hubspot,HubSpot,native,"smrtPhone works inside HubSpot, Salesforce, GoHighLevel, Podio and the real estate CRMs your team already runs.",https://www.smrtphone.io/integrations/
+smrtphone,salesforce,Salesforce,native,"smrtPhone works inside HubSpot, Salesforce, GoHighLevel, Podio and the real estate CRMs your team already runs.",https://www.smrtphone.io/integrations/
+smrtphone,gohighlevel,GoHighLevel,native,"smrtPhone works inside HubSpot, Salesforce, GoHighLevel, Podio and the real estate CRMs your team already runs.",https://www.smrtphone.io/integrations/
+smrtphone,google-calendar,Google Calendar,native,Meetings booked on your Google Calendar,https://www.smrtphone.io/reception-and-intake/
 solvea,google-calendar,Google Calendar,native,Google Calendar: availability queries and booking confirmation,https://solvea.cx/integrations
 solvea,hubspot,HubSpot,native,"HubSpot: contact sync, deal tracking, CRM update",https://solvea.cx/integrations
 solvea,,Shopify,native,"Shopify: order status, product lookup, customer data",https://solvea.cx/integrations
@@ -1456,6 +1479,9 @@ soundhound,zapier,Zapier (CRM),zapier,push leads and interactions into your CRM 
 soundhound,chownow,ChowNow,native,Smart Answering will send them an SMS that routes them to the restaurant’s ChowNow ordering page,https://www.soundhound.com/newsroom/soundhound-joins-forces-with-chownow-to-ensure-restaurants-never-miss-a-call
 soundhound,toast,Toast,native,"SoundHound joined the Toast Partner Ecosystem, enabling Toast restaurants to deploy voice ordering over phone, kiosk, or drive-thru channels.",https://www.soundhound.com/partners
 soundhound,square,Square (POS),native,"Partners with SoundHound to integrate conversational AI with Square's POS, automating phone ordering for restaurants.",https://www.soundhound.com/partners
+susco,,Procore,native,"The agent reads the bid package from Procore, calls or texts each subcontractor to ask whether they are bidding, and logs the responses back into Procore.",https://suscosolutions.com/solutions/ai-for-construction/
+susco,hubspot,HubSpot,native,"We connect the agent to the systems your team already uses, including Procore, CRMs such as HubSpot and Salesforce, calendars, and custom apps.",https://suscosolutions.com/solutions/ai-voice-sms-agents/
+susco,salesforce,Salesforce,native,"We connect the agent to the systems your team already uses, including Procore, CRMs such as HubSpot and Salesforce, calendars, and custom apps.",https://suscosolutions.com/solutions/ai-voice-sms-agents/
 synthflow,salesforce,Salesforce,native,"native connections to Salesforce, HubSpot and Zapier",https://synthflow.ai/pricing
 synthflow,hubspot,HubSpot,native,"native connections to Salesforce, HubSpot and Zapier",https://synthflow.ai/pricing
 synthflow,zapier,Zapier,native,"native connections to Salesforce, HubSpot and Zapier",https://synthflow.ai/pricing
