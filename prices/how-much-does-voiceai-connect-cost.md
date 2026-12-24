@@ -41,7 +41,7 @@ VoiceAI Connect's lowest published plan, Professional, is $99 a month, $1,188 a 
 
 ### Is VoiceAI Connect cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, VoiceAI Connect's lowest plan comes to $189 a month on its published prices. Of the 58 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 22 cost less (the lowest, RingReady, $39) and 36 cost more. Across every kind of product, 34 of 97 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VoiceAI Connect](https://aireceptionists.cc/receptionists/voiceai-connect/alternatives).
+At 300 calls a month of about 3 minutes, VoiceAI Connect's lowest plan comes to $189 a month on its published prices. Of the 71 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 26 cost less (the lowest, RingReady, $39) and 45 cost more. Across every kind of product, 39 of 112 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VoiceAI Connect](https://aireceptionists.cc/receptionists/voiceai-connect/alternatives).
 
 ### Is VoiceAI Connect or AgentZap cheaper?
 
@@ -73,7 +73,7 @@ VoiceAI Connect names one trade on its own pages: home service businesses. It al
 
 ### What are the alternatives to VoiceAI Connect?
 
-138 other AI receptionists and answering services serve the same trades or any small business. VoiceAI Connect alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+166 other AI receptionists and answering services serve the same trades or any small business. VoiceAI Connect alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

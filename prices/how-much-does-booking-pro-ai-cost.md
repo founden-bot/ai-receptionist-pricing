@@ -31,7 +31,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, Square |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Google Calendar, Microsoft Outlook |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Square, Microsoft Outlook |
-| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, Microsoft Outlook |
+| [Voka AI](https://aireceptionists.cc/receptionists/voka-ai) | $203 | Google Calendar |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | Google Calendar, Microsoft Outlook |
 
 ## More about Zendiva
@@ -42,15 +42,15 @@ Zendiva's lowest published plan, Essential, is $89 a month, $1,068 a year; bille
 
 ### Is Zendiva cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Zendiva's lowest plan comes to $314 a month on its published prices. Of the 59 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 42 cost less (the lowest, RingReady, $39) and 17 cost more. Across every kind of product, 64 of 97 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai/alternatives).
+At 300 calls a month of about 3 minutes, Zendiva's lowest plan comes to $314 a month on its published prices. Of the 74 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 52 cost less (the lowest, RingReady, $39) and 22 cost more. Across every kind of product, 75 of 114 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai/alternatives).
 
 ### Is Zendiva or My AI Front Desk cheaper?
 
 At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $274 a month against $314 for Zendiva, on their published prices (read Dec 23, 2026 and Nov 30, 2026). At another volume the order can change. [Zendiva vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/booking-pro-ai-vs-my-ai-front-desk).
 
-### Is Zendiva or AgentZap cheaper?
+### Is Zendiva or Voka AI cheaper?
 
-At 300 calls a month of about 3 minutes, Zendiva costs less: $314 a month against $633 for AgentZap, on their published prices (read Dec 23, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Zendiva, side by side](https://aireceptionists.cc/compare/agentzap-vs-booking-pro-ai).
+At 300 calls a month of about 3 minutes, Voka AI costs less: $203 a month against $314 for Zendiva, on their published prices (read Dec 23, 2026 and Dec 24, 2026). At another volume the order can change. [Zendiva vs Voka AI, side by side](https://aireceptionists.cc/compare/booking-pro-ai-vs-voka-ai).
 
 ### Does Zendiva have a promo code or discount?
 
@@ -74,7 +74,7 @@ Zendiva names 7 trades on its own pages: med spas, salons and spas, gyms and fit
 
 ### What are the alternatives to Zendiva?
 
-136 other AI receptionists and answering services serve the same trades. Zendiva alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+169 other AI receptionists and answering services serve the same trades. Zendiva alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

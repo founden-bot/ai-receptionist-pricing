@@ -1,6 +1,6 @@
-# AI receptionists that work with Workiz: 15 compared by monthly bill (December 2026)
+# AI receptionists that work with Workiz: 22 compared by monthly bill (December 2026)
 
-**Short answer.** 15 AI receptionists and answering services say on their own pages that they connect to Workiz, 12 of them directly. For 300 calls a month, the lowest bills among the direct ones are [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149), [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149) and [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), each on a plan that includes the connection. Workiz sells an AI receptionist of its own, Genius Answering. Quoted by its sales team, on top of a Workiz plan. It answers calls, emails and texts and books, moves and dispatches jobs in Workiz.
+**Short answer.** 22 AI receptionists and answering services say on their own pages that they connect to Workiz, 16 of them directly. For 300 calls a month, the lowest bills among the direct ones are [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149), [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149) and [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), each on a plan that includes the connection. Workiz sells an AI receptionist of its own, Genius Answering. Quoted by its sales team, on top of a Workiz plan. It answers calls, emails and texts and books, moves and dispatches jobs in Workiz.
 
 ## What each says about Workiz
 
@@ -9,17 +9,21 @@
 | [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $149 | Direct | "Workiz: connects via your API key to send new clients and leads directly from every answered call." ([source](https://oncrew.ai/help/integrations-and-webhooks)) |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Direct | "Connect your CRM so every call, text, and chat Rosie handles gets logged on the right customer automatically." ([source](https://heyrosie.com/support/en/articles/16419280-crm-integrations)) |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $299 | Direct | "Workiz AI Receptionist & Answering Service, 24/7" ([source](https://www.getnextphone.com/integrations/workiz)) |
+| [FixCall AI](https://aireceptionists.cc/receptionists/fixcall-ai) | $449 | Direct | "FixCall AI writes new jobs directly into the CRMs appliance repair companies actually use: ServiceWorks, Rossware Service Desk, Housecall Pro, Jobber, Workiz, Service Fus" ([source](https://www.fixcall.ai/best-ai-receptionist-for-appliance-repair)) |
 | [Call Crew](https://aireceptionists.cc/receptionists/call-crew) | $497 | Direct | "Field service software ServiceTitan Housecall Pro Jobber ServiceM8 Workiz FieldPulse Service Fusion" ([source](https://callcrewhq.com/integrations)) |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "Workiz AI Receptionist / Home Service Phone Answering" ([source](https://agentzap.ai/integrations/workiz)) |
 | [InstantResponse.AI](https://aireceptionists.cc/receptionists/instantresponse-ai) | $990 | Direct | "Native Workiz integration: leads are created in Workiz with the Job Source you map per channel. Included on every plan." ([source](https://www.instantresponse.ai/integrations)) |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "Workiz / Calendar & Scheduling" ([source](https://www.abby.com/integrations/)) |
 | [AnswerForce](https://aireceptionists.cc/receptionists/answerforce) | Quote only | Direct | "Answer calls 24/7 and book jobs directly into Workiz with the Workiz + AnswerForce integration." ([source](https://www.answerforce.com/integrations/workiz)) |
+| [AutoRev](https://aireceptionists.cc/receptionists/autorev) | Quote only | Direct | "AutoRev two-way syncs with ServiceTitan, Housecall Pro, Jobber, FieldEdge, Workiz, JobNimbus, and 500-plus other field-service and CRM systems, plus QuickBooks for your b" ([source](https://autorev.ai/?ar_v=68181279-55ff-4777-a920-9c867f2cd5bb)) |
 | [Avoca](https://aireceptionists.cc/receptionists/avoca) | Quote only | Direct | "ServiceTitan Housecall Pro Jobber HubSpot Salesforce Dynamics 365 FieldRoutes Workiz Shopmonkey Tekmetric" ([source](https://www.avoca.ai/integrations)) |
 | [LeadTruffle](https://aireceptionists.cc/receptionists/leadtruffle) | Quote only | Direct | "Sync leads and book Workiz jobs using availability, job types, and optional team assignment." ([source](https://www.leadtruffle.co/integrations/)) |
 | [Lindy](https://aireceptionists.cc/receptionists/lindy) | Quote only | Direct | "Workiz Integration - AI Employee for Workiz" ([source](https://www.lindy.ai/integrations/workiz)) |
+| [ScheduleBot](https://aireceptionists.cc/receptionists/schedulebot) | Quote only | Direct | "Workiz CRM & field service Books jobs to your live Workiz schedule with job type mapping." ([source](https://www.getschedulebot.com/integrations)) |
+| [VoiceValet](https://aireceptionists.cc/receptionists/voicevalet) | Quote only | Direct | "Workiz Field service How it works with Workiz" ([source](https://voicevalet.ai/integrations)) |
 | [Workiz Genius Answering](https://aireceptionists.cc/receptionists/workiz-genius-answering) | Quote only | Direct | "Embedded into your CRM & dispatching system. ... Book, reschedule, or cancel jobs ... Let clients schedule or reschedule on their own with smart dispatching that knows yo" ([source](https://www.workiz.com/features/genius-answering/)) |
 
-Also: AnswerFirst, Go Answer and Local Call AI.
+Also: Tinylawn (Zapier), AnswerFirst, Ask Benny, Go Answer, Hailey and Local Call AI.
 
 ## Before you pay
 

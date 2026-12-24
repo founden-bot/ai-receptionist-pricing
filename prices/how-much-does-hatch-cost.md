@@ -52,7 +52,7 @@ Hatch names 8 trades on its own pages: HVAC contractors, roofers, home service b
 
 ### What are the alternatives to Hatch?
 
-143 other AI receptionists and answering services serve the same trades. Hatch alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+174 other AI receptionists and answering services serve the same trades. Hatch alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

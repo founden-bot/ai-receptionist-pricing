@@ -1,11 +1,12 @@
-# AI receptionists that work with Tekmetric: 7 compared by monthly bill (December 2026)
+# AI receptionists that work with Tekmetric: 8 compared by monthly bill (December 2026)
 
-**Short answer.** 7 AI receptionists and answering services say on their own pages that they connect to Tekmetric, 6 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Merrows](https://aireceptionists.cc/receptionists/merrows) ($441), [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450) and [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633), each on a plan that includes the connection.
+**Short answer.** 8 AI receptionists and answering services say on their own pages that they connect to Tekmetric, 7 of them directly. For 300 calls a month, the lowest bills among the direct ones are [VoiceController](https://aireceptionists.cc/receptionists/voicecontroller) ($359), [Merrows](https://aireceptionists.cc/receptionists/merrows) ($441) and [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450), each on a plan that includes the connection.
 
 ## What each says about Tekmetric
 
 | Receptionist | 300 calls a month | Connection | In its own words |
 | --- | ---: | --- | --- |
+| [VoiceController](https://aireceptionists.cc/receptionists/voicecontroller) | $359 | Direct | "AI Receptionist That Syncs with Tekmetric & Mitchell1" ([source](https://voicecontroller.ai/ai-receptionist-automotive)) |
 | [Merrows](https://aireceptionists.cc/receptionists/merrows) | $441 | Direct | "Bookings go onto the Tekmetric calendar and status questions are answered from the repair order, so the advisor stays with the customer at the counter." ([source](https://www.merrows.ai/en/integrations/tekmetric)) |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Direct | "Tekmetric Service appointment booking for Tekmetric shops." ([source](https://www.lippy.ai/integrations)) |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "Jane App Vagaro MoeGo MassageBook Housecall Pro TowBook DrChrono Booksy Boulevard TherapyNotes Clio Tekmetric" ([source](https://agentzap.ai/integrations)) |

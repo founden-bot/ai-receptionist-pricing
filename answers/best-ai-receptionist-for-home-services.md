@@ -1,6 +1,6 @@
 # Best AI receptionist for home service businesses: real monthly bills compared (December 2026)
 
-**Short answer.** 93 AI receptionists and answering services say on their own pages that they serve home service businesses. For 300 calls a month, the lowest bills are [Clara](https://aireceptionists.cc/receptionists/clara) ($40), [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49) and [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50). If your bookings live in Housecall Pro, start with the ones that connect to it directly: [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) ($139) and [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, OrangeChat scored 95, VoiceFleet scored 95 and Reception scored 88 of 100.
+**Short answer.** 111 AI receptionists and answering services say on their own pages that they serve home service businesses. For 300 calls a month, the lowest bills are [Clara](https://aireceptionists.cc/receptionists/clara) ($40), [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49) and [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50). If your bookings live in Housecall Pro, start with the ones that connect to it directly: [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) ($139) and [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, OrangeChat scored 95, VoiceFleet scored 95 and Reception scored 88 of 100.
 
 A home service company that runs more than one kind of job gets calls that need sorting before they need answering: a no-heat emergency, a quote for a new install, a maintenance-plan visit to move, a question about last week's invoice. The receptionist has to tell them apart, price each from its own list and put each on the right technician's calendar, because the homeowner hires the first business that answers.
 
@@ -14,6 +14,8 @@ A home service company that runs more than one kind of job gets calls that need 
 | [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $69 | $69 |  | Yes |  |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $49 | $89 | $179 | Yes |  |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | $90 | $90 | Yes | Jobber, ServiceTitan |
+| [EverAnswer](https://aireceptionists.cc/receptionists/everanswer) | $49 | $99 | $173 | Yes |  |
+| [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | $99 | $99 | Yes |  |
 | [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) | $139 | $139 | $349 | Yes | Housecall Pro, Jobber, ServiceTitan |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $120 | $144 | $234 | Yes | Jobber |
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $68 | $146 | $218 | Yes | Housecall Pro |
@@ -21,20 +23,18 @@ A home service company that runs more than one kind of job gets calls that need 
 | [OrangeChat](https://aireceptionists.cc/receptionists/orangechat) | $74 | $149 | $299 | Yes |  |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | $149 | $299 | Yes | Housecall Pro, Jobber, Workiz |
 | [Virtual Reception](https://aireceptionists.cc/receptionists/virtual-reception-ai) | $149 | $149 | $299 | Yes |  |
-| [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $64 | $154 | $289 | Yes | ServiceTitan |
-| [Aira](https://aireceptionists.cc/receptionists/aira) | $70 | $160 | $299 | Yes |  |
 
-42 more have a published price. 36 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/home-services](https://aireceptionists.cc/for/home-services).
+52 more have a published price. 44 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/home-services](https://aireceptionists.cc/for/home-services).
 
 ## By the software you already use
 
 The bill for 300 calls a month on the cheapest plan with that connection, direct connections only.
 
-- **Housecall Pro:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) ($139), [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146) and [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149), and 12 more.
-- **Jobber:** [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) ($139), and 18 more.
-- **ServiceTitan:** [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) ($139) and [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($184), and 6 more.
-- **Workiz:** [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149), [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299) and [Call Crew](https://aireceptionists.cc/receptionists/call-crew) ($497), and 3 more.
-- **Service Fusion:** [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), [Call Crew](https://aireceptionists.cc/receptionists/call-crew) ($497) and [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633), and 2 more.
+- **Housecall Pro:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) ($139), [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146) and [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149), and 14 more.
+- **Jobber:** [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) ($139), and 21 more.
+- **ServiceTitan:** [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) ($139) and [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($184), and 7 more.
+- **Workiz:** [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149), [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299) and [FixCall AI](https://aireceptionists.cc/receptionists/fixcall-ai) ($449), and 4 more.
+- **Service Fusion:** [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), [FixCall AI](https://aireceptionists.cc/receptionists/fixcall-ai) ($449) and [Call Crew](https://aireceptionists.cc/receptionists/call-crew) ($497), and 3 more.
 - **FieldPulse:** [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199), [Call Crew](https://aireceptionists.cc/receptionists/call-crew) ($497), [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633) and [Sameday AI](https://aireceptionists.cc/receptionists/sameday-ai) ($789), and 1 more.
 
 ## What to ask before you sign

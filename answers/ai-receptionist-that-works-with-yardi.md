@@ -1,16 +1,18 @@
-# AI receptionists that work with Yardi: 4 compared by monthly bill (December 2026)
+# AI receptionists that work with Yardi: 7 compared by monthly bill (December 2026)
 
-**Short answer.** 4 AI receptionists and answering services say on their own pages that they connect to Yardi, 3 of them directly. For 300 calls a month, the lowest bills among the direct ones are [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) ($274), [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) ($400) and [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450), each on a plan that includes the connection.
+**Short answer.** 7 AI receptionists and answering services say on their own pages that they connect to Yardi, 5 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Property Answer AI](https://aireceptionists.cc/receptionists/property-answer-ai) ($199), [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) ($274) and [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) ($400), each on a plan that includes the connection. Yardi sells an AI receptionist of its own, Chat IQ. Chat IQ talks with renters by voice as well as by chat, email and text. It belongs to Yardi's platform for larger portfolios, so ask whether your Yardi product includes the voice part.
 
 ## What each says about Yardi
 
 | Receptionist | 300 calls a month | Connection | In its own words |
 | --- | ---: | --- | --- |
+| [Property Answer AI](https://aireceptionists.cc/receptionists/property-answer-ai) | $199 | Direct | "Yardi Connect Yardi to automate call intake, maintenance routing, and owner communication" ([source](https://propertyanswerai.com/integration)) |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | Direct | "Yardi Leads, guest cards, and work orders sync both ways with Voyager and RentCafe." ([source](https://www.myaifrontdesk.com/)) |
 | [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $400 | Direct | "For property management teams, Yardi adds real-time property and availability insights directly into the conversation." ([source](https://www.callrail.com/blog/voice-assist-playbook)) |
+| [Super](https://aireceptionists.cc/receptionists/super) | $415 | Direct | "Connect your Super AI receptionist to create work orders and guest cards in Yardi Breeze and Voyager" ([source](https://www.hiresuper.com/integrations)) |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Direct | "Yardi Enterprise property workflows for Yardi portfolios." ([source](https://www.lippy.ai/integrations)) |
 
-Also: OnCrew (Zapier).
+Also: Winston Ops (API) and OnCrew (Zapier).
 
 ## Before you pay
 

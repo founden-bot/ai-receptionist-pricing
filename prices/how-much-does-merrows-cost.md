@@ -36,8 +36,8 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Square, Shopmonkey |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Shopmonkey, Square, Zendesk |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Mindbody, Toast |
+| [AI Phone 360](https://aireceptionists.cc/receptionists/ai-phone-360) | $266 | Shopify, Zendesk |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Square, Zendesk |
-| [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Mindbody, Toast, Zendesk |
 
 ## More about Merrows
 
@@ -47,15 +47,15 @@ Merrows' lowest published plan, Starter with Voice add-on, is $148 a month, $1,7
 
 ### Is Merrows cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Merrows' lowest plan comes to $441 a month on its published prices. Of the 57 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 49 cost less (the lowest, RingReady, $39) and 8 cost more. Across every kind of product, 75 of 96 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Merrows](https://aireceptionists.cc/receptionists/merrows/alternatives).
+At 300 calls a month of about 3 minutes, Merrows' lowest plan comes to $441 a month on its published prices. Of the 71 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 62 cost less (the lowest, RingReady, $39) and 9 cost more. Across every kind of product, 89 of 111 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Merrows](https://aireceptionists.cc/receptionists/merrows/alternatives).
 
 ### Is Merrows or AI Phone 360 cheaper?
 
 At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266 a month against $441 for Merrows, on their published prices (read Dec 7, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs Merrows, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-merrows).
 
-### Is Merrows or Call Agent AI cheaper?
+### Is Merrows or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $441 for Merrows, on their published prices (read Dec 7, 2026 and Dec 8, 2026). At another volume the order can change. [Call Agent AI vs Merrows, side by side](https://aireceptionists.cc/compare/callagentai-vs-merrows).
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $441 for Merrows, on their published prices (read Dec 7, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Merrows, side by side](https://aireceptionists.cc/compare/ask-benny-vs-merrows).
 
 ### Does Merrows have a free trial?
 
@@ -79,7 +79,7 @@ Merrows names 2 trades on its own pages: auto repair shops and restaurants.
 
 ### What are the alternatives to Merrows?
 
-134 other AI receptionists and answering services serve the same trades. Merrows alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+163 other AI receptionists and answering services serve the same trades. Merrows alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -47,7 +47,7 @@ AI-Receptionist.com's lowest published plan, Essential, is $14 a month, $168 a y
 
 ### Is AI-Receptionist.com cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, AI-Receptionist.com's lowest plan comes to $199 a month on its published prices. Of the 62 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 24 cost less (the lowest, RingReady, $39) and 35 cost more. Across every kind of product, 37 of 99 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AI-Receptionist.com](https://aireceptionists.cc/receptionists/ai-receptionist-com/alternatives).
+At 300 calls a month of about 3 minutes, AI-Receptionist.com's lowest plan comes to $199 a month on its published prices. Of the 81 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 28 cost less (the lowest, RingReady, $39) and 49 cost more. Across every kind of product, 42 of 121 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AI-Receptionist.com](https://aireceptionists.cc/receptionists/ai-receptionist-com/alternatives).
 
 ### Is AI-Receptionist.com or Dialzara cheaper?
 
@@ -83,7 +83,7 @@ AI-Receptionist.com names 7 trades on its own pages: plumbers, veterinary clinic
 
 ### What are the alternatives to AI-Receptionist.com?
 
-143 other AI receptionists and answering services serve the same trades or any small business. AI-Receptionist.com alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+183 other AI receptionists and answering services serve the same trades or any small business. AI-Receptionist.com alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

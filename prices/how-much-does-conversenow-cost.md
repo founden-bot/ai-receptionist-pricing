@@ -11,8 +11,8 @@ What 300 calls a month cost at ConverseNow cannot be worked out from its pages. 
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | None of the same |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | None of the same |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | None of the same |
+| [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | None of the same |
 | [VirtualPBX](https://aireceptionists.cc/receptionists/virtualpbx) | $99 | None of the same |
-| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | None of the same |
 
 ## More about ConverseNow
 
@@ -34,7 +34,7 @@ ConverseNow names one trade on its own pages: restaurants.
 
 ### What are the alternatives to ConverseNow?
 
-132 other AI receptionists and answering services serve the same trades. ConverseNow alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+158 other AI receptionists and answering services serve the same trades. ConverseNow alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

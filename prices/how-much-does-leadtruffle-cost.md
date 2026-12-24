@@ -42,7 +42,7 @@ LeadTruffle names 10 trades on its own pages: HVAC contractors, plumbers, electr
 
 ### What are the alternatives to LeadTruffle?
 
-143 other AI receptionists and answering services serve the same trades. LeadTruffle alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+174 other AI receptionists and answering services serve the same trades. LeadTruffle alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

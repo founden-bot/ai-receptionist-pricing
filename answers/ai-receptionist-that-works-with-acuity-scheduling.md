@@ -1,6 +1,6 @@
-# AI receptionists that work with Acuity Scheduling: 21 compared by monthly bill (December 2026)
+# AI receptionists that work with Acuity Scheduling: 28 compared by monthly bill (December 2026)
 
-**Short answer.** 21 AI receptionists and answering services say on their own pages that they connect to Acuity Scheduling, 11 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150) and [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160), each on a plan that includes the connection.
+**Short answer.** 28 AI receptionists and answering services say on their own pages that they connect to Acuity Scheduling, 14 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150) and [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160), each on a plan that includes the connection.
 
 ## What each says about Acuity Scheduling
 
@@ -10,15 +10,18 @@
 | [CallPad](https://aireceptionists.cc/receptionists/callpad) | $150 | Direct | "Live integrations include Zenoti, Vagaro, Meevo, Cliniko, Mindbody, Booker, Square (which works on Square's free plan), GlossGenius, Setmore, Zoho Bookings, SalonIQ, Salo" ([source](https://www.callpad.ai/pricing)) |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Direct | "Acuity Scheduling / Calendly / Clio / Custom Integrations / Google Calendar / Make / Outlook / Square / Zapier" ([source](https://upfirst.ai/integrations)) |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Direct | "Connect Acuity Scheduling so your agent books appointments" ([source](https://www.getnextphone.com/help/connect-your-tools/acuity)) |
+| [Property Answer AI](https://aireceptionists.cc/receptionists/property-answer-ai) | $199 | Direct | "Acuity Scheduling Automate appointment scheduling for leasing and maintenance without manual coordination using Acuity Scheduling integration" ([source](https://propertyanswerai.com/integration)) |
+| [Voka AI](https://aireceptionists.cc/receptionists/voka-ai) | $203 | Direct | "Books into your Acuity calendars and asks your required intake questions during the call." ([source](https://vokaai.com/integrations)) |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Direct | "Front desk and scheduling staff use it with NEXT and XBert AI to book, reschedule, and cancel appointments during client conversations." ([source](https://www.nextiva.com/integrations)) |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "Acuity Scheduling Integration / AI Appointment Booking" ([source](https://agentzap.ai/integrations/acuity-scheduling)) |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "Acuity Scheduling / Calendar & Scheduling" ([source](https://www.abby.com/integrations/)) |
 | [AnswerNet](https://aireceptionists.cc/receptionists/answernet) | Quote only | Direct | "We connect with tools like Calendly, Acuity Scheduling and Microsoft Bookings to enable real-time call booking" ([source](https://answernet.com/integrations)) |
 | [Clerx](https://aireceptionists.cc/receptionists/clerx) | Quote only | Direct | "Acuity Scheduling / Scheduling" ([source](https://www.clerx.com/integrations)) |
+| [Echo Booking](https://aireceptionists.cc/receptionists/echo-booking) | Quote only | Direct | "Echo for Acuity Scheduling" ([source](https://www.echobooking.com/integrations)) |
 | [LEX Reception](https://aireceptionists.cc/receptionists/lex-reception) | Quote only | Direct | "Appointments synced to Acuity Scheduling." ([source](https://www.lexreception.com/integrations)) |
 | [Lindy](https://aireceptionists.cc/receptionists/lindy) | Quote only | Direct | "Acuity Scheduling Integration - AI Employee for Acuity Scheduling" ([source](https://www.lindy.ai/integrations/acuity-scheduling)) |
 
-Also: Aira (Zapier), JustCall (Zapier), KrispCall (Zapier), SignpostAI (Zapier), Frontivo.io, LegalClerk.ai, Lexidesk, Marlie AI, Posh Virtual Receptionists and Smith.ai.
+Also: MapleVoice (API), Aira (Zapier), JustCall (Zapier), KrispCall (Zapier), SignpostAI (Zapier), Ask Benny, Frontivo.io, LegalClerk.ai, Lexidesk, Marlie AI, Open.cx, Posh Virtual Receptionists, Smith.ai and TeleWizard.
 
 ## Before you pay
 

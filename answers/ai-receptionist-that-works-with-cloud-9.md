@@ -1,0 +1,28 @@
+# AI receptionists that work with Cloud 9: 9 compared by monthly bill (December 2026)
+
+**Short answer.** 9 AI receptionists and answering services say on their own pages that they connect to Cloud 9, 4 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Dentina](https://aireceptionists.cc/receptionists/dentina) ($299) and [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) ($350), each on a plan that includes the connection.
+
+## What each says about Cloud 9
+
+| Receptionist | 300 calls a month | Connection | In its own words |
+| --- | ---: | --- | --- |
+| [Dentina](https://aireceptionists.cc/receptionists/dentina) | $299 | Direct | "Open Dental, Dentrix, Dentrix Ascend, Dentrix Enterprise, Eaglesoft, Curve, Denticon, Cloud9, Dolphin, OrthoTrac, and PracticeWorks / every booking, reschedule, and cance" ([source](https://dentina.ai/)) |
+| [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) | $350 | Direct | "PMS integrations: Henry Schein Dentrix Ascend (official partner), CareStack, Cloud9, Open Dental, Eaglesoft" ([source](https://www.getviva.ai/llms.txt)) |
+| [Adit](https://aireceptionists.cc/receptionists/adit) | Quote only | Direct | "Adit has developed custom, direct integrations with each of the below EHRs/PMS" ([source](https://adit.com/integrations)) |
+| [Rondah](https://aireceptionists.cc/receptionists/rondah) | Quote only | Direct | "Our integrations directory lists ABELDent, athenahealth, CareStack, Cloud 9, Curve, Denticon, Dentitek, Dentrix, Dentrix Ascend, Dentrix Enterprise, Dolphin, Eaglesoft, O" ([source](https://www.rondah.ai/pricing)) |
+
+Also: Arini, GetHelpdesk.AI, Newo.ai, OpenCall.ai and OralAI.
+
+## Before you pay
+
+A connection can mean very different things: some receptionists book the visit in Cloud 9 while the caller is on the line, others only save the caller or the call summary afterwards. Ask to see a booking from a test call land in your own Cloud 9 account, and ask which plan that needs.
+
+Every one of them with its plans: [aireceptionists.cc/integrations/cloud-9](https://aireceptionists.cc/integrations/cloud-9). As a table: [integrations.csv](../integrations.csv).
+
+## How the bills are worked out
+
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-24. Nobody pays for a place: the order is the bill.
+
+Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

@@ -42,7 +42,7 @@ CallSetter AI's lowest published plan, Starter, is $497 a month, $5,964 a year. 
 
 ### Is CallSetter AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, CallSetter AI's lowest plan comes to $587 a month on its published prices. Of the 70 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 62 cost less (the lowest, RingReady, $39) and 8 cost more. Across every kind of product, 96 of 111 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CallSetter AI](https://aireceptionists.cc/receptionists/callsetter-ai/alternatives).
+At 300 calls a month of about 3 minutes, CallSetter AI's lowest plan comes to $587 a month on its published prices. Of the 97 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 87 cost less (the lowest, RingReady, $39) and 10 cost more. Across every kind of product, 123 of 140 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CallSetter AI](https://aireceptionists.cc/receptionists/callsetter-ai/alternatives).
 
 ### Is CallSetter AI or Marlie AI cheaper?
 
@@ -74,7 +74,7 @@ CallSetter AI names 33 trades on its own pages: dental offices, medical practice
 
 ### What are the alternatives to CallSetter AI?
 
-180 other AI receptionists and answering services serve the same trades or any small business. CallSetter AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+245 other AI receptionists and answering services serve the same trades or any small business. CallSetter AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

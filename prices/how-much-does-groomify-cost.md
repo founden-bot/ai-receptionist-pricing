@@ -1,0 +1,85 @@
+# How much does Groomify cost? Every plan and the real monthly bill (December 2026)
+
+**Short answer.** Groomify is AI phone answering built into practice or business software. Its lowest published plan is $148 a month with 150 minutes, and an extra minute costs from $0.85. 300 calls a month of about 3 minutes come to $786 a month on its published prices. Read on groomify.ai, Dec 24, 2026.
+
+## Every plan
+
+| Plan | A month | Included | Each extra |
+| --- | ---: | --- | --- |
+| Basic (mobile, one van) (the phone or software plan it needs) | $39 | 200 texts a month | Not stated |
+| Growth (mobile, per van) (the phone or software plan it needs) | $79 | 900 texts per van a month | Not stated |
+| Ultimate (mobile, per van) (the phone or software plan it needs) | $127 | Unlimited automated texts | Not stated |
+| Grooming salon (per location, from) (the phone or software plan it needs) | $63 | Not stated | Not stated |
+| Salon & mobile (per location, plus per van) (the phone or software plan it needs) | $119 | Not stated | Not stated |
+| Boarding & daycare (per location, from) (the phone or software plan it needs) | $168 | Not stated | Not stated |
+| AI Receptionist (150 minutes) | $109 | 150 minutes | $0.85 a minute |
+| AI Receptionist (450 minutes) | $295 | 450 minutes | Not stated |
+| AI Receptionist (1,500 minutes) | $899 | 1,500 minutes | Not stated |
+
+Prices read on [its own page](https://groomify.ai/pricing), 2026-12-24.
+
+## What a real month comes to
+
+Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fees are not in it.
+
+| Calls a month | The bill | How |
+| ---: | ---: | --- |
+| 100 | $276 | AI Receptionist (150 minutes): $109 a month with 150 minutes included, plus 150 extra minutes at $0.85, plus the Basic (mobile, one van) plan it needs ($39) |
+| 300 | $786 | AI Receptionist (150 minutes): $109 a month with 150 minutes included, plus 750 extra minutes at $0.85, plus the Basic (mobile, one van) plan it needs ($39) |
+| 600 | $1,551 | AI Receptionist (150 minutes): $109 a month with 150 minutes included, plus 1,650 extra minutes at $0.85, plus the Basic (mobile, one van) plan it needs ($39) |
+
+## Closest ones that cost less for the same month
+
+The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar |
+| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar |
+| [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Google Calendar |
+| [While You Work](https://aireceptionists.cc/receptionists/while-you-work) | $165 | Google Calendar |
+
+## More about Groomify
+
+### How much does Groomify cost a year?
+
+Groomify's lowest published plan, AI Receptionist (150 minutes), is $148 a month, $1,776 a year. At 300 calls a month of about 3 minutes it comes to $786 a month, $9,426 a year. These are its published prices carried over twelve months (groomify.ai, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
+
+### Is Groomify cheaper than other AI receptionists?
+
+At 300 calls a month of about 3 minutes, Groomify's lowest plan comes to $786 a month on its published prices. None of the other AI answering built into practice software that serve the same trades publishes enough to compare at that volume. Across every kind of product, 99 of 107 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Groomify](https://aireceptionists.cc/receptionists/groomify/alternatives).
+
+### Is Groomify or AgentZap cheaper?
+
+At 300 calls a month of about 3 minutes, AgentZap costs less: $633 a month against $786 for Groomify, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Groomify, side by side](https://aireceptionists.cc/compare/agentzap-vs-groomify).
+
+### Is Groomify or AI-Receptionist.com cheaper?
+
+At 300 calls a month of about 3 minutes, AI-Receptionist.com costs less: $199 a month against $786 for Groomify, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [AI-Receptionist.com vs Groomify, side by side](https://aireceptionists.cc/compare/ai-receptionist-com-vs-groomify).
+
+### Does Groomify have a free trial?
+
+Yes: Groomify states a 7-day free trial, and its plans then start at $148 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Is Groomify HIPAA compliant?
+
+The pages of Groomify we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### What does Groomify integrate with?
+
+Groomify says it connects to Google Calendar, QuickBooks, Reserve with Google, Stripe, according to its own pages (read Dec 24, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+
+### What kinds of business is Groomify for?
+
+Groomify names one trade on its own pages: pet groomers.
+
+### What are the alternatives to Groomify?
+
+149 other AI receptionists and answering services serve the same trades. Groomify alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for Groomify, with its trial and any reader offer: [aireceptionists.cc/receptionists/groomify](https://aireceptionists.cc/receptionists/groomify). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

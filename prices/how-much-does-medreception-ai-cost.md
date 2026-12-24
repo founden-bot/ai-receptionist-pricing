@@ -37,7 +37,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | --- | ---: | --- |
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | athenahealth, eClinicalWorks, ModMed |
-| [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | athenahealth, eClinicalWorks, NextGen |
+| [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | None of the same |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | ModMed, eClinicalWorks, athenahealth |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | athenahealth, eClinicalWorks, Jane, ModMed |
 
@@ -49,15 +49,15 @@ MedReception AI's lowest published plan, Studio, is $299 a month, $3,588 a year.
 
 ### Is MedReception AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, MedReception AI's lowest plan comes to $995 a month on its published prices. Of the 61 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 61 cost less (the lowest, RingReady, $39) and 0 cost more. Across every kind of product, 92 of 99 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai/alternatives).
+At 300 calls a month of about 3 minutes, MedReception AI's lowest plan comes to $995 a month on its published prices. Of the 77 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 77 cost less (the lowest, RingReady, $39) and 0 cost more. Across every kind of product, 110 of 117 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai/alternatives).
+
+### Is MedReception AI or Ask Benny cheaper?
+
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $995 for MedReception AI, on their published prices (read Dec 23, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs MedReception AI, side by side](https://aireceptionists.cc/compare/ask-benny-vs-medreception-ai).
 
 ### Is MedReception AI or Frontivo.io cheaper?
 
 At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $995 for MedReception AI, on their published prices (read Dec 23, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs MedReception AI, side by side](https://aireceptionists.cc/compare/frontivo-vs-medreception-ai).
-
-### Is MedReception AI or Lippy cheaper?
-
-At 300 calls a month of about 3 minutes, Lippy costs less: $450 a month against $995 for MedReception AI, on their published prices (read Dec 23, 2026 and Dec 20, 2026). At another volume the order can change. [Lippy vs MedReception AI, side by side](https://aireceptionists.cc/compare/lippy-vs-medreception-ai).
 
 ### Does MedReception AI have a free trial?
 
@@ -81,7 +81,7 @@ MedReception AI names 6 trades on its own pages: dental offices, medical practic
 
 ### What are the alternatives to MedReception AI?
 
-143 other AI receptionists and answering services serve the same trades. MedReception AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+183 other AI receptionists and answering services serve the same trades. MedReception AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

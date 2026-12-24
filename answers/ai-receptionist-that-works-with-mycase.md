@@ -1,6 +1,6 @@
-# AI receptionists that work with MyCase: 18 compared by monthly bill (December 2026)
+# AI receptionists that work with MyCase: 20 compared by monthly bill (December 2026)
 
-**Short answer.** 18 AI receptionists and answering services say on their own pages that they connect to MyCase, 11 of them directly. For 300 calls a month, the lowest bills among the direct ones are [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389) and [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450), each on a plan that includes the connection. MyCase offers a partner's AI receptionist, Clerx AI. MyCase offers Clerx AI, a separate service that answers a law firm's calls and books consultations in MyCase.
+**Short answer.** 20 AI receptionists and answering services say on their own pages that they connect to MyCase, 12 of them directly. For 300 calls a month, the lowest bills among the direct ones are [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389) and [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450), each on a plan that includes the connection. MyCase offers a partner's AI receptionist, Clerx AI. MyCase offers Clerx AI, a separate service that answers a law firm's calls and books consultations in MyCase.
 
 ## What each says about MyCase
 
@@ -13,12 +13,13 @@
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "MyCase Integration / Legal Practice Management" ([source](https://agentzap.ai/integrations/mycase)) |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "MyCase / Legal" ([source](https://www.abby.com/integrations/)) |
 | [Alert Communications](https://aireceptionists.cc/receptionists/alert-communications) | Quote only | Direct | "We provide direct CRM sync with Clio, MyCase, and PracticePanther for seamless case records." ([source](https://www.alertcommunications.com/service-area/connecticut/)) |
+| [Answering Legal](https://aireceptionists.cc/receptionists/answering-legal) | Quote only | Direct | "MyCase allows attorneys to handle intakes and track leads and their conversions by practice area and marketing channel." ([source](https://www.answeringlegal.com/integrations)) |
 | [Clerx](https://aireceptionists.cc/receptionists/clerx) | Quote only | Direct | "MyCase / CMS / Comprehensive legal practice management software" ([source](https://www.clerx.com/integrations)) |
 | [LEX Reception](https://aireceptionists.cc/receptionists/lex-reception) | Quote only | Direct | "Save time with LEX updating client records in MyCase." ([source](https://www.lexreception.com/integrations)) |
 | [Lexidesk](https://aireceptionists.cc/receptionists/lexidesk) | Quote only | Direct | "Create contacts, cases, and call summaries in MyCase" ([source](https://lexidesk.ai/integrations)) |
 | [Ruby](https://aireceptionists.cc/receptionists/ruby) | Quote only | Direct | "Manage client information collected by Ruby, have receptionists use your custom webforms, and view lead tracking analytics." ([source](https://www.ruby.com/solutions/integrations/)) |
 
-Also: AI-Receptionist.com (Zapier), Aira (Zapier), Quo Sona (Zapier), CaseGen.ai, LegalClerk.ai, LumiTalk and Upfirst.
+Also: AI-Receptionist.com (Zapier), Aira (Zapier), Quo Sona (Zapier), CaseGen.ai, LegalClerk.ai, LumiTalk, SEEB AI and Upfirst.
 
 ## Before you pay
 

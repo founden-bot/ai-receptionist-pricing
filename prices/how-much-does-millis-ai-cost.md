@@ -24,7 +24,7 @@ Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fe
 
 ### Is Millis AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Millis AI's lowest plan comes to $18 a month on its published prices. Of the 10 other build-your-own voice agent platforms that serve any small business whose prices can be worked out at that volume, 0 cost less and 10 cost more. Across every kind of product, 0 of 90 cost less. Each month is worked out from the vendor's own pricing page, with its base plan and overage included.
+At 300 calls a month of about 3 minutes, Millis AI's lowest plan comes to $18 a month on its published prices. Of the 10 other build-your-own voice agent platforms that serve any small business whose prices can be worked out at that volume, 0 cost less and 10 cost more. Across every kind of product, 0 of 102 cost less. Each month is worked out from the vendor's own pricing page, with its base plan and overage included.
 
 ### Is Millis AI or Bland AI cheaper?
 
@@ -52,7 +52,7 @@ Millis AI sells to any small business and names no trade in particular.
 
 ### What are the alternatives to Millis AI?
 
-122 other AI receptionists and answering services serve the same trades or any small business. Millis AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+142 other AI receptionists and answering services serve the same trades or any small business. Millis AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

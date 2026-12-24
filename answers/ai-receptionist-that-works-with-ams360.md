@@ -1,6 +1,6 @@
-# AI receptionists that work with AMS360: 3 compared by monthly bill (December 2026)
+# AI receptionists that work with AMS360: 4 compared by monthly bill (December 2026)
 
-**Short answer.** 3 AI receptionists and answering services say on their own pages that they connect to AMS360, all of them directly. For 300 calls a month, the lowest bills among the direct ones are [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) ($274) and [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633), each on a plan that includes the connection.
+**Short answer.** 4 AI receptionists and answering services say on their own pages that they connect to AMS360, all of them directly. For 300 calls a month, the lowest bills among the direct ones are [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) ($274), [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633) and [SUPERAGENT AI](https://aireceptionists.cc/receptionists/superagent-ai) ($999), each on a plan that includes the connection.
 
 ## What each says about AMS360
 
@@ -8,6 +8,7 @@
 | --- | ---: | --- | --- |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | Direct | "Native integrations with Applied Epic, Vertafore AMS360, EZLynx, HawkSoft." ([source](https://www.myaifrontdesk.com/answering-service-for-insurance-agencies/applied-epic)) |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "AgentZap answers your agency phone 24/7, captures claims, COI requests, and policy inquiries, all synced to Vertafore AMS360." ([source](https://agentzap.ai/integrations/ams360)) |
+| [SUPERAGENT AI](https://aireceptionists.cc/receptionists/superagent-ai) | $999 | Direct | "AgencyZoom, Momentum, HawkSoft, EZLynx and AMS360" ([source](https://getsuperagent.com/integrations)) |
 | [Sonant AI](https://aireceptionists.cc/receptionists/sonant-ai) | Quote only | Direct | "Native integrations with agency management systems including" ([source](https://www.sonant.ai/solutions/appointment-booking)) |
 
 ## Before you pay

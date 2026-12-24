@@ -1,6 +1,6 @@
-# AI receptionists that work with Dentrix Ascend: 10 compared by monthly bill (December 2026)
+# AI receptionists that work with Dentrix Ascend: 16 compared by monthly bill (December 2026)
 
-**Short answer.** 10 AI receptionists and answering services say on their own pages that they connect to Dentrix Ascend, 8 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Dentina](https://aireceptionists.cc/receptionists/dentina) ($299), [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) ($350) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), each on a plan that includes the connection.
+**Short answer.** 16 AI receptionists and answering services say on their own pages that they connect to Dentrix Ascend, 10 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Dentina](https://aireceptionists.cc/receptionists/dentina) ($299), [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) ($350) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), each on a plan that includes the connection.
 
 ## What each says about Dentrix Ascend
 
@@ -12,10 +12,12 @@
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "Dentrix Ascend / Calendar & Scheduling" ([source](https://www.abby.com/integrations/)) |
 | [Adit](https://aireceptionists.cc/receptionists/adit) | Quote only | Direct | "Adit has developed custom, direct integrations with each of the below EHRs/PMS" ([source](https://adit.com/integrations)) |
 | [Arini](https://aireceptionists.cc/receptionists/arini) | Quote only | Direct | "Arini's AI Receptionist offers seamless integration with Dentrix Ascend's cloud-based platform" ([source](https://www.arini.ai/blog/dentrix-ascend-integration-guide)) |
+| [Echo Booking](https://aireceptionists.cc/receptionists/echo-booking) | Quote only | Direct | "Echo for Dentrix Ascend" ([source](https://www.echobooking.com/integrations)) |
+| [Elva AI](https://aireceptionists.cc/receptionists/elva-ai) | Quote only | Direct | "Elva connects to Dentrix Ascend's cloud platform with the same live, two-way sync." ([source](https://www.elva.ai/integrations/)) |
 | [OpenCall.ai](https://aireceptionists.cc/receptionists/opencall-ai) | Quote only | Direct | "Epic athenahealth eClinicalWorks NextGen ModMed Nextech MedEvolve Dentrix Dentrix Ascend" ([source](https://opencall.ai/)) |
 | [Rondah](https://aireceptionists.cc/receptionists/rondah) | Quote only | Direct | "Our integrations directory lists ABELDent, athenahealth, CareStack, Cloud 9, Curve, Denticon, Dentitek, Dentrix, Dentrix Ascend, Dentrix Enterprise, Dolphin, Eaglesoft, O" ([source](https://www.rondah.ai/pricing)) |
 
-Also: KickCall (API) and Newo.ai.
+Also: KickCall (API), TensorLinks AI (API), AutoRev, GetHelpdesk.AI, Newo.ai and OralAI.
 
 ## Before you pay
 

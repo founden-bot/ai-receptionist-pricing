@@ -25,8 +25,8 @@ What 300 calls a month cost at Hostie AI cannot be worked out from its pages. Th
 | --- | ---: | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Square |
 | [Maple](https://aireceptionists.cc/receptionists/maple) | $150 | Square, OpenTable |
-| [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $154 | Square |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | OpenTable, Resy, SevenRooms |
+| [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | OpenTable, Resy, Tock, SevenRooms |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | OpenTable, Resy, SevenRooms, Tock |
 
 ## More about Hostie AI
@@ -57,7 +57,7 @@ Hostie AI names one trade on its own pages: restaurants.
 
 ### What are the alternatives to Hostie AI?
 
-132 other AI receptionists and answering services serve the same trades. Hostie AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+158 other AI receptionists and answering services serve the same trades. Hostie AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

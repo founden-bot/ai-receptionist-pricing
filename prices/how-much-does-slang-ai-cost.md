@@ -18,9 +18,9 @@ What 300 calls a month cost at Slang AI cannot be worked out from its pages. The
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | None of the same |
 | [Maple](https://aireceptionists.cc/receptionists/maple) | $150 | OpenTable |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | OpenTable, SevenRooms |
+| [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | OpenTable, SevenRooms |
 | [Yelp Host](https://aireceptionists.cc/receptionists/yelp-host) | $249 | OpenTable |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | OpenTable, SevenRooms |
 
@@ -44,7 +44,7 @@ Slang AI names one trade on its own pages: restaurants.
 
 ### What are the alternatives to Slang AI?
 
-132 other AI receptionists and answering services serve the same trades. Slang AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+158 other AI receptionists and answering services serve the same trades. Slang AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

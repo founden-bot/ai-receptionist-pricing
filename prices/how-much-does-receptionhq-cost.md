@@ -39,7 +39,7 @@ ReceptionHQ's lowest published plan, MyAI Receptionist 10, is $10 a month, $120 
 
 ### Is ReceptionHQ cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, ReceptionHQ's lowest plan comes to $270 a month on its published prices. Of the 6 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 0 cost less and 6 cost more. Across every kind of product, 56 of 101 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq/alternatives).
+At 300 calls a month of about 3 minutes, ReceptionHQ's lowest plan comes to $270 a month on its published prices. Of the 6 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 0 cost less and 6 cost more. Across every kind of product, 65 of 123 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq/alternatives).
 
 ### Is ReceptionHQ or Bland AI cheaper?
 
@@ -67,7 +67,7 @@ ReceptionHQ names 9 trades on its own pages: medical practices, HVAC contractors
 
 ### What are the alternatives to ReceptionHQ?
 
-157 other AI receptionists and answering services serve the same trades or any small business. ReceptionHQ alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+205 other AI receptionists and answering services serve the same trades or any small business. ReceptionHQ alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

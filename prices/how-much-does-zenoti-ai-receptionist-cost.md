@@ -9,16 +9,16 @@ What 300 calls a month cost at Zenoti AI Receptionist cannot be worked out from 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [CallPad](https://aireceptionists.cc/receptionists/callpad) | $150 | Zenoti |
+| [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | None of the same |
+| [Voka AI](https://aireceptionists.cc/receptionists/voka-ai) | $203 | None of the same |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | None of the same |
-| [Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai) | $314 | None of the same |
-| [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $409 | None of the same |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Zenoti |
 
 ## More about Zenoti AI Receptionist
 
 ### Does Zenoti have an AI receptionist?
 
-Yes: Zenoti AI Receptionist. It answers missed and after-hours calls, then books, moves and confirms appointments. Price: quoted by its sales team. [The same answer for 64 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Zenoti AI Receptionist. It answers missed and after-hours calls, then books, moves and confirms appointments. Price: quoted by its sales team. [The same answer for 103 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### Does Zenoti AI Receptionist have a free trial?
 
@@ -38,7 +38,7 @@ Zenoti AI Receptionist names 3 trades on its own pages: med spas, salons and spa
 
 ### What are the alternatives to Zenoti AI Receptionist?
 
-135 other AI receptionists and answering services serve the same trades. Zenoti AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+165 other AI receptionists and answering services serve the same trades. Zenoti AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

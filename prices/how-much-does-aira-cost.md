@@ -47,15 +47,15 @@ Aira's lowest published plan, Starter, is $25 a month, $299 a year; billed annua
 
 ### Is Aira cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Aira's lowest plan comes to $160 a month on its published prices. Of the 71 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 17 cost less (the lowest, RingReady, $39) and 53 cost more. Across every kind of product, 30 of 112 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Aira](https://aireceptionists.cc/receptionists/aira/alternatives).
+At 300 calls a month of about 3 minutes, Aira's lowest plan comes to $160 a month on its published prices. Of the 101 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 19 cost less (the lowest, RingReady, $39) and 81 cost more. Across every kind of product, 33 of 144 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Aira](https://aireceptionists.cc/receptionists/aira/alternatives).
+
+### Is Aira or Ask Benny cheaper?
+
+At 300 calls a month of about 3 minutes, both come to $160 a month on their published prices (read Dec 8, 2026 and Dec 24, 2026). [Aira vs Ask Benny, side by side](https://aireceptionists.cc/compare/aira-vs-ask-benny).
 
 ### Is Aira or Dialzara cheaper?
 
 At 300 calls a month of about 3 minutes, Aira costs less: $160 a month against $349 for Dialzara, on their published prices (read Dec 8, 2026 and Nov 30, 2026). At another volume the order can change. [Aira vs Dialzara, side by side](https://aireceptionists.cc/compare/aira-vs-dialzara).
-
-### Is Aira or My AI Front Desk cheaper?
-
-At 300 calls a month of about 3 minutes, Aira costs less: $160 a month against $274 for My AI Front Desk, on their published prices (read Dec 8, 2026 and Nov 30, 2026). At another volume the order can change. [Aira vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/aira-vs-my-ai-front-desk).
 
 ### Does Aira have a free trial?
 
@@ -79,7 +79,7 @@ Aira names 38 trades on its own pages: dental offices, medical practices, HVAC c
 
 ### What are the alternatives to Aira?
 
-181 other AI receptionists and answering services serve the same trades or any small business. Aira alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+253 other AI receptionists and answering services serve the same trades or any small business. Aira alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

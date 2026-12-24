@@ -1,6 +1,6 @@
-# AI receptionists that work with Filevine: 14 compared by monthly bill (December 2026)
+# AI receptionists that work with Filevine: 15 compared by monthly bill (December 2026)
 
-**Short answer.** 14 AI receptionists and answering services say on their own pages that they connect to Filevine, 11 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), each on a plan that includes the connection.
+**Short answer.** 15 AI receptionists and answering services say on their own pages that they connect to Filevine, 11 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), each on a plan that includes the connection. Filevine has announced an AI receptionist of its own, not out yet. LOIS Voice Agents answer a law firm's calls, ask the firm's own intake questions and file the call with the lead. Filevine launched them as a beta on 27 October 2026.
 
 ## What each says about Filevine
 
@@ -18,7 +18,7 @@
 | [LEX Reception](https://aireceptionists.cc/receptionists/lex-reception) | Quote only | Direct | "Manage matters efficiently with LEX and Filevine." ([source](https://www.lexreception.com/integrations)) |
 | [Lexidesk](https://aireceptionists.cc/receptionists/lexidesk) | Quote only | Direct | "Open Filevine projects with the intake filled in" ([source](https://lexidesk.ai/integrations)) |
 
-Also: Aira (Zapier), CaseGen.ai and Ruby.
+Also: Aira (Zapier), CaseGen.ai, Ruby and SEEB AI.
 
 ## Before you pay
 

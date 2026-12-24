@@ -1,0 +1,25 @@
+# AI receptionists that work with Cornerstone: 3 compared by monthly bill (December 2026)
+
+**Short answer.** 3 AI receptionists and answering services say on their own pages that they connect to Cornerstone, 1 of them directly. For 300 calls a month, the lowest bills are [VetRec](https://aireceptionists.cc/receptionists/vetrec) ($299), each on a plan that includes the connection.
+
+## What each says about Cornerstone
+
+| Receptionist | 300 calls a month | Connection | In its own words |
+| --- | ---: | --- | --- |
+| [VetRec](https://aireceptionists.cc/receptionists/vetrec) | $299 | Direct | "Avimark, Cornerstone, Digitail, ezyVet, Impromed, Instinct, Provet, Pulse, Shepherd, and Vetspire" ([source](https://vetrec.io/ai-receptionist)) |
+
+Also: PupPilot and VoxHealth.
+
+## Before you pay
+
+A connection can mean very different things: some receptionists book the visit in Cornerstone while the caller is on the line, others only save the caller or the call summary afterwards. Ask to see a booking from a test call land in your own Cornerstone account, and ask which plan that needs.
+
+Every one of them with its plans: [aireceptionists.cc/integrations/cornerstone](https://aireceptionists.cc/integrations/cornerstone). As a table: [integrations.csv](../integrations.csv).
+
+## How the bills are worked out
+
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-24. Nobody pays for a place: the order is the bill.
+
+Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

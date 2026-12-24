@@ -27,7 +27,7 @@ What 300 calls a month cost at JustCall cannot be worked out from its pages. The
 
 ### Does JustCall have an AI receptionist?
 
-Yes: JustCall AI Voice Agent. It answers calls at any hour and transfers to your team when a person is needed. Price: quoted by its sales team, on top of a phone plan. Minutes past the bundle cost $0.99. [The same answer for 64 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: JustCall AI Voice Agent. It answers calls at any hour and transfers to your team when a person is needed. Price: quoted by its sales team, on top of a phone plan. Minutes past the bundle cost $0.99. [The same answer for 103 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### Does JustCall have a free trial?
 
@@ -51,7 +51,7 @@ JustCall names 23 trades on its own pages: dental offices, medical practices, HV
 
 ### What are the alternatives to JustCall?
 
-177 other AI receptionists and answering services serve the same trades or any small business. JustCall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+240 other AI receptionists and answering services serve the same trades or any small business. JustCall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

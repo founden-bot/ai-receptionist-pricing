@@ -47,7 +47,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does Quo (OpenPhone) have an AI receptionist?
 
-Yes: Sona. Sona answers calls and texts back leads at any hour, inside the Quo app you already use. Price: every plan includes enough free credits for 10 calls. More start at $25 a month for 40 calls. [The same answer for 64 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Sona. Sona answers calls and texts back leads at any hour, inside the Quo app you already use. Price: every plan includes enough free credits for 10 calls. More start at $25 a month for 40 calls. [The same answer for 103 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Quo Sona cost a year?
 
@@ -55,7 +55,7 @@ Quo Sona's lowest published plan, Sona credits Tier 1 (free, included in every Q
 
 ### Is Quo Sona cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Quo Sona's lowest plan comes to $146 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, Allo AI Receptionist, $90) and 10 cost more. Across every kind of product, 22 of 105 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Quo Sona](https://aireceptionists.cc/receptionists/quo/alternatives).
+At 300 calls a month of about 3 minutes, Quo Sona's lowest plan comes to $146 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 4 cost less (the lowest, Allo AI Receptionist, $90) and 10 cost more. Across every kind of product, 24 of 131 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Quo Sona](https://aireceptionists.cc/receptionists/quo/alternatives).
 
 ### Is Quo Sona or AgentZap cheaper?
 
@@ -91,7 +91,7 @@ Quo Sona names 18 trades on its own pages: medical practices, HVAC contractors, 
 
 ### What are the alternatives to Quo Sona?
 
-165 other AI receptionists and answering services serve the same trades or any small business. Quo Sona alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+222 other AI receptionists and answering services serve the same trades or any small business. Quo Sona alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

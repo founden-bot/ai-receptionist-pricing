@@ -1,23 +1,26 @@
-# AI receptionists that work with OpenTable: 13 compared by monthly bill (December 2026)
+# AI receptionists that work with OpenTable: 19 compared by monthly bill (December 2026)
 
-**Short answer.** 13 AI receptionists and answering services say on their own pages that they connect to OpenTable, 10 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Yelp Host](https://aireceptionists.cc/receptionists/yelp-host) ($249), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299) and [Maple](https://aireceptionists.cc/receptionists/maple) ($350), each on a plan that includes the connection.
+**Short answer.** 19 AI receptionists and answering services say on their own pages that they connect to OpenTable, 13 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200), [Yelp Host](https://aireceptionists.cc/receptionists/yelp-host) ($249) and [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), each on a plan that includes the connection. OpenTable offers a partner's AI receptionist, Slang.ai or PolyAI. OpenTable connects to more than 20 voice AI companies, Slang.ai and PolyAI among them. They answer the restaurant's phone and book, change or cancel the table in OpenTable.
 
 ## What each says about OpenTable
 
 | Receptionist | 300 calls a month | Connection | In its own words |
 | --- | ---: | --- | --- |
+| [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | Direct | "OpenTable" ([source](https://www.futurocorp.com/about/futuro-agent-tools-and-integrations)) |
 | [Yelp Host](https://aireceptionists.cc/receptionists/yelp-host) | $249 | Direct | "Yelp Host now integrates with OpenTable, bringing AI-powered phone reservation management" ([source](https://blog.yelp.com/news/yelp-host-voice-ai-adds-opentable-reservations-and-takeout-ordering-for-restaurants/)) |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $299 | Direct | "OpenTable Restaurant reservation marketplace" ([source](https://www.getnextphone.com/integrations)) |
 | [Maple](https://aireceptionists.cc/receptionists/maple) | $350 | Direct | "Maple books, changes and cancels reservations on OpenTable, or in Maple's own booking book if you don't use OpenTable." ([source](https://maple.inc/product)) |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Direct | "R Resy O OpenTable T Tock T Toast" ([source](https://buzzwisely.com/integrations)) |
+| [Hey Truffle](https://aireceptionists.cc/receptionists/hey-truffle) | Quote only | Direct | "OpenTable Reservations / Compatible Fill your OpenTable seats while your team stays with the guests in the room." ([source](https://heytruffle.ai/integrations/)) |
 | [Hostie AI](https://aireceptionists.cc/receptionists/hostie-ai) | Quote only | Direct | "Hostie’s virtual concierge can book, modify, or cancel reservations directly in OpenTable, all through natural conversations over the phone or via text." ([source](https://hostie.ai/integration)) |
 | [Loman AI](https://aireceptionists.cc/receptionists/loman-ai) | Quote only | Direct | "Restaurants using OpenTable can now connect their reservation system directly with Loman AI to capture every booking over the phone" ([source](https://loman.ai/integrations/opentable)) |
+| [MasalaVoice](https://aireceptionists.cc/receptionists/masalavoice) | Quote only | Direct | "OpenTable AI phone answering with MasalaVoice: AI answers your number 24/7, books tables by phone and each booking lands in OpenTable like any other." ([source](https://www.masalavoice.com/integrations)) |
 | [PolyAI](https://aireceptionists.cc/receptionists/polyai) | $299 | Direct | "Scale adds Salesforce, OpenTable, Shopify, ServiceNow, Zendesk, and more." ([source](https://poly.ai/pricing)) |
 | [Revmo](https://aireceptionists.cc/receptionists/revmo) | Quote only | Direct | "Revmo integrates directly with Toast, Olo, Square, OpenTable, SevenRooms, Resy, TripleSeat, and major loyalty platforms." ([source](https://revmo.ai/industries/restaurants)) |
 | [Slang AI](https://aireceptionists.cc/receptionists/slang-ai) | Quote only | Direct | "This AI-powered integration allows guests to book, modify, and cancel reservations directly over the phone, 24/7." ([source](https://www.slang.ai/opentable)) |
 | [SoundHound Smart Answering](https://aireceptionists.cc/receptionists/soundhound) | Quote only | Direct | "Integrations with OpenTable, Square Appointments, Mindbody, ClubReady, Shopify, and more let callers book an appointment or place an order before they hang up." ([source](https://www.soundhound.com/use-cases/front-desk)) |
 
-Also: Frontivo.io, NeverClosed.AI and RingFoods.
+Also: HuemanAI (API), MapleVoice (API), Certus AI, Frontivo.io, NeverClosed.AI and RingFoods.
 
 ## Before you pay
 

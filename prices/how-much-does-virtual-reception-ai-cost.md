@@ -48,7 +48,7 @@ Virtual Reception's lowest published plan, Answering Service, is $49 a month, $5
 
 ### Is Virtual Reception cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Virtual Reception's lowest plan comes to $149 a month on its published prices. Of the 67 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 10 cost less (the lowest, RingReady, $39) and 54 cost more. Across every kind of product, 23 of 108 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Virtual Reception](https://aireceptionists.cc/receptionists/virtual-reception-ai/alternatives).
+At 300 calls a month of about 3 minutes, Virtual Reception's lowest plan comes to $149 a month on its published prices. Of the 91 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 11 cost less (the lowest, RingReady, $39) and 76 cost more. Across every kind of product, 25 of 134 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Virtual Reception](https://aireceptionists.cc/receptionists/virtual-reception-ai/alternatives).
 
 ### Is Virtual Reception or AgentZap cheaper?
 
@@ -84,7 +84,7 @@ Virtual Reception names 12 trades on its own pages: dental offices, medical prac
 
 ### What are the alternatives to Virtual Reception?
 
-170 other AI receptionists and answering services serve the same trades or any small business. Virtual Reception alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+229 other AI receptionists and answering services serve the same trades or any small business. Virtual Reception alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

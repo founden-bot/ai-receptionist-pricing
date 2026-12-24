@@ -36,7 +36,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does Markate have an AI receptionist?
 
-Yes: Kate. Kate answers calls and texts and saves each lead in Markate. Price: $1 a call, on top of a Markate plan from $49.95 a month. [The same answer for 64 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Kate. Kate answers calls and texts and saves each lead in Markate. Price: $1 a call, on top of a Markate plan from $49.95 a month. [The same answer for 103 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Kate by Markate cost a year?
 
@@ -44,15 +44,15 @@ Kate by Markate's lowest published plan, Owner Operator, is $50 a month, $599 a 
 
 ### Is Kate by Markate cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Kate by Markate's lowest plan comes to $350 a month on its published prices. Of the 1 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Jobber Receptionist, $306) and 0 cost more. Across every kind of product, 65 of 97 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Kate by Markate](https://aireceptionists.cc/receptionists/markate-kate/alternatives).
-
-### Is Kate by Markate or Abby Connect cheaper?
-
-At 300 calls a month of about 3 minutes, Kate by Markate costs less: $350 a month against $1,348 for Abby Connect, on their published prices (read Dec 8, 2026 and Dec 22, 2026). At another volume the order can change. [Abby Connect vs Kate by Markate, side by side](https://aireceptionists.cc/compare/abby-connect-vs-markate-kate).
+At 300 calls a month of about 3 minutes, Kate by Markate's lowest plan comes to $350 a month on its published prices. Of the 2 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 2 cost less (the lowest, Jobber Receptionist, $306) and 0 cost more. Across every kind of product, 77 of 112 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Kate by Markate](https://aireceptionists.cc/receptionists/markate-kate/alternatives).
 
 ### Is Kate by Markate or Jobber Receptionist cheaper?
 
 At 300 calls a month of about 3 minutes, Jobber Receptionist costs less: $306 a month against $350 for Kate by Markate, on their published prices (read Dec 8, 2026 and Dec 23, 2026). At another volume the order can change. [Jobber Receptionist vs Kate by Markate, side by side](https://aireceptionists.cc/compare/jobber-receptionist-vs-markate-kate).
+
+### Is Kate by Markate or ServiceAgent cheaper?
+
+At 300 calls a month of about 3 minutes, ServiceAgent costs less: $349 a month against $350 for Kate by Markate, on their published prices (read Dec 8, 2026 and Dec 24, 2026). At another volume the order can change. [Kate by Markate vs ServiceAgent, side by side](https://aireceptionists.cc/compare/markate-kate-vs-serviceagent).
 
 ### Does Kate by Markate have a free trial?
 
@@ -76,7 +76,7 @@ Kate by Markate names one trade on its own pages: home service businesses.
 
 ### What are the alternatives to Kate by Markate?
 
-138 other AI receptionists and answering services serve the same trades. Kate by Markate alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+166 other AI receptionists and answering services serve the same trades. Kate by Markate alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

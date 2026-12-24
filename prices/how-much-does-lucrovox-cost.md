@@ -42,7 +42,7 @@ LucroVox's lowest published plan, Starter, is $139 a month, $1,668 a year. At 30
 
 ### Is LucroVox cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, LucroVox's lowest plan comes to $139 a month on its published prices. Of the 63 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 7 cost less (the lowest, RingReady, $39) and 55 cost more. Across every kind of product, 18 of 104 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than LucroVox](https://aireceptionists.cc/receptionists/lucrovox/alternatives).
+At 300 calls a month of about 3 minutes, LucroVox's lowest plan comes to $139 a month on its published prices. Of the 79 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 8 cost less (the lowest, RingReady, $39) and 70 cost more. Across every kind of product, 20 of 122 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than LucroVox](https://aireceptionists.cc/receptionists/lucrovox/alternatives).
 
 ### Is LucroVox or AgentZap cheaper?
 
@@ -74,7 +74,7 @@ LucroVox names 6 trades on its own pages: med spas, HVAC contractors, plumbers, 
 
 ### What are the alternatives to LucroVox?
 
-155 other AI receptionists and answering services serve the same trades or any small business. LucroVox alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+188 other AI receptionists and answering services serve the same trades or any small business. LucroVox alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

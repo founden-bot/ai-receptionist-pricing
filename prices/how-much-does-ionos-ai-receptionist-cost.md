@@ -45,7 +45,7 @@ IONOS AI Receptionist's lowest published plan, Flex, is $39 a month, $468 a year
 
 ### Is IONOS AI Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, IONOS AI Receptionist's lowest plan comes to $99 a month on its published prices. Of the 53 other AI receptionists that serve any small business whose prices can be worked out at that volume, 6 cost less (the lowest, RingReady, $39) and 47 cost more. Across every kind of product, 11 of 90 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist/alternatives).
+At 300 calls a month of about 3 minutes, IONOS AI Receptionist's lowest plan comes to $99 a month on its published prices. Of the 64 other AI receptionists that serve any small business whose prices can be worked out at that volume, 6 cost less (the lowest, RingReady, $39) and 58 cost more. Across every kind of product, 11 of 102 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist/alternatives).
 
 ### Is IONOS AI Receptionist or AgentZap cheaper?
 
@@ -81,7 +81,7 @@ IONOS AI Receptionist sells to any small business and names no trade in particul
 
 ### What are the alternatives to IONOS AI Receptionist?
 
-122 other AI receptionists and answering services serve the same trades or any small business. IONOS AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+142 other AI receptionists and answering services serve the same trades or any small business. IONOS AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

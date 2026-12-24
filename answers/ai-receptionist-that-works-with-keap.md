@@ -1,6 +1,6 @@
-# AI receptionists that work with Keap: 21 compared by monthly bill (December 2026)
+# AI receptionists that work with Keap: 22 compared by monthly bill (December 2026)
 
-**Short answer.** 21 AI receptionists and answering services say on their own pages that they connect to Keap, 17 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Bigly Sales](https://aireceptionists.cc/receptionists/bigly-sales) ($179) and [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199), each on a plan that includes the connection.
+**Short answer.** 22 AI receptionists and answering services say on their own pages that they connect to Keap, 17 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Bigly Sales](https://aireceptionists.cc/receptionists/bigly-sales) ($179) and [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199), each on a plan that includes the connection.
 
 ## What each says about Keap
 
@@ -24,7 +24,7 @@
 | [PupPilot](https://aireceptionists.cc/receptionists/puppilot) | Quote only | Direct | "Keap See how it works" ([source](https://www.puppilot.co/integrations/data-export)) |
 | [Ruby](https://aireceptionists.cc/receptionists/ruby) | Quote only | Direct | "Bring callers’ and website chatters’ information along with communication details from Ruby into your CRM." ([source](https://www.ruby.com/solutions/integrations/)) |
 
-Also: AI-Receptionist.com (Zapier), Aira (Zapier), Frontivo.io (Zapier) and Retell AI.
+Also: MapleVoice (API), AI-Receptionist.com (Zapier), Aira (Zapier), Frontivo.io (Zapier) and Retell AI.
 
 ## Before you pay
 

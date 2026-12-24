@@ -91,6 +91,10 @@ ai-receptionist-com,accounting,AI Receptionist for CPA Firms & Accountants,https
 ai-receptionist-com,pet_grooming,AI Receptionist for Pet Groomers - 24/7 Appointment Booking,https://ai-receptionist.com/industries/ai-receptionist-for-pet-groomers/
 ai-receptionist-com,nonprofits,AI Receptionist for Nonprofits,https://ai-receptionist.com/industries/ai-receptionist-for-nonprofits/
 ai-receptionist-com,schools,AI Receptionist for Schools & Education,https://ai-receptionist.com/industries/ai-receptionist-for-schools/
+aida,dental,AI receptionist for dentists in Canada,https://www.attainmentlabs.com/dental-ai-receptionist
+aida,med_spa,AI Receptionist for Med Spas and Aesthetic Clinics,https://www.attainmentlabs.com/med-spa-ai-receptionist
+aida,medical,AI Receptionist for LASIK and Eye Surgery Clinics,https://www.attainmentlabs.com/lasik-ai-receptionist
+aida,veterinary,"Built for dental, med spa, plastic surgery, eye surgery, veterinary, and specialty clinics.",https://www.attainmentlabs.com/
 aira,legal,"Aira serves law firms, real estate agencies, medical offices, salons, contractors, and other small businesses",https://www.getaira.io/brand-facts
 aira,real_estate,"Aira serves law firms, real estate agencies, medical offices, salons, contractors, and other small businesses",https://www.getaira.io/brand-facts
 aira,medical,"Aira serves law firms, real estate agencies, medical offices, salons, contractors, and other small businesses",https://www.getaira.io/brand-facts
@@ -214,6 +218,7 @@ answerforce,solar,24/7 Answering Service for Solar Companies,https://www.answerf
 answering-agent,auto,AI Phone Answering for Quick Lube & Oil Change Shops,https://answeringagent.com/industries/quick-lube
 answering-agent,fitness,AI Phone Answering for Gyms & Health Clubs,https://answeringagent.com/industries/gyms
 answering-agent,massage,AI Phone Answering for Massage & Spa Studios | Answering Agent,https://answeringagent.com/industries/massage-spa
+answering-legal,legal,law firms,https://www.answeringlegal.com/
 answernet,hvac,"A 24/7 HVAC answering service that books the job, even at 2 a.m.",https://answernet.com/industries/hvac/
 answernet,plumbing,"Our US-based team has been trained specifically for plumbing companies to handle emergency dispatches, appointment scheduling, and customer inquiries with professionalism.",https://answernet.com/industries/plumbing/
 answernet,roofing,From HVAC and plumbing answering service plans to roofing and remodeling coverage,https://answernet.com/industries/contractors/
@@ -228,6 +233,52 @@ answrr,restoration,AI Receptionist for Restoration Services (Fire/Water),https:/
 answrr,legal,AI Receptionist for Elder Law Attorneys,https://www.tryanswrr.com/services/legal-services/elder-law-attorneys
 answrr,car_dealerships,AI Receptionist for Luxury/Exotic Car Dealers | Automotive | Answrr,https://www.tryanswrr.com/services/automotive/luxuryexotic-car-dealers
 arini,dental,Arini | The leading AI receptionist for dentists,https://www.arini.ai/
+ask-benny,legal,,https://askbenny.ca/industries
+ask-benny,accounting,,https://askbenny.ca/industries
+ask-benny,landscaping,,https://askbenny.ca/industries
+ask-benny,pest_control,Pest Control,https://askbenny.ca/industries
+ask-benny,medical,Medical Clinics,https://askbenny.ca/industries
+ask-benny,restaurants,,https://askbenny.ca/industries
+ask-benny,roofing,,https://askbenny.ca/industries
+ask-benny,cleaning,Cleaning Services,https://askbenny.ca/industries
+ask-benny,plumbing,,https://askbenny.ca/industries
+ask-benny,electrical,,https://askbenny.ca/industries
+ask-benny,hvac,HVAC Technicians,https://askbenny.ca/industries
+ask-benny,construction,General Contractors,https://askbenny.ca/industries
+ask-benny,flooring,Flooring Installers,https://askbenny.ca/industries
+ask-benny,painting,,https://askbenny.ca/industries
+ask-benny,locksmith,,https://askbenny.ca/industries
+ask-benny,moving,Moving Companies,https://askbenny.ca/industries
+ask-benny,pool_service,Pool Services,https://askbenny.ca/industries
+ask-benny,appliance_repair,Appliance Repair,https://askbenny.ca/industries
+ask-benny,garage_door,Garage Door Services,https://askbenny.ca/industries
+ask-benny,junk_removal,Junk Removal Companies,https://askbenny.ca/industries
+ask-benny,handyman,Handyman Services,https://askbenny.ca/industries
+ask-benny,fencing,Fence & Deck Builders,https://askbenny.ca/industries
+ask-benny,restoration,Restoration Companies,https://askbenny.ca/industries
+ask-benny,chiropractic,,https://askbenny.ca/industries
+ask-benny,physical_therapy,Physical Therapists,https://askbenny.ca/industries
+ask-benny,veterinary,,https://askbenny.ca/industries
+ask-benny,massage,Massage Therapists,https://askbenny.ca/industries
+ask-benny,mental_health,Mental Health Practices,https://askbenny.ca/industries
+ask-benny,dental,,https://askbenny.ca/industries
+ask-benny,real_estate,Real Estate Agents,https://askbenny.ca/industries
+ask-benny,property_management,Property Managers,https://askbenny.ca/industries
+ask-benny,insurance,Insurance Agents,https://askbenny.ca/industries
+ask-benny,financial_advisors,Financial Advisors,https://askbenny.ca/industries
+ask-benny,funeral_homes,Funeral Homes,https://askbenny.ca/industries
+ask-benny,mortgage,Mortgage Brokers,https://askbenny.ca/industries
+ask-benny,it_services,IT Support,https://askbenny.ca/industries
+ask-benny,nonprofits,,https://askbenny.ca/industries
+ask-benny,salon_spa,Hair Salons,https://askbenny.ca/industries
+ask-benny,nail_salons,Nail Salons,https://askbenny.ca/industries
+ask-benny,med_spa,Med Spas,https://askbenny.ca/industries
+ask-benny,fitness,Gyms & Fitness Studios,https://askbenny.ca/industries
+ask-benny,hotels,,https://askbenny.ca/industries
+ask-benny,car_dealerships,Car Dealers,https://askbenny.ca/industries
+ask-benny,auto,Auto Repair Shops,https://askbenny.ca/industries
+assort-health,medical,specialty practices,https://www.assorthealth.com/about-us
+assort-health,mental_health,Behavioral Health,https://www.assorthealth.com
 autoleap-air,auto,AI RECEPTIONIST BUILT FOR AUTO REPAIR SHOPS,https://www.autoleap.com/air
 automatenexus-voice,dental,Industries: Dental,https://automatenexusvoice.com/pricing
 automatenexus-voice,real_estate,Industries: Real Estate,https://automatenexusvoice.com/pricing
@@ -241,6 +292,28 @@ automatenexus-voice,property_management,Industries: Property Management,https://
 automatenexus-voice,veterinary,Industries: Veterinary Clinics,https://automatenexusvoice.com/pricing
 automatenexus-voice,restaurants,Industries: Restaurants,https://automatenexusvoice.com/pricing
 automatenexus-voice,car_dealerships,Industries: Auto Dealerships; Car Dealerships,https://automatenexusvoice.com/pricing
+autorev,hvac,,https://autorev.ai/?ar_v=68181279-55ff-4777-a920-9c867f2cd5bb
+autorev,plumbing,,https://autorev.ai/?ar_v=68181279-55ff-4777-a920-9c867f2cd5bb
+autorev,electrical,,https://autorev.ai/?ar_v=68181279-55ff-4777-a920-9c867f2cd5bb
+autorev,roofing,,https://autorev.ai/?ar_v=68181279-55ff-4777-a920-9c867f2cd5bb
+autorev,garage_door,Garage Door,https://autorev.ai/?ar_v=68181279-55ff-4777-a920-9c867f2cd5bb
+autorev,pest_control,Pest Control,https://autorev.ai/?ar_v=68181279-55ff-4777-a920-9c867f2cd5bb
+autorev,landscaping,,https://autorev.ai/?ar_v=68181279-55ff-4777-a920-9c867f2cd5bb
+autorev,home_services,Home Repair,https://autorev.ai/?ar_v=68181279-55ff-4777-a920-9c867f2cd5bb
+autorev,appliance_repair,Appliance Repair,https://autorev.ai/?ar_v=68181279-55ff-4777-a920-9c867f2cd5bb
+autorev,painting,,https://autorev.ai/?ar_v=68181279-55ff-4777-a920-9c867f2cd5bb
+autorev,cleaning,,https://autorev.ai/?ar_v=68181279-55ff-4777-a920-9c867f2cd5bb
+autorev,pool_service,Pool Service,https://autorev.ai/?ar_v=68181279-55ff-4777-a920-9c867f2cd5bb
+autorev,pressure_washing,Pressure Washing,https://autorev.ai/?ar_v=68181279-55ff-4777-a920-9c867f2cd5bb
+autorev,tree_service,Tree Service,https://autorev.ai/?ar_v=68181279-55ff-4777-a920-9c867f2cd5bb
+autorev,junk_removal,Junk Removal,https://autorev.ai/?ar_v=68181279-55ff-4777-a920-9c867f2cd5bb
+autorev,locksmith,,https://autorev.ai/?ar_v=68181279-55ff-4777-a920-9c867f2cd5bb
+autorev,fencing,,https://autorev.ai/?ar_v=68181279-55ff-4777-a920-9c867f2cd5bb
+autorev,construction,General Contractor,https://autorev.ai/?ar_v=68181279-55ff-4777-a920-9c867f2cd5bb
+autorev,med_spa,Med Spa,https://autorev.ai/?ar_v=68181279-55ff-4777-a920-9c867f2cd5bb
+autorev,dental,,https://autorev.ai/?ar_v=68181279-55ff-4777-a920-9c867f2cd5bb
+autorev,insurance,,https://autorev.ai/?ar_v=68181279-55ff-4777-a920-9c867f2cd5bb
+autorev,legal,Law Firm,https://autorev.ai/?ar_v=68181279-55ff-4777-a920-9c867f2cd5bb
 avoca,hvac,"A custom, human-sounding AI agent that answers calls, handles objections, books jobs into your CRM, and routes emergencies. 24/7.",https://www.avoca.ai/industries/hvac
 avoca,plumbing,"Plumbing: Pipes, drains & water heaters",https://www.avoca.ai/industries/plumbing
 avoca,electrical,Electrical: AI Workforce for Electricians,https://www.avoca.ai/industries/electrical
@@ -251,6 +324,8 @@ avoca,pest_control,The Leading AI CSR for Pest Control Companies | Avoca AI,http
 avoca,restoration,AI CSR for Restoration & Emergency Services | Avoca AI,https://www.avoca.ai/industries/restoration-services
 avoca,car_dealerships,Dealerships | Avoca | Avoca AI,https://www.avoca.ai/industries/dealership-service
 avoca,pool_service,Pools | Avoca AI | Avoca AI,https://www.avoca.ai/industries/pools
+barberreceptionist,barbershops,AI receptionist for barbershops and salons,https://barberreceptionist.com/
+barberreceptionist,salon_spa,AI receptionist for barbershops and salons,https://barberreceptionist.com/
 barkreply,pet_grooming,"The AI receptionist for grooming and pet-care businesses. Built for Grooming salons, Boarding & daycare, Mobile grooming vans, Franchise & multi-location.",https://barkreply.com/
 beside,real_estate,AI Receptionist for Realtors and Agents,https://www.beside.com/industries/realtors
 beside,plumbing,AI Receptionist for Plumbers,https://www.beside.com/industries/plumbers
@@ -443,7 +518,13 @@ callsphere,financial_advisors,AI Answering Service for Financial Firms,https://c
 callsphere,mental_health,Therapy & Mental Health AI Answering Service,https://callsphere.ai/industries/behavioral-health
 callsphere,hotels,AI Answering & Reservations for Hotels,https://callsphere.ai/industries/hotels
 callsphere,salon_spa,Salon Booking Agent,https://callsphere.ai/products/salon
+canary,hotels,"20,000 Hotels",https://canarytechnologies.com/
+carly,medical,Primary care,https://www.usecarly.com/
+carly,dental,,https://www.usecarly.com/
+carly,physical_therapy,Physical therapy,https://www.usecarly.com/
+carly,mental_health,Mental health,https://www.usecarly.com/
 casegen-ai,legal,"CaseGen's AI receptionists and intake agents are built specifically for law firms, delivering 24/7 coverage with no breaks or missed opportunities.",https://www.casegen.ai/
+certus,restaurants,AI phone agent for restaurants,https://www.certus-ai.com/
 clara,plumbing,,https://heyitsclara.com/us/industries/plumbers/
 clara,electrical,,https://heyitsclara.com/us/industries/electricians/
 clara,hvac,,https://heyitsclara.com/us/industries/hvac/
@@ -486,6 +567,15 @@ cloudtalk,hotels,AI Customer Service for Hotels That Speaks Every Guest’s Lang
 cloudtalk,schools,The Phone System for Schools and Education Providers,https://www.cloudtalk.io/voip-school-phone-system/
 conversenow,restaurants,Built for Restaurants.,https://www.conversenow.ai/
 conversenow,restaurants,Handle phone orders 24/7 with our advanced voice AI order taker.,https://www.conversenow.ai/products.html
+dapta,home_services,Home Services,https://dapta.ai/
+dapta,plumbing,"Whether it’s plumbing, HVAC, or landscaping",https://dapta.ai/ai-text-agent-for-ai-sms/
+dapta,hvac,"Whether it’s plumbing, HVAC, or landscaping",https://dapta.ai/ai-text-agent-for-ai-sms/
+dapta,landscaping,"Whether it’s plumbing, HVAC, or landscaping",https://dapta.ai/ai-text-agent-for-ai-sms/
+dapta,insurance,AI for Insurance Agencies,https://dapta.ai/ai-for-insurance/
+dapta,real_estate,Real Estate,https://dapta.ai/
+dapta,legal,Law Firms,https://dapta.ai/
+dapta,car_dealerships,AI for Car Dealerships,https://dapta.ai/ai-for-car-dealerships/
+dapta,schools,,https://dapta.ai/
 davinci-virtual,medical,Virtual Medical Receptionist & Healthcare Office Solutions,https://www.davincivirtual.com/about-us/industries-we-serve/healthcare
 davinci-virtual,dental,Hundreds of doctors & dentists trust us for their medical answering service needs,https://www.davincivirtual.com/about-us/industries-we-serve/healthcare
 davinci-virtual,legal,Virtual Office & Receptionist Services for Law Firms,https://www.davincivirtual.com/about-us/industries-we-serve/legal
@@ -499,6 +589,9 @@ davinci-virtual,it_services,Virtual Receptionist for IT Support Companies,https:
 davinci-virtual,insurance,Insurance Answering Services for Brokers,https://www.davincivirtual.com/about-us/industries-we-serve/financial-real-estate/insurance-brokers
 davinci-virtual,property_management,Real Estate & Property Management Live Virtual Receptionist,https://www.davincivirtual.com/about-us/industries-we-serve/financial-real-estate/property-management
 dentina,dental,the leading AI dental receptionist built by a dentist,https://dentina.ai/
+dextr,hotels,,https://dextr.ai/
+dextr,property_management,property management companies,https://dextr.ai/
+dextr,salon_spa,Spas & Resorts,https://dextr.ai/
 dialpad,medical,"AI receptionist for medical offices: ... appointment scheduling, prescription inquiries, or referrals.",https://www.dialpad.com/solutions/ai-receptionist/
 dialpad,dental,"Dialpad AI Agents can answer routine calls such as appointment requests, office hours, or insurance questions, and can schedule or reschedule appointments directly where configured.",https://www.dialpad.com/solutions/ai-receptionist/
 dialpad,legal,"Dialpad AI Agents can gather basic intake information, such as the nature of the legal matter and contact details, before routing the call to the right attorney or paralegal",https://www.dialpad.com/solutions/ai-receptionist/
@@ -553,6 +646,26 @@ dialzara,junk_removal,AI Answering Service for Junk Removal,https://dialzara.com
 dialzara,painting,AI Answering Service for Painters,https://dialzara.com/industries/painter
 dialzara,tree_service,AI Answering Service for Tree Care,https://dialzara.com/industries/tree-care
 dialzara,fitness,AI Answering Service for Yoga Studios,https://dialzara.com/industries/yoga-studios
+dolfyn,property_management,Property management,https://dolfyn.ai
+dolfyn,plumbing,,https://dolfyn.ai
+dolfyn,hvac,,https://dolfyn.ai
+dolfyn,electrical,,https://dolfyn.ai
+dolfyn,roofing,,https://dolfyn.ai
+dolfyn,restoration,,https://dolfyn.ai
+dolfyn,fitness,fitness studios,https://dolfyn.ai
+dolfyn,legal,Law firms,https://dolfyn.ai
+dolfyn,real_estate,,https://dolfyn.ai
+dolfyn,medical,medical and dental,https://dolfyn.ai
+dolfyn,dental,medical and dental,https://dolfyn.ai
+dolfyn,home_services,Home services,https://dolfyn.ai/reference/dolfyn
+dolfyn,construction,general contracting,https://dolfyn.ai/reference/dolfyn
+dolfyn,landscaping,,https://dolfyn.ai
+dolfyn,pest_control,pest control,https://dolfyn.ai
+dolfyn,auto,auto repair,https://dolfyn.ai
+echo-booking,medical,medical and radiology practices,https://www.echobooking.com/product/ai-receptionist
+echo-booking,dental,,https://www.echobooking.com/solutions
+echo-booking,physical_therapy,Orthopedics and Physical Therapy,https://www.echobooking.com/solutions
+echo-booking,mental_health,Behavioral Health,https://www.echobooking.com/solutions
 echocall,medical,"KI-Telefonassistent für Arztpraxen ab 0,18 €/Minute",https://echocall.de/use-case/healthcare
 echocall,real_estate,"KI-Telefonassistent für Immobilienmakler ab 0,18 €/Minute",https://echocall.de/use-case/real-estate
 echocall,property_management,"KI-Telefonassistent für Hausverwaltungen ab 0,18 €/Minute",https://echocall.de/use-case/property-management
@@ -570,12 +683,64 @@ elevenlabs-agents,auto,"Try our Auto Repair Shops AI answering service demo and 
 elevenlabs-agents,plumbing,Plumbing Answering Service - 24/7 AI Call Handling For Trades,https://elevenlabs.io/agents/plumbing-answering-service
 elevenlabs-agents,property_management,Property Management Answering Service & AI Call Center,https://elevenlabs.io/agents/property-management-answering-service
 elevenlabs-agents,hotels,AI Agents For Hospitality - Guest Experience Automation,https://elevenlabs.io/agents/hospitality
+eliseai,property_management,For Housing Providers,https://eliseai.com/
+eliseai,medical,For Healthcare Providers,https://eliseai.com/
+elva-ai,dental,Dental Practices,https://www.elva.ai
+everanswer,hvac,,https://www.everanswer.io/industries
+everanswer,plumbing,,https://www.everanswer.io/industries
+everanswer,electrical,,https://www.everanswer.io/industries
+everanswer,appliance_repair,appliance repair,https://www.everanswer.io/industries
+everanswer,roofing,,https://www.everanswer.io/industries
+everanswer,garage_door,garage door,https://www.everanswer.io/industries
+everanswer,locksmith,,https://www.everanswer.io/industries
+everanswer,pest_control,pest control,https://www.everanswer.io/industries
+everanswer,tree_service,tree service,https://www.everanswer.io/industries
+everanswer,restoration,water damage restoration,https://www.everanswer.io/industries
+everanswer,cleaning,carpet cleaning,https://www.everanswer.io/industries
+everanswer,pool_service,pool service,https://www.everanswer.io/industries
+everanswer,junk_removal,junk removal,https://www.everanswer.io/industries
+everanswer,landscaping,,https://www.everanswer.io/industries
+everanswer,painting,,https://www.everanswer.io/industries
+everanswer,fencing,,https://www.everanswer.io/industries
+everanswer,pressure_washing,pressure washing,https://www.everanswer.io/industries
+everanswer,handyman,,https://www.everanswer.io/industries
+everanswer,flooring,,https://www.everanswer.io/industries
+everanswer,moving,,https://www.everanswer.io/industries
+everanswer,auto,auto repair,https://www.everanswer.io/industries
+everanswer,pet_grooming,pet grooming,https://www.everanswer.io/industries
+everanswer,barbershops,,https://www.everanswer.io/industries
+everanswer,nail_salons,nail salon,https://www.everanswer.io/industries
+everanswer,salon_spa,hair salon,https://www.everanswer.io/industries
+everanswer,massage,massage therapy,https://www.everanswer.io/industries
+everanswer,home_services,Home Service Businesses,https://www.everanswer.io/industries
+evoriqa,medical,Clinics & healthcare,https://www.evoriqa.com/solutions
+evoriqa,restaurants,,https://www.evoriqa.com/solutions
+evoriqa,hotels,Hotels & hospitality,https://www.evoriqa.com/solutions
+evoriqa,salon_spa,Salons & spas,https://www.evoriqa.com/solutions
+evoriqa,real_estate,Real estate,https://www.evoriqa.com/solutions
+evoriqa,fitness,Gyms & fitness,https://www.evoriqa.com/solutions
+evoriqa,hvac,,https://www.evoriqa.com/solutions
+evoriqa,plumbing,,https://www.evoriqa.com/solutions
+evoriqa,home_services,Home services,https://www.evoriqa.com/solutions
+evoriqa,construction,,https://www.evoriqa.com/solutions
+evoriqa,insurance,Insurance agencies,https://www.evoriqa.com/solutions
+evoriqa,property_management,Property management,https://www.evoriqa.com/solutions
+evoriqa,funeral_homes,Funeral homes,https://www.evoriqa.com/solutions
+evoriqa,legal,Law firms,https://www.evoriqa.com/solutions
+evoriqa,car_dealerships,Dealers & service centres,https://www.evoriqa.com/solutions
+fenceworks,fencing,An AI receptionist for fence companies,https://fenceworks.ai/ai-receptionist-for-fence-companies/
+fetchdesk,pet_grooming,AI receptionist for groomers,https://fetchdeskai.com/
+fetchdesk,veterinary,"Built for doggy daycares, boarding kennels, pet resorts, groomers, mobile groomers and vet clinics.",https://fetchdeskai.com/
 fieldcamp,hvac,"For HVAC, plumbing, electrical and cleaning",https://fieldcamp.ai/ai-receptionist/
 fieldcamp,plumbing,"For HVAC, plumbing, electrical and cleaning",https://fieldcamp.ai/ai-receptionist/
 fieldcamp,electrical,"For HVAC, plumbing, electrical and cleaning",https://fieldcamp.ai/ai-receptionist/
 fieldcamp,roofing,"The trades: HVAC, Plumbing, Electrical, Cleaning and janitorial, Pest control, Garage door, Landscaping, Roofing",https://fieldcamp.ai/ai-receptionist/
 fieldcamp,property_management,Field operations: ... Property management,https://fieldcamp.ai/ai-receptionist/
 fieldcamp,home_services,"Cleaning and janitorial, Pest control, Garage door, Landscaping",https://fieldcamp.ai/ai-receptionist/
+fixcall-ai,appliance_repair,Dedicated AI receptionist for appliance repair companies.,https://www.fixcall.ai/
+flowhealth,medical,AI receptionist for specialty medical practices.,https://flowhealth.ai/
+flowhealth,med_spa,Medical Spas,https://flowhealth.ai/
+flowhealth,mental_health,Mental Health,https://flowhealth.ai/
 frontivo,dental,"24/7 AI answering service for dental offices: books cleanings and new patients, answers insurance questions. No HIPAA BAA. From $99/mo. 14-day free trial.",https://frontivo.io/industries
 frontivo,medical,"24/7 AI answering service for medical offices: books appointments, answers hours and insurance questions. No HIPAA BAA. From $99/mo. 14-day free trial.",https://frontivo.io/industries
 frontivo,med_spa,"24/7 AI receptionist for med spas: books consultations and treatments, shares prices and prep from your menu, never gives medical advice. From $99/mo.",https://frontivo.io/industries
@@ -619,6 +784,31 @@ frontivo,pressure_washing,Pressure Washing Answering Service & AI Agent,https://
 frontivo,mental_health,AI Receptionist for Therapists & Counselors,https://frontivo.io/ai-receptionist-for-therapists
 frontivo,towing,"Towing Dispatch Answering Service, AI 24/7",https://frontivo.io/ai-receptionist-for-towing-companies
 frontivo,tree_service,Tree Service Answering Service & AI Agent,https://frontivo.io/ai-receptionist-for-tree-services
+funeralwiseai,funeral_homes,AI ANSWERING FOR FUNERAL HOMES,https://funeralwiseai.com/
+futuro,restaurants,,https://www.futurocorp.com/
+futuro,salon_spa,Beauty & Salons,https://www.futurocorp.com/
+futuro,real_estate,Real Estate,https://www.futurocorp.com/
+futuro,it_services,IT Support,https://www.futurocorp.com/
+futuro,home_services,,https://www.futurocorp.com/
+futuro,plumbing,,https://www.futurocorp.com/
+futuro,electrical,,https://www.futurocorp.com/
+futuro,hvac,,https://www.futurocorp.com/
+futuro,dental,,https://www.futurocorp.com/
+futuro,fitness,Gym & Fitness,https://www.futurocorp.com/
+gail,insurance,,https://www.meetgail.com/en
+gethelpdesk-ai,dental,dental practices,https://gethelpdesk.ai/about/
+globcall,medical,Medical clinics,https://globcall.com/ai-receptionist
+globcall,dental,Dental offices,https://globcall.com/ai-receptionist
+globcall,physical_therapy,Physio & chiro clinics,https://globcall.com/ai-receptionist
+globcall,chiropractic,Physio & chiro clinics,https://globcall.com/ai-receptionist
+globcall,salon_spa,Salons & spas,https://globcall.com/ai-receptionist
+globcall,plumbing,Plumbing & HVAC,https://globcall.com/ai-receptionist
+globcall,hvac,Plumbing & HVAC,https://globcall.com/ai-receptionist
+globcall,restaurants,,https://globcall.com/ai-receptionist
+globcall,auto,Auto repair,https://globcall.com/ai-receptionist
+globcall,real_estate,Real estate,https://globcall.com/ai-receptionist
+globcall,property_management,Property management,https://globcall.com/ai-receptionist
+globcall,home_services,home services,https://globcall.com/ai-receptionist
 go-answer,hvac,Round-the-Clock Excellence: Optimize Your Business with Go Answer’s HVAC Answering Service Solutions,https://www.goanswer.io/hvac-answering-service
 go-answer,plumbing,Does my plumbing business need an answering service?,https://www.goanswer.io/plumbing-answering-service
 go-answer,medical,The Ultimate Guide to Medical Answering Services,https://www.goanswer.io/medical-answering-service
@@ -666,6 +856,36 @@ goodcall,mortgage,Best Answering Service for Mortgage Brokers: Top 7 Picks,https
 goodcall,nonprofits,AI Answering Service for Nonprofit Organizations,https://www.goodcall.com/answering-services/ai-nonprofits
 goodcall,schools,AI Answering Service for Schools,https://www.goodcall.com/answering-services/ai-answering-service-schools-parent-communication
 goodcall,it_services,Transform IT Support with AI Answering Service,https://www.goodcall.com/answering-services/it-support
+groomify,pet_grooming,Grooming salons,https://groomify.ai/
+guardianvets,veterinary,"Small animal, mixed animal, equine and urgent care practices",https://guardianvets.com/
+hailey,accounting,Accounting & Tax Firms,https://www.usehailey.com
+hailey,car_dealerships,Auto Dealerships,https://www.usehailey.com
+hailey,chiropractic,,https://www.usehailey.com
+hailey,construction,General Contractors,https://www.usehailey.com
+hailey,dental,Dental Clinics,https://www.usehailey.com
+hailey,electrical,,https://www.usehailey.com
+hailey,financial_advisors,Financial Advisors,https://www.usehailey.com
+hailey,fitness,Fitness Studios & Gyms,https://www.usehailey.com
+hailey,funeral_homes,Funeral Homes,https://www.usehailey.com
+hailey,medical,Healthcare Clinics,https://www.usehailey.com
+hailey,home_services,home service businesses,https://www.usehailey.com
+hailey,hotels,Hotels & Hospitality,https://www.usehailey.com
+hailey,hvac,HVAC Companies,https://www.usehailey.com
+hailey,insurance,Insurance Agencies,https://www.usehailey.com
+hailey,it_services,IT & Managed Service Providers,https://www.usehailey.com
+hailey,legal,Law Firms,https://www.usehailey.com
+hailey,med_spa,Med Spas,https://www.usehailey.com
+hailey,mortgage,Mortgage Brokers,https://www.usehailey.com
+hailey,plumbing,Plumbing Companies,https://www.usehailey.com
+hailey,property_management,Property Management,https://www.usehailey.com
+hailey,real_estate,Real Estate,https://www.usehailey.com
+hailey,restaurants,Restaurants & Catering,https://www.usehailey.com
+hailey,restoration,storm restoration crews,https://www.usehailey.com/ai-receptionist/roofing
+hailey,roofing,Roofing Companies,https://www.usehailey.com
+hailey,salon_spa,Salons & Barbershops,https://www.usehailey.com
+hailey,barbershops,"Built for hair salons, barbershops, nail salons & multi-chair studios",https://www.usehailey.com/ai-receptionist/salons
+hailey,nail_salons,"Built for hair salons, barbershops, nail salons & multi-chair studios",https://www.usehailey.com/ai-receptionist/salons
+hailey,veterinary,Veterinary Clinics,https://www.usehailey.com
 hatch,hvac,Hatch Voice AI ... answers calls 24/7 ... can run a separate after-hours agent ... so a 10pm emergency call is handled the same way a Tuesday afternoon one is.,https://www.usehatchapp.com/product/voice-ai
 hatch,roofing,,https://www.usehatchapp.com/product/voice-ai
 hatch,home_services,"The AI communications platform for the trades. Hatch AI CSRs answer every call, text, and email, qualify the leads worth your time, and book them 24/7.",https://www.usehatchapp.com
@@ -674,12 +894,38 @@ hatch,pest_control,AI for Pest Control Business | 24/7 Call Answering | Hatch,ht
 hatch,moving,AI for Moving Companies | Instant Lead Response | Hatch,https://www.usehatchapp.com/industry/moving
 hatch,pressure_washing,AI for Pressure Washing Business,https://www.usehatchapp.com/industry/pressure-washing
 hatch,handyman,AI for Handyman Business,https://www.usehatchapp.com/industry/handyman
+haven,property_management,AI workers for property management.,https://usehaven.ai/
+hazel,schools,Schools & Early Learning,https://hazelhere.com/
 hello-patient,dental,Helping busy dental practices get more smiles through the door,https://www.hellopatient.com/specialties/dentistry
 hello-patient,veterinary,Helping busy vet practices get more paws in the door,https://www.hellopatient.com/specialties/veterinary-care
 hello-patient,medical,Helping busy urgent care practices make every minute count,https://www.hellopatient.com/specialties/urgent-care
 hello-patient,medical,"AI agents for primary care that answer every call, bring patients back, and handle billing, around the clock.",https://www.hellopatient.com/specialties/primary-health-care
 hello-patient,med_spa,AI Scheduling & Communication for MedSpas,https://www.hellopatient.com/specialties/medspa
 hello-patient,mental_health,Mental Health,https://www.hellopatient.com/specialties/mental-health
+hellocounsel,legal,Personal Injury,https://www.hellocounsel.ai/practice-area/social-security-disability
+hellosetter,roofing,Roofing answering service and appointment setter for storm weeks,https://www.hellosetter.com/industries/roofing
+hellosetter,hvac,"HVAC answering service that books the visit, day or night",https://www.hellosetter.com/industries/hvac
+hellosetter,plumbing,Plumbing answering service that books the job,https://www.hellosetter.com/industries/plumbing
+hellosetter,solar,Solar appointment setting that calls every lead within 60 seconds,https://www.hellosetter.com/industries/solar
+hellosetter,painting,AI receptionist for painters that answers the phone and books the estimate,https://www.hellosetter.com/industries/painting
+hellosetter,fencing,AI receptionist for fence companies,https://www.hellosetter.com/industries/fencing
+hellosetter,electrical,An AI answering service for electricians,https://www.hellosetter.com/industries
+hellosetter,flooring,An AI receptionist for flooring installers,https://www.hellosetter.com/industries
+hellosetter,garage_door,An AI receptionist for garage door companies,https://www.hellosetter.com/industries
+hellosetter,landscaping,An AI landscaping and lawn care answering service,https://www.hellosetter.com/industries
+hellosetter,locksmith,An AI locksmith answering service,https://www.hellosetter.com/industries
+hellosetter,pest_control,A pest control answering service for exterminators,https://www.hellosetter.com/industries
+hellosetter,restoration,A restoration answering service,https://www.hellosetter.com/industries
+hellosetter,cleaning,An AI answering service for cleaning businesses,https://www.hellosetter.com/industries
+hellosetter,tree_service,A tree service answering service run by AI,https://www.hellosetter.com/industries
+hellosetter,pool_service,A pool service answering service run by AI,https://www.hellosetter.com/industries
+hellosetter,handyman,An AI receptionist for handyman businesses,https://www.hellosetter.com/industries
+hellosetter,construction,An AI receptionist for construction companies and carpenters,https://www.hellosetter.com/industries
+hellosetter,home_services,AI-powered voice appointment setting for home-service contractors across the US and Canada,https://www.hellosetter.com
+hellosetter,appliance_repair,"an appliance repair shop, a pool service, a pest control company or a cleaning company gets the same setup",https://www.hellosetter.com/industries
+hey-truffle,restaurants,AI phone answering for Restaurants,https://heytruffle.ai/
+heyhotel,hotels,,https://www.heyhotel.ai/
+heyhotel,restaurants,,https://www.heyhotel.ai/
 heyy,real_estate,"Manage inquiries, schedule viewings, and handle leads. Streamline sales with automation that guides clients to closing.",https://www.heyy.io/
 heyy,insurance,"Finance & Insurance: Capture lead data, route requests, and handle FAQs securely and efficiently.",https://www.heyy.io/
 heyy,medical,"Health & Wellness: Automate scheduling, follow-ups, and customer intake through any channel.",https://www.heyy.io/
@@ -688,6 +934,9 @@ housecall-pro,hvac,"Electrical, HVAC, Handyman, Landscaping, Home Cleaning, Pool
 housecall-pro,plumbing,,https://www.housecallpro.com/paid-affiliates/
 housecall-pro,electrical,,https://www.housecallpro.com/paid-affiliates/
 housecall-pro,home_services,Housecall Pro is a top-rated platform helping home service Pros manage every aspect of their business.,https://www.housecallpro.com/features/ai-team/csr-ai/
+huemanai,hotels,Hotels & Resorts,https://huemanai.co.uk/agents/ai-receptionist
+huemanai,restaurants,Restaurants & Dining,https://huemanai.co.uk/industries
+huemanai,salon_spa,Spas & Wellness,https://huemanai.co.uk/industries
 instantresponse-ai,plumbing,"Industries: Plumbers, HVAC, Electricians, Roofing, General Contractors, Cleaning, Garage Door Repair, Locksmiths, Water Damage Restoration",https://www.instantresponse.ai/ai-receptionist
 instantresponse-ai,hvac,"Industries: Plumbers, HVAC, Electricians, Roofing, General Contractors, Cleaning, Garage Door Repair, Locksmiths, Water Damage Restoration",https://www.instantresponse.ai/ai-receptionist
 instantresponse-ai,electrical,"Industries: Plumbers, HVAC, Electricians, Roofing, General Contractors, Cleaning, Garage Door Repair, Locksmiths, Water Damage Restoration",https://www.instantresponse.ai/ai-receptionist
@@ -704,6 +953,14 @@ instantresponse-ai,dental,AI Front Desk for Dental Practices,https://www.instant
 instantresponse-ai,salon_spa,AI Front Desk for Salons & Spas,https://www.instantresponse.ai/industries/salons-and-spas
 instantresponse-ai,construction,"Remodel and construction leads answered in seconds, before they call the next contractor.",https://www.instantresponse.ai/industries/general-contractors
 instantresponse-ai,pest_control,AI Auto Responder for Pest Control,https://www.instantresponse.ai/industries/pest-control
+introva,roofing,AI Receptionist for Roofing Companies,https://introva.ai/industries/roofing
+introva,car_dealerships,Car Dealerships,https://introva.ai/
+introva,auto,Auto Parts and Service,https://introva.ai/industries
+introva,medical,Orthopedic and Surgical Practices,https://introva.ai/industries
+introva,real_estate,Real Estate Offices,https://introva.ai/industries
+introva,financial_advisors,Financial Advisors,https://introva.ai/
+introva,schools,School Districts,https://introva.ai/
+introva,it_services,Managed Service Providers,https://introva.ai/industries
 izee-ai,legal,AI Receptionist for Law Firms,https://izee.ai/ai-receptionist/law-firms
 izee-ai,hvac,AI Receptionist for HVAC Companies,https://izee.ai/ai-receptionist/hvac
 izee-ai,dental,AI Receptionist for Dental Practices,https://izee.ai/ai-receptionist/dental
@@ -755,6 +1012,7 @@ jodie,financial_advisors,Answering Service for Financial Advisors & Planners,htt
 jodie,insurance,AI Answering Service for Insurance Agents,https://heyjodie.com/en-us/industries/insurance-agents/
 jodie,pet_grooming,Call Answering Service for Pet Groomers,https://heyjodie.com/en-us/industries/pet-groomers/
 jodie,fitness,Virtual Receptionist for Personal Trainers,https://heyjodie.com/en-ie/industries/fitness/
+juryo,legal,B2C law firms,https://app.eu.vanta.com/juryo.ai/trust/yzxayy6bvn9muzcoytimbq
 justcall,home_services,"Plumbing emergency or HVAC outage? AI captures the urgency, collects relevant info (like the address and service needed), and routes high-priority calls to humans in real time. For routine jobs, it can qualify leads and schedule visits automatically",https://justcall.io/product/ai-receptionist/
 justcall,hvac,"Plumbing emergency or HVAC outage? AI captures the urgency, collects relevant info",https://justcall.io/product/ai-receptionist/
 justcall,plumbing,Plumbing emergency or HVAC outage?,https://justcall.io/product/ai-receptionist/
@@ -780,6 +1038,25 @@ justcall,roofing,24/7 AI Answering Service for Roofing Companies,https://justcal
 justcall,solar,Communication Platform Made for Solar Companies,https://justcall.io/industry/solar/
 markate-kate,home_services,"Hire Kate, an AI receptionist for Home Service Businesses",https://www.markate.com/solutions/kate_ai_receptionist
 kea,restaurants,Kea is built to supercharge your restaurant's operations.,https://kea.ai
+keepdesk,auto,Auto repair,https://getkeepdesk.com/ai-receptionist
+keepdesk,plumbing,,https://getkeepdesk.com/ai-receptionist
+keepdesk,hvac,,https://getkeepdesk.com/ai-receptionist
+keepdesk,electrical,,https://getkeepdesk.com/ai-receptionist
+keepdesk,garage_door,Garage door,https://getkeepdesk.com/ai-receptionist
+keepdesk,pest_control,Pest control,https://getkeepdesk.com/ai-receptionist
+keepdesk,appliance_repair,Appliance repair,https://getkeepdesk.com/ai-receptionist
+keepdesk,tree_service,Tree service,https://getkeepdesk.com/ai-receptionist
+keepdesk,towing,,https://getkeepdesk.com/ai-receptionist
+keepdesk,locksmith,,https://getkeepdesk.com/ai-receptionist
+keepdesk,moving,Moving and junk removal,https://getkeepdesk.com/ai-receptionist
+keepdesk,junk_removal,Moving and junk removal,https://getkeepdesk.com/ai-receptionist
+keepdesk,pool_service,Pool service,https://getkeepdesk.com/ai-receptionist
+keepdesk,cleaning,House cleaning,https://getkeepdesk.com/ai-receptionist
+keragon,dental,dental practices,https://www.keragon.com
+keragon,mental_health,solo therapists,https://www.keragon.com
+keragon,med_spa,med spas,https://www.keragon.com
+keragon,medical,"family medicine, internal medicine and direct primary care practices",https://www.keragon.com
+keragon,chiropractic,chiropractic practices,https://www.keragon.com
 kickcall,dental,AI Receptionist for USA Dental Clinics,https://www.kickcall.ai/healthcare/usa/ai-receptionist-for-dental-clinics
 kickcall,medical,AI Receptionist for USA Healthcare Practices,https://www.kickcall.ai/healthcare/usa
 kickcall,med_spa,Built for How Med Spas Actually Run.,https://www.kickcall.ai/beauty-wellness/ai-receptionist-for-med-spa-clinics
@@ -903,6 +1180,7 @@ lucrovox,plumbing,Built for local service businesses Roofing HVAC Plumbing Elect
 lucrovox,electrical,Built for local service businesses Roofing HVAC Plumbing Electrical Med Spas,https://lucrovox.com/
 lucrovox,med_spa,"Med Spas & Clinics Discreet, professional booking, membership explanations, and post-appointment care check-ins.",https://lucrovox.com/
 lucrovox,home_services,Plumbing & Home Services,https://lucrovox.com/
+luma-health,medical,Primary Care or Pediatrics,https://www.lumahealth.io/
 lumitalk,dental,"The AI receptionist for your dental office that books new patients, works overdue recall, reschedules, answers insurance, and triages emergencies to your team",https://lumitalk.ai/industries/dental
 lumitalk,home_services,"Booked jobs, quotes, and dispatch that stick.",https://lumitalk.ai/industries/home-services
 lumitalk,legal,Law Firms: After-hours intake that arrives case-ready.,https://lumitalk.ai/
@@ -969,6 +1247,30 @@ map-communications,landscaping,Landscaping Answering Service - Free Trial,https:
 map-communications,pest_control,Pest Control Answering Service - Free 1 Week Trial,https://www.mapcommunications.com/industries/contractors/pest-control-answering-service/
 map-communications,mortgage,Mortgage Brokers Answering Service,https://www.mapcommunications.com/industries/financial/mortgage-brokers-answering-services/
 maple,restaurants,Maple is the 24/7 AI voice agent for restaurants.,https://maple.inc/
+maplevoice,restaurants,"Restaurants Take orders, answer menu questions, suggest add-ons, and keep rush-hour calls from slipping away.",https://www.maplevoice.ai/industries
+maplevoice,medical,"Healthcare Help with appointment requests, reminders, common questions, and front desk overflow.",https://www.maplevoice.ai/industries
+maplevoice,dental,Healthcare & dental,https://www.maplevoice.ai/
+maplevoice,veterinary,,https://www.maplevoice.ai/industries
+maplevoice,home_services,"Home Services Collect location, issue type, urgency, and scheduling preferences before dispatch.",https://www.maplevoice.ai/industries
+maplevoice,roofing,Roofing & Contractors,https://www.maplevoice.ai/industries
+maplevoice,pest_control,Pest Control,https://www.maplevoice.ai/industries
+maplevoice,cleaning,Cleaning Services,https://www.maplevoice.ai/industries
+maplevoice,property_management,Property Management,https://www.maplevoice.ai/industries
+maplevoice,moving,Moving & Storage,https://www.maplevoice.ai/industries
+maplevoice,legal,"Legal Services Collect matter type, urgency, contact details, and consultation interest in a clean format.",https://www.maplevoice.ai/industries
+maplevoice,insurance,,https://www.maplevoice.ai/industries
+maplevoice,accounting,Accounting & Finance,https://www.maplevoice.ai/industries
+maplevoice,real_estate,"Real Estate Capture buyer, seller, rental, and showing requests before your team calls back.",https://www.maplevoice.ai/industries
+maplevoice,mortgage,Mortgage & Lending,https://www.maplevoice.ai/
+maplevoice,auto,"Automotive Book service visits, answer availability questions, and follow up with missed callers.",https://www.maplevoice.ai/industries
+maplevoice,car_dealerships,Auto Dealers,https://www.maplevoice.ai/industries
+maplevoice,hotels,,https://www.maplevoice.ai/industries
+maplevoice,fitness,Fitness & Gyms,https://www.maplevoice.ai/industries
+maplevoice,salon_spa,Beauty & Wellness,https://www.maplevoice.ai/industries
+maplevoice,construction,,https://www.maplevoice.ai/
+maplevoice,hvac,Construction & HVAC,https://www.maplevoice.ai/
+maplevoice,it_services,IT & Tech,https://www.maplevoice.ai/
+maplevoice,schools,Education & Childcare,https://www.maplevoice.ai/industries
 marblism,home_services,"While you're on a job, up a ladder, or finally sitting down to dinner, she's picking up on the second ring",https://www.marblism.com/ai-employees/rachel
 marlie-ai,dental,AI Receptionist for Dentists,https://marlie.ai/industries/dentists-answering-service
 marlie-ai,medical,AI Receptionist for Medical & Wellness Practices,https://marlie.ai/industries/medical-wellness-answering-service
@@ -1010,6 +1312,8 @@ marlie-ai,restaurants,The Most Realistic AI Answering Service for Restaurants,ht
 marlie-ai,med_spa,AI Receptionist for Laser Clinics,https://www.marlie.ai/industries/laser-clinics-answering-service
 marlie-ai,salon_spa,AI Receptionist for Spas & Salons,https://www.marlie.ai/industries/spa-answering-service
 marlie-ai,pet_grooming,AI Receptionist for Pet Services & Veterinarians,https://marlie.ai/industries/pet-services-answering-service
+masalavoice,restaurants,24/7 AI Phone Answering for Restaurants With Complex Orders,https://www.masalavoice.com/
+medphone,medical,medical practices,https://medphone.ai/
 medreception-ai,medical,"a Compliancy Group verified, HIPAA compliant AI medical receptionist designed for clinics, private practices, and healthcare organizations",https://www.medreception.ai/
 medreception-ai,med_spa,"AI Receptionist for Med Spas: Booking and Calls, 24/7",https://www.medreception.ai/ai-for-med-spas
 medreception-ai,mental_health,Behavioral Health Phone Support,https://www.medreception.ai/ecw/behavioral-health
@@ -1018,6 +1322,25 @@ medreception-ai,dental,The AI receptionist for dental practices,https://www.medr
 medreception-ai,physical_therapy,AI Receptionist for Physical Therapy Clinics,https://www.medreception.ai/ai-receptionist-physical-therapy
 merrows,auto,"An AI-powered rep that answers your phone: Merrows books appointments, answers status calls, and reschedules no-shows over phone, chat, and SMS, wired into your shop management calendar.",https://www.merrows.ai/en/automotive
 merrows,restaurants,"Merrows picks up with the menu, modifiers, hours, and store-specific upsells already loaded. It hands the order straight into Square so the kitchen ticket prints in real time.",https://www.merrows.ai/en/restaurants
+missional-agents,churches,PURPOSE-BUILT AI FOR CHURCHES,https://www.missionalagents.com/
+mitra,hvac,HVAC companies,https://www.getmitra.com/ai-receptionist
+mitra,plumbing,,https://www.getmitra.com/ai-receptionist
+mitra,electrical,,https://www.getmitra.com/ai-receptionist
+mitra,roofing,Roofing companies,https://www.getmitra.com/ai-receptionist
+mitra,construction,General contractors,https://www.getmitra.com/ai-receptionist
+mitra,real_estate,Real estate agents,https://www.getmitra.com/ai-receptionist
+mitra,property_management,Property managers,https://www.getmitra.com/ai-receptionist
+mitra,legal,Law firms,https://www.getmitra.com/ai-receptionist
+mitra,dental,Dental practices,https://www.getmitra.com/ai-receptionist
+mitra,medical,"clinics, law offices, salons and repair shops",https://www.getmitra.com/ai-receptionist
+mitra,med_spa,Med spas,https://www.getmitra.com/ai-receptionist
+mitra,auto,Auto repair shops,https://www.getmitra.com/ai-receptionist
+mitra,salon_spa,Salons and barbershops,https://www.getmitra.com/ai-receptionist
+mitra,barbershops,Salons and Barbershops,https://www.getmitra.com/ai-receptionist/salons
+mitra,fitness,Gyms and Fitness Studios,https://www.getmitra.com/ai-receptionist/gyms
+mitra,hotels,Hotels and Inns,https://www.getmitra.com/ai-receptionist/hotels
+mitra,moving,Moving Companies,https://www.getmitra.com/ai-receptionist/movers
+mitra,home_services,Home Security Installers,https://www.getmitra.com/ai-receptionist/home-security-installers
 moneypenny,home_services,Running a home services business means every opportunity counts.,https://www.moneypenny.com/us/home-services-answering-services
 moneypenny,hvac,"At Moneypenny, we provide answering services to a range of HVAC businesses",https://www.moneypenny.com/us/home-services-answering-services
 moneypenny,roofing,Roofing contractors are often in a position where they’re unable to answer calls,https://www.moneypenny.com/us/home-services-answering-services
@@ -1050,6 +1373,7 @@ moosecrm,dental,"AI employees for dental, med spa, physiotherapy, chiropractic a
 moosecrm,med_spa,"AI employees for dental, med spa, physiotherapy, chiropractic and family clinics.",https://moosecrm.com/industries/clinics
 moosecrm,physical_therapy,"AI employees for dental, med spa, physiotherapy, chiropractic and family clinics.",https://moosecrm.com/industries/clinics
 moosecrm,chiropractic,"AI employees for dental, med spa, physiotherapy, chiropractic and family clinics.",https://moosecrm.com/industries/clinics
+motel4,hotels,Built for independent hotels and motels.,https://motel4.ai/pricing
 my-ai-front-desk,legal,Law Firm AI Receptionist & Intake. Frontdesk | Capture every legal client while your team sleeps,https://www.myaifrontdesk.com/industries-we-serve/legal
 my-ai-front-desk,real_estate,Real Estate AI Receptionist. Frontdesk | Never miss a real estate lead again,https://www.myaifrontdesk.com/industries-we-serve/real-estate
 my-ai-front-desk,property_management,Residential Property Management Answering Service. Frontdesk | Fill vacant apartments while your team sleeps,https://www.myaifrontdesk.com/industries-we-serve/residential-property-management
@@ -1203,6 +1527,8 @@ nutalk,plumbing,Answering Service for Plumbers & Electricians,https://www.nutalk
 nutalk,legal,Legal Answering Service: AI Intake for Law Firms,https://www.nutalk.ai/en/legal-answering-service
 nutalk,property_management,"Property Management Answering Service, Day & Night",https://www.nutalk.ai/en/property-management-answering-service
 nutalk,hvac,HVAC Answering Service for Heat Waves & Cold Snaps,https://www.nutalk.ai/en/hvac-answering-service
+oncehub,financial_advisors,financial advisors,https://www.oncehub.com/partners/cetera1
+oncehub,medical,Healthcare Providers,https://www.oncehub.com/product/phone-agents
 oncrew,hvac,"24/7 AI Receptionist for HVAC, Plumbing, Electrical & Roofing",https://oncrew.ai/
 oncrew,plumbing,"24/7 AI Receptionist for HVAC, Plumbing, Electrical & Roofing",https://oncrew.ai/
 oncrew,electrical,"24/7 AI Receptionist for HVAC, Plumbing, Electrical & Roofing",https://oncrew.ai/
@@ -1220,6 +1546,15 @@ oncrew,painting,Painter Answering Service: 24/7 AI Estimate Capture,https://oncr
 oncrew,flooring,AI Receptionist for Flooring Contractors: AI 24/7,https://oncrew.ai/lp/flooring
 ooma,medical,"Private Healthcare Practice (5-10 Employees): A busy three-physician medical practice ... Ooma AI Receptionist is deployed to automatically greet callers, answer common questions (hours, location, insurance accepted), route calls to the appropriate staff member, and capture appointment requests 24/7.",https://www.ooma.com/small-business-phone-systems/ai-answering-service-ai-receptionist/
 ooma,property_management,"National Portfolio Property Management Firm ... The enterprise rolls out Ooma AI Receptionist across all properties to standardize call answering, route leasing calls to centralized teams, log maintenance requests automatically, and provide after-hours support.",https://www.ooma.com/small-business-phone-systems/ai-answering-service-ai-receptionist/
+open-cx,hvac,books HVAC service calls,https://www.open.cx/voice/for-hvac
+open-cx,plumbing,books plumbing service calls,https://www.open.cx/voice/for-plumbers
+open-cx,dental,An AI dental receptionist,https://www.open.cx/voice/for-dental
+open-cx,legal,AI Voice Agent for Law Firms,https://www.open.cx/voice/for-legal
+open-cx,salon_spa,An AI receptionist for salons and spas,https://www.open.cx/voice/for-salons
+open-cx,home_services,"One agent across HVAC, plumbing, electrical, roofing, and landscaping",https://www.open.cx/voice/for-hvac
+open-cx,construction,AI Receptionist for Contractors,https://www.open.cx/voice/for-hvac
+open-cx,real_estate,picks up real-estate inquiry calls instantly,https://www.open.cx/voice/for-hvac
+open-cx,medical,"Hospitals, clinics, and telehealth",https://www.open.cx/industries
 opencall-ai,dental,"OpenCall connects natively to Dentrix, Athena, Eaglesoft, eClinicalWorks, and more.",https://opencall.ai
 opencall-ai,medical,"OpenCall replaces your high-churn call center roles with AI agents that answer calls and texts, follow your workflows, and connect directly to your system.",https://opencall.ai
 opencall-ai,mental_health,A calm first call into behavioral health care.,https://opencall.ai/industries/behavioral-health
@@ -1230,6 +1565,7 @@ openvbx,dental,Dental Phone System for Practices and Front Desks,https://openvbx
 openvbx,legal,Law Firm Phone System for Intake Teams,https://openvbx.app/industries/law-firm-phone-system/
 openvbx,schools,Education Phone System for Admissions Teams,https://openvbx.app/industries/education-phone-system/
 openvbx,restaurants,Restaurant Phone System for Bookings and Missed Calls (2026),https://openvbx.app/industries/restaurant-phone-system/
+oralai,dental,The AI front office for dental practices.,https://oralai.com/
 orangechat,home_services,Join hundreds of service businesses who trust OrangeChat to handle their calls 24/7.,https://orangechat.ai/pricing
 orangechat,hvac,"Service businesses including HVAC, plumbing, roofing, clinics, and local trades.",https://orangechat.ai/
 orangechat,plumbing,"Service businesses including HVAC, plumbing, roofing, clinics, and local trades.",https://orangechat.ai/
@@ -1305,6 +1641,8 @@ posh,hotels,Restaurant And Hotel Answering Service,https://posh.com/industry/hos
 posh,financial_advisors,Answering Service for Investors & Planners | Available 24/7,https://posh.com/industry/wealth-management-answering-service/
 posh,mental_health,24/7 answering service for Behavioral Health Professionals,https://posh.com/en-ca/industry/behavioral-health/
 posh,construction,Contractor Answering Service,https://posh.com/industry/contractors-answering-service/
+property-answer-ai,property_management,Property Management Companies,https://propertyanswerai.com/
+property-answer-ai,real_estate,AI Receptionist for Real Estate Brokers,https://propertyanswerai.com/solutions/real-estate-brokers
 puppilot,veterinary,The AI front office and phone system for vet clinics.,https://puppilot.co/
 quickvoc,plumbing,Plumbing answering service,https://www.quickvoc.com/industries
 quickvoc,hvac,HVAC software,https://www.quickvoc.com/industries
@@ -1392,6 +1730,11 @@ retell-ai,hotels,Hotel Answering Service That Never Misses a Booking,https://www
 retell-ai,nonprofits,Nonprofit answering service that picks up on the first ring,https://www.retellai.com/use-cases/nonprofit-answering-service
 retell-ai,insurance,AI Insurance Agent for Automated Insurance Calls,https://www.retellai.com/ai-insurance-agent
 retell-ai,financial_advisors,#1 AI Phone Agent for Financial Services,https://www.retellai.com/industry/financial-services
+revin,hvac,,https://revin.ai/about
+revin,plumbing,,https://revin.ai/about
+revin,electrical,,https://revin.ai/about
+revin,home_services,Home Improvement,https://revin.ai/about
+revin,roofing,,https://revin.ai/about
 revmo,restaurants,"Revmo takes orders, books reservations, and handles catering inquiries, integrated with your POS, reservation systems, and loyalty platform.",https://revmo.ai
 revmo,medical,"Revmo handles appointment scheduling, prescription refill requests, and after-hours inquiries, integrated with your EHR and practice management systems so staff can focus on care.",https://revmo.ai
 revmo,auto,"Revmo books appointments, manages service inquiries, and supports customer updates, integrated with AutoOps, AutoVitals, and ARM CRM so every bay keeps turning.",https://revmo.ai
@@ -1406,6 +1749,23 @@ ringcentral,nonprofits,AI-Powered Communication Solution for Nonprofits & NGOs,h
 ringcentral,schools,"Phone, Messaging & Meetings for K-12 Schools and Districts",https://www.ringcentral.com/office/industry-solutions/k12-schools-and-districts.html
 ringcentral,construction,AI-Powered Communication Solution for Construction,https://www.ringcentral.com/solutions/industry/construction
 ringfoods,restaurants,"RingFoods is the AI voice agent that answers your restaurant's phone 24/7 - reservations, orders and questions, handled.",https://www.ringfoods.com/
+ringmere,salon_spa,Hair & beauty salons,https://ringmere.com/
+ringmere,barbershops,,https://ringmere.com/
+ringmere,dental,Dental practices,https://ringmere.com/
+ringmere,physical_therapy,Physio & chiropractic,https://ringmere.com/
+ringmere,chiropractic,Physio & chiropractic,https://ringmere.com/
+ringmere,veterinary,Veterinary clinics,https://ringmere.com/
+ringmere,med_spa,Aesthetics clinics,https://ringmere.com/
+ringmere,massage,Spas & massage,https://ringmere.com/
+ringmere,auto,Garages & MOT,https://ringmere.com/
+ringmere,plumbing,,https://ringmere.com/
+ringmere,hvac,Heating engineers,https://ringmere.com/
+ringmere,medical,Private GP & clinics,https://ringmere.com/
+ringmere,restaurants,Restaurants & cafés,https://ringmere.com/
+ringmere,hotels,Hotels & B&Bs,https://ringmere.com/
+ringmere,pet_grooming,Dog groomers,https://ringmere.com/
+ringmere,electrical,,https://ringmere.com/
+ringmere,cleaning,Cleaning companies,https://ringmere.com/
 ringoperator,salon_spa,"a 24/7 AI answering service for salons, clinics, trades and every operator who can't stop to pick up",https://www.ringoperator.com/
 ringoperator,medical,"a 24/7 AI answering service for salons, clinics, trades and every operator who can't stop to pick up",https://www.ringoperator.com/
 ringoperator,home_services,"a 24/7 AI answering service for salons, clinics, trades and every operator who can't stop to pick up",https://www.ringoperator.com/
@@ -1522,6 +1882,50 @@ sameday-ai,locksmith,24/7 locksmith answering service | Sameday,https://sameday.
 sameday-ai,pest_control,Pest control answering service - AI receptionist | Sameday,https://sameday.ai/industries/pest-control
 sameday-ai,restoration,Emergency Restoration Answering Service | 24/7 AI | Sameday,https://sameday.ai/industries/restoration
 sameday-ai,solar,Solar answering service | AI lead capture | Sameday,https://sameday.ai/industries/solar
+schedulebot,hvac,Trades we book for HVAC,https://www.getschedulebot.com/referrals
+schedulebot,plumbing,,https://www.getschedulebot.com/referrals
+schedulebot,electrical,,https://www.getschedulebot.com/referrals
+schedulebot,roofing,,https://www.getschedulebot.com/referrals
+schedulebot,garage_door,Garage Door,https://www.getschedulebot.com/referrals
+schedulebot,restoration,,https://www.getschedulebot.com/referrals
+schedulebot,handyman,,https://www.getschedulebot.com/referrals
+schedulebot,junk_removal,Junk Removal,https://www.getschedulebot.com/referrals
+schedulebot,landscaping,Lawn Care,https://www.getschedulebot.com/referrals
+schedulebot,cleaning,Window Cleaning,https://www.getschedulebot.com/referrals
+schedulebot,home_services,for Home Services.,https://www.getschedulebot.com/
+seeb-ai,legal,Law firms,https://seeb.ai/industries/
+seeb-ai,dental,Dental practices,https://seeb.ai/industries/
+seeb-ai,medical,Healthcare practices,https://seeb.ai/industries/
+seeb-ai,med_spa,Med spas,https://seeb.ai/industries/
+seeb-ai,salon_spa,Hair salons,https://seeb.ai/industries/
+seeb-ai,fitness,Fitness Centers,https://seeb.ai/industries/
+seeb-ai,insurance,Insurance agencies,https://seeb.ai/industries/
+seeb-ai,property_management,Property management,https://seeb.ai/industries/
+seeb-ai,hvac,,https://seeb.ai/industries/
+seeb-ai,plumbing,,https://seeb.ai/industries/
+seeb-ai,electrical,,https://seeb.ai/industries/
+seeb-ai,construction,,https://seeb.ai/industries/
+seeb-ai,painting,,https://seeb.ai/industries/
+seeb-ai,pest_control,Pest Control,https://seeb.ai/industries/
+seeb-ai,moving,Moving Companies,https://seeb.ai/industries/
+seeb-ai,car_dealerships,Car Dealerships,https://seeb.ai/industries/
+seeb-ai,auto,Auto Body Repair,https://seeb.ai/industries/
+seeb-ai,restaurants,,https://seeb.ai/industries/
+seeb-ai,hotels,,https://seeb.ai/industries/
+seeb-ai,funeral_homes,Funeral Homes,https://seeb.ai/industries/
+serviceagent,hvac,AI Solutions for HVAC Companies,https://serviceagent.ai/industries/hvac
+serviceagent,plumbing,"HVAC, plumbing, electrical, roofing",https://serviceagent.ai/
+serviceagent,electrical,"HVAC, plumbing, electrical, roofing",https://serviceagent.ai/
+serviceagent,roofing,"HVAC, plumbing, electrical, roofing",https://serviceagent.ai/
+serviceagent,home_services,AI Back Office for Home Service Businesses,https://serviceagent.ai/ai-receptionist
+serviceagent,solar,AI Solutions for Solar Companies,https://serviceagent.ai/industries/solar
+serviceagent,landscaping,,https://serviceagent.ai/
+serviceagent,legal,AI Solutions for Law Firms,https://serviceagent.ai/industries/legal
+serviceagent,accounting,AI Agents for Finance & Accounting Firms,https://serviceagent.ai/industry/finance
+serviceagent,financial_advisors,AI Solutions for Financial Service Providers,https://serviceagent.ai/industry
+serviceagent,insurance,Insurance Agencies,https://serviceagent.ai/industry
+serviceagent,real_estate,AI Solutions Designed for Real Estate Professionals,https://serviceagent.ai/industry
+serviceagent,medical,Healthcare Providers,https://serviceagent.ai/industry
 servicetitan-ai-virtual-agent,hvac,"Our comprehensive, cloud-based platform is used by thousands of electrical, HVAC, plumbing, garage door, and chimney sweep shops across the country",https://www.servicetitan.com/podcasts/mastering-servicetitan/henry-cheng-interview
 servicetitan-ai-virtual-agent,plumbing,"Mechanical, Refrigeration, Plumbing, Electrical, Landscaping, Roofing, Kitchen Equipment, Water Treatment, Fire & Life Safety, Dock and Door",https://www.servicetitan.com/referrals/partner
 servicetitan-ai-virtual-agent,electrical,,https://www.servicetitan.com/referrals/partner
@@ -1685,6 +2089,11 @@ specialty-answering-service,restoration,Restoration Answering Service,https://ww
 specialty-answering-service,pest_control,Pest Control Answering Service,https://www.specialtyansweringservice.net/industries/professional-services/pest-control/
 specialty-answering-service,mental_health,Mental Health Answering Service,https://www.specialtyansweringservice.net/industries/healthcare/mental-health/
 specialty-answering-service,landscaping,Landscapers Answering Service,https://www.specialtyansweringservice.net/industries/construction/landscapers/
+stable,mental_health,BUILT FOR BEHAVIORAL HEALTH,https://stablehealth.io/
+sully,medical,health systems,https://www.sully.ai/
+super,property_management,Property management doesn't stop at 5pm.,https://www.hiresuper.com/
+super,real_estate,Voice AI for realestate.,https://www.hiresuper.com/
+superagent-ai,insurance,Insurance Agencies,https://getsuperagent.com
 susco,construction,"Susco builds practical AI for general contractors, subcontractors, civil and engineering firms, and equipment and field service companies.",https://suscosolutions.com/solutions/ai-for-construction/
 susco,medical,Healthcare | Susco Solutions,https://suscosolutions.com/healthcare/
 synthflow,medical,"supports industry-specific workflows for sectors like healthcare, law, real estate, and home services",https://synthflow.ai/ai-receptionist
@@ -1726,6 +2135,19 @@ talkroute,hvac,HVAC Phone System & Answering Service,https://talkroute.com/indus
 talkroute,construction,Contractor Phone System & Answering Service,https://talkroute.com/industries/home-services/phone-system-for-contractors/
 talkroute,plumbing,Plumber Phone System & Answering Service,https://talkroute.com/industries/home-services/phone-system-for-plumbers/
 talkroute,electrical,Electrician Phone System & Answering Service,https://talkroute.com/industries/home-services/phone-system-for-electricians/
+talopet,pet_grooming,"Run grooming, daycare, and boarding from one place",https://talopet.com/
+telewizard,legal,Law firms and legal services,https://telewizard.ai/en/
+telewizard,medical,Healthcare and clinics,https://telewizard.ai/en/
+telewizard,hotels,Hotels and hospitality,https://telewizard.ai/en/
+telewizard,real_estate,Real estate,https://telewizard.ai/en/
+telewizard,property_management,property management,https://telewizard.ai/en/
+tensorlinks-ai,dental,The AI front desk for dental practices,https://www.tensorlinks.com/
+thread,it_services,AI service management platform for MSPs,https://www.getthread.com/
+tinylawn,landscaping,,https://gettinylawn.com/
+tinylawn,pest_control,Pest control,https://gettinylawn.com/
+tinylawn,tree_service,Tree care,https://gettinylawn.com/
+tinylawn,pool_service,Pool service,https://gettinylawn.com/
+tinylawn,pressure_washing,Pressure washing,https://gettinylawn.com/
 torque360-ai-receptionist,auto,"AI Receptionist for Auto Repair Shops: Your Phone, Covered 24/7",https://www.torque360.co/ai-receptionist
 trillet,plumbing,"An AI receptionist that answers every plumbing call, screens emergencies from routine work, captures the details and texts your booking link, 24/7.",https://www.trillet.ai/receptionist/industries/plumbers
 trillet,hvac,"An AI receptionist that answers every HVAC call, screens no-heat and no-AC emergencies, captures the system details and texts your booking link, 24/7.",https://www.trillet.ai/receptionist/industries/hvac
@@ -1763,6 +2185,38 @@ twine,home_services,"Twine responds to missed calls, collects important details,
 twine,legal,Twine is an AI receptionist for law firms.,https://www.usetwine.com/lawyers
 twine,salon_spa,Twine acts as an AI receptionist hair salon owners can rely on.,https://www.usetwine.com/salon
 twine,accounting,"Yes. Twine seamlessly connects with Google Calendar, Outlook, and many popular accounting platforms.",https://www.usetwine.com/finance-and-accounting
+unmanually,accounting,Accountants and bookkeepers,https://unmanually.com/free-crm-for-hvac
+unmanually,appliance_repair,Appliance repair companies,https://unmanually.com/free-crm-for-hvac
+unmanually,auto,Auto repair shops,https://unmanually.com/free-crm-for-hvac
+unmanually,chiropractic,,https://unmanually.com/free-crm-for-hvac
+unmanually,cleaning,Cleaning companies,https://unmanually.com/free-crm-for-hvac
+unmanually,dental,Dental practices,https://unmanually.com/free-crm-for-hvac
+unmanually,electrical,,https://unmanually.com/free-crm-for-hvac
+unmanually,fitness,Fitness and yoga studios,https://unmanually.com/free-crm-for-hvac
+unmanually,flooring,Flooring contractors,https://unmanually.com/free-crm-for-hvac
+unmanually,garage_door,Garage door companies,https://unmanually.com/free-crm-for-hvac
+unmanually,construction,General contractors and remodelers,https://unmanually.com/free-crm-for-hvac
+unmanually,hvac,HVAC companies,https://unmanually.com/free-crm-for-hvac
+unmanually,salon_spa,Hair salons and day spas,https://unmanually.com/free-crm-for-hvac
+unmanually,handyman,Handyman businesses,https://unmanually.com/free-crm-for-hvac
+unmanually,insurance,Independent insurance agents,https://unmanually.com/free-crm-for-hvac
+unmanually,landscaping,Lawn care companies,https://unmanually.com/free-crm-for-hvac
+unmanually,locksmith,,https://unmanually.com/free-crm-for-hvac
+unmanually,med_spa,Med spas,https://unmanually.com/free-crm-for-hvac
+unmanually,medical,,https://unmanually.com/about
+unmanually,moving,Moving companies,https://unmanually.com/free-crm-for-hvac
+unmanually,painting,Painting contractors,https://unmanually.com/free-crm-for-hvac
+unmanually,pest_control,Pest control companies,https://unmanually.com/free-crm-for-hvac
+unmanually,plumbing,,https://unmanually.com/free-crm-for-hvac
+unmanually,pool_service,Pool service companies,https://unmanually.com/free-crm-for-hvac
+unmanually,pressure_washing,Pressure washing companies,https://unmanually.com/free-crm-for-hvac
+unmanually,property_management,Property managers,https://unmanually.com/free-crm-for-hvac
+unmanually,real_estate,Real estate agents,https://unmanually.com/free-crm-for-hvac
+unmanually,restaurants,,https://unmanually.com/free-crm-for-hvac
+unmanually,roofing,,https://unmanually.com/free-crm-for-hvac
+unmanually,legal,Small law firms,https://unmanually.com/free-crm-for-hvac
+unmanually,solar,Solar installers,https://unmanually.com/free-crm-for-hvac
+unmanually,tree_service,Tree service companies,https://unmanually.com/free-crm-for-hvac
 upfirst,legal,The trusted AI receptionist for law firms,https://upfirst.ai/industries/law-firms
 upfirst,salon_spa,Salon answering service that never misses a call,https://upfirst.ai/industries/salons
 upfirst,veterinary,24/7 veterinary answering service that never misses a call,https://upfirst.ai/industries/veterinarians
@@ -1873,6 +2327,12 @@ voicecon,salon_spa,"Appointment booking: ""Clinics, salons, home services""",htt
 voicecon,home_services,"Appointment booking: ""Clinics, salons, home services""",https://voicecon.ai/use-cases
 voicecon,restaurants,"Order status: ""Retail, restaurants, logistics""",https://voicecon.ai/use-cases
 voicecon,real_estate,"Lead qualification: ""Sales teams, agencies, real estate""",https://voicecon.ai/use-cases
+voicecontroller,auto,AI Receptionist for Car Repair Shops,https://voicecontroller.ai/ai-receptionist-automotive
+voicecontroller,towing,AI Towing Dispatch & Answering Service,https://voicecontroller.ai/ai-answering-towing
+voicecontroller,plumbing,AI Receptionist for Plumbing & HVAC,https://voicecontroller.ai/ai-receptionist-plumbing-hvac
+voicecontroller,hvac,AI Receptionist for Plumbing & HVAC,https://voicecontroller.ai/ai-receptionist-plumbing-hvac
+voicecontroller,pool_service,AI Receptionist for Pool Service & Repair,https://voicecontroller.ai/ai-answering-pool-service
+voicecontroller,restaurants,AI Receptionist for Food Service & Restaurants,https://voicecontroller.ai/ai-answering-foodservice
 voicefleet,dental,Answer every patient call while reception helps people at the desk or when the clinic is closed,https://voicefleet.ai/for/dental-practices
 voicefleet,medical,"Give patients a calm, immediate answer instead of hold queues",https://voicefleet.ai/for/medical-clinics
 voicefleet,hvac,"Keep heating, boiler, and air-conditioning enquiries covered through peak winter and summer demand without missing emergency jobs.",https://voicefleet.ai/for/hvac-services
@@ -1892,6 +2352,61 @@ voicefleet,hotels,AI Receptionist for Hotels,https://voicefleet.ai/ai-receptioni
 voicefleet,home_services,AI Phone Answering for Home Services,https://voicefleet.ai/home-services
 voicefleet,car_dealerships,AI Phone Receptionist for Car Dealerships,https://voicefleet.ai/for/car-dealerships
 voicefleet,fitness,AI Phone Receptionist for Gyms & Fitness Centers,https://voicefleet.ai/for/gyms
+voicevalet,plumbing,,https://voicevalet.ai/
+voicevalet,hvac,,https://voicevalet.ai/
+voicevalet,appliance_repair,Appliance Repair,https://voicevalet.ai/
+voicevalet,garage_door,Garage Doors,https://voicevalet.ai/
+voicevalet,pest_control,Pest Control,https://voicevalet.ai/
+voicevalet,landscaping,Lawn Care,https://voicevalet.ai/
+voicevalet,roofing,,https://voicevalet.ai/
+voicevalet,junk_removal,Junk Removal,https://voicevalet.ai/
+voicevalet,property_management,Property Management,https://voicevalet.ai/
+voicevalet,medical,,https://voicevalet.ai/
+voicevalet,home_services,The AI receptionist for home service businesses and franchises.,https://voicevalet.ai/
+voicevalet,electrical,,https://voicevalet.ai/industries
+voicevalet,cleaning,Cleaning Services,https://voicevalet.ai/industries/cleaning
+voicevalet,painting,Painting Contractors,https://voicevalet.ai/industries/painting
+voicevalet,restoration,,https://voicevalet.ai/industries
+voicevalet,handyman,Handyman Services,https://voicevalet.ai/industries/handyman
+voicevalet,salon_spa,Salons & Spas,https://voicevalet.ai/industries
+voicevalet,real_estate,Real Estate,https://voicevalet.ai/industries
+voicevalet,auto,Auto Shops,https://voicevalet.ai/industries
+voicevalet,car_dealerships,Car Dealerships,https://voicevalet.ai/industries
+voicevalet,moving,Moving Companies,https://voicevalet.ai/industries/moving
+voicevalet,pet_grooming,Pet Grooming,https://voicevalet.ai/industries
+voicevalet,schools,Childhood Education,https://voicevalet.ai/industries
+voka-ai,salon_spa,Hair Salon,https://vokaai.com/industries
+voka-ai,nail_salons,Nail Salon,https://vokaai.com/industries
+voka-ai,barbershops,,https://vokaai.com/industries
+voka-ai,med_spa,Med Spa,https://vokaai.com/industries
+voka-ai,massage,Massage Therapy,https://vokaai.com/industries
+voka-ai,fitness,Fitness Studio,https://vokaai.com/industries
+voka-ai,pet_grooming,Pet Grooming,https://vokaai.com/industries
+voka-ai,hvac,,https://vokaai.com/industries
+voka-ai,plumbing,,https://vokaai.com/industries
+voka-ai,electrical,,https://vokaai.com/industries
+voka-ai,landscaping,,https://vokaai.com/industries
+voka-ai,roofing,,https://vokaai.com/industries
+voka-ai,construction,,https://vokaai.com/industries
+voka-ai,restoration,Emergency Restoration,https://vokaai.com/industries
+voka-ai,pest_control,Pest Control,https://vokaai.com/industries
+voka-ai,solar,Solar Installation,https://vokaai.com/industries
+voka-ai,auto,Auto Repair,https://vokaai.com/industries
+voka-ai,accounting,,https://vokaai.com/industries
+voka-ai,real_estate,Real Estate,https://vokaai.com/industries
+voka-ai,financial_advisors,Financial Planning,https://vokaai.com/industries
+voka-ai,legal,Law Firm,https://vokaai.com/industries
+voka-ai,property_management,Property Management,https://vokaai.com/industries
+voka-ai,funeral_homes,Funeral Services,https://vokaai.com/industries
+voka-ai,restaurants,Restaurants & Dining,https://vokaai.com/industries
+voka-ai,insurance,,https://vokaai.com/industries
+voxhealth,dental,For single-location dental practices that want to never miss a call,https://voxhealth.ai/solutions
+voxhealth,medical,"Built for family medicine, internal medicine, and NP-led clinics where the phones never stop",https://voxhealth.ai/solution/primary-care
+voxhealth,veterinary,"For veterinary clinics juggling sick visits, wellness, boarding, and after-hours emergencies",https://voxhealth.ai/solutions
+voxhealth,chiropractic,"For podiatry, chiropractic, and plastic surgery practices",https://voxhealth.ai/solutions
+voxhealth,mental_health,For therapy and counseling practices,https://voxhealth.ai/solutions
+voxyhealth,medical,"Clinics, physician groups, and health systems",https://www.voxyhealth.ai/
+voxyhealth,insurance,"Medicare Advantage plans, regional health plans, and payer organizations",https://www.voxyhealth.ai/
 weave,dental,"Answer calls and texts, book appointments and more to care for patients and keep your practice running 24/7.",https://www.getweave.com/industry/dentistry/
 weave,medical,Select Industry Dental Optometry Ophthalmology Veterinary Medical Medical Spas Physical Therapy Plastic Surgery Mental Health,https://www.getweave.com/plans/
 weave,med_spa,Select Industry Dental Optometry Ophthalmology Veterinary Medical Medical Spas Physical Therapy,https://www.getweave.com/plans/
@@ -1899,6 +2414,32 @@ weave,veterinary,"Work in a veterinary office? AI Receptionist will be available
 weave,physical_therapy,Physical Therapy Software by Weave: client Communication Platform | Weave,https://www.getweave.com/industry/physical-therapy/
 weave,mental_health,Mental Health Software by Weave: Patient Communication Platform,https://www.getweave.com/industry/mental-health/
 welovejoe,home_services,"Saturday morning, nobody in the office. Joe answers on the first ring, prices the job and books it before the caller tries the next number.",https://welovejoe.com/channels/phone
+while-you-work,plumbing,Plumbers and heating engineers,https://whileyouwork.ai/en-gb/integrations/
+while-you-work,hvac,Air conditioning and refrigeration engineers,https://whileyouwork.ai/en-gb/integrations/
+while-you-work,electrical,,https://whileyouwork.ai/en-gb/integrations/
+while-you-work,construction,,https://whileyouwork.ai/en-gb/integrations/
+while-you-work,roofing,,https://whileyouwork.ai/en-gb/integrations/
+while-you-work,locksmith,,https://whileyouwork.ai/en-gb/integrations/
+while-you-work,painting,Painters and decorators,https://whileyouwork.ai/en-gb/integrations/
+while-you-work,landscaping,Landscapers and gardeners,https://whileyouwork.ai/en-gb/integrations/
+while-you-work,handyman,Handymen and property maintenance,https://whileyouwork.ai/en-gb/integrations/
+while-you-work,pest_control,Pest control,https://whileyouwork.ai/en-gb/integrations/
+while-you-work,tree_service,Tree surgeons,https://whileyouwork.ai/en-gb/integrations/
+while-you-work,appliance_repair,Appliance repair engineers,https://whileyouwork.ai/en-gb/integrations/
+while-you-work,garage_door,Garage door repair,https://whileyouwork.ai/en-gb/integrations/
+while-you-work,fencing,Fencing contractors,https://whileyouwork.ai/en-gb/integrations/
+while-you-work,towing,Vehicle recovery and breakdown firms,https://whileyouwork.ai/en-gb/integrations/
+while-you-work,moving,Removal companies,https://whileyouwork.ai/en-gb/integrations/
+while-you-work,auto,Mechanics and garages,https://whileyouwork.ai/en-gb/integrations/
+while-you-work,salon_spa,Hair and beauty salons,https://whileyouwork.ai/en-gb/for/salons/
+while-you-work,barbershops,,https://whileyouwork.ai/en-gb/integrations/
+while-you-work,nail_salons,Beauty therapists and nail technicians,https://whileyouwork.ai/en-gb/integrations/
+while-you-work,cleaning,Cleaners and cleaning companies,https://whileyouwork.ai/en-gb/for/cleaners/
+while-you-work,pet_grooming,Dog groomers,https://whileyouwork.ai/en-gb/integrations/
+while-you-work,fitness,Personal trainers,https://whileyouwork.ai/en-gb/integrations/
+while-you-work,real_estate,Estate and letting agents,https://whileyouwork.ai/en-gb/integrations/
+while-you-work,accounting,Accountants and bookkeepers,https://whileyouwork.ai/en-gb/integrations/
+winston-ops,property_management,YOUR FRONT OFFICE FOR PROPERTY MANAGEMENT,https://winstonops.com/
 workiz-genius-answering,hvac,"Genius AI Answering: Capture every opportunity with AI answering. Genius AI Answering instantly answers clients, no matter if they call, email, or text. It's a full dispatcher...",https://www.workiz.com/industries/hvac/
 workiz-genius-answering,home_services,"Other AIs answer phones. Your embedded AI dispatches the right tech 24/7, working every lead on calls, texts, and email.",https://www.workiz.com/features/genius-answering/
 workiz-genius-answering,plumbing,Genius AI Answering: Capture every opportunity with AI answering ... Genius AI Answering captures every lead 24/7 so you never miss a job.,https://www.workiz.com/industries/plumbing-software/
@@ -1919,6 +2460,22 @@ workiz-genius-answering,pressure_washing,"Your pressure washing team does the wo
 workiz-genius-answering,it_services,IT Services Business Software,https://www.workiz.com/industries/it-services/
 yelp-host,restaurants,Yelp Host is available for all restaurants with a claimed Yelp business listing.,https://business.yelp.com/restaurants/products/yelp-host/
 youratlas,home_services,"Atlas Handles Reception, Customer Service, and Sales Calls and does iMessage Follow-Up",https://www.youratlas.com/all-in?plan=monthly
+zanus,car_dealerships,Auto Dealers & Service Centers,https://zanusai.com/industry/index.html
+zanus,legal,Legal & Law Firms,https://zanusai.com/industry/index.html
+zanus,hotels,"Hotels, Resorts & Hospitality",https://zanusai.com/industry/index.html
+zanus,restaurants,Restaurants & Food Service,https://zanusai.com/industry/index.html
+zanus,accounting,"Accounting, Tax & Audit",https://zanusai.com/industry/index.html
+zanus,insurance,Insurance Agencies & Brokerages,https://zanusai.com/industry/index.html
+zanus,mortgage,Mortgage & Lending,https://zanusai.com/industry/index.html
+zanus,financial_advisors,Wealth Management & Financial Advisors,https://zanusai.com/industry/index.html
+zanus,real_estate,Real Estate Brokerages & Agents,https://zanusai.com/industry/index.html
+zanus,property_management,Property Management & HOA,https://zanusai.com/industry/index.html
+zanus,churches,Churches & Faith Communities,https://zanusai.com/industry/index.html
+zanus,schools,K-12 Schools,https://zanusai.com/industry/index.html
+zanus,medical,Healthcare Providers,https://zanusai.com/industry/index.html
+zanus,home_services,Residential & Commercial Services,https://zanusai.com/industry/index.html
+zanus,nonprofits,Nonprofits & NGOs,https://zanusai.com/industry/index.html
+zanus,construction,Engineering & Construction,https://zanusai.com/industry/index.html
 zeeg,legal,Zeeg answers client calls around the clock and books initial consultations straight into your calendar.,https://zeeg.me/en/ai-phone-agent/legal
 zeeg,dental,"Zeeg answers your dental practice's calls, books checkups and cleanings and puts patients in pain through.",https://zeeg.me/en/ai-phone-agent/dentists
 zeeg,medical,"Zeeg answers your practice's calls, books and moves appointments and takes prescription requests.",https://zeeg.me/en/ai-phone-agent/doctors
@@ -1955,5 +2512,16 @@ zenop,pest_control,AI Receptionist for Pest Control,https://thezenop.com/for-pes
 zenoti-ai-receptionist,med_spa,"Zenoti AI Receptionist is an AI front desk for salons, spas and medspas that answers missed and after-hours calls 24/7, then books, reschedules and confirms appointments by voice or text.",https://www.zenoti.com/ai-receptionist
 zenoti-ai-receptionist,salon_spa,"AI front desk for salons, spas and medspas",https://www.zenoti.com/ai-receptionist
 zenoti-ai-receptionist,fitness,AI receptionist for gyms: answer every call,https://www.zenoti.com/thecheckin/ai-receptionist-for-gyms
+zolie,salon_spa,The AI receptionist for spas and salons.,https://getzolie.com/
+zolie,barbershops,AI receptionist for barbershops,https://getzolie.com/
 zoom-ai-receptionist,hotels,AI Receptionist for Hospitality | Zoom,https://www.zoom.com/en/products/voip-phone/features/ai-receptionist/hospitality/
 zoom-ai-receptionist,financial_advisors,Software for financial advisors | Zoom,https://www.zoom.com/en/small-business/professional-services/use-cases/financial-advisors/
+zyratalk,hvac,AI Answering Service for HVAC Companies,https://www.zyratalk.com/industries/hvac/
+zyratalk,plumbing,Plumbing Answering Service That Captures Every Emergency and After-Hours Call,https://www.zyratalk.com/industries/plumbing/
+zyratalk,electrical,AI Answering Service for Electricians,https://www.zyratalk.com/industries/electrical/
+zyratalk,roofing,AI Answering Service for Roofers,https://www.zyratalk.com/industries/roofing/
+zyratalk,cleaning,AI Answering Service for Cleaning Companies,https://www.zyratalk.com/industries/cleaning/
+zyratalk,landscaping,Lawn & Landscaping,https://www.zyratalk.com/industries/
+zyratalk,pest_control,AI Answering Service for Pest Control Companies,https://www.zyratalk.com/industries/pest-control/
+zyratalk,legal,AI Call Answering for Law Firms,https://www.zyratalk.com/industries/legal/
+zyratalk,home_services,Respond to inspection requests instantly to meet your agents’ and buyers’ tight timelines.,https://www.zyratalk.com/industries/

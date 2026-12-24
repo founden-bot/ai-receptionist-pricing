@@ -1,6 +1,6 @@
-# AI receptionists that work with Pipedrive: 51 compared by monthly bill (December 2026)
+# AI receptionists that work with Pipedrive: 60 compared by monthly bill (December 2026)
 
-**Short answer.** 51 AI receptionists and answering services say on their own pages that they connect to Pipedrive, 37 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Jodie](https://aireceptionists.cc/receptionists/jodie) ($99) and [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146), each on a plan that includes the connection.
+**Short answer.** 60 AI receptionists and answering services say on their own pages that they connect to Pipedrive, 39 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Jodie](https://aireceptionists.cc/receptionists/jodie) ($99) and [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146), each on a plan that includes the connection.
 
 ## What each says about Pipedrive
 
@@ -13,6 +13,7 @@
 | [Bigly Sales](https://aireceptionists.cc/receptionists/bigly-sales) | $179 | Direct | "Works with the CRM you already run: HubSpot, Salesforce, Zoho CRM, Pipedrive, GoHighLevel, monday CRM, Close, Follow Up Boss, Keap, ActiveCampaign, Freshsales, Dynamics 3" ([source](https://biglysales.com/crm-integrations/)) |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $184 | Direct | "Create deals, advance pipeline stages, and schedule follow-ups in Pipedrive after every call." ([source](https://callsphere.ai/integrations)) |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Direct | "Create Persons, Activities, and Deals in Pipedrive automatically from calls" ([source](https://www.marlie.ai/integrations)) |
+| [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | Direct | "Pipedrive" ([source](https://www.futurocorp.com/about/futuro-agent-tools-and-integrations)) |
 | [Zeeg](https://aireceptionists.cc/receptionists/zeeg) | $239 | Direct | "Every call, booking and form lands on the contact, synced with HubSpot, Pipedrive and Salesforce." ([source](https://zeeg.me/en/about-us)) |
 | [Leadlock](https://aireceptionists.cc/receptionists/leadlock) | $259 | Direct | "Pipedrive ... work out of the box." ([source](https://www.leadlock.ai/about)) |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | Direct | "Pipedrive Integration: Add Inbound Calls as Deals and" ([source](https://www.myaifrontdesk.com/platform/ai-crm/pipedrive-integration)) |
@@ -30,9 +31,8 @@
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "Pipedrive Integration / AI Sales Pipeline Automation" ([source](https://agentzap.ai/integrations/pipedrive)) |
 | [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $707 | Direct | "Pipedrive New leads and bookings go to Pipedrive Direct connection Growth" ([source](https://frontivo.io/integrations)) |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "Pipedrive Integration: Callers Into the Pipeline" ([source](https://www.abby.com/integration/pipedrive/)) |
-| [AnswerConnect](https://aireceptionists.cc/receptionists/answerconnect) | Quote only | Direct | "Pipedrive / Unlock more time, deliver a faster sales pipeline" ([source](https://www.answerconnect.com/integrations)) |
 
-Also: AnswerFirst, AnswerForce, ElevenLabs Agents, JustCall, KrispCall, LeadTruffle, LEX Reception, Lindy, Phonely, PupPilot, Synthflow, WeLoveJoe (Joe), AI-Receptionist.com (Zapier), Aira (Zapier), Beside (Zapier), RingReady (Zapier), Upfirst (Zapier), Viva AI (Zapier), Aircall AI Receptionist, AnswerNet, Call Agent AI, CloudTalk AI Receptionist, LumiTalk, OutboundCalls.ai, Retell AI and Voicecon.
+Also: AnswerConnect, AnswerFirst, AnswerForce, Carly, ElevenLabs Agents, JustCall, KrispCall, LeadTruffle, LEX Reception, Lindy, Phonely, PupPilot, Synthflow, WeLoveJoe (Joe), MapleVoice (API), AI-Receptionist.com (Zapier), Aira (Zapier), Beside (Zapier), RingReady (Zapier), Upfirst (Zapier), Viva AI (Zapier), Aircall AI Receptionist, AnswerNet, Ask Benny, Call Agent AI, CloudTalk AI Receptionist, Dapta, dolfyn, LumiTalk, OnceHub, Open.cx, OutboundCalls.ai, Retell AI, SEEB AI and Voicecon.
 
 ## Before you pay
 

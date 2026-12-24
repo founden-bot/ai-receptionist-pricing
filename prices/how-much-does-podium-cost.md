@@ -18,7 +18,7 @@ What 300 calls a month cost at Podium cannot be worked out from its pages. The 5
 
 ### Does Podium have an AI receptionist?
 
-Yes: AI Employee. It answers and books by phone, text and chat for local businesses. Price: quoted by its sales team, as an add-on to any plan. [The same answer for 64 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: AI Employee. It answers and books by phone, text and chat for local businesses. Price: quoted by its sales team, as an add-on to any plan. [The same answer for 103 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### Does Podium have a free trial?
 
@@ -42,7 +42,7 @@ Podium names 5 trades on its own pages: dental offices, medical practices, med s
 
 ### What are the alternatives to Podium?
 
-161 other AI receptionists and answering services serve the same trades or any small business. Podium alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+207 other AI receptionists and answering services serve the same trades or any small business. Podium alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

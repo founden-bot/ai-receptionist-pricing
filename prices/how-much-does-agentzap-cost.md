@@ -47,7 +47,7 @@ AgentZap's lowest published plan, Starter, is $109 a month, $1,308 a year. At 30
 
 ### Is AgentZap cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, AgentZap's lowest plan comes to $633 a month on its published prices. Of the 69 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 64 cost less (the lowest, RingReady, $39) and 5 cost more. Across every kind of product, 100 of 112 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AgentZap](https://aireceptionists.cc/receptionists/agentzap/alternatives).
+At 300 calls a month of about 3 minutes, AgentZap's lowest plan comes to $633 a month on its published prices. Of the 98 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 91 cost less (the lowest, RingReady, $39) and 7 cost more. Across every kind of product, 129 of 144 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AgentZap](https://aireceptionists.cc/receptionists/agentzap/alternatives).
 
 ### Is AgentZap or Frontivo.io cheaper?
 
@@ -83,7 +83,7 @@ AgentZap names 38 trades on its own pages: dental offices, medical practices, me
 
 ### What are the alternatives to AgentZap?
 
-175 other AI receptionists and answering services serve the same trades or any small business. AgentZap alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+245 other AI receptionists and answering services serve the same trades or any small business. AgentZap alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

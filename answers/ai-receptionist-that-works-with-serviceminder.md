@@ -1,6 +1,6 @@
-# AI receptionists that work with ServiceMinder: 4 compared by monthly bill (December 2026)
+# AI receptionists that work with ServiceMinder: 5 compared by monthly bill (December 2026)
 
-**Short answer.** 4 AI receptionists and answering services say on their own pages that they connect to ServiceMinder, all of them directly.
+**Short answer.** 5 AI receptionists and answering services say on their own pages that they connect to ServiceMinder, all of them directly.
 
 ## What each says about ServiceMinder
 
@@ -10,6 +10,7 @@
 | [AnswerForce](https://aireceptionists.cc/receptionists/answerforce) | Quote only | Direct | "Update contacts with call and chat summaries." ([source](https://www.answerforce.com/integrations)) |
 | [Hatch](https://aireceptionists.cc/receptionists/hatch) | Quote only | Direct | "Hatch Now Integrates with ServiceMinder CRM" ([source](https://www.usehatchapp.com/blog/hatch-serviceminder-integration)) |
 | [LeadTruffle](https://aireceptionists.cc/receptionists/leadtruffle) | Quote only | Direct | "Send contact and lead details to ServiceMinder for your service business." ([source](https://www.leadtruffle.co/integrations/)) |
+| [VoiceValet](https://aireceptionists.cc/receptionists/voicevalet) | Quote only | Direct | "Serviceminder Field service How it works with Serviceminder" ([source](https://voicevalet.ai/integrations)) |
 
 ## Before you pay
 

@@ -10,7 +10,7 @@ What 300 calls a month cost at Adit cannot be worked out from its pages. The 5 t
 | --- | ---: | --- |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Dentrix, Open Dental, Curve Dental |
 | [Dentina](https://aireceptionists.cc/receptionists/dentina) | $299 | Open Dental, Dentrix, Dentrix Ascend, Eaglesoft |
-| [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) | $350 | Dentrix Ascend, Open Dental, Eaglesoft, Dentrix |
+| [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) | $350 | Dentrix Ascend, Cloud 9, Open Dental, Eaglesoft |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Dentrix, Dentrix Ascend, Eaglesoft, Open Dental |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Dentrix, Eaglesoft, Open Dental, Curve Dental |
 
@@ -18,7 +18,7 @@ What 300 calls a month cost at Adit cannot be worked out from its pages. The 5 t
 
 ### Does Adit have an AI receptionist?
 
-Yes: AI Front Desk. It answers after-hours and missed calls for dental, eye care and chiropractic offices and books the appointment. Price: quoted by its sales team. [The same answer for 64 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: AI Front Desk. It answers after-hours and missed calls for dental, eye care and chiropractic offices and books the appointment. Price: quoted by its sales team. [The same answer for 103 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### Does Adit have a free trial?
 
@@ -34,7 +34,7 @@ Adit's pages say nothing specific about urgent or emergency calls. Ask in the de
 
 ### What does Adit integrate with?
 
-Adit says it connects to AbelDent, Carestream Dental, ClearDent, Cloud9 Software, Crystal, Curve Dental, Denticon, Dentrix, Dentrix Ascend, Dolphin Management, Eaglesoft, EasyDental and 3 more, according to its own pages (read Nov 30, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Adit says it connects to AbelDent, Carestream Dental, ClearDent, Cloud 9, Crystal, Curve Dental, Denticon, Dentrix, Dentrix Ascend, Dolphin Management, Eaglesoft, EasyDental and 3 more, according to its own pages (read Nov 30, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Adit for?
 
@@ -42,7 +42,7 @@ Adit names 2 trades on its own pages: dental offices and chiropractors.
 
 ### What are the alternatives to Adit?
 
-135 other AI receptionists and answering services serve the same trades. Adit alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+164 other AI receptionists and answering services serve the same trades. Adit alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

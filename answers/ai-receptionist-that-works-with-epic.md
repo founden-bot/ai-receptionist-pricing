@@ -1,6 +1,6 @@
-# AI receptionists that work with Epic: 12 compared by monthly bill (December 2026)
+# AI receptionists that work with Epic: 18 compared by monthly bill (December 2026)
 
-**Short answer.** 12 AI receptionists and answering services say on their own pages that they connect to Epic, 6 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) ($298), [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389) and [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450), each on a plan that includes the connection.
+**Short answer.** 18 AI receptionists and answering services say on their own pages that they connect to Epic, 8 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) ($298), [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389) and [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450), each on a plan that includes the connection.
 
 ## What each says about Epic
 
@@ -10,10 +10,12 @@
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Direct | "T Tab32 A Adit E Epic E eClinicalWorks" ([source](https://buzzwisely.com/integrations)) |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Direct | "Epic Healthcare EHR workflows for practices and systems on Epic." ([source](https://www.lippy.ai/integrations)) |
 | [Dialpad](https://aireceptionists.cc/receptionists/dialpad) | Quote only | Direct | "For hospitals and health systems on Epic, Dialpad now embeds directly into Epic Hyperdrive and Epic Cheers through the NovelVox CTI Connector" ([source](https://www.dialpad.com/blog/ehr-integration-that-transforms-patient-communication/)) |
+| [Echo Booking](https://aireceptionists.cc/receptionists/echo-booking) | Quote only | Direct | "Echo for Epic" ([source](https://www.echobooking.com/integrations)) |
+| [Luma Health](https://aireceptionists.cc/receptionists/luma-health) | Quote only | Direct | "Luma extends Epic to keep documents, patient access, and patient demand flowing" ([source](https://www.lumahealth.io/platform/integrations/epic)) |
 | [OpenCall.ai](https://aireceptionists.cc/receptionists/opencall-ai) | Quote only | Direct | "Epic athenahealth eClinicalWorks NextGen ModMed Nextech MedEvolve" ([source](https://opencall.ai/)) |
 | [PolyAI](https://aireceptionists.cc/receptionists/polyai) | Quote only | Direct | "Enterprise adds Epic, Cerner, and other EMRs, NICE CXone, Five9, Genesys, and custom integrations." ([source](https://poly.ai/pricing)) |
 
-Also: 9th Island AI (Nova), MAP Communications, MedReception AI, NeverClosed.AI, Retell AI and SoundHound Smart Answering.
+Also: 9th Island AI (Nova), FlowHealth, MAP Communications, MedReception AI, NeverClosed.AI, Retell AI, SoundHound Smart Answering, Stable, Sully and VoxHealth.
 
 ## Before you pay
 

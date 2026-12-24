@@ -38,7 +38,7 @@ Revmo names 6 trades on its own pages: medical practices, home service businesse
 
 ### What are the alternatives to Revmo?
 
-160 other AI receptionists and answering services serve the same trades or any small business. Revmo alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+212 other AI receptionists and answering services serve the same trades or any small business. Revmo alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -47,7 +47,7 @@ InstantResponse.AI's lowest published plan, Starter, is $99 a month, $1,188 a ye
 
 ### Is InstantResponse.AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, InstantResponse.AI's lowest plan comes to $990 a month on its published prices. Of the 66 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 65 cost less (the lowest, RingReady, $39) and 1 cost more. Across every kind of product, 99 of 107 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than InstantResponse.AI](https://aireceptionists.cc/receptionists/instantresponse-ai/alternatives).
+At 300 calls a month of about 3 minutes, InstantResponse.AI's lowest plan comes to $990 a month on its published prices. Of the 88 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 87 cost less (the lowest, RingReady, $39) and 1 cost more. Across every kind of product, 123 of 131 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than InstantResponse.AI](https://aireceptionists.cc/receptionists/instantresponse-ai/alternatives).
 
 ### Is InstantResponse.AI or Bland AI cheaper?
 
@@ -75,7 +75,7 @@ InstantResponse.AI names 16 trades on its own pages: dental offices, HVAC contra
 
 ### What are the alternatives to InstantResponse.AI?
 
-167 other AI receptionists and answering services serve the same trades or any small business. InstantResponse.AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+216 other AI receptionists and answering services serve the same trades or any small business. InstantResponse.AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

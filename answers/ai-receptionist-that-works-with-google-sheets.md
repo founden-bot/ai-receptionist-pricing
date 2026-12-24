@@ -1,6 +1,6 @@
-# AI receptionists that work with Google Sheets: 45 compared by monthly bill (December 2026)
+# AI receptionists that work with Google Sheets: 54 compared by monthly bill (December 2026)
 
-**Short answer.** 45 AI receptionists and answering services say on their own pages that they connect to Google Sheets, 19 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) ($69) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), each on a plan that includes the connection.
+**Short answer.** 54 AI receptionists and answering services say on their own pages that they connect to Google Sheets, 21 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) ($69) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), each on a plan that includes the connection.
 
 ## What each says about Google Sheets
 
@@ -9,10 +9,12 @@
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Direct | "Integrations: Automation 4. Google Sheets" ([source](https://skipcalls.com/)) |
 | [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $69 | Direct | "Lead Sync & Integrations: Google Sheets, Zapier, API & Ads / MooseCRM" ([source](https://moosecrm.com/integrations)) |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Direct | "Google Sheets Push call logs and outcomes to a live spreadsheet for reporting and automations" ([source](https://www.withallo.com/integrations)) |
+| [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | Direct | "Google Sheets" ([source](https://globcall.com/ai-receptionist)) |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | Direct | "Send real-time call data to Slack, Trello, Google Sheets, Zapier, Make, or any tool with an API." ([source](https://callagentai.com/integrations)) |
 | [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | Direct | "Team and documents Slack, Microsoft Teams, Gmail, Notion, Jira, Google Sheets" ([source](https://echocall.de/en/integration)) |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Direct | "Google Sheets Data & Spreadsheet Integration Every Call Automatically Logged to Google Sheets" ([source](https://www.marlie.ai/integrations/google-sheets)) |
 | [OutboundCalls.ai](https://aireceptionists.cc/receptionists/outboundcalls-ai) | $234 | Direct | "Integrate OutboundCalls.ai with Google Sheets" ([source](https://outboundcalls.ai/integrations/google-sheets)) |
+| [HelloSetter](https://aireceptionists.cc/receptionists/hellosetter) | $297 | Direct | "Website forms and Google Sheets" ([source](https://www.hellosetter.com/features)) |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Direct | "Google Sheets Pre-built Append call data, leads, and bookings to a Google Sheet in real time." ([source](https://www.lippy.ai/integrations)) |
 | [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) | $530 | Direct | "Google Sheets Integration / Moneypenny UK" ([source](https://www.moneypenny.com/uk/resources/integrations/google-sheets)) |
 | [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $707 | Direct | "Google Sheets Every new lead and booking in a sheet Direct connection Every plan" ([source](https://frontivo.io/integrations)) |
@@ -26,7 +28,7 @@
 | [Solvea](https://aireceptionists.cc/receptionists/solvea) | Quote only | Direct | "Google Sheets: data lookup and interaction logging" ([source](https://solvea.cx/integrations)) |
 | [WeLoveJoe (Joe)](https://aireceptionists.cc/receptionists/welovejoe) | Quote only | Direct | "Google Sheets One row per enquiry, booking or lead, in the sheet your reports already use, and prices read straight from it." ([source](https://welovejoe.com/integration)) |
 
-Also: Sharrk (API), AI-Receptionist.com (Zapier), Aira (Zapier), Aloware (Zapier), AnswerForce (Zapier), Answering Service Care (Zapier), Beside (Zapier), echowin (Zapier), Go Answer (Zapier), InstantResponse.AI (Zapier), Intercom Fin Voice (Zapier), Jodie (Zapier), JustCall (Zapier), KrispCall (Zapier), My AI Front Desk (Zapier), NuTalk (Zapier), OnCrew (Zapier), Retell AI (Zapier), RingReady (Zapier), Ruby (Zapier), SignpostAI (Zapier), Smith.ai (Zapier), Synthflow (Zapier), Upfirst (Zapier), CaseGen.ai and Voicecon.
+Also: Sharrk (API), AI-Receptionist.com (Zapier), Aira (Zapier), Aloware (Zapier), AnswerForce (Zapier), Answering Service Care (Zapier), Beside (Zapier), echowin (Zapier), Go Answer (Zapier), InstantResponse.AI (Zapier), Intercom Fin Voice (Zapier), Jodie (Zapier), JustCall (Zapier), KrispCall (Zapier), My AI Front Desk (Zapier), NuTalk (Zapier), OnCrew (Zapier), Retell AI (Zapier), RingReady (Zapier), Ruby (Zapier), SignpostAI (Zapier), Smith.ai (Zapier), Synthflow (Zapier), Tinylawn (Zapier), Upfirst (Zapier), Ask Benny, CaseGen.ai, dolfyn, EverAnswer, OnceHub, SEEB AI, ServiceAgent and Voicecon.
 
 ## Before you pay
 

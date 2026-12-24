@@ -11,8 +11,8 @@ What 300 calls a month cost at SoundHound Smart Answering cannot be worked out f
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Mindbody, Square Appointments, OpenTable, Toast |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Square Appointments, Square |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Mindbody, Square Appointments, OpenTable, Toast |
+| [Merrows](https://aireceptionists.cc/receptionists/merrows) | $441 | Mindbody, Square, Toast, Shopify |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Square, Mindbody, Square Appointments |
-| [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Mindbody, Square Appointments, Square |
 
 ## More about SoundHound Smart Answering
 
@@ -34,7 +34,7 @@ SoundHound Smart Answering names 3 trades on its own pages: medical practices, r
 
 ### What are the alternatives to SoundHound Smart Answering?
 
-143 other AI receptionists and answering services serve the same trades or any small business. SoundHound Smart Answering alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+186 other AI receptionists and answering services serve the same trades or any small business. SoundHound Smart Answering alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

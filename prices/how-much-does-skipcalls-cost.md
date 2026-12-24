@@ -44,7 +44,7 @@ SkipCalls' lowest published plan, Starter, is $30 a month, $360 a year; billed a
 
 ### Is SkipCalls cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, SkipCalls' lowest plan comes to $50 a month on its published prices. Of the 72 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, RingReady, $39) and 69 cost more. Across every kind of product, 4 of 115 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than SkipCalls](https://aireceptionists.cc/receptionists/skipcalls/alternatives).
+At 300 calls a month of about 3 minutes, SkipCalls' lowest plan comes to $50 a month on its published prices. Of the 98 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, RingReady, $39) and 95 cost more. Across every kind of product, 4 of 144 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than SkipCalls](https://aireceptionists.cc/receptionists/skipcalls/alternatives).
 
 ### Is SkipCalls or My AI Front Desk cheaper?
 
@@ -84,7 +84,7 @@ SkipCalls names 28 trades on its own pages: dental offices, HVAC contractors, pl
 
 ### What are the alternatives to SkipCalls?
 
-182 other AI receptionists and answering services serve the same trades or any small business. SkipCalls alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+245 other AI receptionists and answering services serve the same trades or any small business. SkipCalls alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

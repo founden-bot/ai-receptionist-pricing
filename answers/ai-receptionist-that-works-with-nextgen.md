@@ -1,6 +1,6 @@
-# AI receptionists that work with NextGen: 7 compared by monthly bill (December 2026)
+# AI receptionists that work with NextGen: 17 compared by monthly bill (December 2026)
 
-**Short answer.** 7 AI receptionists and answering services say on their own pages that they connect to NextGen, 5 of them directly. For 300 calls a month, the lowest bills among the direct ones are [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633) and [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) ($995), each on a plan that includes the connection.
+**Short answer.** 17 AI receptionists and answering services say on their own pages that they connect to NextGen, 8 of them directly. For 300 calls a month, the lowest bills among the direct ones are [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633) and [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) ($995), each on a plan that includes the connection. NextGen Healthcare sells an AI receptionist of its own, NextGen Navigator. NextGen Navigator, built with Luma Health, answers patients' calls in English and Spanish and passes them to a person when needed.
 
 ## What each says about NextGen
 
@@ -9,10 +9,13 @@
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Direct | "OH Oracle Health N NextGen D DrChrono" ([source](https://buzzwisely.com/integrations)) |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "NextGen Healthcare AI receptionist for NextGen Healthcare medical practices." ([source](https://agentzap.ai/integrations)) |
 | [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $995 | Direct | "NextGen Live AI Receptionist for NextGen Practices" ([source](https://www.medreception.ai/integrations)) |
+| [Echo Booking](https://aireceptionists.cc/receptionists/echo-booking) | Quote only | Direct | "Echo for NextGen Office" ([source](https://www.echobooking.com/integrations)) |
 | [KickCall](https://aireceptionists.cc/receptionists/kickcall) | Quote only | Direct | "NextGen Office EHR AI Voice Receptionist for NextGen Office EHR Users Healthcare Software Live" ([source](https://www.kickcall.ai/integrations)) |
+| [Luma Health](https://aireceptionists.cc/receptionists/luma-health) | Quote only | Direct | "Luma and NextGen Healthcare have a strategic alliance that brings Luma-powered patient engagement capabilities directly into NextGen Enterprise." ([source](https://www.lumahealth.io/platform/partners)) |
 | [OpenCall.ai](https://aireceptionists.cc/receptionists/opencall-ai) | Quote only | Direct | "Epic athenahealth eClinicalWorks NextGen ModMed" ([source](https://opencall.ai/)) |
+| [VoxyHealth](https://aireceptionists.cc/receptionists/voxyhealth) | Quote only | Direct | "Integrates with athenahealth eClinicalWorks Veradigm NextGen EZ-CAP" ([source](https://www.voxyhealth.ai/partners/)) |
 
-Also: Hello Patient and Newo.ai.
+Also: Aida, Assort Health, FlowHealth, GetHelpdesk.AI, Hello Patient, MedPhone, Newo.ai, Stable and Sully.
 
 ## Before you pay
 

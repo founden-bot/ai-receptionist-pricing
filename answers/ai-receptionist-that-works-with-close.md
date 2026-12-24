@@ -1,6 +1,6 @@
-# AI receptionists that work with Close: 16 compared by monthly bill (December 2026)
+# AI receptionists that work with Close: 18 compared by monthly bill (December 2026)
 
-**Short answer.** 16 AI receptionists and answering services say on their own pages that they connect to Close, 14 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Bigly Sales](https://aireceptionists.cc/receptionists/bigly-sales) ($179) and [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199), each on a plan that includes the connection.
+**Short answer.** 18 AI receptionists and answering services say on their own pages that they connect to Close, 15 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Bigly Sales](https://aireceptionists.cc/receptionists/bigly-sales) ($179) and [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199), each on a plan that includes the connection.
 
 ## What each says about Close
 
@@ -9,6 +9,7 @@
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Direct | "Log every call and text on the right Close lead as a native activity, with the AI summary, the tags and a link to the call" ([source](https://www.withallo.com/integrations)) |
 | [Bigly Sales](https://aireceptionists.cc/receptionists/bigly-sales) | $179 | Direct | "Works with the CRM you already run HubSpot Salesforce Zoho CRM Pipedrive GoHighLevel monday CRM Close Follow Up Boss" ([source](https://biglysales.com/crm-integrations/)) |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Direct | "Auto-create Close Leads and Activities for high-velocity inside sales teams" ([source](https://www.marlie.ai/integrations)) |
+| [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | Direct | "Close.com" ([source](https://www.futurocorp.com/about/futuro-agent-tools-and-integrations)) |
 | [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) | $239 | Direct | "Connect Close CRM for seamless calls and SMS. Sync data, track performance, and boost sales efficiency." ([source](https://www.cloudtalk.io/integrations/)) |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Direct | "Inside sales teams use it with NEXT and XBert AI to find leads, log calls, check busy times, and create follow-up tasks." ([source](https://www.nextiva.com/integrations)) |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Direct | "ZC Zoho CRM C Copper C Close F Freshsales" ([source](https://buzzwisely.com/integrations)) |
@@ -21,7 +22,7 @@
 | [Lindy](https://aireceptionists.cc/receptionists/lindy) | Quote only | Direct | "Close Integration - AI Employee for Close" ([source](https://www.lindy.ai/integrations/close)) |
 | [Phonely](https://aireceptionists.cc/receptionists/phonely) | $195 | Direct | "CRM / Close / Learn More" ([source](https://www.phonely.ai/integration)) |
 
-Also: AI-Receptionist.com (Zapier) and Aira (Zapier).
+Also: MapleVoice (API), AI-Receptionist.com (Zapier) and Aira (Zapier).
 
 ## Before you pay
 

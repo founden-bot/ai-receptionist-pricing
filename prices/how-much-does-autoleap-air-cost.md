@@ -41,7 +41,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does AutoLeap have an AI receptionist?
 
-Yes: AutoLeap AIR. It answers the phone for auto repair, tire and body shops. Price: $99 a month with 200 calls, then $0.75 a call. [The same answer for 64 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: AutoLeap AIR. It answers the phone for auto repair, tire and body shops. Price: $99 a month with 200 calls, then $0.75 a call. [The same answer for 103 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does AutoLeap AIR cost a year?
 
@@ -49,7 +49,7 @@ AutoLeap AIR's lowest published plan, Starter, is $99 a month, $1,188 a year. At
 
 ### Is AutoLeap AIR cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, AutoLeap AIR's lowest plan comes to $174 a month on its published prices. Of the 1 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 0 cost less and 1 cost more. Across every kind of product, 30 of 93 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AutoLeap AIR](https://aireceptionists.cc/receptionists/autoleap-air/alternatives).
+At 300 calls a month of about 3 minutes, AutoLeap AIR's lowest plan comes to $174 a month on its published prices. Of the 1 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 0 cost less and 1 cost more. Across every kind of product, 34 of 108 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AutoLeap AIR](https://aireceptionists.cc/receptionists/autoleap-air/alternatives).
 
 ### Is AutoLeap AIR or AgentZap cheaper?
 
@@ -81,7 +81,7 @@ AutoLeap AIR names one trade on its own pages: auto repair shops.
 
 ### What are the alternatives to AutoLeap AIR?
 
-125 other AI receptionists and answering services serve the same trades. AutoLeap AIR alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+149 other AI receptionists and answering services serve the same trades. AutoLeap AIR alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

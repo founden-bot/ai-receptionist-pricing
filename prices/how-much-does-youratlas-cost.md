@@ -41,7 +41,7 @@ YourAtlas (Atlas)'s lowest published plan, AI Sales Department (self-serve), is 
 
 ### Is YourAtlas (Atlas) cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, YourAtlas (Atlas)'s lowest plan comes to $499 a month on its published prices. Of the 58 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 50 cost less (the lowest, RingReady, $39) and 8 cost more. Across every kind of product, 79 of 97 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than YourAtlas (Atlas)](https://aireceptionists.cc/receptionists/youratlas/alternatives).
+At 300 calls a month of about 3 minutes, YourAtlas (Atlas)'s lowest plan comes to $499 a month on its published prices. Of the 71 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 62 cost less (the lowest, RingReady, $39) and 9 cost more. Across every kind of product, 93 of 112 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than YourAtlas (Atlas)](https://aireceptionists.cc/receptionists/youratlas/alternatives).
 
 ### Is YourAtlas (Atlas) or AgentZap cheaper?
 
@@ -73,7 +73,7 @@ YourAtlas (Atlas) names one trade on its own pages: home service businesses. It 
 
 ### What are the alternatives to YourAtlas (Atlas)?
 
-138 other AI receptionists and answering services serve the same trades or any small business. YourAtlas (Atlas) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+166 other AI receptionists and answering services serve the same trades or any small business. YourAtlas (Atlas) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

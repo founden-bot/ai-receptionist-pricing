@@ -1,20 +1,23 @@
-# AI receptionists that work with Vagaro: 12 compared by monthly bill (December 2026)
+# AI receptionists that work with Vagaro: 17 compared by monthly bill (December 2026)
 
-**Short answer.** 12 AI receptionists and answering services say on their own pages that they connect to Vagaro, 7 of them directly. For 300 calls a month, the lowest bills among the direct ones are [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299) and [LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai) ($400), each on a plan that includes the connection.
+**Short answer.** 17 AI receptionists and answering services say on their own pages that they connect to Vagaro, 10 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Zolie](https://aireceptionists.cc/receptionists/zolie) ($149), [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150) and [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200), each on a plan that includes the connection.
 
 ## What each says about Vagaro
 
 | Receptionist | 300 calls a month | Connection | In its own words |
 | --- | ---: | --- | --- |
+| [Zolie](https://aireceptionists.cc/receptionists/zolie) | $149 | Direct | "Live availability on Square, Wix, GlossGenius, Boulevard, Vagaro & more - booked before the caller hangs up." ([source](https://getzolie.com/)) |
 | [CallPad](https://aireceptionists.cc/receptionists/callpad) | $150 | Direct | "Zenoti, Vagaro, Meevo and Cliniko connect through the business's own API key, and Square works on Square's free plan." ([source](https://www.callpad.ai/post/callpad-pricing-limits-and-integrations)) |
+| [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | Direct | "Vagaro" ([source](https://www.futurocorp.com/about/futuro-agent-tools-and-integrations)) |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $299 | Direct | "Vagaro Salon, spa, and fitness booking software" ([source](https://www.getnextphone.com/integrations)) |
 | [LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai) | $400 | Direct | "Vagaro Integration / LegalClerk.ai" ([source](https://legalclerk.ai/integrations/vagaro-ai-legal-answering-workflow-integration)) |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Direct | "Vagaro Salon and spa scheduling with Vagaro." ([source](https://www.lippy.ai/integrations)) |
 | [BookingBee](https://aireceptionists.cc/receptionists/bookingbee) | $766 | Direct | "Vagaro / Salon / Spa / BookingBee answers every call and books appointments directly into your Vagaro calendar." ([source](https://www.bookingbee.ai/integrations)) |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "Vagaro / Calendar & Scheduling" ([source](https://www.abby.com/integrations/)) |
 | [Lucent](https://aireceptionists.cc/receptionists/lucent) | Quote only | Direct | "Routine consultations book straight into Boulevard, Vagaro, Zenoti, Mangomint, Jane, Pabau, Aesthetic Record or any booking platform you already use" ([source](https://lucent.beauty/instagram-dm-assistant)) |
+| [VoiceValet](https://aireceptionists.cc/receptionists/voicevalet) | Quote only | Direct | "Vagaro Beauty & wellness" ([source](https://voicevalet.ai/integrations)) |
 
-Also: Upfirst (Zapier), AgentZap, BuzzWisely, Frontivo.io and NeverClosed.AI.
+Also: Upfirst (Zapier), AgentZap, AutoRev, BuzzWisely, Frontivo.io, Hailey and NeverClosed.AI.
 
 ## Before you pay
 

@@ -1,0 +1,43 @@
+# How much does FlowHealth cost? What it publishes, and who shows a price (December 2026)
+
+**Short answer.** FlowHealth is an AI receptionist. It does not publish its prices. Read on flowhealth.ai, Dec 24, 2026.
+
+## Closest ones with a price you can work out
+
+What 300 calls a month cost at FlowHealth cannot be worked out from its pages. The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | athenahealth, eClinicalWorks, ModMed |
+| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | athenahealth, eClinicalWorks, ModMed |
+| [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | ModMed, eClinicalWorks, athenahealth, DrChrono |
+| [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | athenahealth, DrChrono, eClinicalWorks, ModMed |
+| [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $995 | ModMed, eClinicalWorks, athenahealth |
+
+## More about FlowHealth
+
+### Does FlowHealth have a free trial?
+
+The pages of FlowHealth we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Is FlowHealth HIPAA compliant?
+
+FlowHealth calls itself HIPAA compliant, but the pages we read do not say it signs a business associate agreement (BAA). As we read it: "HIPAA-compliant infrastructure, encrypted calls, and audit trails". Ask for the BAA in writing, and which plan it comes with, before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### What does FlowHealth integrate with?
+
+FlowHealth says it connects to athenahealth, ModMed, Nextech, eClinicalWorks, DrChrono, Azalea Health, NextGen, AdvancedMD, Tebra, Greenway, Epic, according to its own pages (read Dec 24, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+
+### What kinds of business is FlowHealth for?
+
+FlowHealth names 3 trades on its own pages: medical practices, med spas and therapists and counselors.
+
+### What are the alternatives to FlowHealth?
+
+174 other AI receptionists and answering services serve the same trades. FlowHealth alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for FlowHealth, with its trial and any reader offer: [aireceptionists.cc/receptionists/flowhealth](https://aireceptionists.cc/receptionists/flowhealth). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

@@ -1,6 +1,6 @@
-# AI receptionists that work with Zapier: 92 compared by monthly bill (December 2026)
+# AI receptionists that work with Zapier: 111 compared by monthly bill (December 2026)
 
-**Short answer.** 92 AI receptionists and answering services say on their own pages that they connect to Zapier, 49 of them directly. For 300 calls a month, the lowest bills among the direct ones are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50) and [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) ($69), each on a plan that includes the connection.
+**Short answer.** 111 AI receptionists and answering services say on their own pages that they connect to Zapier, 55 of them directly. For 300 calls a month, the lowest bills among the direct ones are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50) and [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) ($69), each on a plan that includes the connection.
 
 ## What each says about Zapier
 
@@ -20,19 +20,19 @@
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $199 | Direct | "Use Jodie's Zapier app to send each call to thousands of other apps." ([source](https://heyjodie.com/en-us/integrations/)) |
 | [Reception](https://aireceptionists.cc/receptionists/reception-ai) | $199 | Direct | "Google Calendar, Calendly, Zapier, webhooks, custom MCP servers, and bringing your own Twilio or SIP trunk are on every plan, including the free trial." ([source](https://www.reception.ai/pricing)) |
 | [Bookipi AI Receptionist](https://aireceptionists.cc/receptionists/bookipi-ai-receptionist) | $200 | Direct | "You can choose triggers such as 'New Call' or 'Booking Complete' to initiate workflows in your connected apps." ([source](https://bookipi.com/guides/how-to-connect-zapier-with-bookipi-ai-receptionist/)) |
+| [Voka AI](https://aireceptionists.cc/receptionists/voka-ai) | $203 | Direct | "Voka AI has official apps for Zapier, Make and n8n, so a finished call can update your CRM, a spreadsheet or a team channel." ([source](https://vokaai.com/integrations)) |
 | [Zeeg](https://aireceptionists.cc/receptionists/zeeg) | $239 | Direct | "Zapier" ([source](https://zeeg.me/en/pricing)) |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | Direct | "Trigger Zaps from new calls, SMS, leads, or appointments - connect to 5,000+ apps." ([source](https://www.myaifrontdesk.com/integrations)) |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Direct | "Works with your favorite tools and platforms: Salesforce HubSpot Zendesk Microsoft Teams Google Workspace Zapier Zoho ServiceNow" ([source](https://www.nextiva.com/products/xbert.html)) |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $299 | Direct | "Zapier, Make, webhooks & API: 8,000+ apps" ([source](https://www.getnextphone.com/pricing)) |
 | [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $349 | Direct | "3rd-party integrations via Zapier/Make" ([source](https://dialzara.com/pricing)) |
+| [VoiceController](https://aireceptionists.cc/receptionists/voicecontroller) | $359 | Direct | "VoiceController integrates with hundreds of apps via our API and Zapier connections" ([source](https://voicecontroller.ai/ai-answering-marine)) |
+| [SEEB AI](https://aireceptionists.cc/receptionists/seeb-ai) | $395 | Direct | "Plus 9,000+ apps via Zapier." ([source](https://seeb.ai/pricing/)) |
 | [Aloware](https://aireceptionists.cc/receptionists/aloware) | $449 | Direct | "Native Zapier integration for workflow automation." ([source](https://aloware.com/integrations)) |
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | Direct | "Connect Smith.ai's Virtual Receptionists to Zapier" ([source](https://smith.ai/integrates-with/zapier)) |
 | [Answering Service Care](https://aireceptionists.cc/receptionists/answering-service-care) | $585 | Direct | "Zapier / API Reference / Answering Service Care" ([source](https://answeringservicecare.com/docs/api-reference/api-clients/zapier)) |
-| [Intercom Fin Voice](https://aireceptionists.cc/receptionists/intercom) | $598 | Direct | "Intercom + Zapier Integration (MCP) / Intercom" ([source](https://www.intercom.com/integrations/connectors/zapier)) |
-| [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "Zapier Connect 7,000+ apps." ([source](https://agentzap.ai/integrations)) |
-| [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "Zapier / AI & Automation" ([source](https://www.abby.com/integrations/)) |
 
-Also: Alert Communications, Alivo, AnswerConnect, AnswerForce, Bland AI, Botpress Voice, Boulevard AI Receptionist, Clerx, Dialpad, Goodcall, Hatch, Housecall Pro CSR AI, JustCall, KrispCall, Phonely, Retell AI, Ruby, SignpostAI, Synthflow, Twine, Vendasta AI Receptionist, Vida, WeLoveJoe (Joe), Workiz Genius Answering, Frontivo.io (API), AI-Receptionist.com (Zapier), Aira (Zapier), Allo AI Receptionist (Zapier), AnswerFirst (Zapier), Beside (Zapier), Bigly Sales (Zapier), BuzzWisely (Zapier), Call Agent AI (Zapier), CallSphere (Zapier), echowin (Zapier), ElevenLabs Agents (Zapier), Go Answer (Zapier), InstantResponse.AI (Zapier), Kate by Markate (Zapier) and LeadTruffle (Zapier) and 27 more.
+Also: Abby Connect, AgentZap, Alert Communications, Alivo, AnswerConnect, AnswerForce, Answering Legal, AutoRev, Bland AI, Botpress Voice, Boulevard AI Receptionist, Clerx, Dialpad, Goodcall, Hatch, Housecall Pro CSR AI, Intercom Fin Voice, JustCall, KrispCall, Phonely, Retell AI, Ruby, SignpostAI, SUPERAGENT AI, Synthflow, Twine, Vendasta AI Receptionist, Vida, WeLoveJoe (Joe), Workiz Genius Answering, Frontivo.io (API), HelloSetter (API), MapleVoice (API), AI-Receptionist.com (Zapier), Aira (Zapier), Allo AI Receptionist (Zapier), AnswerFirst (Zapier), Beside (Zapier), Bigly Sales (Zapier) and BuzzWisely (Zapier) and 46 more.
 
 ## Before you pay
 

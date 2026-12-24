@@ -1,16 +1,19 @@
-# AI receptionists that work with AppFolio: 5 compared by monthly bill (December 2026)
+# AI receptionists that work with AppFolio: 9 compared by monthly bill (December 2026)
 
-**Short answer.** 5 AI receptionists and answering services say on their own pages that they connect to AppFolio, 3 of them directly. For 300 calls a month, the lowest bills among the direct ones are [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) ($274) and [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450), each on a plan that includes the connection. AppFolio sells an AI receptionist of its own, Realm-X Receptionist Performer. It answers a property manager's calls at any hour, handles simple questions and routes the rest. A second one, the Leasing Performer, talks with renters and books showings.
+**Short answer.** 9 AI receptionists and answering services say on their own pages that they connect to AppFolio, 6 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Property Answer AI](https://aireceptionists.cc/receptionists/property-answer-ai) ($199), [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) ($274) and [Super](https://aireceptionists.cc/receptionists/super) ($415), each on a plan that includes the connection. AppFolio sells an AI receptionist of its own, Realm-X Receptionist Performer. It answers a property manager's calls at any hour, handles simple questions and routes the rest. A second one, the Leasing Performer, talks with renters and books showings.
 
 ## What each says about AppFolio
 
 | Receptionist | 300 calls a month | Connection | In its own words |
 | --- | ---: | --- | --- |
+| [Property Answer AI](https://aireceptionists.cc/receptionists/property-answer-ai) | $199 | Direct | "AppFolio Connect AppFolio with Property Answer AI to sync tenant calls, owner inquiries, maintenance requests, and leasing activity automatically" ([source](https://propertyanswerai.com/integration)) |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | Direct | "AppFolio Unit availability, resident records, and maintenance requests stay current." ([source](https://www.myaifrontdesk.com/)) |
+| [Super](https://aireceptionists.cc/receptionists/super) | $415 | Direct | "Appfolio Empower your Super AI receptionist to create work orders and guest cards" ([source](https://www.hiresuper.com/integrations)) |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Direct | "AppFolio Leasing and resident workflows for AppFolio portfolios." ([source](https://www.lippy.ai/integrations)) |
+| [Haven](https://aireceptionists.cc/receptionists/haven) | Quote only | Direct | "WO-9002 opened in AppFolio" ([source](https://usehaven.ai/)) |
 | [LumiTalk](https://aireceptionists.cc/receptionists/lumitalk) | Quote only | Direct | "Connect LumiTalk to AppFolio and keep customer work moving." ([source](https://lumitalk.ai/integrations)) |
 
-Also: OnCrew (Zapier) and PATLive (Zapier).
+Also: Winston Ops (API), OnCrew (Zapier) and PATLive (Zapier).
 
 ## Before you pay
 

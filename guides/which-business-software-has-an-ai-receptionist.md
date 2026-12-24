@@ -1,6 +1,6 @@
-# Which phone systems and business software have an AI receptionist of their own? (64 checked)
+# Which phone systems and business software have an AI receptionist of their own? (103 checked)
 
-Of 64 phone companies and programs small businesses use, 48 have an AI that answers the business's calls and talks with the caller, 3 offer a partner's, 2 have announced one and 11 have none. A phone menu, voicemail transcripts or a website chatbot does not count. Read on each company's own pages by 2026-12-22.
+Of 103 phone companies and programs small businesses use, 62 have an AI that answers the business's calls and talks with the caller, 11 offer a partner's, 8 have announced one and 22 have none. A phone menu, voicemail transcripts or a website chatbot does not count. Read on each company's own pages by 2026-12-24.
 
 Type the one you use, and see which receptionists connect to it: [aireceptionists.cc/does-it-have-an-ai-receptionist](https://aireceptionists.cc/does-it-have-an-ai-receptionist). The same facts as a table: [built_in_receptionists.csv](../built_in_receptionists.csv).
 
@@ -164,6 +164,54 @@ No. Dentrix sends appointment reminders by text, email and voicemail, and its AI
 
 No. Open Dental's eServices send texts, reminders and confirmations. Its pages describe no AI that answers the phone. ([source](https://www.opendental.com/site/eservices.html))
 
+### Does SQUIRE have an AI receptionist?
+
+Yes, Operator. It answers the barbershop's calls at any hour, books from the live calendar, handles common questions and leaves your staff a summary. ([source](https://getsquire.com/business-edge/barbershop-software))
+
+### Does WellnessLiving have an AI receptionist?
+
+Yes, CAASI Phone Agent. It answers a studio's or gym's calls, books and cancels appointments and passes the caller to your staff when needed. ([source](https://www.wellnessliving.com/features/caasi/))
+
+### Does PushPress have an AI receptionist?
+
+No. PushPress's AI answers texts, Facebook, Instagram and web chat, not the gym's phone. ([source](https://help.pushpress.com/en/articles/8560858-grow-advanced-features-conversation-ai-general-overview))
+
+### Does eClinicalWorks have an AI receptionist?
+
+Yes, healow Genie. healow Genie, from eClinicalWorks itself, answers patients' calls around the clock, handles appointments and prescription requests, and passes the rest to your staff. ([source](https://www.eclinicalworks.com/))
+
+### Does athenahealth have an AI receptionist?
+
+Not yet: one is announced. athenahealth announced a virtual front desk assistant for incoming calls in February 2026, for the second half of the year. We found no page of its own that says it has started. ([source](https://www.athenahealth.com/about/press-releases/athenahealth-launches-agentic-patient-communication-tools))
+
+### Does DrChrono have an AI receptionist?
+
+Not yet: one is announced. FrontOffice+ answers patients' calls and books them into DrChrono. Selected practices have it now, and everyone else is promised it in early 2027. ([source](https://finviz.com/news/432445/as-ai-shifts-patient-expectations-drchrono-gives-independent-practices-a-health-systems-front-and-back-office))
+
+### Does NextGen Healthcare have an AI receptionist?
+
+Yes, NextGen Navigator. NextGen Navigator, built with Luma Health, answers patients' calls in English and Spanish and passes them to a person when needed. ([source](https://www.nextgen.com/company/newsroom/press-release/NextGen-Healthcare-Introduces-NextGen-Navigator-an-AI-Customer-Service-Agent-Designed-to-Reduce))
+
+### Does AdvancedMD have an AI receptionist?
+
+Not its own: through a partner, Acuity Health. AdvancedMD's marketplace offers other companies' receptionists. Acuity Health's answers calls, books in AdvancedMD's own schedule and checks insurance. ([source](https://www.advancedmd.com/integrations/marketplace/acuity-health/))
+
+### Does CareStack have an AI receptionist?
+
+Yes, VoiceStack AI Receptionist. VoiceStack is CareStack's own phone system for dental offices. Its AI receptionist answers every call, gives information and books appointments. ([source](https://voicestack.com/dental-phones/ai-receptionist))
+
+### Does Denticon have an AI receptionist?
+
+Not yet: one is announced. Its maker, Planet DDS, says its AI agents answer calls and that what an office can have differs by product. The agents it prices today phone patients: to confirm, to rebook and to recall. ([source](https://www.planetdds.com/))
+
+### Does Curve Dental have an AI receptionist?
+
+Not yet: one is announced. Curve is testing its own phone system, Curve Voice, and plans to open it to customers in February 2027. The AI receptionist follows shortly after. ([source](https://www.dentistrytoday.com/curve-dental-to-launch-integrated-phone-system-curve-voice/))
+
+### Does ezyVet have an AI receptionist?
+
+Not its own: through a partner, Dodo. ezyVet lists Dodo, a separate service. It takes a vet clinic's calls and texts at any hour and reads and writes the records in ezyVet. ([source](https://www.ezyvet.com/integration/dodo))
+
 ## Home service, auto and property software
 
 ### Does Jobber have an AI receptionist?
@@ -226,6 +274,58 @@ Yes, Shop-Ware AI Receptionist. Quoted by its sales team. It helps an auto repai
 
 No. Tekmetric Phones shows who is calling and their repair orders, and runs on RingCentral. Tekmetric itself has no AI that answers, but RingCentral sells one. ([source](https://www.tekmetric.com/feature/phones))
 
+### Does JobNimbus have an AI receptionist?
+
+Yes, AssistAI. AssistAI answers a roofer's calls, nights and weekends included, schedules the appointment or takes a message, and notes it on the job in JobNimbus. ([source](https://support.jobnimbus.com/assistai))
+
+### Does AccuLynx have an AI receptionist?
+
+No. AccuLynx logs calls through its CallRail connection and turns them into leads. It does not answer them. ([source](https://acculynx.com/integrations/callrail/))
+
+### Does Shopmonkey have an AI receptionist?
+
+Yes, Concierge. Concierge picks up the repair shop's calls, finds or adds the customer, schedules the visit and saves the call with its transcript. ([source](https://www.shopmonkey.io/product/automotive-marketing/concierge))
+
+### Does SmartMoving have an AI receptionist?
+
+Yes, Smart Scout. It answers a moving company's sales calls day and night, several at once and in more than one language, and logs them in SmartMoving. Its plan holds 250 minutes, with a charge for more. ([source](https://help.smartmoving.com/en/articles/12241896-smart-scout-your-24-7-ai-sales-assistant))
+
+### Does Supermove have an AI receptionist?
+
+Yes, AI Voice Agents. It answers a moving company's calls around the clock, asks the questions a move needs and puts the lead in Supermove. ([source](https://www.supermove.com/))
+
+### Does Skimmer have an AI receptionist?
+
+Yes, AI Phone. $99 a month at its launch price, on top of a Skimmer plan. It answers a pool company's calls from its own customer and service-area details and writes down new leads. It can take every call or only the missed ones. ([source](https://www.getskimmer.com/lp/ai-phone))
+
+### Does FieldEdge have an AI receptionist?
+
+Not its own: through a partner, Free2Grow. FieldEdge connects to Free2Grow, a separate service whose AI answers calls at any hour and books the job in FieldEdge. ([source](https://fieldedge.com/news/fieldedge-announces-integration-with-free2grow-to-help-contractors-grow-revenue/))
+
+### Does Buildertrend have an AI receptionist?
+
+No. Buildertrend's AI writes updates for the homeowner and reads bills. It does not answer the phone. ([source](https://buildertrend.com/))
+
+### Does JobTread have an AI receptionist?
+
+No. JobTread's AI helps with budgets, formulas and forms. It does not answer the phone. ([source](https://www.jobtread.com/))
+
+### Does CompanyCam have an AI receptionist?
+
+No. CompanyCam's AI adds notes to job photos from your voice. It does not answer the phone. ([source](https://companycam.com/))
+
+### Does Buildium have an AI receptionist?
+
+Yes, Lumina AI Voice and Chat. Lumina answers renters who ask about a home, by voice and by chat, and sets up the tour. Its page speaks of new renters' questions, not of calls from tenants. ([source](https://www.buildium.com/features/property-lease-management/))
+
+### Does Yardi have an AI receptionist?
+
+Yes, Chat IQ. Chat IQ talks with renters by voice as well as by chat, email and text. It belongs to Yardi's platform for larger portfolios, so ask whether your Yardi product includes the voice part. ([source](https://www.yardi.com/blog/from-automation-to-agentic-ai-in-multifamily/))
+
+### Does Follow Up Boss have an AI receptionist?
+
+Not its own: through a partner, Vocaly AI. Follow Up Boss logs and summarizes calls. To have them answered it lists other companies' AI, such as Vocaly, VerbaCall and TalkLuna. ([source](https://www.followupboss.com/integrations/vocaly-ai))
+
 ## Restaurants, law firms and sales tools
 
 ### Does Podium have an AI receptionist?
@@ -267,5 +367,61 @@ Not its own: through a partner, Incept AI. Restaurants add Incept AI, a separate
 ### Does Square have an AI receptionist?
 
 Yes, AI voice ordering, for food orders. It answers a restaurant's phone, takes the order and sends it to the kitchen. For Square Appointments there is no AI of Square's own that books by phone. ([source](https://squareup.com/us/en/press/square-releases-ai))
+
+### Does OpenTable have an AI receptionist?
+
+Not its own: through a partner, Slang.ai or PolyAI. OpenTable connects to more than 20 voice AI companies, Slang.ai and PolyAI among them. They answer the restaurant's phone and book, change or cancel the table in OpenTable. ([source](https://www.prweb.com/releases/slangai-partners-with-opentable-to-offer-restaurants-ai-powered-end-to-end-phone-reservation-support-302255337.html))
+
+### Does SevenRooms have an AI receptionist?
+
+Yes, SevenRooms Voice AI. It answers every guest's call and books, changes and cancels the reservation in SevenRooms. Harder requests go to your staff. ([source](https://sevenrooms.com/platform/voiceai/))
+
+### Does Resy have an AI receptionist?
+
+No. Resy lets diners book inside ChatGPT. Its own pages offer nothing that answers the restaurant's phone. ([source](https://blog.resy.com/newsroom/resy-launches-reservations-in-chatgpt/))
+
+### Does Cloudbeds have an AI receptionist?
+
+Not its own: through a partner, Sadie. Cloudbeds lists several companies' voice agents for hotels. Sadie answers guests' calls at any hour and makes the reservation in Cloudbeds. ([source](https://www.cloudbeds.com/integrations/sadie/))
+
+### Does Filevine have an AI receptionist?
+
+Not yet: one is announced. LOIS Voice Agents answer a law firm's calls, ask the firm's own intake questions and file the call with the lead. Filevine launched them as a beta on 27 October 2026. ([source](https://runtimewire.com/article/filevine-lois-voice-agents-legal-intake))
+
+### Does Lawmatics have an AI receptionist?
+
+Not yet: one is announced. Merlin Voice will answer the firm's calls and book the consultation. Lawmatics marks it as coming soon. ([source](https://help.lawmatics.com/en/articles/15890617-merlin-suite-overview))
+
+### Does Smokeball have an AI receptionist?
+
+Not its own: through a partner, Clerx AI. Smokeball's marketplace offers other companies' receptionists. Clerx AI answers the firm's calls and puts the lead and the call summary in Smokeball. ([source](https://support.smokeball.com/hc/en-us/articles/38356675144471-Clerx-AI))
+
+### Does PracticePanther have an AI receptionist?
+
+No. PracticePanther offers texting with clients. We found nothing of its own that answers the phone. ([source](https://www.practicepanther.com/))
+
+### Does Salesforce have an AI receptionist?
+
+Yes, Agentforce Voice. It answers customers' calls to a contact center that runs on Salesforce, handles routine questions, passes on the hard ones and logs each call. It needs Salesforce Voice and a phone provider. ([source](https://www.salesforce.com/agentforce/voice/))
+
+### Does Pipedrive have an AI receptionist?
+
+No. Pipedrive's assistant works by text. AI that answers the phone comes from other companies in its marketplace. ([source](https://support.pipedrive.com/en/article/sales-assistant))
+
+### Does HawkSoft have an AI receptionist?
+
+Not its own: through a partner, Sonant. HawkSoft lists other companies' AI receptionists for insurance agencies. Sonant answers and directs the calls and turns them into tasks in HawkSoft. ([source](https://www.hawksoft.com/about/partners/))
+
+### Does EZLynx have an AI receptionist?
+
+No. EZLynx's assistant, EVA, reads and answers clients' texts. It does not answer the phone. ([source](https://prod.ezlynx.com/solutions/artificial-intelligence/))
+
+### Does QuickBooks have an AI receptionist?
+
+No. QuickBooks' Customer Agent finds leads in your email. None of its AI agents answers the phone. ([source](https://quickbooks.intuit.com/r/product-update/innovation-agentic-ai-2025/))
+
+### Does Shopify have an AI receptionist?
+
+No. Shopify's AI answers shoppers in the store's chat. For the phone, its app store sells other companies' apps. ([source](https://help.shopify.com/en/manual/inbox/ai))
 
 License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

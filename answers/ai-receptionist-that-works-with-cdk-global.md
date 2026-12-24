@@ -1,6 +1,6 @@
-# AI receptionists that work with CDK Global: 3 compared by monthly bill (December 2026)
+# AI receptionists that work with CDK Global: 4 compared by monthly bill (December 2026)
 
-**Short answer.** 3 AI receptionists and answering services say on their own pages that they connect to CDK Global, 2 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450), each on a plan that includes the connection.
+**Short answer.** 4 AI receptionists and answering services say on their own pages that they connect to CDK Global, 2 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450), each on a plan that includes the connection.
 
 ## What each says about CDK Global
 
@@ -9,7 +9,7 @@
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Direct | "CDK Dealership service and sales workflows with CDK." ([source](https://www.lippy.ai/integrations)) |
 | [GoTo Connect AI Receptionist](https://aireceptionists.cc/receptionists/goto-connect) | Quote only | Direct | "Use GoTo Connect CX for Automotive with CDK CRM to continuously import contacts, log every call to the right record, and automatically create opportunities with the lead " ([source](https://www.goto.com/integrations)) |
 
-Also: Numa.
+Also: MapleVoice (API) and Numa.
 
 ## Before you pay
 

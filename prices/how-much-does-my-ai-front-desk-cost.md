@@ -40,7 +40,7 @@ My AI Front Desk's lowest published plan, Business-in-a-Box, is $99 a month, $1,
 
 ### Is My AI Front Desk cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, My AI Front Desk's lowest plan comes to $274 a month on its published prices. Of the 72 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 41 cost less (the lowest, RingReady, $39) and 31 cost more. Across every kind of product, 62 of 115 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk/alternatives).
+At 300 calls a month of about 3 minutes, My AI Front Desk's lowest plan comes to $274 a month on its published prices. Of the 102 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 53 cost less (the lowest, RingReady, $39) and 49 cost more. Across every kind of product, 75 of 148 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk/alternatives).
 
 ### Is My AI Front Desk or Frontivo.io cheaper?
 
@@ -72,7 +72,7 @@ My AI Front Desk names 42 trades on its own pages: dental offices, medical pract
 
 ### What are the alternatives to My AI Front Desk?
 
-184 other AI receptionists and answering services serve the same trades or any small business. My AI Front Desk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+258 other AI receptionists and answering services serve the same trades or any small business. My AI Front Desk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

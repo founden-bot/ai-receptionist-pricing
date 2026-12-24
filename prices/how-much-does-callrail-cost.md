@@ -29,15 +29,15 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | --- | ---: | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Calendly, Jobber, HubSpot |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Jobber, Google Calendar, Calendly, HubSpot |
+| [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | Google Calendar, Calendly, HubSpot |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Calendly, Jobber, HubSpot |
 | [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | Google Calendar, Calendly, HubSpot |
-| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Calendly, Google Calendar, Jobber |
 
 ## More about CallRail Voice Assist
 
 ### Does CallRail have an AI receptionist?
 
-Yes: Voice Assist. Voice Assist answers calls and texts, books appointments and takes down leads beside CallRail's call tracking. Price: from $95 a month, plus Lead Tracking from $55. After 50 calls, $1 a call. [The same answer for 64 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Voice Assist. Voice Assist answers calls and texts, books appointments and takes down leads beside CallRail's call tracking. Price: from $95 a month, plus Lead Tracking from $55. After 50 calls, $1 a call. [The same answer for 103 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does CallRail Voice Assist cost a year?
 
@@ -45,7 +45,7 @@ CallRail Voice Assist's lowest published plan, Voice Assist (AI receptionist), i
 
 ### Is CallRail Voice Assist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, CallRail Voice Assist's lowest plan comes to $400 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 10 cost less (the lowest, Allo AI Receptionist, $90) and 3 cost more. Across every kind of product, 70 of 99 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail/alternatives).
+At 300 calls a month of about 3 minutes, CallRail Voice Assist's lowest plan comes to $400 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 11 cost less (the lowest, Allo AI Receptionist, $90) and 3 cost more. Across every kind of product, 88 of 119 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail/alternatives).
 
 ### Is CallRail Voice Assist or Abby Connect cheaper?
 
@@ -81,7 +81,7 @@ CallRail Voice Assist names 3 trades on its own pages: medical practices, home s
 
 ### What are the alternatives to CallRail Voice Assist?
 
-147 other AI receptionists and answering services serve the same trades or any small business. CallRail Voice Assist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+192 other AI receptionists and answering services serve the same trades or any small business. CallRail Voice Assist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

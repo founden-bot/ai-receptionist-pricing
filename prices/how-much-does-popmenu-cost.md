@@ -19,14 +19,14 @@ What 300 calls a month cost at Popmenu AI Answering cannot be worked out from it
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | None of the same |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | None of the same |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | None of the same |
+| [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | None of the same |
 | [VirtualPBX](https://aireceptionists.cc/receptionists/virtualpbx) | $99 | None of the same |
-| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | None of the same |
 
 ## More about Popmenu AI Answering
 
 ### Does Popmenu have an AI receptionist?
 
-Yes: AI Answering. It answers a restaurant's calls, handles common questions and texts callers links to order or reserve. Price: from $149 a month. [The same answer for 64 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: AI Answering. It answers a restaurant's calls, handles common questions and texts callers links to order or reserve. Price: from $149 a month. [The same answer for 103 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Popmenu AI Answering cost a year?
 
@@ -46,7 +46,7 @@ Popmenu AI Answering names one trade on its own pages: restaurants.
 
 ### What are the alternatives to Popmenu AI Answering?
 
-132 other AI receptionists and answering services serve the same trades. Popmenu AI Answering alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+158 other AI receptionists and answering services serve the same trades. Popmenu AI Answering alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

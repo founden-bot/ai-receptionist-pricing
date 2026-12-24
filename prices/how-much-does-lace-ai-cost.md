@@ -26,9 +26,9 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | ServiceTitan |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | ServiceTitan |
 | [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) | $139 | ServiceTitan |
+| [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | ServiceTitan |
 | [Call Crew](https://aireceptionists.cc/receptionists/call-crew) | $497 | ServiceTitan |
 | [Sameday AI](https://aireceptionists.cc/receptionists/sameday-ai) | $789 | ServiceTitan |
 
@@ -36,7 +36,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Is Lace AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Lace AI's lowest plan comes to $891 a month on its published prices. Of the 59 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 58 cost less (the lowest, RingReady, $39) and 1 cost more. Across every kind of product, 90 of 98 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Lace AI](https://aireceptionists.cc/receptionists/lace-ai/alternatives).
+At 300 calls a month of about 3 minutes, Lace AI's lowest plan comes to $891 a month on its published prices. Of the 74 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 73 cost less (the lowest, RingReady, $39) and 1 cost more. Across every kind of product, 107 of 115 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Lace AI](https://aireceptionists.cc/receptionists/lace-ai/alternatives).
 
 ### Is Lace AI or AgentZap cheaper?
 
@@ -64,7 +64,7 @@ Lace AI names 3 trades on its own pages: HVAC contractors, plumbers and home ser
 
 ### What are the alternatives to Lace AI?
 
-140 other AI receptionists and answering services serve the same trades. Lace AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+170 other AI receptionists and answering services serve the same trades. Lace AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

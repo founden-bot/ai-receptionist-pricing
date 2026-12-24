@@ -1,6 +1,6 @@
-# AI receptionists that work with FieldPulse: 12 compared by monthly bill (December 2026)
+# AI receptionists that work with FieldPulse: 14 compared by monthly bill (December 2026)
 
-**Short answer.** 12 AI receptionists and answering services say on their own pages that they connect to FieldPulse, 6 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199), [Call Crew](https://aireceptionists.cc/receptionists/call-crew) ($497) and [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633), each on a plan that includes the connection. FieldPulse sells an AI receptionist of its own, Operator AI. Quoted by its sales team. It is an add-on and needs FieldPulse's phone system, Engage. Your people are rung first. When nobody picks up, or the office is closed, it answers, asks about the job and books it.
+**Short answer.** 14 AI receptionists and answering services say on their own pages that they connect to FieldPulse, 6 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199), [Call Crew](https://aireceptionists.cc/receptionists/call-crew) ($497) and [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633), each on a plan that includes the connection. FieldPulse sells an AI receptionist of its own, Operator AI. Quoted by its sales team. It is an add-on and needs FieldPulse's phone system, Engage. Your people are rung first. When nobody picks up, or the office is closed, it answers, asks about the job and books it.
 
 ## What each says about FieldPulse
 
@@ -13,7 +13,7 @@
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "FieldPulse Calendar & Scheduling" ([source](https://www.abby.com/integrations)) |
 | [AnswerForce](https://aireceptionists.cc/receptionists/answerforce) | Quote only | Direct | "FieldPulse Create new leads from calls and chats." ([source](https://www.answerforce.com/integrations)) |
 
-Also: AnswerFirst (Zapier), OnCrew (Zapier), Broccoli AI, Local Call AI, Ruby and SignpostAI.
+Also: AnswerFirst (Zapier), OnCrew (Zapier), Tinylawn (Zapier), Broccoli AI, Local Call AI, Ruby, SignpostAI and ZyraTalk.
 
 ## Before you pay
 

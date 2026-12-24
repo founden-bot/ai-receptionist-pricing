@@ -1,6 +1,6 @@
 # Best AI receptionist for chiropractors: real monthly bills compared (December 2026)
 
-**Short answer.** 93 AI receptionists and answering services say on their own pages that they serve chiropractors. For 300 calls a month, the lowest bills on a plan with a signed HIPAA agreement (BAA) are [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($140) and [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) ($144). If your bookings live in Jane, start with the ones that connect to it directly: [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633) and [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) ($995). If a caller must be able to reach a person outside your team, look at [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) ($530). On our identical test call, ElevenLabs Agents scored 98, OrangeChat scored 95 and CallPad scored 79 of 100.
+**Short answer.** 122 AI receptionists and answering services say on their own pages that they serve chiropractors. For 300 calls a month, the lowest bills on a plan with a signed HIPAA agreement (BAA) are [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($140) and [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) ($144). If your bookings live in Jane, start with the ones that connect to it directly: [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633) and [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) ($995). If a caller must be able to reach a person outside your team, look at [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) ($530). On our identical test call, ElevenLabs Agents scored 98, OrangeChat scored 95 and CallPad scored 79 of 100.
 
 A chiropractic office's phone is new patients asking whether you take their insurance, regulars moving an adjustment, and people in pain who want to be seen today. A new patient who reaches voicemail books with the next office.
 
@@ -14,17 +14,17 @@ A chiropractic office's phone is new patients asking whether you take their insu
 | [OrangeChat](https://aireceptionists.cc/receptionists/orangechat) | $74 | $149 | $299 | A wider trade |  |
 | [CallPad](https://aireceptionists.cc/receptionists/callpad) | $150 | $150 | $150 | Yes |  |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $64 | $154 | $289 | A wider trade | SimplePractice |
+| [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $69 | $160 | $278 | Yes |  |
 | [NeverClosed.AI](https://aireceptionists.cc/receptionists/neverclosed-ai) | $250 | $250 | $250 | A wider trade |  |
+| [MedPhone](https://aireceptionists.cc/receptionists/medphone) | $150 | $270 | $540 | A wider trade |  |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $124 | $274 | $499 | Yes |  |
 | [Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute) | $173 | $296 | $521 | A wider trade |  |
+| [Aida](https://aireceptionists.cc/receptionists/aida) | $350 | $350 | $350 | A wider trade |  |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $289 | $389 |  | Yes | Tebra, athenahealth, DrChrono |
 | [Newo.ai](https://aireceptionists.cc/receptionists/newo-ai) | $175 | $449 | $899 | A wider trade |  |
 | [Phone.com AI Receptionist](https://aireceptionists.cc/receptionists/phone-com) | $168 | $468 | $918 | A wider trade |  |
-| [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) | $199 | $530 | $944 | A wider trade |  |
-| [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $237 | $633 | $1,109 | Yes | Jane, Tebra, athenahealth |
-| [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $495 | $995 | $1,495 | Yes | Jane, athenahealth |
 
-78 do not state a BAA or do not publish a price. All of them, with free trials and what each books into: [aireceptionists.cc/for/chiropractors](https://aireceptionists.cc/for/chiropractors).
+4 more have a published price. 103 do not state a BAA or do not publish a price. All of them, with free trials and what each books into: [aireceptionists.cc/for/chiropractors](https://aireceptionists.cc/for/chiropractors).
 
 ## By the software you already use
 

@@ -1,12 +1,13 @@
-# AI receptionists that work with Tripleseat: 5 compared by monthly bill (December 2026)
+# AI receptionists that work with Tripleseat: 6 compared by monthly bill (December 2026)
 
-**Short answer.** 5 AI receptionists and answering services say on their own pages that they connect to Tripleseat, 4 of them directly.
+**Short answer.** 6 AI receptionists and answering services say on their own pages that they connect to Tripleseat, 5 of them directly.
 
 ## What each says about Tripleseat
 
 | Receptionist | 300 calls a month | Connection | In its own words |
 | --- | ---: | --- | --- |
 | [Hostie AI](https://aireceptionists.cc/receptionists/hostie-ai) | Quote only | Direct | "Capture private dining and event inquiries by phone or text with Hostie. Send qualified guest details straight to Tripleseat, even after hours." ([source](https://hostie.ai/integration)) |
+| [MasalaVoice](https://aireceptionists.cc/receptionists/masalavoice) | Quote only | Direct | "Tripleseat AI phone answering: MasalaVoice answers event and catering calls 24/7, collects date, headcount and budget, and the inquiry lands in Tripleseat." ([source](https://www.masalavoice.com/integrations)) |
 | [PolyAI](https://aireceptionists.cc/receptionists/polyai) | $199 | Direct | "Tripleseat integration for restaurant calls" ([source](https://poly.ai/our-partners/tripleseat)) |
 | [Revmo](https://aireceptionists.cc/receptionists/revmo) | Quote only | Direct | "Revmo integrates directly with Toast, Olo, Square, OpenTable, SevenRooms, Resy, TripleSeat, and major loyalty platforms." ([source](https://revmo.ai/industries/restaurants)) |
 | [Slang AI](https://aireceptionists.cc/receptionists/slang-ai) | Quote only | Direct | "Slang AI automatically captures the private dining lead and automatically sends it to Tripleseat in real-time." ([source](https://www.slang.ai/tripleseat)) |

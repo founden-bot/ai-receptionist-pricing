@@ -44,7 +44,7 @@ Call Crew's lowest published plan, Flat Monthly Retainer, is $497 a month, $5,96
 
 ### Is Call Crew cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Call Crew's lowest plan comes to $497 a month on its published prices. Of the 59 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 49 cost less (the lowest, RingReady, $39) and 10 cost more. Across every kind of product, 79 of 99 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Call Crew](https://aireceptionists.cc/receptionists/call-crew/alternatives).
+At 300 calls a month of about 3 minutes, Call Crew's lowest plan comes to $497 a month on its published prices. Of the 76 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 65 cost less (the lowest, RingReady, $39) and 11 cost more. Across every kind of product, 97 of 118 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Call Crew](https://aireceptionists.cc/receptionists/call-crew/alternatives).
 
 ### Is Call Crew or CallSetter AI cheaper?
 
@@ -76,7 +76,7 @@ Call Crew names 14 trades on its own pages: HVAC contractors, plumbers, electric
 
 ### What are the alternatives to Call Crew?
 
-143 other AI receptionists and answering services serve the same trades. Call Crew alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+175 other AI receptionists and answering services serve the same trades. Call Crew alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

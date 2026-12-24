@@ -46,7 +46,7 @@ LobbyStack's lowest published plan, Starter, is $30 a month, $360 a year; billed
 
 ### Is LobbyStack cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, LobbyStack's lowest plan comes to $172 a month on its published prices. Of the 65 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 18 cost less (the lowest, RingReady, $39) and 47 cost more. Across every kind of product, 31 of 106 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than LobbyStack](https://aireceptionists.cc/receptionists/lobbystack/alternatives).
+At 300 calls a month of about 3 minutes, LobbyStack's lowest plan comes to $172 a month on its published prices. Of the 88 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 22 cost less (the lowest, RingReady, $39) and 66 cost more. Across every kind of product, 36 of 131 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than LobbyStack](https://aireceptionists.cc/receptionists/lobbystack/alternatives).
 
 ### Is LobbyStack or Bland AI cheaper?
 
@@ -78,7 +78,7 @@ LobbyStack names 12 trades on its own pages: dental offices, HVAC contractors, p
 
 ### What are the alternatives to LobbyStack?
 
-160 other AI receptionists and answering services serve the same trades or any small business. LobbyStack alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+209 other AI receptionists and answering services serve the same trades or any small business. LobbyStack alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

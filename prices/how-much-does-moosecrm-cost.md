@@ -41,15 +41,15 @@ MooseCRM's lowest published plan, Free plan with an AI number, is $5 a month, $6
 
 ### Is MooseCRM cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, MooseCRM's lowest plan comes to $69 a month on its published prices. Of the 66 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 4 cost less (the lowest, RingReady, $39) and 62 cost more. Across every kind of product, 6 of 106 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MooseCRM](https://aireceptionists.cc/receptionists/moosecrm/alternatives).
+At 300 calls a month of about 3 minutes, MooseCRM's lowest plan comes to $69 a month on its published prices. Of the 90 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 4 cost less (the lowest, RingReady, $39) and 86 cost more. Across every kind of product, 6 of 132 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MooseCRM](https://aireceptionists.cc/receptionists/moosecrm/alternatives).
+
+### Is MooseCRM or Ask Benny cheaper?
+
+At 300 calls a month of about 3 minutes, MooseCRM costs less: $69 a month against $160 for Ask Benny, on their published prices (read Dec 22, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs MooseCRM, side by side](https://aireceptionists.cc/compare/ask-benny-vs-moosecrm).
 
 ### Is MooseCRM or Frontivo.io cheaper?
 
 At 300 calls a month of about 3 minutes, MooseCRM costs less: $69 a month against $409 for Frontivo.io, on their published prices (read Dec 22, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs MooseCRM, side by side](https://aireceptionists.cc/compare/frontivo-vs-moosecrm).
-
-### Is MooseCRM or My AI Front Desk cheaper?
-
-At 300 calls a month of about 3 minutes, MooseCRM costs less: $69 a month against $274 for My AI Front Desk, on their published prices (read Dec 22, 2026 and Nov 30, 2026). At another volume the order can change. [MooseCRM vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/moosecrm-vs-my-ai-front-desk).
 
 ### Does MooseCRM have a free trial?
 
@@ -77,7 +77,7 @@ MooseCRM names 18 trades on its own pages: dental offices, medical practices, me
 
 ### What are the alternatives to MooseCRM?
 
-166 other AI receptionists and answering services serve the same trades or any small business. MooseCRM alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+222 other AI receptionists and answering services serve the same trades or any small business. MooseCRM alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

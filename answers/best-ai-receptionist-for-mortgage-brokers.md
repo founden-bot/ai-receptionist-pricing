@@ -1,6 +1,6 @@
 # Best AI receptionist for mortgage brokers: real monthly bills compared (December 2026)
 
-**Short answer.** 20 AI receptionists and answering services say on their own pages that they serve mortgage brokers. For 300 calls a month, the lowest bills are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50) and [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) ($69). If your bookings live in Salesforce, start with the ones that connect to it directly: [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($160). If a caller must be able to reach a person outside your team, look at [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500) and [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) ($1,161).
+**Short answer.** 24 AI receptionists and answering services say on their own pages that they serve mortgage brokers. For 300 calls a month, the lowest bills are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50) and [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) ($69). If your bookings live in Salesforce, start with the ones that connect to it directly: [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($160). If a caller must be able to reach a person outside your team, look at [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500) and [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) ($1,161).
 
 A mortgage broker's calls are borrowers asking about rates and whether they qualify, clients chasing where their loan stands, and realtors calling about a closing. A borrower shopping rates calls several brokers, and the one that answers first usually gets the application.
 
@@ -13,27 +13,27 @@ A mortgage broker's calls are borrowers asking about rates and whether they qual
 | [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $69 | $69 |  | Yes | Zapier |
 | [Aira](https://aireceptionists.cc/receptionists/aira) | $70 | $160 | $299 | Yes |  |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $70 | $160 | $299 | Yes | Google Calendar, Zapier |
+| [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $69 | $160 | $278 | Yes |  |
 | [Bigly Sales](https://aireceptionists.cc/receptionists/bigly-sales) | $99 | $179 | $359 | Yes | Salesforce, HubSpot |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $67 | $199 | $399 | Yes | Google Calendar |
 | [Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute) | $133 | $256 | $481 | Yes | Google Calendar |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $124 | $274 | $499 | Yes | HubSpot, Google Calendar, Zapier |
+| [Hailey](https://aireceptionists.cc/receptionists/hailey) | $199 | $299 | $524 | Yes |  |
 | [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $135 | $349 | $629 | Yes | Salesforce, HubSpot, Google Calendar |
 | [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $162 | $409 |  | Yes | HubSpot, Google Calendar |
 | [Aloware](https://aireceptionists.cc/receptionists/aloware) | $449 | $449 | $449 | Yes | Salesforce, HubSpot, Zapier |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $185 | $450 |  | Yes | Salesforce, HubSpot, Google Calendar |
-| [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $213 | $500 | $1,151 | Yes | Zapier |
-| [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $237 | $633 | $1,109 | Yes | Salesforce, HubSpot, Google Calendar |
 
-1 more have a published price. 4 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/mortgage-brokers](https://aireceptionists.cc/for/mortgage-brokers).
+4 more have a published price. 5 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/mortgage-brokers](https://aireceptionists.cc/for/mortgage-brokers).
 
 ## By the software you already use
 
 The bill for 300 calls a month on the cheapest plan with that connection, direct connections only.
 
-- **Salesforce:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($160) and [Bigly Sales](https://aireceptionists.cc/receptionists/bigly-sales) ($179), and 18 more.
-- **HubSpot:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Jodie](https://aireceptionists.cc/receptionists/jodie) ($99) and [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), and 28 more.
-- **Google Calendar:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) ($99), and 53 more.
-- **Zapier:** [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) ($69) and [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), and 21 more.
+- **Salesforce:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($160) and [Bigly Sales](https://aireceptionists.cc/receptionists/bigly-sales) ($179), and 19 more.
+- **HubSpot:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($99), and 31 more.
+- **Google Calendar:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99), and 62 more.
+- **Zapier:** [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) ($69) and [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), and 25 more.
 
 ## What to ask before you sign
 

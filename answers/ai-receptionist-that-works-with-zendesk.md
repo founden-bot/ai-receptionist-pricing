@@ -1,6 +1,6 @@
-# AI receptionists that work with Zendesk: 41 compared by monthly bill (December 2026)
+# AI receptionists that work with Zendesk: 46 compared by monthly bill (December 2026)
 
-**Short answer.** 41 AI receptionists and answering services say on their own pages that they connect to Zendesk, 34 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [EchoCall](https://aireceptionists.cc/receptionists/echocall) ($180) and [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($184), each on a plan that includes the connection.
+**Short answer.** 46 AI receptionists and answering services say on their own pages that they connect to Zendesk, 35 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [EchoCall](https://aireceptionists.cc/receptionists/echocall) ($180) and [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($184), each on a plan that includes the connection.
 
 ## What each says about Zendesk
 
@@ -10,6 +10,7 @@
 | [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | Direct | "Helpdesk and contact centre Zendesk, Freshdesk, ServiceNow, Genesys Cloud" ([source](https://echocall.de/en/integration)) |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $184 | Direct | "Create and update support tickets, escalate to agents, and sync customer data with Zendesk." ([source](https://callsphere.ai/integrations)) |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Direct | "Zendesk Sell Sales CRM Integration Turn Every Call Into A Zendesk Sell Deal" ([source](https://www.marlie.ai/integrations/zendesk-sell)) |
+| [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | Direct | "Zendesk" ([source](https://www.futurocorp.com/about/futuro-agent-tools-and-integrations)) |
 | [Aircall AI Receptionist](https://aireceptionists.cc/receptionists/aircall) | $250 | Direct | "Aircall's AI Voice Agents connect natively with HubSpot, Salesforce, Zendesk, Shopify, Stripe, and Calendly, and can read and write data during the call." ([source](https://aircall.io/products/ai/voice-agent/)) |
 | [AI Phone 360](https://aireceptionists.cc/receptionists/ai-phone-360) | $266 | Direct | "AI reads open tickets and creates new ones after every call." ([source](https://www.aiphone360.com/integrations)) |
 | [Consio](https://aireceptionists.cc/receptionists/consio) | $267 | Direct | "Helpdesk integrations (Zendesk listed in consio.ai/integrations/zendesk)" ([source](https://www.consio.ai/integrations/zendesk)) |
@@ -30,9 +31,8 @@
 | [Botpress Voice](https://aireceptionists.cc/receptionists/botpress) | Quote only | Direct | "Botpress Integration / Works with Zendesk" ([source](https://botpress.com/zendesk-integration)) |
 | [Dialpad](https://aireceptionists.cc/receptionists/dialpad) | Quote only | Direct | "Link Dialpad to Salesforce, Zendesk, or HubSpot to pull up customer profiles the second you answer." ([source](https://www.dialpad.com/integrations/)) |
 | [ElevenLabs Agents](https://aireceptionists.cc/receptionists/elevenlabs-agents) | $72 | Direct | "Integrating conversational AI with Zendesk enhances customer support through automated responses and 24/7 service." ([source](https://elevenlabs.io/conversational-ai)) |
-| [JustCall](https://aireceptionists.cc/receptionists/justcall) | Quote only | Direct | "Create tickets from calls and sync customer context." ([source](https://justcall.io/integration/)) |
 
-Also: KrispCall, LEX Reception, Lindy, OpenCall.ai, PolyAI, Retell AI, Ruby, Solvea, Synthflow, WeLoveJoe (Joe) (API), Answering Service Care (Zapier), Answering Agent, CloudTalk AI Receptionist, KickCall, LumiTalk and Voicecon.
+Also: JustCall, KrispCall, LEX Reception, Lindy, OpenCall.ai, PolyAI, Retell AI, Ruby, Solvea, Synthflow, MapleVoice (API), WeLoveJoe (Joe) (API), Answering Service Care (Zapier), Answering Agent, CloudTalk AI Receptionist, KickCall, LumiTalk, OnceHub, Open.cx, TeleWizard and Voicecon.
 
 ## Before you pay
 

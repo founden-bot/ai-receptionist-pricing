@@ -1,6 +1,6 @@
-# AI receptionists that work with ezyVet: 4 compared by monthly bill (December 2026)
+# AI receptionists that work with ezyVet: 5 compared by monthly bill (December 2026)
 
-**Short answer.** 4 AI receptionists and answering services say on their own pages that they connect to ezyVet, 3 of them directly. For 300 calls a month, the lowest bills among the direct ones are [VetRec](https://aireceptionists.cc/receptionists/vetrec) ($299), [VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet) ($299) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348), each on a plan that includes the connection.
+**Short answer.** 5 AI receptionists and answering services say on their own pages that they connect to ezyVet, 3 of them directly. For 300 calls a month, the lowest bills among the direct ones are [VetRec](https://aireceptionists.cc/receptionists/vetrec) ($299), [VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet) ($299) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348), each on a plan that includes the connection. ezyVet offers a partner's AI receptionist, Dodo. ezyVet lists Dodo, a separate service. It takes a vet clinic's calls and texts at any hour and reads and writes the records in ezyVet.
 
 ## What each says about ezyVet
 
@@ -10,7 +10,7 @@
 | [VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet) | $299 | Direct | "ezyVet AI Phone Booking / VoiceFleet" ([source](https://voicefleet.ai/integrations/ezyvet)) |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "EZ / ezyVet / Calendar & Scheduling" ([source](https://www.abby.com/integrations/)) |
 
-Also: PupPilot.
+Also: PupPilot and VoxHealth.
 
 ## Before you pay
 

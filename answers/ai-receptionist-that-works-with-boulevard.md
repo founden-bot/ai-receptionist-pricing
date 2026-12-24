@@ -1,12 +1,14 @@
-# AI receptionists that work with Boulevard: 13 compared by monthly bill (December 2026)
+# AI receptionists that work with Boulevard: 17 compared by monthly bill (December 2026)
 
-**Short answer.** 13 AI receptionists and answering services say on their own pages that they connect to Boulevard, 9 of them directly. For 300 calls a month, the lowest bills among the direct ones are [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), each on a plan that includes the connection. Boulevard sells an AI receptionist of its own, Beau. $149 a month per location with 100 minutes, then $0.50 a minute. Beau answers the number your clients already call, books them over the phone and takes a message after hours.
+**Short answer.** 17 AI receptionists and answering services say on their own pages that they connect to Boulevard, 11 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Zolie](https://aireceptionists.cc/receptionists/zolie) ($149), [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150) and [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200), each on a plan that includes the connection. Boulevard sells an AI receptionist of its own, Beau. $149 a month per location with 100 minutes, then $0.50 a minute. Beau answers the number your clients already call, books them over the phone and takes a message after hours.
 
 ## What each says about Boulevard
 
 | Receptionist | 300 calls a month | Connection | In its own words |
 | --- | ---: | --- | --- |
+| [Zolie](https://aireceptionists.cc/receptionists/zolie) | $149 | Direct | "Live availability on Square, Wix, GlossGenius, Boulevard, Vagaro & more - booked before the caller hangs up." ([source](https://getzolie.com/)) |
 | [CallPad](https://aireceptionists.cc/receptionists/callpad) | $150 | Direct | "Live integrations include Zenoti, Vagaro, Meevo, Cliniko, Mindbody, Booker, Square (which works on Square's free plan), GlossGenius, Setmore, Zoho Bookings, SalonIQ, Salo" ([source](https://www.callpad.ai/pricing)) |
+| [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | Direct | "Boulevard" ([source](https://www.futurocorp.com/about/futuro-agent-tools-and-integrations)) |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $299 | Direct | "Boulevard Client experience platform for premium salons and spas" ([source](https://www.getnextphone.com/integrations)) |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Direct | "Square Appointments B Boulevard S ServiceTitan" ([source](https://buzzwisely.com/integrations)) |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Direct | "Boulevard Consult and treatment booking for Boulevard clinics." ([source](https://www.lippy.ai/integrations)) |
@@ -16,7 +18,7 @@
 | [Lucent](https://aireceptionists.cc/receptionists/lucent) | Quote only | Direct | "Routine consultations book straight into Boulevard, Vagaro, Zenoti, Mangomint, Jane, Pabau, Aesthetic Record or any booking platform you already use" ([source](https://lucent.beauty/instagram-dm-assistant)) |
 | [PolyAI](https://aireceptionists.cc/receptionists/polyai) | $199 | Direct | "Boulevard" ([source](https://poly.ai/integrations)) |
 
-Also: AgentZap, Newo.ai, Nextiva XBert and Weave.
+Also: AgentZap, AutoRev, Hailey, Newo.ai, Nextiva XBert and Weave.
 
 ## Before you pay
 

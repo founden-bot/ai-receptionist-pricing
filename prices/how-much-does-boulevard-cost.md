@@ -22,15 +22,15 @@ What 300 calls a month cost at Boulevard AI Receptionist cannot be worked out fr
 | --- | ---: | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Apple Calendar, Zapier |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Google Calendar, Zapier |
+| [Voka AI](https://aireceptionists.cc/receptionists/voka-ai) | $203 | Google Calendar, Zapier |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | Google Calendar, Zapier |
-| [Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai) | $314 | Google Calendar |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Google Calendar, Apple Calendar, Zapier |
 
 ## More about Boulevard AI Receptionist
 
 ### Does Boulevard have an AI receptionist?
 
-Yes: Beau. Beau answers the number your clients already call, books them over the phone and takes a message after hours. Price: $149 a month per location with 100 minutes, then $0.50 a minute. [The same answer for 64 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Beau. Beau answers the number your clients already call, books them over the phone and takes a message after hours. Price: $149 a month per location with 100 minutes, then $0.50 a minute. [The same answer for 103 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### Does Boulevard AI Receptionist have a free trial?
 
@@ -42,7 +42,7 @@ The pages of Boulevard AI Receptionist we read say nothing about HIPAA or a busi
 
 ### What does Boulevard AI Receptionist integrate with?
 
-Boulevard AI Receptionist says it connects to Google Calendar, Apple Calendar, QuickBooks Online, Zapier, according to its own pages (read Dec 1, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Boulevard AI Receptionist says it connects to Google Calendar, Apple Calendar, QuickBooks, Zapier, according to its own pages (read Dec 1, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Boulevard AI Receptionist for?
 
@@ -50,7 +50,7 @@ Boulevard AI Receptionist names 3 trades on its own pages: med spas, salons and 
 
 ### What are the alternatives to Boulevard AI Receptionist?
 
-135 other AI receptionists and answering services serve the same trades. Boulevard AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+165 other AI receptionists and answering services serve the same trades. Boulevard AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

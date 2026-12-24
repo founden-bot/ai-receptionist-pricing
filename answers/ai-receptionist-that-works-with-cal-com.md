@@ -1,6 +1,6 @@
-# AI receptionists that work with Cal.com: 32 compared by monthly bill (December 2026)
+# AI receptionists that work with Cal.com: 37 compared by monthly bill (December 2026)
 
-**Short answer.** 32 AI receptionists and answering services say on their own pages that they connect to Cal.com, 30 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) ($99), each on a plan that includes the connection.
+**Short answer.** 37 AI receptionists and answering services say on their own pages that they connect to Cal.com, 32 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) ($99), each on a plan that includes the connection.
 
 ## What each says about Cal.com
 
@@ -21,18 +21,18 @@
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Direct | "Live (No Cost): Google Calendar, Calendly, Cal.com, Zoho, Telegram, Housecall Pro" ([source](https://www.nextiva.com/products/xbert.html)) |
 | [NuTalk](https://aireceptionists.cc/receptionists/nutalk) | $299 | Direct | "Booking in NuTalk scheduling, Google Calendar, Outlook or Cal.com" ([source](https://www.nutalk.ai/en)) |
 | [VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet) | $299 | Direct | "Book calls into Cal.com while keeping your scheduling infrastructure flexible." ([source](https://voicefleet.ai/integrations/cal-com)) |
+| [Evoriqa](https://aireceptionists.cc/receptionists/evoriqa) | $399 | Direct | "Let the agent book straight into your Cal.com availability, inside the conversation." ([source](https://www.evoriqa.com/integrations)) |
 | [Aloware](https://aireceptionists.cc/receptionists/aloware) | $449 | Direct | "Native Cal.com integration for appointment booking." ([source](https://aloware.com/integrations)) |
 | [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $509 | Direct | "Cal.com Your AI books here, using its real open times Direct connection Every plan" ([source](https://frontivo.io/integrations)) |
 | [Local Call AI](https://aireceptionists.cc/receptionists/local-call-ai) | $525 | Direct | "Books appointments on your calendar (Google Calendar or Cal.com)" ([source](https://getlocalcall.com/)) |
 | [Intercom Fin Voice](https://aireceptionists.cc/receptionists/intercom) | $598 | Direct | "Fin uses prebuilt Cal.com templates to help customers with their bookings." ([source](https://www.intercom.com/integrations)) |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "Cal.com Integration / Open Source Scheduling" ([source](https://agentzap.ai/integrations/cal-com)) |
+| [SUPERAGENT AI](https://aireceptionists.cc/receptionists/superagent-ai) | $999 | Direct | "Google Calendar, Outlook, Cal.com and Calendly" ([source](https://getsuperagent.com/integrations)) |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "Cal.com Calendar & Scheduling" ([source](https://www.abby.com/integrations)) |
 | [Bland AI](https://aireceptionists.cc/receptionists/bland-ai) | Quote only | Direct | "Salesforce, HubSpot, Cal.com, Calendly, Notion, and Slack connect from Bland's dashboard." ([source](https://www.bland.ai/solutions/ai-receptionist)) |
 | [Botpress Voice](https://aireceptionists.cc/receptionists/botpress) | Quote only | Direct | "Botpress integrates with Cal.com. Your bot can list the available events for a specific user and book an event on behalf of a user." ([source](https://botpress.com/integrations/)) |
-| [Clerx](https://aireceptionists.cc/receptionists/clerx) | Quote only | Direct | "Cal.com Integration - Clerx" ([source](https://www.clerx.com/integrations/calcom)) |
-| [ElevenLabs Agents](https://aireceptionists.cc/receptionists/elevenlabs-agents) | $72 | Direct | "Integrating Cal.com with conversational AI creates an "AI Scheduler" that can autonomously manage calendars through natural language." ([source](https://elevenlabs.io/conversational-ai)) |
 
-Also: KickCall, Lindy, Retell AI, Synthflow, Trillet Juney, Sharrk and Voicecon.
+Also: Clerx, ElevenLabs Agents, KickCall, Lindy, Retell AI, Synthflow, Trillet Juney, MapleVoice (API), Ask Benny, dolfyn, Sharrk and Voicecon.
 
 ## Before you pay
 

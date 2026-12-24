@@ -1,6 +1,6 @@
-# AI receptionists that work with Copper: 17 compared by monthly bill (December 2026)
+# AI receptionists that work with Copper: 18 compared by monthly bill (December 2026)
 
-**Short answer.** 17 AI receptionists and answering services say on their own pages that they connect to Copper, 15 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199) and [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) ($239), each on a plan that includes the connection.
+**Short answer.** 18 AI receptionists and answering services say on their own pages that they connect to Copper, 15 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199) and [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) ($239), each on a plan that includes the connection.
 
 ## What each says about Copper
 
@@ -22,7 +22,7 @@
 | [Phonely](https://aireceptionists.cc/receptionists/phonely) | $195 | Direct | "CRM / Copper / Learn More" ([source](https://www.phonely.ai/integration)) |
 | [PupPilot](https://aireceptionists.cc/receptionists/puppilot) | Quote only | Direct | "Copper Data Export & Backup" ([source](https://www.puppilot.co/integrations/copper-export)) |
 
-Also: AI-Receptionist.com (Zapier) and Dialpad.
+Also: MapleVoice (API), AI-Receptionist.com (Zapier) and Dialpad.
 
 ## Before you pay
 

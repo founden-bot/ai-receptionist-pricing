@@ -1,15 +1,17 @@
-# AI receptionists that work with Aloha (NCR Voyix): 3 compared by monthly bill (December 2026)
+# AI receptionists that work with Aloha (NCR Voyix): 7 compared by monthly bill (December 2026)
 
-**Short answer.** 3 AI receptionists and answering services say on their own pages that they connect to Aloha (NCR Voyix), 2 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Maple](https://aireceptionists.cc/receptionists/maple) ($350), each on a plan that includes the connection.
+**Short answer.** 7 AI receptionists and answering services say on their own pages that they connect to Aloha (NCR Voyix), 4 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Maple](https://aireceptionists.cc/receptionists/maple) ($350), each on a plan that includes the connection.
 
 ## What each says about Aloha (NCR Voyix)
 
 | Receptionist | 300 calls a month | Connection | In its own words |
 | --- | ---: | --- | --- |
 | [Maple](https://aireceptionists.cc/receptionists/maple) | $350 | Direct | "Maple Pro takes phone orders into Chowbus, Clover, Genius, Lightspeed, Linga, NCR Aloha, NCR Voyix, Oracle Simphony, OrderCounter, Quantic, Shift4 Dine, Smile, SpotOn, Sq" ([source](https://maple.inc/product)) |
+| [Hey Truffle](https://aireceptionists.cc/receptionists/hey-truffle) | Quote only | Direct | "Aloha POS / Compatible Aloha tickets keep moving, and your team stays with the guests in the room." ([source](https://heytruffle.ai/integrations/)) |
 | [Loman AI](https://aireceptionists.cc/receptionists/loman-ai) | Quote only | Direct | "Loman is the AI phone agent built for restaurants that integrates directly with Aloha by NCR." ([source](https://loman.ai/integrations/loman-ai-ncr-aloha-integration-24-7-ai-phone-answering-for-restaurants)) |
+| [MasalaVoice](https://aireceptionists.cc/receptionists/masalavoice) | Quote only | Direct | "AI phone ordering for NCR Voyix Aloha restaurants" ([source](https://www.masalavoice.com/integrations)) |
 
-Also: Kea (API).
+Also: Kea (API), MapleVoice (API) and Certus AI.
 
 ## Before you pay
 

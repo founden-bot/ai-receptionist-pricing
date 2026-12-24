@@ -1,6 +1,6 @@
-# AI receptionists that work with Setmore: 14 compared by monthly bill (December 2026)
+# AI receptionists that work with Setmore: 16 compared by monthly bill (December 2026)
 
-**Short answer.** 14 AI receptionists and answering services say on their own pages that they connect to Setmore, 11 of them directly. For 300 calls a month, the lowest bills among the direct ones are [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($199) and [LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai) ($400), each on a plan that includes the connection.
+**Short answer.** 16 AI receptionists and answering services say on their own pages that they connect to Setmore, 12 of them directly. For 300 calls a month, the lowest bills among the direct ones are [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($199) and [Property Answer AI](https://aireceptionists.cc/receptionists/property-answer-ai) ($199), each on a plan that includes the connection.
 
 ## What each says about Setmore
 
@@ -8,6 +8,7 @@
 | --- | ---: | --- | --- |
 | [CallPad](https://aireceptionists.cc/receptionists/callpad) | $150 | Direct | "Live integrations include Zenoti, Vagaro, Meevo, Cliniko, Mindbody, Booker, Square (which works on Square's free plan), GlossGenius, Setmore, Zoho Bookings, SalonIQ, Salo" ([source](https://www.callpad.ai/pricing)) |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Direct | "Setmore Free online appointment scheduling" ([source](https://www.getnextphone.com/integrations)) |
+| [Property Answer AI](https://aireceptionists.cc/receptionists/property-answer-ai) | $199 | Direct | "Setmore Enable AI-powered booking for showings and service appointments using Setmore integration" ([source](https://propertyanswerai.com/integration)) |
 | [LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai) | $400 | Direct | "with Setmore, a robust scheduling solution, helps your law firm manage client appointments efficiently and automate the intake process." ([source](https://legalclerk.ai/integrations)) |
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | Direct | "Setmore + Smith.ai / Keep Your Calendar Booked" ([source](https://smith.ai/integrates-with/setmore)) |
 | [BookingBee](https://aireceptionists.cc/receptionists/bookingbee) | $766 | Direct | "SetMore / Booking requests from calls and messages flow straight into SetMore" ([source](https://www.bookingbee.ai/integrations)) |
@@ -18,7 +19,7 @@
 | [Lindy](https://aireceptionists.cc/receptionists/lindy) | Quote only | Direct | "Setmore Integration - AI Employee for Setmore" ([source](https://www.lindy.ai/integrations/setmore)) |
 | [LumiTalk](https://aireceptionists.cc/receptionists/lumitalk) | Quote only | Direct | "Let LumiTalk schedule appointments in your existing Setmore workflow." ([source](https://lumitalk.ai/integrations)) |
 
-Also: AnswerNet, Posh Virtual Receptionists and Signius Communications.
+Also: AnswerNet, Ask Benny, Posh Virtual Receptionists and Signius Communications.
 
 ## Before you pay
 

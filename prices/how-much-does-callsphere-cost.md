@@ -49,7 +49,7 @@ CallSphere's lowest published plan, Answer, is $19 a month, $228 a year; billed 
 
 ### Is CallSphere cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, CallSphere's lowest plan comes to $154 a month on its published prices. Of the 70 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 16 cost less (the lowest, RingReady, $39) and 54 cost more. Across every kind of product, 28 of 110 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CallSphere](https://aireceptionists.cc/receptionists/callsphere/alternatives).
+At 300 calls a month of about 3 minutes, CallSphere's lowest plan comes to $154 a month on its published prices. Of the 96 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 18 cost less (the lowest, RingReady, $39) and 78 cost more. Across every kind of product, 31 of 138 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CallSphere](https://aireceptionists.cc/receptionists/callsphere/alternatives).
 
 ### Is CallSphere or Frontivo.io cheaper?
 
@@ -85,7 +85,7 @@ CallSphere names 13 trades on its own pages: dental offices, medical practices, 
 
 ### What are the alternatives to CallSphere?
 
-176 other AI receptionists and answering services serve the same trades or any small business. CallSphere alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+241 other AI receptionists and answering services serve the same trades or any small business. CallSphere alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

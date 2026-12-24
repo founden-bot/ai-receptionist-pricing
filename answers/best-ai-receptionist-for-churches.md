@@ -1,6 +1,6 @@
 # Best AI receptionist for churches: real monthly bills compared (December 2026)
 
-**Short answer.** 9 AI receptionists and answering services say on their own pages that they serve churches. For 300 calls a month, the lowest bills are [Aira](https://aireceptionists.cc/receptionists/aira) ($160), [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160) and [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($199). If your bookings live in Google Calendar, start with the ones that connect to it directly: [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90). If a caller must be able to reach a person outside your team, look at [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) ($1,161) and [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) ($1,185).
+**Short answer.** 11 AI receptionists and answering services say on their own pages that they serve churches. For 300 calls a month, the lowest bills are [Aira](https://aireceptionists.cc/receptionists/aira) ($160), [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160) and [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($199). If your bookings live in Google Calendar, start with the ones that connect to it directly: [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90). If a caller must be able to reach a person outside your team, look at [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) ($1,161) and [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) ($1,185).
 
 A church's phone carries service times and directions, requests for a pastor (some of them pastoral emergencies at night), and calls about weddings, funerals, baptisms and events, often to an office staffed a few hours a week.
 
@@ -17,16 +17,16 @@ A church's phone carries service times and directions, requests for a pastor (so
 | [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) | $403 | $1,161 | $2,313 | Yes |  |
 | [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) | $384 | $1,185 | $2,231 | Yes |  |
 
-1 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/churches](https://aireceptionists.cc/for/churches).
+3 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/churches](https://aireceptionists.cc/for/churches).
 
 ## By the software you already use
 
 The bill for 300 calls a month on the cheapest plan with that connection, direct connections only.
 
-- **Google Calendar:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) ($99), and 53 more.
-- **Microsoft Outlook:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) ($99) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($99), and 26 more.
-- **Calendly:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) ($99) and [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) ($139), and 23 more.
-- **Zapier:** [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) ($69) and [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), and 21 more.
+- **Google Calendar:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99), and 62 more.
+- **Microsoft Outlook:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) ($99) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($99), and 33 more.
+- **Calendly:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99) and [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) ($99), and 28 more.
+- **Zapier:** [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) ($69) and [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), and 25 more.
 
 ## What to ask before you sign
 

@@ -1,6 +1,6 @@
-# AI receptionists that work with AVImark: 3 compared by monthly bill (December 2026)
+# AI receptionists that work with AVImark: 4 compared by monthly bill (December 2026)
 
-**Short answer.** 3 AI receptionists and answering services say on their own pages that they connect to AVImark, 2 of them directly. For 300 calls a month, the lowest bills among the direct ones are [VetRec](https://aireceptionists.cc/receptionists/vetrec) ($299) and [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633), each on a plan that includes the connection.
+**Short answer.** 4 AI receptionists and answering services say on their own pages that they connect to AVImark, 2 of them directly. For 300 calls a month, the lowest bills among the direct ones are [VetRec](https://aireceptionists.cc/receptionists/vetrec) ($299) and [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633), each on a plan that includes the connection.
 
 ## What each says about AVImark
 
@@ -9,7 +9,7 @@
 | [VetRec](https://aireceptionists.cc/receptionists/vetrec) | $299 | Direct | "Avimark, Cornerstone, Digitail, ezyVet, Impromed, Instinct, Provet, Pulse, Shepherd, and Vetspire" ([source](https://vetrec.io/ai-receptionist)) |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "AVImark AI receptionist for AVImark vet clinics by Covetrus." ([source](https://agentzap.ai/integrations)) |
 
-Also: PupPilot.
+Also: PupPilot and VoxHealth.
 
 ## Before you pay
 

@@ -29,9 +29,9 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Google Calendar |
+| [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | None of the same |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | Google Calendar |
-| [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $349 | Google Calendar |
 | [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $409 | Google Calendar |
 
 ## More about ZenOp
@@ -42,15 +42,15 @@ ZenOp's lowest published plan, Starter, is $150 a month, $1,800 a year. At 300 c
 
 ### Is ZenOp cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, ZenOp's lowest plan comes to $550 a month on its published prices. Of the 70 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 61 cost less (the lowest, RingReady, $39) and 9 cost more. Across every kind of product, 94 of 111 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than ZenOp](https://aireceptionists.cc/receptionists/zenop/alternatives).
+At 300 calls a month of about 3 minutes, ZenOp's lowest plan comes to $550 a month on its published prices. Of the 95 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 84 cost less (the lowest, RingReady, $39) and 11 cost more. Across every kind of product, 119 of 138 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than ZenOp](https://aireceptionists.cc/receptionists/zenop/alternatives).
+
+### Is ZenOp or Ask Benny cheaper?
+
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $550 for ZenOp, on their published prices (read Dec 21, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs ZenOp, side by side](https://aireceptionists.cc/compare/ask-benny-vs-zenop).
 
 ### Is ZenOp or Frontivo.io cheaper?
 
 At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $550 for ZenOp, on their published prices (read Dec 21, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs ZenOp, side by side](https://aireceptionists.cc/compare/frontivo-vs-zenop).
-
-### Is ZenOp or My AI Front Desk cheaper?
-
-At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $274 a month against $550 for ZenOp, on their published prices (read Dec 21, 2026 and Nov 30, 2026). At another volume the order can change. [My AI Front Desk vs ZenOp, side by side](https://aireceptionists.cc/compare/my-ai-front-desk-vs-zenop).
 
 ### Does ZenOp have a free trial?
 
@@ -74,7 +74,7 @@ ZenOp names 14 trades on its own pages: dental offices, med spas, HVAC contracto
 
 ### What are the alternatives to ZenOp?
 
-174 other AI receptionists and answering services serve the same trades or any small business. ZenOp alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+230 other AI receptionists and answering services serve the same trades or any small business. ZenOp alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

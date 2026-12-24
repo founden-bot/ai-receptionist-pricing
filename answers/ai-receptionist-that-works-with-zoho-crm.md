@@ -1,6 +1,6 @@
-# AI receptionists that work with Zoho CRM: 47 compared by monthly bill (December 2026)
+# AI receptionists that work with Zoho CRM: 56 compared by monthly bill (December 2026)
 
-**Short answer.** 47 AI receptionists and answering services say on their own pages that they connect to Zoho CRM, 36 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Jodie](https://aireceptionists.cc/receptionists/jodie) ($99) and [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146), each on a plan that includes the connection.
+**Short answer.** 56 AI receptionists and answering services say on their own pages that they connect to Zoho CRM, 38 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Jodie](https://aireceptionists.cc/receptionists/jodie) ($99) and [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146), each on a plan that includes the connection.
 
 ## What each says about Zoho CRM
 
@@ -14,6 +14,7 @@
 | [Bigly Sales](https://aireceptionists.cc/receptionists/bigly-sales) | $179 | Direct | "Works with the CRM you already run HubSpot Salesforce Zoho CRM Pipedrive" ([source](https://biglysales.com/crm-integrations/)) |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $184 | Direct | "Create leads, log calls, update deals, and trigger workflows in Zoho CRM automatically." ([source](https://callsphere.ai/integrations)) |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Direct | "Push Leads, Contacts, and Deals straight into Zoho CRM in real time" ([source](https://www.marlie.ai/integrations)) |
+| [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | Direct | "Zoho CRM" ([source](https://www.futurocorp.com/about/futuro-agent-tools-and-integrations)) |
 | [Leadlock](https://aireceptionists.cc/receptionists/leadlock) | $259 | Direct | "Books a meeting for the user you pick, linked to the caller's contact or open lead." ([source](https://www.leadlock.ai/integrations/)) |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Direct | "Live (No Cost): ... Zoho" ([source](https://www.nextiva.com/products/xbert.html)) |
 | [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | $299 | Direct | "These integrations include, but are not limited to, Zoho CRM, Microsoft Teams, and other CRM systems." ([source](https://www.goanswer.io/salesforce-call-center-integration)) |
@@ -30,9 +31,8 @@
 | [AnswerForce](https://aireceptionists.cc/receptionists/answerforce) | Quote only | Direct | "Act on leads faster when you integrate data from calls & chats." ([source](https://www.answerforce.com/integrations)) |
 | [AnswerNet](https://aireceptionists.cc/receptionists/answernet) | Quote only | Direct | "We integrate directly with leading CRM platforms like Salesforce, HubSpot, Zoho, Apptivo and more." ([source](https://answernet.com/technologies/integrations/crm-integration-services/)) |
 | [Botpress Voice](https://aireceptionists.cc/receptionists/botpress) | Quote only | Direct | "Botpress integrates with Zoho CRM. Your bot can manage and search CRM records, manage appointments, upload files, and send emails tied to records." ([source](https://botpress.com/integrations/)) |
-| [Dialpad](https://aireceptionists.cc/receptionists/dialpad) | Quote only | Direct | "CRMs like Salesforce, HubSpot, and Zoho" ([source](https://www.dialpad.com/pricing/)) |
 
-Also: ElevenLabs Agents, JustCall, KrispCall, LEX Reception, Lindy, LumiTalk, Netic, PupPilot, Retell AI, Ruby, Synthflow, AI-Receptionist.com (Zapier), Aira (Zapier), Frontivo.io (Zapier), Goodcall (Zapier), Aircall AI Receptionist, Beside, CloudTalk AI Receptionist, MAP Communications, Newo.ai, OutboundCalls.ai and Posh Virtual Receptionists.
+Also: Dialpad, ElevenLabs Agents, JustCall, KrispCall, LEX Reception, Lindy, LumiTalk, Netic, PupPilot, Retell AI, Ruby, Synthflow, VoiceValet, MapleVoice (API), AI-Receptionist.com (Zapier), Aira (Zapier), Frontivo.io (Zapier), Goodcall (Zapier), Aircall AI Receptionist, Ask Benny, Beside, CloudTalk AI Receptionist, Dapta, dolfyn, MAP Communications, Newo.ai, OnceHub, Open.cx, OutboundCalls.ai, Posh Virtual Receptionists and SEEB AI.
 
 ## Before you pay
 

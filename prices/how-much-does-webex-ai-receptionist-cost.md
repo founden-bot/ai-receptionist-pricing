@@ -14,7 +14,7 @@ Prices read on [its own page](https://blog.webex.com/collaboration/ai-receptioni
 
 ### Does Webex Calling have an AI receptionist?
 
-Yes: Webex AI Receptionist. It answers calls, replies to common questions from your own information and transfers callers to people. Price: $100 for a bundle of 250 minutes, on top of Webex Calling. [The same answer for 64 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Webex AI Receptionist. It answers calls, replies to common questions from your own information and transfers callers to people. Price: $100 for a bundle of 250 minutes, on top of Webex Calling. [The same answer for 103 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### Does Webex AI Receptionist (Cisco) have a free trial?
 
@@ -34,7 +34,7 @@ Webex AI Receptionist (Cisco) sells to any small business and names no trade in 
 
 ### What are the alternatives to Webex AI Receptionist (Cisco)?
 
-122 other AI receptionists and answering services serve the same trades or any small business. Webex AI Receptionist (Cisco) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+142 other AI receptionists and answering services serve the same trades or any small business. Webex AI Receptionist (Cisco) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

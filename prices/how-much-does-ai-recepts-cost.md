@@ -48,15 +48,15 @@ AI Recepts' lowest published plan, Starter, is $69 a month, $828 a year. At 300 
 
 ### Is AI Recepts cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, AI Recepts' lowest plan comes to $219 a month on its published prices. Of the 70 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 31 cost less (the lowest, RingReady, $39) and 39 cost more. Across every kind of product, 45 of 108 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AI Recepts](https://aireceptionists.cc/receptionists/ai-recepts/alternatives).
+At 300 calls a month of about 3 minutes, AI Recepts' lowest plan comes to $219 a month on its published prices. Of the 92 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 39 cost less (the lowest, RingReady, $39) and 53 cost more. Across every kind of product, 54 of 132 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AI Recepts](https://aireceptionists.cc/receptionists/ai-recepts/alternatives).
+
+### Is AI Recepts or Ask Benny cheaper?
+
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $219 for AI Recepts, on their published prices (read Dec 21, 2026 and Dec 24, 2026). At another volume the order can change. [AI Recepts vs Ask Benny, side by side](https://aireceptionists.cc/compare/ai-recepts-vs-ask-benny).
 
 ### Is AI Recepts or Bland AI cheaper?
 
 At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $219 for AI Recepts, on their published prices (read Dec 21, 2026 and Dec 24, 2026). At another volume the order can change. [AI Recepts vs Bland AI, side by side](https://aireceptionists.cc/compare/ai-recepts-vs-bland-ai).
-
-### Is AI Recepts or Dialzara cheaper?
-
-At 300 calls a month of about 3 minutes, AI Recepts costs less: $219 a month against $349 for Dialzara, on their published prices (read Dec 21, 2026 and Nov 30, 2026). At another volume the order can change. [AI Recepts vs Dialzara, side by side](https://aireceptionists.cc/compare/ai-recepts-vs-dialzara).
 
 ### Does AI Recepts have a free trial?
 
@@ -80,7 +80,7 @@ AI Recepts names 9 trades on its own pages: dental offices, medical practices, H
 
 ### What are the alternatives to AI Recepts?
 
-173 other AI receptionists and answering services serve the same trades or any small business. AI Recepts alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+232 other AI receptionists and answering services serve the same trades or any small business. AI Recepts alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -48,7 +48,7 @@ Marlie AI's lowest published plan, Basic, is $49 a month, $588 a year. At 300 ca
 
 ### Is Marlie AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Marlie AI's lowest plan comes to $199 a month on its published prices. Of the 71 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 26 cost less (the lowest, RingReady, $39) and 42 cost more. Across every kind of product, 41 of 114 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai/alternatives).
+At 300 calls a month of about 3 minutes, Marlie AI's lowest plan comes to $199 a month on its published prices. Of the 99 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 31 cost less (the lowest, RingReady, $39) and 64 cost more. Across every kind of product, 47 of 145 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai/alternatives).
 
 ### Is Marlie AI or Frontivo.io cheaper?
 
@@ -88,7 +88,7 @@ Marlie AI names 39 trades on its own pages: dental offices, medical practices, m
 
 ### What are the alternatives to Marlie AI?
 
-183 other AI receptionists and answering services serve the same trades or any small business. Marlie AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+252 other AI receptionists and answering services serve the same trades or any small business. Marlie AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

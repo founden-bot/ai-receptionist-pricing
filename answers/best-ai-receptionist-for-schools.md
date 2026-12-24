@@ -1,6 +1,6 @@
 # Best AI receptionist for schools: real monthly bills compared (December 2026)
 
-**Short answer.** 21 AI receptionists and answering services say on their own pages that they serve schools. For 300 calls a month, the lowest bills are [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146), [Aira](https://aireceptionists.cc/receptionists/aira) ($160) and [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160). If your bookings live in Google Calendar, start with the ones that connect to it directly: [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90). If a caller must be able to reach a person outside your team, look at [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) ($1,161) and [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) ($1,185).
+**Short answer.** 27 AI receptionists and answering services say on their own pages that they serve schools. For 300 calls a month, the lowest bills are [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146), [Aira](https://aireceptionists.cc/receptionists/aira) ($160) and [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160). If your bookings live in Google Calendar, start with the ones that connect to it directly: [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90). If a caller must be able to reach a person outside your team, look at [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) ($1,161) and [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) ($1,185).
 
 A school office's calls are parents reporting an absence or asking about pickup, events and closures, and families asking about enrollment, with the heaviest rush at the start and the end of each day.
 
@@ -21,17 +21,17 @@ A school office's calls are parents reporting an absence or asking about pickup,
 | [Aloware](https://aireceptionists.cc/receptionists/aloware) | $449 | $449 | $449 | Yes |  |
 | [RingCentral AI Receptionist](https://aireceptionists.cc/receptionists/ringcentral) | $149 | $449 | $899 | Yes | Google Calendar, Microsoft Outlook |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $237 | $633 | $1,109 | Yes | Google Calendar, Microsoft Outlook |
+| [MapleVoice](https://aireceptionists.cc/receptionists/maplevoice) | $376 | $730 | $1,101 | Yes |  |
 | [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) | $403 | $1,161 | $2,313 | Yes |  |
-| [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) | $384 | $1,185 | $2,231 | Yes |  |
 
-6 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/schools](https://aireceptionists.cc/for/schools).
+1 more have a published price. 11 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/schools](https://aireceptionists.cc/for/schools).
 
 ## By the software you already use
 
 The bill for 300 calls a month on the cheapest plan with that connection, direct connections only.
 
-- **Google Calendar:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) ($99), and 53 more.
-- **Microsoft Outlook:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) ($99) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($99), and 26 more.
+- **Google Calendar:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99), and 62 more.
+- **Microsoft Outlook:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) ($99) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($99), and 33 more.
 
 ## What to ask before you sign
 

@@ -1,6 +1,6 @@
-# AI receptionists that work with Shopmonkey: 6 compared by monthly bill (December 2026)
+# AI receptionists that work with Shopmonkey: 8 compared by monthly bill (December 2026)
 
-**Short answer.** 6 AI receptionists and answering services say on their own pages that they connect to Shopmonkey, all of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199) and [Merrows](https://aireceptionists.cc/receptionists/merrows) ($441), each on a plan that includes the connection.
+**Short answer.** 8 AI receptionists and answering services say on their own pages that they connect to Shopmonkey, 7 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199) and [VoiceController](https://aireceptionists.cc/receptionists/voicecontroller) ($359), each on a plan that includes the connection. Shopmonkey sells an AI receptionist of its own, Concierge. Concierge picks up the repair shop's calls, finds or adds the customer, schedules the visit and saves the call with its transcript.
 
 ## What each says about Shopmonkey
 
@@ -8,10 +8,13 @@
 | --- | ---: | --- | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Direct | "SkipCalls books appointments into Shopmonkey from phone calls." ([source](https://skipcalls.com/integrations)) |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Direct | "Connect with Shopmonkey for automotive shop management and scheduling" ([source](https://www.marlie.ai/integrations)) |
+| [VoiceController](https://aireceptionists.cc/receptionists/voicecontroller) | $359 | Direct | "ShopMonkey AI Integration / Cloud-Native Scheduling" ([source](https://voicecontroller.ai/integrations)) |
 | [Merrows](https://aireceptionists.cc/receptionists/merrows) | $441 | Direct | "Merrows offers the slots your Shopmonkey calendar has open, writes the appointment with the vehicle and the reason for the visit, and confirms it back by text." ([source](https://www.merrows.ai/en/integrations/shopmonkey)) |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "Shopmonkey Calendar & Scheduling" ([source](https://www.abby.com/integrations)) |
 | [Avoca](https://aireceptionists.cc/receptionists/avoca) | Quote only | Direct | "ServiceTitan Housecall Pro Jobber HubSpot Salesforce Dynamics 365 FieldRoutes Workiz Shopmonkey Tekmetric" ([source](https://www.avoca.ai/integrations)) |
 | [Vendasta AI Receptionist](https://aireceptionists.cc/receptionists/vendasta-ai-receptionist) | Quote only | Direct | "Shopmonkey Integration / Vendasta" ([source](https://www.vendasta.com/integration/shopmonkey/)) |
+
+Also: Ask Benny.
 
 ## Before you pay
 

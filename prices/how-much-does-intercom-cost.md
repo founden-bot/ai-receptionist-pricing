@@ -37,7 +37,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Microsoft Outlook, Cal.com, HubSpot |
 | [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | Google Calendar, Microsoft Outlook, Cal.com, HubSpot |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, HubSpot, Zapier, Microsoft Outlook |
-| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | HubSpot, Google Calendar, Microsoft Outlook, Cal.com |
+| [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | Google Calendar, Microsoft Outlook, Salesforce, HubSpot |
 
 ## More about Intercom Fin Voice
 
@@ -47,7 +47,7 @@ Intercom Fin Voice's lowest published plan, Essential + Fin Voice, is $39 a mont
 
 ### Is Intercom Fin Voice cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Intercom Fin Voice's lowest plan comes to $598 a month on its published prices. Of the 53 other AI receptionists that serve any small business whose prices can be worked out at that volume, 51 cost less (the lowest, RingReady, $39) and 2 cost more. Across every kind of product, 81 of 90 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Intercom Fin Voice](https://aireceptionists.cc/receptionists/intercom/alternatives).
+At 300 calls a month of about 3 minutes, Intercom Fin Voice's lowest plan comes to $598 a month on its published prices. Of the 64 other AI receptionists that serve any small business whose prices can be worked out at that volume, 61 cost less (the lowest, RingReady, $39) and 3 cost more. Across every kind of product, 92 of 102 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Intercom Fin Voice](https://aireceptionists.cc/receptionists/intercom/alternatives).
 
 ### Is Intercom Fin Voice or AgentZap cheaper?
 
@@ -75,7 +75,7 @@ Intercom Fin Voice sells to any small business and names no trade in particular.
 
 ### What are the alternatives to Intercom Fin Voice?
 
-122 other AI receptionists and answering services serve the same trades or any small business. Intercom Fin Voice alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+142 other AI receptionists and answering services serve the same trades or any small business. Intercom Fin Voice alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

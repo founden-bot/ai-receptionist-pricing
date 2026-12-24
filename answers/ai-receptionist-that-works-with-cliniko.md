@@ -1,6 +1,6 @@
-# AI receptionists that work with Cliniko: 6 compared by monthly bill (December 2026)
+# AI receptionists that work with Cliniko: 7 compared by monthly bill (December 2026)
 
-**Short answer.** 6 AI receptionists and answering services say on their own pages that they connect to Cliniko, 5 of them directly. For 300 calls a month, the lowest bills among the direct ones are [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150), [VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet) ($299) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348), each on a plan that includes the connection.
+**Short answer.** 7 AI receptionists and answering services say on their own pages that they connect to Cliniko, 5 of them directly. For 300 calls a month, the lowest bills among the direct ones are [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150), [VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet) ($299) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348), each on a plan that includes the connection.
 
 ## What each says about Cliniko
 
@@ -12,7 +12,7 @@
 | [KickCall](https://aireceptionists.cc/receptionists/kickcall) | Quote only | Direct | "AI Receptionist for Cliniko EHR Users" ([source](https://www.kickcall.ai/integrations/cliniko-ehr)) |
 | [Lindy](https://aireceptionists.cc/receptionists/lindy) | Quote only | Direct | "Cliniko Integration - AI Employee for Cliniko" ([source](https://www.lindy.ai/integrations/cliniko)) |
 
-Also: Frontivo.io.
+Also: Ask Benny and Frontivo.io.
 
 ## Before you pay
 

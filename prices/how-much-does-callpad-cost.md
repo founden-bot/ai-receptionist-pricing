@@ -29,9 +29,9 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
-| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Square, Square Appointments |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar |
+| [Zolie](https://aireceptionists.cc/receptionists/zolie) | $149 | Square, GlossGenius, Boulevard, Vagaro |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Acuity Scheduling |
 
 ## More about CallPad
@@ -42,15 +42,15 @@ CallPad's lowest published plan, Basic, is $150 a month, $1,800 a year. At 300 c
 
 ### Is CallPad cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, CallPad's lowest plan comes to $150 a month on its published prices. Of the 58 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 14 cost less (the lowest, RingReady, $39) and 44 cost more. Across every kind of product, 26 of 96 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CallPad](https://aireceptionists.cc/receptionists/callpad/alternatives).
-
-### Is CallPad or Abby Connect cheaper?
-
-At 300 calls a month of about 3 minutes, CallPad costs less: $150 a month against $1,348 for Abby Connect, on their published prices (read Dec 24, 2026 and Dec 22, 2026). At another volume the order can change. [Abby Connect vs CallPad, side by side](https://aireceptionists.cc/compare/abby-connect-vs-callpad).
+At 300 calls a month of about 3 minutes, CallPad's lowest plan comes to $150 a month on its published prices. Of the 72 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 16 cost less (the lowest, RingReady, $39) and 56 cost more. Across every kind of product, 29 of 111 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CallPad](https://aireceptionists.cc/receptionists/callpad/alternatives).
 
 ### Is CallPad or AgentZap cheaper?
 
 At 300 calls a month of about 3 minutes, CallPad costs less: $150 a month against $633 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs CallPad, side by side](https://aireceptionists.cc/compare/agentzap-vs-callpad).
+
+### Is CallPad or Ask Benny cheaper?
+
+At 300 calls a month of about 3 minutes, CallPad costs less: $150 a month against $160 for Ask Benny, on their published prices (read Dec 24, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs CallPad, side by side](https://aireceptionists.cc/compare/ask-benny-vs-callpad).
 
 ### Does CallPad have a free trial?
 
@@ -70,7 +70,7 @@ CallPad names 3 trades on its own pages: med spas, chiropractors and salons and 
 
 ### What are the alternatives to CallPad?
 
-136 other AI receptionists and answering services serve the same trades. CallPad alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+167 other AI receptionists and answering services serve the same trades. CallPad alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

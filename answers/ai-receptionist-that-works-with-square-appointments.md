@@ -1,6 +1,6 @@
-# AI receptionists that work with Square Appointments: 18 compared by monthly bill (December 2026)
+# AI receptionists that work with Square Appointments: 21 compared by monthly bill (December 2026)
 
-**Short answer.** 18 AI receptionists and answering services say on their own pages that they connect to Square Appointments, 15 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150) and [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160), each on a plan that includes the connection.
+**Short answer.** 21 AI receptionists and answering services say on their own pages that they connect to Square Appointments, 17 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150) and [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160), each on a plan that includes the connection.
 
 ## What each says about Square Appointments
 
@@ -10,6 +10,8 @@
 | [CallPad](https://aireceptionists.cc/receptionists/callpad) | $150 | Direct | "Zenoti, Vagaro, Meevo and Cliniko connect through the business's own API key, and Square works on Square's free plan." ([source](https://www.callpad.ai/post/callpad-pricing-limits-and-integrations)) |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Direct | "Books straight into Google, Outlook, Clio, Acuity, Calendly, Square, and more." ([source](https://upfirst.ai/pricing)) |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Direct | "Book appointments and manage customers with Square Appointments" ([source](https://www.marlie.ai/integrations)) |
+| [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | Direct | "Square Appointments" ([source](https://www.futurocorp.com/about/futuro-agent-tools-and-integrations)) |
+| [Voka AI](https://aireceptionists.cc/receptionists/voka-ai) | $203 | Direct | "Books, reschedules and cancels in your Square staff calendars, including couples and groups." ([source](https://vokaai.com/integrations)) |
 | [Leadlock](https://aireceptionists.cc/receptionists/leadlock) | $259 | Direct | "Reads open times for the service you pick and books the caller into Square Appointments on the call." ([source](https://www.leadlock.ai/integrations/)) |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $299 | Direct | "Square Appointments Booking and payments from Square" ([source](https://www.getnextphone.com/integrations)) |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Direct | "B Booker Square Appointments B Boulevard" ([source](https://buzzwisely.com/integrations)) |
@@ -22,7 +24,7 @@
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "Square Appointments / Calendar & Scheduling" ([source](https://www.abby.com/integrations/)) |
 | [SoundHound Smart Answering](https://aireceptionists.cc/receptionists/soundhound) | Quote only | Direct | "Integrations with OpenTable, Square Appointments, Mindbody, ClubReady, Shopify, and more let callers book an appointment or place an order before they hang up." ([source](https://www.soundhound.com/use-cases/front-desk)) |
 
-Also: VoiceFleet (API), Frontivo.io and Nextiva XBert.
+Also: VoiceFleet (API), Frontivo.io, Hailey and Nextiva XBert.
 
 ## Before you pay
 

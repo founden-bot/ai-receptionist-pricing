@@ -1,6 +1,6 @@
-# AI receptionists that work with Toast: 12 compared by monthly bill (December 2026)
+# AI receptionists that work with Toast: 18 compared by monthly bill (December 2026)
 
-**Short answer.** 12 AI receptionists and answering services say on their own pages that they connect to Toast, 9 of them directly. For 300 calls a month, the lowest bills among the direct ones are [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), [RingFoods](https://aireceptionists.cc/receptionists/ringfoods) ($300) and [Maple](https://aireceptionists.cc/receptionists/maple) ($350), each on a plan that includes the connection. Toast offers a partner's AI receptionist, Incept AI. Restaurants add Incept AI, a separate service, from Toast's integrations page. It answers the phone, takes a pickup order and sends it to the kitchen.
+**Short answer.** 18 AI receptionists and answering services say on their own pages that they connect to Toast, 12 of them directly. For 300 calls a month, the lowest bills among the direct ones are [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), [RingFoods](https://aireceptionists.cc/receptionists/ringfoods) ($300) and [Maple](https://aireceptionists.cc/receptionists/maple) ($350), each on a plan that includes the connection. Toast offers a partner's AI receptionist, Incept AI. Restaurants add Incept AI, a separate service, from Toast's integrations page. It answers the phone, takes a pickup order and sends it to the kitchen.
 
 ## What each says about Toast
 
@@ -11,12 +11,15 @@
 | [Maple](https://aireceptionists.cc/receptionists/maple) | $350 | Direct | "Maple Pro takes phone orders into Chowbus, Clover, Genius, Lightspeed, Linga, NCR Aloha, NCR Voyix, Oracle Simphony, OrderCounter, Quantic, Shift4 Dine, Smile, SpotOn, Sq" ([source](https://maple.inc/product)) |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Direct | "T Tock T Toast C Clover L Lightspeed" ([source](https://buzzwisely.com/integrations)) |
 | [Merrows](https://aireceptionists.cc/receptionists/merrows) | $441 | Direct | "A completed order is sent to Toast and prints to the kitchen like any other." ([source](https://www.merrows.ai/en/integrations/toast)) |
+| [Certus AI](https://aireceptionists.cc/receptionists/certus) | Quote only | Direct | "Certus plugs directly into your Toast POS" ([source](https://www.certus-ai.com/integrations/toast)) |
+| [Hey Truffle](https://aireceptionists.cc/receptionists/hey-truffle) | Quote only | Direct | "Toast POS / Compatible Fewer manual entry errors, and Toast kitchen tickets moving 24/7." ([source](https://heytruffle.ai/integrations/)) |
 | [Kea](https://aireceptionists.cc/receptionists/kea) | Quote only | Direct | "With 11+ direct POS integrations, including Toast, Square, Clover, and Olo, you can connect your menu in under 15 minutes and start taking AI orders with tickets printing" ([source](https://kea.ai)) |
 | [Loman AI](https://aireceptionists.cc/receptionists/loman-ai) | Quote only | Direct | "Loman is the AI phone agent built for restaurants that integrates directly with Toast POS." ([source](https://loman.ai/integrations/toast)) |
+| [MasalaVoice](https://aireceptionists.cc/receptionists/masalavoice) | Quote only | Direct | "Toast AI phone ordering with MasalaVoice: the AI answers your existing number 24/7, takes complex orders and sends them into Toast like any other order." ([source](https://www.masalavoice.com/integrations)) |
 | [Revmo](https://aireceptionists.cc/receptionists/revmo) | Quote only | Direct | "Revmo integrates directly with Toast, Olo, Square, OpenTable, SevenRooms, Resy, TripleSeat, and major loyalty platforms." ([source](https://revmo.ai/industries/restaurants)) |
 | [SoundHound Smart Answering](https://aireceptionists.cc/receptionists/soundhound) | Quote only | Direct | "SoundHound joined the Toast Partner Ecosystem, enabling Toast restaurants to deploy voice ordering over phone, kiosk, or drive-thru channels." ([source](https://www.soundhound.com/partners)) |
 
-Also: Hostie AI, LumiTalk and Newo.ai.
+Also: HuemanAI (API), MapleVoice (API), Ask Benny, Hostie AI, LumiTalk and Newo.ai.
 
 ## Before you pay
 

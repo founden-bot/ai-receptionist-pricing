@@ -1,6 +1,6 @@
-# AI receptionists that work with Docketwise: 4 compared by monthly bill (December 2026)
+# AI receptionists that work with Docketwise: 5 compared by monthly bill (December 2026)
 
-**Short answer.** 4 AI receptionists and answering services say on their own pages that they connect to Docketwise, all of them directly. For 300 calls a month, the lowest bills among the direct ones are [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348), each on a plan that includes the connection.
+**Short answer.** 5 AI receptionists and answering services say on their own pages that they connect to Docketwise, 4 of them directly. For 300 calls a month, the lowest bills among the direct ones are [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348), each on a plan that includes the connection.
 
 ## What each says about Docketwise
 
@@ -10,6 +10,8 @@
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "Docketwise / Legal" ([source](https://www.abby.com/integrations/)) |
 | [Clerx](https://aireceptionists.cc/receptionists/clerx) | Quote only | Direct | "DocketWise / CMS / Immigration case management software" ([source](https://www.clerx.com/integrations)) |
 | [LEX Reception](https://aireceptionists.cc/receptionists/lex-reception) | Quote only | Direct | "Call and chats added to Docketwise." ([source](https://www.lexreception.com/integrations)) |
+
+Also: SEEB AI.
 
 ## Before you pay
 

@@ -1,6 +1,6 @@
-# AI receptionists that work with ServiceM8: 15 compared by monthly bill (December 2026)
+# AI receptionists that work with ServiceM8: 18 compared by monthly bill (December 2026)
 
-**Short answer.** 15 AI receptionists and answering services say on their own pages that they connect to ServiceM8, 10 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Jodie](https://aireceptionists.cc/receptionists/jodie) ($99) and [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), each on a plan that includes the connection. ServiceM8 sells an AI receptionist of its own, ServiceM8 Phone Agent. Included in ServiceM8 Phone from $32 a month with 500 call minutes (Connect Plus), then 3 cents a minute. It answers calls during the day, after hours or in place of voicemail, handles common questions and passes urgent ones to your team.
+**Short answer.** 18 AI receptionists and answering services say on their own pages that they connect to ServiceM8, 10 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Jodie](https://aireceptionists.cc/receptionists/jodie) ($99) and [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), each on a plan that includes the connection. ServiceM8 sells an AI receptionist of its own, ServiceM8 Phone Agent. Included in ServiceM8 Phone from $32 a month with 500 call minutes (Connect Plus), then 3 cents a minute. It answers calls during the day, after hours or in place of voicemail, handles common questions and passes urgent ones to your team.
 
 ## What each says about ServiceM8
 
@@ -17,7 +17,7 @@
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "ServiceM8 Calendar & Scheduling" ([source](https://www.abby.com/integrations)) |
 | [Sophiie](https://aireceptionists.cc/receptionists/sophiie) | Quote only | Direct | "Deep two-way sync: booking, scheduling, quoting and invoicing in ServiceM8." ([source](https://www.sophiie.ai/integrations)) |
 
-Also: AgentZap (API), OnCrew (Zapier), LumiTalk, Newo.ai and Trillet Juney.
+Also: AgentZap (API), OnCrew (Zapier), Tinylawn (Zapier), Ask Benny, LumiTalk, Newo.ai, Trillet Juney and While You Work.
 
 ## Before you pay
 

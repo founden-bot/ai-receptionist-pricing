@@ -28,10 +28,10 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Zendesk |
-| [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $154 | Zendesk |
-| [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | Zendesk |
-| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Zendesk |
-| [Aircall AI Receptionist](https://aireceptionists.cc/receptionists/aircall) | $250 | Zendesk |
+| [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | Shopify |
+| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Shopify |
+| [Aircall AI Receptionist](https://aireceptionists.cc/receptionists/aircall) | $250 | Zendesk, Shopify |
+| [AI Phone 360](https://aireceptionists.cc/receptionists/ai-phone-360) | $266 | Shopify, Zendesk |
 
 ## More about Consio
 
@@ -41,7 +41,7 @@ Consio's lowest published plan, $30 Entry Plan, is $30 a month, $360 a year. At 
 
 ### Is Consio cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Consio's lowest plan comes to $267 a month on its published prices. Of the 54 other AI receptionists that serve any small business whose prices can be worked out at that volume, 37 cost less (the lowest, RingReady, $39) and 17 cost more. Across every kind of product, 55 of 91 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Consio](https://aireceptionists.cc/receptionists/consio/alternatives).
+At 300 calls a month of about 3 minutes, Consio's lowest plan comes to $267 a month on its published prices. Of the 65 other AI receptionists that serve any small business whose prices can be worked out at that volume, 42 cost less (the lowest, RingReady, $39) and 23 cost more. Across every kind of product, 61 of 103 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Consio](https://aireceptionists.cc/receptionists/consio/alternatives).
 
 ### Is Consio or AgentZap cheaper?
 
@@ -69,7 +69,7 @@ Consio's pages name no trade.
 
 ### What are the alternatives to Consio?
 
-123 other AI receptionists and answering services serve the same trades. Consio alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+143 other AI receptionists and answering services serve the same trades. Consio alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

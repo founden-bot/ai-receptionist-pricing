@@ -42,7 +42,7 @@ RingOperator's lowest published plan, Starter, is $25 a month, $300 a year. At 3
 
 ### Is RingOperator cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, RingOperator's lowest plan comes to $180 a month on its published prices. Of the 65 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 21 cost less (the lowest, RingReady, $39) and 43 cost more. Across every kind of product, 34 of 107 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than RingOperator](https://aireceptionists.cc/receptionists/ringoperator/alternatives).
+At 300 calls a month of about 3 minutes, RingOperator's lowest plan comes to $180 a month on its published prices. Of the 85 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 26 cost less (the lowest, RingReady, $39) and 58 cost more. Across every kind of product, 40 of 129 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than RingOperator](https://aireceptionists.cc/receptionists/ringoperator/alternatives).
 
 ### Is RingOperator or AgentZap cheaper?
 
@@ -74,7 +74,7 @@ RingOperator names 10 trades on its own pages: medical practices, HVAC contracto
 
 ### What are the alternatives to RingOperator?
 
-164 other AI receptionists and answering services serve the same trades or any small business. RingOperator alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+215 other AI receptionists and answering services serve the same trades or any small business. RingOperator alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

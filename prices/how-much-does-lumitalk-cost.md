@@ -38,7 +38,7 @@ LumiTalk names 18 trades on its own pages: dental offices, HVAC contractors, plu
 
 ### What are the alternatives to LumiTalk?
 
-164 other AI receptionists and answering services serve the same trades or any small business. LumiTalk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+213 other AI receptionists and answering services serve the same trades or any small business. LumiTalk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

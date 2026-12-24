@@ -47,15 +47,15 @@ Rosie's lowest published plan, Professional, is $49 a month, $588 a year; billed
 
 ### Is Rosie cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Rosie's lowest plan comes to $149 a month on its published prices. Of the 72 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 11 cost less (the lowest, RingReady, $39) and 58 cost more. Across every kind of product, 24 of 115 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Rosie](https://aireceptionists.cc/receptionists/rosie/alternatives).
+At 300 calls a month of about 3 minutes, Rosie's lowest plan comes to $149 a month on its published prices. Of the 100 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 12 cost less (the lowest, RingReady, $39) and 84 cost more. Across every kind of product, 26 of 146 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Rosie](https://aireceptionists.cc/receptionists/rosie/alternatives).
 
 ### Is Rosie or Frontivo.io cheaper?
 
 At 300 calls a month of about 3 minutes, Rosie costs less: $149 a month against $409 for Frontivo.io, on their published prices (read Dec 24, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs Rosie, side by side](https://aireceptionists.cc/compare/frontivo-vs-rosie).
 
-### Is Rosie or My AI Front Desk cheaper?
+### Is Rosie or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Rosie costs less: $149 a month against $274 for My AI Front Desk, on their published prices (read Dec 24, 2026 and Nov 30, 2026). At another volume the order can change. [My AI Front Desk vs Rosie, side by side](https://aireceptionists.cc/compare/my-ai-front-desk-vs-rosie).
+At 300 calls a month of about 3 minutes, Rosie costs less: $149 a month against $160 for Ask Benny, on their published prices (read Dec 24, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Rosie, side by side](https://aireceptionists.cc/compare/ask-benny-vs-rosie).
 
 ### Does Rosie have a promo code or discount?
 
@@ -83,7 +83,7 @@ Rosie names 25 trades on its own pages: dental offices, medical practices, HVAC 
 
 ### What are the alternatives to Rosie?
 
-184 other AI receptionists and answering services serve the same trades or any small business. Rosie alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+253 other AI receptionists and answering services serve the same trades or any small business. Rosie alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

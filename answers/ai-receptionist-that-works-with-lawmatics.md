@@ -1,6 +1,6 @@
-# AI receptionists that work with Lawmatics: 19 compared by monthly bill (December 2026)
+# AI receptionists that work with Lawmatics: 24 compared by monthly bill (December 2026)
 
-**Short answer.** 19 AI receptionists and answering services say on their own pages that they connect to Lawmatics, 11 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299) and [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450), each on a plan that includes the connection.
+**Short answer.** 24 AI receptionists and answering services say on their own pages that they connect to Lawmatics, 12 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299) and [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450), each on a plan that includes the connection. Lawmatics has announced an AI receptionist of its own, not out yet. Merlin Voice will answer the firm's calls and book the consultation. Lawmatics marks it as coming soon.
 
 ## What each says about Lawmatics
 
@@ -13,12 +13,13 @@
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "Lawmatics Integration / Legal Marketing Automation" ([source](https://agentzap.ai/integrations/lawmatics)) |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "Lawmatics / Legal" ([source](https://www.abby.com/integrations/)) |
 | [Alert Communications](https://aireceptionists.cc/receptionists/alert-communications) | Quote only | Direct | "CRM handoff to Filevine, Clio, Lead Docket, CASEpeer or Lawmatics" ([source](https://www.alertcommunications.com/)) |
+| [Answering Legal](https://aireceptionists.cc/receptionists/answering-legal) | Quote only | Direct | "Lawmatics allows lawyers to move leads through their journey from lead to client with automated workflows." ([source](https://www.answeringlegal.com/integrations)) |
 | [Clerx](https://aireceptionists.cc/receptionists/clerx) | Quote only | Direct | "Lawmatics / CMS / Legal CRM and marketing automation platform" ([source](https://www.clerx.com/integrations)) |
 | [LEX Reception](https://aireceptionists.cc/receptionists/lex-reception) | Quote only | Direct | "Automatically transfer new contacts to Lawmatics." ([source](https://www.lexreception.com/integrations)) |
 | [Lexidesk](https://aireceptionists.cc/receptionists/lexidesk) | Quote only | Direct | "Lexidesk connects natively to Clio, Lawmatics, HubSpot, Actionstep, and HighLevel, and to CallRail for call attribution." ([source](https://lexidesk.ai/pricing)) |
 | [Lindy](https://aireceptionists.cc/receptionists/lindy) | Quote only | Direct | "Lawmatics Integration - AI Employee for Lawmatics" ([source](https://www.lindy.ai/integrations/lawmatics)) |
 
-Also: Aira (Zapier), CaseGen.ai, KickCall, LegalClerk.ai, LumiTalk, Marlie AI, Ruby and Upfirst.
+Also: Aira (Zapier), Ask Benny, CaseGen.ai, KickCall, LegalClerk.ai, LumiTalk, Marlie AI, OnceHub, Ruby, SEEB AI, TeleWizard and Upfirst.
 
 ## Before you pay
 

@@ -37,7 +37,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | GoHighLevel, Google Calendar, Zapier |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Housecall Pro, GoHighLevel, Zapier |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, GoHighLevel, Google Sheets |
+| [EverAnswer](https://aireceptionists.cc/receptionists/everanswer) | $99 | None of the same |
 
 ## More about Goodcall
 
@@ -47,15 +47,15 @@ Goodcall's lowest published plan, Starter, is $79 a month, $948 a year. At 300 c
 
 ### Is Goodcall cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Goodcall's lowest plan comes to $129 a month on its published prices. Of the 10 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 6 cost less (the lowest, Millis AI, $18) and 4 cost more. Across every kind of product, 17 of 113 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Goodcall](https://aireceptionists.cc/receptionists/goodcall/alternatives).
+At 300 calls a month of about 3 minutes, Goodcall's lowest plan comes to $129 a month on its published prices. Of the 10 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 6 cost less (the lowest, Millis AI, $18) and 4 cost more. Across every kind of product, 19 of 142 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Goodcall](https://aireceptionists.cc/receptionists/goodcall/alternatives).
+
+### Is Goodcall or Ask Benny cheaper?
+
+At 300 calls a month of about 3 minutes, Goodcall costs less: $129 a month against $160 for Ask Benny, on their published prices (read Dec 23, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Goodcall, side by side](https://aireceptionists.cc/compare/ask-benny-vs-goodcall).
 
 ### Is Goodcall or Dialzara cheaper?
 
 At 300 calls a month of about 3 minutes, Goodcall costs less: $129 a month against $349 for Dialzara, on their published prices (read Dec 23, 2026 and Nov 30, 2026). At another volume the order can change. [Dialzara vs Goodcall, side by side](https://aireceptionists.cc/compare/dialzara-vs-goodcall).
-
-### Is Goodcall or Frontivo.io cheaper?
-
-At 300 calls a month of about 3 minutes, Goodcall costs less: $129 a month against $409 for Frontivo.io, on their published prices (read Dec 23, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs Goodcall, side by side](https://aireceptionists.cc/compare/frontivo-vs-goodcall).
 
 ### Does Goodcall have a free trial?
 
@@ -79,7 +79,7 @@ Goodcall names 38 trades on its own pages: dental offices, medical practices, me
 
 ### What are the alternatives to Goodcall?
 
-176 other AI receptionists and answering services serve the same trades or any small business. Goodcall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+242 other AI receptionists and answering services serve the same trades or any small business. Goodcall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

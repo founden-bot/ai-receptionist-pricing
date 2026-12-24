@@ -27,10 +27,10 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Zendesk |
-| [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $154 | Zendesk |
-| [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | Zendesk |
-| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Zendesk |
-| [Aircall AI Receptionist](https://aireceptionists.cc/receptionists/aircall) | $250 | Zendesk |
+| [Aircall AI Receptionist](https://aireceptionists.cc/receptionists/aircall) | $250 | Zendesk, Shopify |
+| [AI Phone 360](https://aireceptionists.cc/receptionists/ai-phone-360) | $266 | Shopify, Zendesk |
+| [Consio](https://aireceptionists.cc/receptionists/consio) | $267 | Shopify, Zendesk |
+| [Merrows](https://aireceptionists.cc/receptionists/merrows) | $441 | Shopify, Zendesk |
 
 ## More about Ringly
 
@@ -40,7 +40,7 @@ Ringly's lowest published plan, Pay per call, is $99 a month, $1,188 a year. At 
 
 ### Is Ringly cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Ringly's lowest plan comes to $597 a month on its published prices. Of the 54 other AI receptionists that serve any small business whose prices can be worked out at that volume, 51 cost less (the lowest, RingReady, $39) and 3 cost more. Across every kind of product, 81 of 91 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Ringly](https://aireceptionists.cc/receptionists/ringly/alternatives).
+At 300 calls a month of about 3 minutes, Ringly's lowest plan comes to $597 a month on its published prices. Of the 65 other AI receptionists that serve any small business whose prices can be worked out at that volume, 61 cost less (the lowest, RingReady, $39) and 4 cost more. Across every kind of product, 92 of 103 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Ringly](https://aireceptionists.cc/receptionists/ringly/alternatives).
 
 ### Is Ringly or AgentZap cheaper?
 
@@ -72,7 +72,7 @@ Ringly's pages name no trade.
 
 ### What are the alternatives to Ringly?
 
-123 other AI receptionists and answering services serve the same trades. Ringly alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+143 other AI receptionists and answering services serve the same trades. Ringly alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

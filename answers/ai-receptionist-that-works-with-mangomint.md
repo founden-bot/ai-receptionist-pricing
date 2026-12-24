@@ -1,6 +1,6 @@
-# AI receptionists that work with Mangomint: 5 compared by monthly bill (December 2026)
+# AI receptionists that work with Mangomint: 7 compared by monthly bill (December 2026)
 
-**Short answer.** 5 AI receptionists and answering services say on their own pages that they connect to Mangomint, all of them directly. For 300 calls a month, the lowest bills among the direct ones are [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450), [Mangomint Mira](https://aireceptionists.cc/receptionists/mangomint) ($500) and [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633), each on a plan that includes the connection. Mangomint sells an AI receptionist of its own, Mira. $300 a month for one location with no cap on calls, plus Mangomint's phone line at $70. Mira answers calls and texts and books, moves and cancels appointments in your Mangomint calendar.
+**Short answer.** 7 AI receptionists and answering services say on their own pages that they connect to Mangomint, 5 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450), [Mangomint Mira](https://aireceptionists.cc/receptionists/mangomint) ($500) and [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633), each on a plan that includes the connection. Mangomint sells an AI receptionist of its own, Mira. $300 a month for one location with no cap on calls, plus Mangomint's phone line at $70. Mira answers calls and texts and books, moves and cancels appointments in your Mangomint calendar.
 
 ## What each says about Mangomint
 
@@ -11,6 +11,8 @@
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "Mangomint AI Receptionist / Salon & Spa Answering Service" ([source](https://agentzap.ai/integrations/mangomint)) |
 | [KickCall](https://aireceptionists.cc/receptionists/kickcall) | Quote only | Direct | "AI Voice Receptionist for Mangomint Users" ([source](https://www.kickcall.ai/integrations/mangomint)) |
 | [Lucent](https://aireceptionists.cc/receptionists/lucent) | Quote only | Direct | "Routine consultations book straight into Boulevard, Vagaro, Zenoti, Mangomint, Jane, Pabau, Aesthetic Record or any booking platform you already use" ([source](https://lucent.beauty/instagram-dm-assistant)) |
+
+Also: AutoRev and Hailey.
 
 ## Before you pay
 

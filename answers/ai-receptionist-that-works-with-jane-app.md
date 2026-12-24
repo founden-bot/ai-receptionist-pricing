@@ -1,6 +1,6 @@
-# AI receptionists that work with Jane: 8 compared by monthly bill (December 2026)
+# AI receptionists that work with Jane: 9 compared by monthly bill (December 2026)
 
-**Short answer.** 8 AI receptionists and answering services say on their own pages that they connect to Jane, 6 of them directly. For 300 calls a month, the lowest bills among the direct ones are [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633), [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) ($995) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348), each on a plan that includes the connection. Jane App has announced an AI receptionist of its own, not out yet. Jane says it is building one. Until then it offers trained people who answer a clinic's phone from a distance.
+**Short answer.** 9 AI receptionists and answering services say on their own pages that they connect to Jane, 6 of them directly. For 300 calls a month, the lowest bills among the direct ones are [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633), [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) ($995) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348), each on a plan that includes the connection. Jane App has announced an AI receptionist of its own, not out yet. Jane says it is building one. Until then it offers trained people who answer a clinic's phone from a distance.
 
 ## What each says about Jane
 
@@ -13,7 +13,7 @@
 | [KickCall](https://aireceptionists.cc/receptionists/kickcall) | Quote only | Direct | "AI Receptionist for Jane App Users" ([source](https://www.kickcall.ai/integrations/jane-app)) |
 | [Lucent](https://aireceptionists.cc/receptionists/lucent) | Quote only | Direct | "Routine consultations book straight into Boulevard, Vagaro, Zenoti, Mangomint, Jane, Pabau, Aesthetic Record or any booking platform you already use" ([source](https://lucent.beauty/instagram-dm-assistant)) |
 
-Also: Frontivo.io and Retell AI.
+Also: MapleVoice (API), Frontivo.io and Retell AI.
 
 ## Before you pay
 

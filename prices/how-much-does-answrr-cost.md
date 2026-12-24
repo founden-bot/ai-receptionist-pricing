@@ -42,15 +42,15 @@ Answrr's lowest published plan, Solo, is $49 a month, $588 a year. At 300 calls 
 
 ### Is Answrr cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Answrr's lowest plan comes to $139 a month on its published prices. Of the 57 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 7 cost less (the lowest, RingReady, $39) and 49 cost more. Across every kind of product, 17 of 94 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Answrr](https://aireceptionists.cc/receptionists/answrr/alternatives).
+At 300 calls a month of about 3 minutes, Answrr's lowest plan comes to $139 a month on its published prices. Of the 70 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 8 cost less (the lowest, RingReady, $39) and 61 cost more. Across every kind of product, 19 of 109 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Answrr](https://aireceptionists.cc/receptionists/answrr/alternatives).
+
+### Is Answrr or Ask Benny cheaper?
+
+At 300 calls a month of about 3 minutes, Answrr costs less: $139 a month against $160 for Ask Benny, on their published prices (read Dec 1, 2026 and Dec 24, 2026). At another volume the order can change. [Answrr vs Ask Benny, side by side](https://aireceptionists.cc/compare/answrr-vs-ask-benny).
 
 ### Is Answrr or Bland AI cheaper?
 
 At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $139 for Answrr, on their published prices (read Dec 1, 2026 and Dec 24, 2026). At another volume the order can change. [Answrr vs Bland AI, side by side](https://aireceptionists.cc/compare/answrr-vs-bland-ai).
-
-### Is Answrr or CallSetter AI cheaper?
-
-At 300 calls a month of about 3 minutes, Answrr costs less: $139 a month against $587 for CallSetter AI, on their published prices (read Dec 1, 2026 and Dec 23, 2026). At another volume the order can change. [Answrr vs CallSetter AI, side by side](https://aireceptionists.cc/compare/answrr-vs-callsetter-ai).
 
 ### Does Answrr have a free trial?
 
@@ -74,7 +74,7 @@ Answrr names 3 trades on its own pages: water and fire restoration companies, la
 
 ### What are the alternatives to Answrr?
 
-136 other AI receptionists and answering services serve the same trades or any small business. Answrr alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+167 other AI receptionists and answering services serve the same trades or any small business. Answrr alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -46,7 +46,7 @@ Phonely's lowest published plan, Starter, is $50 a month, $600 a year; billed an
 
 ### Is Phonely cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Phonely's lowest plan comes to $195 a month on its published prices. Of the 10 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 8 cost less (the lowest, Millis AI, $18) and 2 cost more. Across every kind of product, 37 of 110 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Phonely](https://aireceptionists.cc/receptionists/phonely/alternatives).
+At 300 calls a month of about 3 minutes, Phonely's lowest plan comes to $195 a month on its published prices. Of the 10 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 8 cost less (the lowest, Millis AI, $18) and 2 cost more. Across every kind of product, 43 of 139 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Phonely](https://aireceptionists.cc/receptionists/phonely/alternatives).
 
 ### Is Phonely or AgentZap cheaper?
 
@@ -78,7 +78,7 @@ Phonely names 18 trades on its own pages: dental offices, medical practices, plu
 
 ### What are the alternatives to Phonely?
 
-172 other AI receptionists and answering services serve the same trades or any small business. Phonely alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+234 other AI receptionists and answering services serve the same trades or any small business. Phonely alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

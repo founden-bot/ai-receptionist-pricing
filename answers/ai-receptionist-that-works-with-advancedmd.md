@@ -1,6 +1,6 @@
-# AI receptionists that work with AdvancedMD: 4 compared by monthly bill (December 2026)
+# AI receptionists that work with AdvancedMD: 8 compared by monthly bill (December 2026)
 
-**Short answer.** 4 AI receptionists and answering services say on their own pages that they connect to AdvancedMD, 2 of them directly. For 300 calls a month, the lowest bills among the direct ones are [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389) and [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633), each on a plan that includes the connection.
+**Short answer.** 8 AI receptionists and answering services say on their own pages that they connect to AdvancedMD, 3 of them directly. For 300 calls a month, the lowest bills among the direct ones are [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389) and [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633), each on a plan that includes the connection. AdvancedMD offers a partner's AI receptionist, Acuity Health. AdvancedMD's marketplace offers other companies' receptionists. Acuity Health's answers calls, books in AdvancedMD's own schedule and checks insurance.
 
 ## What each says about AdvancedMD
 
@@ -8,8 +8,9 @@
 | --- | ---: | --- | --- |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Direct | "N NextGen D DrChrono T Tebra PF Practice Fusion A AdvancedMD C Clio" ([source](https://buzzwisely.com/integrations)) |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "AdvancedMD AI receptionist for AdvancedMD medical practices." ([source](https://agentzap.ai/integrations)) |
+| [Keragon](https://aireceptionists.cc/receptionists/keragon) | Quote only | Direct | "AdvancedMD" ([source](https://www.keragon.com/integrations)) |
 
-Also: Hello Patient and KickCall.
+Also: FlowHealth, Hello Patient, KickCall, Stable and Sully.
 
 ## Before you pay
 

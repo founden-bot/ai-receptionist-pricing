@@ -1,6 +1,6 @@
-# AI receptionists that work with Dolphin Management: 7 compared by monthly bill (December 2026)
+# AI receptionists that work with Dolphin Management: 9 compared by monthly bill (December 2026)
 
-**Short answer.** 7 AI receptionists and answering services say on their own pages that they connect to Dolphin Management, 5 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Dentina](https://aireceptionists.cc/receptionists/dentina) ($299) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), each on a plan that includes the connection.
+**Short answer.** 9 AI receptionists and answering services say on their own pages that they connect to Dolphin Management, 5 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Dentina](https://aireceptionists.cc/receptionists/dentina) ($299) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), each on a plan that includes the connection.
 
 ## What each says about Dolphin Management
 
@@ -12,7 +12,7 @@
 | [KickCall](https://aireceptionists.cc/receptionists/kickcall) | Quote only | Direct | "Everything the AI does reflects instantly in Dolphin Management." ([source](https://www.kickcall.ai/integrations/dolphin)) |
 | [Rondah](https://aireceptionists.cc/receptionists/rondah) | Quote only | Direct | "Our integrations directory lists ABELDent, athenahealth, CareStack, Cloud 9, Curve, Denticon, Dentitek, Dentrix, Dentrix Ascend, Dentrix Enterprise, Dolphin, Eaglesoft, O" ([source](https://www.rondah.ai/pricing)) |
 
-Also: Newo.ai and OpenCall.ai.
+Also: GetHelpdesk.AI, Newo.ai, OpenCall.ai and OralAI.
 
 ## Before you pay
 

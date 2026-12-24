@@ -10,9 +10,9 @@ What 300 calls a month cost at Sonant AI cannot be worked out from its pages. Th
 | --- | ---: | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Calendly, Make, n8n |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | AgencyZoom, Calendly, EZLynx |
-| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Calendly, EZLynx, AgencyZoom |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | Applied Epic, AMS360, EZLynx, HawkSoft |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Calendly, HawkSoft, EZLynx, Applied Epic |
+| [SUPERAGENT AI](https://aireceptionists.cc/receptionists/superagent-ai) | $999 | AgencyZoom, HawkSoft, EZLynx, AMS360 |
 
 ## More about Sonant AI
 
@@ -38,7 +38,7 @@ Sonant AI names one trade on its own pages: insurance agencies.
 
 ### What are the alternatives to Sonant AI?
 
-123 other AI receptionists and answering services serve the same trades. Sonant AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+148 other AI receptionists and answering services serve the same trades. Sonant AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

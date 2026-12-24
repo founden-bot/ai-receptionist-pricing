@@ -49,15 +49,15 @@ Dialzara's lowest published plan, Business Lite, is $29 a month, $348 a year. At
 
 ### Is Dialzara cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Dialzara's lowest plan comes to $349 a month on its published prices. Of the 72 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 49 cost less (the lowest, RingReady, $39) and 23 cost more. Across every kind of product, 74 of 113 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Dialzara](https://aireceptionists.cc/receptionists/dialzara/alternatives).
+At 300 calls a month of about 3 minutes, Dialzara's lowest plan comes to $349 a month on its published prices. Of the 102 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 66 cost less (the lowest, RingReady, $39) and 36 cost more. Across every kind of product, 92 of 146 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Dialzara](https://aireceptionists.cc/receptionists/dialzara/alternatives).
 
 ### Is Dialzara or Upfirst cheaper?
 
 At 300 calls a month of about 3 minutes, Upfirst costs less: $160 a month against $349 for Dialzara, on their published prices (read Nov 30, 2026 and Nov 30, 2026). At another volume the order can change. [Dialzara vs Upfirst, side by side](https://aireceptionists.cc/compare/dialzara-vs-upfirst).
 
-### Is Dialzara or Frontivo.io cheaper?
+### Is Dialzara or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Dialzara costs less: $349 a month against $409 for Frontivo.io, on their published prices (read Nov 30, 2026 and Dec 13, 2026). At another volume the order can change. [Dialzara vs Frontivo.io, side by side](https://aireceptionists.cc/compare/dialzara-vs-frontivo).
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $349 for Dialzara, on their published prices (read Nov 30, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Dialzara, side by side](https://aireceptionists.cc/compare/ask-benny-vs-dialzara).
 
 ### Does Dialzara have a free trial?
 
@@ -77,7 +77,7 @@ Dialzara's own pages say it alerts your on-call person, dispatches the on-call t
 
 ### What does Dialzara integrate with?
 
-Dialzara says it connects to Google Calendar, Microsoft Outlook calendar, Zapier, Make, Dentrix / Eaglesoft / Open Dental, ServiceTitan / Housecall Pro / Jobber, CRMs, Microsoft Outlook, HubSpot, Salesforce, Zoho CRM, Pipedrive and 1 more, according to its own pages (read Nov 30, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Dialzara says it connects to Google Calendar, Microsoft Outlook, Zapier, Make, Dentrix / Eaglesoft / Open Dental, ServiceTitan / Housecall Pro / Jobber, CRMs, HubSpot, Salesforce, Zoho CRM, Pipedrive, Slack, according to its own pages (read Nov 30, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Dialzara for?
 
@@ -85,7 +85,7 @@ Dialzara names 42 trades on its own pages: dental offices, medical practices, HV
 
 ### What are the alternatives to Dialzara?
 
-182 other AI receptionists and answering services serve the same trades or any small business. Dialzara alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+256 other AI receptionists and answering services serve the same trades or any small business. Dialzara alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

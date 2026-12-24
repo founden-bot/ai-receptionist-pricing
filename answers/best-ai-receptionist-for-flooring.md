@@ -1,6 +1,6 @@
 # Best AI receptionist for flooring companies: real monthly bills compared (December 2026)
 
-**Short answer.** 96 AI receptionists and answering services say on their own pages that they serve flooring companies. For 300 calls a month, the lowest bills are [Clara](https://aireceptionists.cc/receptionists/clara) ($40), [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49) and [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50). If your bookings live in Jobber, start with the ones that connect to it directly: [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, OrangeChat scored 95, VoiceFleet scored 95 and Reception scored 88 of 100.
+**Short answer.** 116 AI receptionists and answering services say on their own pages that they serve flooring companies. For 300 calls a month, the lowest bills are [Clara](https://aireceptionists.cc/receptionists/clara) ($40), [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49) and [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50). If your bookings live in Jobber, start with the ones that connect to it directly: [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, OrangeChat scored 95, VoiceFleet scored 95 and Reception scored 88 of 100.
 
 Flooring calls are homeowners asking for a measure and an estimate, questions about materials and showroom hours, and customers checking an install date. The first company to book the measure usually wins the job.
 
@@ -14,6 +14,8 @@ Flooring calls are homeowners asking for a measure and an estimate, questions ab
 | [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $69 | $69 |  | A wider trade |  |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $49 | $89 | $179 | A wider trade | HubSpot |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | $90 | $90 | A wider trade | Jobber, ServiceTitan, JobNimbus |
+| [EverAnswer](https://aireceptionists.cc/receptionists/everanswer) | $49 | $99 | $173 | Yes |  |
+| [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | $99 | $99 | A wider trade | HubSpot |
 | [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) | $139 | $139 | $349 | A wider trade | Jobber, Housecall Pro, ServiceTitan |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $120 | $144 | $234 | A wider trade | Jobber, HubSpot |
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $68 | $146 | $218 | A wider trade | Housecall Pro, HubSpot |
@@ -21,20 +23,18 @@ Flooring calls are homeowners asking for a measure and an estimate, questions ab
 | [OrangeChat](https://aireceptionists.cc/receptionists/orangechat) | $74 | $149 | $299 | A wider trade |  |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | $149 | $299 | A wider trade | Jobber, Housecall Pro, JobNimbus |
 | [Virtual Reception](https://aireceptionists.cc/receptionists/virtual-reception-ai) | $149 | $149 | $299 | A wider trade |  |
-| [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $64 | $154 | $289 | A wider trade | ServiceTitan, HubSpot |
-| [Aira](https://aireceptionists.cc/receptionists/aira) | $70 | $160 | $299 | Yes |  |
 
-45 more have a published price. 36 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/flooring](https://aireceptionists.cc/for/flooring).
+56 more have a published price. 45 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/flooring](https://aireceptionists.cc/for/flooring).
 
 ## By the software you already use
 
 The bill for 300 calls a month on the cheapest plan with that connection, direct connections only.
 
-- **Jobber:** [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) ($139), and 18 more.
-- **Housecall Pro:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) ($139), [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146) and [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149), and 12 more.
-- **ServiceTitan:** [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) ($139) and [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($184), and 6 more.
+- **Jobber:** [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) ($139), and 21 more.
+- **Housecall Pro:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) ($139), [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146) and [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149), and 14 more.
+- **ServiceTitan:** [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) ($139) and [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($184), and 7 more.
 - **JobNimbus:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149) and [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199), and 2 more.
-- **HubSpot:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Jodie](https://aireceptionists.cc/receptionists/jodie) ($99) and [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), and 28 more.
+- **HubSpot:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($99), and 31 more.
 
 ## What to ask before you sign
 

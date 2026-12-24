@@ -38,7 +38,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does RingCentral have an AI receptionist?
 
-Yes: AI Receptionist (AIR). It answers around the clock, books appointments and sends the caller to the right person. You can also buy it for a phone line that is not RingCentral's. Price: from $39 a month on top of a RingEX phone plan, or $49 on its own. Both include 100 minutes, then $0.50 a minute. [The same answer for 64 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: AI Receptionist (AIR). It answers around the clock, books appointments and sends the caller to the right person. You can also buy it for a phone line that is not RingCentral's. Price: from $39 a month on top of a RingEX phone plan, or $49 on its own. Both include 100 minutes, then $0.50 a minute. [The same answer for 103 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does RingCentral AI Receptionist cost a year?
 
@@ -46,7 +46,7 @@ RingCentral AI Receptionist's lowest published plan, AI Receptionist standalone,
 
 ### Is RingCentral AI Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, RingCentral AI Receptionist's lowest plan comes to $449 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 11 cost less (the lowest, Allo AI Receptionist, $90) and 1 cost more. Across every kind of product, 72 of 95 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than RingCentral AI Receptionist](https://aireceptionists.cc/receptionists/ringcentral/alternatives).
+At 300 calls a month of about 3 minutes, RingCentral AI Receptionist's lowest plan comes to $449 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 12 cost less (the lowest, Allo AI Receptionist, $90) and 1 cost more. Across every kind of product, 89 of 113 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than RingCentral AI Receptionist](https://aireceptionists.cc/receptionists/ringcentral/alternatives).
 
 ### Is RingCentral AI Receptionist or Aira cheaper?
 
@@ -78,7 +78,7 @@ RingCentral AI Receptionist names 7 trades on its own pages: medical practices, 
 
 ### What are the alternatives to RingCentral AI Receptionist?
 
-140 other AI receptionists and answering services serve the same trades or any small business. RingCentral AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+183 other AI receptionists and answering services serve the same trades or any small business. RingCentral AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

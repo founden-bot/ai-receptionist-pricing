@@ -55,7 +55,7 @@ Call Agent AI's lowest published plan, Website Chat Starter, is $19 a month, $22
 
 ### Is Call Agent AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Call Agent AI's lowest plan comes to $144 a month on its published prices. Of the 71 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 9 cost less (the lowest, RingReady, $39) and 62 cost more. Across every kind of product, 20 of 114 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Call Agent AI](https://aireceptionists.cc/receptionists/callagentai/alternatives).
+At 300 calls a month of about 3 minutes, Call Agent AI's lowest plan comes to $144 a month on its published prices. Of the 98 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 10 cost less (the lowest, RingReady, $39) and 88 cost more. Across every kind of product, 22 of 143 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Call Agent AI](https://aireceptionists.cc/receptionists/callagentai/alternatives).
 
 ### Is Call Agent AI or Frontivo.io cheaper?
 
@@ -91,7 +91,7 @@ Call Agent AI names 18 trades on its own pages: dental offices, medical practice
 
 ### What are the alternatives to Call Agent AI?
 
-183 other AI receptionists and answering services serve the same trades or any small business. Call Agent AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+249 other AI receptionists and answering services serve the same trades or any small business. Call Agent AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

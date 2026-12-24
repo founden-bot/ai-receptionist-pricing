@@ -1,17 +1,19 @@
-# AI receptionists that work with GlossGenius: 5 compared by monthly bill (December 2026)
+# AI receptionists that work with GlossGenius: 8 compared by monthly bill (December 2026)
 
-**Short answer.** 5 AI receptionists and answering services say on their own pages that they connect to GlossGenius, 4 of them directly. For 300 calls a month, the lowest bills among the direct ones are [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299) and [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633), each on a plan that includes the connection. GlossGenius sells an AI receptionist of its own, Reception. $50 a month on top of any plan. Reception answers calls and texts day or night and books into your GlossGenius calendar.
+**Short answer.** 8 AI receptionists and answering services say on their own pages that they connect to GlossGenius, 6 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Zolie](https://aireceptionists.cc/receptionists/zolie) ($149), [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150) and [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200), each on a plan that includes the connection. GlossGenius sells an AI receptionist of its own, Reception. $50 a month on top of any plan. Reception answers calls and texts day or night and books into your GlossGenius calendar.
 
 ## What each says about GlossGenius
 
 | Receptionist | 300 calls a month | Connection | In its own words |
 | --- | ---: | --- | --- |
+| [Zolie](https://aireceptionists.cc/receptionists/zolie) | $149 | Direct | "Live availability on Square, Wix, GlossGenius, Boulevard, Vagaro & more - booked before the caller hangs up." ([source](https://getzolie.com/)) |
 | [CallPad](https://aireceptionists.cc/receptionists/callpad) | $150 | Direct | "Live integrations include Zenoti, Vagaro, Meevo, Cliniko, Mindbody, Booker, Square (which works on Square's free plan), GlossGenius, Setmore, Zoho Bookings, SalonIQ, Salo" ([source](https://www.callpad.ai/pricing)) |
+| [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | Direct | "GlossGenius" ([source](https://www.futurocorp.com/about/futuro-agent-tools-and-integrations)) |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $299 | Direct | "GlossGenius Mobile-first booking and payments for beauty pros" ([source](https://www.getnextphone.com/integrations)) |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "GlossGenius Beauty business management." ([source](https://agentzap.ai/integrations)) |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "GlossGenius / Calendar & Scheduling" ([source](https://www.abby.com/integrations/)) |
 
-Also: Smith.ai.
+Also: Hailey and Smith.ai.
 
 ## Before you pay
 

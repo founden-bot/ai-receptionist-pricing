@@ -46,7 +46,7 @@ Answering Service Care's lowest published plan, AI Starter, is $25 a month, $300
 
 ### Is Answering Service Care cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Answering Service Care's lowest plan comes to $585 a month on its published prices. Of the 6 other AI + human receptionist services that serve any small business whose prices can be worked out at that volume, 4 cost less (the lowest, ReceptionHQ, $270) and 2 cost more. Across every kind of product, 79 of 90 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Answering Service Care](https://aireceptionists.cc/receptionists/answering-service-care/alternatives).
+At 300 calls a month of about 3 minutes, Answering Service Care's lowest plan comes to $585 a month on its published prices. Of the 6 other AI + human receptionist services that serve any small business whose prices can be worked out at that volume, 4 cost less (the lowest, ReceptionHQ, $270) and 2 cost more. Across every kind of product, 90 of 102 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Answering Service Care](https://aireceptionists.cc/receptionists/answering-service-care/alternatives).
 
 ### Is Answering Service Care or Abby Connect cheaper?
 
@@ -82,7 +82,7 @@ Answering Service Care sells to any small business and names no trade in particu
 
 ### What are the alternatives to Answering Service Care?
 
-122 other AI receptionists and answering services serve the same trades or any small business. Answering Service Care alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+142 other AI receptionists and answering services serve the same trades or any small business. Answering Service Care alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

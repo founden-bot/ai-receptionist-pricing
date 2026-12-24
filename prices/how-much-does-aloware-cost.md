@@ -41,7 +41,7 @@ Aloware's lowest published plan, AloAi Voice Agent (add-on to a seat plan), is $
 
 ### Is Aloware cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Aloware's lowest plan comes to $449 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 11 cost less (the lowest, Allo AI Receptionist, $90) and 1 cost more. Across every kind of product, 78 of 103 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Aloware](https://aireceptionists.cc/receptionists/aloware/alternatives).
+At 300 calls a month of about 3 minutes, Aloware's lowest plan comes to $449 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 12 cost less (the lowest, Allo AI Receptionist, $90) and 1 cost more. Across every kind of product, 97 of 124 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Aloware](https://aireceptionists.cc/receptionists/aloware/alternatives).
 
 ### Is Aloware or Talkroute AI Receptionist cheaper?
 
@@ -73,7 +73,7 @@ Aloware names 11 trades on its own pages: home service businesses, solar install
 
 ### What are the alternatives to Aloware?
 
-160 other AI receptionists and answering services serve the same trades or any small business. Aloware alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+207 other AI receptionists and answering services serve the same trades or any small business. Aloware alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

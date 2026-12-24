@@ -42,7 +42,7 @@ QuickVOC's lowest published plan, Starter, is $149 a month, $1,788 a year; bille
 
 ### Is QuickVOC cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, QuickVOC's lowest plan comes to $299 a month on its published prices. Of the 65 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 39 cost less (the lowest, RingReady, $39) and 24 cost more. Across every kind of product, 63 of 106 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than QuickVOC](https://aireceptionists.cc/receptionists/quickvoc/alternatives).
+At 300 calls a month of about 3 minutes, QuickVOC's lowest plan comes to $299 a month on its published prices. Of the 85 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 47 cost less (the lowest, RingReady, $39) and 34 cost more. Across every kind of product, 72 of 128 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than QuickVOC](https://aireceptionists.cc/receptionists/quickvoc/alternatives).
 
 ### Is QuickVOC or AgentZap cheaper?
 
@@ -62,7 +62,7 @@ QuickVOC's own words leave HIPAA to the customer: "No. QuickVOC is not for patie
 
 ### What does QuickVOC integrate with?
 
-QuickVOC says it connects to Housecall Pro, Google Calendar, Stripe, QuickBooks Online, according to its own pages (read Dec 21, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+QuickVOC says it connects to Housecall Pro, Google Calendar, Stripe, QuickBooks, according to its own pages (read Dec 21, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is QuickVOC for?
 
@@ -70,7 +70,7 @@ QuickVOC names 15 trades on its own pages: dental offices, HVAC contractors, plu
 
 ### What are the alternatives to QuickVOC?
 
-160 other AI receptionists and answering services serve the same trades or any small business. QuickVOC alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+203 other AI receptionists and answering services serve the same trades or any small business. QuickVOC alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

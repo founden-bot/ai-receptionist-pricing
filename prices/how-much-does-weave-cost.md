@@ -18,16 +18,16 @@ What 300 calls a month cost at Weave cannot be worked out from its pages. The 5 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
+| [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | None of the same |
 | [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $409 | None of the same |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | athenahealth |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | athenahealth |
-| [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $995 | athenahealth |
 
 ## More about Weave
 
 ### Does Weave have an AI receptionist?
 
-Yes: Weave AI Receptionist. It answers calls and texts and books appointments for dental, medical and optometry offices. Weave calls it early access, and veterinary offices join a waitlist. Price: quoted by its sales team, on top of a Weave plan. [The same answer for 64 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Weave AI Receptionist. It answers calls and texts and books appointments for dental, medical and optometry offices. Weave calls it early access, and veterinary offices join a waitlist. Price: quoted by its sales team, on top of a Weave plan. [The same answer for 103 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### Does Weave have a free trial?
 
@@ -51,7 +51,7 @@ Weave names 6 trades on its own pages: dental offices, medical practices, med sp
 
 ### What are the alternatives to Weave?
 
-145 other AI receptionists and answering services serve the same trades. Weave alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+187 other AI receptionists and answering services serve the same trades. Weave alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -46,15 +46,15 @@ VoiceFleet's lowest published plan, Starter, is $99 a month, $1,188 a year. At 3
 
 ### Is VoiceFleet cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, VoiceFleet's lowest plan comes to $299 a month on its published prices. Of the 71 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 41 cost less (the lowest, RingReady, $39) and 27 cost more. Across every kind of product, 64 of 113 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet/alternatives).
+At 300 calls a month of about 3 minutes, VoiceFleet's lowest plan comes to $299 a month on its published prices. Of the 98 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 53 cost less (the lowest, RingReady, $39) and 40 cost more. Across every kind of product, 77 of 142 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet/alternatives).
 
 ### Is VoiceFleet or Frontivo.io cheaper?
 
 At 300 calls a month of about 3 minutes, VoiceFleet costs less: $299 a month against $409 for Frontivo.io, on their published prices (read Dec 23, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs VoiceFleet, side by side](https://aireceptionists.cc/compare/frontivo-vs-voicefleet).
 
-### Is VoiceFleet or Bland AI cheaper?
+### Is VoiceFleet or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $299 for VoiceFleet, on their published prices (read Dec 23, 2026 and Dec 24, 2026). At another volume the order can change. [Bland AI vs VoiceFleet, side by side](https://aireceptionists.cc/compare/bland-ai-vs-voicefleet).
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $299 for VoiceFleet, on their published prices (read Dec 23, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs VoiceFleet, side by side](https://aireceptionists.cc/compare/ask-benny-vs-voicefleet).
 
 ### Does VoiceFleet have a promo code or discount?
 
@@ -86,7 +86,7 @@ VoiceFleet names 18 trades on its own pages: dental offices, medical practices, 
 
 ### What are the alternatives to VoiceFleet?
 
-181 other AI receptionists and answering services serve the same trades or any small business. VoiceFleet alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+248 other AI receptionists and answering services serve the same trades or any small business. VoiceFleet alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

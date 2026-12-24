@@ -58,7 +58,7 @@ Marblism names one trade on its own pages: home service businesses. It also sell
 
 ### What are the alternatives to Marblism?
 
-138 other AI receptionists and answering services serve the same trades or any small business. Marblism alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+166 other AI receptionists and answering services serve the same trades or any small business. Marblism alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

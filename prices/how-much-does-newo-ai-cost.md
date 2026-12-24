@@ -37,15 +37,15 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Is Newo.ai cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Newo.ai's lowest plan comes to $449 a month on its published prices. Of the 67 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 54 cost less (the lowest, RingReady, $39) and 13 cost more. Across every kind of product, 80 of 106 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Newo.ai](https://aireceptionists.cc/receptionists/newo-ai/alternatives).
+At 300 calls a month of about 3 minutes, Newo.ai's lowest plan comes to $449 a month on its published prices. Of the 86 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 72 cost less (the lowest, RingReady, $39) and 14 cost more. Across every kind of product, 100 of 127 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Newo.ai](https://aireceptionists.cc/receptionists/newo-ai/alternatives).
 
 ### Is Newo.ai or Frontivo.io cheaper?
 
 At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $449 for Newo.ai, on their published prices (read Dec 24, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs Newo.ai, side by side](https://aireceptionists.cc/compare/frontivo-vs-newo-ai).
 
-### Is Newo.ai or My AI Front Desk cheaper?
+### Is Newo.ai or Hailey cheaper?
 
-At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $274 a month against $449 for Newo.ai, on their published prices (read Dec 24, 2026 and Nov 30, 2026). At another volume the order can change. [My AI Front Desk vs Newo.ai, side by side](https://aireceptionists.cc/compare/my-ai-front-desk-vs-newo-ai).
+At 300 calls a month of about 3 minutes, Hailey costs less: $299 a month against $449 for Newo.ai, on their published prices (read Dec 24, 2026 and Dec 24, 2026). At another volume the order can change. [Hailey vs Newo.ai, side by side](https://aireceptionists.cc/compare/hailey-vs-newo-ai).
 
 ### Does Newo.ai have a free trial?
 
@@ -73,7 +73,7 @@ Newo.ai names 7 trades on its own pages: dental offices, medical practices, home
 
 ### What are the alternatives to Newo.ai?
 
-164 other AI receptionists and answering services serve the same trades or any small business. Newo.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+217 other AI receptionists and answering services serve the same trades or any small business. Newo.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

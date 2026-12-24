@@ -34,7 +34,7 @@ OpenCall.ai's own pages say it puts the caller through when a call is urgent: "W
 
 ### What does OpenCall.ai integrate with?
 
-OpenCall.ai says it connects to Dentrix, Eaglesoft, Cloud9, Dolphin Management, athenahealth, eClinicalWorks, Google Calendar, Gmail, Dentrix Ascend, Open Dental, Denticon, NexHealth and 6 more, according to its own pages (read Dec 8, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+OpenCall.ai says it connects to Dentrix, Eaglesoft, Cloud 9, Dolphin Management, athenahealth, eClinicalWorks, Google Calendar, Gmail, Dentrix Ascend, Open Dental, Denticon, NexHealth and 6 more, according to its own pages (read Dec 8, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is OpenCall.ai for?
 
@@ -42,7 +42,7 @@ OpenCall.ai names 3 trades on its own pages: dental offices, medical practices a
 
 ### What are the alternatives to OpenCall.ai?
 
-137 other AI receptionists and answering services serve the same trades. OpenCall.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+177 other AI receptionists and answering services serve the same trades. OpenCall.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

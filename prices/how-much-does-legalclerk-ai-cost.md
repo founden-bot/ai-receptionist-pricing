@@ -28,9 +28,9 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, Apple Calendar, Square |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Microsoft Outlook, HubSpot, Salesforce |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, HubSpot, Filevine, PracticePanther |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, PracticePanther, CASEpeer, Square Appointments |
+| [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | Vagaro, Square Appointments, Google Calendar, Microsoft Outlook |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Google Calendar, Filevine, PracticePanther, Smokeball |
 
 ## More about LegalClerk.ai
@@ -41,7 +41,7 @@ LegalClerk.ai's lowest published plan, Unlimited Calls, is $400 a month, $4,800 
 
 ### Is LegalClerk.ai cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, LegalClerk.ai's lowest plan comes to $400 a month on its published prices. Of the 55 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 44 cost less (the lowest, RingReady, $39) and 11 cost more. Across every kind of product, 67 of 92 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai/alternatives).
+At 300 calls a month of about 3 minutes, LegalClerk.ai's lowest plan comes to $400 a month on its published prices. Of the 66 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 54 cost less (the lowest, RingReady, $39) and 12 cost more. Across every kind of product, 79 of 105 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai/alternatives).
 
 ### Is LegalClerk.ai or AgentZap cheaper?
 
@@ -69,7 +69,7 @@ LegalClerk.ai names one trade on its own pages: law firms.
 
 ### What are the alternatives to LegalClerk.ai?
 
-131 other AI receptionists and answering services serve the same trades. LegalClerk.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+158 other AI receptionists and answering services serve the same trades. LegalClerk.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

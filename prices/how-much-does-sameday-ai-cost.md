@@ -41,15 +41,15 @@ Sameday AI's lowest published plan, Launch, is $449 a month, $5,388 a year. At 3
 
 ### Is Sameday AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Sameday AI's lowest plan comes to $789 a month on its published prices. Of the 59 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 57 cost less (the lowest, RingReady, $39) and 2 cost more. Across every kind of product, 90 of 99 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Sameday AI](https://aireceptionists.cc/receptionists/sameday-ai/alternatives).
+At 300 calls a month of about 3 minutes, Sameday AI's lowest plan comes to $789 a month on its published prices. Of the 75 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 73 cost less (the lowest, RingReady, $39) and 2 cost more. Across every kind of product, 108 of 117 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Sameday AI](https://aireceptionists.cc/receptionists/sameday-ai/alternatives).
 
 ### Is Sameday AI or CallSetter AI cheaper?
 
 At 300 calls a month of about 3 minutes, CallSetter AI costs less: $587 a month against $789 for Sameday AI, on their published prices (read Nov 30, 2026 and Dec 23, 2026). At another volume the order can change. [CallSetter AI vs Sameday AI, side by side](https://aireceptionists.cc/compare/callsetter-ai-vs-sameday-ai).
 
-### Is Sameday AI or Marlie AI cheaper?
+### Is Sameday AI or HelloSetter cheaper?
 
-At 300 calls a month of about 3 minutes, Marlie AI costs less: $199 a month against $789 for Sameday AI, on their published prices (read Nov 30, 2026 and Dec 1, 2026). At another volume the order can change. [Marlie AI vs Sameday AI, side by side](https://aireceptionists.cc/compare/marlie-ai-vs-sameday-ai).
+At 300 calls a month of about 3 minutes, HelloSetter costs less: $297 a month against $789 for Sameday AI, on their published prices (read Nov 30, 2026 and Dec 24, 2026). At another volume the order can change. [HelloSetter vs Sameday AI, side by side](https://aireceptionists.cc/compare/hellosetter-vs-sameday-ai).
 
 ### Does Sameday AI have a free trial?
 
@@ -73,7 +73,7 @@ Sameday AI names 12 trades on its own pages: HVAC contractors, plumbers, electri
 
 ### What are the alternatives to Sameday AI?
 
-143 other AI receptionists and answering services serve the same trades. Sameday AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+174 other AI receptionists and answering services serve the same trades. Sameday AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

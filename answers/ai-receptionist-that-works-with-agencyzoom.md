@@ -1,6 +1,6 @@
-# AI receptionists that work with AgencyZoom: 6 compared by monthly bill (December 2026)
+# AI receptionists that work with AgencyZoom: 9 compared by monthly bill (December 2026)
 
-**Short answer.** 6 AI receptionists and answering services say on their own pages that they connect to AgencyZoom, all of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149) and [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199), each on a plan that includes the connection.
+**Short answer.** 9 AI receptionists and answering services say on their own pages that they connect to AgencyZoom, 7 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149) and [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199), each on a plan that includes the connection.
 
 ## What each says about AgencyZoom
 
@@ -11,7 +11,10 @@
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Direct | "Marlie AI answers every inbound quote and service call 24/7, qualifies the prospect" ([source](https://www.marlie.ai/integrations)) |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Direct | "Agents and service reps use NEXT and XBert AI to find customers, update opportunities, and create service requests in AgencyZoom during the call." ([source](https://www.nextiva.com/integrations)) |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "AgentZap answers your agency phone 24/7 and feeds every lead directly into your AgencyZoom sales pipeline." ([source](https://agentzap.ai/integrations/agencyzoom)) |
+| [SUPERAGENT AI](https://aireceptionists.cc/receptionists/superagent-ai) | $999 | Direct | "AgencyZoom or HawkSoft connected and mapped, so leads, customers and call notes stay in sync" ([source](https://getsuperagent.com/pricing)) |
 | [Sonant AI](https://aireceptionists.cc/receptionists/sonant-ai) | Quote only | Direct | "Sonant + AgencyZoom Integration: AI Call Handling for Your Insurance CRM" ([source](https://www.sonant.ai/integrations/agencyzoom)) |
+
+Also: Gail and SEEB AI.
 
 ## Before you pay
 

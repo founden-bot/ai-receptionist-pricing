@@ -38,7 +38,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | None of the same |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | None of the same |
 | [BarkReply](https://aireceptionists.cc/receptionists/barkreply) | $99 | Square |
-| [VirtualPBX](https://aireceptionists.cc/receptionists/virtualpbx) | $99 | None of the same |
+| [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | None of the same |
 
 ## More about Maple
 
@@ -48,7 +48,7 @@ Maple's lowest published plan, Maple Voice, is $150 a month, $1,800 a year; bill
 
 ### Is Maple cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Maple's lowest plan comes to $150 a month on its published prices. Of the 57 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 14 cost less (the lowest, RingReady, $39) and 43 cost more. Across every kind of product, 26 of 94 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Maple](https://aireceptionists.cc/receptionists/maple/alternatives).
+At 300 calls a month of about 3 minutes, Maple's lowest plan comes to $150 a month on its published prices. Of the 69 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 14 cost less (the lowest, RingReady, $39) and 55 cost more. Across every kind of product, 27 of 107 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Maple](https://aireceptionists.cc/receptionists/maple/alternatives).
 
 ### Is Maple or AI Phone 360 cheaper?
 
@@ -68,7 +68,7 @@ The pages of Maple we read say nothing about HIPAA or a business associate agree
 
 ### What does Maple integrate with?
 
-Maple says it connects to Toast, Square, Clover, SpotOn, Lightspeed, Shift4 Dine (SkyTab), Aloha (NCR Voyix), Oracle Simphony, OpenTable, according to its own pages (read Dec 11, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Maple says it connects to Toast, Square, Clover, SpotOn, Lightspeed, SkyTab, Aloha (NCR Voyix), Oracle Simphony, OpenTable, according to its own pages (read Dec 11, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Maple for?
 
@@ -76,7 +76,7 @@ Maple names one trade on its own pages: restaurants.
 
 ### What are the alternatives to Maple?
 
-132 other AI receptionists and answering services serve the same trades. Maple alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+158 other AI receptionists and answering services serve the same trades. Maple alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

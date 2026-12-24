@@ -41,15 +41,15 @@ Beside's lowest published plan, Beside Phone Baseline, is $29 a month, $348 a ye
 
 ### Is Beside cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Beside's lowest plan comes to $99 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Allo AI Receptionist, $90) and 11 cost more. Across every kind of product, 11 of 102 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Beside](https://aireceptionists.cc/receptionists/beside/alternatives).
+At 300 calls a month of about 3 minutes, Beside's lowest plan comes to $99 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Allo AI Receptionist, $90) and 11 cost more. Across every kind of product, 11 of 126 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Beside](https://aireceptionists.cc/receptionists/beside/alternatives).
 
 ### Is Beside or AgentZap cheaper?
 
 At 300 calls a month of about 3 minutes, Beside costs less: $99 a month against $633 for AgentZap, on their published prices (read Dec 1, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Beside, side by side](https://aireceptionists.cc/compare/agentzap-vs-beside).
 
-### Is Beside or Marlie AI cheaper?
+### Is Beside or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Beside costs less: $99 a month against $199 for Marlie AI, on their published prices (read Dec 1, 2026 and Dec 1, 2026). At another volume the order can change. [Beside vs Marlie AI, side by side](https://aireceptionists.cc/compare/beside-vs-marlie-ai).
+At 300 calls a month of about 3 minutes, Beside costs less: $99 a month against $160 for Ask Benny, on their published prices (read Dec 1, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Beside, side by side](https://aireceptionists.cc/compare/ask-benny-vs-beside).
 
 ### Does Beside have a free trial?
 
@@ -69,7 +69,7 @@ Beside's own pages say it puts the caller through when a call is urgent: "Transf
 
 ### What does Beside integrate with?
 
-Beside says it connects to HubSpot, Salesforce, Follow Up Boss, Attio, Pipedrive, Monday CRM, Odoo, Notion, Google Contacts, Google Sheets, Microsoft Teams, Slack and 6 more, according to its own pages (read Dec 1, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Beside says it connects to HubSpot, Salesforce, Follow Up Boss, Attio, Pipedrive, monday.com, Odoo, Notion, Google Contacts, Google Sheets, Microsoft Teams, Slack and 6 more, according to its own pages (read Dec 1, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Beside for?
 
@@ -77,7 +77,7 @@ Beside names 12 trades on its own pages: HVAC contractors, plumbers, electrician
 
 ### What are the alternatives to Beside?
 
-157 other AI receptionists and answering services serve the same trades or any small business. Beside alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+204 other AI receptionists and answering services serve the same trades or any small business. Beside alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

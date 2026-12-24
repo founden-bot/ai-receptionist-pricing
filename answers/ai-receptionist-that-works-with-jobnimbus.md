@@ -1,6 +1,6 @@
-# AI receptionists that work with JobNimbus: 17 compared by monthly bill (December 2026)
+# AI receptionists that work with JobNimbus: 23 compared by monthly bill (December 2026)
 
-**Short answer.** 17 AI receptionists and answering services say on their own pages that they connect to JobNimbus, 12 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), each on a plan that includes the connection.
+**Short answer.** 23 AI receptionists and answering services say on their own pages that they connect to JobNimbus, 14 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), each on a plan that includes the connection. JobNimbus sells an AI receptionist of its own, AssistAI. AssistAI answers a roofer's calls, nights and weekends included, schedules the appointment or takes a message, and notes it on the job in JobNimbus.
 
 ## What each says about JobNimbus
 
@@ -14,12 +14,14 @@
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "JobNimbus Integration: Every Storm Call Captured" ([source](https://www.abby.com/integration/jobnimbus/)) |
 | [Alivo](https://aireceptionists.cc/receptionists/alivo) | Quote only | Direct | "inspections are booked into your CRM on the rep you choose, with no double entry." ([source](https://www.alivo.ai/)) |
 | [AnswerFirst](https://aireceptionists.cc/receptionists/answerfirst) | Quote only | Direct | "Answering Service with JobNimbus Integration / AnswerFirst" ([source](https://answerfirst.com/answering-service-jobnimbus/)) |
+| [AutoRev](https://aireceptionists.cc/receptionists/autorev) | Quote only | Direct | "AutoRev two-way syncs with ServiceTitan, Housecall Pro, Jobber, FieldEdge, Workiz, JobNimbus, and 500-plus other field-service and CRM systems, plus QuickBooks for your b" ([source](https://autorev.ai/?ar_v=68181279-55ff-4777-a920-9c867f2cd5bb)) |
 | [LeadTruffle](https://aireceptionists.cc/receptionists/leadtruffle) | Quote only | Direct | "Sync leads and schedule appointments for your roofing or exterior services team." ([source](https://www.leadtruffle.co/integrations/)) |
 | [Lindy](https://aireceptionists.cc/receptionists/lindy) | Quote only | Direct | "Jobnimbus Integration - AI Employee for Jobnimbus" ([source](https://www.lindy.ai/integrations/jobnimbus)) |
+| [ScheduleBot](https://aireceptionists.cc/receptionists/schedulebot) | Quote only | Direct | "JobNimbus CRM & field service Creates contacts and jobs on your JobNimbus boards." ([source](https://www.getschedulebot.com/integrations)) |
 | [SignpostAI](https://aireceptionists.cc/receptionists/signpost) | Quote only | Direct | "Signpost Announces JobNimbus Integration" ([source](https://www.signpost.com/blog/signpost-announces-jobnimbus-integration)) |
 | [Vendasta AI Receptionist](https://aireceptionists.cc/receptionists/vendasta-ai-receptionist) | Quote only | Direct | "JobNimbus Integration / Vendasta" ([source](https://www.vendasta.com/integration/jobnimbus/)) |
 
-Also: OnCrew (Zapier), Upfirst (Zapier), Hatch, LumiTalk and Ruby.
+Also: MapleVoice (API), OnCrew (Zapier), Tinylawn (Zapier), Upfirst (Zapier), Ask Benny, Hailey, Hatch, LumiTalk and Ruby.
 
 ## Before you pay
 

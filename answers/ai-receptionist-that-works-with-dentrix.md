@@ -1,6 +1,6 @@
-# AI receptionists that work with Dentrix: 22 compared by monthly bill (December 2026)
+# AI receptionists that work with Dentrix: 32 compared by monthly bill (December 2026)
 
-**Short answer.** 22 AI receptionists and answering services say on their own pages that they connect to Dentrix, 12 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Dentina](https://aireceptionists.cc/receptionists/dentina) ($299) and [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) ($350), each on a plan that includes the connection.
+**Short answer.** 32 AI receptionists and answering services say on their own pages that they connect to Dentrix, 14 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Dentina](https://aireceptionists.cc/receptionists/dentina) ($299) and [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) ($350), each on a plan that includes the connection.
 
 ## What each says about Dentrix
 
@@ -12,14 +12,16 @@
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Direct | "Books the visit straight into Dentrix or Dentrix Ascend during the call, and confirms, reschedules and cancels visits at any hour." ([source](https://buzzwisely.com/industries/dental/integrations/)) |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "Dentrix Dental practice management by Henry Schein." ([source](https://agentzap.ai/integrations)) |
 | [Adit](https://aireceptionists.cc/receptionists/adit) | Quote only | Direct | "Adit has developed custom, direct integrations with each of the below EHRs/PMS" ([source](https://adit.com/integrations)) |
+| [Elva AI](https://aireceptionists.cc/receptionists/elva-ai) | Quote only | Direct | "Elva connects to on-premise Dentrix with the same live, two-way sync." ([source](https://www.elva.ai/integrations/)) |
 | [KickCall](https://aireceptionists.cc/receptionists/kickcall) | Quote only | Direct | "Kickcall's AI Front Desk integrates with Dentrix via NexHealth" ([source](https://www.kickcall.ai/integrations/dentrix)) |
+| [Open.cx](https://aireceptionists.cc/receptionists/open-cx) | Quote only | Direct | "Native Dentrix integration" ([source](https://www.open.cx/integrations)) |
 | [OpenCall.ai](https://aireceptionists.cc/receptionists/opencall-ai) | Quote only | Direct | "Schedules appointments while checking insurance maximums and sends pre-appointment forms automatically." ([source](https://opencall.ai)) |
 | [PolyAI](https://aireceptionists.cc/receptionists/polyai) | $199 | Direct | "Dentrix" ([source](https://poly.ai/integrations)) |
 | [Rondah](https://aireceptionists.cc/receptionists/rondah) | Quote only | Direct | "Our integrations directory lists ABELDent, athenahealth, CareStack, Cloud 9, Curve, Denticon, Dentitek, Dentrix, Dentrix Ascend, Dentrix Enterprise, Dolphin, Eaglesoft, O" ([source](https://www.rondah.ai/pricing)) |
 | [Synthflow](https://aireceptionists.cc/receptionists/synthflow) | Quote only | Direct | "Dentrix CRM for clinical and dental practices." ([source](https://synthflow.ai/integrations)) |
 | [Vendasta AI Receptionist](https://aireceptionists.cc/receptionists/vendasta-ai-receptionist) | Quote only | Direct | "Dentrix Integration / Vendasta" ([source](https://www.vendasta.com/integration/dentrix/)) |
 
-Also: Arini (API), Goodcall (API), LumiTalk (API), 9th Island AI (Nova), Jodie, Lippy, NeverClosed.AI, Newo.ai, Retell AI and Weave.
+Also: Arini (API), Goodcall (API), LumiTalk (API), 9th Island AI (Nova), Aida, GetHelpdesk.AI, Hailey, Jodie, Lippy, MedPhone, NeverClosed.AI, Newo.ai, OralAI, Retell AI, SEEB AI, TensorLinks AI, VoxHealth and Weave.
 
 ## Before you pay
 

@@ -53,7 +53,7 @@ Posh Virtual Receptionists' lowest published plan, Chïc, is $65 a month, $780 a
 
 ### Is Posh Virtual Receptionists cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Posh Virtual Receptionists' lowest plan comes to $1,755 a month on its published prices. Of the 6 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 6 cost less (the lowest, ReceptionHQ, $270) and 0 cost more. Across every kind of product, 111 of 111 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Posh Virtual Receptionists](https://aireceptionists.cc/receptionists/posh/alternatives).
+At 300 calls a month of about 3 minutes, Posh Virtual Receptionists' lowest plan comes to $1,755 a month on its published prices. Of the 6 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 6 cost less (the lowest, ReceptionHQ, $270) and 0 cost more. Across every kind of product, 140 of 140 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Posh Virtual Receptionists](https://aireceptionists.cc/receptionists/posh/alternatives).
 
 ### Is Posh Virtual Receptionists or Frontivo.io cheaper?
 
@@ -85,7 +85,7 @@ Posh Virtual Receptionists names 17 trades on its own pages: dental offices, med
 
 ### What are the alternatives to Posh Virtual Receptionists?
 
-179 other AI receptionists and answering services serve the same trades or any small business. Posh Virtual Receptionists alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+245 other AI receptionists and answering services serve the same trades or any small business. Posh Virtual Receptionists alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

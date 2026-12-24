@@ -1,6 +1,6 @@
-# AI receptionists that work with ModMed: 9 compared by monthly bill (December 2026)
+# AI receptionists that work with ModMed: 17 compared by monthly bill (December 2026)
 
-**Short answer.** 9 AI receptionists and answering services say on their own pages that they connect to ModMed, 8 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) ($298) and [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450), each on a plan that includes the connection.
+**Short answer.** 17 AI receptionists and answering services say on their own pages that they connect to ModMed, 10 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) ($298) and [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450), each on a plan that includes the connection.
 
 ## What each says about ModMed
 
@@ -11,11 +11,13 @@
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Direct | "Pre-built: Specialty practice scheduling and patient workflows on ModMed." ([source](https://www.lippy.ai/integrations)) |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "ModMed AI receptionist for ModMed specialty practices." ([source](https://agentzap.ai/integrations)) |
 | [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $1,094 | Direct | "EMR Integrations: AI Receptionist for ModMed" ([source](https://www.medreception.ai/pricing)) |
+| [FlowHealth](https://aireceptionists.cc/receptionists/flowhealth) | Quote only | Direct | "AI receptionist for ModMed practices" ([source](https://flowhealth.ai/integrations)) |
+| [Keragon](https://aireceptionists.cc/receptionists/keragon) | Quote only | Direct | "ModMed" ([source](https://www.keragon.com/integrations)) |
 | [KickCall](https://aireceptionists.cc/receptionists/kickcall) | Quote only | Direct | "Modmed EHR AI Voice Receptionist for ModMed EHR Users Healthcare Software Live" ([source](https://www.kickcall.ai/integrations)) |
 | [OpenCall.ai](https://aireceptionists.cc/receptionists/opencall-ai) | Quote only | Direct | "eClinicalWorks NextGen ModMed Nextech MedEvolve Dentrix" ([source](https://opencall.ai/)) |
 | [PolyAI](https://aireceptionists.cc/receptionists/polyai) | $199 | Direct | "PolyAI integrates directly with ModMed to automatically handle inbound call volume" ([source](https://poly.ai/blog/modmed-polyai-voice-ai-integration)) |
 
-Also: Hello Patient.
+Also: Assort Health (API), VoxHealth (API), Aida, EliseAI, GetHelpdesk.AI, Hello Patient and MedPhone.
 
 ## Before you pay
 

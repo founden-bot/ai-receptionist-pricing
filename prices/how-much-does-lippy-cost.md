@@ -45,7 +45,7 @@ Lippy's lowest published plan, Solo, is $185 a month, $2,220 a year; billed annu
 
 ### Is Lippy cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Lippy's lowest plan comes to $450 a month on its published prices. Of the 68 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 55 cost less (the lowest, RingReady, $39) and 13 cost more. Across every kind of product, 86 of 111 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Lippy](https://aireceptionists.cc/receptionists/lippy/alternatives).
+At 300 calls a month of about 3 minutes, Lippy's lowest plan comes to $450 a month on its published prices. Of the 98 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 81 cost less (the lowest, RingReady, $39) and 17 cost more. Across every kind of product, 114 of 143 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Lippy](https://aireceptionists.cc/receptionists/lippy/alternatives).
 
 ### Is Lippy or Frontivo.io cheaper?
 
@@ -69,7 +69,7 @@ Lippy says on its own pages that it signs a business associate agreement (BAA). 
 
 ### What does Lippy integrate with?
 
-Lippy says it connects to Open Dental, Dentrix, Eaglesoft, Curve Dental, Weave, ModMed, Epic / athenahealth / eClinicalWorks / DrChrono / Practice Fusion, HubSpot, GoHighLevel, Salesforce, Monday.com, Google Calendar and 40 more, according to its own pages (read Dec 20, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Lippy says it connects to Open Dental, Dentrix, Eaglesoft, Curve Dental, Weave, ModMed, Epic / athenahealth / eClinicalWorks / DrChrono / Practice Fusion, HubSpot, GoHighLevel, Salesforce, monday.com, Google Calendar and 40 more, according to its own pages (read Dec 20, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Lippy for?
 
@@ -77,7 +77,7 @@ Lippy names 37 trades on its own pages: dental offices, medical practices, med s
 
 ### What are the alternatives to Lippy?
 
-174 other AI receptionists and answering services serve the same trades or any small business. Lippy alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+239 other AI receptionists and answering services serve the same trades or any small business. Lippy alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

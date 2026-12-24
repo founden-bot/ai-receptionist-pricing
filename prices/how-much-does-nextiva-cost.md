@@ -42,19 +42,19 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does Nextiva have an AI receptionist?
 
-Yes: XBert. XBert answers calls, texts and chats, books appointments and hands off to your staff. Price: $1.50 per conversation, or $100 a month for 100 of them, on top of a phone plan. [The same answer for 64 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: XBert. XBert answers calls, texts and chats, books appointments and hands off to your staff. Price: $1.50 per conversation, or $100 a month for 100 of them, on top of a phone plan. [The same answer for 103 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### Is Nextiva XBert cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Nextiva XBert's lowest plan comes to $298 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 9 cost less (the lowest, Allo AI Receptionist, $90) and 4 cost more. Across every kind of product, 64 of 113 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva/alternatives).
+At 300 calls a month of about 3 minutes, Nextiva XBert's lowest plan comes to $298 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 10 cost less (the lowest, Allo AI Receptionist, $90) and 4 cost more. Across every kind of product, 77 of 142 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva/alternatives).
+
+### Is Nextiva XBert or Ask Benny cheaper?
+
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $298 for Nextiva XBert, on their published prices (read Dec 24, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Nextiva XBert, side by side](https://aireceptionists.cc/compare/ask-benny-vs-nextiva).
 
 ### Is Nextiva XBert or Bland AI cheaper?
 
 At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $298 for Nextiva XBert, on their published prices (read Dec 24, 2026 and Dec 24, 2026). At another volume the order can change. [Bland AI vs Nextiva XBert, side by side](https://aireceptionists.cc/compare/bland-ai-vs-nextiva).
-
-### Is Nextiva XBert or Frontivo.io cheaper?
-
-At 300 calls a month of about 3 minutes, Nextiva XBert costs less: $298 a month against $409 for Frontivo.io, on their published prices (read Dec 24, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs Nextiva XBert, side by side](https://aireceptionists.cc/compare/frontivo-vs-nextiva).
 
 ### Does Nextiva XBert have a promo code or discount?
 
@@ -86,7 +86,7 @@ Nextiva XBert names 21 trades on its own pages: dental offices, medical practice
 
 ### What are the alternatives to Nextiva XBert?
 
-181 other AI receptionists and answering services serve the same trades or any small business. Nextiva XBert alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+248 other AI receptionists and answering services serve the same trades or any small business. Nextiva XBert alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

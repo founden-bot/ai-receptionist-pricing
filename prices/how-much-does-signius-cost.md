@@ -41,7 +41,7 @@ Signius Communications' lowest published plan, Starter, is $45 a month, $540 a y
 
 ### Is Signius Communications cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Signius Communications' lowest plan comes to $1,124 a month on its published prices. Of the 4 other live answering services that serve the same trades whose prices can be worked out at that volume, 0 cost less and 4 cost more. Across every kind of product, 96 of 102 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Signius Communications](https://aireceptionists.cc/receptionists/signius/alternatives).
+At 300 calls a month of about 3 minutes, Signius Communications' lowest plan comes to $1,124 a month on its published prices. Of the 4 other live answering services that serve the same trades whose prices can be worked out at that volume, 0 cost less and 4 cost more. Across every kind of product, 118 of 124 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Signius Communications](https://aireceptionists.cc/receptionists/signius/alternatives).
 
 ### Is Signius Communications or AgentZap cheaper?
 
@@ -73,7 +73,7 @@ Signius Communications names 7 trades on its own pages: dental offices, medical 
 
 ### What are the alternatives to Signius Communications?
 
-158 other AI receptionists and answering services serve the same trades or any small business. Signius Communications alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+210 other AI receptionists and answering services serve the same trades or any small business. Signius Communications alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

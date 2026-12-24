@@ -10,9 +10,9 @@ What 300 calls a month cost at Numa cannot be worked out from its pages. The 5 t
 | --- | ---: | --- |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | None of the same |
 | [Answrr](https://aireceptionists.cc/receptionists/answrr) | $139 | None of the same |
+| [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | None of the same |
 | [Bigly Sales](https://aireceptionists.cc/receptionists/bigly-sales) | $179 | None of the same |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | None of the same |
-| [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) | $239 | None of the same |
 
 ## More about Numa
 
@@ -34,7 +34,7 @@ Numa names one trade on its own pages: car dealerships.
 
 ### What are the alternatives to Numa?
 
-124 other AI receptionists and answering services serve the same trades. Numa alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+145 other AI receptionists and answering services serve the same trades. Numa alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

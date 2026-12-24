@@ -1,6 +1,6 @@
-# AI receptionists that work with LawPay: 7 compared by monthly bill (December 2026)
+# AI receptionists that work with LawPay: 8 compared by monthly bill (December 2026)
 
-**Short answer.** 7 AI receptionists and answering services say on their own pages that they connect to LawPay, all of them directly. For 300 calls a month, the lowest bills among the direct ones are [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), [LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai) ($400) and [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450), each on a plan that includes the connection.
+**Short answer.** 8 AI receptionists and answering services say on their own pages that they connect to LawPay, 7 of them directly. For 300 calls a month, the lowest bills among the direct ones are [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), [LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai) ($400) and [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450), each on a plan that includes the connection.
 
 ## What each says about LawPay
 
@@ -13,6 +13,8 @@
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "LawPay Legal payment processing." ([source](https://agentzap.ai/integrations)) |
 | [Clerx](https://aireceptionists.cc/receptionists/clerx) | Quote only | Direct | "8am™ LawPay Integration - Clerx" ([source](https://www.clerx.com/integrations/lawpay)) |
 | [LEX Reception](https://aireceptionists.cc/receptionists/lex-reception) | Quote only | Direct | "Consultation to payment covered with LEX and LawPay." ([source](https://www.lexreception.com/integrations)) |
+
+Also: SEEB AI.
 
 ## Before you pay
 

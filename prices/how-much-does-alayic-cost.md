@@ -31,8 +31,8 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $154 | None of the same |
 | [Aira](https://aireceptionists.cc/receptionists/aira) | $160 | None of the same |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | None of the same |
+| [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | None of the same |
 | [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | None of the same |
-| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | None of the same |
 
 ## More about Alayic
 
@@ -42,7 +42,7 @@ Alayic's lowest published plan, Pay As You Go, is $3 a month, $36 a year. At 300
 
 ### Is Alayic cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Alayic's lowest plan comes to $246 a month on its published prices. Of the 53 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 32 cost less (the lowest, RingReady, $39) and 21 cost more. Across every kind of product, 47 of 90 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Alayic](https://aireceptionists.cc/receptionists/alayic/alternatives).
+At 300 calls a month of about 3 minutes, Alayic's lowest plan comes to $246 a month on its published prices. Of the 65 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 38 cost less (the lowest, RingReady, $39) and 27 cost more. Across every kind of product, 54 of 103 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Alayic](https://aireceptionists.cc/receptionists/alayic/alternatives).
 
 ### Is Alayic or AgentZap cheaper?
 
@@ -66,7 +66,7 @@ Alayic names one trade on its own pages: hotels and inns. It also sells to any s
 
 ### What are the alternatives to Alayic?
 
-122 other AI receptionists and answering services serve the same trades or any small business. Alayic alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+148 other AI receptionists and answering services serve the same trades or any small business. Alayic alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

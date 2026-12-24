@@ -1,16 +1,17 @@
-# AI receptionists that work with Fresha: 5 compared by monthly bill (December 2026)
+# AI receptionists that work with Fresha: 8 compared by monthly bill (December 2026)
 
-**Short answer.** 5 AI receptionists and answering services say on their own pages that they connect to Fresha, 3 of them directly. For 300 calls a month, the lowest bills among the direct ones are [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348), each on a plan that includes the connection. Fresha sells an AI receptionist of its own, AI Concierge. An add-on priced per location. Its page showed us €28.95 a month; the price in dollars may differ. It answers calls, then books, moves and cancels appointments in your live Fresha calendar.
+**Short answer.** 8 AI receptionists and answering services say on their own pages that they connect to Fresha, 4 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299) and [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633), each on a plan that includes the connection. Fresha sells an AI receptionist of its own, AI Concierge. An add-on priced per location. Its page showed us €28.95 a month; the price in dollars may differ. It answers calls, then books, moves and cancels appointments in your live Fresha calendar.
 
 ## What each says about Fresha
 
 | Receptionist | 300 calls a month | Connection | In its own words |
 | --- | ---: | --- | --- |
+| [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | Direct | "Fresha" ([source](https://www.futurocorp.com/about/futuro-agent-tools-and-integrations)) |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $299 | Direct | "Fresha Free booking software for salons and spas" ([source](https://www.getnextphone.com/integrations)) |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "Fresha AI Receptionist / Salon Answering Service 24/7" ([source](https://agentzap.ai/integrations/fresha)) |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "Fresha / Calendar & Scheduling" ([source](https://www.abby.com/integrations/)) |
 
-Also: Frontivo.io and NeverClosed.AI.
+Also: HuemanAI (API), Frontivo.io, Hailey and NeverClosed.AI.
 
 ## Before you pay
 

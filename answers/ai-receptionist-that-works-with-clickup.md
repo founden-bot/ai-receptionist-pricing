@@ -1,6 +1,6 @@
-# AI receptionists that work with ClickUp: 13 compared by monthly bill (December 2026)
+# AI receptionists that work with ClickUp: 14 compared by monthly bill (December 2026)
 
-**Short answer.** 13 AI receptionists and answering services say on their own pages that they connect to ClickUp, 9 of them directly. For 300 calls a month, the lowest bills among the direct ones are [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389) and [LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai) ($400), each on a plan that includes the connection.
+**Short answer.** 14 AI receptionists and answering services say on their own pages that they connect to ClickUp, 9 of them directly. For 300 calls a month, the lowest bills among the direct ones are [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389) and [LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai) ($400), each on a plan that includes the connection.
 
 ## What each says about ClickUp
 
@@ -16,7 +16,7 @@
 | [Phonely](https://aireceptionists.cc/receptionists/phonely) | $195 | Direct | "Phonely + ClickUp Integration" ([source](https://www.phonely.ai/integration/clickup)) |
 | [WeLoveJoe (Joe)](https://aireceptionists.cc/receptionists/welovejoe) | Quote only | Direct | "ClickUp integration · We love Joe" ([source](https://welovejoe.com/integration/clickup-integration)) |
 
-Also: AI-Receptionist.com (Zapier), Ruby (Zapier), Retell AI and Voicecon.
+Also: AI-Receptionist.com (Zapier), Ruby (Zapier), Retell AI, Thread and Voicecon.
 
 ## Before you pay
 

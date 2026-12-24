@@ -42,15 +42,15 @@ Clara's lowest published plan, Clara, is $40 a month, $480 a year; billed annual
 
 ### Is Clara cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Clara's lowest plan comes to $40 a month on its published prices. Of the 69 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, RingReady, $39) and 68 cost more. Across every kind of product, 2 of 112 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Clara](https://aireceptionists.cc/receptionists/clara/alternatives).
+At 300 calls a month of about 3 minutes, Clara's lowest plan comes to $40 a month on its published prices. Of the 94 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, RingReady, $39) and 93 cost more. Across every kind of product, 2 of 140 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Clara](https://aireceptionists.cc/receptionists/clara/alternatives).
 
 ### Is Clara or Frontivo.io cheaper?
 
 At 300 calls a month of about 3 minutes, Clara costs less: $40 a month against $409 for Frontivo.io, on their published prices (read Dec 22, 2026 and Dec 13, 2026). At another volume the order can change. [Clara vs Frontivo.io, side by side](https://aireceptionists.cc/compare/clara-vs-frontivo).
 
-### Is Clara or My AI Front Desk cheaper?
+### Is Clara or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Clara costs less: $40 a month against $274 for My AI Front Desk, on their published prices (read Dec 22, 2026 and Nov 30, 2026). At another volume the order can change. [Clara vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/clara-vs-my-ai-front-desk).
+At 300 calls a month of about 3 minutes, Clara costs less: $40 a month against $160 for Ask Benny, on their published prices (read Dec 22, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Clara, side by side](https://aireceptionists.cc/compare/ask-benny-vs-clara).
 
 ### Does Clara have a free trial?
 
@@ -70,7 +70,7 @@ Clara names 27 trades on its own pages: dental offices, HVAC contractors, plumbe
 
 ### What are the alternatives to Clara?
 
-174 other AI receptionists and answering services serve the same trades or any small business. Clara alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+230 other AI receptionists and answering services serve the same trades or any small business. Clara alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

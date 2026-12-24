@@ -42,7 +42,7 @@ Reception's lowest published plan, Basic, is $29 a month, $348 a year; billed an
 
 ### Is Reception cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Reception's lowest plan comes to $199 a month on its published prices. Of the 68 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 24 cost less (the lowest, RingReady, $39) and 41 cost more. Across every kind of product, 39 of 111 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Reception](https://aireceptionists.cc/receptionists/reception-ai/alternatives).
+At 300 calls a month of about 3 minutes, Reception's lowest plan comes to $199 a month on its published prices. Of the 92 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 29 cost less (the lowest, RingReady, $39) and 59 cost more. Across every kind of product, 45 of 137 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Reception](https://aireceptionists.cc/receptionists/reception-ai/alternatives).
 
 ### Is Reception or AgentZap cheaper?
 
@@ -74,7 +74,7 @@ Reception names 13 trades on its own pages: dental offices, medical practices, H
 
 ### What are the alternatives to Reception?
 
-173 other AI receptionists and answering services serve the same trades or any small business. Reception alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+232 other AI receptionists and answering services serve the same trades or any small business. Reception alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

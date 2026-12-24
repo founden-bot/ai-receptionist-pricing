@@ -27,10 +27,10 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
-| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | None of the same |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | None of the same |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | None of the same |
-| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | None of the same |
+| [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | None of the same |
+| [Voka AI](https://aireceptionists.cc/receptionists/voka-ai) | $203 | None of the same |
 
 ## More about Answering Agent
 
@@ -40,15 +40,15 @@ Answering Agent's lowest published plan, One location, is $249 a month, $2,988 a
 
 ### Is Answering Agent cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Answering Agent's lowest plan comes to $249 a month on its published prices. Of the 55 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 33 cost less (the lowest, RingReady, $39) and 22 cost more. Across every kind of product, 49 of 95 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Answering Agent](https://aireceptionists.cc/receptionists/answering-agent/alternatives).
+At 300 calls a month of about 3 minutes, Answering Agent's lowest plan comes to $249 a month on its published prices. Of the 69 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 39 cost less (the lowest, RingReady, $39) and 30 cost more. Across every kind of product, 56 of 110 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Answering Agent](https://aireceptionists.cc/receptionists/answering-agent/alternatives).
+
+### Is Answering Agent or Ask Benny cheaper?
+
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $249 for Answering Agent, on their published prices (read Dec 24, 2026 and Dec 24, 2026). At another volume the order can change. [Answering Agent vs Ask Benny, side by side](https://aireceptionists.cc/compare/answering-agent-vs-ask-benny).
 
 ### Is Answering Agent or Clara cheaper?
 
 At 300 calls a month of about 3 minutes, Clara costs less: $40 a month against $249 for Answering Agent, on their published prices (read Dec 24, 2026 and Dec 22, 2026). At another volume the order can change. [Answering Agent vs Clara, side by side](https://aireceptionists.cc/compare/answering-agent-vs-clara).
-
-### Is Answering Agent or Dialzara cheaper?
-
-At 300 calls a month of about 3 minutes, Answering Agent costs less: $249 a month against $349 for Dialzara, on their published prices (read Dec 24, 2026 and Nov 30, 2026). At another volume the order can change. [Answering Agent vs Dialzara, side by side](https://aireceptionists.cc/compare/answering-agent-vs-dialzara).
 
 ### Does Answering Agent have a free trial?
 
@@ -76,7 +76,7 @@ Answering Agent names 3 trades on its own pages: auto repair shops, gyms and fit
 
 ### What are the alternatives to Answering Agent?
 
-129 other AI receptionists and answering services serve the same trades or any small business. Answering Agent alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+153 other AI receptionists and answering services serve the same trades or any small business. Answering Agent alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

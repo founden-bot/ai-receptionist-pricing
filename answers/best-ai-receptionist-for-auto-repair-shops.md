@@ -1,6 +1,6 @@
 # Best AI receptionist for auto repair shops: real monthly bills compared (December 2026)
 
-**Short answer.** 49 AI receptionists and answering services say on their own pages that they serve auto repair shops. For 300 calls a month, the lowest bills are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Clara](https://aireceptionists.cc/receptionists/clara) ($40) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49). If your bookings live in Tekmetric, start with the ones that connect to it directly: [Merrows](https://aireceptionists.cc/receptionists/merrows) ($441), [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450) and [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633). If a caller must be able to reach a person outside your team, look at [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500), [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) ($530) and [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) ($1,161). On our identical test call, ElevenLabs Agents scored 98, QuickVOC scored 98 and VoiceFleet scored 95 of 100.
+**Short answer.** 64 AI receptionists and answering services say on their own pages that they serve auto repair shops. For 300 calls a month, the lowest bills are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Clara](https://aireceptionists.cc/receptionists/clara) ($40) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49). If your bookings live in Tekmetric, start with the ones that connect to it directly: [VoiceController](https://aireceptionists.cc/receptionists/voicecontroller) ($359), [Merrows](https://aireceptionists.cc/receptionists/merrows) ($441) and [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450). If a caller must be able to reach a person outside your team, look at [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500), [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) ($530) and [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) ($1,161). On our identical test call, ElevenLabs Agents scored 98, QuickVOC scored 98 and VoiceFleet scored 95 of 100.
 
 Auto shop calls are appointment requests, status checks on a car already in the bay, and price questions, most of them while the service writer is with a customer at the counter.
 
@@ -13,26 +13,26 @@ Auto shop calls are appointment requests, status checks on a car already in the 
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | $49 | $49 | Yes |  |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $30 | $50 | $281 | Yes | Shopmonkey |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | $90 | $90 | Yes |  |
+| [EverAnswer](https://aireceptionists.cc/receptionists/everanswer) | $49 | $99 | $173 | Yes |  |
+| [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | $99 | $99 | Yes |  |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $120 | $144 | $234 | Yes |  |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | $149 | $299 | Yes |  |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $70 | $160 | $299 | Yes |  |
+| [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $69 | $160 | $278 | Yes |  |
+| [While You Work](https://aireceptionists.cc/receptionists/while-you-work) | $88 | $165 | $267 | Yes |  |
 | [AutoLeap AIR](https://aireceptionists.cc/receptionists/autoleap-air) | $99 | $174 | $274 | Yes |  |
+| [dolfyn](https://aireceptionists.cc/receptionists/dolfyn) | $179 | $179 | $179 | Yes |  |
 | [RingOperator](https://aireceptionists.cc/receptionists/ringoperator) | $75 | $180 | $300 | Yes |  |
-| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $67 | $199 | $399 | Yes | Shopmonkey |
-| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | $199 | $199 | Yes |  |
-| [Reception](https://aireceptionists.cc/receptionists/reception-ai) | $87 | $199 | $375 | Yes |  |
-| [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) | $159 | $239 | $559 | Yes |  |
-| [Answering Agent](https://aireceptionists.cc/receptionists/answering-agent) | $249 | $249 | $249 | Yes |  |
 
-21 more have a published price. 13 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/auto-repair-shops](https://aireceptionists.cc/for/auto-repair-shops).
+33 more have a published price. 16 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/auto-repair-shops](https://aireceptionists.cc/for/auto-repair-shops).
 
 ## By the software you already use
 
 The bill for 300 calls a month on the cheapest plan with that connection, direct connections only.
 
-- **Tekmetric:** [Merrows](https://aireceptionists.cc/receptionists/merrows) ($441), [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450), [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348).
-- **Shopmonkey:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199), [Merrows](https://aireceptionists.cc/receptionists/merrows) ($441) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348).
-- **Mitchell 1:** [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450).
+- **Tekmetric:** [VoiceController](https://aireceptionists.cc/receptionists/voicecontroller) ($359), [Merrows](https://aireceptionists.cc/receptionists/merrows) ($441), [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450) and [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633), and 1 more.
+- **Shopmonkey:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199), [VoiceController](https://aireceptionists.cc/receptionists/voicecontroller) ($359) and [Merrows](https://aireceptionists.cc/receptionists/merrows) ($441), and 1 more.
+- **Mitchell 1:** [VoiceController](https://aireceptionists.cc/receptionists/voicecontroller) ($359) and [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450).
 
 ## What to ask before you sign
 

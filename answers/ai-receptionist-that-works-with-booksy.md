@@ -1,6 +1,6 @@
-# AI receptionists that work with Booksy: 3 compared by monthly bill (December 2026)
+# AI receptionists that work with Booksy: 4 compared by monthly bill (December 2026)
 
-**Short answer.** 3 AI receptionists and answering services say on their own pages that they connect to Booksy, all of them directly. For 300 calls a month, the lowest bills among the direct ones are [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348), each on a plan that includes the connection. Booksy sells an AI receptionist of its own, Booksy AI Receptionist, in beta. Booksy businesses can request access today. It picks up when you cannot and books the appointment, in English and Spanish. Booksy states no price yet.
+**Short answer.** 4 AI receptionists and answering services say on their own pages that they connect to Booksy, 3 of them directly. For 300 calls a month, the lowest bills among the direct ones are [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348), each on a plan that includes the connection. Booksy sells an AI receptionist of its own, Booksy AI Receptionist, in beta. Booksy businesses can request access today. It picks up when you cannot and books the appointment, in English and Spanish. Booksy states no price yet.
 
 ## What each says about Booksy
 
@@ -9,6 +9,8 @@
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $299 | Direct | "Booksy The #1 booking app for barbers and salons" ([source](https://www.getnextphone.com/integrations)) |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "Booksy AI Receptionist / Barbershop & Salon Answering Service" ([source](https://agentzap.ai/integrations/booksy)) |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "Booksy / Calendar & Scheduling" ([source](https://www.abby.com/integrations/)) |
+
+Also: Hailey.
 
 ## Before you pay
 

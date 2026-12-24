@@ -1,6 +1,6 @@
 # Best AI receptionist for veterinary clinics: real monthly bills compared (December 2026)
 
-**Short answer.** 39 AI receptionists and answering services say on their own pages that they serve veterinary clinics. For 300 calls a month, the lowest bills are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Clara](https://aireceptionists.cc/receptionists/clara) ($40) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49). If your bookings live in ezyVet, start with the ones that connect to it directly: [VetRec](https://aireceptionists.cc/receptionists/vetrec) ($299), [VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet) ($299) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348). If a caller must be able to reach a person outside your team, look at [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500), [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) ($530) and [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) ($1,161). On our identical test call, PupPilot scored 96, VoiceFleet scored 95 and Reception scored 88 of 100.
+**Short answer.** 47 AI receptionists and answering services say on their own pages that they serve veterinary clinics. For 300 calls a month, the lowest bills are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Clara](https://aireceptionists.cc/receptionists/clara) ($40) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49). If your bookings live in ezyVet, start with the ones that connect to it directly: [VetRec](https://aireceptionists.cc/receptionists/vetrec) ($299), [VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet) ($299) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348). If a caller must be able to reach a person outside your team, look at [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500), [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) ($530) and [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) ($1,161). On our identical test call, PupPilot scored 96, VoiceFleet scored 95 and Reception scored 88 of 100.
 
 Vet clinic calls are appointments, refill requests and worried owners asking whether their pet needs to be seen today. The urgent ones must reach a person; the rest can be booked or answered.
 
@@ -19,12 +19,12 @@ Vet clinic calls are appointments, refill requests and worried owners asking whe
 | [Virtual Reception](https://aireceptionists.cc/receptionists/virtual-reception-ai) | $149 | $149 | $299 | Yes |  |
 | [Aira](https://aireceptionists.cc/receptionists/aira) | $70 | $160 | $299 | Yes |  |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $70 | $160 | $299 | Yes |  |
+| [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $69 | $160 | $278 | Yes |  |
 | [AI-Receptionist.com](https://aireceptionists.cc/receptionists/ai-receptionist-com) | $64 | $199 | $399 | Yes |  |
 | [Reception](https://aireceptionists.cc/receptionists/reception-ai) | $87 | $199 | $375 | Yes |  |
 | [NeverClosed.AI](https://aireceptionists.cc/receptionists/neverclosed-ai) | $250 | $250 | $250 | Yes |  |
-| [AI Phone 360](https://aireceptionists.cc/receptionists/ai-phone-360) | $116 | $266 | $470 | Yes |  |
 
-15 more have a published price. 9 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/veterinary-clinics](https://aireceptionists.cc/for/veterinary-clinics).
+21 more have a published price. 11 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/veterinary-clinics](https://aireceptionists.cc/for/veterinary-clinics).
 
 ## By the software you already use
 

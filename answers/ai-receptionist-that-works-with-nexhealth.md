@@ -1,6 +1,6 @@
-# AI receptionists that work with NexHealth: 6 compared by monthly bill (December 2026)
+# AI receptionists that work with NexHealth: 7 compared by monthly bill (December 2026)
 
-**Short answer.** 6 AI receptionists and answering services say on their own pages that they connect to NexHealth, 5 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Leadlock](https://aireceptionists.cc/receptionists/leadlock) ($259) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348), each on a plan that includes the connection.
+**Short answer.** 7 AI receptionists and answering services say on their own pages that they connect to NexHealth, 5 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Leadlock](https://aireceptionists.cc/receptionists/leadlock) ($259) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348), each on a plan that includes the connection.
 
 ## What each says about NexHealth
 
@@ -12,7 +12,7 @@
 | [OpenCall.ai](https://aireceptionists.cc/receptionists/opencall-ai) | Quote only | Direct | "Cloud9 EndoVision NexHealth Zendesk Google Sheets Google Calendar Gmail Slack" ([source](https://opencall.ai/)) |
 | [PolyAI](https://aireceptionists.cc/receptionists/polyai) | $199 | Direct | "Nexhealth" ([source](https://poly.ai/integrations)) |
 
-Also: CallRail Voice Assist.
+Also: CallRail Voice Assist and Sully.
 
 ## Before you pay
 

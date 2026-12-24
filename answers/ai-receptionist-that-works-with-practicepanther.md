@@ -1,6 +1,6 @@
-# AI receptionists that work with PracticePanther: 16 compared by monthly bill (December 2026)
+# AI receptionists that work with PracticePanther: 17 compared by monthly bill (December 2026)
 
-**Short answer.** 16 AI receptionists and answering services say on their own pages that they connect to PracticePanther, 13 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), each on a plan that includes the connection.
+**Short answer.** 17 AI receptionists and answering services say on their own pages that they connect to PracticePanther, 14 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), each on a plan that includes the connection.
 
 ## What each says about PracticePanther
 
@@ -16,6 +16,7 @@
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "PracticePanther / Legal" ([source](https://www.abby.com/integrations/)) |
 | [Alert Communications](https://aireceptionists.cc/receptionists/alert-communications) | Quote only | Direct | "We provide direct CRM sync with Clio, MyCase, and PracticePanther for seamless case records." ([source](https://www.alertcommunications.com/service-area/connecticut/)) |
 | [AnswerConnect](https://aireceptionists.cc/receptionists/answerconnect) | Quote only | Direct | "Push details from calls and chats to PracticePanther in real-time." ([source](https://www.answerconnect.com/integrations)) |
+| [Answering Legal](https://aireceptionists.cc/receptionists/answering-legal) | Quote only | Direct | "Practice Panther" ([source](https://www.answeringlegal.com/integrations)) |
 | [Clerx](https://aireceptionists.cc/receptionists/clerx) | Quote only | Direct | "PracticePanther / CMS / Legal practice management software" ([source](https://www.clerx.com/integrations)) |
 | [LEX Reception](https://aireceptionists.cc/receptionists/lex-reception) | Quote only | Direct | "Updates pushed to PracticePanther in real-time." ([source](https://www.lexreception.com/integrations)) |
 | [Lexidesk](https://aireceptionists.cc/receptionists/lexidesk) | Quote only | Direct | "Contacts, call logs, and follow-up tasks in PracticePanther after every call" ([source](https://lexidesk.ai/integrations)) |

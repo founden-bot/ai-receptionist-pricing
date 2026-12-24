@@ -1,6 +1,6 @@
-# AI receptionists that work with SimplePractice: 5 compared by monthly bill (December 2026)
+# AI receptionists that work with SimplePractice: 7 compared by monthly bill (December 2026)
 
-**Short answer.** 5 AI receptionists and answering services say on their own pages that they connect to SimplePractice, 2 of them directly. For 300 calls a month, the lowest bills among the direct ones are [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($184) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348), each on a plan that includes the connection.
+**Short answer.** 7 AI receptionists and answering services say on their own pages that they connect to SimplePractice, 2 of them directly. For 300 calls a month, the lowest bills among the direct ones are [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($184) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348), each on a plan that includes the connection.
 
 ## What each says about SimplePractice
 
@@ -9,7 +9,7 @@
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $184 | Direct | "Book appointments, verify insurance, and run patient intake synced to your SimplePractice EHR." ([source](https://callsphere.ai/integrations)) |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "SimplePractice / Calendar & Scheduling" ([source](https://www.abby.com/integrations/)) |
 
-Also: AgentZap, LumiTalk and MedReception AI.
+Also: MapleVoice (API), AgentZap, LumiTalk, MedReception AI and Stable.
 
 ## Before you pay
 

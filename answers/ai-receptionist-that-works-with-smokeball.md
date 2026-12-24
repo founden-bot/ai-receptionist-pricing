@@ -1,6 +1,6 @@
-# AI receptionists that work with Smokeball: 12 compared by monthly bill (December 2026)
+# AI receptionists that work with Smokeball: 14 compared by monthly bill (December 2026)
 
-**Short answer.** 12 AI receptionists and answering services say on their own pages that they connect to Smokeball, 11 of them directly. For 300 calls a month, the lowest bills among the direct ones are [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389) and [LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai) ($400), each on a plan that includes the connection.
+**Short answer.** 14 AI receptionists and answering services say on their own pages that they connect to Smokeball, 12 of them directly. For 300 calls a month, the lowest bills among the direct ones are [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389) and [LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai) ($400), each on a plan that includes the connection. Smokeball offers a partner's AI receptionist, Clerx AI. Smokeball's marketplace offers other companies' receptionists. Clerx AI answers the firm's calls and puts the lead and the call summary in Smokeball.
 
 ## What each says about Smokeball
 
@@ -13,12 +13,13 @@
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | Direct | "Smokeball + Smith.ai / Keep Up On Calls" ([source](https://smith.ai/integrates-with/smokeball)) |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "Smokeball Integration / Legal Practice Management" ([source](https://agentzap.ai/integrations/smokeball)) |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "Smokeball / Legal" ([source](https://www.abby.com/integrations/)) |
+| [Answering Legal](https://aireceptionists.cc/receptionists/answering-legal) | Quote only | Direct | "Smokeball helps legal professionals stay current on lead communication and track their progress on securing prospective clients." ([source](https://www.answeringlegal.com/integrations)) |
 | [Clerx](https://aireceptionists.cc/receptionists/clerx) | Quote only | Direct | "Smokeball / CMS / Legal practice management software with automated time tracking" ([source](https://www.clerx.com/integrations)) |
 | [KickCall](https://aireceptionists.cc/receptionists/kickcall) | Quote only | Direct | "Smokeball AI Voice Receptionist for Smokeball Users Others Live" ([source](https://www.kickcall.ai/integrations)) |
 | [LEX Reception](https://aireceptionists.cc/receptionists/lex-reception) | Quote only | Direct | "Add call and chat details into Smokeball." ([source](https://www.lexreception.com/integrations)) |
 | [Lexidesk](https://aireceptionists.cc/receptionists/lexidesk) | Quote only | Direct | "Contacts, leads, call memos, and callback tasks in Smokeball after every call" ([source](https://lexidesk.ai/integrations)) |
 
-Also: CaseGen.ai.
+Also: CaseGen.ai and SEEB AI.
 
 ## Before you pay
 

@@ -34,7 +34,7 @@ PLMBR names 6 trades on its own pages: HVAC contractors, plumbers, electricians,
 
 ### What are the alternatives to PLMBR?
 
-143 other AI receptionists and answering services serve the same trades. PLMBR alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+173 other AI receptionists and answering services serve the same trades. PLMBR alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

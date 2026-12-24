@@ -1,6 +1,6 @@
-# AI receptionists that work with Denticon: 10 compared by monthly bill (December 2026)
+# AI receptionists that work with Denticon: 16 compared by monthly bill (December 2026)
 
-**Short answer.** 10 AI receptionists and answering services say on their own pages that they connect to Denticon, 6 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Dentina](https://aireceptionists.cc/receptionists/dentina) ($299) and [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633), each on a plan that includes the connection.
+**Short answer.** 16 AI receptionists and answering services say on their own pages that they connect to Denticon, 7 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Dentina](https://aireceptionists.cc/receptionists/dentina) ($299) and [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633), each on a plan that includes the connection. Denticon has announced an AI receptionist of its own, not out yet. Its maker, Planet DDS, says its AI agents answer calls and that what an office can have differs by product. The agents it prices today phone patients: to confirm, to rebook and to recall.
 
 ## What each says about Denticon
 
@@ -9,11 +9,12 @@
 | [Dentina](https://aireceptionists.cc/receptionists/dentina) | $299 | Direct | "Open Dental, Dentrix, Dentrix Ascend, Dentrix Enterprise, Eaglesoft, Curve, Denticon, Cloud9, Dolphin, OrthoTrac, and PracticeWorks / every booking, reschedule, and cance" ([source](https://dentina.ai/)) |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "Denticon AI Receptionist / Phone Answering for Dental Practices" ([source](https://agentzap.ai/integrations/denticon)) |
 | [Adit](https://aireceptionists.cc/receptionists/adit) | Quote only | Direct | "Adit has developed custom, direct integrations with each of the below EHRs/PMS" ([source](https://adit.com/integrations)) |
+| [Elva AI](https://aireceptionists.cc/receptionists/elva-ai) | Quote only | Direct | "Elva connects to cloud-based Denticon with live, two-way sync across your offices." ([source](https://www.elva.ai/integrations/)) |
 | [KickCall](https://aireceptionists.cc/receptionists/kickcall) | Quote only | Direct | "Denticon AI Receptionist for DSOs & Dental Groups" ([source](https://www.kickcall.ai/integrations/denticon)) |
 | [OpenCall.ai](https://aireceptionists.cc/receptionists/opencall-ai) | Quote only | Direct | "Open Dental Denticon CareStack Dolphin OrthoTrac" ([source](https://opencall.ai/)) |
 | [Rondah](https://aireceptionists.cc/receptionists/rondah) | Quote only | Direct | "Our integrations directory lists ABELDent, athenahealth, CareStack, Cloud 9, Curve, Denticon, Dentitek, Dentrix, Dentrix Ascend, Dentrix Enterprise, Dolphin, Eaglesoft, O" ([source](https://www.rondah.ai/pricing)) |
 
-Also: Arini, LumiTalk, Newo.ai and Weave.
+Also: TensorLinks AI (API), Arini, AutoRev, GetHelpdesk.AI, Hailey, LumiTalk, Newo.ai, OralAI and Weave.
 
 ## Before you pay
 

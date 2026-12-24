@@ -38,7 +38,7 @@ Twine names 4 trades on its own pages: home service businesses, law firms, salon
 
 ### What are the alternatives to Twine?
 
-153 other AI receptionists and answering services serve the same trades or any small business. Twine alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+189 other AI receptionists and answering services serve the same trades or any small business. Twine alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

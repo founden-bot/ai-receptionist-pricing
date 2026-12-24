@@ -20,17 +20,17 @@ What 300 calls a month cost at Ooma AI Receptionist cannot be worked out from it
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar |
-| [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | Google Calendar |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar |
-| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar |
-| [Virtual Reception](https://aireceptionists.cc/receptionists/virtual-reception-ai) | $149 | Google Calendar |
+| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar, Microsoft Outlook |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Microsoft Outlook |
+| [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | Google Calendar, Microsoft Outlook |
+| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Microsoft Outlook |
+| [NuTalk](https://aireceptionists.cc/receptionists/nutalk) | $215 | Google Calendar, Microsoft Outlook |
 
 ## More about Ooma AI Receptionist
 
 ### Does Ooma Office have an AI receptionist?
 
-Yes: Ooma AI Receptionist. The AI Receptionist answers, routes and books calls. The AI Answering Service picks up the calls you miss. Both are added to an Ooma Office plan. Price: its simpler AI Answering Service starts at $14.99 a month with 40 minutes. The AI Receptionist is quoted by its sales team. [The same answer for 64 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Ooma AI Receptionist. The AI Receptionist answers, routes and books calls. The AI Answering Service picks up the calls you miss. Both are added to an Ooma Office plan. Price: its simpler AI Answering Service starts at $14.99 a month with 40 minutes. The AI Receptionist is quoted by its sales team. [The same answer for 103 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Ooma AI Receptionist cost a year?
 
@@ -50,7 +50,7 @@ Ooma AI Receptionist's own pages say it puts the caller through and alerts your 
 
 ### What does Ooma AI Receptionist integrate with?
 
-Ooma AI Receptionist says it connects to Google Calendar, Microsoft Calendar, Salesforce, HubSpot, Zapier, according to its own pages (read Dec 1, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Ooma AI Receptionist says it connects to Google Calendar, Microsoft Outlook, Salesforce, HubSpot, Zapier, according to its own pages (read Dec 1, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Ooma AI Receptionist for?
 
@@ -58,7 +58,7 @@ Ooma AI Receptionist names 2 trades on its own pages: medical practices and prop
 
 ### What are the alternatives to Ooma AI Receptionist?
 
-134 other AI receptionists and answering services serve the same trades or any small business. Ooma AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+173 other AI receptionists and answering services serve the same trades or any small business. Ooma AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -30,7 +30,7 @@ Arini's pages say nothing specific about urgent or emergency calls. Ask in the d
 
 ### What does Arini integrate with?
 
-Arini says it connects to Dentrix, Dentrix Ascend, Eaglesoft, Open Dental, Curve Dental, Denticon, Cloud9, CareStack, according to its own pages (read Nov 30, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Arini says it connects to Dentrix, Dentrix Ascend, Eaglesoft, Open Dental, Curve Dental, Denticon, Cloud 9, CareStack, according to its own pages (read Nov 30, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Arini for?
 
@@ -38,7 +38,7 @@ Arini names one trade on its own pages: dental offices.
 
 ### What are the alternatives to Arini?
 
-134 other AI receptionists and answering services serve the same trades. Arini alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+163 other AI receptionists and answering services serve the same trades. Arini alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

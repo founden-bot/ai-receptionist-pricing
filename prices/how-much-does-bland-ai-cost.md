@@ -45,15 +45,15 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Is Bland AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Bland AI's lowest plan comes to $126 a month on its published prices. Of the 10 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 5 cost less (the lowest, Millis AI, $18) and 5 cost more. Across every kind of product, 16 of 112 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Bland AI](https://aireceptionists.cc/receptionists/bland-ai/alternatives).
+At 300 calls a month of about 3 minutes, Bland AI's lowest plan comes to $126 a month on its published prices. Of the 10 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 5 cost less (the lowest, Millis AI, $18) and 5 cost more. Across every kind of product, 18 of 145 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Bland AI](https://aireceptionists.cc/receptionists/bland-ai/alternatives).
+
+### Is Bland AI or Ask Benny cheaper?
+
+At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $160 for Ask Benny, on their published prices (read Dec 24, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Bland AI, side by side](https://aireceptionists.cc/compare/ask-benny-vs-bland-ai).
 
 ### Is Bland AI or Frontivo.io cheaper?
 
 At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $409 for Frontivo.io, on their published prices (read Dec 24, 2026 and Dec 13, 2026). At another volume the order can change. [Bland AI vs Frontivo.io, side by side](https://aireceptionists.cc/compare/bland-ai-vs-frontivo).
-
-### Is Bland AI or Dialzara cheaper?
-
-At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $349 for Dialzara, on their published prices (read Dec 24, 2026 and Nov 30, 2026). At another volume the order can change. [Bland AI vs Dialzara, side by side](https://aireceptionists.cc/compare/bland-ai-vs-dialzara).
 
 ### Does Bland AI have a free trial?
 
@@ -77,7 +77,7 @@ Bland AI names 34 trades on its own pages: dental offices, medical practices, HV
 
 ### What are the alternatives to Bland AI?
 
-182 other AI receptionists and answering services serve the same trades or any small business. Bland AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+253 other AI receptionists and answering services serve the same trades or any small business. Bland AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -1,6 +1,6 @@
-# AI receptionists that work with CASEpeer: 9 compared by monthly bill (December 2026)
+# AI receptionists that work with CASEpeer: 10 compared by monthly bill (December 2026)
 
-**Short answer.** 9 AI receptionists and answering services say on their own pages that they connect to CASEpeer, 7 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199), [LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai) ($400) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500), each on a plan that includes the connection.
+**Short answer.** 10 AI receptionists and answering services say on their own pages that they connect to CASEpeer, 7 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199), [LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai) ($400) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500), each on a plan that includes the connection.
 
 ## What each says about CASEpeer
 
@@ -14,7 +14,7 @@
 | [Clerx](https://aireceptionists.cc/receptionists/clerx) | Quote only | Direct | "CasePeer / CMS / Legal case management software designed for personal injury law firms" ([source](https://www.clerx.com/integrations)) |
 | [LEX Reception](https://aireceptionists.cc/receptionists/lex-reception) | Quote only | Direct | "Call and chats sync'd to CASEpeer." ([source](https://www.lexreception.com/integrations)) |
 
-Also: Aira (Zapier) and Lexidesk.
+Also: Aira (Zapier), Lexidesk and SEEB AI.
 
 ## Before you pay
 

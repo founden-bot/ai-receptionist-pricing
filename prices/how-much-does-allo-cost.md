@@ -45,7 +45,7 @@ Allo AI Receptionist's lowest published plan, AI Receptionist (add-on, per agent
 
 ### Is Allo AI Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Allo AI Receptionist's lowest plan comes to $90 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 0 cost less and 13 cost more. Across every kind of product, 10 of 113 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo/alternatives).
+At 300 calls a month of about 3 minutes, Allo AI Receptionist's lowest plan comes to $90 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 0 cost less and 14 cost more. Across every kind of product, 10 of 141 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo/alternatives).
 
 ### Is Allo AI Receptionist or Frontivo.io cheaper?
 
@@ -85,7 +85,7 @@ Allo AI Receptionist names 18 trades on its own pages: dental offices, medical p
 
 ### What are the alternatives to Allo AI Receptionist?
 
-180 other AI receptionists and answering services serve the same trades or any small business. Allo AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+245 other AI receptionists and answering services serve the same trades or any small business. Allo AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

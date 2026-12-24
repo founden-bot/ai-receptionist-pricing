@@ -16,7 +16,7 @@ Prices read on [its own page](https://grasshopper.com/pricing/), 2026-12-08.
 
 ### Does Grasshopper have an AI receptionist?
 
-No. Grasshopper has no AI receptionist of its own. It points its customers to Smith.ai, a separate service with its own price. [The same answer for 64 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+No. Grasshopper has no AI receptionist of its own. It points its customers to Smith.ai, a separate service with its own price. [The same answer for 103 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Grasshopper cost a year?
 
@@ -36,7 +36,7 @@ Grasshopper sells to any small business and names no trade in particular.
 
 ### What are the alternatives to Grasshopper?
 
-122 other AI receptionists and answering services serve the same trades or any small business. Grasshopper alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+142 other AI receptionists and answering services serve the same trades or any small business. Grasshopper alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -42,15 +42,15 @@ MairyAI's lowest published plan, Starter, is $199 a month, $2,388 a year. At 300
 
 ### Is MairyAI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, MairyAI's lowest plan comes to $379 a month on its published prices. Of the 60 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 43 cost less (the lowest, RingReady, $39) and 17 cost more. Across every kind of product, 70 of 102 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MairyAI](https://aireceptionists.cc/receptionists/mairyai/alternatives).
+At 300 calls a month of about 3 minutes, MairyAI's lowest plan comes to $379 a month on its published prices. Of the 79 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 57 cost less (the lowest, RingReady, $39) and 22 cost more. Across every kind of product, 86 of 123 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MairyAI](https://aireceptionists.cc/receptionists/mairyai/alternatives).
 
 ### Is MairyAI or AgentZap cheaper?
 
 At 300 calls a month of about 3 minutes, MairyAI costs less: $379 a month against $633 for AgentZap, on their published prices (read Dec 23, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs MairyAI, side by side](https://aireceptionists.cc/compare/agentzap-vs-mairyai).
 
-### Is MairyAI or Frontivo.io cheaper?
+### Is MairyAI or dolfyn cheaper?
 
-At 300 calls a month of about 3 minutes, MairyAI costs less: $379 a month against $409 for Frontivo.io, on their published prices (read Dec 23, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs MairyAI, side by side](https://aireceptionists.cc/compare/frontivo-vs-mairyai).
+At 300 calls a month of about 3 minutes, dolfyn costs less: $179 a month against $379 for MairyAI, on their published prices (read Dec 23, 2026 and Dec 24, 2026). At another volume the order can change. [dolfyn vs MairyAI, side by side](https://aireceptionists.cc/compare/dolfyn-vs-mairyai).
 
 ### Does MairyAI have a promo code or discount?
 
@@ -78,7 +78,7 @@ MairyAI names 11 trades on its own pages: HVAC contractors, plumbers, electricia
 
 ### What are the alternatives to MairyAI?
 
-147 other AI receptionists and answering services serve the same trades or any small business. MairyAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+185 other AI receptionists and answering services serve the same trades or any small business. MairyAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

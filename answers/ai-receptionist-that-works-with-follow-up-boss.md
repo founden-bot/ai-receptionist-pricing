@@ -1,6 +1,6 @@
-# AI receptionists that work with Follow Up Boss: 21 compared by monthly bill (December 2026)
+# AI receptionists that work with Follow Up Boss: 24 compared by monthly bill (December 2026)
 
-**Short answer.** 21 AI receptionists and answering services say on their own pages that they connect to Follow Up Boss, 14 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), each on a plan that includes the connection.
+**Short answer.** 24 AI receptionists and answering services say on their own pages that they connect to Follow Up Boss, 14 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), each on a plan that includes the connection. Follow Up Boss offers a partner's AI receptionist, Vocaly AI. Follow Up Boss logs and summarizes calls. To have them answered it lists other companies' AI, such as Vocaly, VerbaCall and TalkLuna.
 
 ## What each says about Follow Up Boss
 
@@ -21,7 +21,7 @@
 | [LumiTalk](https://aireceptionists.cc/receptionists/lumitalk) | Quote only | Direct | "Connect LumiTalk to Follow Up Boss and keep customer work moving." ([source](https://lumitalk.ai/integrations)) |
 | [Synthflow](https://aireceptionists.cc/receptionists/synthflow) | Quote only | Direct | "Follow Up Boss Sales software for real estate teams." ([source](https://synthflow.ai/integrations)) |
 
-Also: CallSphere (API), Beside (Zapier), Frontivo.io (Zapier), BuzzWisely, Lippy, NeverClosed.AI and Ruby.
+Also: CallSphere (API), MapleVoice (API), Beside (Zapier), Frontivo.io (Zapier), Ask Benny, BuzzWisely, Lippy, NeverClosed.AI, OnceHub and Ruby.
 
 ## Before you pay
 

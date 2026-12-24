@@ -49,7 +49,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does Talkroute have an AI receptionist?
 
-Yes: Talkroute AI Receptionist. It answers calls and chats around the clock, as an add-on to a Talkroute phone plan. Price: from $39 a month plus $0.40 a minute, on top of a phone plan. [The same answer for 64 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Talkroute AI Receptionist. It answers calls and chats around the clock, as an add-on to a Talkroute phone plan. Price: from $39 a month plus $0.40 a minute, on top of a phone plan. [The same answer for 103 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Talkroute AI Receptionist cost a year?
 
@@ -57,7 +57,7 @@ Talkroute AI Receptionist's lowest published plan, AI Receptionist Pay as You Go
 
 ### Is Talkroute AI Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Talkroute AI Receptionist's lowest plan comes to $256 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 7 cost less (the lowest, Allo AI Receptionist, $90) and 6 cost more. Across every kind of product, 57 of 111 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute/alternatives).
+At 300 calls a month of about 3 minutes, Talkroute AI Receptionist's lowest plan comes to $256 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 8 cost less (the lowest, Allo AI Receptionist, $90) and 6 cost more. Across every kind of product, 68 of 139 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute/alternatives).
 
 ### Is Talkroute AI Receptionist or Frontivo.io cheaper?
 
@@ -89,7 +89,7 @@ Talkroute AI Receptionist names 26 trades on its own pages: medical practices, H
 
 ### What are the alternatives to Talkroute AI Receptionist?
 
-177 other AI receptionists and answering services serve the same trades or any small business. Talkroute AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+242 other AI receptionists and answering services serve the same trades or any small business. Talkroute AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

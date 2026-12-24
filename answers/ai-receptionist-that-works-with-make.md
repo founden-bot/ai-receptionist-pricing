@@ -1,6 +1,6 @@
-# AI receptionists that work with Make: 37 compared by monthly bill (December 2026)
+# AI receptionists that work with Make: 44 compared by monthly bill (December 2026)
 
-**Short answer.** 37 AI receptionists and answering services say on their own pages that they connect to Make, 15 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160), each on a plan that includes the connection.
+**Short answer.** 44 AI receptionists and answering services say on their own pages that they connect to Make, 16 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160), each on a plan that includes the connection.
 
 ## What each says about Make
 
@@ -11,6 +11,7 @@
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Direct | "Custom Integrations / Google Calendar / Make / Outlook" ([source](https://upfirst.ai/integrations)) |
 | [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | Direct | "Workflow automation n8n, Zapier, Make and your own webhooks" ([source](https://echocall.de/en/integration)) |
 | [VoiceAI Connect](https://aireceptionists.cc/receptionists/voiceai-connect) | $189 | Direct | "Built on enterprise infrastructure ... Make, n8n, Google, Stripe, Square" ([source](https://www.myvoiceaiconnect.com/pricing)) |
+| [Voka AI](https://aireceptionists.cc/receptionists/voka-ai) | $203 | Direct | "Voka AI has official apps for Zapier, Make and n8n, so a finished call can update your CRM, a spreadsheet or a team channel." ([source](https://vokaai.com/integrations)) |
 | [OutboundCalls.ai](https://aireceptionists.cc/receptionists/outboundcalls-ai) | $234 | Direct | "Integrate OutboundCalls with Make.com" ([source](https://outboundcalls.ai/integrations/make-com)) |
 | [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $349 | Direct | "3rd-party integrations via Zapier/Make" ([source](https://dialzara.com/pricing)) |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Direct | "Z Zapier M Make N n8n P Pipedream" ([source](https://buzzwisely.com/integrations)) |
@@ -22,7 +23,7 @@
 | [Sonant AI](https://aireceptionists.cc/receptionists/sonant-ai) | Quote only | Direct | "Automation Zapier Make n8n View all integrations" ([source](https://www.sonant.ai/integrations)) |
 | [WeLoveJoe (Joe)](https://aireceptionists.cc/receptionists/welovejoe) | Quote only | Direct | "Joe starts your Make scenarios with clean, structured data from the conversation, so anything downstream just works." ([source](https://welovejoe.com/integration)) |
 
-Also: Call Agent AI (API), Frontivo.io (API), AI-Receptionist.com (Zapier), Allo AI Receptionist (Zapier), Bigly Sales (Zapier), CallSphere (Zapier), CaseGen.ai (Zapier), CloudTalk AI Receptionist (Zapier), LeadTruffle (Zapier), Lexidesk (Zapier), Lippy (Zapier), Marlie AI (Zapier), MooseCRM (Zapier), My AI Front Desk (Zapier), NextPhone (Zapier), NuTalk (Zapier), OnCrew (Zapier), Quo Sona (Zapier), Sharrk (Zapier), Smith.ai (Zapier), Synthflow (Zapier) and Voicecon.
+Also: Call Agent AI (API), Frontivo.io (API), MapleVoice (API), Property Answer AI (API), AI-Receptionist.com (Zapier), Allo AI Receptionist (Zapier), Bigly Sales (Zapier), CallSphere (Zapier), CaseGen.ai (Zapier), CloudTalk AI Receptionist (Zapier), LeadTruffle (Zapier), Lexidesk (Zapier), Lippy (Zapier), Marlie AI (Zapier), MooseCRM (Zapier), My AI Front Desk (Zapier), NextPhone (Zapier), NuTalk (Zapier), OnCrew (Zapier), Quo Sona (Zapier), Sharrk (Zapier), Smith.ai (Zapier), Synthflow (Zapier), Ask Benny, EverAnswer, OnceHub, Open.cx and Voicecon.
 
 ## Before you pay
 

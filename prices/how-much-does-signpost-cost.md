@@ -26,7 +26,7 @@ The pages of SignpostAI we read say nothing about HIPAA or a business associate 
 
 ### What does SignpostAI integrate with?
 
-SignpostAI says it connects to Jobber, QuickBooks Online, Angi, Thumbtack, Facebook, FieldPulse, Housecall Pro, ServiceTitan, Google Calendar, Calendly, JobNimbus, Square and 5 more, according to its own pages (read Dec 20, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+SignpostAI says it connects to Jobber, QuickBooks, Angi, Thumbtack, Facebook, FieldPulse, Housecall Pro, ServiceTitan, Google Calendar, Calendly, JobNimbus, Square and 5 more, according to its own pages (read Dec 20, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is SignpostAI for?
 
@@ -34,7 +34,7 @@ SignpostAI names 7 trades on its own pages: HVAC contractors, plumbers, electric
 
 ### What are the alternatives to SignpostAI?
 
-143 other AI receptionists and answering services serve the same trades or any small business. SignpostAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+174 other AI receptionists and answering services serve the same trades or any small business. SignpostAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

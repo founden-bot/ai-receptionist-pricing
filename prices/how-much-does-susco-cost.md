@@ -38,7 +38,7 @@ Susco Solutions names 2 trades on its own pages: medical practices and contracto
 
 ### What are the alternatives to Susco Solutions?
 
-133 other AI receptionists and answering services serve the same trades. Susco Solutions alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+169 other AI receptionists and answering services serve the same trades. Susco Solutions alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

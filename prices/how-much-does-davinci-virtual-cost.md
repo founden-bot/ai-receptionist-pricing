@@ -48,7 +48,7 @@ Davinci Virtual's lowest published plan, Business 50, is $129 a month, $1,548 a 
 
 ### Is Davinci Virtual cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Davinci Virtual's lowest plan comes to $1,617 a month on its published prices. Of the 4 other live answering services that serve the same trades whose prices can be worked out at that volume, 4 cost less (the lowest, Signius Communications, $1,124) and 0 cost more. Across every kind of product, 101 of 102 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Davinci Virtual](https://aireceptionists.cc/receptionists/davinci-virtual/alternatives).
+At 300 calls a month of about 3 minutes, Davinci Virtual's lowest plan comes to $1,617 a month on its published prices. Of the 4 other live answering services that serve the same trades whose prices can be worked out at that volume, 4 cost less (the lowest, Signius Communications, $1,124) and 0 cost more. Across every kind of product, 128 of 129 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Davinci Virtual](https://aireceptionists.cc/receptionists/davinci-virtual/alternatives).
 
 ### Is Davinci Virtual or AgentZap cheaper?
 
@@ -80,7 +80,7 @@ Davinci Virtual names 12 trades on its own pages: dental offices, medical practi
 
 ### What are the alternatives to Davinci Virtual?
 
-160 other AI receptionists and answering services serve the same trades or any small business. Davinci Virtual alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+221 other AI receptionists and answering services serve the same trades or any small business. Davinci Virtual alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

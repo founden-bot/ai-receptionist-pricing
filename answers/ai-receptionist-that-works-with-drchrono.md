@@ -1,6 +1,6 @@
-# AI receptionists that work with DrChrono: 6 compared by monthly bill (December 2026)
+# AI receptionists that work with DrChrono: 10 compared by monthly bill (December 2026)
 
-**Short answer.** 6 AI receptionists and answering services say on their own pages that they connect to DrChrono, 5 of them directly. For 300 calls a month, the lowest bills among the direct ones are [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450) and [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633), each on a plan that includes the connection.
+**Short answer.** 10 AI receptionists and answering services say on their own pages that they connect to DrChrono, 7 of them directly. For 300 calls a month, the lowest bills among the direct ones are [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450) and [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633), each on a plan that includes the connection. DrChrono has announced an AI receptionist of its own, not out yet. FrontOffice+ answers patients' calls and books them into DrChrono. Selected practices have it now, and everyone else is promised it in early 2027.
 
 ## What each says about DrChrono
 
@@ -10,9 +10,11 @@
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Direct | "DrChrono Modern ambulatory EHR booking and intake for DrChrono practices." ([source](https://www.lippy.ai/integrations)) |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "Popular Integrations Jane App Vagaro MoeGo MassageBook Housecall Pro TowBook DrChrono Booksy Boulevard" ([source](https://agentzap.ai/integrations)) |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "DrChrono / Calendar & Scheduling" ([source](https://www.abby.com/integrations/)) |
+| [FlowHealth](https://aireceptionists.cc/receptionists/flowhealth) | Quote only | Direct | "AI receptionist for DrChrono practices" ([source](https://flowhealth.ai/integrations)) |
+| [Keragon](https://aireceptionists.cc/receptionists/keragon) | Quote only | Direct | "DrChrono" ([source](https://www.keragon.com/integrations)) |
 | [KickCall](https://aireceptionists.cc/receptionists/kickcall) | Quote only | Direct | "AI Receptionist for DrChrono EHR Users" ([source](https://www.kickcall.ai/integrations/drchrono-ehr)) |
 
-Also: LumiTalk.
+Also: Ask Benny, LumiTalk and Sully.
 
 ## Before you pay
 

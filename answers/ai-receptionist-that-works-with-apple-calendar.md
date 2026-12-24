@@ -1,12 +1,13 @@
-# AI receptionists that work with Apple Calendar: 9 compared by monthly bill (December 2026)
+# AI receptionists that work with Apple Calendar: 11 compared by monthly bill (December 2026)
 
-**Short answer.** 9 AI receptionists and answering services say on their own pages that they connect to Apple Calendar, 8 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Callbook](https://aireceptionists.cc/receptionists/callbook) ($359) and [LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai) ($400), each on a plan that includes the connection.
+**Short answer.** 11 AI receptionists and answering services say on their own pages that they connect to Apple Calendar, 9 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200) and [Callbook](https://aireceptionists.cc/receptionists/callbook) ($359), each on a plan that includes the connection.
 
 ## What each says about Apple Calendar
 
 | Receptionist | 300 calls a month | Connection | In its own words |
 | --- | ---: | --- | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Direct | "Integrations: Calendars 8. Apple Calendar" ([source](https://skipcalls.com/)) |
+| [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | Direct | "Apple Calendar (iCloud)" ([source](https://www.futurocorp.com/about/futuro-agent-tools-and-integrations)) |
 | [Callbook](https://aireceptionists.cc/receptionists/callbook) | $359 | Direct | "Subscribe to your Callbook schedule as a calendar feed so booked jobs show up on iPhone, iPad, and Mac." ([source](https://getcallbook.com/integrations)) |
 | [LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai) | $400 | Direct | "Apple Calendar Integration / LegalClerk.ai" ([source](https://legalclerk.ai/integrations/apple-calendar-ai-legal-answering-workflow-integration)) |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Direct | "Book against Apple Calendar for teams that live in the Apple ecosystem." ([source](https://www.lippy.ai/integrations)) |
@@ -15,7 +16,7 @@
 | [Boulevard AI Receptionist](https://aireceptionists.cc/receptionists/boulevard) | Quote only | Direct | "Boulevard’s 2-way calendar sync with Apple Calendar lets you stay on top of all personal and professional obligations." ([source](https://www.joinblvd.com/integrations)) |
 | [Sophiie](https://aireceptionists.cc/receptionists/sophiie) | Quote only | Direct | "Sophiie checks your free time and writes bookings to your iCloud calendar." ([source](https://www.sophiie.ai/integrations)) |
 
-Also: Call Agent AI.
+Also: Call Agent AI and OnceHub.
 
 ## Before you pay
 

@@ -47,7 +47,7 @@ Viva AI's lowest published plan, Gold, is $349 a month, $4,188 a year. At 300 ca
 
 ### Is Viva AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Viva AI's lowest plan comes to $350 a month on its published prices. Of the 57 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 43 cost less (the lowest, RingReady, $39) and 14 cost more. Across every kind of product, 65 of 94 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Viva AI](https://aireceptionists.cc/receptionists/viva-ai/alternatives).
+At 300 calls a month of about 3 minutes, Viva AI's lowest plan comes to $350 a month on its published prices. Of the 71 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 51 cost less (the lowest, RingReady, $39) and 19 cost more. Across every kind of product, 74 of 109 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Viva AI](https://aireceptionists.cc/receptionists/viva-ai/alternatives).
 
 ### Is Viva AI or AgentZap cheaper?
 
@@ -75,7 +75,7 @@ Viva AI's own pages say it alerts your on-call person when a call is urgent: "Em
 
 ### What does Viva AI integrate with?
 
-Viva AI says it connects to Dentrix Ascend, CareStack, Cloud9, Open Dental, Eaglesoft, HubSpot, GoHighLevel, Pipedrive, Dentrix, Curve Dental, Slack, Zapier, according to its own pages (read Dec 8, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Viva AI says it connects to Dentrix Ascend, CareStack, Cloud 9, Open Dental, Eaglesoft, HubSpot, GoHighLevel, Pipedrive, Dentrix, Curve Dental, Slack, Zapier, according to its own pages (read Dec 8, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Viva AI for?
 
@@ -83,7 +83,7 @@ Viva AI names one trade on its own pages: dental offices.
 
 ### What are the alternatives to Viva AI?
 
-134 other AI receptionists and answering services serve the same trades. Viva AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+163 other AI receptionists and answering services serve the same trades. Viva AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

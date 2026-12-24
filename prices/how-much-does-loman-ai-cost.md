@@ -20,7 +20,7 @@ What 300 calls a month cost at Loman AI cannot be worked out from its pages. The
 | --- | ---: | --- |
 | [Maple](https://aireceptionists.cc/receptionists/maple) | $150 | Toast, Square, Clover, SpotOn |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | OpenTable, Resy, Toast |
-| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Square, Clover |
+| [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | OpenTable, Resy |
 | [RingFoods](https://aireceptionists.cc/receptionists/ringfoods) | $300 | Square, Clover, Toast |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | OpenTable, Resy, Toast, Clover |
 
@@ -48,7 +48,7 @@ Loman AI names one trade on its own pages: restaurants.
 
 ### What are the alternatives to Loman AI?
 
-132 other AI receptionists and answering services serve the same trades. Loman AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+158 other AI receptionists and answering services serve the same trades. Loman AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

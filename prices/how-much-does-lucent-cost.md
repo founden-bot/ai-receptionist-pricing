@@ -38,7 +38,7 @@ Lucent names 2 trades on its own pages: medical practices and med spas.
 
 ### What are the alternatives to Lucent?
 
-138 other AI receptionists and answering services serve the same trades. Lucent alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+173 other AI receptionists and answering services serve the same trades. Lucent alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

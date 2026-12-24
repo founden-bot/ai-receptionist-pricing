@@ -44,15 +44,15 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Is NuTalk cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, NuTalk's lowest plan comes to $215 a month on its published prices. Of the 67 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 29 cost less (the lowest, RingReady, $39) and 38 cost more. Across every kind of product, 43 of 104 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than NuTalk](https://aireceptionists.cc/receptionists/nutalk/alternatives).
+At 300 calls a month of about 3 minutes, NuTalk's lowest plan comes to $215 a month on its published prices. Of the 91 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 37 cost less (the lowest, RingReady, $39) and 54 cost more. Across every kind of product, 52 of 130 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than NuTalk](https://aireceptionists.cc/receptionists/nutalk/alternatives).
+
+### Is NuTalk or Ask Benny cheaper?
+
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $215 for NuTalk, on their published prices (read Dec 8, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs NuTalk, side by side](https://aireceptionists.cc/compare/ask-benny-vs-nutalk).
 
 ### Is NuTalk or Call Agent AI cheaper?
 
 At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $215 for NuTalk, on their published prices (read Dec 8, 2026 and Dec 8, 2026). At another volume the order can change. [Call Agent AI vs NuTalk, side by side](https://aireceptionists.cc/compare/callagentai-vs-nutalk).
-
-### Is NuTalk or CallSetter AI cheaper?
-
-At 300 calls a month of about 3 minutes, NuTalk costs less: $215 a month against $587 for CallSetter AI, on their published prices (read Dec 8, 2026 and Dec 23, 2026). At another volume the order can change. [CallSetter AI vs NuTalk, side by side](https://aireceptionists.cc/compare/callsetter-ai-vs-nutalk).
 
 ### Does NuTalk have a free trial?
 
@@ -76,7 +76,7 @@ NuTalk names 9 trades on its own pages: dental offices, medical practices, HVAC 
 
 ### What are the alternatives to NuTalk?
 
-168 other AI receptionists and answering services serve the same trades or any small business. NuTalk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+229 other AI receptionists and answering services serve the same trades or any small business. NuTalk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

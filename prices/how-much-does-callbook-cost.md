@@ -43,7 +43,7 @@ Callbook's lowest published plan, Solo, is $149 a month, $1,788 a year. At 300 c
 
 ### Is Callbook cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Callbook's lowest plan comes to $359 a month on its published prices. Of the 63 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 44 cost less (the lowest, RingReady, $39) and 19 cost more. Across every kind of product, 69 of 104 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Callbook](https://aireceptionists.cc/receptionists/callbook/alternatives).
+At 300 calls a month of about 3 minutes, Callbook's lowest plan comes to $359 a month on its published prices. Of the 85 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 59 cost less (the lowest, RingReady, $39) and 25 cost more. Across every kind of product, 86 of 128 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Callbook](https://aireceptionists.cc/receptionists/callbook/alternatives).
 
 ### Is Callbook or Frontivo.io cheaper?
 
@@ -75,7 +75,7 @@ Callbook names 22 trades on its own pages: medical practices, HVAC contractors, 
 
 ### What are the alternatives to Callbook?
 
-157 other AI receptionists and answering services serve the same trades. Callbook alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+207 other AI receptionists and answering services serve the same trades. Callbook alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

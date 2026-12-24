@@ -48,7 +48,7 @@ AutomateNexus Voice's lowest published plan, Call Catcher, is $49 a month, $588 
 
 ### Is AutomateNexus Voice cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, AutomateNexus Voice's lowest plan comes to $89 a month on its published prices. Of the 69 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 5 cost less (the lowest, RingReady, $39) and 64 cost more. Across every kind of product, 9 of 108 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice/alternatives).
+At 300 calls a month of about 3 minutes, AutomateNexus Voice's lowest plan comes to $89 a month on its published prices. Of the 92 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 5 cost less (the lowest, RingReady, $39) and 87 cost more. Across every kind of product, 9 of 133 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice/alternatives).
 
 ### Is AutomateNexus Voice or Bland AI cheaper?
 
@@ -80,7 +80,7 @@ AutomateNexus Voice names 12 trades on its own pages: dental offices, medical pr
 
 ### What are the alternatives to AutomateNexus Voice?
 
-174 other AI receptionists and answering services serve the same trades or any small business. AutomateNexus Voice alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+235 other AI receptionists and answering services serve the same trades or any small business. AutomateNexus Voice alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

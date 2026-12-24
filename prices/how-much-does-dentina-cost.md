@@ -41,7 +41,7 @@ Dentina's lowest published plan, Standard (Inbound), is $299 a month billed annu
 
 ### Is Dentina cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Dentina's lowest plan comes to $299 a month on its published prices. Of the 57 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 38 cost less (the lowest, RingReady, $39) and 17 cost more. Across every kind of product, 59 of 94 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Dentina](https://aireceptionists.cc/receptionists/dentina/alternatives).
+At 300 calls a month of about 3 minutes, Dentina's lowest plan comes to $299 a month on its published prices. Of the 71 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 43 cost less (the lowest, RingReady, $39) and 25 cost more. Across every kind of product, 65 of 109 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Dentina](https://aireceptionists.cc/receptionists/dentina/alternatives).
 
 ### Is Dentina or AgentZap cheaper?
 
@@ -65,7 +65,7 @@ Dentina's own pages say it puts the caller through when a call is urgent: "On Pr
 
 ### What does Dentina integrate with?
 
-Dentina says it connects to Open Dental, Dentrix, Dentrix Ascend, Eaglesoft, Curve Dental, Denticon, Cloud9, Dolphin Management, OrthoTrac, Carestream Dental, according to its own pages (read Nov 30, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Dentina says it connects to Open Dental, Dentrix, Dentrix Ascend, Eaglesoft, Curve Dental, Denticon, Cloud 9, Dolphin Management, OrthoTrac, Carestream Dental, according to its own pages (read Nov 30, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Dentina for?
 
@@ -73,7 +73,7 @@ Dentina names one trade on its own pages: dental offices.
 
 ### What are the alternatives to Dentina?
 
-134 other AI receptionists and answering services serve the same trades. Dentina alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+163 other AI receptionists and answering services serve the same trades. Dentina alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

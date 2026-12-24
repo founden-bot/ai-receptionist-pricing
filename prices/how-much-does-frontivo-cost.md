@@ -35,7 +35,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | Slack |
-| [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Google Calendar, Microsoft Outlook |
+| [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | None of the same |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Pipedrive, Microsoft Outlook, Slack |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | HubSpot, GoHighLevel, Google Calendar, Microsoft Outlook |
 | [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $349 | Google Calendar, Microsoft Outlook, HubSpot, Pipedrive |
@@ -48,15 +48,15 @@ Frontivo.io's lowest published plan, Phone Lite, is $99 a month, $1,188 a year; 
 
 ### Is Frontivo.io cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Frontivo.io's lowest plan comes to $409 a month on its published prices. Of the 72 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 55 cost less (the lowest, RingReady, $39) and 17 cost more. Across every kind of product, 84 of 115 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Frontivo.io](https://aireceptionists.cc/receptionists/frontivo/alternatives).
+At 300 calls a month of about 3 minutes, Frontivo.io's lowest plan comes to $409 a month on its published prices. Of the 103 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 79 cost less (the lowest, RingReady, $39) and 24 cost more. Across every kind of product, 110 of 149 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Frontivo.io](https://aireceptionists.cc/receptionists/frontivo/alternatives).
+
+### Is Frontivo.io or Ask Benny cheaper?
+
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $409 for Frontivo.io, on their published prices (read Dec 13, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Frontivo.io, side by side](https://aireceptionists.cc/compare/ask-benny-vs-frontivo).
 
 ### Is Frontivo.io or My AI Front Desk cheaper?
 
 At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $274 a month against $409 for Frontivo.io, on their published prices (read Dec 13, 2026 and Nov 30, 2026). At another volume the order can change. [Frontivo.io vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/frontivo-vs-my-ai-front-desk).
-
-### Is Frontivo.io or RingReady cheaper?
-
-At 300 calls a month of about 3 minutes, RingReady costs less: $39 a month against $409 for Frontivo.io, on their published prices (read Dec 13, 2026 and Dec 8, 2026). At another volume the order can change. [Frontivo.io vs RingReady, side by side](https://aireceptionists.cc/compare/frontivo-vs-ringready).
 
 ### Does Frontivo.io have a promo code or discount?
 
@@ -88,7 +88,7 @@ Frontivo.io names 43 trades on its own pages: dental offices, medical practices,
 
 ### What are the alternatives to Frontivo.io?
 
-185 other AI receptionists and answering services serve the same trades or any small business. Frontivo.io alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+259 other AI receptionists and answering services serve the same trades or any small business. Frontivo.io alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

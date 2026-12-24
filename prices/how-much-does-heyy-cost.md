@@ -55,7 +55,7 @@ Heyy names 3 trades on its own pages: medical practices, real estate agents and 
 
 ### What are the alternatives to Heyy?
 
-134 other AI receptionists and answering services serve the same trades or any small business. Heyy alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+173 other AI receptionists and answering services serve the same trades or any small business. Heyy alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

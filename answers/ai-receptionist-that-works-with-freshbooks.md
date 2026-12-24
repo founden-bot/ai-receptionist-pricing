@@ -1,6 +1,6 @@
-# AI receptionists that work with FreshBooks: 6 compared by monthly bill (December 2026)
+# AI receptionists that work with FreshBooks: 8 compared by monthly bill (December 2026)
 
-**Short answer.** 6 AI receptionists and answering services say on their own pages that they connect to FreshBooks, 4 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) ($298), [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389) and [LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai) ($400), each on a plan that includes the connection.
+**Short answer.** 8 AI receptionists and answering services say on their own pages that they connect to FreshBooks, 4 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) ($298), [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389) and [LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai) ($400), each on a plan that includes the connection.
 
 ## What each says about FreshBooks
 
@@ -11,7 +11,7 @@
 | [LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai) | $400 | Direct | "FreshBooks Integration / LegalClerk.ai" ([source](https://legalclerk.ai/integrations/freshbooks-ai-legal-answering-workflow-integration)) |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "FreshBooks Integration: Calls Answered, Hours Billed" ([source](https://www.abby.com/integration/freshbooks/)) |
 
-Also: SignpostAI (Zapier) and LumiTalk.
+Also: SignpostAI (Zapier), Ask Benny, LumiTalk and ServiceAgent.
 
 ## Before you pay
 

@@ -1,6 +1,6 @@
 # Best AI receptionist for IT companies and MSPs: real monthly bills compared (December 2026)
 
-**Short answer.** 12 AI receptionists and answering services say on their own pages that they serve IT companies and MSPs. For 300 calls a month, the lowest bills are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($154) and [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199). If your bookings live in Zendesk, start with the ones that connect to it directly: [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [EchoCall](https://aireceptionists.cc/receptionists/echocall) ($180) and [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($184). If a caller must be able to reach a person outside your team, look at [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500) and [Davinci Virtual](https://aireceptionists.cc/receptionists/davinci-virtual) ($1,617). On our identical test call, CallSphere scored 75 of 100.
+**Short answer.** 18 AI receptionists and answering services say on their own pages that they serve IT companies and MSPs. For 300 calls a month, the lowest bills are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($154) and [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) ($160). If your bookings live in Zendesk, start with the ones that connect to it directly: [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [EchoCall](https://aireceptionists.cc/receptionists/echocall) ($180) and [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($184). If a caller must be able to reach a person outside your team, look at [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500) and [Davinci Virtual](https://aireceptionists.cc/receptionists/davinci-virtual) ($1,617). On our identical test call, CallSphere scored 75 of 100.
 
 An IT company's calls are clients reporting an outage or a locked account, new support requests, and prospects asking about managed plans, and an outage call after hours cannot wait for the morning.
 
@@ -10,23 +10,27 @@ An IT company's calls are clients reporting an outage or a locked account, new s
 | --- | ---: | ---: | ---: | --- | --- |
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | $39 | $39 | Yes | Slack |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $64 | $154 | $289 | Yes | Zendesk, HubSpot, Salesforce |
+| [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $69 | $160 | $278 | Yes |  |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $67 | $199 | $399 | Yes | Zendesk, Slack |
+| [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | $200 | $200 | Yes | Zendesk, HubSpot, Salesforce |
+| [Hailey](https://aireceptionists.cc/receptionists/hailey) | $199 | $299 | $524 | Yes |  |
 | [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $135 | $349 | $629 | Yes | HubSpot, Salesforce, Slack |
 | [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $162 | $409 |  | Yes | HubSpot, Slack |
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $213 | $500 | $1,151 | Yes | Slack |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $237 | $633 | $1,109 | Yes | Zendesk, HubSpot, Salesforce |
+| [MapleVoice](https://aireceptionists.cc/receptionists/maplevoice) | $376 | $730 | $1,101 | Yes |  |
 | [Davinci Virtual](https://aireceptionists.cc/receptionists/davinci-virtual) | $567 | $1,617 | $3,192 | Yes |  |
 
-4 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/msps](https://aireceptionists.cc/for/msps).
+6 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/msps](https://aireceptionists.cc/for/msps).
 
 ## By the software you already use
 
 The bill for 300 calls a month on the cheapest plan with that connection, direct connections only.
 
-- **Zendesk:** [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [EchoCall](https://aireceptionists.cc/receptionists/echocall) ($180), [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($184) and [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199), and 13 more.
-- **HubSpot:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Jodie](https://aireceptionists.cc/receptionists/jodie) ($99) and [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), and 28 more.
-- **Salesforce:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($160) and [Bigly Sales](https://aireceptionists.cc/receptionists/bigly-sales) ($179), and 18 more.
-- **Slack:** [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146) and [EchoCall](https://aireceptionists.cc/receptionists/echocall) ($180), and 16 more.
+- **Zendesk:** [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [EchoCall](https://aireceptionists.cc/receptionists/echocall) ($180), [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($184) and [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199), and 14 more.
+- **HubSpot:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($99), and 31 more.
+- **Salesforce:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($160) and [Bigly Sales](https://aireceptionists.cc/receptionists/bigly-sales) ($179), and 19 more.
+- **Slack:** [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99) and [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146), and 20 more.
 
 ## What to ask before you sign
 

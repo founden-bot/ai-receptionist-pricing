@@ -47,7 +47,7 @@ OutboundCalls.ai's lowest published plan, Solo, is $59 a month, $708 a year. At 
 
 ### Is OutboundCalls.ai cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, OutboundCalls.ai's lowest plan comes to $234 a month on its published prices. Of the 56 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 30 cost less (the lowest, RingReady, $39) and 26 cost more. Across every kind of product, 44 of 93 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than OutboundCalls.ai](https://aireceptionists.cc/receptionists/outboundcalls-ai/alternatives).
+At 300 calls a month of about 3 minutes, OutboundCalls.ai's lowest plan comes to $234 a month on its published prices. Of the 69 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 35 cost less (the lowest, RingReady, $39) and 34 cost more. Across every kind of product, 50 of 108 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than OutboundCalls.ai](https://aireceptionists.cc/receptionists/outboundcalls-ai/alternatives).
 
 ### Is OutboundCalls.ai or AgentZap cheaper?
 
@@ -75,7 +75,7 @@ OutboundCalls.ai names one trade on its own pages: medical practices. It also se
 
 ### What are the alternatives to OutboundCalls.ai?
 
-132 other AI receptionists and answering services serve the same trades or any small business. OutboundCalls.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+166 other AI receptionists and answering services serve the same trades or any small business. OutboundCalls.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -1,6 +1,6 @@
-# AI receptionists that work with HawkSoft: 3 compared by monthly bill (December 2026)
+# AI receptionists that work with HawkSoft: 5 compared by monthly bill (December 2026)
 
-**Short answer.** 3 AI receptionists and answering services say on their own pages that they connect to HawkSoft, all of them directly. For 300 calls a month, the lowest bills among the direct ones are [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) ($274) and [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633), each on a plan that includes the connection.
+**Short answer.** 5 AI receptionists and answering services say on their own pages that they connect to HawkSoft, 4 of them directly. For 300 calls a month, the lowest bills among the direct ones are [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) ($274), [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633) and [SUPERAGENT AI](https://aireceptionists.cc/receptionists/superagent-ai) ($999), each on a plan that includes the connection. HawkSoft offers a partner's AI receptionist, Sonant. HawkSoft lists other companies' AI receptionists for insurance agencies. Sonant answers and directs the calls and turns them into tasks in HawkSoft.
 
 ## What each says about HawkSoft
 
@@ -8,7 +8,10 @@
 | --- | ---: | --- | --- |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | Direct | "Native integrations with Applied Epic, Vertafore AMS360, EZLynx, HawkSoft." ([source](https://www.myaifrontdesk.com/answering-service-for-insurance-agencies/applied-epic)) |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "AgentZap answers your agency phone 24/7, captures claims, COI requests, and policy inquiries, all synced to HawkSoft." ([source](https://agentzap.ai/integrations/hawksoft)) |
+| [SUPERAGENT AI](https://aireceptionists.cc/receptionists/superagent-ai) | $999 | Direct | "AgencyZoom or HawkSoft connected and mapped, so leads, customers and call notes stay in sync" ([source](https://getsuperagent.com/pricing)) |
 | [Sonant AI](https://aireceptionists.cc/receptionists/sonant-ai) | Quote only | Direct | "Native integrations with agency management systems including" ([source](https://www.sonant.ai/solutions/appointment-booking)) |
+
+Also: Gail.
 
 ## Before you pay
 

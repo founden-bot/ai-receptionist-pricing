@@ -1,6 +1,6 @@
-# AI receptionists that work with Clover: 9 compared by monthly bill (December 2026)
+# AI receptionists that work with Clover: 15 compared by monthly bill (December 2026)
 
-**Short answer.** 9 AI receptionists and answering services say on their own pages that they connect to Clover, 7 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) ($298), [RingFoods](https://aireceptionists.cc/receptionists/ringfoods) ($300) and [Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai) ($314), each on a plan that includes the connection.
+**Short answer.** 15 AI receptionists and answering services say on their own pages that they connect to Clover, 10 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) ($298), [RingFoods](https://aireceptionists.cc/receptionists/ringfoods) ($300) and [Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai) ($314), each on a plan that includes the connection.
 
 ## What each says about Clover
 
@@ -11,10 +11,13 @@
 | [Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai) | $314 | Direct | "Which payment providers can we connect? Options include Stripe, Square, Sola and Clover." ([source](https://zendiva.com/product/integrations/)) |
 | [Maple](https://aireceptionists.cc/receptionists/maple) | $350 | Direct | "Maple Pro takes phone orders into Chowbus, Clover, Genius, Lightspeed, Linga, NCR Aloha, NCR Voyix, Oracle Simphony, OrderCounter, Quantic, Shift4 Dine, Smile, SpotOn, Sq" ([source](https://maple.inc/product)) |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Direct | "T Tock T Toast C Clover L Lightspeed" ([source](https://buzzwisely.com/integrations)) |
+| [Certus AI](https://aireceptionists.cc/receptionists/certus) | Quote only | Direct | "Native Clover Sync" ([source](https://www.certus-ai.com/integrations/clover)) |
+| [Hey Truffle](https://aireceptionists.cc/receptionists/hey-truffle) | Quote only | Direct | "Clover POS / Compatible Your Clover register, taking phone orders around the clock." ([source](https://heytruffle.ai/integrations/)) |
 | [Kea](https://aireceptionists.cc/receptionists/kea) | Quote only | Direct | "With 11+ direct POS integrations, including Toast, Square, Clover, and Olo, you can connect your menu in under 15 minutes and start taking AI orders with tickets printing" ([source](https://kea.ai)) |
 | [Loman AI](https://aireceptionists.cc/receptionists/loman-ai) | Quote only | Direct | "Seamlessly connect Loman's 24/7 AI phone agent with Clover POS to capture every order and guest question over the phone." ([source](https://loman.ai/integrations/clover)) |
+| [MasalaVoice](https://aireceptionists.cc/receptionists/masalavoice) | Quote only | Direct | "Clover AI phone ordering with MasalaVoice: AI answers your existing number 24/7, handles Jain, allergy and spice requests, and sends orders into Clover." ([source](https://www.masalavoice.com/integrations)) |
 
-Also: LumiTalk and Newo.ai.
+Also: MapleVoice (API), Dextr AI, LumiTalk, Newo.ai and Talopet.
 
 ## Before you pay
 

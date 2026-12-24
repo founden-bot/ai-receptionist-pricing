@@ -51,7 +51,7 @@ Roof AI Lead Recovery names one trade on its own pages: roofers.
 
 ### What are the alternatives to Roof AI Lead Recovery?
 
-136 other AI receptionists and answering services serve the same trades. Roof AI Lead Recovery alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+164 other AI receptionists and answering services serve the same trades. Roof AI Lead Recovery alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

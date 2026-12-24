@@ -1,6 +1,6 @@
-# AI receptionists that work with Google Calendar: 109 compared by monthly bill (December 2026)
+# AI receptionists that work with Google Calendar: 138 compared by monthly bill (December 2026)
 
-**Short answer.** 109 AI receptionists and answering services say on their own pages that they connect to Google Calendar, 90 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), each on a plan that includes the connection.
+**Short answer.** 138 AI receptionists and answering services say on their own pages that they connect to Google Calendar, 107 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), each on a plan that includes the connection.
 
 ## What each says about Google Calendar
 
@@ -9,6 +9,7 @@
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Direct | "Automatically book appointments directly into your Google Calendar. SkipCalls checks availability and schedules meetings without double-booking." ([source](https://skipcalls.com/)) |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | Direct | "Google Calendar appointment booking" ([source](https://automatenexusvoice.com/pricing)) |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Direct | "Let your AI receptionist book meetings straight onto the Google Calendar you choose" ([source](https://www.withallo.com/integrations)) |
+| [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | Direct | "Google Calendar" ([source](https://globcall.com/ai-receptionist)) |
 | [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) | $99 | Direct | "Compatible with Google Calendar, Outlook, Cal.com, and Calendly." ([source](https://www.ionos.com/momentum/ai-receptionist)) |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $99 | Direct | "Works with Google Calendar and Outlook." ([source](https://help.heyjodie.com/en/articles/17569380-connect-google-calendar-or-outlook)) |
 | [Roofr AI Receptionist](https://aireceptionists.cc/receptionists/roofr-ai-receptionist) | $99 | Direct | "We have a Google Calendar integration, so you could have your Google Calendar stuff on here as well." ([source](https://roofr.com/masterclass/production-in-roofr)) |
@@ -19,6 +20,7 @@
 | [Virtual Reception](https://aireceptionists.cc/receptionists/virtual-reception-ai) | $149 | Direct | "It books appointments straight into Google Calendar or AppointmentReminder.com while the caller is on the line." ([source](https://virtualreception.ai/pricing)) |
 | [CallPad](https://aireceptionists.cc/receptionists/callpad) | $150 | Direct | "Live integrations include Zenoti, Vagaro, Meevo, Cliniko, Mindbody, Booker, Square (which works on Square's free plan), GlossGenius, Setmore, Zoho Bookings, SalonIQ, Salo" ([source](https://www.callpad.ai/pricing)) |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Direct | "Google Calendar / Make / Outlook" ([source](https://upfirst.ai/integrations)) |
+| [While You Work](https://aireceptionists.cc/receptionists/while-you-work) | $165 | Direct | "connect your Google Calendar or your Outlook calendar" ([source](https://whileyouwork.ai/en-gb/integrations/)) |
 | [LobbyStack](https://aireceptionists.cc/receptionists/lobbystack) | $172 | Direct | "Google Calendar integration: Included" ([source](https://lobbystack.com/pricing)) |
 | [Ringzy AI](https://aireceptionists.cc/receptionists/ringzy-ai) | $179 | Direct | "Google Calendar integration included on Pro and Enterprise plans." ([source](https://ringzy.ai/pricing)) |
 | [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | Direct | "Calendar Google Calendar, Outlook, Calendly, Cal.com" ([source](https://echocall.de/en/integration)) |
@@ -27,12 +29,10 @@
 | [AI-Receptionist.com](https://aireceptionists.cc/receptionists/ai-receptionist-com) | $199 | Direct | "The AI checks your free times while the caller is on the line and books, moves and cancels appointments in your Google Calendar." ([source](https://ai-receptionist.com/integrations/)) |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Direct | "Confirmed appointments are added to Google Calendar immediately with full caller details and notes from the call." ([source](https://www.marlie.ai/integrations/google-calendar)) |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Direct | "Books into Google, Outlook & more" ([source](https://www.getnextphone.com/pricing)) |
+| [Property Answer AI](https://aireceptionists.cc/receptionists/property-answer-ai) | $199 | Direct | "Google Calendar Sync appointments, maintenance visits, and leasing callbacks automatically with Google Calendar integration" ([source](https://propertyanswerai.com/integration)) |
 | [Reception](https://aireceptionists.cc/receptionists/reception-ai) | $199 | Direct | "Google Calendar, Calendly, Zapier, webhooks, custom MCP servers, and bringing your own Twilio or SIP trunk are on every plan, including the free trial." ([source](https://www.reception.ai/pricing)) |
-| [AI Recepts](https://aireceptionists.cc/receptionists/ai-recepts) | $219 | Direct | "Google Calendar sync" ([source](https://airecepts.com/pricing)) |
-| [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) | $239 | Direct | "Books appointments in Google Calendar, Outlook, Calendly, or Cal.com" ([source](https://www.cloudtalk.io/ai-receptionist/)) |
-| [Zeeg](https://aireceptionists.cc/receptionists/zeeg) | $239 | Direct | "Booking pages, round robin and routing forms on your team's real availability in Google, Microsoft, Apple or CalDAV." ([source](https://zeeg.me/en/about-us)) |
 
-Also: Abby Connect, AgentZap, AI Phone 360, Alert Communications, Alivo, AnswerForce, AnswerNet, Avoca, Botpress Voice, Boulevard AI Receptionist, BuzzWisely, Call Crew, Callbook, CallRail Voice Assist, Clerx, Dialpad, Dialzara, echowin, FieldCamp, Frontivo.io, Goodcall, Hatch, Intercom Fin Voice, JustCall, Kate by Markate, KickCall, LeadTruffle, LegalClerk.ai, Lindy, Lippy, Local Call AI, LumiTalk, MairyAI, Marblism, My AI Front Desk, Newo.ai, Nextiva XBert, NuTalk, Ooma AI Receptionist and OpenVBX and 44 more.
+Also: Abby Connect, AgentZap, AI Phone 360, AI Recepts, Alert Communications, Alivo, AnswerForce, AnswerNet, AutoRev, Avoca, BarberReceptionist, Botpress Voice, Boulevard AI Receptionist, BuzzWisely, Call Crew, Callbook, CallRail Voice Assist, Carly, Clerx, CloudTalk AI Receptionist, Crevio, Dialpad, Dialzara, echowin, FenceWorks, FieldCamp, Frontivo.io, Futuro AI, Goodcall, Groomify, Hatch, Hazel, Intercom Fin Voice, JustCall, Kate by Markate, KickCall, LeadTruffle, LegalClerk.ai, Lindy and Lippy and 73 more.
 
 ## Before you pay
 

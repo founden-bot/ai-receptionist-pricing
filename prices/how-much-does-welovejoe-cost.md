@@ -25,7 +25,7 @@ What 300 calls a month cost at WeLoveJoe (Joe) cannot be worked out from its pag
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, HubSpot, Salesforce |
 | [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | Google Calendar, Microsoft Outlook, HubSpot, Salesforce |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, HubSpot, Zapier, Microsoft Outlook |
-| [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $349 | Google Calendar, Zapier, Make, Microsoft Outlook |
+| [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $349 | Google Calendar, Microsoft Outlook, Zapier, Make |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Google Calendar, Microsoft Outlook, HubSpot, Salesforce |
 
 ## More about WeLoveJoe (Joe)
@@ -48,7 +48,7 @@ WeLoveJoe (Joe)'s pages say nothing specific about urgent or emergency calls. As
 
 ### What does WeLoveJoe (Joe) integrate with?
 
-WeLoveJoe (Joe) says it connects to Google Calendar, Microsoft Calendar (Outlook), HubSpot, Make, API, Microsoft Outlook, ClickUp, Salesforce, Pipedrive, Zendesk, Slack, Zapier and 2 more, according to its own pages (read Dec 8, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+WeLoveJoe (Joe) says it connects to Google Calendar, Microsoft Outlook, HubSpot, Make, API, ClickUp, Salesforce, Pipedrive, Zendesk, Slack, Zapier, n8n and 1 more, according to its own pages (read Dec 8, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is WeLoveJoe (Joe) for?
 
@@ -56,7 +56,7 @@ WeLoveJoe (Joe) names one trade on its own pages: home service businesses. It al
 
 ### What are the alternatives to WeLoveJoe (Joe)?
 
-138 other AI receptionists and answering services serve the same trades or any small business. WeLoveJoe (Joe) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+166 other AI receptionists and answering services serve the same trades or any small business. WeLoveJoe (Joe) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

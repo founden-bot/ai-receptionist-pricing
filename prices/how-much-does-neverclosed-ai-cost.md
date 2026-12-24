@@ -32,7 +32,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | None of the same |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | None of the same |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | None of the same |
-| [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | None of the same |
+| [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | None of the same |
 
 ## More about NeverClosed.AI
 
@@ -42,15 +42,15 @@ NeverClosed.AI's lowest published plan, Starter, is $250 a month, $3,000 a year.
 
 ### Is NeverClosed.AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, NeverClosed.AI's lowest plan comes to $250 a month on its published prices. Of the 70 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 37 cost less (the lowest, RingReady, $39) and 33 cost more. Across every kind of product, 54 of 110 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than NeverClosed.AI](https://aireceptionists.cc/receptionists/neverclosed-ai/alternatives).
+At 300 calls a month of about 3 minutes, NeverClosed.AI's lowest plan comes to $250 a month on its published prices. Of the 94 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 46 cost less (the lowest, RingReady, $39) and 48 cost more. Across every kind of product, 64 of 136 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than NeverClosed.AI](https://aireceptionists.cc/receptionists/neverclosed-ai/alternatives).
+
+### Is NeverClosed.AI or Ask Benny cheaper?
+
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $250 for NeverClosed.AI, on their published prices (read Dec 21, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs NeverClosed.AI, side by side](https://aireceptionists.cc/compare/ask-benny-vs-neverclosed-ai).
 
 ### Is NeverClosed.AI or Frontivo.io cheaper?
 
 At 300 calls a month of about 3 minutes, NeverClosed.AI costs less: $250 a month against $409 for Frontivo.io, on their published prices (read Dec 21, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs NeverClosed.AI, side by side](https://aireceptionists.cc/compare/frontivo-vs-neverclosed-ai).
-
-### Is NeverClosed.AI or MAP Communications cheaper?
-
-At 300 calls a month of about 3 minutes, NeverClosed.AI costs less: $250 a month against $1,161 for MAP Communications, on their published prices (read Dec 21, 2026 and Dec 8, 2026). At another volume the order can change. [MAP Communications vs NeverClosed.AI, side by side](https://aireceptionists.cc/compare/map-communications-vs-neverclosed-ai).
 
 ### Does NeverClosed.AI have a free trial?
 
@@ -74,7 +74,7 @@ NeverClosed.AI names 10 trades on its own pages: dental offices, medical practic
 
 ### What are the alternatives to NeverClosed.AI?
 
-171 other AI receptionists and answering services serve the same trades or any small business. NeverClosed.AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+231 other AI receptionists and answering services serve the same trades or any small business. NeverClosed.AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

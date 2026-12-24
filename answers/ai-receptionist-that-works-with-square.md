@@ -1,6 +1,6 @@
-# AI receptionists that work with Square: 36 compared by monthly bill (December 2026)
+# AI receptionists that work with Square: 49 compared by monthly bill (December 2026)
 
-**Short answer.** 36 AI receptionists and answering services say on their own pages that they connect to Square, 31 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [BarkReply](https://aireceptionists.cc/receptionists/barkreply) ($99) and [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150), each on a plan that includes the connection. Square sells an AI receptionist of its own, AI voice ordering, for food orders. It answers a restaurant's phone, takes the order and sends it to the kitchen. For Square Appointments there is no AI of Square's own that books by phone.
+**Short answer.** 49 AI receptionists and answering services say on their own pages that they connect to Square, 35 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [BarkReply](https://aireceptionists.cc/receptionists/barkreply) ($99) and [Zolie](https://aireceptionists.cc/receptionists/zolie) ($149), each on a plan that includes the connection. Square sells an AI receptionist of its own, AI voice ordering, for food orders. It answers a restaurant's phone, takes the order and sends it to the kitchen. For Square Appointments there is no AI of Square's own that books by phone.
 
 ## What each says about Square
 
@@ -8,6 +8,7 @@
 | --- | ---: | --- | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Direct | "Integrations: All 22. Square" ([source](https://skipcalls.com/)) |
 | [BarkReply](https://aireceptionists.cc/receptionists/barkreply) | $99 | Direct | "Works with MoeGo, FranPOS, Gingr, and Square." ([source](https://barkreply.com/)) |
+| [Zolie](https://aireceptionists.cc/receptionists/zolie) | $149 | Direct | "Live availability on Square, Wix, GlossGenius, Boulevard, Vagaro & more - booked before the caller hangs up." ([source](https://getzolie.com/)) |
 | [CallPad](https://aireceptionists.cc/receptionists/callpad) | $150 | Direct | "CallPad: 19 live integrations, including Zenoti, Vagaro, Boulevard, Mindbody, SalonIQ, Square and Trybe" ([source](https://www.callpad.ai/post/booking-software-integrations)) |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $184 | Direct | "Take phone payments, issue refunds, and look up invoices through PCI-compliant Square." ([source](https://callsphere.ai/integrations)) |
 | [VoiceAI Connect](https://aireceptionists.cc/receptionists/voiceai-connect) | $189 | Direct | "Built on enterprise infrastructure ... Stripe, Square, Google" ([source](https://www.myvoiceaiconnect.com/pricing)) |
@@ -27,12 +28,11 @@
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "Square Payment processing." ([source](https://agentzap.ai/integrations)) |
 | [BookingBee](https://aireceptionists.cc/receptionists/bookingbee) | $766 | Direct | "Bookings land in Square without you pausing a cut to grab the phone." ([source](https://bookingbee.ai/integration/)) |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "Square Integration: Every Caller Answered & Noted" ([source](https://www.abby.com/integration/square/)) |
+| [Certus AI](https://aireceptionists.cc/receptionists/certus) | Quote only | Direct | "Native Square Sync" ([source](https://www.certus-ai.com/integrations/square)) |
 | [echowin](https://aireceptionists.cc/receptionists/echowin) | $144 | Direct | "Can the agent book into Outlook, Square or Wix instead? Yes. Each has its own booking tool" ([source](https://echo.win/docs/guides/ai-phone-agent-google-calendar)) |
-| [Hostie AI](https://aireceptionists.cc/receptionists/hostie-ai) | Quote only | Direct | "Automatically place pickup orders through calls and texts through our integration with Square." ([source](https://hostie.ai/integration)) |
-| [Kea](https://aireceptionists.cc/receptionists/kea) | Quote only | Direct | "With 11+ direct POS integrations, including Toast, Square, Clover, and Olo, you can connect your menu in under 15 minutes and start taking AI orders with tickets printing" ([source](https://kea.ai)) |
-| [LEX Reception](https://aireceptionists.cc/receptionists/lex-reception) | Quote only | Direct | "Get paid using Square." ([source](https://www.lexreception.com/integrations)) |
+| [Hey Truffle](https://aireceptionists.cc/receptionists/hey-truffle) | Quote only | Direct | "Square POS / Compatible Every call answered, without adding a screen to your Square counter." ([source](https://heytruffle.ai/integrations/)) |
 
-Also: Lindy, Loman AI, LumiTalk, PupPilot, Revmo, SoundHound Smart Answering, AI-Receptionist.com (Zapier), Aira (Zapier), Beside (Zapier), Newo.ai and SignpostAI.
+Also: Hostie AI, Kea, LEX Reception, Lindy, Loman AI, LumiTalk, MasalaVoice, PupPilot, Revmo, SoundHound Smart Answering, HuemanAI (API), MapleVoice (API), AI-Receptionist.com (Zapier), Aira (Zapier), Beside (Zapier), Ask Benny, BarberReceptionist, Newo.ai, OnceHub, Open.cx, ServiceAgent, SignpostAI, Sully and Talopet.
 
 ## Before you pay
 

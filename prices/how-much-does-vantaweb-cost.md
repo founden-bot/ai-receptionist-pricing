@@ -44,7 +44,7 @@ VantaWeb's lowest published plan, Pay per use, is $45 a month, $540 a year. At 3
 
 ### Is VantaWeb cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, VantaWeb's lowest plan comes to $414 a month on its published prices. Of the 68 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 52 cost less (the lowest, RingReady, $39) and 16 cost more. Across every kind of product, 79 of 109 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VantaWeb](https://aireceptionists.cc/receptionists/vantaweb/alternatives).
+At 300 calls a month of about 3 minutes, VantaWeb's lowest plan comes to $414 a month on its published prices. Of the 93 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 71 cost less (the lowest, RingReady, $39) and 22 cost more. Across every kind of product, 100 of 137 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VantaWeb](https://aireceptionists.cc/receptionists/vantaweb/alternatives).
 
 ### Is VantaWeb or AgentZap cheaper?
 
@@ -76,7 +76,7 @@ VantaWeb names 23 trades on its own pages: dental offices, HVAC contractors, plu
 
 ### What are the alternatives to VantaWeb?
 
-165 other AI receptionists and answering services serve the same trades or any small business. VantaWeb alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+218 other AI receptionists and answering services serve the same trades or any small business. VantaWeb alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -1,6 +1,6 @@
-# AI receptionists that work with eClinicalWorks: 10 compared by monthly bill (December 2026)
+# AI receptionists that work with eClinicalWorks: 19 compared by monthly bill (December 2026)
 
-**Short answer.** 10 AI receptionists and answering services say on their own pages that they connect to eClinicalWorks, 8 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) ($298) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), each on a plan that includes the connection.
+**Short answer.** 19 AI receptionists and answering services say on their own pages that they connect to eClinicalWorks, 13 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) ($298) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), each on a plan that includes the connection. eClinicalWorks sells an AI receptionist of its own, healow Genie. healow Genie, from eClinicalWorks itself, answers patients' calls around the clock, handles appointments and prescription requests, and passes the rest to your staff.
 
 ## What each says about eClinicalWorks
 
@@ -12,10 +12,15 @@
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Direct | "Book visits and sync call outcomes with eClinicalWorks." ([source](https://www.lippy.ai/integrations)) |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "eClinicalWorks AI receptionist for eClinicalWorks medical practices." ([source](https://agentzap.ai/integrations)) |
 | [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $1,094 | Direct | "See live EMR integrations (ECW, Athena, others)" ([source](https://www.medreception.ai/)) |
+| [Echo Booking](https://aireceptionists.cc/receptionists/echo-booking) | Quote only | Direct | "Echo for eClinicalWorks" ([source](https://www.echobooking.com/integrations)) |
+| [FlowHealth](https://aireceptionists.cc/receptionists/flowhealth) | Quote only | Direct | "AI receptionist for eClinicalWorks practices" ([source](https://flowhealth.ai/integrations)) |
+| [Keragon](https://aireceptionists.cc/receptionists/keragon) | Quote only | Direct | "eClinicalWorks" ([source](https://www.keragon.com/integrations)) |
 | [KickCall](https://aireceptionists.cc/receptionists/kickcall) | Quote only | Direct | "AI Receptionist for eClinicalWorks EHR" ([source](https://www.kickcall.ai/integrations/eclinicalworks)) |
+| [Luma Health](https://aireceptionists.cc/receptionists/luma-health) | Quote only | Direct | "Learn how Luma integrates with eClinicalWorks to streamline patient workflows." ([source](https://www.lumahealth.io/platform/partners)) |
 | [OpenCall.ai](https://aireceptionists.cc/receptionists/opencall-ai) | Quote only | Direct | "Schedules appointments, refills prescriptions, and processes lab result inquiries through the EMR." ([source](https://opencall.ai)) |
+| [VoxyHealth](https://aireceptionists.cc/receptionists/voxyhealth) | Quote only | Direct | "Integrates with athenahealth eClinicalWorks Veradigm NextGen EZ-CAP" ([source](https://www.voxyhealth.ai/partners/)) |
 
-Also: Hello Patient and Retell AI.
+Also: Aida, GetHelpdesk.AI, Hello Patient, MedPhone, Retell AI and VoxHealth.
 
 ## Before you pay
 

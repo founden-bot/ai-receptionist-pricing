@@ -1,6 +1,6 @@
-# AI receptionists that work with Open Dental: 19 compared by monthly bill (December 2026)
+# AI receptionists that work with Open Dental: 30 compared by monthly bill (December 2026)
 
-**Short answer.** 19 AI receptionists and answering services say on their own pages that they connect to Open Dental, 10 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Dentina](https://aireceptionists.cc/receptionists/dentina) ($299) and [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) ($350), each on a plan that includes the connection.
+**Short answer.** 30 AI receptionists and answering services say on their own pages that they connect to Open Dental, 14 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Dentina](https://aireceptionists.cc/receptionists/dentina) ($299) and [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) ($350), each on a plan that includes the connection.
 
 ## What each says about Open Dental
 
@@ -14,10 +14,14 @@
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "Open Dental AI receptionist for Open Dental practices." ([source](https://agentzap.ai/integrations)) |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "Open Dental / Calendar & Scheduling" ([source](https://www.abby.com/integrations/)) |
 | [Adit](https://aireceptionists.cc/receptionists/adit) | Quote only | Direct | "Adit has developed custom, direct integrations with each of the below EHRs/PMS" ([source](https://adit.com/integrations)) |
+| [Echo Booking](https://aireceptionists.cc/receptionists/echo-booking) | Quote only | Direct | "Echo for Open Dental" ([source](https://www.echobooking.com/integrations)) |
+| [Elva AI](https://aireceptionists.cc/receptionists/elva-ai) | Quote only | Direct | "Elva integrates with Open Dental as an Authorized API Partner, with live read and write access." ([source](https://www.elva.ai/integrations/)) |
+| [Keragon](https://aireceptionists.cc/receptionists/keragon) | Quote only | Direct | "Open Dental" ([source](https://www.keragon.com/integrations)) |
+| [Open.cx](https://aireceptionists.cc/receptionists/open-cx) | Quote only | Direct | "Native OpenDental integration" ([source](https://www.open.cx/integrations)) |
 | [OpenCall.ai](https://aireceptionists.cc/receptionists/opencall-ai) | Quote only | Direct | "Dentrix Enterprise Eaglesoft Open Dental Denticon CareStack" ([source](https://opencall.ai/)) |
 | [Rondah](https://aireceptionists.cc/receptionists/rondah) | Quote only | Direct | "Our integrations directory lists ABELDent, athenahealth, CareStack, Cloud 9, Curve, Denticon, Dentitek, Dentrix, Dentrix Ascend, Dentrix Enterprise, Dolphin, Eaglesoft, O" ([source](https://www.rondah.ai/pricing)) |
 
-Also: Arini (API), LumiTalk (API), VoiceFleet (API), Jodie, KickCall, NeverClosed.AI, Newo.ai, Retell AI and Weave.
+Also: Arini (API), LumiTalk (API), TensorLinks AI (API), VoiceFleet (API), AutoRev, GetHelpdesk.AI, Hailey, Jodie, KickCall, NeverClosed.AI, Newo.ai, OralAI, Retell AI, SEEB AI, VoxHealth and Weave.
 
 ## Before you pay
 
