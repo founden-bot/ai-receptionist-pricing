@@ -1,0 +1,86 @@
+# How much does ElevenLabs Agents cost? Every plan and the real monthly bill (December 2026)
+
+**Short answer.** ElevenLabs Agents is a platform for building your own AI voice agent. It has a free plan with 15 minutes, and an extra minute costs from $0.08. 300 calls a month of about 3 minutes come to $72 a month on its published prices. Billed on top: Plus the language model you choose and the phone line, both billed at cost. Read on elevenlabs.io, Nov 30, 2026. On our identical test call it scored 98 of 100.
+
+## Every plan
+
+| Plan | A month | Included | Each extra |
+| --- | ---: | --- | --- |
+| Free | $0 | 15 minutes | Not stated |
+| Starter | $6 | 75 minutes | $0.08 a minute |
+| Creator | $22 | 275 minutes | $0.08 a minute |
+| Pro | $99 | 1,238 minutes | $0.08 a minute |
+| Scale | $299 | 3,738 minutes | $0.08 a minute |
+| Business | $990 | 12,375 minutes | $0.08 a minute |
+
+Prices read on [its own page](https://elevenlabs.io/pricing/agents), 2026-11-30.
+
+## What a real month comes to
+
+Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fees are not in it.
+
+| Calls a month | The bill | How |
+| ---: | ---: | --- |
+| 100 | $24 | Starter: $6 a month with 75 minutes included, plus 225 extra minutes at $0.08 |
+| 300 | $72 | Starter: $6 a month with 75 minutes included, plus 825 extra minutes at $0.08 |
+| 600 | $144 | Pro: $99 a month with 1,238 minutes included, plus 562 extra minutes at $0.08 |
+
+## Closest ones that cost less for the same month
+
+The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | Slack |
+| [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
+| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | HubSpot, Zoho CRM, Pipedrive |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Calendly, Cal.com, HubSpot, Salesforce |
+| [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $69 | None of the same |
+
+## More about ElevenLabs Agents
+
+### Is ElevenLabs Agents cheaper than other AI receptionists?
+
+At 300 calls a month of about 3 minutes, ElevenLabs Agents' lowest plan comes to $72 a month on its published prices. Of the 10 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 2 cost less (the lowest, Millis AI, $18) and 8 cost more. Across every kind of product, 7 of 96 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than ElevenLabs Agents](https://aireceptionists.cc/receptionists/elevenlabs-agents/alternatives).
+
+### Is ElevenLabs Agents or AgentZap cheaper?
+
+At 300 calls a month of about 3 minutes, ElevenLabs Agents costs less: $72 a month against $633 for AgentZap, on their published prices (read Nov 30, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs ElevenLabs Agents, side by side](https://aireceptionists.cc/compare/agentzap-vs-elevenlabs-agents).
+
+### Is ElevenLabs Agents or AI Phone 360 cheaper?
+
+At 300 calls a month of about 3 minutes, ElevenLabs Agents costs less: $72 a month against $266 for AI Phone 360, on their published prices (read Nov 30, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs ElevenLabs Agents, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-elevenlabs-agents).
+
+### Does ElevenLabs Agents have a free trial?
+
+ElevenLabs Agents has a plan that costs nothing a month or starts you with free credits, capped at what its pricing page states. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Can I hear ElevenLabs Agents before I buy?
+
+ElevenLabs Agents' site has a demo you can listen to or talk to (elevenlabs.io/ai-answering-service/auto-repair-shops, read Nov 30, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
+
+### Is ElevenLabs Agents HIPAA compliant?
+
+ElevenLabs Agents says on its own pages that it signs a business associate agreement (BAA), on an enterprise or top plan or for an added fee. As we read it: "Data is encrypted in transit and at rest, with support for SOC 2, HIPAA, and GDPR compliance. | Enterprise: BAAs for HIPAA customers". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### Does ElevenLabs Agents handle emergency calls?
+
+ElevenLabs Agents' pages say nothing specific about urgent or emergency calls. Ask in the demo what happens to a 2am emergency call, and test one at night during the trial before real calls go through it. [What every receptionist does with an emergency call](https://aireceptionists.cc/emergency-calls).
+
+### What does ElevenLabs Agents integrate with?
+
+ElevenLabs Agents says it connects to Cal.com, HubSpot, Zendesk, Zapier, Twilio / SIP trunk, Calendly, Salesforce, Zoho CRM, Pipedrive, Slack, Make, n8n, according to its own pages (read Nov 30, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+
+### What kinds of business is ElevenLabs Agents for?
+
+ElevenLabs Agents names 4 trades on its own pages: medical practices, law firms, auto repair shops and real estate agents. It also sells to any small business.
+
+### What are the alternatives to ElevenLabs Agents?
+
+139 other AI receptionists and answering services serve the same trades or any small business. ElevenLabs Agents alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for ElevenLabs Agents, with its trial and any reader offer: [aireceptionists.cc/receptionists/elevenlabs-agents](https://aireceptionists.cc/receptionists/elevenlabs-agents). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

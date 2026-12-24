@@ -1,0 +1,93 @@
+# How much does Jodie cost? Every plan and the real monthly bill (December 2026)
+
+**Short answer.** Jodie is an AI receptionist. Its lowest published plan is $49 a month. 300 calls a month of about 3 minutes come to $49 a month on its published prices. Read on heyjodie.com, Dec 23, 2026.
+
+## Every plan
+
+| Plan | A month | Included | Each extra |
+| --- | ---: | --- | --- |
+| Basic | $49 | Unlimited Minutes | $0 a minute |
+| Professional | $99 | Unlimited Minutes | $0 a minute |
+| Premium | $199 | Unlimited Minutes | $0 a minute |
+| Enterprise | $500 | Not stated | Not stated |
+
+Prices read on [its own page](https://heyjodie.com/en-us/pricing/), 2026-12-23.
+
+## What a real month comes to
+
+Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fees are not in it.
+
+| Calls a month | The bill | How |
+| ---: | ---: | --- |
+| 100 | $49 | Basic: $49 a month, every minute included |
+| 300 | $49 | Basic: $49 a month, every minute included |
+| 600 | $49 | Basic: $49 a month, every minute included |
+
+## What costs more
+
+- Booking: from the Professional plan ("Everything in Basic, plus bookings and calendar, transfers, follow-up texts, booking links", [source](https://help.heyjodie.com/en/articles/17569399-plans-and-prices)).
+- Calls put through: from the Professional plan ("Everything in Basic, plus bookings and calendar, transfers, follow-up texts, booking links", [source](https://help.heyjodie.com/en/articles/17569399-plans-and-prices)).
+- Texts to callers: from the Professional plan ("Everything in Basic, plus bookings and calendar, transfers, follow-up texts, booking links", [source](https://help.heyjodie.com/en/articles/17569399-plans-and-prices)).
+- The software connection: from the Professional plan ("Zoho CRM, HubSpot, Pipedrive, GoHighLevel, ServiceM8, GorillaDesk, WooCommerce, Shopify, Web Pages and Zapier are on Professional and above.", [source](https://heyjodie.com/en-us/integrations/)).
+- Connecting to Zapier: from the Premium plan ("Everything in Professional, plus WhatsApp, AI email replies, Zapier and priority support.", [source](https://help.heyjodie.com/en/articles/17569399-plans-and-prices)).
+
+## Closest ones that cost less for the same month
+
+The 2 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | Zapier |
+| [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
+
+## More about Jodie
+
+### How much does Jodie cost a year?
+
+Jodie's lowest published plan, Basic, is $49 a month, $588 a year. At 300 calls a month of about 3 minutes it comes to $49 a month, $588 a year. These are its published prices carried over twelve months (heyjodie.com, read Dec 23, 2026); a plan change, an overage or a renewal price can change them.
+
+### Is Jodie cheaper than other AI receptionists?
+
+At 300 calls a month of about 3 minutes, Jodie's lowest plan comes to $49 a month on its published prices. Of the 69 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 2 cost less (the lowest, RingReady, $39) and 67 cost more. Across every kind of product, 3 of 112 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Jodie](https://aireceptionists.cc/receptionists/jodie/alternatives).
+
+### Is Jodie or Upfirst cheaper?
+
+At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $160 for Upfirst, on their published prices (read Dec 23, 2026 and Nov 30, 2026). At another volume the order can change. [Jodie vs Upfirst, side by side](https://aireceptionists.cc/compare/jodie-vs-upfirst).
+
+### Is Jodie or Marlie AI cheaper?
+
+At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $199 for Marlie AI, on their published prices (read Dec 23, 2026 and Dec 1, 2026). At another volume the order can change. [Jodie vs Marlie AI, side by side](https://aireceptionists.cc/compare/jodie-vs-marlie-ai).
+
+### Does Jodie have a promo code or discount?
+
+Jodie publishes no promo code, and we never guess one. What every new customer gets is a 7-day free trial, in its pricing page's words: "Free for your first 7 days. No credit card required. Cancel anytime." (heyjodie.com, read Dec 23, 2026). [Jodie promo code and 7-day free trial](https://aireceptionists.cc/receptionists/jodie/promo-code).
+
+### Does Jodie have a free trial?
+
+Yes: Jodie states a 7-day free trial with no card needed, and its plans then start at $49 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Is Jodie HIPAA compliant?
+
+The pages of Jodie we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### Does Jodie handle emergency calls?
+
+Jodie's own pages say it puts the caller through when a call is urgent: "When a caller matches one of your rules, like an emergency, Jodie tells them she is connecting them and transfers the call." You set what counts as urgent. Test an urgent call at night during the trial before real calls go through it. [What every receptionist does with an emergency call](https://aireceptionists.cc/emergency-calls).
+
+### What does Jodie integrate with?
+
+Jodie says it connects to ServiceM8, GorillaDesk, HubSpot, Zoho CRM, Pipedrive, GoHighLevel, Google Calendar, Microsoft Outlook, Zapier, Dentrix, Eaglesoft, Open Dental and 2 more, according to its own pages (read Dec 23, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+
+### What kinds of business is Jodie for?
+
+Jodie names 34 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, electricians, roofers, home service businesses, pest control companies, landscaping and lawn care companies, locksmiths, garage door companies, cleaning companies, solar installers, flooring companies, tree service companies, fence companies, therapists and counselors, contractors and remodelers, appliance repair companies, handyman services, towing companies, pool service companies, painting contractors, chiropractors, law firms, salons and spas, veterinary clinics, auto repair shops, accounting firms, financial advisors, pet groomers, real estate agents, property managers and insurance agencies. It also sells to any small business.
+
+### What are the alternatives to Jodie?
+
+175 other AI receptionists and answering services serve the same trades or any small business. Jodie alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for Jodie, with its trial and any reader offer: [aireceptionists.cc/receptionists/jodie](https://aireceptionists.cc/receptionists/jodie). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

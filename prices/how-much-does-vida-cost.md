@@ -1,0 +1,95 @@
+# How much does Vida cost? Every plan and the real monthly bill (December 2026)
+
+**Short answer.** Vida is a platform for building your own AI voice agent. Its lowest published plan is $250 a month, and an extra minute costs from $0.15. 300 calls a month of about 3 minutes come to $385 a month on its published prices. Read on vida.io, Dec 1, 2026.
+
+## Every plan
+
+| Plan | A month | Included | Each extra |
+| --- | ---: | --- | --- |
+| Starter (1 agent, usage billed) | $250 | Included agents 1 agent / Starter has no included allowance, you pay for usage as you go. | $0.15 a minute |
+| Business 500 | $700 | Included agents 1 agent / Included usage $500/month | $0.15 a minute |
+| Business 1k | $1,150 | Included agents 1 agent / Included usage $1,000/month | $0.15 a minute |
+| Business 2k | $2,050 | Included agents 1 agent / Included usage $2,000/month | $0.15 a minute |
+
+Prices read on [its own page](https://vida.io/pricing), 2026-12-01.
+
+## What a real month comes to
+
+Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fees are not in it.
+
+| Calls a month | The bill | How |
+| ---: | ---: | --- |
+| 100 | $295 | Starter (1 agent, usage billed): $250 a month plus 300 minutes at $0.15 |
+| 300 | $385 | Starter (1 agent, usage billed): $250 a month plus 900 minutes at $0.15 |
+| 600 | $520 | Starter (1 agent, usage billed): $250 a month plus 1,800 minutes at $0.15 |
+
+## What costs more
+
+- Texts to callers: $25 a month on top ("SMS requires the Text Messaging add-on, and activation depends on registration approval.", [source](https://vida.io/pricing)).
+- The HIPAA agreement: on a plan or add-on without a published price ("require the appropriate Advanced Privacy setup and authorization", [source](https://vida.io/pricing)).
+
+## Closest ones that cost less for the same month
+
+The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar, Zapier |
+| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Zapier |
+| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar |
+| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Google Calendar, Zapier, athenahealth |
+| [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $349 | Google Calendar, Zapier |
+
+## More about Vida
+
+### How much does Vida cost a year?
+
+Vida's lowest published plan, Starter (1 agent, usage billed), is $250 a month, $3,000 a year. At 300 calls a month of about 3 minutes it comes to $385 a month, $4,620 a year. These are its published prices carried over twelve months (vida.io, read Dec 1, 2026); a plan change, an overage or a renewal price can change them.
+
+### Is Vida cheaper than other AI receptionists?
+
+At 300 calls a month of about 3 minutes, Vida's lowest plan comes to $385 a month on its published prices. Of the 10 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 10 cost less (the lowest, Millis AI, $18) and 0 cost more. Across every kind of product, 71 of 103 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Vida](https://aireceptionists.cc/receptionists/vida/alternatives).
+
+### Is Vida or Marlie AI cheaper?
+
+At 300 calls a month of about 3 minutes, Marlie AI costs less: $199 a month against $385 for Vida, on their published prices (read Dec 1, 2026 and Dec 1, 2026). At another volume the order can change. [Marlie AI vs Vida, side by side](https://aireceptionists.cc/compare/marlie-ai-vs-vida).
+
+### Is Vida or Smith.ai cheaper?
+
+At 300 calls a month of about 3 minutes, Vida costs less: $385 a month against $500 for Smith.ai, on their published prices (read Dec 1, 2026 and Dec 21, 2026). At another volume the order can change. [Smith.ai vs Vida, side by side](https://aireceptionists.cc/compare/smith-ai-vs-vida).
+
+### Does Vida have a free trial?
+
+The pages of Vida we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Can I call Vida's AI receptionist before I buy?
+
+Yes: Vida publishes a number you can call to hear its receptionist answer, +1 844-384-3224 (vida.io/try/call-or-text, read Dec 1, 2026). What picks up: One of Vida's AI agents. Start your trial or signup through our link above after you call. [Every demo line you can call](https://aireceptionists.cc/demo).
+
+### Is Vida HIPAA compliant?
+
+Vida says on its own pages that it signs a business associate agreement (BAA). As we read it: "Vida supports HIPAA-regulated workflows through designated configurations and an applicable Business Associate Agreement (BAA)...". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### Does Vida handle emergency calls?
+
+Vida's own pages say it puts the caller through when a call is urgent: "Connect qualified or urgent callers to the right person, queue, or location with context attached." Test an urgent call at night during the trial before real calls go through it. [What every receptionist does with an emergency call](https://aireceptionists.cc/emergency-calls).
+
+### What does Vida integrate with?
+
+Vida says it connects to Calendar, CRM and other systems, Webhooks and API, Computer use (agent works inside your own software), athenahealth, Google Calendar, Zapier, according to its own pages (read Dec 1, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+
+### What kinds of business is Vida for?
+
+Vida names 12 trades on its own pages: medical practices, HVAC contractors, plumbers, electricians, roofers, home service businesses, law firms, auto repair shops, car dealerships, hotels and inns, IT companies and MSPs and insurance agencies. It also sells to any small business.
+
+### What are the alternatives to Vida?
+
+160 other AI receptionists and answering services serve the same trades or any small business. Vida alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for Vida, with its trial and any reader offer: [aireceptionists.cc/receptionists/vida](https://aireceptionists.cc/receptionists/vida). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+Some of the links are from our partners. We might earn a commission if you click one.
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

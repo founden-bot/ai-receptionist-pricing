@@ -1,0 +1,80 @@
+# How much does Vapi cost? Every plan and the real monthly bill (December 2026)
+
+**Short answer.** Vapi is a platform for building your own AI voice agent. It has a free plan, and an extra minute costs from $0.08. 300 calls a month of about 3 minutes come to $74 a month on its published prices. Billed on top: All-in rate from Vapi's own 1,000-minute estimate ($82 to $129); the model and voice you pick move it within that range. Read on vapi.ai, Nov 30, 2026.
+
+## Every plan
+
+| Plan | A month | Included | Each extra |
+| --- | ---: | --- | --- |
+| Pay as you go | $0 | 4 concurrent calls, 1 included Vapi phone number, 2 organizations | $0.082 a minute |
+| Premier | On request | Not stated | Not stated |
+
+Prices read on [its own page](https://vapi.ai/pricing), 2026-11-30.
+
+## What a real month comes to
+
+Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fees are not in it.
+
+| Calls a month | The bill | How |
+| ---: | ---: | --- |
+| 100 | $25 | Pay as you go: no monthly fee plus 300 minutes at $0.08 |
+| 300 | $74 | Pay as you go: no monthly fee plus 900 minutes at $0.08 |
+| 600 | $148 | Pay as you go: no monthly fee plus 1,800 minutes at $0.08 |
+
+## What costs more
+
+- The HIPAA agreement: $2,000 a month on top ("HIPAA eligible data handling. Standard Data Processing Agreement and Business Associate Agreement", [source](https://vapi.ai/pricing)).
+
+## Closest ones that cost less for the same month
+
+The 3 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
+| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | None of the same |
+| [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $69 | None of the same |
+
+## More about Vapi
+
+### Is Vapi cheaper than other AI receptionists?
+
+At 300 calls a month of about 3 minutes, Vapi's lowest plan comes to $74 a month on its published prices. Of the 10 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, Millis AI, $18) and 7 cost more. Across every kind of product, 8 of 92 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Vapi](https://aireceptionists.cc/receptionists/vapi/alternatives).
+
+### Is Vapi or Abby Connect cheaper?
+
+At 300 calls a month of about 3 minutes, Vapi costs less: $74 a month against $1,348 for Abby Connect, on their published prices (read Nov 30, 2026 and Dec 22, 2026). At another volume the order can change. [Abby Connect vs Vapi, side by side](https://aireceptionists.cc/compare/abby-connect-vs-vapi).
+
+### Is Vapi or AgentZap cheaper?
+
+At 300 calls a month of about 3 minutes, Vapi costs less: $74 a month against $633 for AgentZap, on their published prices (read Nov 30, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Vapi, side by side](https://aireceptionists.cc/compare/agentzap-vs-vapi).
+
+### Does Vapi have a free trial?
+
+Vapi has a plan that costs nothing a month or starts you with free credits, capped at what its pricing page states. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Can I hear Vapi before I buy?
+
+Vapi's site has a demo you can listen to or talk to (vapi.ai/pricing, read Nov 30, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
+
+### Is Vapi HIPAA compliant?
+
+Vapi says on its own pages that it signs a business associate agreement (BAA), on an enterprise or top plan or for an added fee. As we read it: "HIPAA compliance: HIPAA eligible data handling. Standard Data Processing Agreement and Business Associate Agreement. $2,000 / month". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### Does Vapi handle emergency calls?
+
+Vapi's pages say nothing specific about urgent or emergency calls. Ask in the demo what happens to a 2am emergency call, and test one at night during the trial before real calls go through it. [What every receptionist does with an emergency call](https://aireceptionists.cc/emergency-calls).
+
+### What kinds of business is Vapi for?
+
+Vapi names one trade on its own pages: dental offices. It also sells to any small business.
+
+### What are the alternatives to Vapi?
+
+132 other AI receptionists and answering services serve the same trades or any small business. Vapi alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for Vapi, with its trial and any reader offer: [aireceptionists.cc/receptionists/vapi](https://aireceptionists.cc/receptionists/vapi). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

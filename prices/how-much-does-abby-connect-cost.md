@@ -1,0 +1,93 @@
+# How much does Abby Connect cost? Every plan and the real monthly bill (December 2026)
+
+**Short answer.** Abby Connect is an AI receptionist backed by human receptionists. Its lowest published plan is $164 a month with 50 minutes, and an extra minute costs from $1.38. 300 calls a month of about 3 minutes come to $1,348 a month on its published prices. Billed on top: Extra minutes are billed at the plan's own rate, which we work out as its price divided by its minutes. Its AI uses half an Abby Minute a minute and a person a whole one, so a plan covers twice as many AI minutes. Read on abby.com, Dec 22, 2026.
+
+## Every plan
+
+| Plan | A month | Included | Each extra |
+| --- | ---: | --- | --- |
+| Starter | $164 | 50 minutes | $3.28 a minute |
+| Essential | $329 | 100 minutes | $3.29 a minute |
+| Professional | $599 | 200 minutes | $3 a minute |
+| Growth | $1,380 | 500 minutes | $2.76 a minute |
+| Starter (its AI answers) | $164 | 100 minutes | $1.64 a minute |
+| Essential (its AI answers) | $329 | 200 minutes | $1.645 a minute |
+| Professional (its AI answers) | $599 | 400 minutes | $1.498 a minute |
+| Growth (its AI answers) | $1,380 | 1,000 minutes | $1.38 a minute |
+| Enterprise | On request | Not stated | Not stated |
+
+Prices read on [its own page](https://www.abby.com/pricing/), 2026-12-22.
+
+## What a real month comes to
+
+Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fees are not in it.
+
+| Calls a month | The bill | How |
+| ---: | ---: | --- |
+| 100 | $492 | Starter (its AI answers): $164 a month with 100 minutes included, plus 200 extra minutes at $1.64 |
+| 300 | $1,348 | Professional (its AI answers): $599 a month with 400 minutes included, plus 500 extra minutes at $1.50 |
+| 600 | $2,484 | Growth (its AI answers): $1,380 a month with 1,000 minutes included, plus 800 extra minutes at $1.38 |
+
+## Closest ones that cost less for the same month
+
+The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | $299 | Clio, Filevine, HubSpot, Zoho CRM |
+| [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | Jobber, Clio, Zapier, MyCase |
+| [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) | $530 | Clio, Microsoft Outlook, Zoho CRM, Pipedrive |
+| [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) | $1,161 | None of the same |
+| [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) | $1,185 | None of the same |
+
+## More about Abby Connect
+
+### How much does Abby Connect cost a year?
+
+Abby Connect's lowest published plan, Starter, is $164 a month, $1,968 a year. At 300 calls a month of about 3 minutes it comes to $1,348 a month, $16,176 a year. These are its published prices carried over twelve months (abby.com, read Dec 22, 2026); a plan change, an overage or a renewal price can change them.
+
+### Is Abby Connect cheaper than other AI receptionists?
+
+At 300 calls a month of about 3 minutes, Abby Connect's lowest plan comes to $1,348 a month on its published prices. Of the 6 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 5 cost less (the lowest, ReceptionHQ, $270) and 1 cost more. Across every kind of product, 101 of 104 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Abby Connect](https://aireceptionists.cc/receptionists/abby-connect/alternatives).
+
+### Is Abby Connect or Call Agent AI cheaper?
+
+At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $1,348 for Abby Connect, on their published prices (read Dec 22, 2026 and Dec 8, 2026). At another volume the order can change. [Abby Connect vs Call Agent AI, side by side](https://aireceptionists.cc/compare/abby-connect-vs-callagentai).
+
+### Is Abby Connect or Jodie cheaper?
+
+At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $1,348 for Abby Connect, on their published prices (read Dec 22, 2026 and Dec 23, 2026). At another volume the order can change. [Abby Connect vs Jodie, side by side](https://aireceptionists.cc/compare/abby-connect-vs-jodie).
+
+### Does Abby Connect have a promo code or discount?
+
+Abby Connect publishes no promo code, and we never guess one. What every new customer gets is a 14-day free trial, in its pricing page's words: "Every Abby plan starts with a free trial: 14 days or 500 Abby Minutes, whichever comes first, with no setup fee." (abby.com, read Dec 22, 2026). [Abby Connect promo code and 14-day free trial](https://aireceptionists.cc/receptionists/abby-connect/promo-code).
+
+### Does Abby Connect have a free trial?
+
+Yes: Abby Connect states a 14-day free trial, and its plans then start at $164 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Is Abby Connect HIPAA compliant?
+
+Abby Connect calls itself HIPAA compliant, but the pages we read do not say it signs a business associate agreement (BAA). As we read it: "HIPAA Compliance Options | [Human only] | For healthcare and other regulated industries". Ask for the BAA in writing, and which plan it comes with, before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### Does Abby Connect handle emergency calls?
+
+Abby Connect's own pages say it dispatches the on-call tech and books the first slot when a call is urgent: "Abby’s U.S.-based human receptionists and AI Receptionist answer every burst-pipe, water-heater and drain call in your company’s name, 24/7, book the service call, dispatch the emergency to your on-call plumber and send you the details within minutes." You set what counts as urgent. Test an urgent call at night during the trial before real calls go through it. [What every receptionist does with an emergency call](https://aireceptionists.cc/emergency-calls).
+
+### What does Abby Connect integrate with?
+
+Abby Connect says it connects to Clio, Lawmatics, MyCase, PracticePanther, Smokeball, Filevine, Rocket Matter, CASEpeer, Docketwise, Vagaro, Boulevard, Mindbody and 54 more, according to its own pages (read Dec 22, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+
+### What kinds of business is Abby Connect for?
+
+Abby Connect names 11 trades on its own pages: dental offices, medical practices, med spas, HVAC contractors, plumbers, chiropractors, law firms, salons and spas, accounting firms, real estate agents and property managers. It also sells to any small business.
+
+### What are the alternatives to Abby Connect?
+
+162 other AI receptionists and answering services serve the same trades or any small business. Abby Connect alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for Abby Connect, with its trial and any reader offer: [aireceptionists.cc/receptionists/abby-connect](https://aireceptionists.cc/receptionists/abby-connect). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

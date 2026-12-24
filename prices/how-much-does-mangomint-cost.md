@@ -1,0 +1,87 @@
+# How much does Mangomint Mira cost? Every plan and the real monthly bill (December 2026)
+
+**Short answer.** Mangomint Mira is AI phone answering built into practice or business software. Its lowest published plan is $500 a month. 300 calls a month of about 3 minutes come to $500 a month on its published prices. Read on mangomint.com, Dec 1, 2026.
+
+## Every plan
+
+| Plan | A month | Included | Each extra |
+| --- | ---: | --- | --- |
+| Mira AI Receptionist, single location | $300 | No limit | None |
+| Mangomint (1 location, 1 user) and its Phone line, both required (the phone or software plan it needs) | $200 | Not stated | Not stated |
+
+Prices read on [its own page](https://www.mangomint.com/pricing), 2026-12-01.
+
+## What a real month comes to
+
+Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fees are not in it.
+
+| Calls a month | The bill | How |
+| ---: | ---: | --- |
+| 100 | $500 | Mira AI Receptionist, single location: $300 a month (no call limit stated), plus the Mangomint (1 location, 1 user) and its Phone line, both required plan it needs ($200) |
+| 300 | $500 | Mira AI Receptionist, single location: $300 a month (no call limit stated), plus the Mangomint (1 location, 1 user) and its Phone line, both required plan it needs ($200) |
+| 600 | $500 | Mira AI Receptionist, single location: $300 a month (no call limit stated), plus the Mangomint (1 location, 1 user) and its Phone line, both required plan it needs ($200) |
+
+## What costs more
+
+- Booking: from the Mira AI Receptionist, single location plan ("Mira plus handles calls and texts 24/7, books appointments, and more.", [source](https://www.mangomint.com/pricing/)).
+- Texts to callers: from the Mira AI Receptionist, single location plan ("Mira plus handles calls and texts 24/7, books appointments, and more.", [source](https://www.mangomint.com/pricing/)).
+
+## Closest ones that cost less for the same month
+
+The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
+| [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $69 | None of the same |
+| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | None of the same |
+| [CallPad](https://aireceptionists.cc/receptionists/callpad) | $150 | None of the same |
+| [Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai) | $314 | None of the same |
+
+## More about Mangomint Mira
+
+### Does Mangomint have an AI receptionist?
+
+Yes: Mira. Mira answers calls and texts and books, moves and cancels appointments in your Mangomint calendar. Price: $300 a month for one location with no cap on calls, plus Mangomint's phone line at $70. [The same answer for 64 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+
+### How much does Mangomint Mira cost a year?
+
+Mangomint Mira's lowest published plan, Mira AI Receptionist, single location, is $500 a month, $6,000 a year. At 300 calls a month of about 3 minutes it comes to $500 a month, $6,000 a year. These are its published prices carried over twelve months (mangomint.com, read Dec 1, 2026); a plan change, an overage or a renewal price can change them.
+
+### Is Mangomint Mira cheaper than other AI receptionists?
+
+At 300 calls a month of about 3 minutes, Mangomint Mira's lowest plan comes to $500 a month on its published prices. None of the other AI answering built into practice software that serve the same trades publishes enough to compare at that volume. Across every kind of product, 78 of 94 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Mangomint Mira](https://aireceptionists.cc/receptionists/mangomint/alternatives).
+
+### Is Mangomint Mira or Zendiva cheaper?
+
+At 300 calls a month of about 3 minutes, Zendiva costs less: $314 a month against $500 for Mangomint Mira, on their published prices (read Dec 1, 2026 and Dec 23, 2026). At another volume the order can change. [Zendiva vs Mangomint Mira, side by side](https://aireceptionists.cc/compare/booking-pro-ai-vs-mangomint).
+
+### Is Mangomint Mira or Abby Connect cheaper?
+
+At 300 calls a month of about 3 minutes, Mangomint Mira costs less: $500 a month against $1,348 for Abby Connect, on their published prices (read Dec 1, 2026 and Dec 22, 2026). At another volume the order can change. [Abby Connect vs Mangomint Mira, side by side](https://aireceptionists.cc/compare/abby-connect-vs-mangomint).
+
+### Does Mangomint Mira have a free trial?
+
+Mangomint Mira offers a free trial, but the pages we read do not state how long it runs. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Is Mangomint Mira HIPAA compliant?
+
+The pages of Mangomint Mira we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### What does Mangomint Mira integrate with?
+
+Mangomint Mira says it connects to Mangomint, Google Calendar, Zapier, according to its own pages (read Dec 1, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+
+### What kinds of business is Mangomint Mira for?
+
+Mangomint Mira names 3 trades on its own pages: med spas, salons and spas and massage therapists.
+
+### What are the alternatives to Mangomint Mira?
+
+132 other AI receptionists and answering services serve the same trades. Mangomint Mira alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for Mangomint Mira, with its trial and any reader offer: [aireceptionists.cc/receptionists/mangomint](https://aireceptionists.cc/receptionists/mangomint). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

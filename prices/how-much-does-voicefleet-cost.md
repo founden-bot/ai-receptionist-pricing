@@ -1,0 +1,95 @@
+# How much does VoiceFleet cost? Every plan and the real monthly bill (December 2026)
+
+**Short answer.** VoiceFleet is an AI receptionist. Its lowest published plan is $99 a month with 500 minutes. 300 calls a month of about 3 minutes come to $299 a month on its published prices. Read on voicefleet.ai, Dec 23, 2026. On our identical test call it scored 95 of 100.
+
+## Every plan
+
+| Plan | A month | Included | Each extra |
+| --- | ---: | --- | --- |
+| Starter | $99 | 500 minutes | Not stated |
+| Growth | $299 | 1,000 minutes | Not stated |
+| Pro | $599 | 2,000 minutes | Not stated |
+
+Prices read on [its own page](https://voicefleet.ai/us), 2026-12-23.
+
+## What a real month comes to
+
+Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fees are not in it.
+
+| Calls a month | The bill | How |
+| ---: | ---: | --- |
+| 100 | $99 | Starter: $99 a month (500 minutes included) |
+| 300 | $299 | Growth: $299 a month (1,000 minutes included) |
+| 600 | $599 | Pro: $599 a month (2,000 minutes included) |
+
+## What costs more
+
+- Calls put through: from the Growth plan ("Transfer to human staff Add-on", [source](https://voicefleet.ai/pricing)).
+
+## Closest ones that cost less for the same month
+
+The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar, Microsoft Outlook |
+| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | Cal.com |
+| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Calendly |
+| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Calendly, Google Calendar, Square, Microsoft Outlook |
+| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Google Calendar, Calendly, Cal.com, Square |
+
+## More about VoiceFleet
+
+### How much does VoiceFleet cost a year?
+
+VoiceFleet's lowest published plan, Starter, is $99 a month, $1,188 a year. At 300 calls a month of about 3 minutes it comes to $299 a month, $3,588 a year. These are its published prices carried over twelve months (voicefleet.ai, read Dec 23, 2026); a plan change, an overage or a renewal price can change them.
+
+### Is VoiceFleet cheaper than other AI receptionists?
+
+At 300 calls a month of about 3 minutes, VoiceFleet's lowest plan comes to $299 a month on its published prices. Of the 71 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 41 cost less (the lowest, RingReady, $39) and 27 cost more. Across every kind of product, 64 of 111 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet/alternatives).
+
+### Is VoiceFleet or Call Agent AI cheaper?
+
+At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $299 for VoiceFleet, on their published prices (read Dec 23, 2026 and Dec 8, 2026). At another volume the order can change. [Call Agent AI vs VoiceFleet, side by side](https://aireceptionists.cc/compare/callagentai-vs-voicefleet).
+
+### Is VoiceFleet or Nextiva XBert cheaper?
+
+At 300 calls a month of about 3 minutes, Nextiva XBert costs less: $298 a month against $299 for VoiceFleet, on their published prices (read Dec 23, 2026 and Dec 24, 2026). At another volume the order can change. [Nextiva XBert vs VoiceFleet, side by side](https://aireceptionists.cc/compare/nextiva-vs-voicefleet).
+
+### Does VoiceFleet have a promo code or discount?
+
+VoiceFleet publishes no promo code, and we never guess one. What every new customer gets is a 7-day trial for $19, in its pricing page's words: "Start 7-Day Live Trial. Free browser test · 7-day live trial ($19 credited to Month 1) · Cancel anytime." (voicefleet.ai, read Dec 23, 2026). [VoiceFleet promo code and 7-day trial for $19](https://aireceptionists.cc/receptionists/voicefleet/promo-code).
+
+### Does VoiceFleet have a free trial?
+
+The pages of VoiceFleet we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Can I hear VoiceFleet before I buy?
+
+VoiceFleet's site has a demo you can listen to or talk to (voicefleet.ai/demo, read Dec 23, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
+
+### Is VoiceFleet HIPAA compliant?
+
+VoiceFleet's own words leave HIPAA to the customer: "Unless VoiceFleet confirms an appropriate configuration in writing, you must not submit US protected health information subject to HIPAA". A dental, medical or med spa practice should ask whether it signs a BAA before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### Does VoiceFleet handle emergency calls?
+
+VoiceFleet's own pages say it puts the caller through and alerts your on-call person when a call is urgent: "Flags urgent leaks, power loss, or heating failures and transfers live to the on-call technician when configured." You set what counts as urgent. The plan it names for this: Growth. Test an urgent call at night during the trial before real calls go through it. [What every receptionist does with an emergency call](https://aireceptionists.cc/emergency-calls).
+
+### What does VoiceFleet integrate with?
+
+VoiceFleet says it connects to Open Dental, Phorest, ResDiary, Square Appointments, SimplyBook.me, Google Calendar, Microsoft Outlook, Calendly, Cal.com, Cliniko, Pabau, ezyVet and 1 more, according to its own pages (read Dec 23, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+
+### What kinds of business is VoiceFleet for?
+
+VoiceFleet names 15 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, electricians, law firms, salons and spas, veterinary clinics, auto repair shops, accounting firms, hotels and inns, real estate agents, property managers, restaurants and insurance agencies. It also sells to any small business.
+
+### What are the alternatives to VoiceFleet?
+
+177 other AI receptionists and answering services serve the same trades or any small business. VoiceFleet alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for VoiceFleet, with its trial and any reader offer: [aireceptionists.cc/receptionists/voicefleet](https://aireceptionists.cc/receptionists/voicefleet). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

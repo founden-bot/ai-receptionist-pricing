@@ -1,0 +1,84 @@
+# How much does MAP Communications cost? Every plan and the real monthly bill (December 2026)
+
+**Short answer.** MAP Communications is a live answering service. Its lowest published plan is $49 a month with 0 minutes, and an extra minute costs from $1.28. 300 calls a month of about 3 minutes come to $1,161 a month on its published prices. Read on mapcommunications.com, Dec 8, 2026.
+
+## Every plan
+
+| Plan | A month | Included | Each extra |
+| --- | ---: | --- | --- |
+| Pay As You Go | $49 | 0 minutes | $1.37 a minute |
+| Business | $179 | 125 minutes | $1.30 a minute |
+| Enterprise | $339 | 250 minutes | $1.28 a minute |
+| Premium | $649 | 500 minutes | $1.28 a minute |
+
+Prices read on [its own page](https://www.mapcommunications.com/pricing/), 2026-12-08.
+
+## What a real month comes to
+
+Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fees are not in it.
+
+| Calls a month | The bill | How |
+| ---: | ---: | --- |
+| 100 | $403 | Enterprise: $339 a month with 250 minutes included, plus 50 extra minutes at $1.28 |
+| 300 | $1,161 | Premium: $649 a month with 500 minutes included, plus 400 extra minutes at $1.28 |
+| 600 | $2,313 | Premium: $649 a month with 500 minutes included, plus 1,300 extra minutes at $1.28 |
+
+## Closest ones that cost less for the same month
+
+The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) | $270 | None of the same |
+| [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | $299 | None of the same |
+| [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | None of the same |
+| [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) | $530 | None of the same |
+| [Signius Communications](https://aireceptionists.cc/receptionists/signius) | $1,124 | None of the same |
+
+## More about MAP Communications
+
+### How much does MAP Communications cost a year?
+
+MAP Communications' lowest published plan, Pay As You Go, is $49 a month, $588 a year. At 300 calls a month of about 3 minutes it comes to $1,161 a month, $13,932 a year. These are its published prices carried over twelve months (mapcommunications.com, read Dec 8, 2026); a plan change, an overage or a renewal price can change them.
+
+### Is MAP Communications cheaper than other AI receptionists?
+
+At 300 calls a month of about 3 minutes, MAP Communications' lowest plan comes to $1,161 a month on its published prices. Of the 4 other live answering services that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Signius Communications, $1,124) and 3 cost more. Across every kind of product, 99 of 104 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MAP Communications](https://aireceptionists.cc/receptionists/map-communications/alternatives).
+
+### Is MAP Communications or Call Agent AI cheaper?
+
+At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $1,161 for MAP Communications, on their published prices (read Dec 8, 2026 and Dec 8, 2026). At another volume the order can change. [Call Agent AI vs MAP Communications, side by side](https://aireceptionists.cc/compare/callagentai-vs-map-communications).
+
+### Is MAP Communications or Frontivo.io cheaper?
+
+At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $1,161 for MAP Communications, on their published prices (read Dec 8, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs MAP Communications, side by side](https://aireceptionists.cc/compare/frontivo-vs-map-communications).
+
+### Does MAP Communications have a free trial?
+
+Yes: MAP Communications states a 7-day free trial, and its plans then start at $49 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Is MAP Communications HIPAA compliant?
+
+MAP Communications calls itself HIPAA compliant, but the pages we read do not say it signs a business associate agreement (BAA). As we read it: "HIPAA Compliant". Ask for the BAA in writing, and which plan it comes with, before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### Does MAP Communications handle emergency calls?
+
+MAP Communications's own pages say it puts the caller through and alerts your on-call person when a call is urgent: "Should a true emergency crop up, we’ll quickly forward calls to the appropriate person according to your preferences, of course." You set what counts as urgent. Test an urgent call at night during the trial before real calls go through it. [What every receptionist does with an emergency call](https://aireceptionists.cc/emergency-calls).
+
+### What does MAP Communications integrate with?
+
+MAP Communications says it connects to Calendly, Google Calendar, Clio, Rocket Matter, HubSpot, Salesforce, athenahealth, Epic, Zoho CRM, Zapier, according to its own pages (read Dec 8, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+
+### What kinds of business is MAP Communications for?
+
+MAP Communications names 11 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, electricians, roofers, home service businesses, law firms, veterinary clinics, real estate agents and property managers. It also sells to any small business.
+
+### What are the alternatives to MAP Communications?
+
+163 other AI receptionists and answering services serve the same trades or any small business. MAP Communications alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for MAP Communications, with its trial and any reader offer: [aireceptionists.cc/receptionists/map-communications](https://aireceptionists.cc/receptionists/map-communications). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

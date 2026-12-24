@@ -1,0 +1,92 @@
+# How much does AgentZap cost? Every plan and the real monthly bill (December 2026)
+
+**Short answer.** AgentZap is an AI receptionist. Its lowest published plan is $109 a month with 150 minutes, and an extra minute costs from $0.70. 300 calls a month of about 3 minutes come to $633 a month on its published prices. Read on agentzap.ai, Dec 1, 2026.
+
+## Every plan
+
+| Plan | A month | Included | Each extra |
+| --- | ---: | --- | --- |
+| Starter | $109 | 150 minutes | $0.85 a minute |
+| Professional | $295 | 450 minutes | $0.75 a minute |
+| Business | $899 | 1,500 minutes | $0.70 a minute |
+| Managed | $899 | 1,500 minutes | Not stated |
+
+Prices read on [its own page](https://agentzap.ai/pricing), 2026-12-01.
+
+## What a real month comes to
+
+Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fees are not in it.
+
+| Calls a month | The bill | How |
+| ---: | ---: | --- |
+| 100 | $237 | Starter: $109 a month with 150 minutes included, plus 150 extra minutes at $0.85 |
+| 300 | $633 | Professional: $295 a month with 450 minutes included, plus 450 extra minutes at $0.75 |
+| 600 | $1,109 | Business: $899 a month with 1,500 minutes included, plus 300 extra minutes at $0.70 |
+
+## What costs more
+
+- Setup: $499 once.
+
+## Closest ones that cost less for the same month
+
+The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | AgencyZoom, Dentrix, Open Dental, Curve Dental |
+| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Calendly, Google Calendar, Housecall Pro, Jobber |
+| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, HubSpot, Zapier, Jobber |
+| [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Google Calendar, Calendly, Dentrix, Eaglesoft |
+| [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Open Dental, ModMed, HubSpot, GoHighLevel |
+
+## More about AgentZap
+
+### How much does AgentZap cost a year?
+
+AgentZap's lowest published plan, Starter, is $109 a month, $1,308 a year. At 300 calls a month of about 3 minutes it comes to $633 a month, $7,590 a year. These are its published prices carried over twelve months (agentzap.ai, read Dec 1, 2026); a plan change, an overage or a renewal price can change them.
+
+### Is AgentZap cheaper than other AI receptionists?
+
+At 300 calls a month of about 3 minutes, AgentZap's lowest plan comes to $633 a month on its published prices. Of the 68 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 63 cost less (the lowest, RingReady, $39) and 5 cost more. Across every kind of product, 97 of 109 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AgentZap](https://aireceptionists.cc/receptionists/agentzap/alternatives).
+
+### Is AgentZap or Goodcall cheaper?
+
+At 300 calls a month of about 3 minutes, Goodcall costs less: $129 a month against $633 for AgentZap, on their published prices (read Dec 1, 2026 and Dec 23, 2026). At another volume the order can change. [AgentZap vs Goodcall, side by side](https://aireceptionists.cc/compare/agentzap-vs-goodcall).
+
+### Is AgentZap or Jodie cheaper?
+
+At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $633 for AgentZap, on their published prices (read Dec 1, 2026 and Dec 23, 2026). At another volume the order can change. [AgentZap vs Jodie, side by side](https://aireceptionists.cc/compare/agentzap-vs-jodie).
+
+### Does AgentZap have a free trial?
+
+The pages of AgentZap we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Can I hear AgentZap before I buy?
+
+AgentZap's site has a demo you can listen to or talk to (agentzap.ai, read Dec 1, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
+
+### Is AgentZap HIPAA compliant?
+
+AgentZap says on its own pages that it signs a business associate agreement (BAA). As we read it: "Signed BAA included". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### Does AgentZap handle emergency calls?
+
+AgentZap's own pages say it puts the caller through and alerts your on-call person when a call is urgent: "The AI recognizes emergencies (burst pipes, no heat, severe pain) and escalates to your on-call team with full caller details." Its AI judges what is urgent. Test an urgent call at night during the trial before real calls go through it. [What every receptionist does with an emergency call](https://aireceptionists.cc/emergency-calls).
+
+### What does AgentZap integrate with?
+
+AgentZap says it connects to Google Calendar, Microsoft Outlook, Calendly, Vagaro, Boulevard, SimplePractice, ServiceTitan, Clio, Zapier-connected apps (7,000+), HawkSoft, EZLynx, Applied Epic and 68 more, according to its own pages (read Dec 1, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+
+### What kinds of business is AgentZap for?
+
+AgentZap names 24 trades on its own pages: dental offices, medical practices, med spas, HVAC contractors, plumbers, electricians, roofers, pest control companies, landscaping and lawn care companies, locksmiths, cleaning companies, therapists and counselors, moving companies, towing companies, painting contractors, chiropractors, law firms, salons and spas, veterinary clinics, auto repair shops, gyms and fitness studios, hotels and inns, real estate agents and insurance agencies. It also sells to any small business.
+
+### What are the alternatives to AgentZap?
+
+171 other AI receptionists and answering services serve the same trades or any small business. AgentZap alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for AgentZap, with its trial and any reader offer: [aireceptionists.cc/receptionists/agentzap](https://aireceptionists.cc/receptionists/agentzap). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

@@ -1,0 +1,47 @@
+# How much does Revmo cost? What it publishes, and who shows a price (December 2026)
+
+**Short answer.** Revmo is an AI receptionist. It does not publish its prices. Read on revmo.ai, Dec 8, 2026.
+
+## Closest ones with a price you can work out
+
+What 300 calls a month cost at Revmo cannot be worked out from its pages. The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | None of the same |
+| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | None of the same |
+| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Square |
+| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Square |
+| [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | OpenTable, Resy, Toast, SevenRooms |
+
+## More about Revmo
+
+### Does Revmo have a free trial?
+
+The pages of Revmo we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Is Revmo HIPAA compliant?
+
+Revmo says on its own pages that it signs a business associate agreement (BAA). As we read it: "For healthcare programs, Revmo supports HIPAA compliance, BAA available". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### Does Revmo handle emergency calls?
+
+Revmo's own pages say it alerts your on-call person when a call is urgent: "A burst pipe or a no-heat call wakes your on-call staff immediately with full context attached." You set what counts as urgent. Test an urgent call at night during the trial before real calls go through it. [What every receptionist does with an emergency call](https://aireceptionists.cc/emergency-calls).
+
+### What does Revmo integrate with?
+
+Revmo says it connects to Toast, Olo, Square, OpenTable, SevenRooms, Resy, Tripleseat, according to its own pages (read Dec 8, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+
+### What kinds of business is Revmo for?
+
+Revmo names 4 trades on its own pages: medical practices, home service businesses, auto repair shops and restaurants. It also sells to any small business.
+
+### What are the alternatives to Revmo?
+
+156 other AI receptionists and answering services serve the same trades or any small business. Revmo alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for Revmo, with its trial and any reader offer: [aireceptionists.cc/receptionists/revmo](https://aireceptionists.cc/receptionists/revmo). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

@@ -1,0 +1,63 @@
+# How much does ServiceTitan Virtual Agent cost? What it publishes, and who shows a price (December 2026)
+
+**Short answer.** ServiceTitan Virtual Agent is AI phone answering built into practice or business software. It does not publish its prices. Read on servicetitan.com, Dec 24, 2026.
+
+## Every plan
+
+| Plan | A month | Included | Each extra |
+| --- | ---: | --- | --- |
+| Usage-based (per call) | On request | Not stated | $2.75 a call |
+
+Prices read on [its own page](https://www.servicetitan.com/podcasts/mastering-servicetitan/henry-cheng-interview), 2026-12-24.
+
+## Closest ones with a price you can work out
+
+What 300 calls a month cost at ServiceTitan Virtual Agent cannot be worked out from its pages. The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
+| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | None of the same |
+| [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) | $139 | ServiceTitan |
+| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | None of the same |
+| [Sameday AI](https://aireceptionists.cc/receptionists/sameday-ai) | $789 | ServiceTitan |
+
+## More about ServiceTitan Virtual Agent
+
+### Does ServiceTitan have an AI receptionist?
+
+Yes: Virtual Agent. It answers incoming calls and books and moves jobs against your live ServiceTitan schedule. Price: from $2.75 a call, less at higher volume. [The same answer for 64 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+
+### Does ServiceTitan Virtual Agent have a free trial?
+
+The pages of ServiceTitan Virtual Agent we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Can I hear ServiceTitan Virtual Agent before I buy?
+
+ServiceTitan Virtual Agent's site has a demo you can listen to or talk to (servicetitan.com/features/pro/virtual-agent, read Dec 24, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
+
+### Is ServiceTitan Virtual Agent HIPAA compliant?
+
+The pages of ServiceTitan Virtual Agent we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### Does ServiceTitan Virtual Agent handle emergency calls?
+
+ServiceTitan Virtual Agent's own pages say it dispatches the on-call tech when a call is urgent: "Voice Agent detects the emergency, quotes the $150 after-hours dispatch fee, and assigns the job to the on-call plumber." You set what counts as urgent. Test an urgent call at night during the trial before real calls go through it. [What every receptionist does with an emergency call](https://aireceptionists.cc/emergency-calls).
+
+### What does ServiceTitan Virtual Agent integrate with?
+
+ServiceTitan Virtual Agent says it connects to ServiceTitan, ServiceTitan Phones Pro / Basic Phones, according to its own pages (read Dec 24, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+
+### What kinds of business is ServiceTitan Virtual Agent for?
+
+ServiceTitan Virtual Agent names 5 trades on its own pages: HVAC contractors, plumbers, electricians, roofers and home service businesses.
+
+### What are the alternatives to ServiceTitan Virtual Agent?
+
+142 other AI receptionists and answering services serve the same trades. ServiceTitan Virtual Agent alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for ServiceTitan Virtual Agent, with its trial and any reader offer: [aireceptionists.cc/receptionists/servicetitan-ai-virtual-agent](https://aireceptionists.cc/receptionists/servicetitan-ai-virtual-agent). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

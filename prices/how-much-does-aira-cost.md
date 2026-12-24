@@ -1,0 +1,88 @@
+# How much does Aira cost? Every plan and the real monthly bill (December 2026)
+
+**Short answer.** Aira is an AI receptionist. Its lowest published plan is $25 a month with 30 calls, and an extra call costs from $0.70. 300 calls a month of about 3 minutes come to $160 a month on its published prices. Read on getaira.io, Dec 8, 2026.
+
+## Every plan
+
+| Plan | A month | Included | Each extra |
+| --- | ---: | --- | --- |
+| Starter | $24.95 | 30 calls | $1.50 a call |
+| Premium | $59.95 | 90 calls | $1 a call |
+| Pro | $159.95 | 300 calls | $0.75 a call |
+| Scale | $299 | 600 calls | $0.70 a call |
+
+Prices read on [its own page](https://www.getaira.io/receptionist/pricing), 2026-12-08.
+
+## What a real month comes to
+
+Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fees are not in it.
+
+| Calls a month | The bill | How |
+| ---: | ---: | --- |
+| 100 | $70 | Premium: $59.95 a month with 90 calls included, plus 10 extra calls at $1 |
+| 300 | $160 | Pro: $159.95 a month (300 calls included) |
+| 600 | $299 | Scale: $299 a month (600 calls included) |
+
+## What costs more
+
+- Texts to callers: from the Pro plan ("Send text messages after carrier verification.", [source](https://www.getaira.io/receptionist/pricing)).
+
+## Closest ones that cost less for the same month
+
+The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | None of the same |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | None of the same |
+| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | None of the same |
+| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | None of the same |
+| [Virtual Reception](https://aireceptionists.cc/receptionists/virtual-reception-ai) | $149 | None of the same |
+
+## More about Aira
+
+### How much does Aira cost a year?
+
+Aira's lowest published plan, Starter, is $25 a month, $299 a year; billed annually it is $20 a month, $240 a year. At 300 calls a month of about 3 minutes it comes to $160 a month, $1,919 a year. These are its published prices carried over twelve months (getaira.io, read Dec 8, 2026); a plan change, an overage or a renewal price can change them.
+
+### Is Aira cheaper than other AI receptionists?
+
+At 300 calls a month of about 3 minutes, Aira's lowest plan comes to $160 a month on its published prices. Of the 63 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 16 cost less (the lowest, RingReady, $39) and 46 cost more. Across every kind of product, 28 of 103 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Aira](https://aireceptionists.cc/receptionists/aira/alternatives).
+
+### Is Aira or Call Agent AI cheaper?
+
+At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $160 for Aira, on their published prices (read Dec 8, 2026 and Dec 8, 2026). At another volume the order can change. [Aira vs Call Agent AI, side by side](https://aireceptionists.cc/compare/aira-vs-callagentai).
+
+### Is Aira or Frontivo.io cheaper?
+
+At 300 calls a month of about 3 minutes, Aira costs less: $160 a month against $409 for Frontivo.io, on their published prices (read Dec 8, 2026 and Dec 13, 2026). At another volume the order can change. [Aira vs Frontivo.io, side by side](https://aireceptionists.cc/compare/aira-vs-frontivo).
+
+### Does Aira have a free trial?
+
+The pages of Aira we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Is Aira HIPAA compliant?
+
+The pages of Aira we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### Does Aira handle emergency calls?
+
+Aira's own pages say it puts the caller through when a call is urgent: "Yes. Configure the questions and transfer rule for requests your business considers urgent." You set what counts as urgent. Test an urgent call at night during the trial before real calls go through it. [What every receptionist does with an emergency call](https://aireceptionists.cc/emergency-calls).
+
+### What does Aira integrate with?
+
+Aira says it connects to ServiceTitan, Housecall Pro, Jobber, AccuLynx, FieldEdge, HubSpot, Salesforce, GoHighLevel, Google Calendar, Calendly, Clio, MyCase and 14 more, according to its own pages (read Dec 8, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+
+### What kinds of business is Aira for?
+
+Aira names 5 trades on its own pages: medical practices, home service businesses, law firms, salons and spas and real estate agents. It also sells to any small business.
+
+### What are the alternatives to Aira?
+
+157 other AI receptionists and answering services serve the same trades or any small business. Aira alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for Aira, with its trial and any reader offer: [aireceptionists.cc/receptionists/aira](https://aireceptionists.cc/receptionists/aira). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

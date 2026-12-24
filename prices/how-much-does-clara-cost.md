@@ -1,0 +1,79 @@
+# How much does Clara cost? Every plan and the real monthly bill (December 2026)
+
+**Short answer.** Clara is an AI receptionist. Its lowest published plan is $40 a month. 300 calls a month of about 3 minutes come to $40 a month on its published prices. Billed on top: Extra logins cost $29 a month each, on Clara Pro only. Read on heyitsclara.com, Dec 22, 2026.
+
+## Every plan
+
+| Plan | A month | Included | Each extra |
+| --- | ---: | --- | --- |
+| Clara | $39.99 | No limit | None |
+| Clara Pro | $69.99 | No limit | None |
+
+Prices read on [its own page](https://heyitsclara.com/us/pricing/), 2026-12-22.
+
+## What a real month comes to
+
+Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fees are not in it.
+
+| Calls a month | The bill | How |
+| ---: | ---: | --- |
+| 100 | $40 | Clara: $39.99 a month (no call limit stated) |
+| 300 | $40 | Clara: $39.99 a month (no call limit stated) |
+| 600 | $40 | Clara: $39.99 a month (no call limit stated) |
+
+## What costs more
+
+- Texts to callers: from the Clara Pro plan ("Automated text follow-ups Personal contact exclusion Live call transfers", [source](https://heyitsclara.com/us/pricing/)).
+- Calls put through: from the Clara Pro plan ("Live call transfers Collaboration Multiple users on one account", [source](https://heyitsclara.com/us/pricing/)).
+
+## Closest ones that cost less for the same month
+
+The one that serves the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
+
+## More about Clara
+
+### How much does Clara cost a year?
+
+Clara's lowest published plan, Clara, is $40 a month, $480 a year; billed annually it is $33 a month, $399 a year. At 300 calls a month of about 3 minutes it comes to $40 a month, $480 a year. These are its published prices carried over twelve months (heyitsclara.com, read Dec 22, 2026); a plan change, an overage or a renewal price can change them.
+
+### Is Clara cheaper than other AI receptionists?
+
+At 300 calls a month of about 3 minutes, Clara's lowest plan comes to $40 a month on its published prices. Of the 65 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, RingReady, $39) and 64 cost more. Across every kind of product, 2 of 108 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Clara](https://aireceptionists.cc/receptionists/clara/alternatives).
+
+### Is Clara or Jodie cheaper?
+
+At 300 calls a month of about 3 minutes, Clara costs less: $40 a month against $49 for Jodie, on their published prices (read Dec 22, 2026 and Dec 23, 2026). At another volume the order can change. [Clara vs Jodie, side by side](https://aireceptionists.cc/compare/clara-vs-jodie).
+
+### Is Clara or Upfirst cheaper?
+
+At 300 calls a month of about 3 minutes, Clara costs less: $40 a month against $160 for Upfirst, on their published prices (read Dec 22, 2026 and Nov 30, 2026). At another volume the order can change. [Clara vs Upfirst, side by side](https://aireceptionists.cc/compare/clara-vs-upfirst).
+
+### Does Clara have a free trial?
+
+Yes: Clara states a 7-day free trial, and its plans then start at $40 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Is Clara HIPAA compliant?
+
+The pages of Clara we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### Does Clara handle emergency calls?
+
+Clara's own pages say it puts the caller through and alerts your on-call person when a call is urgent: "Clara listens for the words that mean it can't wait: a leak, no heat, a lockout. Your phone rings before Clara takes a message." You set what counts as urgent. The plan it names for this: Clara Pro. Test an urgent call at night during the trial before real calls go through it. [What every receptionist does with an emergency call](https://aireceptionists.cc/emergency-calls).
+
+### What kinds of business is Clara for?
+
+Clara names 22 trades on its own pages: HVAC contractors, plumbers, electricians, roofers, home service businesses, landscaping and lawn care companies, locksmiths, cleaning companies, contractors and remodelers, handyman services, moving companies, painting contractors, law firms, salons and spas, auto repair shops, accounting firms, gyms and fitness studios, financial advisors, massage therapists, pet groomers, real estate agents and insurance agencies. It also sells to any small business.
+
+### What are the alternatives to Clara?
+
+163 other AI receptionists and answering services serve the same trades or any small business. Clara alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for Clara, with its trial and any reader offer: [aireceptionists.cc/receptionists/clara](https://aireceptionists.cc/receptionists/clara). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

@@ -1,0 +1,82 @@
+# How much does Signius Communications cost? Every plan and the real monthly bill (December 2026)
+
+**Short answer.** Signius Communications is a live answering service. Its lowest published plan is $45 a month with 0 minutes, and an extra minute costs from $1.25. 300 calls a month of about 3 minutes come to $1,124 a month on its published prices. Read on signius.com, Dec 8, 2026.
+
+## Every plan
+
+| Plan | A month | Included | Each extra |
+| --- | ---: | --- | --- |
+| Starter | $45 | 0 minutes | $1.35 a minute |
+| Pro | $170 | 125 minutes | $1.25 a minute |
+| Premier | $280 | 225 minutes | $1.25 a minute |
+
+Prices read on [its own page](https://signius.com/pricing/), 2026-12-08.
+
+## What a real month comes to
+
+Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fees are not in it.
+
+| Calls a month | The bill | How |
+| ---: | ---: | --- |
+| 100 | $374 | Premier: $280 a month with 225 minutes included, plus 75 extra minutes at $1.25 |
+| 300 | $1,124 | Premier: $280 a month with 225 minutes included, plus 675 extra minutes at $1.25 |
+| 600 | $2,249 | Premier: $280 a month with 225 minutes included, plus 1,575 extra minutes at $1.25 |
+
+## Closest ones that cost less for the same month
+
+The 4 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) | $270 | None of the same |
+| [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | $299 | None of the same |
+| [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | None of the same |
+| [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) | $530 | None of the same |
+
+## More about Signius Communications
+
+### How much does Signius Communications cost a year?
+
+Signius Communications' lowest published plan, Starter, is $45 a month, $540 a year. At 300 calls a month of about 3 minutes it comes to $1,124 a month, $13,485 a year. These are its published prices carried over twelve months (signius.com, read Dec 8, 2026); a plan change, an overage or a renewal price can change them.
+
+### Is Signius Communications cheaper than other AI receptionists?
+
+At 300 calls a month of about 3 minutes, Signius Communications' lowest plan comes to $1,124 a month on its published prices. Of the 4 other live answering services that serve the same trades whose prices can be worked out at that volume, 0 cost less and 4 cost more. Across every kind of product, 95 of 101 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Signius Communications](https://aireceptionists.cc/receptionists/signius/alternatives).
+
+### Is Signius Communications or AutomateNexus Voice cheaper?
+
+At 300 calls a month of about 3 minutes, AutomateNexus Voice costs less: $89 a month against $1,124 for Signius Communications, on their published prices (read Dec 8, 2026 and Dec 23, 2026). At another volume the order can change. [AutomateNexus Voice vs Signius Communications, side by side](https://aireceptionists.cc/compare/automatenexus-voice-vs-signius).
+
+### Is Signius Communications or Call Agent AI cheaper?
+
+At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $1,124 for Signius Communications, on their published prices (read Dec 8, 2026 and Dec 8, 2026). At another volume the order can change. [Call Agent AI vs Signius Communications, side by side](https://aireceptionists.cc/compare/callagentai-vs-signius).
+
+### Does Signius Communications have a free trial?
+
+The pages of Signius Communications we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Is Signius Communications HIPAA compliant?
+
+Signius Communications calls itself HIPAA compliant, but the pages we read do not say it signs a business associate agreement (BAA). As we read it: "We take regulations like these seriously, so everything we do is designed to keep sensitive information secure". Ask for the BAA in writing, and which plan it comes with, before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### Does Signius Communications handle emergency calls?
+
+Signius Communications's own pages say it dispatches the on-call tech and alerts your on-call person when a call is urgent: "Paging and Text Message Dispatch: Instant Urgent Messages in The Palm of Your Hands Have your urgent calls converted to actionable text and sent to you or your team instantly." You set what counts as urgent. Test an urgent call at night during the trial before real calls go through it. [What every receptionist does with an emergency call](https://aireceptionists.cc/emergency-calls).
+
+### What does Signius Communications integrate with?
+
+Signius Communications says it connects to Google Calendar, Calendly, Setmore, OpenPhone, according to its own pages (read Dec 8, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+
+### What kinds of business is Signius Communications for?
+
+Signius Communications names 6 trades on its own pages: dental offices, medical practices, home service businesses, law firms, real estate agents and property managers. It also sells to any small business.
+
+### What are the alternatives to Signius Communications?
+
+156 other AI receptionists and answering services serve the same trades or any small business. Signius Communications alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for Signius Communications, with its trial and any reader offer: [aireceptionists.cc/receptionists/signius](https://aireceptionists.cc/receptionists/signius). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

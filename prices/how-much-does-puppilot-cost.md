@@ -1,0 +1,43 @@
+# How much does PupPilot cost? What it publishes, and who shows a price (December 2026)
+
+**Short answer.** PupPilot is AI phone answering built into practice or business software. It does not publish its prices. Read on puppilot.co, Dec 20, 2026. On our identical test call it scored 96 of 100.
+
+## Closest ones with a price you can work out
+
+What 300 calls a month cost at PupPilot cannot be worked out from its pages. The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | GoHighLevel, Zoho CRM, Pipedrive, Copper |
+| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Square, Zoho CRM, Pipedrive, Copper |
+| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | GoHighLevel, Zoho CRM, Pipedrive, Copper |
+| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Zoho CRM, Square, GoHighLevel, Pipedrive |
+| [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Square, GoHighLevel, Zoho CRM, Pipedrive |
+
+## More about PupPilot
+
+### Does PupPilot have a free trial?
+
+Yes: PupPilot states a 7-day free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Is PupPilot HIPAA compliant?
+
+PupPilot calls itself HIPAA compliant, but the pages we read do not say it signs a business associate agreement (BAA). As we read it: "PupPilot is fully HIPAA compliant". Ask for the BAA in writing, and which plan it comes with, before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### What does PupPilot integrate with?
+
+PupPilot says it connects to Cornerstone, AVImark, ezyVet, Vetspire, Digitail, Shepherd, IDEXX Neo, Covetrus Pulse, Covetrus Ascend, Instinct, Weave, HubSpot and 7 more, according to its own pages (read Dec 20, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+
+### What kinds of business is PupPilot for?
+
+PupPilot names one trade on its own pages: veterinary clinics.
+
+### What are the alternatives to PupPilot?
+
+126 other AI receptionists and answering services serve the same trades. PupPilot alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for PupPilot, with its trial and any reader offer: [aireceptionists.cc/receptionists/puppilot](https://aireceptionists.cc/receptionists/puppilot). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

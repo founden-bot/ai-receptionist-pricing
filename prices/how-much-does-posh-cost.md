@@ -1,0 +1,94 @@
+# How much does Posh Virtual Receptionists cost? Every plan and the real monthly bill (December 2026)
+
+**Short answer.** Posh Virtual Receptionists is an AI receptionist backed by human receptionists. Its lowest published plan is $65 a month with 0 minutes, and an extra minute costs from $1.90. 300 calls a month of about 3 minutes come to $1,755 a month on its published prices. Read on posh.com, Dec 8, 2026.
+
+## Every plan
+
+| Plan | A month | Included | Each extra |
+| --- | ---: | --- | --- |
+| Chïc | $65 | 0 minutes | $2.35 a minute |
+| Vogue | $135 | 50 minutes | $2.25 a minute |
+| Elegant | $220 | 100 minutes | $2.20 a minute |
+| Luxurious | $435 | 200 minutes | $2.15 a minute |
+| Prestigious | $725 | 350 minutes | $2.05 a minute |
+| Lavish | $1,005 | 500 minutes | $2 a minute |
+| Exclusive | $1,955 | 1,000 minutes | $1.95 a minute |
+| Vogue AI (mixed minutes) | $130 | 50 minutes | $2.20 a minute |
+| Elegant AI (mixed minutes) | $215 | 100 minutes | $2.15 a minute |
+| Luxurious AI (mixed minutes) | $420 | 200 minutes | $2.10 a minute |
+| Prestigious AI (mixed minutes) | $700 | 350 minutes | $2 a minute |
+| Lavish AI (mixed minutes) | $975 | 500 minutes | $1.95 a minute |
+| 1000 Mixed Mins. (AI and live) | $1,900 | 1,000 minutes | $1.90 a minute |
+| On Demand (AI and live) | $65 | 0 minutes | $2.30 a minute |
+
+Prices read on [its own page](https://posh.com/pricing/), 2026-12-08.
+
+## What a real month comes to
+
+Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fees are not in it.
+
+| Calls a month | The bill | How |
+| ---: | ---: | --- |
+| 100 | $630 | Luxurious AI (mixed minutes): $420 a month with 200 minutes included, plus 100 extra minutes at $2.10 |
+| 300 | $1,755 | Lavish AI (mixed minutes): $975 a month with 500 minutes included, plus 400 extra minutes at $1.95 |
+| 600 | $3,420 | 1000 Mixed Mins. (AI and live): $1,900 a month with 1,000 minutes included, plus 800 extra minutes at $1.90 |
+
+## Closest ones that cost less for the same month
+
+The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | $299 | Clio, HubSpot |
+| [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | Clio |
+| [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) | $530 | Clio |
+| [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) | $1,161 | None of the same |
+| [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) | $1,185 | None of the same |
+
+## More about Posh Virtual Receptionists
+
+### How much does Posh Virtual Receptionists cost a year?
+
+Posh Virtual Receptionists' lowest published plan, Chïc, is $65 a month, $780 a year. At 300 calls a month of about 3 minutes it comes to $1,755 a month, $21,060 a year. These are its published prices carried over twelve months (posh.com, read Dec 8, 2026); a plan change, an overage or a renewal price can change them.
+
+### Is Posh Virtual Receptionists cheaper than other AI receptionists?
+
+At 300 calls a month of about 3 minutes, Posh Virtual Receptionists' lowest plan comes to $1,755 a month on its published prices. Of the 6 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 6 cost less (the lowest, ReceptionHQ, $270) and 0 cost more. Across every kind of product, 111 of 111 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Posh Virtual Receptionists](https://aireceptionists.cc/receptionists/posh/alternatives).
+
+### Is Posh Virtual Receptionists or Rosie cheaper?
+
+At 300 calls a month of about 3 minutes, Rosie costs less: $149 a month against $1,755 for Posh Virtual Receptionists, on their published prices (read Dec 8, 2026 and Dec 24, 2026). At another volume the order can change. [Posh Virtual Receptionists vs Rosie, side by side](https://aireceptionists.cc/compare/posh-vs-rosie).
+
+### Is Posh Virtual Receptionists or Call Agent AI cheaper?
+
+At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $1,755 for Posh Virtual Receptionists, on their published prices (read Dec 8, 2026 and Dec 8, 2026). At another volume the order can change. [Call Agent AI vs Posh Virtual Receptionists, side by side](https://aireceptionists.cc/compare/callagentai-vs-posh).
+
+### Does Posh Virtual Receptionists have a free trial?
+
+Yes: Posh Virtual Receptionists states a 7-day free trial, and its plans then start at $65 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Is Posh Virtual Receptionists HIPAA compliant?
+
+Posh Virtual Receptionists calls itself HIPAA compliant, but the pages we read do not say it signs a business associate agreement (BAA). As we read it: "Our service is fully HIPAA-compliant". Ask for the BAA in writing, and which plan it comes with, before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### Does Posh Virtual Receptionists handle emergency calls?
+
+Posh Virtual Receptionists's own pages say it dispatches the on-call tech and alerts your on-call person when a call is urgent: "Our virtual receptionists are trained to recognize urgent or emergency situations and can immediately dispatch calls or messages to your on-call technicians according to your preferred protocols." You set what counts as urgent. Test an urgent call at night during the trial before real calls go through it. [What every receptionist does with an emergency call](https://aireceptionists.cc/emergency-calls).
+
+### What does Posh Virtual Receptionists integrate with?
+
+Posh Virtual Receptionists says it connects to Zapier, Calendly, Acuity Scheduling, Setmore, Google Calendar, Rocket Matter, Clio Grow / Clio Manage, Zoho CRM, Salesforce, Aircall, Custom API (any tool), Clio and 1 more, according to its own pages (read Dec 8, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+
+### What kinds of business is Posh Virtual Receptionists for?
+
+Posh Virtual Receptionists names 15 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, electricians, roofers, home service businesses, law firms, salons and spas, hotels and inns, financial advisors, real estate agents, property managers, restaurants and insurance agencies. It also sells to any small business.
+
+### What are the alternatives to Posh Virtual Receptionists?
+
+178 other AI receptionists and answering services serve the same trades or any small business. Posh Virtual Receptionists alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for Posh Virtual Receptionists, with its trial and any reader offer: [aireceptionists.cc/receptionists/posh](https://aireceptionists.cc/receptionists/posh). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

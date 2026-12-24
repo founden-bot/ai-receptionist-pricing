@@ -1,0 +1,83 @@
+# How much does CallSetter AI cost? Every plan and the real monthly bill (December 2026)
+
+**Short answer.** CallSetter AI is an AI receptionist. Its lowest published plan is $497 a month with 600 minutes, and an extra minute costs from $0.30. 300 calls a month of about 3 minutes come to $587 a month on its published prices. Read on callsetter.ai, Dec 23, 2026.
+
+## Every plan
+
+| Plan | A month | Included | Each extra |
+| --- | ---: | --- | --- |
+| Starter | $497 | 600 minutes | $0.30 a minute |
+| Growth | $1,197 | 600 minutes | $0.30 a minute |
+| Enterprise | $1,997 | Up to 3 locations included | $0.30 a minute |
+
+Prices read on [its own page](https://callsetter.ai/pricing), 2026-12-23.
+
+## What a real month comes to
+
+Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fees are not in it.
+
+| Calls a month | The bill | How |
+| ---: | ---: | --- |
+| 100 | $497 | Starter: $497 a month (600 minutes included) |
+| 300 | $587 | Starter: $497 a month with 600 minutes included, plus 300 extra minutes at $0.30 |
+| 600 | $857 | Starter: $497 a month with 600 minutes included, plus 1,200 extra minutes at $0.30 |
+
+## Closest ones that cost less for the same month
+
+The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | None of the same |
+| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | None of the same |
+| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | None of the same |
+| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | None of the same |
+| [iZee AI](https://aireceptionists.cc/receptionists/izee-ai) | $324 | None of the same |
+
+## More about CallSetter AI
+
+### How much does CallSetter AI cost a year?
+
+CallSetter AI's lowest published plan, Starter, is $497 a month, $5,964 a year. At 300 calls a month of about 3 minutes it comes to $587 a month, $7,044 a year. These are its published prices carried over twelve months (callsetter.ai, read Dec 23, 2026); a plan change, an overage or a renewal price can change them.
+
+### Is CallSetter AI cheaper than other AI receptionists?
+
+At 300 calls a month of about 3 minutes, CallSetter AI's lowest plan comes to $587 a month on its published prices. Of the 61 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 56 cost less (the lowest, RingReady, $39) and 5 cost more. Across every kind of product, 89 of 101 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CallSetter AI](https://aireceptionists.cc/receptionists/callsetter-ai/alternatives).
+
+### Is CallSetter AI or iZee AI cheaper?
+
+At 300 calls a month of about 3 minutes, iZee AI costs less: $324 a month against $587 for CallSetter AI, on their published prices (read Dec 23, 2026 and Dec 21, 2026). At another volume the order can change. [CallSetter AI vs iZee AI, side by side](https://aireceptionists.cc/compare/callsetter-ai-vs-izee-ai).
+
+### Is CallSetter AI or Jodie cheaper?
+
+At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $587 for CallSetter AI, on their published prices (read Dec 23, 2026 and Dec 23, 2026). At another volume the order can change. [CallSetter AI vs Jodie, side by side](https://aireceptionists.cc/compare/callsetter-ai-vs-jodie).
+
+### Does CallSetter AI have a free trial?
+
+CallSetter AI has no free trial, but offers money back: "Every plan has a 14-day money-back guarantee. The 14 days start the day you go live". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Is CallSetter AI HIPAA compliant?
+
+The pages of CallSetter AI we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### Does CallSetter AI handle emergency calls?
+
+CallSetter AI's pages say nothing specific about urgent or emergency calls. Ask in the demo what happens to a 2am emergency call, and test one at night during the trial before real calls go through it. [What every receptionist does with an emergency call](https://aireceptionists.cc/emergency-calls).
+
+### What does CallSetter AI integrate with?
+
+CallSetter AI says it connects to Your CRM (500+ CRMs and tools), according to its own pages (read Dec 23, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+
+### What kinds of business is CallSetter AI for?
+
+CallSetter AI names 7 trades on its own pages: dental offices, HVAC contractors, plumbers, roofers, home service businesses, solar installers and law firms. It also sells to any small business.
+
+### What are the alternatives to CallSetter AI?
+
+158 other AI receptionists and answering services serve the same trades or any small business. CallSetter AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for CallSetter AI, with its trial and any reader offer: [aireceptionists.cc/receptionists/callsetter-ai](https://aireceptionists.cc/receptionists/callsetter-ai). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

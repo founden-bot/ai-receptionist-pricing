@@ -1,0 +1,82 @@
+# How much does Aloware cost? Every plan and the real monthly bill (December 2026)
+
+**Short answer.** Aloware is a business phone system with an AI receptionist add-on. Its lowest published plan is $449 a month with 2500 minutes, and an extra minute costs from $0.10. 300 calls a month of about 3 minutes come to $449 a month on its published prices. Read on aloware.com, Dec 24, 2026.
+
+## Every plan
+
+| Plan | A month | Included | Each extra |
+| --- | ---: | --- | --- |
+| 3-user package (the phone or software plan it needs) | $199 | 500 minutes | $0.03 a minute |
+| AloAi Voice Agent (add-on to a seat plan) | $250 | 2,500 minutes | $0.10 a minute |
+
+Prices read on [its own page](https://aloware.com/pricing), 2026-12-24.
+
+## What a real month comes to
+
+Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fees are not in it.
+
+| Calls a month | The bill | How |
+| ---: | ---: | --- |
+| 100 | $449 | AloAi Voice Agent (add-on to a seat plan): $250 a month (2,500 minutes included), plus the 3-user package plan it needs ($199) |
+| 300 | $449 | AloAi Voice Agent (add-on to a seat plan): $250 a month (2,500 minutes included), plus the 3-user package plan it needs ($199) |
+| 600 | $449 | AloAi Voice Agent (add-on to a seat plan): $250 a month (2,500 minutes included), plus the 3-user package plan it needs ($199) |
+
+## Closest ones that cost less for the same month
+
+The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Clio, Calendly, Cal.com, HubSpot |
+| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Calendly, Zapier, HubSpot, GoHighLevel |
+| [Bigly Sales](https://aireceptionists.cc/receptionists/bigly-sales) | $179 | HubSpot, Salesforce, GoHighLevel, Pipedrive |
+| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Calendly, Zoho CRM, Pipedrive, Slack |
+| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Calendly, Cal.com, Zoho CRM, Zapier |
+
+## More about Aloware
+
+### How much does Aloware cost a year?
+
+Aloware's lowest published plan, AloAi Voice Agent (add-on to a seat plan), is $449 a month, $5,388 a year. At 300 calls a month of about 3 minutes it comes to $449 a month, $5,388 a year. These are its published prices carried over twelve months (aloware.com, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
+
+### Is Aloware cheaper than other AI receptionists?
+
+At 300 calls a month of about 3 minutes, Aloware's lowest plan comes to $449 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 11 cost less (the lowest, Allo AI Receptionist, $90) and 1 cost more. Across every kind of product, 78 of 102 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Aloware](https://aireceptionists.cc/receptionists/aloware/alternatives).
+
+### Is Aloware or Marlie AI cheaper?
+
+At 300 calls a month of about 3 minutes, Marlie AI costs less: $199 a month against $449 for Aloware, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [Aloware vs Marlie AI, side by side](https://aireceptionists.cc/compare/aloware-vs-marlie-ai).
+
+### Is Aloware or Bigly Sales cheaper?
+
+At 300 calls a month of about 3 minutes, Bigly Sales costs less: $179 a month against $449 for Aloware, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [Aloware vs Bigly Sales, side by side](https://aireceptionists.cc/compare/aloware-vs-bigly-sales).
+
+### Does Aloware have a promo code or discount?
+
+Aloware publishes no promo code, and we never guess one. What every new customer gets is a 7-day free trial, in its pricing page's words: "Try Aloware free for 7 days, no credit card required." (aloware.com, read Dec 24, 2026). [Aloware promo code and 7-day free trial](https://aireceptionists.cc/receptionists/aloware/promo-code).
+
+### Does Aloware have a free trial?
+
+Yes: Aloware states a 7-day free trial with no card needed, and its plans then start at $449 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Is Aloware HIPAA compliant?
+
+The pages of Aloware we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### What does Aloware integrate with?
+
+Aloware says it connects to HubSpot, Salesforce, Pipedrive, GoHighLevel, Zoho CRM, Clio, Calendly, Cal.com, Slack, Zapier, n8n, Google Sheets, according to its own pages (read Dec 24, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+
+### What kinds of business is Aloware for?
+
+Aloware names 10 trades on its own pages: home service businesses, law firms, car dealerships, hotels and inns, mortgage brokers, financial advisors, real estate agents, restaurants, schools and insurance agencies. It also sells to any small business.
+
+### What are the alternatives to Aloware?
+
+158 other AI receptionists and answering services serve the same trades or any small business. Aloware alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for Aloware, with its trial and any reader offer: [aireceptionists.cc/receptionists/aloware](https://aireceptionists.cc/receptionists/aloware). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

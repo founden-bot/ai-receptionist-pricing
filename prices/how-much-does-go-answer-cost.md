@@ -1,0 +1,80 @@
+# How much does Go Answer cost? Every plan and the real monthly bill (December 2026)
+
+**Short answer.** Go Answer is an AI receptionist backed by human receptionists. It has a free plan with 25 calls, and an extra minute costs from $0.35. 300 calls a month of about 3 minutes come to $299 a month on its published prices. Read on goanswer.io, Dec 8, 2026.
+
+## Every plan
+
+| Plan | A month | Included | Each extra |
+| --- | ---: | --- | --- |
+| Virtual Receptionist 30 (live) | $75 | 30 minutes | $2 a minute |
+| Virtual Receptionist 50 (live) | $120 | 50 minutes | $2 a minute |
+| Virtual Receptionist 100 (live) | $175 | 100 minutes | $1.75 a minute |
+| Virtual Receptionist 200 (live) | $300 | 200 minutes | $1.75 a minute |
+| Free (AI receptionist) | $0 | 25 calls | $2.50 a call |
+| Starter (AI receptionist) | $49 | 100 minutes | $0.60 a minute |
+| Growth (AI receptionist) | $149 | 400 minutes | $0.45 a minute |
+| Scale (AI receptionist) | $299 | 1,000 minutes | $0.35 a minute |
+
+Prices read on [its own page](https://www.goanswer.io/live-receptionist/pricing), 2026-12-08.
+
+## What a real month comes to
+
+Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fees are not in it.
+
+| Calls a month | The bill | How |
+| ---: | ---: | --- |
+| 100 | $149 | Growth (AI receptionist): $149 a month (400 minutes included) |
+| 300 | $299 | Scale (AI receptionist): $299 a month (1,000 minutes included) |
+| 600 | $579 | Scale (AI receptionist): $299 a month with 1,000 minutes included, plus 800 extra minutes at $0.35 |
+
+## Closest ones that cost less for the same month
+
+The one that serves the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) | $270 | None of the same |
+
+## More about Go Answer
+
+### Is Go Answer cheaper than other AI receptionists?
+
+At 300 calls a month of about 3 minutes, Go Answer's lowest plan comes to $299 a month on its published prices. Of the 6 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, ReceptionHQ, $270) and 5 cost more. Across every kind of product, 59 of 102 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Go Answer](https://aireceptionists.cc/receptionists/go-answer/alternatives).
+
+### Is Go Answer or Call Agent AI cheaper?
+
+At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $299 for Go Answer, on their published prices (read Dec 8, 2026 and Dec 8, 2026). At another volume the order can change. [Call Agent AI vs Go Answer, side by side](https://aireceptionists.cc/compare/callagentai-vs-go-answer).
+
+### Is Go Answer or Frontivo.io cheaper?
+
+At 300 calls a month of about 3 minutes, Go Answer costs less: $299 a month against $409 for Frontivo.io, on their published prices (read Dec 8, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs Go Answer, side by side](https://aireceptionists.cc/compare/frontivo-vs-go-answer).
+
+### Does Go Answer have a free trial?
+
+Go Answer has a plan that costs nothing a month or starts you with free credits, capped at what its pricing page states. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Is Go Answer HIPAA compliant?
+
+Go Answer calls itself HIPAA compliant, but the pages we read do not say it signs a business associate agreement (BAA). As we read it: "Agents trained to handle PHI in alignment with HIPAA requirements". Ask for the BAA in writing, and which plan it comes with, before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### Does Go Answer handle emergency calls?
+
+Go Answer's own pages say it dispatches the on-call tech when a call is urgent: "Trained receptionists can handle initial inquiries, schedule appointments, and even dispatch urgent service calls, allowing contractors to focus on their core tasks without interruptions." Test an urgent call at night during the trial before real calls go through it. [What every receptionist does with an emergency call](https://aireceptionists.cc/emergency-calls).
+
+### What does Go Answer integrate with?
+
+Go Answer says it connects to Zapier, ServiceTitan, Housecall Pro, Workiz, Calendly, Salesforce, Clio, Filevine, HubSpot, Zoho CRM, Pipedrive, Zendesk and 1 more, according to its own pages (read Dec 8, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+
+### What kinds of business is Go Answer for?
+
+Go Answer names 8 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, home service businesses, law firms, property managers and insurance agencies. It also sells to any small business.
+
+### What are the alternatives to Go Answer?
+
+159 other AI receptionists and answering services serve the same trades or any small business. Go Answer alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for Go Answer, with its trial and any reader offer: [aireceptionists.cc/receptionists/go-answer](https://aireceptionists.cc/receptionists/go-answer). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

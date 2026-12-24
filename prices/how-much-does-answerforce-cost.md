@@ -1,0 +1,47 @@
+# How much does AnswerForce cost? What it publishes, and who shows a price (December 2026)
+
+**Short answer.** AnswerForce is a live answering service. It does not publish its prices. Read on answerforce.com, Dec 8, 2026.
+
+## Closest ones with a price you can work out
+
+What 300 calls a month cost at AnswerForce cannot be worked out from its pages. The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | $299 | Clio, HubSpot, Zoho CRM, Pipedrive |
+| [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | Jobber, Clio, Zapier, Thryv |
+| [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) | $530 | Clio, Zoho CRM, Pipedrive, Keap |
+| [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Clio, ServiceTitan, Jobber, Housecall Pro |
+| [Posh Virtual Receptionists](https://aireceptionists.cc/receptionists/posh) | $1,755 | Clio, HubSpot |
+
+## More about AnswerForce
+
+### Does AnswerForce have a free trial?
+
+The pages of AnswerForce we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Is AnswerForce HIPAA compliant?
+
+AnswerForce calls itself HIPAA compliant, but the pages we read do not say it signs a business associate agreement (BAA). As we read it: "Yes, we are fully HIPAA compliant". Ask for the BAA in writing, and which plan it comes with, before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### Does AnswerForce handle emergency calls?
+
+AnswerForce's own pages say it dispatches the on-call tech when a call is urgent: "Plumbers, HVAC, electricians, and other home service businesses that offer emergency on-call services use after-hours answering services to capture job details in a professional manner and then dispatch the on-call technician." You set what counts as urgent. Test an urgent call at night during the trial before real calls go through it. [What every receptionist does with an emergency call](https://aireceptionists.cc/emergency-calls).
+
+### What does AnswerForce integrate with?
+
+AnswerForce says it connects to ServiceTitan, Housecall Pro, Jobber, FieldPulse, Workiz, Clio, HubSpot, Salesforce, QuickBooks, Google Calendar, Setmore, Zapier and 10 more, according to its own pages (read Dec 8, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+
+### What kinds of business is AnswerForce for?
+
+AnswerForce names 9 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, electricians, home service businesses, water and fire restoration companies, law firms and real estate agents. It also sells to any small business.
+
+### What are the alternatives to AnswerForce?
+
+158 other AI receptionists and answering services serve the same trades or any small business. AnswerForce alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for AnswerForce, with its trial and any reader offer: [aireceptionists.cc/receptionists/answerforce](https://aireceptionists.cc/receptionists/answerforce). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

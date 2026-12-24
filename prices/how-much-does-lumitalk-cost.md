@@ -1,0 +1,47 @@
+# How much does LumiTalk cost? What it publishes, and who shows a price (December 2026)
+
+**Short answer.** LumiTalk is an AI receptionist. It does not publish its prices. Read on lumitalk.ai, Dec 20, 2026.
+
+## Closest ones with a price you can work out
+
+What 300 calls a month cost at LumiTalk cannot be worked out from its pages. The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Square, HubSpot, Salesforce |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Follow Up Boss, Google Calendar, HubSpot, Salesforce |
+| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, HubSpot, GoHighLevel, Zoho CRM |
+| [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | HubSpot, GoHighLevel, Salesforce, Google Calendar |
+| [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Google Calendar, Follow Up Boss, Square, HubSpot |
+
+## More about LumiTalk
+
+### Does LumiTalk have a free trial?
+
+Yes: LumiTalk states a 14-day free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Can I call LumiTalk's AI receptionist before I buy?
+
+Yes: LumiTalk publishes a demo phone number on its site (lumitalk.ai/industries/dental, read Dec 20, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
+
+### Is LumiTalk HIPAA compliant?
+
+LumiTalk says on its own pages that it signs a business associate agreement (BAA). As we read it: "HIPAA-compliant, signs a BAA". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### What does LumiTalk integrate with?
+
+LumiTalk says it connects to Dentrix, Eaglesoft, Open Dental, Curve Dental, Denticon, CareStack, Calendly, Zapier / Nango, Shopify, WooCommerce, Square, Wix, Webflow, BigCommerce, DrChrono, SimplePractice, ServiceTitan and 27 more, according to its own pages (read Dec 20, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+
+### What kinds of business is LumiTalk for?
+
+LumiTalk names 4 trades on its own pages: dental offices, home service businesses, law firms and real estate agents. It also sells to any small business.
+
+### What are the alternatives to LumiTalk?
+
+154 other AI receptionists and answering services serve the same trades or any small business. LumiTalk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for LumiTalk, with its trial and any reader offer: [aireceptionists.cc/receptionists/lumitalk](https://aireceptionists.cc/receptionists/lumitalk). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

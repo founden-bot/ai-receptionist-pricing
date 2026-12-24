@@ -1,0 +1,88 @@
+# How much does Merrows cost? Every plan and the real monthly bill (December 2026)
+
+**Short answer.** Merrows is an AI receptionist. Its lowest published plan is $148 a month with 83 calls, and an extra call costs from $0.96. 300 calls a month of about 3 minutes come to $441 a month on its published prices. Read on merrows.ai, Dec 7, 2026.
+
+## Every plan
+
+| Plan | A month | Included | Each extra |
+| --- | ---: | --- | --- |
+| Starter with Voice add-on | $148 | 83 calls | $1.35 a call |
+| Growth with Voice add-on | $448 | 400 calls | $1.14 a call |
+| Scale with Voice add-on | $1,048 | 1,166 calls | $0.96 a call |
+
+Prices read on [its own page](https://www.merrows.ai/en/pricing), 2026-12-07.
+
+## What a real month comes to
+
+Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fees are not in it.
+
+| Calls a month | The bill | How |
+| ---: | ---: | --- |
+| 100 | $171 | Starter with Voice add-on: $148 a month with 83 calls included, plus 17 extra calls at $1.35 |
+| 300 | $441 | Starter with Voice add-on: $148 a month with 83 calls included, plus 217 extra calls at $1.35 |
+| 600 | $676 | Growth with Voice add-on: $448 a month with 400 calls included, plus 200 extra calls at $1.14 |
+
+## What costs more
+
+- Texts to callers: $29 a month on top ("Customers text a local number and get their answers by SMS.", [source](https://www.merrows.ai/en/pricing)).
+- Connecting to Square: from the Starter with Voice add-on plan ("Live Square or Shopify connection", [source](https://www.merrows.ai/en/pricing)).
+
+## Closest ones that cost less for the same month
+
+The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Zendesk |
+| [Maple](https://aireceptionists.cc/receptionists/maple) | $150 | Toast, Square |
+| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Shopmonkey, Square, Zendesk |
+| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Square, Zendesk |
+| [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Mindbody, Toast, Zendesk |
+
+## More about Merrows
+
+### How much does Merrows cost a year?
+
+Merrows' lowest published plan, Starter with Voice add-on, is $148 a month, $1,776 a year; billed annually it is $128 a month, $1,536 a year. At 300 calls a month of about 3 minutes it comes to $441 a month, $5,291 a year. These are its published prices carried over twelve months (merrows.ai, read Dec 7, 2026); a plan change, an overage or a renewal price can change them.
+
+### Is Merrows cheaper than other AI receptionists?
+
+At 300 calls a month of about 3 minutes, Merrows' lowest plan comes to $441 a month on its published prices. Of the 57 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 49 cost less (the lowest, RingReady, $39) and 8 cost more. Across every kind of product, 75 of 96 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Merrows](https://aireceptionists.cc/receptionists/merrows/alternatives).
+
+### Is Merrows or AI Phone 360 cheaper?
+
+At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266 a month against $441 for Merrows, on their published prices (read Dec 7, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs Merrows, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-merrows).
+
+### Is Merrows or Call Agent AI cheaper?
+
+At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $441 for Merrows, on their published prices (read Dec 7, 2026 and Dec 8, 2026). At another volume the order can change. [Call Agent AI vs Merrows, side by side](https://aireceptionists.cc/compare/callagentai-vs-merrows).
+
+### Does Merrows have a free trial?
+
+Yes: Merrows states a 14-day free trial, and its plans then start at $148 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Can I hear Merrows before I buy?
+
+Merrows' site has a demo you can listen to or talk to (portal.merrows.ai/demos/new, read Dec 7, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
+
+### Is Merrows HIPAA compliant?
+
+The pages of Merrows we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### What does Merrows integrate with?
+
+Merrows says it connects to Tekmetric, Shopmonkey, Mindbody, Square, Toast, Shopify, Zendesk, Gorgias, Gladly, Kustomer, according to its own pages (read Dec 7, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+
+### What kinds of business is Merrows for?
+
+Merrows names 2 trades on its own pages: auto repair shops and restaurants.
+
+### What are the alternatives to Merrows?
+
+134 other AI receptionists and answering services serve the same trades. Merrows alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for Merrows, with its trial and any reader offer: [aireceptionists.cc/receptionists/merrows](https://aireceptionists.cc/receptionists/merrows). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

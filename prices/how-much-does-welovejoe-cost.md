@@ -1,0 +1,65 @@
+# How much does WeLoveJoe (Joe) cost? Every published plan (December 2026)
+
+**Short answer.** WeLoveJoe (Joe) is an AI receptionist. Its lowest published plan is $69 a month. Read on welovejoe.com, Dec 8, 2026.
+
+## Every plan
+
+| Plan | A month | Included | Each extra |
+| --- | ---: | --- | --- |
+| Starter | $69 | 2,000 credits per month | Not stated |
+| Growth | $169 | 6,000 credits per month | Not stated |
+| Business | $329 | 16,000 credits per month | Not stated |
+
+Prices read on [its own page](https://welovejoe.com/pricing), 2026-12-08.
+
+## What costs more
+
+- Other languages: from the Business plan ("Up to 3 agents Unlimited languages", [source](https://welovejoe.com/pricing)).
+
+## Closest ones with a price you can work out
+
+What 300 calls a month cost at WeLoveJoe (Joe) cannot be worked out from its pages. The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, HubSpot, Salesforce |
+| [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | Google Calendar, Microsoft Outlook, HubSpot, Salesforce |
+| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, HubSpot, Zapier, Microsoft Outlook |
+| [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $349 | Google Calendar, Zapier, Make, Microsoft Outlook |
+| [Intercom Fin Voice](https://aireceptionists.cc/receptionists/intercom) | $598 | Salesforce, HubSpot, Slack, ClickUp |
+
+## More about WeLoveJoe (Joe)
+
+### How much does WeLoveJoe (Joe) cost a year?
+
+WeLoveJoe (Joe)'s lowest published plan, Starter, is $69 a month, $828 a year. These are its published prices carried over twelve months (welovejoe.com, read Dec 8, 2026); a plan change, an overage or a renewal price can change them.
+
+### Does WeLoveJoe (Joe) have a free trial?
+
+Yes: WeLoveJoe (Joe) states a 7-day free trial, and its plans then start at $69 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Is WeLoveJoe (Joe) HIPAA compliant?
+
+The pages of WeLoveJoe (Joe) we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### Does WeLoveJoe (Joe) handle emergency calls?
+
+WeLoveJoe (Joe)'s pages say nothing specific about urgent or emergency calls. Ask in the demo what happens to a 2am emergency call, and test one at night during the trial before real calls go through it. [What every receptionist does with an emergency call](https://aireceptionists.cc/emergency-calls).
+
+### What does WeLoveJoe (Joe) integrate with?
+
+WeLoveJoe (Joe) says it connects to Google Calendar, Microsoft Calendar (Outlook), HubSpot, Make, API, Microsoft Outlook, ClickUp, Salesforce, Pipedrive, Zendesk, Slack, Zapier and 2 more, according to its own pages (read Dec 8, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+
+### What kinds of business is WeLoveJoe (Joe) for?
+
+WeLoveJoe (Joe) names one trade on its own pages: home service businesses. It also sells to any small business.
+
+### What are the alternatives to WeLoveJoe (Joe)?
+
+137 other AI receptionists and answering services serve the same trades or any small business. WeLoveJoe (Joe) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for WeLoveJoe (Joe), with its trial and any reader offer: [aireceptionists.cc/receptionists/welovejoe](https://aireceptionists.cc/receptionists/welovejoe). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

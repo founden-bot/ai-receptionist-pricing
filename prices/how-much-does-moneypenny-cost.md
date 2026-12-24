@@ -1,0 +1,90 @@
+# How much does Moneypenny cost? Every plan and the real monthly bill (December 2026)
+
+**Short answer.** Moneypenny is an AI receptionist backed by human receptionists. Its lowest published plan is $99 a month with 50 calls, and an extra minute costs from $2.09. 300 calls a month of about 3 minutes come to $530 a month on its published prices. Read on moneypenny.com, Dec 8, 2026.
+
+## Every plan
+
+| Plan | A month | Included | Each extra |
+| --- | ---: | --- | --- |
+| Live receptionist 50 minutes | $165 | 50 minutes | $2.85 a minute |
+| Live receptionist 100 minutes | $265 | 100 minutes | $2.65 a minute |
+| Live receptionist 250 minutes | $555 | 250 minutes | $2.39 a minute |
+| Live receptionist 500 minutes | $985 | 500 minutes | $2.09 a minute |
+| AI Receptionist 50 calls | $99 | 50 calls | $2.39 a call |
+| AI Receptionist 100 calls | $199 | 100 calls | $2.19 a call |
+| AI Receptionist 250 calls | $435 | 250 calls | $1.89 a call |
+| AI Receptionist 500 calls | $775 | 500 calls | $1.69 a call |
+
+Prices read on [its own page](https://www.moneypenny.com/us/pricing), 2026-12-08.
+
+## What a real month comes to
+
+Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fees are not in it.
+
+| Calls a month | The bill | How |
+| ---: | ---: | --- |
+| 100 | $199 | AI Receptionist 100 calls: $199 a month (100 calls included) |
+| 300 | $530 | AI Receptionist 250 calls: $435 a month with 250 calls included, plus 50 extra calls at $1.89 |
+| 600 | $944 | AI Receptionist 500 calls: $775 a month with 500 calls included, plus 100 extra calls at $1.69 |
+
+## Closest ones that cost less for the same month
+
+The 3 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) | $270 | None of the same |
+| [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | $299 | Clio, Zoho CRM, Pipedrive |
+| [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | Clio, Pipedrive, Slack |
+
+## More about Moneypenny
+
+### How much does Moneypenny cost a year?
+
+Moneypenny's lowest published plan, AI Receptionist 50 calls, is $99 a month, $1,188 a year. At 300 calls a month of about 3 minutes it comes to $530 a month, $6,354 a year. These are its published prices carried over twelve months (moneypenny.com, read Dec 8, 2026); a plan change, an overage or a renewal price can change them.
+
+### Is Moneypenny cheaper than other AI receptionists?
+
+At 300 calls a month of about 3 minutes, Moneypenny's lowest plan comes to $530 a month on its published prices. Of the 6 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, ReceptionHQ, $270) and 3 cost more. Across every kind of product, 90 of 107 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Moneypenny](https://aireceptionists.cc/receptionists/moneypenny/alternatives).
+
+### Is Moneypenny or Rosie cheaper?
+
+At 300 calls a month of about 3 minutes, Rosie costs less: $149 a month against $530 for Moneypenny, on their published prices (read Dec 8, 2026 and Dec 24, 2026). At another volume the order can change. [Moneypenny vs Rosie, side by side](https://aireceptionists.cc/compare/moneypenny-vs-rosie).
+
+### Is Moneypenny or Call Agent AI cheaper?
+
+At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $530 for Moneypenny, on their published prices (read Dec 8, 2026 and Dec 8, 2026). At another volume the order can change. [Call Agent AI vs Moneypenny, side by side](https://aireceptionists.cc/compare/callagentai-vs-moneypenny).
+
+### Does Moneypenny have a free trial?
+
+The pages of Moneypenny we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Can I call Moneypenny's AI receptionist before I buy?
+
+Yes: Moneypenny publishes a demo phone number on its site (moneypenny.com/us/ai-receptionist, read Dec 8, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
+
+### Is Moneypenny HIPAA compliant?
+
+Moneypenny says on its own pages that it signs a business associate agreement (BAA). As we read it: "Yes. Our live receptionist service is HIPAA-compliant, and we sign a BAA with every healthcare client as standard, at no extra cost". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### Does Moneypenny handle emergency calls?
+
+Moneypenny's own pages say it dispatches the on-call tech and alerts your on-call person when a call is urgent: "Our expert receptionists answer your calls, alert the right people, and follow your custom on-call escalation process, whether that's contacting technicians, nurses, property manager, we make sure urgent calls are routed to the right person." You set what counts as urgent. Test an urgent call at night during the trial before real calls go through it. [What every receptionist does with an emergency call](https://aireceptionists.cc/emergency-calls).
+
+### What does Moneypenny integrate with?
+
+Moneypenny says it connects to Calendly, Google Calendar, Microsoft Bookings, HubSpot, Salesforce, Dynamics 365, Microsoft Teams, Zapier, Clio, Microsoft Outlook, Timely, Zoho CRM and 4 more, according to its own pages (read Dec 8, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+
+### What kinds of business is Moneypenny for?
+
+Moneypenny names 13 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, roofers, home service businesses, law firms, veterinary clinics, auto repair shops, accounting firms, hotels and inns, funeral homes and real estate agents. It also sells to any small business.
+
+### What are the alternatives to Moneypenny?
+
+166 other AI receptionists and answering services serve the same trades or any small business. Moneypenny alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for Moneypenny, with its trial and any reader offer: [aireceptionists.cc/receptionists/moneypenny](https://aireceptionists.cc/receptionists/moneypenny). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

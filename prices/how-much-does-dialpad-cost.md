@@ -1,0 +1,65 @@
+# How much does Dialpad cost? Every published plan (December 2026)
+
+**Short answer.** Dialpad is a business phone system with an AI receptionist add-on. It does not publish its prices. Read on dialpad.com, Dec 24, 2026.
+
+## Every plan
+
+| Plan | A month | Included | Each extra |
+| --- | ---: | --- | --- |
+| Base phone plan: Dialpad Connect Standard (the phone or software plan it needs) | $18 | Unlimited calls, AI-powered meetings, built-in messaging (per user) | Not stated |
+| Base phone plan: Dialpad Connect Pro (the phone or software plan it needs) | $30 | Per user; key CRM integrations, 24/7 support, multi-office | Not stated |
+| Dialpad AI Agents (the AI receptionist) | On request | Not stated | Not stated |
+
+Prices read on [its own page](https://www.dialpad.com/pricing/), 2026-12-24.
+
+## What costs more
+
+- The software connection: from the Base phone plan: Dialpad Connect Pro plan ("Stay in flow with key CRM integrations", [source](https://www.dialpad.com/pricing/)).
+
+## Closest ones with a price you can work out
+
+What 300 calls a month cost at Dialpad cannot be worked out from its pages. The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Google Calendar, Zoho CRM, Zapier, athenahealth |
+| [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $349 | Google Calendar, Zapier, HubSpot, Salesforce |
+| [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Google Calendar, athenahealth, Epic, Clio |
+| [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | HubSpot, Salesforce, Google Calendar, Clio |
+| [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Google Calendar, athenahealth, HubSpot, Salesforce |
+
+## More about Dialpad
+
+### Does Dialpad have an AI receptionist?
+
+Yes: Dialpad AI Agents. Its AI Agents answer, schedule and hand off calls. You buy a pool of credits, and a call counts when the AI finds an answer or does something. Price: quoted by its sales team, on top of a phone plan. [The same answer for 64 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+
+### Does Dialpad have a free trial?
+
+Yes: Dialpad states a 14-day free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Is Dialpad HIPAA compliant?
+
+Dialpad says on its own pages that it signs a business associate agreement (BAA). As we read it: "Dialpad products are HIPAA-ready. Healthcare industry customers can sign a Business Associate Agreement (BAA) with one click to get up and running". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### Does Dialpad handle emergency calls?
+
+Dialpad's own pages say it puts the caller through when a call is urgent: "routing urgent calls to an on-call technician or dispatcher based on your configuration." You set what counts as urgent. Test an urgent call at night during the trial before real calls go through it. [What every receptionist does with an emergency call](https://aireceptionists.cc/emergency-calls).
+
+### What does Dialpad integrate with?
+
+Dialpad says it connects to Salesforce, HubSpot, Zoho CRM, Zendesk, athenahealth, Epic, Clio, Google Calendar, Microsoft Outlook, Calendly, Copper, Slack and 1 more, according to its own pages (read Dec 24, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+
+### What kinds of business is Dialpad for?
+
+Dialpad names 10 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, law firms, auto repair shops, car dealerships, hotels and inns, real estate agents and restaurants. It also sells to any small business.
+
+### What are the alternatives to Dialpad?
+
+169 other AI receptionists and answering services serve the same trades or any small business. Dialpad alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for Dialpad, with its trial and any reader offer: [aireceptionists.cc/receptionists/dialpad](https://aireceptionists.cc/receptionists/dialpad). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

@@ -1,0 +1,90 @@
+# How much does MedReception AI cost? Every plan and the real monthly bill (December 2026)
+
+**Short answer.** MedReception AI is an AI receptionist. Its lowest published plan is $299 a month with 500 minutes, and an extra minute costs from $0.95. 300 calls a month of about 3 minutes come to $995 a month on its published prices. Read on medreception.ai, Dec 23, 2026.
+
+## Every plan
+
+| Plan | A month | Included | Each extra |
+| --- | ---: | --- | --- |
+| Studio | $299 | 500 minutes | Not stated |
+| Essential | $495 | 500 minutes | $1.25 a minute |
+| Professional | $995 | 1,000 minutes | $0.99 a minute |
+| Elite | $1,495 | 2,000 minutes | $0.95 a minute |
+
+Prices read on [its own page](https://www.medreception.ai/pricing), 2026-12-23.
+
+## What a real month comes to
+
+Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fees are not in it.
+
+| Calls a month | The bill | How |
+| ---: | ---: | --- |
+| 100 | $299 | Studio: $299 a month (500 minutes included) |
+| 300 | $995 | Essential: $495 a month with 500 minutes included, plus 400 extra minutes at $1.25 |
+| 600 | $1,495 | Elite: $1,495 a month (2,000 minutes included) |
+
+## What costs more
+
+- The HIPAA agreement: from the Essential plan ("a BAA on every managed plan", [source](https://www.medreception.ai/pricing)).
+- Connecting to ModMed, eClinicalWorks, athenahealth, Elation Health, Tebra and SimplePractice: $99 a month on top ("EMR scheduling Included and managed Add-on only: $1,500 one time + $99/mo", [source](https://www.medreception.ai/pricing)).
+- Urgent calls: $99 a month on top ("Annie AI ($99/month add-on) - After-hours, weekend, and holiday call handling", [source](https://www.medreception.ai/pricing)).
+
+## Closest ones that cost less for the same month
+
+The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | athenahealth, eClinicalWorks, ModMed |
+| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | athenahealth, eClinicalWorks, ModMed |
+| [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | athenahealth, eClinicalWorks, NextGen |
+| [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | ModMed, eClinicalWorks, athenahealth |
+| [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | athenahealth, eClinicalWorks, Jane, ModMed |
+
+## More about MedReception AI
+
+### How much does MedReception AI cost a year?
+
+MedReception AI's lowest published plan, Studio, is $299 a month, $3,588 a year. At 300 calls a month of about 3 minutes it comes to $995 a month, $11,940 a year. These are its published prices carried over twelve months (medreception.ai, read Dec 23, 2026); a plan change, an overage or a renewal price can change them.
+
+### Is MedReception AI cheaper than other AI receptionists?
+
+At 300 calls a month of about 3 minutes, MedReception AI's lowest plan comes to $995 a month on its published prices. Of the 54 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 54 cost less (the lowest, RingReady, $39) and 0 cost more. Across every kind of product, 84 of 91 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai/alternatives).
+
+### Is MedReception AI or AgentZap cheaper?
+
+At 300 calls a month of about 3 minutes, AgentZap costs less: $633 a month against $995 for MedReception AI, on their published prices (read Dec 23, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs MedReception AI, side by side](https://aireceptionists.cc/compare/agentzap-vs-medreception-ai).
+
+### Is MedReception AI or AI Phone 360 cheaper?
+
+At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266 a month against $995 for MedReception AI, on their published prices (read Dec 23, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs MedReception AI, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-medreception-ai).
+
+### Does MedReception AI have a free trial?
+
+The pages of MedReception AI we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Is MedReception AI HIPAA compliant?
+
+MedReception AI says on its own pages that it signs a business associate agreement (BAA). As we read it: "HIPAA compliant, verified by Compliancy Group, BAA included". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### Does MedReception AI handle emergency calls?
+
+MedReception AI's own pages say it puts the caller through when a call is urgent: "asks the questions your surgeons wrote, transfers urgent calls live to the on-call surgeon or nurse line, sends signs of an emergency to the emergency department, and documents every call for the morning." You set what counts as urgent. Test an urgent call at night during the trial before real calls go through it. [What every receptionist does with an emergency call](https://aireceptionists.cc/emergency-calls).
+
+### What does MedReception AI integrate with?
+
+MedReception AI says it connects to ModMed, eClinicalWorks, athenahealth, Elation Health, Tebra, Nextech, SimplePractice, Epic, Weave, Jane, NextGen, according to its own pages (read Dec 23, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+
+### What kinds of business is MedReception AI for?
+
+MedReception AI names one trade on its own pages: medical practices.
+
+### What are the alternatives to MedReception AI?
+
+129 other AI receptionists and answering services serve the same trades. MedReception AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for MedReception AI, with its trial and any reader offer: [aireceptionists.cc/receptionists/medreception-ai](https://aireceptionists.cc/receptionists/medreception-ai). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

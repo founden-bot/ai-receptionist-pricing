@@ -1,0 +1,93 @@
+# How much does Virtual Reception cost? Every plan and the real monthly bill (December 2026)
+
+**Short answer.** Virtual Reception is an AI receptionist. Its lowest published plan is $49 a month with 250 minutes. 300 calls a month of about 3 minutes come to $149 a month on its published prices. Read on virtualreception.ai, Dec 8, 2026.
+
+## Every plan
+
+| Plan | A month | Included | Each extra |
+| --- | ---: | --- | --- |
+| Answering Service | $49 | 250 minutes | Not stated |
+| Business | $149 | 1,000 minutes | Not stated |
+| Growth | $299 | 2,000 minutes | Not stated |
+
+Prices read on [its own page](https://virtualreception.ai/pricing), 2026-12-08.
+
+## What a real month comes to
+
+Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fees are not in it.
+
+| Calls a month | The bill | How |
+| ---: | ---: | --- |
+| 100 | $149 | Business: $149 a month (1,000 minutes included) |
+| 300 | $149 | Business: $149 a month (1,000 minutes included) |
+| 600 | $299 | Growth: $299 a month (2,000 minutes included) |
+
+## What costs more
+
+- Booking: from the Business plan ("Book Appointments Google Calendar Integration", [source](https://virtualreception.ai/pricing)).
+- Texts to callers: from the Business plan ("Text Custom Links to Callers", [source](https://virtualreception.ai/pricing)).
+- Calls put through: from the Business plan ("Text Custom Links to Callers Call Transfers", [source](https://virtualreception.ai/pricing)).
+
+## Closest ones that cost less for the same month
+
+The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar, Zapier |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Zapier |
+| [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $69 | Zapier |
+| [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | Google Calendar, Zapier |
+| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | None of the same |
+
+## More about Virtual Reception
+
+### How much does Virtual Reception cost a year?
+
+Virtual Reception's lowest published plan, Answering Service, is $49 a month, $588 a year; billed annually it is $41 a month, $492 a year. At 300 calls a month of about 3 minutes it comes to $149 a month, $1,788 a year. These are its published prices carried over twelve months (virtualreception.ai, read Dec 8, 2026); a plan change, an overage or a renewal price can change them.
+
+### Is Virtual Reception cheaper than other AI receptionists?
+
+At 300 calls a month of about 3 minutes, Virtual Reception's lowest plan comes to $149 a month on its published prices. Of the 67 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 10 cost less (the lowest, RingReady, $39) and 54 cost more. Across every kind of product, 23 of 108 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Virtual Reception](https://aireceptionists.cc/receptionists/virtual-reception-ai/alternatives).
+
+### Is Virtual Reception or Call Agent AI cheaper?
+
+At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $149 for Virtual Reception, on their published prices (read Dec 8, 2026 and Dec 8, 2026). At another volume the order can change. [Call Agent AI vs Virtual Reception, side by side](https://aireceptionists.cc/compare/callagentai-vs-virtual-reception-ai).
+
+### Is Virtual Reception or Frontivo.io cheaper?
+
+At 300 calls a month of about 3 minutes, Virtual Reception costs less: $149 a month against $409 for Frontivo.io, on their published prices (read Dec 8, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs Virtual Reception, side by side](https://aireceptionists.cc/compare/frontivo-vs-virtual-reception-ai).
+
+### Does Virtual Reception have a free trial?
+
+Yes: Virtual Reception states a 7-day free trial with no card needed, and its plans then start at $49 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Can I hear Virtual Reception before I buy?
+
+Virtual Reception's site has a demo you can listen to or talk to (virtualreception.ai, read Dec 8, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
+
+### Is Virtual Reception HIPAA compliant?
+
+The pages of Virtual Reception we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### Does Virtual Reception handle emergency calls?
+
+Virtual Reception's own pages say it puts the caller through when a call is urgent: "Emergency Call Transfers Recognizes urgent calls and transfers them directly to your cell or on-call line." Its AI judges what is urgent. Test an urgent call at night during the trial before real calls go through it. [What every receptionist does with an emergency call](https://aireceptionists.cc/emergency-calls).
+
+### What does Virtual Reception integrate with?
+
+Virtual Reception says it connects to Google Calendar, AppointmentReminder.com, Zapier, according to its own pages (read Dec 8, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+
+### What kinds of business is Virtual Reception for?
+
+Virtual Reception names 12 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, electricians, roofers, home service businesses, law firms, salons and spas, veterinary clinics, real estate agents and property managers. It also sells to any small business.
+
+### What are the alternatives to Virtual Reception?
+
+169 other AI receptionists and answering services serve the same trades or any small business. Virtual Reception alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for Virtual Reception, with its trial and any reader offer: [aireceptionists.cc/receptionists/virtual-reception-ai](https://aireceptionists.cc/receptionists/virtual-reception-ai). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

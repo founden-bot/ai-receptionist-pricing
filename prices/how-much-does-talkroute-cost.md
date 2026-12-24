@@ -1,0 +1,98 @@
+# How much does Talkroute AI Receptionist cost? Every plan and the real monthly bill (December 2026)
+
+**Short answer.** Talkroute AI Receptionist is a business phone system with an AI receptionist add-on. Its lowest published plan is $58 a month, and an extra minute costs from $0.25. 300 calls a month of about 3 minutes come to $256 a month on its published prices. Read on talkroute.com, Dec 1, 2026.
+
+## Every plan
+
+| Plan | A month | Included | Each extra |
+| --- | ---: | --- | --- |
+| Business Phone Basic (the phone or software plan it needs) | $19 | 1 phone number / 1 mailbox / 500 text messages/month / 1 user included | Not stated |
+| Business Phone Plus (the phone or software plan it needs) | $39 | 2 phone numbers / 3 mailboxes / 2000 text messages/month / 3 users included | Not stated |
+| Business Phone Pro (the phone or software plan it needs) | $59 | 3 phone numbers / 10 mailboxes / 5000 text messages/month / 10 users included | Not stated |
+| AI Receptionist Pay as You Go | $39 | Pay only for the AI usage you need. | $0.40 a minute |
+| AI Receptionist Starter | $59 | 100 minutes | $0.35 a minute |
+| AI Receptionist Growth | $99 | 250 minutes | $0.30 a minute |
+| AI Receptionist Scale | $199 | 750 minutes | $0.25 a minute |
+| Base plan required: Business Phone Basic (the phone or software plan it needs) | $19 | Not stated | Not stated |
+
+Prices read on [its own page](https://talkroute.com/pricing/), 2026-12-01.
+
+## What a real month comes to
+
+Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fees are not in it.
+
+| Calls a month | The bill | How |
+| ---: | ---: | --- |
+| 100 | $133 | AI Receptionist Growth: $99 a month with 250 minutes included, plus 50 extra minutes at $0.30, plus the Business Phone Basic plan it needs ($19) |
+| 300 | $256 | AI Receptionist Scale: $199 a month with 750 minutes included, plus 150 extra minutes at $0.25, plus the Business Phone Basic plan it needs ($19) |
+| 600 | $481 | AI Receptionist Scale: $199 a month with 750 minutes included, plus 1,050 extra minutes at $0.25, plus the Business Phone Basic plan it needs ($19) |
+
+## What costs more
+
+- Booking: from the AI Receptionist Pay as You Go plan ("Call summaries & transcripts Appointment scheduling Message & note taking", [source](https://talkroute.com/pricing/)).
+- Calls put through: from the Business Phone Plus plan ("Simultaneous Ring Live call transfer Hours of Operation", [source](https://talkroute.com/pricing/)).
+- The HIPAA agreement: from the Business Phone Pro plan ("Business associate agreements available", [source](https://talkroute.com/pricing/)).
+
+## Closest ones that cost less for the same month
+
+The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar, Microsoft Outlook |
+| [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Google Calendar, Microsoft Outlook |
+| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Microsoft Outlook |
+| [AI-Receptionist.com](https://aireceptionists.cc/receptionists/ai-receptionist-com) | $199 | Google Calendar |
+| [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) | $239 | Google Calendar, Microsoft Outlook |
+
+## More about Talkroute AI Receptionist
+
+### Does Talkroute have an AI receptionist?
+
+Yes: Talkroute AI Receptionist. It answers calls and chats around the clock, as an add-on to a Talkroute phone plan. Price: from $39 a month plus $0.40 a minute, on top of a phone plan. [The same answer for 64 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+
+### How much does Talkroute AI Receptionist cost a year?
+
+Talkroute AI Receptionist's lowest published plan, AI Receptionist Pay as You Go, is $58 a month, $696 a year. At 300 calls a month of about 3 minutes it comes to $256 a month, $3,066 a year. These are its published prices carried over twelve months (talkroute.com, read Dec 1, 2026); a plan change, an overage or a renewal price can change them.
+
+### Is Talkroute AI Receptionist cheaper than other AI receptionists?
+
+At 300 calls a month of about 3 minutes, Talkroute AI Receptionist's lowest plan comes to $256 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 7 cost less (the lowest, Allo AI Receptionist, $90) and 6 cost more. Across every kind of product, 52 of 90 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute/alternatives).
+
+### Is Talkroute AI Receptionist or Goodcall cheaper?
+
+At 300 calls a month of about 3 minutes, Goodcall costs less: $129 a month against $256 for Talkroute AI Receptionist, on their published prices (read Dec 1, 2026 and Dec 23, 2026). At another volume the order can change. [Goodcall vs Talkroute AI Receptionist, side by side](https://aireceptionists.cc/compare/goodcall-vs-talkroute).
+
+### Is Talkroute AI Receptionist or My AI Front Desk cheaper?
+
+At 300 calls a month of about 3 minutes, Talkroute AI Receptionist costs less: $256 a month against $274 for My AI Front Desk, on their published prices (read Dec 1, 2026 and Nov 30, 2026). At another volume the order can change. [My AI Front Desk vs Talkroute AI Receptionist, side by side](https://aireceptionists.cc/compare/my-ai-front-desk-vs-talkroute).
+
+### Does Talkroute AI Receptionist have a free trial?
+
+Yes: Talkroute AI Receptionist states a 7-day free trial, and its plans then start at $58 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Is Talkroute AI Receptionist HIPAA compliant?
+
+Talkroute AI Receptionist says on its own pages that it signs a business associate agreement (BAA), on an enterprise or top plan or for an added fee. As we read it: "AI Receptionist is HIPAA-compliant by default, and we sign BAAs (Business Associate Agreements) for healthcare customers on Pro and Enterprise plans". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### Does Talkroute AI Receptionist handle emergency calls?
+
+Talkroute AI Receptionist's own pages say it puts the caller through when a call is urgent: "the system can transfer emergency calls immediately to your cell or on-call technician." You set what counts as urgent. Test an urgent call at night during the trial before real calls go through it. [What every receptionist does with an emergency call](https://aireceptionists.cc/emergency-calls).
+
+### What does Talkroute AI Receptionist integrate with?
+
+Talkroute AI Receptionist says it connects to Google Calendar, Microsoft Outlook, HubSpot, Slack, Talkroute API (for other tools), according to its own pages (read Dec 1, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+
+### What kinds of business is Talkroute AI Receptionist for?
+
+Talkroute AI Receptionist names 8 trades on its own pages: accounting firms, gyms and fitness studios, hotels and inns, churches, mortgage brokers, financial advisors, nonprofits and schools. It also sells to any small business.
+
+### What are the alternatives to Talkroute AI Receptionist?
+
+122 other AI receptionists and answering services serve the same trades or any small business. Talkroute AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for Talkroute AI Receptionist, with its trial and any reader offer: [aireceptionists.cc/receptionists/talkroute](https://aireceptionists.cc/receptionists/talkroute). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

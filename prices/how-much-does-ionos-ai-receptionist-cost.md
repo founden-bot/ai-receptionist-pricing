@@ -1,0 +1,92 @@
+# How much does IONOS AI Receptionist cost? Every plan and the real monthly bill (December 2026)
+
+**Short answer.** IONOS AI Receptionist is an AI receptionist. Its lowest published plan is $39 a month with 30 calls, and an extra call costs from $0.39. 300 calls a month of about 3 minutes come to $99 a month on its published prices. Read on ionos.com, Dec 1, 2026.
+
+## Every plan
+
+| Plan | A month | Included | Each extra |
+| --- | ---: | --- | --- |
+| Flex | $39 | 30 calls | $0.49 a call |
+| Flex Pro | $69 | 100 calls | $0.39 a call |
+| Unlimited | $99 | No limit | None |
+
+Prices read on [its own page](https://www.ionos.com/momentum/ai-receptionist), 2026-12-01.
+
+## What a real month comes to
+
+Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fees are not in it.
+
+| Calls a month | The bill | How |
+| ---: | ---: | --- |
+| 100 | $69 | Flex Pro: $69 a month (100 calls included) |
+| 300 | $99 | Unlimited: $99 a month (no call limit stated) |
+| 600 | $99 | Unlimited: $99 a month (no call limit stated) |
+
+## What costs more
+
+- Booking: from the Flex Pro plan ("Appointment scheduling with calendar integration", [source](https://www.ionos.com/momentum/ai-receptionist)).
+
+## Closest ones that cost less for the same month
+
+The 4 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar, Microsoft Outlook |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, Calendly, Cal.com |
+| [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | Google Calendar |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Microsoft Outlook, Calendly, Cal.com |
+
+## More about IONOS AI Receptionist
+
+### How much does IONOS AI Receptionist cost a year?
+
+IONOS AI Receptionist's lowest published plan, Flex, is $39 a month, $468 a year. At 300 calls a month of about 3 minutes it comes to $99 a month, $1,188 a year. These are its published prices carried over twelve months (ionos.com, read Dec 1, 2026); a plan change, an overage or a renewal price can change them.
+
+### Is IONOS AI Receptionist cheaper than other AI receptionists?
+
+At 300 calls a month of about 3 minutes, IONOS AI Receptionist's lowest plan comes to $99 a month on its published prices. Of the 53 other AI receptionists that serve any small business whose prices can be worked out at that volume, 6 cost less (the lowest, RingReady, $39) and 47 cost more. Across every kind of product, 11 of 90 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist/alternatives).
+
+### Is IONOS AI Receptionist or AgentZap cheaper?
+
+At 300 calls a month of about 3 minutes, IONOS AI Receptionist costs less: $99 a month against $633 for AgentZap, on their published prices (read Dec 1, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs IONOS AI Receptionist, side by side](https://aireceptionists.cc/compare/agentzap-vs-ionos-ai-receptionist).
+
+### Is IONOS AI Receptionist or AI Phone 360 cheaper?
+
+At 300 calls a month of about 3 minutes, IONOS AI Receptionist costs less: $99 a month against $266 for AI Phone 360, on their published prices (read Dec 1, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs IONOS AI Receptionist, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-ionos-ai-receptionist).
+
+### Does IONOS AI Receptionist have a free trial?
+
+Yes: IONOS AI Receptionist states a 30-day free trial, and its plans then start at $39 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Can I call IONOS AI Receptionist's AI receptionist before I buy?
+
+Yes: IONOS AI Receptionist publishes a number you can call to hear its receptionist answer, (267) 500-9415 (ionos.com/momentum/ai-receptionist, read Dec 1, 2026). What picks up: IONOS's AI receptionist, on a free call. Start your trial or signup through our link above after you call. [Every demo line you can call](https://aireceptionists.cc/demo).
+
+### Is IONOS AI Receptionist HIPAA compliant?
+
+The pages of IONOS AI Receptionist we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### Does IONOS AI Receptionist handle emergency calls?
+
+IONOS AI Receptionist's own pages say it puts the caller through and alerts your on-call person when a call is urgent: "While a busy phone line cannot prioritize emergencies, your AI answering service transfers urgent calls straight to your designated emergency line or sends instant notifications." You set what counts as urgent. Test an urgent call at night during the trial before real calls go through it. [What every receptionist does with an emergency call](https://aireceptionists.cc/emergency-calls).
+
+### What does IONOS AI Receptionist integrate with?
+
+IONOS AI Receptionist says it connects to Google Calendar, Microsoft Outlook, Cal.com, Calendly, HubSpot, Salesforce, Zendesk (CRM and support tools), Make and n8n, Custom API access (Unlimited plan), according to its own pages (read Dec 1, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+
+### What kinds of business is IONOS AI Receptionist for?
+
+IONOS AI Receptionist sells to any small business and names no trade in particular.
+
+### What are the alternatives to IONOS AI Receptionist?
+
+122 other AI receptionists and answering services serve the same trades or any small business. IONOS AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for IONOS AI Receptionist, with its trial and any reader offer: [aireceptionists.cc/receptionists/ionos-ai-receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+Some of the links are from our partners. We might earn a commission if you click one.
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

@@ -1,0 +1,59 @@
+# How much does Boulevard AI Receptionist cost? Every published plan (December 2026)
+
+**Short answer.** Boulevard AI Receptionist is AI phone answering built into practice or business software. Its lowest published plan is $149 a month, the add-on alone (the plan it is added to is priced apart) with 100 minutes, and an extra minute costs from $0.50. Read on joinblvd.com, Dec 1, 2026.
+
+## Every plan
+
+| Plan | A month | Included | Each extra |
+| --- | ---: | --- | --- |
+| AI Receptionist (Beau) | $149 | 100 minutes | $0.50 a minute |
+| Base plan required: Boulevard software (the phone or software plan it needs) | On request | Not stated | Not stated |
+| Essentials (the phone or software plan it needs) | On request | Up to 5 providers (bookable calendars) / 250 free texts / 1,000 free email blasts / 50 GB  | Not stated |
+| Premier (the phone or software plan it needs) | On request | Unlimited professionals / 250 free texts / 1,000 free email blasts / 50 GB storage | Not stated |
+| Prestige (the phone or software plan it needs) | On request | Forms add-on / 2,500 free texts / 10,000 free email blasts / 100 GB storage | Not stated |
+
+Prices read on [its own page](https://www.joinblvd.com/pricing), 2026-12-01.
+
+## Closest ones with a price you can work out
+
+What 300 calls a month cost at Boulevard AI Receptionist cannot be worked out from its pages. The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Apple Calendar, Zapier |
+| [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Google Calendar, Zapier |
+| [Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai) | $314 | Google Calendar |
+| [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $349 | Google Calendar, Zapier |
+| [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Google Calendar, Apple Calendar, Zapier |
+
+## More about Boulevard AI Receptionist
+
+### Does Boulevard have an AI receptionist?
+
+Yes: Beau. Beau answers the number your clients already call, books them over the phone and takes a message after hours. Price: $149 a month per location with 100 minutes, then $0.50 a minute. [The same answer for 64 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+
+### Does Boulevard AI Receptionist have a free trial?
+
+The pages of Boulevard AI Receptionist we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Is Boulevard AI Receptionist HIPAA compliant?
+
+The pages of Boulevard AI Receptionist we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### What does Boulevard AI Receptionist integrate with?
+
+Boulevard AI Receptionist says it connects to Google Calendar, Apple Calendar, QuickBooks Online, Zapier, according to its own pages (read Dec 1, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+
+### What kinds of business is Boulevard AI Receptionist for?
+
+Boulevard AI Receptionist names 3 trades on its own pages: med spas, salons and spas and massage therapists.
+
+### What are the alternatives to Boulevard AI Receptionist?
+
+132 other AI receptionists and answering services serve the same trades. Boulevard AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for Boulevard AI Receptionist, with its trial and any reader offer: [aireceptionists.cc/receptionists/boulevard](https://aireceptionists.cc/receptionists/boulevard). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

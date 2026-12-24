@@ -1,0 +1,84 @@
+# How much does Callbook cost? Every plan and the real monthly bill (December 2026)
+
+**Short answer.** Callbook is an AI receptionist. Its lowest published plan is $149 a month with 300 minutes, and an extra minute costs from $0.30. 300 calls a month of about 3 minutes come to $359 a month on its published prices. Read on getcallbook.com, Dec 23, 2026.
+
+## Every plan
+
+| Plan | A month | Included | Each extra |
+| --- | ---: | --- | --- |
+| Solo | $149 | 300 minutes | $0.40 a minute |
+| Team | $299 | 750 minutes | $0.40 a minute |
+| Pro | $499 | 1,500 minutes | $0.35 a minute |
+| Scale | $899 | 3,000 minutes | $0.30 a minute |
+
+Prices read on [its own page](https://getcallbook.com/pricing), 2026-12-23.
+
+## What a real month comes to
+
+Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fees are not in it.
+
+| Calls a month | The bill | How |
+| ---: | ---: | --- |
+| 100 | $149 | Solo: $149 a month (300 minutes included) |
+| 300 | $359 | Team: $299 a month with 750 minutes included, plus 150 extra minutes at $0.40 |
+| 600 | $604 | Pro: $499 a month with 1,500 minutes included, plus 300 extra minutes at $0.35 |
+
+## Closest ones that cost less for the same month
+
+The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Apple Calendar, Square |
+| [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) | $139 | Google Calendar |
+| [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $149 | Google Calendar |
+| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Square |
+
+## More about Callbook
+
+### How much does Callbook cost a year?
+
+Callbook's lowest published plan, Solo, is $149 a month, $1,788 a year. At 300 calls a month of about 3 minutes it comes to $359 a month, $4,308 a year. These are its published prices carried over twelve months (getcallbook.com, read Dec 23, 2026); a plan change, an overage or a renewal price can change them.
+
+### Is Callbook cheaper than other AI receptionists?
+
+At 300 calls a month of about 3 minutes, Callbook's lowest plan comes to $359 a month on its published prices. Of the 58 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 42 cost less (the lowest, RingReady, $39) and 16 cost more. Across every kind of product, 67 of 98 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Callbook](https://aireceptionists.cc/receptionists/callbook/alternatives).
+
+### Is Callbook or Call Agent AI cheaper?
+
+At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $359 for Callbook, on their published prices (read Dec 23, 2026 and Dec 8, 2026). At another volume the order can change. [Call Agent AI vs Callbook, side by side](https://aireceptionists.cc/compare/callagentai-vs-callbook).
+
+### Is Callbook or Clara cheaper?
+
+At 300 calls a month of about 3 minutes, Clara costs less: $40 a month against $359 for Callbook, on their published prices (read Dec 23, 2026 and Dec 22, 2026). At another volume the order can change. [Callbook vs Clara, side by side](https://aireceptionists.cc/compare/callbook-vs-clara).
+
+### Does Callbook have a promo code or discount?
+
+Callbook publishes no promo code, and we never guess one. What every new customer gets is a 7-day trial for $29, in its pricing page's words: "You pay $29 today for a 7-day trial with up to 60 AI minutes. A card is required. When the trial ends, your plan starts at its normal price unless you cancel before then. It is never free" (getcallbook.com, read Dec 23, 2026). [Callbook promo code and 7-day trial for $29](https://aireceptionists.cc/receptionists/callbook/promo-code).
+
+### Does Callbook have a free trial?
+
+The pages of Callbook we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Is Callbook HIPAA compliant?
+
+Callbook's own words leave HIPAA to the customer: "Callbook is not currently HIPAA-certified". A dental, medical or med spa practice should ask whether it signs a BAA before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### What does Callbook integrate with?
+
+Callbook says it connects to Google Calendar, Apple Calendar, QuickBooks, Stripe, Square, according to its own pages (read Dec 23, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+
+### What kinds of business is Callbook for?
+
+Callbook names 5 trades on its own pages: HVAC contractors, plumbers, electricians, roofers and home service businesses.
+
+### What are the alternatives to Callbook?
+
+142 other AI receptionists and answering services serve the same trades. Callbook alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for Callbook, with its trial and any reader offer: [aireceptionists.cc/receptionists/callbook](https://aireceptionists.cc/receptionists/callbook). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

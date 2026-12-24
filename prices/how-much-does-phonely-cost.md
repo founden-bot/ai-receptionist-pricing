@@ -1,0 +1,87 @@
+# How much does Phonely cost? Every plan and the real monthly bill (December 2026)
+
+**Short answer.** Phonely is a platform for building your own AI voice agent. Its lowest published plan is $50 a month with 250 minutes, and an extra minute costs from $0.25. 300 calls a month of about 3 minutes come to $195 a month on its published prices. Read on phonely.ai, Nov 30, 2026.
+
+## Every plan
+
+| Plan | A month | Included | Each extra |
+| --- | ---: | --- | --- |
+| Starter | $50 | 250 minutes | $0.25 a minute |
+| Pro | $150 | 750 minutes | $0.30 a minute |
+
+Prices read on [its own page](https://www.phonely.ai/pricing), 2026-11-30.
+
+## What a real month comes to
+
+Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fees are not in it.
+
+| Calls a month | The bill | How |
+| ---: | ---: | --- |
+| 100 | $63 | Starter: $50 a month with 250 minutes included, plus 50 extra minutes at $0.25 |
+| 300 | $195 | Pro: $150 a month with 750 minutes included, plus 150 extra minutes at $0.30 |
+| 600 | $438 | Starter: $50 a month with 250 minutes included, plus 1,550 extra minutes at $0.25 |
+
+## What costs more
+
+- The software connection: from the Pro plan ("Advanced API Integrations CRM integrations", [source](https://www.phonely.ai/pricing)).
+- The HIPAA agreement: on a plan or add-on without a published price ("Slack Channel Support HIPAA BAA", [source](https://www.phonely.ai/pricing)).
+
+## Closest ones that cost less for the same month
+
+The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | HubSpot, Pipedrive, Google Calendar, Microsoft Outlook |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, HubSpot, Salesforce |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Microsoft Outlook, HubSpot, Salesforce |
+| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Zapier, HubSpot, Pipedrive |
+| [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Google Calendar, Microsoft Outlook, Zapier |
+
+## More about Phonely
+
+### How much does Phonely cost a year?
+
+Phonely's lowest published plan, Starter, is $50 a month, $600 a year; billed annually it is $33 a month, $396 a year. At 300 calls a month of about 3 minutes it comes to $195 a month, $2,340 a year. These are its published prices carried over twelve months (phonely.ai, read Nov 30, 2026); a plan change, an overage or a renewal price can change them.
+
+### Is Phonely cheaper than other AI receptionists?
+
+At 300 calls a month of about 3 minutes, Phonely's lowest plan comes to $195 a month on its published prices. Of the 10 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 8 cost less (the lowest, Millis AI, $18) and 2 cost more. Across every kind of product, 37 of 110 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Phonely](https://aireceptionists.cc/receptionists/phonely/alternatives).
+
+### Is Phonely or Marlie AI cheaper?
+
+At 300 calls a month of about 3 minutes, Phonely costs less: $195 a month against $199 for Marlie AI, on their published prices (read Nov 30, 2026 and Dec 1, 2026). At another volume the order can change. [Marlie AI vs Phonely, side by side](https://aireceptionists.cc/compare/marlie-ai-vs-phonely).
+
+### Is Phonely or Dialzara cheaper?
+
+At 300 calls a month of about 3 minutes, Phonely costs less: $195 a month against $349 for Dialzara, on their published prices (read Nov 30, 2026 and Nov 30, 2026). At another volume the order can change. [Dialzara vs Phonely, side by side](https://aireceptionists.cc/compare/dialzara-vs-phonely).
+
+### Does Phonely have a free trial?
+
+The pages of Phonely we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Is Phonely HIPAA compliant?
+
+Phonely says on its own pages that it signs a business associate agreement (BAA), on an enterprise or top plan or for an added fee. As we read it: "Phonely supports HIPAA-compliant deployments and can sign a Business Associate Agreement (BAA) for Enterprise customers". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### Does Phonely handle emergency calls?
+
+Phonely's own pages say it puts the caller through when a call is urgent: "Emergency: Immediate threats to safety or property requiring rapid escalation (such as flooding, electrical fires, or gas leaks)". Its AI judges what is urgent. Test an urgent call at night during the trial before real calls go through it. [What every receptionist does with an emergency call](https://aireceptionists.cc/emergency-calls).
+
+### What does Phonely integrate with?
+
+Phonely says it connects to Google Calendar, Microsoft Outlook, HubSpot, Salesforce, Pipedrive, Close, Copper, Zapier, Slack, ClickUp, according to its own pages (read Nov 30, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+
+### What kinds of business is Phonely for?
+
+Phonely names 18 trades on its own pages: dental offices, medical practices, plumbers, electricians, home service businesses, pest control companies, cleaning companies, solar installers, moving companies, law firms, salons and spas, veterinary clinics, auto repair shops, car dealerships, mortgage brokers, real estate agents, property managers and insurance agencies. It also sells to any small business.
+
+### What are the alternatives to Phonely?
+
+171 other AI receptionists and answering services serve the same trades or any small business. Phonely alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for Phonely, with its trial and any reader offer: [aireceptionists.cc/receptionists/phonely](https://aireceptionists.cc/receptionists/phonely). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

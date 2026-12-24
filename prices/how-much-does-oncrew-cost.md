@@ -1,0 +1,93 @@
+# How much does OnCrew cost? Every plan and the real monthly bill (December 2026)
+
+**Short answer.** OnCrew is an AI receptionist. Its lowest published plan is $49 a month with 250 minutes, and an extra minute costs from $0.29. 300 calls a month of about 3 minutes come to $149 a month on its published prices. Read on oncrew.ai, Dec 24, 2026.
+
+## Every plan
+
+| Plan | A month | Included | Each extra |
+| --- | ---: | --- | --- |
+| Starter | $49 | 250 minutes | $0.49 a minute |
+| Pro | $149 | 1,000 minutes | $0.39 a minute |
+| Business | $349 | 2,500 minutes | $0.29 a minute |
+
+Prices read on [its own page](https://oncrew.ai/), 2026-12-24.
+
+## What a real month comes to
+
+Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fees are not in it.
+
+| Calls a month | The bill | How |
+| ---: | ---: | --- |
+| 100 | $74 | Starter: $49 a month with 250 minutes included, plus 50 extra minutes at $0.49 |
+| 300 | $149 | Pro: $149 a month (1,000 minutes included) |
+| 600 | $349 | Business: $349 a month (2,500 minutes included) |
+
+## Closest ones that cost less for the same month
+
+The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
+| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar, Microsoft Outlook, Zapier |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, Cal.com, Housecall Pro |
+| [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) | $139 | Google Calendar, Housecall Pro |
+| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | Cal.com |
+
+## More about OnCrew
+
+### How much does OnCrew cost a year?
+
+OnCrew's lowest published plan, Starter, is $49 a month, $588 a year; billed annually it is $41 a month, $492 a year. At 300 calls a month of about 3 minutes it comes to $149 a month, $1,788 a year. These are its published prices carried over twelve months (oncrew.ai, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
+
+### Is OnCrew cheaper than other AI receptionists?
+
+At 300 calls a month of about 3 minutes, OnCrew's lowest plan comes to $149 a month on its published prices. Of the 58 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 10 cost less (the lowest, RingReady, $39) and 45 cost more. Across every kind of product, 23 of 98 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than OnCrew](https://aireceptionists.cc/receptionists/oncrew/alternatives).
+
+### Is OnCrew or Marlie AI cheaper?
+
+At 300 calls a month of about 3 minutes, OnCrew costs less: $149 a month against $199 for Marlie AI, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [Marlie AI vs OnCrew, side by side](https://aireceptionists.cc/compare/marlie-ai-vs-oncrew).
+
+### Is OnCrew or Dialzara cheaper?
+
+At 300 calls a month of about 3 minutes, OnCrew costs less: $149 a month against $349 for Dialzara, on their published prices (read Dec 24, 2026 and Nov 30, 2026). At another volume the order can change. [Dialzara vs OnCrew, side by side](https://aireceptionists.cc/compare/dialzara-vs-oncrew).
+
+### Does OnCrew have a promo code or discount?
+
+OnCrew gives a new customer who signs up through our link 14-day free trial (no credit card required) + first overage month free, as its own terms state. No code is needed: the offer comes with the link. We do not test offers at checkout, so check that it shows before you pay. [OnCrew discount: the terms, and what you pay after it](https://aireceptionists.cc/receptionists/oncrew/promo-code).
+
+### Does OnCrew have a free trial?
+
+Yes: OnCrew states a 14-day free trial with no card needed, and its plans then start at $49 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Can I call OnCrew's AI receptionist before I buy?
+
+Yes: OnCrew publishes a number you can call to hear its receptionist answer, (213) 319-5075 (oncrew.ai, read Dec 24, 2026). What picks up: Emily, who answers for contractors. On OnCrew's website she can also answer as your own shop. Start your trial or signup through our link above after you call. [Every demo line you can call](https://aireceptionists.cc/demo).
+
+### Is OnCrew HIPAA compliant?
+
+OnCrew's own words leave HIPAA to the customer: "We do not claim SOC 2, HIPAA, PCI DSS, or ISO 27001". A dental, medical or med spa practice should ask whether it signs a BAA before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### Does OnCrew handle emergency calls?
+
+OnCrew's own pages say it puts the caller through and alerts your on-call person when a call is urgent: "Address and callback number read back. The details go to the on-call team." Its AI judges what is urgent. Test an urgent call at night during the trial before real calls go through it. [What every receptionist does with an emergency call](https://aireceptionists.cc/emergency-calls).
+
+### What does OnCrew integrate with?
+
+OnCrew says it connects to Google Calendar, Cal.com, Housecall Pro, Jobber, ServiceTitan, FieldEdge, Service Fusion, Zapier, Workiz, Successware, FieldPulse, AccuLynx and 16 more, according to its own pages (read Dec 24, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+
+### What kinds of business is OnCrew for?
+
+OnCrew names 9 trades on its own pages: HVAC contractors, plumbers, electricians, roofers, home service businesses, pest control companies, garage door companies, water and fire restoration companies and appliance repair companies. It also sells to any small business.
+
+### What are the alternatives to OnCrew?
+
+142 other AI receptionists and answering services serve the same trades or any small business. OnCrew alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for OnCrew, with its trial and any reader offer: [aireceptionists.cc/receptionists/oncrew](https://aireceptionists.cc/receptionists/oncrew). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+Some of the links are from our partners. We might earn a commission if you click one.
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

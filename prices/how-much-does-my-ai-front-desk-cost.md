@@ -1,0 +1,81 @@
+# How much does My AI Front Desk cost? Every plan and the real monthly bill (December 2026)
+
+**Short answer.** My AI Front Desk is an AI receptionist. Its lowest published plan is $99 a month with 200 minutes, and an extra minute costs from $0.25. 300 calls a month of about 3 minutes come to $274 a month on its published prices. Read on myaifrontdesk.com, Nov 30, 2026.
+
+## Every plan
+
+| Plan | A month | Included | Each extra |
+| --- | ---: | --- | --- |
+| Business-in-a-Box | $99 | 200 minutes | $0.25 a minute |
+
+Prices read on [its own page](https://www.myaifrontdesk.com/pricing), 2026-11-30.
+
+## What a real month comes to
+
+Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fees are not in it.
+
+| Calls a month | The bill | How |
+| ---: | ---: | --- |
+| 100 | $124 | Business-in-a-Box: $99 a month with 200 minutes included, plus 100 extra minutes at $0.25 |
+| 300 | $274 | Business-in-a-Box: $99 a month with 200 minutes included, plus 700 extra minutes at $0.25 |
+| 600 | $499 | Business-in-a-Box: $99 a month with 200 minutes included, plus 1,600 extra minutes at $0.25 |
+
+## Closest ones that cost less for the same month
+
+The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | HubSpot, Pipedrive, GoHighLevel, Google Calendar |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Microsoft Outlook, Cal.com, HubSpot |
+| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Zapier, HubSpot, GoHighLevel |
+| [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Google Calendar, Microsoft Outlook, Zapier |
+| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, EZLynx, Buildium, Pipedrive |
+
+## More about My AI Front Desk
+
+### How much does My AI Front Desk cost a year?
+
+My AI Front Desk's lowest published plan, Business-in-a-Box, is $99 a month, $1,188 a year; billed annually it is $79 a month, $948 a year. At 300 calls a month of about 3 minutes it comes to $274 a month, $3,288 a year. These are its published prices carried over twelve months (myaifrontdesk.com, read Nov 30, 2026); a plan change, an overage or a renewal price can change them.
+
+### Is My AI Front Desk cheaper than other AI receptionists?
+
+At 300 calls a month of about 3 minutes, My AI Front Desk's lowest plan comes to $274 a month on its published prices. Of the 60 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 38 cost less (the lowest, RingReady, $39) and 22 cost more. Across every kind of product, 58 of 99 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk/alternatives).
+
+### Is My AI Front Desk or Upfirst cheaper?
+
+At 300 calls a month of about 3 minutes, Upfirst costs less: $160 a month against $274 for My AI Front Desk, on their published prices (read Nov 30, 2026 and Nov 30, 2026). At another volume the order can change. [My AI Front Desk vs Upfirst, side by side](https://aireceptionists.cc/compare/my-ai-front-desk-vs-upfirst).
+
+### Is My AI Front Desk or Jodie cheaper?
+
+At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $274 for My AI Front Desk, on their published prices (read Nov 30, 2026 and Dec 23, 2026). At another volume the order can change. [Jodie vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/jodie-vs-my-ai-front-desk).
+
+### Does My AI Front Desk have a free trial?
+
+Yes: My AI Front Desk states a 7-day free trial with no card needed, and its plans then start at $99 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Is My AI Front Desk HIPAA compliant?
+
+My AI Front Desk says on its own pages that it signs a business associate agreement (BAA). As we read it: "HIPAA compliant Handle sensitive conversations with signed BAAs, encryption in transit and at rest, and strict access controls". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### Does My AI Front Desk handle emergency calls?
+
+My AI Front Desk's own pages say it puts the caller through and alerts your on-call person when a call is urgent: "It asks your qualifying questions, then transfers urgent calls to the right person or sends a real-time alert with the full transcript." Test an urgent call at night during the trial before real calls go through it. [What every receptionist does with an emergency call](https://aireceptionists.cc/emergency-calls).
+
+### What does My AI Front Desk integrate with?
+
+My AI Front Desk says it connects to HubSpot, GoHighLevel, Google Calendar, Microsoft Outlook, Cal.com, Twilio, Slack, Intercom, Zapier, Custom webhooks, Salesforce, Applied Epic and 11 more, according to its own pages (read Nov 30, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+
+### What kinds of business is My AI Front Desk for?
+
+My AI Front Desk names 23 trades on its own pages: medical practices, pest control companies, landscaping and lawn care companies, cleaning companies, junk removal companies, pressure washing companies, tree service companies, fence companies, therapists and counselors, handyman services, towing companies, painting contractors, chiropractors, law firms, auto repair shops, accounting firms, gyms and fitness studios, hotels and inns, churches, mortgage brokers, financial advisors, real estate agents and property managers. It also sells to any small business.
+
+### What are the alternatives to My AI Front Desk?
+
+148 other AI receptionists and answering services serve the same trades or any small business. My AI Front Desk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for My AI Front Desk, with its trial and any reader offer: [aireceptionists.cc/receptionists/my-ai-front-desk](https://aireceptionists.cc/receptionists/my-ai-front-desk). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

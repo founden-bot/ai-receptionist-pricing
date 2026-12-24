@@ -1,0 +1,89 @@
+# How much does AutomateNexus Voice cost? Every plan and the real monthly bill (December 2026)
+
+**Short answer.** AutomateNexus Voice is an AI receptionist. Its lowest published plan is $49 a month with 500 minutes, and an extra minute costs from $0.10. 300 calls a month of about 3 minutes come to $89 a month on its published prices. Read on automatenexusvoice.com, Dec 23, 2026.
+
+## Every plan
+
+| Plan | A month | Included | Each extra |
+| --- | ---: | --- | --- |
+| Call Catcher | $49 | 500 minutes | $0.10 a minute |
+| Launchpad | $197 | 2,000 minutes | $0.10 a minute |
+| Revenue Rescue | $497 | 5,000 minutes | $0.10 a minute |
+| Total Takeover | $997 | 10,000 minutes | $0.10 a minute |
+
+Prices read on [its own page](https://automatenexusvoice.com/pricing), 2026-12-23.
+
+## What a real month comes to
+
+Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fees are not in it.
+
+| Calls a month | The bill | How |
+| ---: | ---: | --- |
+| 100 | $49 | Call Catcher: $49 a month (500 minutes included) |
+| 300 | $89 | Call Catcher: $49 a month with 500 minutes included, plus 400 extra minutes at $0.10 |
+| 600 | $179 | Call Catcher: $49 a month with 500 minutes included, plus 1,300 extra minutes at $0.10 |
+
+## What costs more
+
+- Other languages: from the Launchpad plan ("32+ language support", [source](https://automatenexusvoice.com/pricing)).
+- Connecting to HubSpot, Salesforce and GoHighLevel: from the Revenue Rescue plan ("CRM integration (HubSpot, Salesforce, GoHighLevel)", [source](https://automatenexusvoice.com/pricing)).
+
+## Closest ones that cost less for the same month
+
+The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | Zapier |
+| [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
+| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | HubSpot, GoHighLevel, Google Calendar, Zapier |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, HubSpot, Salesforce, GoHighLevel |
+| [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $69 | Zapier |
+
+## More about AutomateNexus Voice
+
+### How much does AutomateNexus Voice cost a year?
+
+AutomateNexus Voice's lowest published plan, Call Catcher, is $49 a month, $588 a year. At 300 calls a month of about 3 minutes it comes to $89 a month, $1,068 a year. These are its published prices carried over twelve months (automatenexusvoice.com, read Dec 23, 2026); a plan change, an overage or a renewal price can change them.
+
+### Is AutomateNexus Voice cheaper than other AI receptionists?
+
+At 300 calls a month of about 3 minutes, AutomateNexus Voice's lowest plan comes to $89 a month on its published prices. Of the 68 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 5 cost less (the lowest, RingReady, $39) and 63 cost more. Across every kind of product, 9 of 107 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice/alternatives).
+
+### Is AutomateNexus Voice or Call Agent AI cheaper?
+
+At 300 calls a month of about 3 minutes, AutomateNexus Voice costs less: $89 a month against $144 for Call Agent AI, on their published prices (read Dec 23, 2026 and Dec 8, 2026). At another volume the order can change. [AutomateNexus Voice vs Call Agent AI, side by side](https://aireceptionists.cc/compare/automatenexus-voice-vs-callagentai).
+
+### Is AutomateNexus Voice or Frontivo.io cheaper?
+
+At 300 calls a month of about 3 minutes, AutomateNexus Voice costs less: $89 a month against $409 for Frontivo.io, on their published prices (read Dec 23, 2026 and Dec 13, 2026). At another volume the order can change. [AutomateNexus Voice vs Frontivo.io, side by side](https://aireceptionists.cc/compare/automatenexus-voice-vs-frontivo).
+
+### Does AutomateNexus Voice have a free trial?
+
+The pages of AutomateNexus Voice we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Is AutomateNexus Voice HIPAA compliant?
+
+AutomateNexus Voice says on its own pages that it signs a business associate agreement (BAA). As we read it: "SOC 2 Type II. HIPAA with a signed BAA". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### Does AutomateNexus Voice handle emergency calls?
+
+AutomateNexus Voice's own pages say it alerts your on-call person and books the first slot when a call is urgent: "Emergency dispatch After-hours, triages urgency, books same-day, and texts your on-call tech immediately." Its AI judges what is urgent. Test an urgent call at night during the trial before real calls go through it. [What every receptionist does with an emergency call](https://aireceptionists.cc/emergency-calls).
+
+### What does AutomateNexus Voice integrate with?
+
+AutomateNexus Voice says it connects to Google Calendar, HubSpot, Salesforce, GoHighLevel, Zapier, Make, according to its own pages (read Dec 23, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+
+### What kinds of business is AutomateNexus Voice for?
+
+AutomateNexus Voice names 12 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, home service businesses, law firms, veterinary clinics, car dealerships, gyms and fitness studios, real estate agents, property managers and restaurants. It also sells to any small business.
+
+### What are the alternatives to AutomateNexus Voice?
+
+171 other AI receptionists and answering services serve the same trades or any small business. AutomateNexus Voice alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for AutomateNexus Voice, with its trial and any reader offer: [aireceptionists.cc/receptionists/automatenexus-voice](https://aireceptionists.cc/receptionists/automatenexus-voice). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

@@ -1,0 +1,94 @@
+# How much does CallSphere cost? Every plan and the real monthly bill (December 2026)
+
+**Short answer.** CallSphere is an AI receptionist. Its lowest published plan is $19 a month with 0 minutes, and an extra minute costs from $0.15. 300 calls a month of about 3 minutes come to $154 a month on its published prices. Read on callsphere.ai, Dec 23, 2026. On our identical test call it scored 75 of 100.
+
+## Every plan
+
+| Plan | A month | Included | Each extra |
+| --- | ---: | --- | --- |
+| Answer | $19 | 0 minutes | $0.15 a minute |
+| Act | $49 | 0 minutes | $0.15 a minute |
+| Orchestrate | $99 | 0 minutes | $0.15 a minute |
+
+Prices read on [its own page](https://callsphere.ai/pricing), 2026-12-23.
+
+## What a real month comes to
+
+Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fees are not in it.
+
+| Calls a month | The bill | How |
+| ---: | ---: | --- |
+| 100 | $64 | Answer: $19 a month with 0 minutes included, plus 300 extra minutes at $0.15 |
+| 300 | $154 | Answer: $19 a month with 0 minutes included, plus 900 extra minutes at $0.15 |
+| 600 | $289 | Answer: $19 a month with 0 minutes included, plus 1,800 extra minutes at $0.15 |
+
+## What costs more
+
+- Booking: from the Act plan ("Bookings, orders, intake & payment links", [source](https://callsphere.ai/pricing)).
+- Calls put through: from the Act plan ("Direct call transfers & follow-up tasks", [source](https://callsphere.ai/pricing)).
+- The software connection: from the Act plan ("CRM updates, staff tasks & support tickets", [source](https://callsphere.ai/pricing)).
+- Urgent calls: from the Orchestrate plan ("Warm transfers, dispatch & on-call escalation", [source](https://callsphere.ai/pricing)).
+
+## Closest ones that cost less for the same month
+
+The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | HubSpot, Zoho CRM, Pipedrive, Google Calendar |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Calendly, Square, HubSpot |
+| [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | Google Calendar, HubSpot, Salesforce |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Calendly, HubSpot, Salesforce |
+| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Calendly, HubSpot, Pipedrive |
+
+## More about CallSphere
+
+### How much does CallSphere cost a year?
+
+CallSphere's lowest published plan, Answer, is $19 a month, $228 a year; billed annually it is $15 a month, $180 a year. At 300 calls a month of about 3 minutes it comes to $154 a month, $1,848 a year. These are its published prices carried over twelve months (callsphere.ai, read Dec 23, 2026); a plan change, an overage or a renewal price can change them.
+
+### Is CallSphere cheaper than other AI receptionists?
+
+At 300 calls a month of about 3 minutes, CallSphere's lowest plan comes to $154 a month on its published prices. Of the 62 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 14 cost less (the lowest, RingReady, $39) and 48 cost more. Across every kind of product, 26 of 101 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CallSphere](https://aireceptionists.cc/receptionists/callsphere/alternatives).
+
+### Is CallSphere or AutomateNexus Voice cheaper?
+
+At 300 calls a month of about 3 minutes, AutomateNexus Voice costs less: $89 a month against $154 for CallSphere, on their published prices (read Dec 23, 2026 and Dec 23, 2026). At another volume the order can change. [AutomateNexus Voice vs CallSphere, side by side](https://aireceptionists.cc/compare/automatenexus-voice-vs-callsphere).
+
+### Is CallSphere or Call Agent AI cheaper?
+
+At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $154 for CallSphere, on their published prices (read Dec 23, 2026 and Dec 8, 2026). At another volume the order can change. [Call Agent AI vs CallSphere, side by side](https://aireceptionists.cc/compare/callagentai-vs-callsphere).
+
+### Does CallSphere have a promo code or discount?
+
+CallSphere publishes no promo code, and we never guess one. What every new customer gets is a 7-day free trial, in its pricing page's words: "7-day free trial on every plan for new customers ($1 card check, refunded right away). Cancel anytime." (callsphere.ai, read Dec 23, 2026). [CallSphere promo code and 7-day free trial](https://aireceptionists.cc/receptionists/callsphere/promo-code).
+
+### Does CallSphere have a free trial?
+
+Yes: CallSphere states a 7-day free trial, and its plans then start at $19 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Is CallSphere HIPAA compliant?
+
+CallSphere says on its own pages that it signs a business associate agreement (BAA). As we read it: "HIPAA deployments with a signed BAA included on Answer, Act, and Orchestrate". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### Does CallSphere handle emergency calls?
+
+CallSphere's own pages say it dispatches the on-call tech when a call is urgent: "Your triage rules decide what pages the on-call and what waits for morning, and the page carries the address and the symptom, not just a callback number". You set what counts as urgent. Test an urgent call at night during the trial before real calls go through it. [What every receptionist does with an emergency call](https://aireceptionists.cc/emergency-calls).
+
+### What does CallSphere integrate with?
+
+CallSphere says it connects to SimplePractice, ServiceTitan, Square, Google Calendar, Calendly, HubSpot, Salesforce, Zoho CRM, Pipedrive, Zendesk, Follow Up Boss, Zapier and 2 more, according to its own pages (read Dec 23, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+
+### What kinds of business is CallSphere for?
+
+CallSphere names 5 trades on its own pages: dental offices, medical practices, HVAC contractors, home service businesses and law firms. It also sells to any small business.
+
+### What are the alternatives to CallSphere?
+
+157 other AI receptionists and answering services serve the same trades or any small business. CallSphere alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for CallSphere, with its trial and any reader offer: [aireceptionists.cc/receptionists/callsphere](https://aireceptionists.cc/receptionists/callsphere). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

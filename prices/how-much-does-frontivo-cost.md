@@ -1,0 +1,97 @@
+# How much does Frontivo.io cost? Every plan and the real monthly bill (December 2026)
+
+**Short answer.** Frontivo.io is an AI receptionist. Its lowest published plan is $99 a month with 120 minutes, and an extra minute costs from $0.35. 300 calls a month of about 3 minutes come to $409 a month on its published prices. Read on frontivo.io, Dec 13, 2026.
+
+## Every plan
+
+| Plan | A month | Included | Each extra |
+| --- | ---: | --- | --- |
+| Phone Lite | $99 | 120 minutes | $0.35 a minute |
+| Phone Only | $199 | 300 minutes | $0.35 a minute |
+| Starter | $299 | 300 minutes | $0.35 a minute |
+| Growth | $549 | 450 minutes | $0.35 a minute |
+| Custom | On request | Minutes and conversations sized to your volume | Not stated |
+
+Prices read on [its own page](https://frontivo.io/pricing), 2026-12-13.
+
+## What a real month comes to
+
+Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fees are not in it.
+
+| Calls a month | The bill | How |
+| ---: | ---: | --- |
+| 100 | $162 | Phone Lite: $99 a month with 120 minutes included, plus 180 extra minutes at $0.35 |
+| 300 | $409 | Phone Only: $199 a month with 300 minutes included, plus 600 extra minutes at $0.35 |
+
+## What costs more
+
+- Booking: from the Starter plan ("Knowledge base, unified inbox, Google or Outlook Calendar, 3 team users", [source](https://frontivo.io/pricing)).
+- The software connection: from the Growth plan ("Zapier, webhooks, API and CRM sync", [source](https://frontivo.io/pricing)).
+
+## Closest ones that cost less for the same month
+
+The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | HubSpot, Pipedrive, GoHighLevel, Google Calendar |
+| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | HubSpot, Cal.com, Google Sheets |
+| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, HubSpot, GoHighLevel, Pipedrive |
+| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Pipedrive, Microsoft Outlook, Slack |
+| [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $349 | Google Calendar, Microsoft Outlook, HubSpot, Pipedrive |
+
+## More about Frontivo.io
+
+### How much does Frontivo.io cost a year?
+
+Frontivo.io's lowest published plan, Phone Lite, is $99 a month, $1,188 a year; billed annually it is $84 a month, $1,008 a year. At 300 calls a month of about 3 minutes it comes to $409 a month, $4,908 a year. These are its published prices carried over twelve months (frontivo.io, read Dec 13, 2026); a plan change, an overage or a renewal price can change them.
+
+### Is Frontivo.io cheaper than other AI receptionists?
+
+At 300 calls a month of about 3 minutes, Frontivo.io's lowest plan comes to $409 a month on its published prices. Of the 71 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 54 cost less (the lowest, RingReady, $39) and 17 cost more. Across every kind of product, 83 of 114 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Frontivo.io](https://aireceptionists.cc/receptionists/frontivo/alternatives).
+
+### Is Frontivo.io or Call Agent AI cheaper?
+
+At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $409 for Frontivo.io, on their published prices (read Dec 13, 2026 and Dec 8, 2026). At another volume the order can change. [Call Agent AI vs Frontivo.io, side by side](https://aireceptionists.cc/compare/callagentai-vs-frontivo).
+
+### Is Frontivo.io or Rosie cheaper?
+
+At 300 calls a month of about 3 minutes, Rosie costs less: $149 a month against $409 for Frontivo.io, on their published prices (read Dec 13, 2026 and Dec 24, 2026). At another volume the order can change. [Frontivo.io vs Rosie, side by side](https://aireceptionists.cc/compare/frontivo-vs-rosie).
+
+### Does Frontivo.io have a promo code or discount?
+
+Frontivo.io publishes no promo code, and we never guess one. What every new customer gets is a 14-day free trial, in its pricing page's words: "14-day free trial with no credit card" (frontivo.io, read Dec 13, 2026). [Frontivo.io promo code and 14-day free trial](https://aireceptionists.cc/receptionists/frontivo/promo-code).
+
+### Does Frontivo.io have a free trial?
+
+Yes: Frontivo.io states a 14-day free trial with no card needed, and its plans then start at $99 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Can I hear Frontivo.io before I buy?
+
+Frontivo.io's site has a demo you can listen to or talk to (frontivo.io, read Dec 13, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
+
+### Is Frontivo.io HIPAA compliant?
+
+Frontivo.io says on its own pages that it does not sign a business associate agreement (BAA): "Frontivo.io does not sign HIPAA business associate agreements (BAAs)". A dental, medical or med spa practice whose calls carry patient information needs a receptionist that signs one. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### Does Frontivo.io handle emergency calls?
+
+Frontivo.io's own pages say it puts the caller through and alerts your on-call person when a call is urgent: "then flags true emergencies and alerts your team right away (live transfer to your on-call number is on every phone plan)." You set what counts as urgent. The plan it names for this: every phone plan. Test an urgent call at night during the trial before real calls go through it. [What every receptionist does with an emergency call](https://aireceptionists.cc/emergency-calls).
+
+### What does Frontivo.io integrate with?
+
+Frontivo.io says it connects to Google Calendar, Microsoft Outlook, Cal.com, Wix Bookings, Calendly, Acuity Scheduling, Square Appointments, Fresha, Vagaro, Mindbody, Jane, Cliniko and 37 more, according to its own pages (read Dec 13, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+
+### What kinds of business is Frontivo.io for?
+
+Frontivo.io names 16 trades on its own pages: dental offices, medical practices, med spas, HVAC contractors, plumbers, electricians, roofers, home service businesses, law firms, salons and spas, veterinary clinics, auto repair shops, real estate agents, property managers, restaurants and insurance agencies. It also sells to any small business.
+
+### What are the alternatives to Frontivo.io?
+
+182 other AI receptionists and answering services serve the same trades or any small business. Frontivo.io alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for Frontivo.io, with its trial and any reader offer: [aireceptionists.cc/receptionists/frontivo](https://aireceptionists.cc/receptionists/frontivo). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

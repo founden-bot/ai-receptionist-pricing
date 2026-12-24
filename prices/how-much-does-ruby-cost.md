@@ -1,0 +1,76 @@
+# How much does Ruby cost? Every plan and the real monthly bill (December 2026)
+
+**Short answer.** Ruby is a live answering service. Its lowest published plan is $255 a month with 50 minutes. Read on ruby.com, Dec 24, 2026.
+
+## Every plan
+
+| Plan | A month | Included | Each extra |
+| --- | ---: | --- | --- |
+| Virtual receptionist 50 minutes | $255 | 50 minutes | Not stated |
+| Virtual receptionist 100 minutes | $405 | 100 minutes | Not stated |
+| Virtual receptionist 200 minutes | $740 | 200 minutes | Not stated |
+| Virtual receptionist 500 minutes | $1,770 | 500 minutes | Not stated |
+
+Prices read on [its own page](https://www.ruby.com/pricing/), 2026-12-24.
+
+## What a real month comes to
+
+Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fees are not in it.
+
+| Calls a month | The bill | How |
+| ---: | ---: | --- |
+| 100 | at most $1,770 | Virtual receptionist 500 minutes: $1,770 a month (500 minutes included). Virtual receptionist 200 minutes ($740) also takes these calls, but the rate for its extra minutes is not published |
+
+## Closest ones with a price you can work out
+
+What 300 calls a month cost at Ruby cannot be worked out from its pages. The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | $299 | Clio, Zoho CRM, Zendesk |
+| [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | Clio, Zapier, MyCase, Rocket Matter |
+| [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) | $530 | Clio, Zoho CRM, Keap |
+| [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Clio, MyCase, Rocket Matter, Zapier |
+| [Posh Virtual Receptionists](https://aireceptionists.cc/receptionists/posh) | $1,755 | Clio |
+
+## More about Ruby
+
+### How much does Ruby cost a year?
+
+Ruby's lowest published plan, Virtual receptionist 50 minutes, is $255 a month, $3,060 a year. These are its published prices carried over twelve months (ruby.com, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
+
+### Does Ruby have a promo code or discount?
+
+Ruby gives a new customer who signs up through our link Up to $150 off the first month, as its own terms state. No code is needed: the offer comes with the link. We do not test offers at checkout, so check that it shows before you pay. [Ruby discount: the terms, and what you pay after it](https://aireceptionists.cc/receptionists/ruby/promo-code).
+
+### Does Ruby have a free trial?
+
+The pages of Ruby we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Is Ruby HIPAA compliant?
+
+Ruby calls itself HIPAA compliant, but the pages we read do not say it signs a business associate agreement (BAA). As we read it: "HIPAA-compliant services available". Ask for the BAA in writing, and which plan it comes with, before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### Does Ruby handle emergency calls?
+
+Ruby's own pages say it puts the caller through when a call is urgent: "From answering FAQs to directing urgent calls, Ruby’s live answering goes beyond standard service to keep you connected and responsive." Test an urgent call at night during the trial before real calls go through it. [What every receptionist does with an emergency call](https://aireceptionists.cc/emergency-calls).
+
+### What does Ruby integrate with?
+
+Ruby says it connects to Clio, Grasshopper, Zapier, Calendly, Google Calendar, FieldPulse, JobNimbus, HubSpot, Salesforce, Follow Up Boss, Lawmatics, Filevine and 11 more, according to its own pages (read Dec 24, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+
+### What kinds of business is Ruby for?
+
+Ruby names 15 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, electricians, roofers, home service businesses, pest control companies, landscaping and lawn care companies, therapists and counselors, chiropractors, law firms, accounting firms, financial advisors and real estate agents. It also sells to any small business.
+
+### What are the alternatives to Ruby?
+
+162 other AI receptionists and answering services serve the same trades or any small business. Ruby alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for Ruby, with its trial and any reader offer: [aireceptionists.cc/receptionists/ruby](https://aireceptionists.cc/receptionists/ruby). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+Some of the links are from our partners. We might earn a commission if you click one.
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.
