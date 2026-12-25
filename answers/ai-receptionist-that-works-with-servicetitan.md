@@ -1,6 +1,6 @@
-# AI receptionists that work with ServiceTitan: 58 compared by monthly bill (December 2026)
+# AI receptionists that work with ServiceTitan: 59 compared by monthly bill (December 2026)
 
-**Short answer.** 58 AI receptionists and answering services say on their own pages that they connect to ServiceTitan, 31 of them directly. For 300 calls a month, the lowest bills among the direct ones are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) ($139), each on a plan that includes the connection. ServiceTitan sells an AI receptionist of its own, Virtual Agent. From $2.75 a call, less at higher volume. It answers incoming calls and books and moves jobs against your live ServiceTitan schedule.
+**Short answer.** 59 AI receptionists and answering services say on their own pages that they connect to ServiceTitan, 31 of them directly. For 300 calls a month, the lowest bills among the direct ones are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($184), each on a plan that includes the connection. ServiceTitan sells an AI receptionist of its own, Virtual Agent. From $2.75 a call, less at higher volume. It answers incoming calls and books and moves jobs against your live ServiceTitan schedule.
 
 ## What each says about ServiceTitan
 
@@ -8,10 +8,10 @@
 | --- | ---: | --- | --- |
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | Direct | "Push qualified leads into ServiceTitan without a CSR." ([source](https://www.ring-ready.com/integrations)) |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Direct | "ServiceTitan CRM" ([source](https://www.withallo.com/partners/connect)) |
-| [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) | $139 | Direct | "We integrate with Google Calendar, Calendly, HousecallPro, ServiceTitan, Jobber, and most popular CRMs." ([source](https://lucrovox.com/pricing)) |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $184 | Direct | "Book jobs, dispatch technicians, and sync customer records with ServiceTitan for HVAC and trades." ([source](https://callsphere.ai/integrations)) |
 | [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | Direct | "ServiceTitan" ([source](https://www.futurocorp.com/about/futuro-agent-tools-and-integrations)) |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $299 | Direct | "the call lands in Jobber, ServiceTitan or Housecall Pro with the summary" ([source](https://www.getnextphone.com/answering-service-for-plumbers)) |
+| [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) | $349 | Direct | "We integrate with Google Calendar, Calendly, HousecallPro, ServiceTitan, Jobber, and most popular CRMs." ([source](https://lucrovox.com/pricing)) |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Direct | "B Boulevard S ServiceTitan HP Housecall Pro J Jobber" ([source](https://buzzwisely.com/integrations)) |
 | [Call Crew](https://aireceptionists.cc/receptionists/call-crew) | $497 | Direct | "AI Answering Service for ServiceTitan Users / Call Crew" ([source](https://callcrewhq.com/integrations/servicetitan)) |
 | [Sameday AI](https://aireceptionists.cc/receptionists/sameday-ai) | $789 | Direct | "Sameday is a Certified ServiceTitan app. On a booked call it writes the customer and the job into ServiceTitan so dispatch and the technician see it without a second entr" ([source](https://sameday.ai/integration/servicetitan)) |
@@ -32,7 +32,7 @@
 | [Revin](https://aireceptionists.cc/receptionists/revin) | Quote only | Direct | "ServiceTitan" ([source](https://revin.ai/)) |
 | [ScheduleBot](https://aireceptionists.cc/receptionists/schedulebot) | Quote only | Direct | "ServiceTitan CRM & field service Books to your dispatch board with job types, business units, and memberships. Native" ([source](https://www.getschedulebot.com/integrations)) |
 
-Also: ServiceTitan Virtual Agent, Synthflow, Trillet Juney, Vendasta AI Receptionist, VoiceValet, ZyraTalk, Leadlock (API), MapleVoice (API), AI-Receptionist.com (Zapier), Aira (Zapier), Frontivo.io (Zapier), InstantResponse.AI (Zapier), OnCrew (Zapier), Ruby (Zapier), Tinylawn (Zapier), AgentZap, Alivo, AnswerFirst, Ask Benny, dolfyn, Go Answer, Hailey, Lippy, Local Call AI, LumiTalk, NeverClosed.AI, Nextiva XBert, Retell AI, ServiceAgent, Sharrk, SignpostAI, Smith.ai and Twine.
+Also: ServiceTitan Virtual Agent, Synthflow, Trillet Juney, Vendasta AI Receptionist, VoiceValet, ZyraTalk, Leadlock (API), MapleVoice (API), AI-Receptionist.com (Zapier), Aira (Zapier), Frontivo.io (Zapier), InstantResponse.AI (Zapier), OnCrew (Zapier), Ruby (Zapier), Tinylawn (Zapier), AgentZap, Alivo, AnswerFirst, Ask Benny, Autocalls, dolfyn, Go Answer, Hailey, Lippy, Local Call AI, LumiTalk, NeverClosed.AI, Nextiva XBert, Retell AI, ServiceAgent, Sharrk, SignpostAI, Smith.ai and Twine.
 
 ## Before you pay
 
@@ -42,7 +42,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/servicetitan]
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-24. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-25. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

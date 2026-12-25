@@ -2,6 +2,38 @@
 
 Published by [AIreceptionists.cc](https://aireceptionists.cc). Pages read 2026-11-30 to 2026-12-25. License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). DOI: https://doi.org/10.5281/zenodo.24715553.
 
+## What an AI receptionist costs, by business and calls a month
+
+US dollars a month. Each cell is the lowest published bill and whose it is, then the middle of all published bills. A bill is the vendor's cheapest plan that covers the calls at 3 minutes each, with extra use at the rate it prints and any base plan it needs. Counted for a trade: the AI receptionists that name it on their own pages. For clinics (dental offices, medical practices, med spas) every bill is for a plan that comes with a signed HIPAA agreement (BAA).
+
+| Business | 100 calls | 300 calls | 500 calls | 1,000 calls |
+|---|---|---|---|---|
+| [Dental offices](https://aireceptionists.cc/cost/dental-offices) | $49 (AutomateNexus Voice), middle $200 | $89 (AutomateNexus Voice), middle $296 | $140 (Allo AI Receptionist), middle $375 | $140 (Allo AI Receptionist), middle $559 |
+| [Medical practices](https://aireceptionists.cc/cost/medical-practices) | $49 (AutomateNexus Voice), middle $173 | $89 (AutomateNexus Voice), middle $278 | $140 (Allo AI Receptionist), middle $382 | $140 (Allo AI Receptionist), middle $719 |
+| [Med spas](https://aireceptionists.cc/cost/med-spas) | $64 (CallSphere), middle $218 | $140 (Allo AI Receptionist), middle $271 | $140 (Allo AI Receptionist), middle $278 | $140 (Allo AI Receptionist), middle $398 |
+| [Law firms](https://aireceptionists.cc/cost/law-firms) | $30 (SkipCalls), middle $107 | $39 (RingReady), middle $215 | $39 (RingReady), middle $300 | $39 (RingReady), middle $531 |
+| [HVAC contractors](https://aireceptionists.cc/cost/hvac) | $30 (SkipCalls), middle $129 | $39 (RingReady), middle $257 | $39 (RingReady), middle $342 | $39 (RingReady), middle $590 |
+| [Plumbers](https://aireceptionists.cc/cost/plumbers) | $30 (SkipCalls), middle $122 | $39 (RingReady), middle $259 | $39 (RingReady), middle $339 | $39 (RingReady), middle $600 |
+| [Electricians](https://aireceptionists.cc/cost/electricians) | $30 (SkipCalls), middle $124 | $39 (RingReady), middle $262 | $39 (RingReady), middle $344 | $39 (RingReady), middle $579 |
+| [Roofers](https://aireceptionists.cc/cost/roofers) | $30 (SkipCalls), middle $120 | $39 (RingReady), middle $256 | $39 (RingReady), middle $305 | $39 (RingReady), middle $566 |
+| [Contractors and remodelers](https://aireceptionists.cc/cost/contractors) | $30 (SkipCalls), middle $120 | $39 (RingReady), middle $221 | $39 (RingReady), middle $305 | $39 (RingReady), middle $566 |
+| [Real estate agents](https://aireceptionists.cc/cost/real-estate) | $30 (SkipCalls), middle $115 | $39 (RingReady), middle $215 | $39 (RingReady), middle $300 | $39 (RingReady), middle $579 |
+| [Property managers](https://aireceptionists.cc/cost/property-management) | $30 (SkipCalls), middle $114 | $39 (RingReady), middle $199 | $39 (RingReady), middle $300 | $39 (RingReady), middle $566 |
+| [Veterinary clinics](https://aireceptionists.cc/cost/veterinary-clinics) | $30 (SkipCalls), middle $120 | $39 (RingReady), middle $265 | $39 (RingReady), middle $309 | $39 (RingReady), middle $609 |
+| [Salons and spas](https://aireceptionists.cc/cost/salons) | $30 (SkipCalls), middle $118 | $39 (RingReady), middle $211 | $39 (RingReady), middle $300 | $39 (RingReady), middle $550 |
+| [Auto repair shops](https://aireceptionists.cc/cost/auto-repair-shops) | $30 (SkipCalls), middle $120 | $39 (RingReady), middle $253 | $39 (RingReady), middle $309 | $39 (RingReady), middle $630 |
+| [Restaurants](https://aireceptionists.cc/cost/restaurants) | $30 (SkipCalls), middle $134 | $50 (SkipCalls), middle $249 | $90 (Allo AI Receptionist), middle $319 | $90 (Allo AI Receptionist), middle $579 |
+| [Insurance agencies](https://aireceptionists.cc/cost/insurance-agencies) | $30 (SkipCalls), middle $117 | $39 (RingReady), middle $227 | $39 (RingReady), middle $299 | $39 (RingReady), middle $531 |
+
+For any business:
+
+- [100 calls a month](https://aireceptionists.cc/cost/100-calls-a-month): With an AI receptionist, 100 calls of about 3 minutes cost from $30 a month (SkipCalls), and the middle of 134 published bills is $149. With booking, urgent calls put through and texts on one plan it starts at $30 (SkipCalls), and with a signed HIPAA agreement at $49 (AutomateNexus Voice). Where people answer, the same calls start at $374 (Signius Communications).
+- [200 calls a month](https://aireceptionists.cc/cost/200-calls-a-month): With an AI receptionist, 200 calls of about 3 minutes cost from $30 a month (SkipCalls), and the middle of 132 published bills is $221. With booking, urgent calls put through and texts on one plan it starts at $30 (SkipCalls), and with a signed HIPAA agreement at $59 (AutomateNexus Voice). Where people answer, the same calls start at $749 (Signius Communications).
+- [300 calls a month](https://aireceptionists.cc/cost/300-calls-a-month): With an AI receptionist, 300 calls of about 3 minutes cost from $39 a month (RingReady), and the middle of 130 published bills is $269. That lowest plan prints no number of calls it stops at. On one that says how much use is included it starts at $49 (Jodie). With booking, urgent calls put through and texts on one plan it starts at $50 (SkipCalls), and with a signed HIPAA agreement at $89 (AutomateNexus Voice). Where people answer, the same calls start at $1,124 (Signius Communications).
+- [500 calls a month](https://aireceptionists.cc/cost/500-calls-a-month): With an AI receptionist, 500 calls of about 3 minutes cost from $39 a month (RingReady), and the middle of 122 published bills is $354. That lowest plan prints no number of calls it stops at. On one that says how much use is included it starts at $49 (Jodie). With booking, urgent calls put through and texts on one plan it starts at $70 (Clara), and with a signed HIPAA agreement at $140 (Allo AI Receptionist). Where people answer, the same calls start at $1,844 (Specialty Answering Service).
+- [1,000 calls a month](https://aireceptionists.cc/cost/1000-calls-a-month): With an AI receptionist, 1,000 calls of about 3 minutes cost from $39 a month (RingReady), and the middle of 113 published bills is $579. That lowest plan prints no number of calls it stops at. On one that says how much use is included it starts at $49 (Jodie). With booking, urgent calls put through and texts on one plan it starts at $70 (Clara), and with a signed HIPAA agreement at $140 (Allo AI Receptionist). Where people answer, the same calls start at $3,524 (Specialty Answering Service).
+- [2,000 calls a month](https://aireceptionists.cc/cost/2000-calls-a-month): With an AI receptionist, 2,000 calls of about 3 minutes cost from $39 a month (RingReady), and the middle of 110 published bills is $1,189. That lowest plan prints no number of calls it stops at. On one that says how much use is included it starts at $450 (NeverClosed.AI). With booking, urgent calls put through and texts on one plan it starts at $70 (Clara), and with a signed HIPAA agreement at $140 (Allo AI Receptionist). Where people answer, the same calls start at $6,839 (Specialty Answering Service).
+
 ## Key Market Findings
 
 - **Vendors benchmarked:** 268 AI receptionists, hybrid AI+human services, live answering services, and phone-system AI add-ons
@@ -287,7 +319,7 @@ Published monthly costs at 300 calls/month (3 minutes/call) for legacy live and 
 | [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) | AI receptionist | $39/mo | $69 | $99 | $0.33 | $99 | $99 | 30d | - | 2026-12-01 |
 | [iZee AI](https://aireceptionists.cc/receptionists/izee-ai) | AI receptionist | $49/mo | $124 | $324 | $1.08 | $549 | $1,149 | - | - | 2026-12-21 |
 | [Jobber Receptionist](https://aireceptionists.cc/receptionists/jobber-receptionist) | Built into practice software | $148/mo | $148 | $306 | $1.02 | $464 | $499 | - | - | 2026-12-23 |
-| [Jodie](https://aireceptionists.cc/receptionists/jodie) | AI receptionist | $49/mo | $49 | $49 | $0.16 | $49 | $49 | 7d | - | 2026-12-23 |
+| [Jodie](https://aireceptionists.cc/receptionists/jodie) | AI receptionist | $49/mo | $49 | $49 | $0.16 | $49 | $49 | 7d | - | 2026-12-25 |
 | [Juryo](https://aireceptionists.cc/receptionists/juryo) | AI receptionist | Quote | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-12-24 |
 | [JustCall](https://aireceptionists.cc/receptionists/justcall) | Phone system with AI add-on | $0.99/min | Not stated | Not stated | - | Not stated | Not stated | 14d | - | 2026-11-30 |
 | [Kate by Markate](https://aireceptionists.cc/receptionists/markate-kate) | Built into practice software | $49.95/mo | $150 | $350 | $1.17 | $550 | $1,050 | 14d | - | 2026-12-08 |
@@ -369,7 +401,7 @@ Published monthly costs at 300 calls/month (3 minutes/call) for legacy live and 
 | [Ringly](https://aireceptionists.cc/receptionists/ringly) | AI receptionist | $99/mo | $199 | $597 | $1.99 | $995 | $1,990 | - | - | 2026-12-08 |
 | [Ringmere](https://aireceptionists.cc/receptionists/ringmere) | AI receptionist | $63/mo | $111 | $303 | $1.01 | $495 | $916 | 7d | - | 2026-12-24 |
 | [RingOperator](https://aireceptionists.cc/receptionists/ringoperator) | AI receptionist | $25/mo | $75 | $180 | $0.60 | $300 | $450 | 30d | - | 2026-12-24 |
-| [RingReady](https://aireceptionists.cc/receptionists/ringready) | AI receptionist | $39/mo | $39 | $39 | $0.13 | $39 | $39 | 7d | - | 2026-12-08 |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | AI receptionist | $39/mo | $39 | $39 | $0.13 | $39 | $39 | 7d | - | 2026-12-25 |
 | [Ringzy AI](https://aireceptionists.cc/receptionists/ringzy-ai) | AI receptionist | $39/mo | $64 | $179 | $0.60 | $299 | $449 | 7d | - | 2026-12-23 |
 | [Rondah](https://aireceptionists.cc/receptionists/rondah) | AI receptionist | $600/mo | Not stated | Not stated | - | Not stated | Not stated | 30d | Yes | 2026-12-20 |
 | [Roof AI Lead Recovery](https://aireceptionists.cc/receptionists/roof-ai-lead-recovery) | AI receptionist | $199/mo | Not stated | Not stated | - | Not stated | Not stated | 14d | - | 2026-12-17 |

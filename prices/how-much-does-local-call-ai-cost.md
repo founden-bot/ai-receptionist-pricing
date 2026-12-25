@@ -56,7 +56,7 @@ At 300 calls a month of about 3 minutes, Upfirst costs less: $160 a month agains
 
 ### Is Local Call AI or RingReady cheaper?
 
-At 300 calls a month of about 3 minutes, RingReady costs less: $39 a month against $525 for Local Call AI, on their published prices (read Nov 30, 2026 and Dec 8, 2026). At another volume the order can change. [Local Call AI vs RingReady, side by side](https://aireceptionists.cc/compare/local-call-ai-vs-ringready).
+At 300 calls a month of about 3 minutes, RingReady costs less: $39 a month against $525 for Local Call AI, on their published prices (read Nov 30, 2026 and Dec 25, 2026). At another volume the order can change. [Local Call AI vs RingReady, side by side](https://aireceptionists.cc/compare/local-call-ai-vs-ringready).
 
 ### Does Local Call AI have a free trial?
 

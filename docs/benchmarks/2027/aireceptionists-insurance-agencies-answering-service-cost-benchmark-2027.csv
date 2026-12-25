@@ -1,25 +1,26 @@
 trade,service,kind,names_trade,usd_100_calls,usd_300_calls,usd_1000_calls,plan_at_300_calls,trial,books_appointments,live_transfer,prices_read_on,page
-insurance-agencies,Jodie,AI receptionist,yes,49,49,49,Basic,7 days free,yes,yes,2026-12-08,https://aireceptionists.cc/receptionists/jodie
-insurance-agencies,Beside,Phone system with AI add-on,yes,99,99,99,Beside Phone Unlimited,7 days free,yes,yes,2026-12-01,https://aireceptionists.cc/receptionists/beside
+insurance-agencies,RingReady,AI receptionist,yes,39,39,39,Professional,7 days free,,,2026-12-25,https://aireceptionists.cc/receptionists/ringready
+insurance-agencies,Clara,AI receptionist,yes,39.99,39.99,39.99,Clara,7 days free,yes,yes,2026-12-22,https://aireceptionists.cc/receptionists/clara
+insurance-agencies,Jodie,AI receptionist,yes,49,49,49,Basic,7 days free,yes,yes,2026-12-25,https://aireceptionists.cc/receptionists/jodie
+insurance-agencies,SkipCalls,AI receptionist,yes,29.99,49.99,509,PRO,7 days free,yes,yes,2026-12-16,https://aireceptionists.cc/receptionists/skipcalls
+insurance-agencies,MooseCRM,AI receptionist,yes,69,69,,Starter,,yes,yes,2026-12-22,https://aireceptionists.cc/receptionists/moosecrm
+insurance-agencies,Allo AI Receptionist,Phone system with AI add-on,yes,90,90,90,"AI Receptionist (add-on, per agent)",3 days free,yes,yes,2026-12-22,https://aireceptionists.cc/receptionists/allo
 insurance-agencies,Call Agent AI,AI receptionist,yes,120,144,390.1,Phone Growth,7 days free,yes,yes,2026-12-08,https://aireceptionists.cc/receptionists/callagentai
-insurance-agencies,Rosie,AI receptionist,yes,149,149,,Scale,7 days free,yes,yes,2026-11-30,https://aireceptionists.cc/receptionists/rosie
-insurance-agencies,Upfirst,AI receptionist,yes,69.95,159.95,579,Pro,14 days free,yes,yes,2026-11-30,https://aireceptionists.cc/receptionists/upfirst
-insurance-agencies,Marlie AI,AI receptionist,yes,66.5,199,649,Pro,14 days free,yes,yes,2026-12-01,https://aireceptionists.cc/receptionists/marlie-ai
-insurance-agencies,Zeeg,AI receptionist,yes,119,239,599,Package M,14 days free,yes,yes,2026-12-08,https://aireceptionists.cc/receptionists/zeeg
-insurance-agencies,Go Answer,AI + human receptionists,yes,149,299,999,Scale (AI receptionist),14 days free,yes,yes,2026-12-08,https://aireceptionists.cc/receptionists/go-answer
-insurance-agencies,VoiceFleet,AI receptionist,yes,99,299,,Growth,"7 days, $19",yes,yes,2026-12-08,https://aireceptionists.cc/receptionists/voicefleet
-insurance-agencies,Nextiva XBert,Phone system with AI add-on,yes,115,313,1006,XBert Premium,14 days free,yes,yes,2026-11-30,https://aireceptionists.cc/receptionists/nextiva
-insurance-agencies,CloudTalk AI Receptionist,Phone system with AI add-on,yes,349,349,,"AI Specialist: 1,000 minutes",14 days free,yes,yes,2026-12-01,https://aireceptionists.cc/receptionists/cloudtalk
-insurance-agencies,Dialzara,AI receptionist,yes,135,349,1049,Business Elite,7 days free,yes,yes,2026-11-30,https://aireceptionists.cc/receptionists/dialzara
+insurance-agencies,Quo Sona,Phone system with AI add-on,yes,68,145.5,398,Sona credits Tier 4,7 days free,,yes,2026-11-30,https://aireceptionists.cc/receptionists/quo
+insurance-agencies,Rosie,AI receptionist,yes,149,149,,Scale,7 days free,yes,yes,2026-12-24,https://aireceptionists.cc/receptionists/rosie
+insurance-agencies,CallSphere,AI receptionist,yes,64,154,469,Answer,7 days free,yes,yes,2026-12-23,https://aireceptionists.cc/receptionists/callsphere
+insurance-agencies,Zeeg,AI receptionist,yes,71.5,156.5,484,Package S,,yes,yes,2026-12-24,https://aireceptionists.cc/receptionists/zeeg
+insurance-agencies,Aira,AI receptionist,yes,69.95,159.95,579,Pro,,yes,yes,2026-12-08,https://aireceptionists.cc/receptionists/aira
 insurance-agencies,ReceptionHQ,AI + human receptionists,no,90,270,2015,MyAI Receptionist 300,7 days free,yes,yes,2026-12-10,https://aireceptionists.cc/receptionists/receptionhq
-insurance-agencies,Smith.ai,AI + human receptionists,yes,212.5,500,2019,AI-first Pro (300 calls),,yes,yes,2026-11-30,https://aireceptionists.cc/receptionists/smith-ai
+insurance-agencies,Go Answer,AI + human receptionists,yes,149,299,999,Scale (AI receptionist),14 days free,yes,yes,2026-12-08,https://aireceptionists.cc/receptionists/go-answer
+insurance-agencies,Smith.ai,AI + human receptionists,yes,212.5,500,2019,AI-first Pro (300 calls),,yes,yes,2026-12-21,https://aireceptionists.cc/receptionists/smith-ai
 insurance-agencies,Moneypenny,AI + human receptionists,no,199,529.5,1620,AI Receptionist 250 calls,,yes,yes,2026-12-08,https://aireceptionists.cc/receptionists/moneypenny
-insurance-agencies,Answering Service Care,AI + human receptionists,no,210,585,1950,AI Enterprise,,,,2026-12-01,https://aireceptionists.cc/receptionists/answering-service-care
-insurance-agencies,Signius Communications,Live answering service,no,373.75,1123.75,3748.75,Premier,,yes,yes,2026-12-08,https://aireceptionists.cc/receptionists/signius
+insurance-agencies,Answering Service Care,AI + human receptionists,no,210,585,1950,AI Enterprise,30 days free,yes,yes,2026-12-24,https://aireceptionists.cc/receptionists/answering-service-care
+insurance-agencies,Signius Communications,Live answering service,no,373.75,1123.75,3748.75,Premier,7 days free,yes,yes,2026-12-08,https://aireceptionists.cc/receptionists/signius
 insurance-agencies,MAP Communications,Live answering service,no,403,1161,3849,Premium,7 days free,yes,yes,2026-12-08,https://aireceptionists.cc/receptionists/map-communications
 insurance-agencies,Specialty Answering Service,Live answering service,no,384.2,1185,3524,500 Minute,14 days free,yes,yes,2026-12-08,https://aireceptionists.cc/receptionists/specialty-answering-service
+insurance-agencies,Abby Connect,AI + human receptionists,no,492,1348,4140,Professional (its AI answers),14 days free,yes,yes,2026-12-22,https://aireceptionists.cc/receptionists/abby-connect
 insurance-agencies,PATLive,Live answering service,no,479,1475,4299,Live Call Answering: 500 minutes,14 days free,yes,yes,2026-12-01,https://aireceptionists.cc/receptionists/patlive
-insurance-agencies,Davinci Virtual,Live answering service,no,566.5,1616.5,5291.5,Business 50,,yes,yes,2026-12-08,https://aireceptionists.cc/receptionists/davinci-virtual
+insurance-agencies,Davinci Virtual,Live answering service,yes,566.5,1616.5,5291.5,Business 50,,yes,yes,2026-12-08,https://aireceptionists.cc/receptionists/davinci-virtual
 insurance-agencies,Posh Virtual Receptionists,AI + human receptionists,yes,630,1755,5700,Lavish AI (mixed minutes),7 days free,yes,yes,2026-12-08,https://aireceptionists.cc/receptionists/posh
-insurance-agencies,Abby Connect,AI + human receptionists,no,1380,,,,14 days free,yes,yes,2026-11-30,https://aireceptionists.cc/receptionists/abby-connect
-insurance-agencies,Ruby,Live answering service,no,1725,,,,,yes,,2026-11-30,https://aireceptionists.cc/receptionists/ruby
+insurance-agencies,Ruby,Live answering service,yes,1770,,,,,yes,yes,2026-12-24,https://aireceptionists.cc/receptionists/ruby

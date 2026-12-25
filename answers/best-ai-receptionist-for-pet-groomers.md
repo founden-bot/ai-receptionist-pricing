@@ -21,7 +21,7 @@ A groomer's calls are owners booking or moving a groom, asking what a breed cost
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $67 | $199 | $399 | Yes | Square Appointments, Google Calendar, Calendly |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | $199 | $199 | Yes | Square Appointments, Google Calendar, Calendly |
 | [Voka AI](https://aireceptionists.cc/receptionists/voka-ai) | $89 | $203 | $337 | Yes | Square Appointments, Google Calendar, Calendly |
-| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $124 | $274 | $499 | Yes | Google Calendar, Zapier |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $114 | $264 | $489 | Yes | Google Calendar, Zapier |
 | [Ringmere](https://aireceptionists.cc/receptionists/ringmere) | $111 | $303 | $591 | Yes | Google Calendar |
 
 7 more have a published price. 3 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/pet-groomers](https://aireceptionists.cc/for/pet-groomers).
@@ -31,7 +31,7 @@ A groomer's calls are owners booking or moving a groom, asking what a breed cost
 The bill for 300 calls a month on the cheapest plan with that connection, direct connections only.
 
 - **Square Appointments:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150), [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160) and [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199), and 12 more.
-- **Google Calendar:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99), and 62 more.
+- **Google Calendar:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99), and 63 more.
 - **Calendly:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99) and [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) ($99), and 28 more.
 - **Zapier:** [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) ($69) and [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), and 25 more.
 
@@ -44,7 +44,7 @@ The bill for 300 calls a month on the cheapest plan with that connection, direct
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-24. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-25. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

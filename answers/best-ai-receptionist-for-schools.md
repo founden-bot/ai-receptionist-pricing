@@ -30,8 +30,8 @@ A school office's calls are parents reporting an absence or asking about pickup,
 
 The bill for 300 calls a month on the cheapest plan with that connection, direct connections only.
 
-- **Google Calendar:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99), and 62 more.
-- **Microsoft Outlook:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) ($99) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($99), and 33 more.
+- **Google Calendar:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99), and 63 more.
+- **Microsoft Outlook:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) ($99) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($99), and 34 more.
 
 ## What to ask before you sign
 
@@ -42,7 +42,7 @@ The bill for 300 calls a month on the cheapest plan with that connection, direct
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-24. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-25. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

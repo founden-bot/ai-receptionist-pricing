@@ -1,6 +1,6 @@
-# AI receptionists that work with Make: 44 compared by monthly bill (December 2026)
+# AI receptionists that work with Make: 45 compared by monthly bill (December 2026)
 
-**Short answer.** 44 AI receptionists and answering services say on their own pages that they connect to Make, 16 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160), each on a plan that includes the connection.
+**Short answer.** 45 AI receptionists and answering services say on their own pages that they connect to Make, 16 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160), each on a plan that includes the connection.
 
 ## What each says about Make
 
@@ -18,12 +18,12 @@
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "Make (Integromat) Visual automation platform." ([source](https://agentzap.ai/integrations)) |
 | [Bland AI](https://aireceptionists.cc/receptionists/bland-ai) | $126 | Direct | "Zapier Automation Make Automation Pipedream Automation" ([source](https://www.bland.ai/integrations)) |
 | [ElevenLabs Agents](https://aireceptionists.cc/receptionists/elevenlabs-agents) | $72 | Direct | "Make Empower your AI voice agents to orchestrate complex workflows across any system through natural conversation" ([source](https://elevenlabs.io/agents/integrations)) |
-| [Millis AI](https://aireceptionists.cc/receptionists/millis-ai) | $18 | Direct | "Integrate with Make.com for seamless automation." ([source](https://www.millis.ai)) |
+| [Millis AI](https://aireceptionists.cc/receptionists/millis-ai) | Quote only | Direct | "Integrate with Make.com for seamless automation." ([source](https://www.millis.ai)) |
 | [Retell AI](https://aireceptionists.cc/receptionists/retell-ai) | $63 | Direct | "Integrations Overview Make Twilio Vonage Go High Level n8n Hubspot" ([source](https://www.retellai.com/integrations)) |
 | [Sonant AI](https://aireceptionists.cc/receptionists/sonant-ai) | Quote only | Direct | "Automation Zapier Make n8n View all integrations" ([source](https://www.sonant.ai/integrations)) |
 | [WeLoveJoe (Joe)](https://aireceptionists.cc/receptionists/welovejoe) | Quote only | Direct | "Joe starts your Make scenarios with clean, structured data from the conversation, so anything downstream just works." ([source](https://welovejoe.com/integration)) |
 
-Also: Call Agent AI (API), Frontivo.io (API), MapleVoice (API), Property Answer AI (API), AI-Receptionist.com (Zapier), Allo AI Receptionist (Zapier), Bigly Sales (Zapier), CallSphere (Zapier), CaseGen.ai (Zapier), CloudTalk AI Receptionist (Zapier), LeadTruffle (Zapier), Lexidesk (Zapier), Lippy (Zapier), Marlie AI (Zapier), MooseCRM (Zapier), My AI Front Desk (Zapier), NextPhone (Zapier), NuTalk (Zapier), OnCrew (Zapier), Quo Sona (Zapier), Sharrk (Zapier), Smith.ai (Zapier), Synthflow (Zapier), Ask Benny, EverAnswer, OnceHub, Open.cx and Voicecon.
+Also: Call Agent AI (API), Frontivo.io (API), MapleVoice (API), Property Answer AI (API), AI-Receptionist.com (Zapier), Allo AI Receptionist (Zapier), Bigly Sales (Zapier), CallSphere (Zapier), CaseGen.ai (Zapier), CloudTalk AI Receptionist (Zapier), LeadTruffle (Zapier), Lexidesk (Zapier), Lippy (Zapier), Marlie AI (Zapier), MooseCRM (Zapier), My AI Front Desk (Zapier), NextPhone (Zapier), NuTalk (Zapier), OnCrew (Zapier), Quo Sona (Zapier), Sharrk (Zapier), Smith.ai (Zapier), Synthflow (Zapier), Ask Benny, Autocalls, EverAnswer, OnceHub, Open.cx and Voicecon.
 
 ## Before you pay
 
@@ -33,7 +33,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/make](https:/
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-24. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-25. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

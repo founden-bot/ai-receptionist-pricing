@@ -1,6 +1,6 @@
 # Best AI receptionist for pressure washing companies: real monthly bills compared (December 2026)
 
-**Short answer.** 117 AI receptionists and answering services say on their own pages that they serve pressure washing companies. For 300 calls a month, the lowest bills are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Clara](https://aireceptionists.cc/receptionists/clara) ($40) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49). If your bookings live in Workiz, start with the ones that connect to it directly: [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149), [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149) and [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, OrangeChat scored 95, VoiceFleet scored 95 and Reception scored 88 of 100.
+**Short answer.** 119 AI receptionists and answering services say on their own pages that they serve pressure washing companies. For 300 calls a month, the lowest bills are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Clara](https://aireceptionists.cc/receptionists/clara) ($40) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49). If your bookings live in Workiz, start with the ones that connect to it directly: [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149), [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149) and [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, OrangeChat scored 95, VoiceFleet scored 95 and Reception scored 88 of 100.
 
 Pressure washing calls are quote requests for a driveway, a deck, a house or a storefront, mostly in spring and summer, and they come in while the crew is out with the wand running. A fast quote wins the job.
 
@@ -17,23 +17,23 @@ Pressure washing calls are quote requests for a driveway, a deck, a house or a s
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | $90 | $90 | A wider trade | Jobber, ServiceTitan |
 | [EverAnswer](https://aireceptionists.cc/receptionists/everanswer) | $49 | $99 | $173 | Yes |  |
 | [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | $99 | $99 | A wider trade |  |
-| [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) | $139 | $139 | $349 | A wider trade | Jobber, Housecall Pro, ServiceTitan |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $120 | $144 | $234 | A wider trade | Jobber |
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $68 | $146 | $218 | A wider trade | Housecall Pro |
 | [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $74 | $149 | $349 | A wider trade | Workiz, Housecall Pro |
 | [OrangeChat](https://aireceptionists.cc/receptionists/orangechat) | $74 | $149 | $299 | A wider trade |  |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | $149 | $299 | A wider trade | Workiz, Jobber, Housecall Pro |
+| [Virtual Reception](https://aireceptionists.cc/receptionists/virtual-reception-ai) | $149 | $149 | $299 | A wider trade |  |
 
-56 more have a published price. 46 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/pressure-washing](https://aireceptionists.cc/for/pressure-washing).
+56 more have a published price. 48 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/pressure-washing](https://aireceptionists.cc/for/pressure-washing).
 
 ## By the software you already use
 
 The bill for 300 calls a month on the cheapest plan with that connection, direct connections only.
 
 - **Workiz:** [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149), [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299) and [FixCall AI](https://aireceptionists.cc/receptionists/fixcall-ai) ($449), and 4 more.
-- **Jobber:** [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) ($139), and 21 more.
-- **Housecall Pro:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) ($139), [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146) and [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149), and 14 more.
-- **ServiceTitan:** [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) ($139) and [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($184), and 7 more.
+- **Jobber:** [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), and 21 more.
+- **Housecall Pro:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146), [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149) and [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), and 14 more.
+- **ServiceTitan:** [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($184) and [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200), and 7 more.
 - **FieldPulse:** [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199), [Call Crew](https://aireceptionists.cc/receptionists/call-crew) ($497), [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633) and [Sameday AI](https://aireceptionists.cc/receptionists/sameday-ai) ($789), and 1 more.
 
 ## What to ask before you sign
@@ -45,7 +45,7 @@ The bill for 300 calls a month on the cheapest plan with that connection, direct
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-24. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-25. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

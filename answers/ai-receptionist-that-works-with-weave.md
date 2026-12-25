@@ -1,6 +1,6 @@
 # AI receptionists that work with Weave: 5 compared by monthly bill (December 2026)
 
-**Short answer.** 5 AI receptionists and answering services say on their own pages that they connect to Weave, 1 of them directly. For 300 calls a month, the lowest bills are [Hailey](https://aireceptionists.cc/receptionists/hailey) ($299), [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450) and [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) ($995), each on a plan that includes the connection. Weave sells an AI receptionist of its own, Weave AI Receptionist. Quoted by its sales team, on top of a Weave plan. It answers calls and texts and books appointments for dental, medical and optometry offices. Weave calls it early access, and veterinary offices join a waitlist.
+**Short answer.** 5 AI receptionists and answering services say on their own pages that they connect to Weave, 1 of them directly. For 300 calls a month, the lowest bills are [Hailey](https://aireceptionists.cc/receptionists/hailey) ($299), [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450) and [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) ($679), each on a plan that includes the connection. Weave sells an AI receptionist of its own, Weave AI Receptionist. Quoted by its sales team, on top of a Weave plan. It answers calls and texts and books appointments for dental, medical and optometry offices. Weave calls it early access, and veterinary offices join a waitlist.
 
 ## What each says about Weave
 
@@ -8,7 +8,7 @@
 | --- | ---: | --- | --- |
 | [Hailey](https://aireceptionists.cc/receptionists/hailey) | $299 | Not said how | "Weave" ([source](https://www.usehailey.com/ai-receptionist/dental)) |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Not said how | "Patient communication and booking workflows alongside Weave." ([source](https://www.lippy.ai/integrations)) |
-| [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $995 | Direct | "MedReception AI integrates with Weave and syncs with your Weave phone system." ([source](https://www.medreception.ai/emr/weave-hub)) |
+| [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $679 | Direct | "MedReception AI integrates with Weave and syncs with your Weave phone system." ([source](https://www.medreception.ai/emr/weave-hub)) |
 
 Also: AutoRev and PupPilot.
 
@@ -20,7 +20,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/weave](https:
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-24. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-25. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

@@ -1,6 +1,6 @@
-# AI receptionists that work with GoHighLevel: 60 compared by monthly bill (December 2026)
+# AI receptionists that work with GoHighLevel: 62 compared by monthly bill (December 2026)
 
-**Short answer.** 60 AI receptionists and answering services say on their own pages that they connect to GoHighLevel, 41 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($99), each on a plan that includes the connection. GoHighLevel (HighLevel) sells an AI receptionist of its own, Voice AI. By use, or in an AI Employee plan: $50 a month covers 100 minutes, $97 covers unlimited minutes under fair use. Phone charges come on top. Its voice agents answer calls, ask about the lead and book the appointment. You or your agency build and test the agent yourselves.
+**Short answer.** 62 AI receptionists and answering services say on their own pages that they connect to GoHighLevel, 43 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($99), each on a plan that includes the connection. GoHighLevel (HighLevel) sells an AI receptionist of its own, Voice AI. By use, or in an AI Employee plan: $50 a month covers 100 minutes, $97 covers unlimited minutes under fair use. Phone charges come on top. Its voice agents answer calls, ask about the lead and book the appointment. You or your agency build and test the agent yourselves.
 
 ## What each says about GoHighLevel
 
@@ -16,7 +16,7 @@
 | [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) | $239 | Direct | "Log every CloudTalk call in GoHighLevel automatically. Calls, tags and agent notes land on the right contact, so your team always sees the full story." ([source](https://www.cloudtalk.io/integrations/)) |
 | [Aircall AI Receptionist](https://aireceptionists.cc/receptionists/aircall) | $250 | Direct | "HighLevel CRM HighLevel is an all-in-one CRM and marketing platform for agencies and service businesses" ([source](https://aircall.io/integrations)) |
 | [Leadlock](https://aireceptionists.cc/receptionists/leadlock) | $259 | Direct | "GoHighLevel, Cal.com, Square Appointments, Jobber, Calendly, Pipedrive, Zoho CRM, ServiceM8, Clio, NexHealth and Housecall Pro work out of the box." ([source](https://www.leadlock.ai/about)) |
-| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | Direct | "Native GoHighLevel sync for agencies running outreach and nurture in HighLevel." ([source](https://www.myaifrontdesk.com/integrations)) |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | Direct | "Native GoHighLevel sync for agencies running outreach and nurture in HighLevel." ([source](https://www.myaifrontdesk.com/integrations)) |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Direct | "Bring GoHighLevel contacts, deals, appointments, and conversations into NEXT so your team and XBert AI book and track work from one place." ([source](https://www.nextiva.com/integrations)) |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $299 | Direct | "GoHighLevel AI Receptionist Integration: Calls Into Contacts" ([source](https://www.getnextphone.com/integrations/gohighlevel)) |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Direct | "Zapier, webhooks, and our API. Slack HubSpot Google Calendar Stripe Calendly ServiceTitan Zapier Salesforce GoHighLevel Sheets" ([source](https://buzzwisely.com/)) |
@@ -32,7 +32,7 @@
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "GoHighLevel CRM & Sales" ([source](https://www.abby.com/integrations)) |
 | [Alivo](https://aireceptionists.cc/receptionists/alivo) | Quote only | Direct | "Yes, if you use JobNimbus, Housecall Pro, Jobber, Leap, BuilderPrime, CenterPoint Connect, Contractors Cloud, Daylite, Field Flow, GoHighLevel, improveit 360, RoofLink or" ([source](https://www.alivo.ai/)) |
 
-Also: AnswerFirst, Botpress Voice, Clerx, Goodcall, JustCall, Keragon, KickCall, KrispCall, Lexidesk, Lindy, Lucent, LumiTalk, PupPilot, Retell AI, Synthflow, Trillet Juney, MapleVoice (API), ZenOp (API), AI-Receptionist.com (Zapier), Aira (Zapier), InstantResponse.AI (Zapier), Marlie AI (Zapier), OnCrew (Zapier), Ask Benny, Call Agent AI, Dapta, Dextr AI, dolfyn, echowin, Evoriqa, Newo.ai, SEEB AI, Sharrk, Viva AI and Voicecon.
+Also: AnswerFirst, Autocalls, Botpress Voice, Clerx, Goodcall, JustCall, Keragon, KickCall, KrispCall, Lexidesk, Lindy, Lucent, LumiTalk, PupPilot, Retell AI, Stammer.ai, Synthflow, Trillet Juney, MapleVoice (API), ZenOp (API), AI-Receptionist.com (Zapier), Aira (Zapier), InstantResponse.AI (Zapier), Marlie AI (Zapier), OnCrew (Zapier), Ask Benny, Call Agent AI, Dapta, Dextr AI, dolfyn, echowin, Evoriqa, Newo.ai, SEEB AI, Sharrk, Viva AI and Voicecon.
 
 ## Before you pay
 
@@ -42,7 +42,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/gohighlevel](
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-24. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-25. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

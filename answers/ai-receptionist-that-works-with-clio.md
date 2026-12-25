@@ -1,6 +1,6 @@
-# AI receptionists that work with Clio: 43 compared by monthly bill (December 2026)
+# AI receptionists that work with Clio: 44 compared by monthly bill (December 2026)
 
-**Short answer.** 43 AI receptionists and answering services say on their own pages that they connect to Clio, 27 of them directly. For 300 calls a month, the lowest bills among the direct ones are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146), each on a plan that includes the connection. Clio sells an AI receptionist of its own, Grow AI voice agent. $25 for each new client it helps a firm win. No charge for a lead that does not hire the firm. It is part of Clio Grow and takes a law firm's new-client calls. The voice agent works in the US only.
+**Short answer.** 44 AI receptionists and answering services say on their own pages that they connect to Clio, 27 of them directly. For 300 calls a month, the lowest bills among the direct ones are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146), each on a plan that includes the connection. Clio sells an AI receptionist of its own, Grow AI voice agent. $25 for each new client it helps a firm win. No charge for a lead that does not hire the firm. It is part of Clio Grow and takes a law firm's new-client calls. The voice agent works in the US only.
 
 ## What each says about Clio
 
@@ -32,7 +32,7 @@
 | [Lexidesk](https://aireceptionists.cc/receptionists/lexidesk) | Quote only | Direct | "Lexidesk connects natively to Clio, Lawmatics, HubSpot, Actionstep, and HighLevel, and to CallRail for call attribution." ([source](https://lexidesk.ai/pricing)) |
 | [Lindy](https://aireceptionists.cc/receptionists/lindy) | Quote only | Direct | "Clio Integrate Clio with your AI Workflows" ([source](https://www.lindy.ai/integrations)) |
 
-Also: Ruby, Vendasta AI Receptionist, MapleVoice (API), AI-Receptionist.com (Zapier), Aira (Zapier), Frontivo.io (Zapier), AgentZap, AnswerFirst, Ask Benny, CaseGen.ai, dolfyn, KickCall, LegalClerk.ai, LumiTalk, MAP Communications, Marlie AI, SEEB AI and TeleWizard.
+Also: Ruby, Vendasta AI Receptionist, MapleVoice (API), AI-Receptionist.com (Zapier), Aira (Zapier), Frontivo.io (Zapier), AgentZap, AnswerFirst, Ask Benny, Autocalls, CaseGen.ai, dolfyn, KickCall, LegalClerk.ai, LumiTalk, MAP Communications, Marlie AI, SEEB AI and TeleWizard.
 
 ## Before you pay
 
@@ -42,7 +42,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/clio](https:/
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-24. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-25. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

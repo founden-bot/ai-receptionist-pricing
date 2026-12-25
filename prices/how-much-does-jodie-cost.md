@@ -1,6 +1,6 @@
 # How much does Jodie cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Jodie is an AI receptionist. Its lowest published plan is $49 a month. 300 calls a month of about 3 minutes come to $49 a month on its published prices. Read on heyjodie.com, Dec 23, 2026.
+**Short answer.** Jodie is an AI receptionist. Its lowest published plan is $49 a month. 300 calls a month of about 3 minutes come to $49 a month on its published prices. Read on heyjodie.com, Dec 25, 2026.
 
 ## Every plan
 
@@ -11,7 +11,7 @@
 | Premium | $199 | Unlimited Minutes | $0 a minute |
 | Enterprise | $500 | Not stated | Not stated |
 
-Prices read on [its own page](https://heyjodie.com/en-us/pricing/), 2026-12-23.
+Prices read on [its own page](https://heyjodie.com/en-us/pricing/), 2026-12-25.
 
 ## What a real month comes to
 
@@ -19,9 +19,9 @@ Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fe
 
 | Calls a month | The bill | How |
 | ---: | ---: | --- |
-| 100 | $49 | Basic: $49 a month, every minute included |
-| 300 | $49 | Basic: $49 a month, every minute included |
-| 600 | $49 | Basic: $49 a month, every minute included |
+| 100 | $49 | Basic: $49 a month, every minute included, for up to 1,000 calls a month |
+| 300 | $49 | Basic: $49 a month, every minute included, for up to 1,000 calls a month |
+| 600 | $49 | Basic: $49 a month, every minute included, for up to 1,000 calls a month |
 
 ## What costs more
 
@@ -44,11 +44,11 @@ The 2 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Jodie cost a year?
 
-Jodie's lowest published plan, Basic, is $49 a month, $588 a year. At 300 calls a month of about 3 minutes it comes to $49 a month, $588 a year. These are its published prices carried over twelve months (heyjodie.com, read Dec 23, 2026); a plan change, an overage or a renewal price can change them.
+Jodie's lowest published plan, Basic, is $49 a month, $588 a year. At 300 calls a month of about 3 minutes it comes to $49 a month, $588 a year. These are its published prices carried over twelve months (heyjodie.com, read Dec 25, 2026); a plan change, an overage or a renewal price can change them.
 
 ### Has Jodie raised its prices?
 
-No. Its lowest price is $49 a month, as on 2 dated copies of its pricing page from Mar 17 to Jun 6, 2026. Its plans cost the same today. From dated copies of heyjodie.com/en-us/pricing in the Common Crawl web archive and its prices as we read them on Dec 23, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No. Its lowest price is $49 a month, as on 2 dated copies of its pricing page from Mar 17 to Jun 6, 2026. Its plans cost the same today. From dated copies of heyjodie.com/en-us/pricing in the Common Crawl web archive and its prices as we read them on Dec 25, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is Jodie cheaper than other AI receptionists?
 
@@ -56,15 +56,15 @@ At 300 calls a month of about 3 minutes, the plan of Jodie that costs least at t
 
 ### Is Jodie or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $409 for Frontivo.io, on their published prices (read Dec 23, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs Jodie, side by side](https://aireceptionists.cc/compare/frontivo-vs-jodie).
+At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $409 for Frontivo.io, on their published prices (read Dec 25, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs Jodie, side by side](https://aireceptionists.cc/compare/frontivo-vs-jodie).
 
 ### Is Jodie or Upfirst cheaper?
 
-At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $160 for Upfirst, on their published prices (read Dec 23, 2026 and Nov 30, 2026). At another volume the order can change. [Jodie vs Upfirst, side by side](https://aireceptionists.cc/compare/jodie-vs-upfirst).
+At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $160 for Upfirst, on their published prices (read Dec 25, 2026 and Nov 30, 2026). At another volume the order can change. [Jodie vs Upfirst, side by side](https://aireceptionists.cc/compare/jodie-vs-upfirst).
 
 ### Does Jodie have a promo code or discount?
 
-Jodie publishes no promo code, and we never guess one. What every new customer gets is a 7-day free trial, in its pricing page's words: "Free for your first 7 days. No credit card required. Cancel anytime." (heyjodie.com, read Dec 23, 2026). [Jodie promo code and 7-day free trial](https://aireceptionists.cc/receptionists/jodie/promo-code).
+Jodie publishes no promo code, and we never guess one. What every new customer gets is a 7-day free trial, in its pricing page's words: "Free for your first 7 days. No credit card required. Cancel anytime." (heyjodie.com, read Dec 25, 2026). [Jodie promo code and 7-day free trial](https://aireceptionists.cc/receptionists/jodie/promo-code).
 
 ### Does Jodie have a free trial?
 
@@ -80,7 +80,7 @@ Jodie's own pages say it puts the caller through when a call is urgent: "When a 
 
 ### What does Jodie integrate with?
 
-Jodie says it connects to ServiceM8, GorillaDesk, HubSpot, Zoho CRM, Pipedrive, GoHighLevel, Google Calendar, Microsoft Outlook, Zapier, Dentrix, Eaglesoft, Open Dental and 2 more, according to its own pages (read Dec 23, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Jodie says it connects to ServiceM8, GorillaDesk, HubSpot, Zoho CRM, Pipedrive, GoHighLevel, Google Calendar, Microsoft Outlook, Zapier, Dentrix, Eaglesoft, Open Dental and 2 more, according to its own pages (read Dec 25, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Jodie for?
 

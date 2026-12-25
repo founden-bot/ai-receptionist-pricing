@@ -1,6 +1,6 @@
-# AI receptionists that work with Clover: 15 compared by monthly bill (December 2026)
+# AI receptionists that work with Clover: 16 compared by monthly bill (December 2026)
 
-**Short answer.** 15 AI receptionists and answering services say on their own pages that they connect to Clover, 10 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) ($298), [RingFoods](https://aireceptionists.cc/receptionists/ringfoods) ($300) and [Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai) ($314), each on a plan that includes the connection.
+**Short answer.** 16 AI receptionists and answering services say on their own pages that they connect to Clover, 10 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) ($298), [RingFoods](https://aireceptionists.cc/receptionists/ringfoods) ($300) and [Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai) ($314), each on a plan that includes the connection.
 
 ## What each says about Clover
 
@@ -17,7 +17,7 @@
 | [Loman AI](https://aireceptionists.cc/receptionists/loman-ai) | Quote only | Direct | "Seamlessly connect Loman's 24/7 AI phone agent with Clover POS to capture every order and guest question over the phone." ([source](https://loman.ai/integrations/clover)) |
 | [MasalaVoice](https://aireceptionists.cc/receptionists/masalavoice) | Quote only | Direct | "Clover AI phone ordering with MasalaVoice: AI answers your existing number 24/7, handles Jain, allergy and spice requests, and sends orders into Clover." ([source](https://www.masalavoice.com/integrations)) |
 
-Also: MapleVoice (API), Dextr AI, LumiTalk, Newo.ai and Talopet.
+Also: MapleVoice (API), Autocalls, Dextr AI, LumiTalk, Newo.ai and Talopet.
 
 ## Before you pay
 
@@ -27,7 +27,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/clover](https
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-24. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-25. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

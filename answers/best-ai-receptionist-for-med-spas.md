@@ -1,6 +1,6 @@
 # Best AI receptionist for med spas: real monthly bills compared (December 2026)
 
-**Short answer.** 87 AI receptionists and answering services say on their own pages that they serve med spas. For 300 calls a month, the lowest bills on a plan with a signed HIPAA agreement (BAA) are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($140), [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) ($144) and [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150). If your bookings live in Boulevard, start with the ones that connect to it directly: [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150), [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389). On our identical test call, CallPad scored 79, CallSphere scored 75 and Call Agent AI scored 66 of 100.
+**Short answer.** 89 AI receptionists and answering services say on their own pages that they serve med spas. For 300 calls a month, the lowest bills on a plan with a signed HIPAA agreement (BAA) are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($140), [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) ($144) and [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150). If your bookings live in Boulevard, start with the ones that connect to it directly: [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150), [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389). On our identical test call, CallPad scored 79, CallSphere scored 75 and Call Agent AI scored 66 of 100.
 
 Med spa calls are mostly consultations and price questions for treatments like injectables, laser and body contouring, from people comparing two or three clinics at once. The clinic that answers and books the consultation first usually wins the client.
 
@@ -12,10 +12,10 @@ Med spa calls are mostly consultations and price questions for treatments like i
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $120 | $144 | $234 | Yes |  |
 | [CallPad](https://aireceptionists.cc/receptionists/callpad) | $150 | $150 | $150 | Yes | Boulevard, Zenoti, Mindbody |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $64 | $154 | $289 | A wider trade |  |
-| [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $69 | $160 | $278 | Yes |  |
 | [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | $200 | $200 | A wider trade | Boulevard, Mindbody, Vagaro |
 | [NeverClosed.AI](https://aireceptionists.cc/receptionists/neverclosed-ai) | $250 | $250 | $250 | A wider trade |  |
-| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $124 | $274 | $499 | Yes |  |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $114 | $264 | $489 | Yes |  |
+| [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $278 | $278 | $278 | Yes |  |
 | [Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute) | $173 | $296 | $521 | A wider trade |  |
 | [Aida](https://aireceptionists.cc/receptionists/aida) | $350 | $350 | $350 | Yes |  |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $289 | $389 |  | A wider trade | Boulevard, Mindbody |
@@ -23,7 +23,7 @@ Med spa calls are mostly consultations and price questions for treatments like i
 | [MapleVoice](https://aireceptionists.cc/receptionists/maplevoice) | $376 | $730 | $1,101 | A wider trade |  |
 | [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $495 | $995 | $1,495 | Yes |  |
 
-73 do not state a BAA or do not publish a price. All of them, with free trials and what each books into: [aireceptionists.cc/for/med-spas](https://aireceptionists.cc/for/med-spas).
+75 do not state a BAA or do not publish a price. All of them, with free trials and what each books into: [aireceptionists.cc/for/med-spas](https://aireceptionists.cc/for/med-spas).
 
 ## By the software you already use
 
@@ -44,7 +44,7 @@ The bill for 300 calls a month on the cheapest plan with that connection and a s
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-24. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-25. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

@@ -1,6 +1,6 @@
 # Best AI receptionist for restaurants: real monthly bills compared (December 2026)
 
-**Short answer.** 69 AI receptionists and answering services say on their own pages that they serve restaurants. For 300 calls a month, the lowest bills are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90). If your bookings live in OpenTable, start with the ones that connect to it directly: [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200), [Yelp Host](https://aireceptionists.cc/receptionists/yelp-host) ($249) and [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299). If a caller must be able to reach a person outside your team, look at [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) ($1,161) and [Posh Virtual Receptionists](https://aireceptionists.cc/receptionists/posh) ($1,755). On our identical test call, VoiceFleet scored 95, CallSphere scored 75 and Call Agent AI scored 66 of 100.
+**Short answer.** 71 AI receptionists and answering services say on their own pages that they serve restaurants. For 300 calls a month, the lowest bills are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90). If your bookings live in OpenTable, start with the ones that connect to it directly: [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200), [Yelp Host](https://aireceptionists.cc/receptionists/yelp-host) ($249) and [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299). If a caller must be able to reach a person outside your team, look at [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) ($1,161) and [Posh Virtual Receptionists](https://aireceptionists.cc/receptionists/posh) ($1,755). On our identical test call, VoiceFleet scored 95, CallSphere scored 75 and Call Agent AI scored 66 of 100.
 
 Restaurant calls are reservations, takeout orders and the same questions over and over (hours, parking, the menu), most of them during service when nobody can pick up.
 
@@ -24,7 +24,7 @@ Restaurant calls are reservations, takeout orders and the same questions over an
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | $199 | $199 | Yes | OpenTable, Resy, Toast |
 | [Bookipi AI Receptionist](https://aireceptionists.cc/receptionists/bookipi-ai-receptionist) | $200 | $200 |  | Yes |  |
 
-30 more have a published price. 24 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/restaurants](https://aireceptionists.cc/for/restaurants).
+30 more have a published price. 26 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/restaurants](https://aireceptionists.cc/for/restaurants).
 
 ## By the software you already use
 
@@ -46,7 +46,7 @@ The bill for 300 calls a month on the cheapest plan with that connection, direct
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-24. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-25. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

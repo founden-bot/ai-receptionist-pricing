@@ -54,7 +54,7 @@ At 300 calls a month of about 3 minutes, ServiceAgent costs less: $349 a month a
 
 ### Is ServiceAgent or Jodie cheaper?
 
-At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $349 for ServiceAgent, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [Jodie vs ServiceAgent, side by side](https://aireceptionists.cc/compare/jodie-vs-serviceagent).
+At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $349 for ServiceAgent, on their published prices (read Dec 24, 2026 and Dec 25, 2026). At another volume the order can change. [Jodie vs ServiceAgent, side by side](https://aireceptionists.cc/compare/jodie-vs-serviceagent).
 
 ### Does ServiceAgent have a free trial?
 

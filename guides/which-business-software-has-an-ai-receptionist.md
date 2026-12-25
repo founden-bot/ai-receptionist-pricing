@@ -56,7 +56,7 @@ Yes, AI Employee. $99 a month with the phone service for up to 5 people. It answ
 
 ### Does CallRail have an AI receptionist?
 
-Yes, Voice Assist. From $95 a month, plus Lead Tracking from $55. After 50 calls, $1 a call. Voice Assist answers calls and texts, books appointments and takes down leads beside CallRail's call tracking. ([source](https://www.callrail.com/pricing))
+Yes, Voice Assist. From $95 a month, plus Lead Tracking from $55. After 50 calls, $1 a call. Voice Assist answers calls and texts, books appointments and takes down leads beside CallRail's call tracking. ([source](https://www.voiceassist.callrail.com/pricing))
 
 ### Does CloudTalk have an AI receptionist?
 
@@ -110,7 +110,7 @@ Yes, Beau. $149 a month per location with 100 minutes, then $0.50 a minute. Beau
 
 ### Does Mangomint have an AI receptionist?
 
-Yes, Mira. $300 a month for one location with no cap on calls, plus Mangomint's phone line at $70. Mira answers calls and texts and books, moves and cancels appointments in your Mangomint calendar. ([source](https://www.mangomint.com/pricing))
+Yes, Mira. $300 a month for one location with no cap on calls, on top of Mangomint itself ($120 a location plus $10 a user) and its phone line ($70). Mira answers calls and texts and books, moves and cancels appointments in your Mangomint calendar. ([source](https://www.mangomint.com/pricing))
 
 ### Does Zenoti have an AI receptionist?
 

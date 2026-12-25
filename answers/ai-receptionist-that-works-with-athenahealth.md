@@ -11,7 +11,7 @@
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Direct | "A Athenahealth OH Oracle Health N NextGen" ([source](https://buzzwisely.com/integrations)) |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Direct | "athenahealth Scheduling and patient workflows for athenahealth clinics." ([source](https://www.lippy.ai/integrations)) |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "athenahealth AI Receptionist / Medical Practice Phone Answering" ([source](https://agentzap.ai/integrations/athenahealth)) |
-| [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $1,094 | Direct | "See live EMR integrations (ECW, Athena, others)" ([source](https://www.medreception.ai/)) |
+| [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $778 | Direct | "See live EMR integrations (ECW, Athena, others)" ([source](https://www.medreception.ai/)) |
 | [Assort Health](https://aireceptionists.cc/receptionists/assort-health) | Quote only | Direct | "Deep integration across 15+ platforms including the industry's most robust Athena integration." ([source](https://www.assorthealth.com)) |
 | [Dialpad](https://aireceptionists.cc/receptionists/dialpad) | Quote only | Direct | "For practices and outpatient centers on AthenaHealth, the NovelVox Agent Accelerator brings AthenaHealth patient data directly into Dialpad." ([source](https://www.dialpad.com/blog/ehr-integration-that-transforms-patient-communication/)) |
 | [Echo Booking](https://aireceptionists.cc/receptionists/echo-booking) | Quote only | Direct | "Echo for Athena" ([source](https://www.echobooking.com/integrations)) |
@@ -38,7 +38,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/athenahealth]
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-24. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-25. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

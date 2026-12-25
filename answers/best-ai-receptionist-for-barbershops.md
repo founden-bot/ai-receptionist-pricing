@@ -1,6 +1,6 @@
 # Best AI receptionist for barbershops: real monthly bills compared (December 2026)
 
-**Short answer.** 73 AI receptionists and answering services say on their own pages that they serve barbershops. For 300 calls a month, the lowest bills are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Clara](https://aireceptionists.cc/receptionists/clara) ($40) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49). If your bookings live in Booksy, start with the ones that connect to it directly: [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348). If a caller must be able to reach a person outside your team, look at [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) ($1,161), [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) ($1,185) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348). On our identical test call, QuickVOC scored 98, VoiceFleet scored 95 and Reception scored 88 of 100.
+**Short answer.** 75 AI receptionists and answering services say on their own pages that they serve barbershops. For 300 calls a month, the lowest bills are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Clara](https://aireceptionists.cc/receptionists/clara) ($40) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49). If your bookings live in Booksy, start with the ones that connect to it directly: [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348). If a caller must be able to reach a person outside your team, look at [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) ($1,161), [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) ($1,185) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348). On our identical test call, QuickVOC scored 98, VoiceFleet scored 95 and Reception scored 88 of 100.
 
 A barbershop's calls are clients booking or moving a cut, asking whether there is room for a walk-in and what a service costs, and they come while every barber has clippers in hand.
 
@@ -13,7 +13,6 @@ A barbershop's calls are clients booking or moving a cut, asking whether there i
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | $49 | $49 | A wider trade |  |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $30 | $50 | $281 | Yes | Square Appointments |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | $90 | $90 | A wider trade |  |
-| [Beside](https://aireceptionists.cc/receptionists/beside) | $99 | $99 | $99 | A wider trade |  |
 | [EverAnswer](https://aireceptionists.cc/receptionists/everanswer) | $49 | $99 | $173 | Yes |  |
 | [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | $99 | $99 | A wider trade |  |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $120 | $144 | $234 | A wider trade |  |
@@ -23,8 +22,9 @@ A barbershop's calls are clients booking or moving a cut, asking whether there i
 | [Zolie](https://aireceptionists.cc/receptionists/zolie) | $149 | $149 | $149 | Yes | Vagaro, GlossGenius, Boulevard |
 | [CallPad](https://aireceptionists.cc/receptionists/callpad) | $150 | $150 | $150 | A wider trade | Square Appointments, Vagaro, GlossGenius |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $64 | $154 | $289 | A wider trade |  |
+| [Aira](https://aireceptionists.cc/receptionists/aira) | $70 | $160 | $299 | A wider trade |  |
 
-43 more have a published price. 15 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/barbershops](https://aireceptionists.cc/for/barbershops).
+43 more have a published price. 17 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/barbershops](https://aireceptionists.cc/for/barbershops).
 
 ## By the software you already use
 
@@ -46,7 +46,7 @@ The bill for 300 calls a month on the cheapest plan with that connection, direct
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-24. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-25. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

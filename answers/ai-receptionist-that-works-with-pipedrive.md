@@ -10,13 +10,13 @@
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $99 | Direct | "Logs your calls and chats on the right person, with the transcript and recording." ([source](https://heyjodie.com/en-us/integrations/pipedrive/)) |
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $146 | Direct | "Sync contacts and Quo activity with Pipedrive" ([source](https://www.quo.com/integrations)) |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Direct | "Connect your CRM so every call, text, and chat Rosie handles gets logged on the right customer automatically." ([source](https://heyrosie.com/support/en/articles/16419280-crm-integrations)) |
+| [Zeeg](https://aireceptionists.cc/receptionists/zeeg) | $157 | Direct | "Every call, booking and form lands on the contact, synced with HubSpot, Pipedrive and Salesforce." ([source](https://zeeg.me/en/about-us)) |
 | [Bigly Sales](https://aireceptionists.cc/receptionists/bigly-sales) | $179 | Direct | "Works with the CRM you already run: HubSpot, Salesforce, Zoho CRM, Pipedrive, GoHighLevel, monday CRM, Close, Follow Up Boss, Keap, ActiveCampaign, Freshsales, Dynamics 3" ([source](https://biglysales.com/crm-integrations/)) |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $184 | Direct | "Create deals, advance pipeline stages, and schedule follow-ups in Pipedrive after every call." ([source](https://callsphere.ai/integrations)) |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Direct | "Create Persons, Activities, and Deals in Pipedrive automatically from calls" ([source](https://www.marlie.ai/integrations)) |
 | [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | Direct | "Pipedrive" ([source](https://www.futurocorp.com/about/futuro-agent-tools-and-integrations)) |
-| [Zeeg](https://aireceptionists.cc/receptionists/zeeg) | $239 | Direct | "Every call, booking and form lands on the contact, synced with HubSpot, Pipedrive and Salesforce." ([source](https://zeeg.me/en/about-us)) |
 | [Leadlock](https://aireceptionists.cc/receptionists/leadlock) | $259 | Direct | "Pipedrive ... work out of the box." ([source](https://www.leadlock.ai/about)) |
-| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | Direct | "Pipedrive Integration: Add Inbound Calls as Deals and" ([source](https://www.myaifrontdesk.com/platform/ai-crm/pipedrive-integration)) |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | Direct | "Pipedrive Integration: Add Inbound Calls as Deals and" ([source](https://www.myaifrontdesk.com/platform/ai-crm/pipedrive-integration)) |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Direct | "Bring Pipedrive contacts, leads, deals, appointments, and tickets into NEXT so your team and XBert AI work from the same pipeline." ([source](https://www.nextiva.com/integrations)) |
 | [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | $299 | Direct | "Zendesk Logo Twilio Logo Pipedrive Logo Microsoft Logo Zapier Logo Twilio Logo Calendly Logo GSuite Logo Hubspot Logo" ([source](https://www.goanswer.io/integrations)) |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $299 | Direct | "NextPhone + Pipedrive Integration / Auto-Capture Leads from Calls" ([source](https://www.getnextphone.com/integrations/pipedrive)) |
@@ -42,7 +42,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/pipedrive](ht
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-24. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-25. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

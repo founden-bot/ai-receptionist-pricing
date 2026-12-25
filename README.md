@@ -12,6 +12,63 @@ For IT/MSP firms, VoIP/PBX resellers, and multi-location practices updating 2027
 
 The questions owners ask, answered from these files: [the best AI receptionist for your trade, by monthly bill](guides/best-ai-receptionist-by-trade.md), [which AI receptionist works with your software](guides/which-ai-receptionist-works-with-your-software.md), [US call recording laws by state (all 50 states + DC) and AI disclosure scripts](guides/call-recording-laws-by-state-us.md), [US A2P 10DLC texting fees (post-August 2025), Error 30034 fixes and opt-in templates](guides/a2p-10dlc-fees-and-rejection-fixes.md), [how to port a business phone number across 11 US carriers](guides/how-to-port-a-business-phone-number.md), [complete 2027 business phone audio pack in one voice for 24 PBXs ($49 / 10 offices $249)](https://aireceptionists.cc/phone-system-recordings) ([German / DE](https://aireceptionists.cc/de/telefonansagen)), [54 free 2027 US & UK holiday phone greetings](https://aireceptionists.cc/holiday-phone-greetings), [free browser & MIT open-source PBX audio converter (8 kHz u-law/A-law WAV, .ulaw/.alaw/.sln16)](https://aireceptionists.cc/phone-audio-converter) ([GitHub](https://github.com/founden-bot/pbx-prompt-converter)), [on-hold message phone system formats, studio pricing and GEMA/BMI licensing (US & Germany)](guides/on-hold-message-systems-and-pricing-us-de.md), [does the phone system or software you already use have an AI receptionist](https://aireceptionists.cc/does-it-have-an-ai-receptionist), [what to dial so missed calls go to a receptionist, by phone company](https://aireceptionists.cc/call-forwarding), [how often customers say nobody answered or called back, by trade](https://aireceptionists.cc/missed-call-statistics), [what your own Google reviews say about your phone](https://aireceptionists.cc/review-check), [a free WordPress button that counts the calls you miss while closed](https://aireceptionists.cc/call-button), [a free click-to-call button generator for Wix, Squarespace, Shopify and plain HTML](https://aireceptionists.cc/call-button-generator), [which local businesses lose customers to a phone nobody answers](https://aireceptionists.cc/find-clients), [how to start an AI receptionist business, and what each vendor pays for a client](guides/how-to-start-an-ai-receptionist-business.md), [which receptionist to put in at each client when you set them up for a living](https://aireceptionists.cc/for-installers), [who lets you sell one under your own brand, and what ten clients cost](https://aireceptionists.cc/white-label-ai-receptionist), [interactive trade call-volume & script comparator](https://aireceptionists.cc/demos), [missed-call ROI & Ruby/Smith.ai switch savings calculator](https://aireceptionists.cc/calculators/missed-call-roi), [2027 legacy answering-service alternatives (Ruby, Smith.ai, PATLive, AnswerConnect)](https://aireceptionists.cc/replace), [verified AI receptionist promo codes, discounts and partner offers](https://aireceptionists.cc/deals), [which AI receptionists sign a HIPAA BAA](https://aireceptionists.cc/hipaa), [which have a free trial or keep your existing number](https://aireceptionists.cc/free-trial#keep-your-number), [what a month costs at your call volume](https://aireceptionists.cc/cost), [what each one does with an emergency call at 2am](https://aireceptionists.cc/emergency-calls), [which ones book directly into ServiceTitan, Jobber, Housecall Pro, Cliniko, Clio, Dentrix, Google Calendar or Calendly](https://aireceptionists.cc/integrations), and for each trade below, which one fits a business like yours.
 
+## What an AI receptionist costs, by business and calls a month
+
+US dollars a month. Each cell is the lowest published bill and whose it is, then the middle of all published bills. A bill is the vendor's cheapest plan that covers the calls at 3 minutes each, with extra use at the rate it prints and any base plan it needs. Counted for a trade: the AI receptionists that name it on their own pages. For clinics (dental offices, medical practices, med spas) every bill is for a plan that comes with a signed HIPAA agreement (BAA).
+
+| Business | 100 calls | 300 calls | 500 calls | 1,000 calls |
+|---|---|---|---|---|
+| [Dental offices](https://aireceptionists.cc/cost/dental-offices) | $49 (AutomateNexus Voice), middle $200 | $89 (AutomateNexus Voice), middle $296 | $140 (Allo AI Receptionist), middle $375 | $140 (Allo AI Receptionist), middle $559 |
+| [Medical practices](https://aireceptionists.cc/cost/medical-practices) | $49 (AutomateNexus Voice), middle $173 | $89 (AutomateNexus Voice), middle $278 | $140 (Allo AI Receptionist), middle $382 | $140 (Allo AI Receptionist), middle $719 |
+| [Med spas](https://aireceptionists.cc/cost/med-spas) | $64 (CallSphere), middle $218 | $140 (Allo AI Receptionist), middle $271 | $140 (Allo AI Receptionist), middle $278 | $140 (Allo AI Receptionist), middle $398 |
+| [Law firms](https://aireceptionists.cc/cost/law-firms) | $30 (SkipCalls), middle $107 | $39 (RingReady), middle $215 | $39 (RingReady), middle $300 | $39 (RingReady), middle $531 |
+| [HVAC contractors](https://aireceptionists.cc/cost/hvac) | $30 (SkipCalls), middle $129 | $39 (RingReady), middle $257 | $39 (RingReady), middle $342 | $39 (RingReady), middle $590 |
+| [Plumbers](https://aireceptionists.cc/cost/plumbers) | $30 (SkipCalls), middle $122 | $39 (RingReady), middle $259 | $39 (RingReady), middle $339 | $39 (RingReady), middle $600 |
+| [Electricians](https://aireceptionists.cc/cost/electricians) | $30 (SkipCalls), middle $124 | $39 (RingReady), middle $262 | $39 (RingReady), middle $344 | $39 (RingReady), middle $579 |
+| [Roofers](https://aireceptionists.cc/cost/roofers) | $30 (SkipCalls), middle $120 | $39 (RingReady), middle $256 | $39 (RingReady), middle $305 | $39 (RingReady), middle $566 |
+| [Contractors and remodelers](https://aireceptionists.cc/cost/contractors) | $30 (SkipCalls), middle $120 | $39 (RingReady), middle $221 | $39 (RingReady), middle $305 | $39 (RingReady), middle $566 |
+| [Real estate agents](https://aireceptionists.cc/cost/real-estate) | $30 (SkipCalls), middle $115 | $39 (RingReady), middle $215 | $39 (RingReady), middle $300 | $39 (RingReady), middle $579 |
+| [Property managers](https://aireceptionists.cc/cost/property-management) | $30 (SkipCalls), middle $114 | $39 (RingReady), middle $199 | $39 (RingReady), middle $300 | $39 (RingReady), middle $566 |
+| [Veterinary clinics](https://aireceptionists.cc/cost/veterinary-clinics) | $30 (SkipCalls), middle $120 | $39 (RingReady), middle $265 | $39 (RingReady), middle $309 | $39 (RingReady), middle $609 |
+| [Salons and spas](https://aireceptionists.cc/cost/salons) | $30 (SkipCalls), middle $118 | $39 (RingReady), middle $211 | $39 (RingReady), middle $300 | $39 (RingReady), middle $550 |
+| [Auto repair shops](https://aireceptionists.cc/cost/auto-repair-shops) | $30 (SkipCalls), middle $120 | $39 (RingReady), middle $253 | $39 (RingReady), middle $309 | $39 (RingReady), middle $630 |
+| [Restaurants](https://aireceptionists.cc/cost/restaurants) | $30 (SkipCalls), middle $134 | $50 (SkipCalls), middle $249 | $90 (Allo AI Receptionist), middle $319 | $90 (Allo AI Receptionist), middle $579 |
+| [Insurance agencies](https://aireceptionists.cc/cost/insurance-agencies) | $30 (SkipCalls), middle $117 | $39 (RingReady), middle $227 | $39 (RingReady), middle $299 | $39 (RingReady), middle $531 |
+
+For any business:
+
+- [100 calls a month](https://aireceptionists.cc/cost/100-calls-a-month): With an AI receptionist, 100 calls of about 3 minutes cost from $30 a month (SkipCalls), and the middle of 134 published bills is $149. With booking, urgent calls put through and texts on one plan it starts at $30 (SkipCalls), and with a signed HIPAA agreement at $49 (AutomateNexus Voice). Where people answer, the same calls start at $374 (Signius Communications).
+- [200 calls a month](https://aireceptionists.cc/cost/200-calls-a-month): With an AI receptionist, 200 calls of about 3 minutes cost from $30 a month (SkipCalls), and the middle of 132 published bills is $221. With booking, urgent calls put through and texts on one plan it starts at $30 (SkipCalls), and with a signed HIPAA agreement at $59 (AutomateNexus Voice). Where people answer, the same calls start at $749 (Signius Communications).
+- [300 calls a month](https://aireceptionists.cc/cost/300-calls-a-month): With an AI receptionist, 300 calls of about 3 minutes cost from $39 a month (RingReady), and the middle of 130 published bills is $269. That lowest plan prints no number of calls it stops at. On one that says how much use is included it starts at $49 (Jodie). With booking, urgent calls put through and texts on one plan it starts at $50 (SkipCalls), and with a signed HIPAA agreement at $89 (AutomateNexus Voice). Where people answer, the same calls start at $1,124 (Signius Communications).
+- [500 calls a month](https://aireceptionists.cc/cost/500-calls-a-month): With an AI receptionist, 500 calls of about 3 minutes cost from $39 a month (RingReady), and the middle of 122 published bills is $354. That lowest plan prints no number of calls it stops at. On one that says how much use is included it starts at $49 (Jodie). With booking, urgent calls put through and texts on one plan it starts at $70 (Clara), and with a signed HIPAA agreement at $140 (Allo AI Receptionist). Where people answer, the same calls start at $1,844 (Specialty Answering Service).
+- [1,000 calls a month](https://aireceptionists.cc/cost/1000-calls-a-month): With an AI receptionist, 1,000 calls of about 3 minutes cost from $39 a month (RingReady), and the middle of 113 published bills is $579. That lowest plan prints no number of calls it stops at. On one that says how much use is included it starts at $49 (Jodie). With booking, urgent calls put through and texts on one plan it starts at $70 (Clara), and with a signed HIPAA agreement at $140 (Allo AI Receptionist). Where people answer, the same calls start at $3,524 (Specialty Answering Service).
+- [2,000 calls a month](https://aireceptionists.cc/cost/2000-calls-a-month): With an AI receptionist, 2,000 calls of about 3 minutes cost from $39 a month (RingReady), and the middle of 110 published bills is $1,189. That lowest plan prints no number of calls it stops at. On one that says how much use is included it starts at $450 (NeverClosed.AI). With booking, urgent calls put through and texts on one plan it starts at $70 (Clara), and with a signed HIPAA agreement at $140 (Allo AI Receptionist). Where people answer, the same calls start at $6,839 (Specialty Answering Service).
+
+One file per question:
+
+- [What does an AI receptionist cost a dental office?](costs/ai-receptionist-cost-for-dental-offices.md)
+- [What does an AI receptionist cost a medical practice?](costs/ai-receptionist-cost-for-medical-practices.md)
+- [What does an AI receptionist cost a med spa?](costs/ai-receptionist-cost-for-med-spas.md)
+- [What does an AI receptionist cost a law firm?](costs/ai-receptionist-cost-for-law-firms.md)
+- [What does an AI receptionist cost an HVAC contractor?](costs/ai-receptionist-cost-for-hvac.md)
+- [What does an AI receptionist cost a plumbing business?](costs/ai-receptionist-cost-for-plumbers.md)
+- [What does an AI receptionist cost an electrical contractor?](costs/ai-receptionist-cost-for-electricians.md)
+- [What does an AI receptionist cost a roofing company?](costs/ai-receptionist-cost-for-roofers.md)
+- [What does an AI receptionist cost a contractor?](costs/ai-receptionist-cost-for-contractors.md)
+- [What does an AI receptionist cost a real estate agent?](costs/ai-receptionist-cost-for-real-estate.md)
+- [What does an AI receptionist cost a property management company?](costs/ai-receptionist-cost-for-property-management.md)
+- [What does an AI receptionist cost a veterinary clinic?](costs/ai-receptionist-cost-for-veterinary-clinics.md)
+- [What does an AI receptionist cost a salon or spa?](costs/ai-receptionist-cost-for-salons.md)
+- [What does an AI receptionist cost an auto repair shop?](costs/ai-receptionist-cost-for-auto-repair-shops.md)
+- [What does an AI receptionist cost a restaurant?](costs/ai-receptionist-cost-for-restaurants.md)
+- [What does an AI receptionist cost an insurance agency?](costs/ai-receptionist-cost-for-insurance-agencies.md)
+- [What do 100 calls a month cost with an AI receptionist?](costs/ai-receptionist-cost-for-100-calls-a-month.md)
+- [What do 200 calls a month cost with an AI receptionist?](costs/ai-receptionist-cost-for-200-calls-a-month.md)
+- [What do 300 calls a month cost with an AI receptionist?](costs/ai-receptionist-cost-for-300-calls-a-month.md)
+- [What do 500 calls a month cost with an AI receptionist?](costs/ai-receptionist-cost-for-500-calls-a-month.md)
+- [What do 1,000 calls a month cost with an AI receptionist?](costs/ai-receptionist-cost-for-1000-calls-a-month.md)
+- [What do 2,000 calls a month cost with an AI receptionist?](costs/ai-receptionist-cost-for-2000-calls-a-month.md)
+
 ## Key statistics
 
 Computed from these files, each figure with its own address on [aireceptionists.cc/statistics](https://aireceptionists.cc/statistics) (vendor pages read 2026-11-30 to 2026-12-25):
@@ -464,7 +521,7 @@ Each product's plans, what a month costs at your call volume, the trades and sys
 | [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) | AI receptionist | [$39/month](prices/how-much-does-ionos-ai-receptionist-cost.md) | 2026-12-01 |
 | [iZee AI](https://aireceptionists.cc/receptionists/izee-ai) | AI receptionist | [$49/month](prices/how-much-does-izee-ai-cost.md) | 2026-12-21 |
 | [Jobber Receptionist](https://aireceptionists.cc/receptionists/jobber-receptionist) | Built into practice software | [$148/month](prices/how-much-does-jobber-receptionist-cost.md) | 2026-12-23 |
-| [Jodie](https://aireceptionists.cc/receptionists/jodie) | AI receptionist | [$49/month](prices/how-much-does-jodie-cost.md) | 2026-12-23 |
+| [Jodie](https://aireceptionists.cc/receptionists/jodie) | AI receptionist | [$49/month](prices/how-much-does-jodie-cost.md) | 2026-12-25 |
 | [Juryo](https://aireceptionists.cc/receptionists/juryo) | AI receptionist | [on request](prices/how-much-does-juryo-cost.md) | 2026-12-24 |
 | [JustCall](https://aireceptionists.cc/receptionists/justcall) | Phone system with AI add-on | [$0.99/minute](prices/how-much-does-justcall-cost.md) | 2026-11-30 |
 | [Kate by Markate](https://aireceptionists.cc/receptionists/markate-kate) | Built into practice software | [$49.95/month](prices/how-much-does-markate-kate-cost.md) | 2026-12-08 |
@@ -546,7 +603,7 @@ Each product's plans, what a month costs at your call volume, the trades and sys
 | [Ringly](https://aireceptionists.cc/receptionists/ringly) | AI receptionist | [$99/month](prices/how-much-does-ringly-cost.md) | 2026-12-08 |
 | [Ringmere](https://aireceptionists.cc/receptionists/ringmere) | AI receptionist | [$63/month](prices/how-much-does-ringmere-cost.md) | 2026-12-24 |
 | [RingOperator](https://aireceptionists.cc/receptionists/ringoperator) | AI receptionist | [$25/month](prices/how-much-does-ringoperator-cost.md) | 2026-12-24 |
-| [RingReady](https://aireceptionists.cc/receptionists/ringready) | AI receptionist | [$39/month](prices/how-much-does-ringready-cost.md) | 2026-12-08 |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | AI receptionist | [$39/month](prices/how-much-does-ringready-cost.md) | 2026-12-25 |
 | [Ringzy AI](https://aireceptionists.cc/receptionists/ringzy-ai) | AI receptionist | [$39/month](prices/how-much-does-ringzy-ai-cost.md) | 2026-12-23 |
 | [Rondah](https://aireceptionists.cc/receptionists/rondah) | AI receptionist | [$600/month](prices/how-much-does-rondah-cost.md) | 2026-12-20 |
 | [Roof AI Lead Recovery](https://aireceptionists.cc/receptionists/roof-ai-lead-recovery) | AI receptionist | [$199/month](prices/how-much-does-roof-ai-lead-recovery-cost.md) | 2026-12-17 |

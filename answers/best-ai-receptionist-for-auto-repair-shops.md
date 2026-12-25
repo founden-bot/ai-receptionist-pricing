@@ -1,6 +1,6 @@
 # Best AI receptionist for auto repair shops: real monthly bills compared (December 2026)
 
-**Short answer.** 64 AI receptionists and answering services say on their own pages that they serve auto repair shops. For 300 calls a month, the lowest bills are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Clara](https://aireceptionists.cc/receptionists/clara) ($40) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49). If your bookings live in Tekmetric, start with the ones that connect to it directly: [VoiceController](https://aireceptionists.cc/receptionists/voicecontroller) ($359), [Merrows](https://aireceptionists.cc/receptionists/merrows) ($441) and [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450). If a caller must be able to reach a person outside your team, look at [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500), [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) ($530) and [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) ($1,161). On our identical test call, ElevenLabs Agents scored 98, QuickVOC scored 98 and VoiceFleet scored 95 of 100.
+**Short answer.** 65 AI receptionists and answering services say on their own pages that they serve auto repair shops. For 300 calls a month, the lowest bills are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Clara](https://aireceptionists.cc/receptionists/clara) ($40) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49). If your bookings live in Tekmetric, start with the ones that connect to it directly: [VoiceController](https://aireceptionists.cc/receptionists/voicecontroller) ($359), [Merrows](https://aireceptionists.cc/receptionists/merrows) ($441) and [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450). If a caller must be able to reach a person outside your team, look at [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500), [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) ($530) and [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) ($1,161). On our identical test call, ElevenLabs Agents scored 98, QuickVOC scored 98 and VoiceFleet scored 95 of 100.
 
 Auto shop calls are appointment requests, status checks on a car already in the bay, and price questions, most of them while the service writer is with a customer at the counter.
 
@@ -24,7 +24,7 @@ Auto shop calls are appointment requests, status checks on a car already in the 
 | [dolfyn](https://aireceptionists.cc/receptionists/dolfyn) | $179 | $179 | $179 | Yes |  |
 | [RingOperator](https://aireceptionists.cc/receptionists/ringoperator) | $75 | $180 | $300 | Yes |  |
 
-33 more have a published price. 16 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/auto-repair-shops](https://aireceptionists.cc/for/auto-repair-shops).
+33 more have a published price. 17 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/auto-repair-shops](https://aireceptionists.cc/for/auto-repair-shops).
 
 ## By the software you already use
 
@@ -43,7 +43,7 @@ The bill for 300 calls a month on the cheapest plan with that connection, direct
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-24. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-25. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

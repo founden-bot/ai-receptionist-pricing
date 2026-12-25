@@ -1,6 +1,6 @@
-# AI receptionists that work with Shopify: 16 compared by monthly bill (December 2026)
+# AI receptionists that work with Shopify: 15 compared by monthly bill (December 2026)
 
-**Short answer.** 16 AI receptionists and answering services say on their own pages that they connect to Shopify, 11 of them directly. For 300 calls a month, the lowest bills among the direct ones are [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99), [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149) and [Aircall AI Receptionist](https://aireceptionists.cc/receptionists/aircall) ($250), each on a plan that includes the connection.
+**Short answer.** 15 AI receptionists and answering services say on their own pages that they connect to Shopify, 11 of them directly. For 300 calls a month, the lowest bills among the direct ones are [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99), [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149) and [Aircall AI Receptionist](https://aireceptionists.cc/receptionists/aircall) ($250), each on a plan that includes the connection.
 
 ## What each says about Shopify
 
@@ -18,7 +18,7 @@
 | [Solvea](https://aireceptionists.cc/receptionists/solvea) | Quote only | Direct | "Shopify: order status, product lookup, customer data" ([source](https://solvea.cx/integrations)) |
 | [SoundHound Smart Answering](https://aireceptionists.cc/receptionists/soundhound) | Quote only | Direct | "Integrations with OpenTable, Square Appointments, Mindbody, ClubReady, Shopify, and more let callers book an appointment or place an order before they hang up." ([source](https://www.soundhound.com/use-cases/front-desk)) |
 
-Also: Beside (Zapier), Ask Benny, Evoriqa, RingCentral AI Receptionist and Zanus AI.
+Also: Beside (Zapier), Ask Benny, Evoriqa and Zanus AI.
 
 ## Before you pay
 
@@ -28,7 +28,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/shopify](http
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-24. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-25. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

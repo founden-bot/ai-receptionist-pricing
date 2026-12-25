@@ -1,6 +1,6 @@
 # How to start an AI receptionist business: what the software costs, what agencies charge, who pays commission
 
-For someone with no client yet. Every price is a vendor's or an agency's own, read on its page up to 2026-12-23. The page with the free tools for each step: [aireceptionists.cc/start-an-ai-receptionist-business](https://aireceptionists.cc/start-an-ai-receptionist-business).
+For someone with no client yet. Every price is a vendor's or an agency's own, read on its page up to 2026-12-24. The page with the free tools for each step: [aireceptionists.cc/start-an-ai-receptionist-business](https://aireceptionists.cc/start-an-ai-receptionist-business).
 
 ## How much can you make with an AI receptionist business?
 
@@ -12,16 +12,19 @@ Of 20 agencies that print a price in US dollars, the middle one asks $373 a mont
 
 ## What does a white label AI receptionist cost?
 
-35 of the 182 vendors we read let you sell under your own brand. What each charges you a month in all, at 100 calls of three minutes a client:
+38 of the 185 vendors we read let you sell under your own brand. What each charges you a month in all, at 100 calls of three minutes a client:
 
 | Vendor | 1 client | 3 clients | 10 clients |
 | --- | --- | --- | --- |
 | [Trillet](https://aireceptionists.cc/receptionists/trillet) | $299 | $299 | $344 |
 | [Answrr](https://aireceptionists.cc/receptionists/answrr) | $247 | $247 | $347 |
 | [LobbyStack](https://aireceptionists.cc/receptionists/lobbystack) | $59 | $199 | $454 |
+| [Autocalls](https://aireceptionists.cc/receptionists/autocalls) | $423 | $431 | $459 |
+| [Stammer.ai](https://aireceptionists.cc/receptionists/stammer-ai) | $132 | $198 | $479 |
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $138 | $216 | $489 |
 | [VoiceAI Connect](https://aireceptionists.cc/receptionists/voiceai-connect) | $139 | $219 | $499 |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $129 | $129 | $509 |
+| [Convocore](https://aireceptionists.cc/receptionists/convocore) | $199 | $255 | $533 |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | no price for this many | no price for this many | $630 |
 | [Alayic](https://aireceptionists.cc/receptionists/alayic) | $72 | $216 | $660 |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $997 | $997 | $997 |
@@ -34,7 +37,7 @@ For your own number of clients and calls, up to 50: [aireceptionists.cc/white-la
 
 ## Which AI receptionists pay a commission for a business you send?
 
-76 publish what they pay. The business buys from the vendor, and you earn without running anything:
+77 publish what they pay. The business buys from the vendor, and you earn without running anything:
 
 - [AgentZap](https://aireceptionists.cc/receptionists/agentzap): Up to 20%
 - [AI Phone 360](https://aireceptionists.cc/receptionists/ai-phone-360): 20%
@@ -59,6 +62,7 @@ For your own number of clients and calls, up to 50: [aireceptionists.cc/white-la
 - [Clara](https://aireceptionists.cc/receptionists/clara): 50% for 12 months
 - [Clerx](https://aireceptionists.cc/receptionists/clerx): Up to 30%
 - [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk): Up to 30% for as long as they stay
+- [Convocore](https://aireceptionists.cc/receptionists/convocore): 25% for as long as they stay
 - [Davinci Virtual](https://aireceptionists.cc/receptionists/davinci-virtual): 50%
 - [Dialpad](https://aireceptionists.cc/receptionists/dialpad): $500 once
 - [EchoCall](https://aireceptionists.cc/receptionists/echocall): 20% for as long as they stay

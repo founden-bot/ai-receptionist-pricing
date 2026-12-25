@@ -11,7 +11,7 @@
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Direct | "T Tab32 A Adit E Epic E eClinicalWorks A Athenahealth" ([source](https://buzzwisely.com/integrations)) |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Direct | "Book visits and sync call outcomes with eClinicalWorks." ([source](https://www.lippy.ai/integrations)) |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "eClinicalWorks AI receptionist for eClinicalWorks medical practices." ([source](https://agentzap.ai/integrations)) |
-| [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $1,094 | Direct | "See live EMR integrations (ECW, Athena, others)" ([source](https://www.medreception.ai/)) |
+| [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $778 | Direct | "See live EMR integrations (ECW, Athena, others)" ([source](https://www.medreception.ai/)) |
 | [Echo Booking](https://aireceptionists.cc/receptionists/echo-booking) | Quote only | Direct | "Echo for eClinicalWorks" ([source](https://www.echobooking.com/integrations)) |
 | [FlowHealth](https://aireceptionists.cc/receptionists/flowhealth) | Quote only | Direct | "AI receptionist for eClinicalWorks practices" ([source](https://flowhealth.ai/integrations)) |
 | [Keragon](https://aireceptionists.cc/receptionists/keragon) | Quote only | Direct | "eClinicalWorks" ([source](https://www.keragon.com/integrations)) |
@@ -30,7 +30,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/eclinicalwork
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-24. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-25. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

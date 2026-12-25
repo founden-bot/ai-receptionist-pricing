@@ -47,7 +47,7 @@ At 300 calls a month of about 3 minutes, HelloSetter costs less: $297 a month ag
 
 ### Is HelloSetter or Jodie cheaper?
 
-At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $297 for HelloSetter, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [HelloSetter vs Jodie, side by side](https://aireceptionists.cc/compare/hellosetter-vs-jodie).
+At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $297 for HelloSetter, on their published prices (read Dec 24, 2026 and Dec 25, 2026). At another volume the order can change. [HelloSetter vs Jodie, side by side](https://aireceptionists.cc/compare/hellosetter-vs-jodie).
 
 ### Does HelloSetter have a free trial?
 

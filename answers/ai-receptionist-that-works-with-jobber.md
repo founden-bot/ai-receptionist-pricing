@@ -1,6 +1,6 @@
-# AI receptionists that work with Jobber: 60 compared by monthly bill (December 2026)
+# AI receptionists that work with Jobber: 61 compared by monthly bill (December 2026)
 
-**Short answer.** 60 AI receptionists and answering services say on their own pages that they connect to Jobber, 42 of them directly. For 300 calls a month, the lowest bills among the direct ones are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), each on a plan that includes the connection. Jobber sells an AI receptionist of its own, Jobber Receptionist. $99 a month with 100 conversations, then $0.79 each, on top of a Jobber plan from $49. The Plus plan includes it without a limit. It answers calls and texts around the clock, books visits in your Jobber schedule and alerts you to urgent calls.
+**Short answer.** 61 AI receptionists and answering services say on their own pages that they connect to Jobber, 42 of them directly. For 300 calls a month, the lowest bills among the direct ones are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), each on a plan that includes the connection. Jobber sells an AI receptionist of its own, Jobber Receptionist. $99 a month with 100 conversations, then $0.79 each, on top of a Jobber plan from $49. The Plus plan includes it without a limit. It answers calls and texts around the clock, books visits in your Jobber schedule and alerts you to urgent calls.
 
 ## What each says about Jobber
 
@@ -9,7 +9,6 @@
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | Direct | "Turn captured calls into Jobber jobs automatically." ([source](https://www.ring-ready.com/integrations)) |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Direct | "SkipCalls answers 24/7, qualifies the caller, and pushes the details into Jobber automatically." ([source](https://skipcalls.com/integrations/jobber)) |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Direct | "See the Jobber client on every call and log a note with the summary and recording after it" ([source](https://www.withallo.com/integrations)) |
-| [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) | $139 | Direct | "We integrate with Google Calendar, Calendly, HousecallPro, ServiceTitan, Jobber, and most popular CRMs." ([source](https://lucrovox.com/pricing)) |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Direct | "Connect your CRM so every call, text, and chat Rosie handles gets logged on the right customer automatically." ([source](https://heyrosie.com/support/en/articles/16419280-crm-integrations)) |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $164 | Direct | "Connect Jobber, sign in to Jobber and click Allow." ([source](https://callagentai.com/integrations/jobber)) |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Direct | "The integration is shipped and being used by early Jobber customers in Draft state on Jobber's marketplace." ([source](https://www.marlie.ai/integrations/jobber)) |
@@ -19,9 +18,10 @@
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Direct | "Dispatchers using NEXT and XBert AI find clients, log requests and jobs, book visits, and check quotes and invoices in Jobber during the call." ([source](https://www.nextiva.com/integrations)) |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $299 | Direct | "the call lands in Jobber, ServiceTitan or Housecall Pro with the summary" ([source](https://www.getnextphone.com/answering-service-for-plumbers)) |
 | [Jobber Receptionist](https://aireceptionists.cc/receptionists/jobber-receptionist) | $306 | Direct | "Books jobs into your schedule (using your online booking settings). Cancels and reschedules appointments. Rescheduling requires online booking to be enabled. Creates requ" ([source](https://help.getjobber.com/en/articles/receptionistpowered-by-jobber-ai/)) |
+| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | Direct | "your Voice Assist agent can book appointments directly into your Jobber calendar during a call." ([source](https://support.callrail.com/hc/en-us/articles/18204436808589-Jobber-integration)) |
+| [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) | $349 | Direct | "We integrate with Google Calendar, Calendly, HousecallPro, ServiceTitan, Jobber, and most popular CRMs." ([source](https://lucrovox.com/pricing)) |
 | [ServiceAgent](https://aireceptionists.cc/receptionists/serviceagent) | $349 | Direct | "Calls sync to Jobber automatically" ([source](https://serviceagent.ai/integrations/jobber-crm/)) |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Direct | "HP Housecall Pro J Jobber FUB Follow Up Boss" ([source](https://buzzwisely.com/integrations)) |
-| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $400 | Direct | "your Voice Assist agent can book appointments directly into your Jobber calendar during a call." ([source](https://support.callrail.com/hc/en-us/articles/18204436808589-Jobber-integration)) |
 | [FixCall AI](https://aireceptionists.cc/receptionists/fixcall-ai) | $449 | Direct | "FixCall AI writes new jobs directly into the CRMs appliance repair companies actually use: ServiceWorks, Rossware Service Desk, Housecall Pro, Jobber, Workiz, Service Fus" ([source](https://www.fixcall.ai/best-ai-receptionist-for-appliance-repair)) |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Direct | "Job scheduling and customer sync for Jobber businesses." ([source](https://www.lippy.ai/integrations)) |
 | [Call Crew](https://aireceptionists.cc/receptionists/call-crew) | $497 | Direct | "AI Answering Service for Jobber Users / Call Crew" ([source](https://callcrewhq.com/integrations/jobber)) |
@@ -32,7 +32,7 @@
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "Jobber / CRM & Sales" ([source](https://www.abby.com/integrations/)) |
 | [PATLive](https://aireceptionists.cc/receptionists/patlive) | $1,475 | Direct | "PATLive & Jobber: The Ultimate Integration for Home Service Businesses" ([source](https://www.patlive.com/blog/jobber-integration-home-service-businesses/)) |
 
-Also: Alivo, AnswerForce, AnswerNet, AutoRev, Avoca, FieldCamp, JustCall, KrispCall, LeadTruffle, Lindy, Open.cx, PLMBR, ScheduleBot, SignpostAI, Synthflow, Vendasta AI Receptionist, VoiceValet, MapleVoice (API), AI-Receptionist.com (Zapier), Aira (Zapier), Frontivo.io (Zapier), InstantResponse.AI (Zapier), OnCrew (Zapier), Tinylawn (Zapier), AnswerFirst, Ask Benny, Broccoli AI, dolfyn, Hailey, Hatch, HelloSetter, LumiTalk, NeverClosed.AI, Quo Sona and Sharrk.
+Also: Alivo, AnswerForce, AnswerNet, AutoRev, Avoca, FieldCamp, JustCall, KrispCall, LeadTruffle, Lindy, Open.cx, PLMBR, ScheduleBot, SignpostAI, Synthflow, Vendasta AI Receptionist, VoiceValet, MapleVoice (API), AI-Receptionist.com (Zapier), Aira (Zapier), Frontivo.io (Zapier), InstantResponse.AI (Zapier), OnCrew (Zapier), Tinylawn (Zapier), AnswerFirst, Ask Benny, Autocalls, Broccoli AI, dolfyn, Hailey, Hatch, HelloSetter, LumiTalk, NeverClosed.AI, Quo Sona and Sharrk.
 
 ## Before you pay
 
@@ -42,7 +42,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/jobber](https
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-24. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-25. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

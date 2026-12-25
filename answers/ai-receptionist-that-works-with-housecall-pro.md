@@ -1,13 +1,12 @@
-# AI receptionists that work with Housecall Pro: 56 compared by monthly bill (December 2026)
+# AI receptionists that work with Housecall Pro: 57 compared by monthly bill (December 2026)
 
-**Short answer.** 56 AI receptionists and answering services say on their own pages that they connect to Housecall Pro, 37 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) ($139) and [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146), each on a plan that includes the connection. Housecall Pro sells an AI receptionist of its own, CSR AI. Quoted by its sales team. CSR AI answers calls and chats day or night and books the job on your Housecall Pro schedule.
+**Short answer.** 57 AI receptionists and answering services say on their own pages that they connect to Housecall Pro, 37 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146) and [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149), each on a plan that includes the connection. Housecall Pro sells an AI receptionist of its own, CSR AI. Quoted by its sales team. CSR AI answers calls and chats day or night and books the job on your Housecall Pro schedule.
 
 ## What each says about Housecall Pro
 
 | Receptionist | 300 calls a month | Connection | In its own words |
 | --- | ---: | --- | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Direct | "Integrations: All 22. Housecall Pro" ([source](https://skipcalls.com/)) |
-| [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) | $139 | Direct | "We integrate with Google Calendar, Calendly, HousecallPro, ServiceTitan, Jobber, and most popular CRMs." ([source](https://lucrovox.com/pricing)) |
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $146 | Direct | "Improve your workflow by integrating Housecall Pro with Quo" ([source](https://www.quo.com/integrations)) |
 | [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $149 | Direct | "Housecall Pro (MAX plan): matches or creates the customer with notifications off and opens a lead tagged OnCrew." ([source](https://oncrew.ai/help/integrations-and-webhooks)) |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Direct | "Connect your CRM so every call, text, and chat Rosie handles gets logged on the right customer automatically." ([source](https://heyrosie.com/support/en/articles/16419280-crm-integrations)) |
@@ -17,6 +16,7 @@
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Direct | "Live (No Cost): ... Housecall Pro" ([source](https://www.nextiva.com/products/xbert.html)) |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $299 | Direct | "the call lands in Jobber, ServiceTitan or Housecall Pro with the summary" ([source](https://www.getnextphone.com/answering-service-for-plumbers)) |
 | [QuickVOC](https://aireceptionists.cc/receptionists/quickvoc) | $299 | Direct | "Integrations you choose to connect: Google Calendar (QuickVOC adds and updates the appointments it books), Google Local Services Ads, Thumbtack, Housecall Pro and Telegra" ([source](https://www.quickvoc.com/terms)) |
+| [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) | $349 | Direct | "We integrate with Google Calendar, Calendly, HousecallPro, ServiceTitan, Jobber, and most popular CRMs." ([source](https://lucrovox.com/pricing)) |
 | [FixCall AI](https://aireceptionists.cc/receptionists/fixcall-ai) | $449 | Direct | "FixCall AI writes new jobs directly into the CRMs appliance repair companies actually use: ServiceWorks, Rossware Service Desk, Housecall Pro, Jobber, Workiz, Service Fus" ([source](https://www.fixcall.ai/best-ai-receptionist-for-appliance-repair)) |
 | [Newo.ai](https://aireceptionists.cc/receptionists/newo-ai) | $449 | Direct | "Connect Housecall Pro to your AI Employee to enable automated appointment scheduling and cancellation directly inside your Housecall Pro account. Prerequisites: Housecall" ([source](https://help.newo.ai/en/articles/13786208-housecall-pro-integration)) |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Direct | "Housecall Pro AI Receptionist: Answer and Book Calls / Lippy AI" ([source](https://www.lippy.ai/integrations/housecall-pro)) |
@@ -32,7 +32,7 @@
 | [FieldCamp](https://aireceptionists.cc/receptionists/fieldcamp) | Quote only | Direct | "Housecall Pro (read only)" ([source](https://fieldcamp.ai/ai-receptionist/)) |
 | [Goodcall](https://aireceptionists.cc/receptionists/goodcall) | $129 | Direct | "See Goodcall's Housecall Pro integration and Goodcall's cleaning services answering for adjacent home service deployment examples." ([source](https://www.goodcall.com/answering-services/jobber)) |
 
-Also: Housecall Pro CSR AI, KickCall, LeadTruffle, Open.cx, PLMBR, Podium, ScheduleBot, Sophiie, Synthflow, Vendasta AI Receptionist, VoiceValet, ZyraTalk, MapleVoice (API), AI-Receptionist.com (Zapier), Aira (Zapier), Frontivo.io (Zapier), InstantResponse.AI (Zapier), Tinylawn (Zapier), Ask Benny, BuzzWisely, dolfyn, Go Answer, Hailey, Hatch, HelloSetter, LumiTalk, NeverClosed.AI, RingReady, ServiceAgent, SignpostAI and Smith.ai.
+Also: Housecall Pro CSR AI, KickCall, LeadTruffle, Open.cx, PLMBR, Podium, ScheduleBot, Sophiie, Synthflow, Vendasta AI Receptionist, VoiceValet, ZyraTalk, MapleVoice (API), AI-Receptionist.com (Zapier), Aira (Zapier), Frontivo.io (Zapier), InstantResponse.AI (Zapier), Tinylawn (Zapier), Ask Benny, Autocalls, BuzzWisely, dolfyn, Go Answer, Hailey, Hatch, HelloSetter, LumiTalk, NeverClosed.AI, RingReady, ServiceAgent, SignpostAI and Smith.ai.
 
 ## Before you pay
 
@@ -42,7 +42,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/housecall-pro
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-24. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-25. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

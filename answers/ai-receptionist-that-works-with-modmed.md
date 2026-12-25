@@ -10,7 +10,7 @@
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Direct | "Bring ModMed patient data into Nextiva Contact Center so practices cut administrative work and answer patients faster." ([source](https://www.nextiva.com/integrations)) |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Direct | "Pre-built: Specialty practice scheduling and patient workflows on ModMed." ([source](https://www.lippy.ai/integrations)) |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "ModMed AI receptionist for ModMed specialty practices." ([source](https://agentzap.ai/integrations)) |
-| [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $1,094 | Direct | "EMR Integrations: AI Receptionist for ModMed" ([source](https://www.medreception.ai/pricing)) |
+| [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $778 | Direct | "EMR Integrations: AI Receptionist for ModMed" ([source](https://www.medreception.ai/pricing)) |
 | [FlowHealth](https://aireceptionists.cc/receptionists/flowhealth) | Quote only | Direct | "AI receptionist for ModMed practices" ([source](https://flowhealth.ai/integrations)) |
 | [Keragon](https://aireceptionists.cc/receptionists/keragon) | Quote only | Direct | "ModMed" ([source](https://www.keragon.com/integrations)) |
 | [KickCall](https://aireceptionists.cc/receptionists/kickcall) | Quote only | Direct | "Modmed EHR AI Voice Receptionist for ModMed EHR Users Healthcare Software Live" ([source](https://www.kickcall.ai/integrations)) |
@@ -27,7 +27,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/modmed](https
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-24. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-25. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

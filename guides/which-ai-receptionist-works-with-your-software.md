@@ -1,6 +1,6 @@
 # Which AI receptionist works with your software? 151 programs checked
 
-For each calendar, booking program, CRM and field service system: how many AI receptionists say on their own pages that they connect to it, how, and which cost least for the same month, 300 calls of 3 minutes a month. A direct connection still differs in what it does: some only log the call, some book. Ask to see a booking land in your own account before you pay. Prices are read from each company's own pages, the oldest on 2026-11-30 and the newest on 2026-12-24. Nobody pays for a place in this list: it is ordered by the bill.
+For each calendar, booking program, CRM and field service system: how many AI receptionists say on their own pages that they connect to it, how, and which cost least for the same month, 300 calls of 3 minutes a month. A direct connection still differs in what it does: some only log the call, some book. Ask to see a booking land in your own account before you pay. Prices are read from each company's own pages, the oldest on 2026-11-30 and the newest on 2026-12-25. Nobody pays for a place in this list: it is ordered by the bill.
 
 As a table: [integrations.csv](../integrations.csv).
 
@@ -30,11 +30,11 @@ As a table: [integrations.csv](../integrations.csv).
 
 ### Which AI receptionist works with AMS360?
 
-4 AI receptionists and answering services say they connect to AMS360, all of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) ($274), [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633) and [SUPERAGENT AI](https://aireceptionists.cc/receptionists/superagent-ai) ($999). Every one of them, with what it can do there: [aireceptionists.cc/integrations/ams360](https://aireceptionists.cc/integrations/ams360).
+4 AI receptionists and answering services say they connect to AMS360, all of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) ($264), [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633) and [SUPERAGENT AI](https://aireceptionists.cc/receptionists/superagent-ai) ($999). Every one of them, with what it can do there: [aireceptionists.cc/integrations/ams360](https://aireceptionists.cc/integrations/ams360).
 
 ### Which AI receptionist works with AppFolio?
 
-9 AI receptionists and answering services say they connect to AppFolio, 6 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [Property Answer AI](https://aireceptionists.cc/receptionists/property-answer-ai) ($199), [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) ($274), [Super](https://aireceptionists.cc/receptionists/super) ($415) and [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450). Every one of them, with what it can do there: [aireceptionists.cc/integrations/appfolio](https://aireceptionists.cc/integrations/appfolio).
+9 AI receptionists and answering services say they connect to AppFolio, 6 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [Property Answer AI](https://aireceptionists.cc/receptionists/property-answer-ai) ($199), [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) ($264), [Super](https://aireceptionists.cc/receptionists/super) ($415) and [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450). Every one of them, with what it can do there: [aireceptionists.cc/integrations/appfolio](https://aireceptionists.cc/integrations/appfolio).
 
 ### Which AI receptionist works with Apple Calendar?
 
@@ -42,7 +42,7 @@ As a table: [integrations.csv](../integrations.csv).
 
 ### Which AI receptionist works with Applied Epic?
 
-4 AI receptionists and answering services say they connect to Applied Epic, all of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) ($274), [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450) and [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633). Every one of them, with what it can do there: [aireceptionists.cc/integrations/applied-epic](https://aireceptionists.cc/integrations/applied-epic).
+4 AI receptionists and answering services say they connect to Applied Epic, all of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) ($264), [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450) and [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633). Every one of them, with what it can do there: [aireceptionists.cc/integrations/applied-epic](https://aireceptionists.cc/integrations/applied-epic).
 
 ### Which AI receptionist works with Appointlet?
 
@@ -66,15 +66,15 @@ As a table: [integrations.csv](../integrations.csv).
 
 ### Which AI receptionist works with Buildium?
 
-11 AI receptionists and answering services say they connect to Buildium, 5 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199), [Property Answer AI](https://aireceptionists.cc/receptionists/property-answer-ai) ($199), [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) ($274), [Super](https://aireceptionists.cc/receptionists/super) ($415) and [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450). Every one of them, with what it can do there: [aireceptionists.cc/integrations/buildium](https://aireceptionists.cc/integrations/buildium).
+11 AI receptionists and answering services say they connect to Buildium, 5 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199), [Property Answer AI](https://aireceptionists.cc/receptionists/property-answer-ai) ($199), [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) ($264), [Super](https://aireceptionists.cc/receptionists/super) ($415) and [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450). Every one of them, with what it can do there: [aireceptionists.cc/integrations/buildium](https://aireceptionists.cc/integrations/buildium).
 
 ### Which AI receptionist works with Cal.com?
 
-37 AI receptionists and answering services say they connect to Cal.com, 32 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) ($99), [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) ($144) and [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149). Every one of them, with what it can do there: [aireceptionists.cc/integrations/cal-com](https://aireceptionists.cc/integrations/cal-com).
+38 AI receptionists and answering services say they connect to Cal.com, 33 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) ($99), [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) ($144) and [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149). Every one of them, with what it can do there: [aireceptionists.cc/integrations/cal-com](https://aireceptionists.cc/integrations/cal-com).
 
 ### Which AI receptionist works with Calendly?
 
-78 AI receptionists and answering services say they connect to Calendly, 45 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99), [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) ($99) and [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) ($139). Every one of them, with what it can do there: [aireceptionists.cc/integrations/calendly](https://aireceptionists.cc/integrations/calendly).
+80 AI receptionists and answering services say they connect to Calendly, 47 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99), [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) ($99) and [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149). Every one of them, with what it can do there: [aireceptionists.cc/integrations/calendly](https://aireceptionists.cc/integrations/calendly).
 
 ### Which AI receptionist works with CareStack?
 
@@ -106,7 +106,7 @@ As a table: [integrations.csv](../integrations.csv).
 
 ### Which AI receptionist works with Clio?
 
-43 AI receptionists and answering services say they connect to Clio, 27 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146), [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160) and [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($199). Every one of them, with what it can do there: [aireceptionists.cc/integrations/clio](https://aireceptionists.cc/integrations/clio).
+44 AI receptionists and answering services say they connect to Clio, 27 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146), [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160) and [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($199). Every one of them, with what it can do there: [aireceptionists.cc/integrations/clio](https://aireceptionists.cc/integrations/clio).
 
 ### Which AI receptionist works with Close?
 
@@ -122,7 +122,7 @@ As a table: [integrations.csv](../integrations.csv).
 
 ### Which AI receptionist works with Clover?
 
-15 AI receptionists and answering services say they connect to Clover, 10 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [Maple](https://aireceptionists.cc/receptionists/maple) ($150), [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) ($298), [RingFoods](https://aireceptionists.cc/receptionists/ringfoods) ($300), [Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai) ($314) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389). Every one of them, with what it can do there: [aireceptionists.cc/integrations/clover](https://aireceptionists.cc/integrations/clover).
+16 AI receptionists and answering services say they connect to Clover, 10 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [Maple](https://aireceptionists.cc/receptionists/maple) ($150), [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) ($298), [RingFoods](https://aireceptionists.cc/receptionists/ringfoods) ($300), [Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai) ($314) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389). Every one of them, with what it can do there: [aireceptionists.cc/integrations/clover](https://aireceptionists.cc/integrations/clover).
 
 ### Which AI receptionist works with CompanyCam?
 
@@ -198,7 +198,7 @@ As a table: [integrations.csv](../integrations.csv).
 
 ### Which AI receptionist works with EZLynx?
 
-6 AI receptionists and answering services say they connect to EZLynx, all of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199), [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) ($274), [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633) and [SUPERAGENT AI](https://aireceptionists.cc/receptionists/superagent-ai) ($999). Every one of them, with what it can do there: [aireceptionists.cc/integrations/ezlynx](https://aireceptionists.cc/integrations/ezlynx).
+6 AI receptionists and answering services say they connect to EZLynx, all of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199), [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) ($264), [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633) and [SUPERAGENT AI](https://aireceptionists.cc/receptionists/superagent-ai) ($999). Every one of them, with what it can do there: [aireceptionists.cc/integrations/ezlynx](https://aireceptionists.cc/integrations/ezlynx).
 
 ### Which AI receptionist works with ezyVet?
 
@@ -238,7 +238,7 @@ As a table: [integrations.csv](../integrations.csv).
 
 ### Which AI receptionist works with GoHighLevel?
 
-60 AI receptionists and answering services say they connect to GoHighLevel, 41 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146). Every one of them, with what it can do there: [aireceptionists.cc/integrations/gohighlevel](https://aireceptionists.cc/integrations/gohighlevel).
+62 AI receptionists and answering services say they connect to GoHighLevel, 43 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146). Every one of them, with what it can do there: [aireceptionists.cc/integrations/gohighlevel](https://aireceptionists.cc/integrations/gohighlevel).
 
 ### Which AI receptionist works with Goldie?
 
@@ -246,7 +246,7 @@ As a table: [integrations.csv](../integrations.csv).
 
 ### Which AI receptionist works with Google Calendar?
 
-138 AI receptionists and answering services say they connect to Google Calendar, 107 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99). Every one of them, with what it can do there: [aireceptionists.cc/integrations/google-calendar](https://aireceptionists.cc/integrations/google-calendar).
+140 AI receptionists and answering services say they connect to Google Calendar, 109 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99). Every one of them, with what it can do there: [aireceptionists.cc/integrations/google-calendar](https://aireceptionists.cc/integrations/google-calendar).
 
 ### Which AI receptionist works with Google Sheets?
 
@@ -258,23 +258,23 @@ As a table: [integrations.csv](../integrations.csv).
 
 ### Which AI receptionist works with HawkSoft?
 
-5 AI receptionists and answering services say they connect to HawkSoft, 4 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) ($274), [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633) and [SUPERAGENT AI](https://aireceptionists.cc/receptionists/superagent-ai) ($999). Every one of them, with what it can do there: [aireceptionists.cc/integrations/hawksoft](https://aireceptionists.cc/integrations/hawksoft).
+5 AI receptionists and answering services say they connect to HawkSoft, 4 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) ($264), [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633) and [SUPERAGENT AI](https://aireceptionists.cc/receptionists/superagent-ai) ($999). Every one of them, with what it can do there: [aireceptionists.cc/integrations/hawksoft](https://aireceptionists.cc/integrations/hawksoft).
 
 ### Which AI receptionist works with Housecall Pro?
 
-56 AI receptionists and answering services say they connect to Housecall Pro, 37 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) ($139), [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146), [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149) and [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149). Every one of them, with what it can do there: [aireceptionists.cc/integrations/housecall-pro](https://aireceptionists.cc/integrations/housecall-pro).
+57 AI receptionists and answering services say they connect to Housecall Pro, 37 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146), [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149), [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149) and [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199). Every one of them, with what it can do there: [aireceptionists.cc/integrations/housecall-pro](https://aireceptionists.cc/integrations/housecall-pro).
 
 ### Which AI receptionist works with HubSpot?
 
-106 AI receptionists and answering services say they connect to HubSpot, 65 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99). Every one of them, with what it can do there: [aireceptionists.cc/integrations/hubspot](https://aireceptionists.cc/integrations/hubspot).
+108 AI receptionists and answering services say they connect to HubSpot, 65 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99). Every one of them, with what it can do there: [aireceptionists.cc/integrations/hubspot](https://aireceptionists.cc/integrations/hubspot).
 
 ### Which AI receptionist works with Jane?
 
-9 AI receptionists and answering services say they connect to Jane, 6 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633), [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) ($995) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348). Every one of them, with what it can do there: [aireceptionists.cc/integrations/jane-app](https://aireceptionists.cc/integrations/jane-app).
+9 AI receptionists and answering services say they connect to Jane, 6 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633), [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) ($679) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348). Every one of them, with what it can do there: [aireceptionists.cc/integrations/jane-app](https://aireceptionists.cc/integrations/jane-app).
 
 ### Which AI receptionist works with Jobber?
 
-60 AI receptionists and answering services say they connect to Jobber, 42 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) ($139) and [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) ($144). Every one of them, with what it can do there: [aireceptionists.cc/integrations/jobber](https://aireceptionists.cc/integrations/jobber).
+61 AI receptionists and answering services say they connect to Jobber, 42 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) ($144) and [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149). Every one of them, with what it can do there: [aireceptionists.cc/integrations/jobber](https://aireceptionists.cc/integrations/jobber).
 
 ### Which AI receptionist works with JobNimbus?
 
@@ -322,7 +322,7 @@ As a table: [integrations.csv](../integrations.csv).
 
 ### Which AI receptionist works with Make?
 
-44 AI receptionists and answering services say they connect to Make, 16 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160), [EchoCall](https://aireceptionists.cc/receptionists/echocall) ($180) and [VoiceAI Connect](https://aireceptionists.cc/receptionists/voiceai-connect) ($189). Every one of them, with what it can do there: [aireceptionists.cc/integrations/make](https://aireceptionists.cc/integrations/make).
+45 AI receptionists and answering services say they connect to Make, 16 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160), [EchoCall](https://aireceptionists.cc/receptionists/echocall) ($180) and [VoiceAI Connect](https://aireceptionists.cc/receptionists/voiceai-connect) ($189). Every one of them, with what it can do there: [aireceptionists.cc/integrations/make](https://aireceptionists.cc/integrations/make).
 
 ### Which AI receptionist works with Mangomint?
 
@@ -338,7 +338,7 @@ As a table: [integrations.csv](../integrations.csv).
 
 ### Which AI receptionist works with Microsoft Outlook?
 
-77 AI receptionists and answering services say they connect to Microsoft Outlook, 58 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) ($99) and [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149). Every one of them, with what it can do there: [aireceptionists.cc/integrations/outlook](https://aireceptionists.cc/integrations/outlook).
+79 AI receptionists and answering services say they connect to Microsoft Outlook, 60 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) ($99) and [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149). Every one of them, with what it can do there: [aireceptionists.cc/integrations/outlook](https://aireceptionists.cc/integrations/outlook).
 
 ### Which AI receptionist works with Mindbody?
 
@@ -350,7 +350,7 @@ As a table: [integrations.csv](../integrations.csv).
 
 ### Which AI receptionist works with ModMed?
 
-17 AI receptionists and answering services say they connect to ModMed, 10 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) ($298), [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450), [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633) and [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) ($995). Every one of them, with what it can do there: [aireceptionists.cc/integrations/modmed](https://aireceptionists.cc/integrations/modmed).
+17 AI receptionists and answering services say they connect to ModMed, 10 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) ($298), [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450), [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633) and [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) ($679). Every one of them, with what it can do there: [aireceptionists.cc/integrations/modmed](https://aireceptionists.cc/integrations/modmed).
 
 ### Which AI receptionist works with monday.com?
 
@@ -362,7 +362,7 @@ As a table: [integrations.csv](../integrations.csv).
 
 ### Which AI receptionist works with MyCase?
 
-20 AI receptionists and answering services say they connect to MyCase, 12 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($199), [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450), [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500) and [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633). Every one of them, with what it can do there: [aireceptionists.cc/integrations/mycase](https://aireceptionists.cc/integrations/mycase).
+21 AI receptionists and answering services say they connect to MyCase, 12 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($199), [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450), [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500) and [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633). Every one of them, with what it can do there: [aireceptionists.cc/integrations/mycase](https://aireceptionists.cc/integrations/mycase).
 
 ### Which AI receptionist works with n8n?
 
@@ -374,7 +374,7 @@ As a table: [integrations.csv](../integrations.csv).
 
 ### Which AI receptionist works with NextGen?
 
-17 AI receptionists and answering services say they connect to NextGen, 8 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633) and [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) ($995). Every one of them, with what it can do there: [aireceptionists.cc/integrations/nextgen](https://aireceptionists.cc/integrations/nextgen).
+17 AI receptionists and answering services say they connect to NextGen, 8 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633) and [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) ($679). Every one of them, with what it can do there: [aireceptionists.cc/integrations/nextgen](https://aireceptionists.cc/integrations/nextgen).
 
 ### Which AI receptionist works with NiceJob?
 
@@ -386,7 +386,7 @@ As a table: [integrations.csv](../integrations.csv).
 
 ### Which AI receptionist works with OpenTable?
 
-19 AI receptionists and answering services say they connect to OpenTable, 13 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [Maple](https://aireceptionists.cc/receptionists/maple) ($150), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($199), [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200), [Yelp Host](https://aireceptionists.cc/receptionists/yelp-host) ($249) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389). Every one of them, with what it can do there: [aireceptionists.cc/integrations/opentable](https://aireceptionists.cc/integrations/opentable).
+20 AI receptionists and answering services say they connect to OpenTable, 13 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [Maple](https://aireceptionists.cc/receptionists/maple) ($150), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($199), [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200), [Yelp Host](https://aireceptionists.cc/receptionists/yelp-host) ($249) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389). Every one of them, with what it can do there: [aireceptionists.cc/integrations/opentable](https://aireceptionists.cc/integrations/opentable).
 
 ### Which AI receptionist works with Oracle OPERA?
 
@@ -410,7 +410,7 @@ As a table: [integrations.csv](../integrations.csv).
 
 ### Which AI receptionist works with PracticePanther?
 
-17 AI receptionists and answering services say they connect to PracticePanther, 14 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($199), [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), [LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai) ($400) and [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450). Every one of them, with what it can do there: [aireceptionists.cc/integrations/practicepanther](https://aireceptionists.cc/integrations/practicepanther).
+18 AI receptionists and answering services say they connect to PracticePanther, 14 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($199), [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), [LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai) ($400) and [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450). Every one of them, with what it can do there: [aireceptionists.cc/integrations/practicepanther](https://aireceptionists.cc/integrations/practicepanther).
 
 ### Which AI receptionist works with QuickBooks?
 
@@ -418,7 +418,7 @@ As a table: [integrations.csv](../integrations.csv).
 
 ### Which AI receptionist works with Rent Manager?
 
-4 AI receptionists and answering services say they connect to Rent Manager, 3 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [Property Answer AI](https://aireceptionists.cc/receptionists/property-answer-ai) ($199), [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) ($274) and [Super](https://aireceptionists.cc/receptionists/super) ($415). Every one of them, with what it can do there: [aireceptionists.cc/integrations/rent-manager](https://aireceptionists.cc/integrations/rent-manager).
+4 AI receptionists and answering services say they connect to Rent Manager, 3 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [Property Answer AI](https://aireceptionists.cc/receptionists/property-answer-ai) ($199), [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) ($264) and [Super](https://aireceptionists.cc/receptionists/super) ($415). Every one of them, with what it can do there: [aireceptionists.cc/integrations/rent-manager](https://aireceptionists.cc/integrations/rent-manager).
 
 ### Which AI receptionist works with Rentvine?
 
@@ -426,7 +426,7 @@ As a table: [integrations.csv](../integrations.csv).
 
 ### Which AI receptionist works with Resy?
 
-9 AI receptionists and answering services say they connect to Resy, 8 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($199), [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389). Every one of them, with what it can do there: [aireceptionists.cc/integrations/resy](https://aireceptionists.cc/integrations/resy).
+10 AI receptionists and answering services say they connect to Resy, 8 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($199), [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389). Every one of them, with what it can do there: [aireceptionists.cc/integrations/resy](https://aireceptionists.cc/integrations/resy).
 
 ### Which AI receptionist works with Rocket Matter?
 
@@ -438,7 +438,7 @@ As a table: [integrations.csv](../integrations.csv).
 
 ### Which AI receptionist works with Salesforce?
 
-88 AI receptionists and answering services say they connect to Salesforce, 51 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146) and [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($154). Every one of them, with what it can do there: [aireceptionists.cc/integrations/salesforce](https://aireceptionists.cc/integrations/salesforce).
+89 AI receptionists and answering services say they connect to Salesforce, 51 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146) and [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($154). Every one of them, with what it can do there: [aireceptionists.cc/integrations/salesforce](https://aireceptionists.cc/integrations/salesforce).
 
 ### Which AI receptionist works with Salesmsg?
 
@@ -462,7 +462,7 @@ As a table: [integrations.csv](../integrations.csv).
 
 ### Which AI receptionist works with ServiceTitan?
 
-58 AI receptionists and answering services say they connect to ServiceTitan, 31 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) ($139), [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($154) and [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($199). Every one of them, with what it can do there: [aireceptionists.cc/integrations/servicetitan](https://aireceptionists.cc/integrations/servicetitan).
+59 AI receptionists and answering services say they connect to ServiceTitan, 31 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($154), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($199) and [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200). Every one of them, with what it can do there: [aireceptionists.cc/integrations/servicetitan](https://aireceptionists.cc/integrations/servicetitan).
 
 ### Which AI receptionist works with Setmore?
 
@@ -478,7 +478,7 @@ As a table: [integrations.csv](../integrations.csv).
 
 ### Which AI receptionist works with Shopify?
 
-16 AI receptionists and answering services say they connect to Shopify, 11 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99), [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), [Aircall AI Receptionist](https://aireceptionists.cc/receptionists/aircall) ($250), [AI Phone 360](https://aireceptionists.cc/receptionists/ai-phone-360) ($266) and [Consio](https://aireceptionists.cc/receptionists/consio) ($267). Every one of them, with what it can do there: [aireceptionists.cc/integrations/shopify](https://aireceptionists.cc/integrations/shopify).
+15 AI receptionists and answering services say they connect to Shopify, 11 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99), [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), [Aircall AI Receptionist](https://aireceptionists.cc/receptionists/aircall) ($250), [AI Phone 360](https://aireceptionists.cc/receptionists/ai-phone-360) ($266) and [Consio](https://aireceptionists.cc/receptionists/consio) ($267). Every one of them, with what it can do there: [aireceptionists.cc/integrations/shopify](https://aireceptionists.cc/integrations/shopify).
 
 ### Which AI receptionist works with Shopmonkey?
 
@@ -506,7 +506,7 @@ As a table: [integrations.csv](../integrations.csv).
 
 ### Which AI receptionist works with Smokeball?
 
-14 AI receptionists and answering services say they connect to Smokeball, 12 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($199), [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), [LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai) ($400), [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). Every one of them, with what it can do there: [aireceptionists.cc/integrations/smokeball](https://aireceptionists.cc/integrations/smokeball).
+15 AI receptionists and answering services say they connect to Smokeball, 12 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($199), [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), [LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai) ($400), [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). Every one of them, with what it can do there: [aireceptionists.cc/integrations/smokeball](https://aireceptionists.cc/integrations/smokeball).
 
 ### Which AI receptionist works with SpotOn?
 
@@ -514,7 +514,7 @@ As a table: [integrations.csv](../integrations.csv).
 
 ### Which AI receptionist works with Square?
 
-49 AI receptionists and answering services say they connect to Square, 35 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [BarkReply](https://aireceptionists.cc/receptionists/barkreply) ($99), [Zolie](https://aireceptionists.cc/receptionists/zolie) ($149), [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150) and [Maple](https://aireceptionists.cc/receptionists/maple) ($150). Every one of them, with what it can do there: [aireceptionists.cc/integrations/square](https://aireceptionists.cc/integrations/square).
+50 AI receptionists and answering services say they connect to Square, 35 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [BarkReply](https://aireceptionists.cc/receptionists/barkreply) ($99), [Zolie](https://aireceptionists.cc/receptionists/zolie) ($149), [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150) and [Maple](https://aireceptionists.cc/receptionists/maple) ($150). Every one of them, with what it can do there: [aireceptionists.cc/integrations/square](https://aireceptionists.cc/integrations/square).
 
 ### Which AI receptionist works with Square Appointments?
 
@@ -546,7 +546,7 @@ As a table: [integrations.csv](../integrations.csv).
 
 ### Which AI receptionist works with Toast?
 
-18 AI receptionists and answering services say they connect to Toast, 12 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [Maple](https://aireceptionists.cc/receptionists/maple) ($150), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($199), [RingFoods](https://aireceptionists.cc/receptionists/ringfoods) ($300), [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389) and [Merrows](https://aireceptionists.cc/receptionists/merrows) ($441). Every one of them, with what it can do there: [aireceptionists.cc/integrations/toast](https://aireceptionists.cc/integrations/toast).
+19 AI receptionists and answering services say they connect to Toast, 12 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [Maple](https://aireceptionists.cc/receptionists/maple) ($150), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($199), [RingFoods](https://aireceptionists.cc/receptionists/ringfoods) ($300), [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389) and [Merrows](https://aireceptionists.cc/receptionists/merrows) ($441). Every one of them, with what it can do there: [aireceptionists.cc/integrations/toast](https://aireceptionists.cc/integrations/toast).
 
 ### Which AI receptionist works with Tock?
 
@@ -574,7 +574,7 @@ As a table: [integrations.csv](../integrations.csv).
 
 ### Which AI receptionist works with Weave?
 
-5 AI receptionists and answering services say they connect to Weave, 1 of them directly. For 300 calls of 3 minutes a month, the one bill among the direct ones that can be worked out from a published price is [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) ($995). Every one of them, with what it can do there: [aireceptionists.cc/integrations/weave](https://aireceptionists.cc/integrations/weave).
+5 AI receptionists and answering services say they connect to Weave, 1 of them directly. For 300 calls of 3 minutes a month, the one bill among the direct ones that can be worked out from a published price is [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) ($679). Every one of them, with what it can do there: [aireceptionists.cc/integrations/weave](https://aireceptionists.cc/integrations/weave).
 
 ### Which AI receptionist works with WhatConverts?
 
@@ -586,7 +586,7 @@ As a table: [integrations.csv](../integrations.csv).
 
 ### Which AI receptionist works with Yardi?
 
-7 AI receptionists and answering services say they connect to Yardi, 5 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [Property Answer AI](https://aireceptionists.cc/receptionists/property-answer-ai) ($199), [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) ($274), [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) ($400), [Super](https://aireceptionists.cc/receptionists/super) ($415) and [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450). Every one of them, with what it can do there: [aireceptionists.cc/integrations/yardi](https://aireceptionists.cc/integrations/yardi).
+7 AI receptionists and answering services say they connect to Yardi, 5 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [Property Answer AI](https://aireceptionists.cc/receptionists/property-answer-ai) ($199), [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) ($264), [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) ($345), [Super](https://aireceptionists.cc/receptionists/super) ($415) and [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450). Every one of them, with what it can do there: [aireceptionists.cc/integrations/yardi](https://aireceptionists.cc/integrations/yardi).
 
 ### Which AI receptionist works with YouCanBookMe?
 
@@ -594,7 +594,7 @@ As a table: [integrations.csv](../integrations.csv).
 
 ### Which AI receptionist works with Zapier?
 
-111 AI receptionists and answering services say they connect to Zapier, 55 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) ($69) and [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89). Every one of them, with what it can do there: [aireceptionists.cc/integrations/zapier](https://aireceptionists.cc/integrations/zapier).
+114 AI receptionists and answering services say they connect to Zapier, 56 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) ($69) and [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89). Every one of them, with what it can do there: [aireceptionists.cc/integrations/zapier](https://aireceptionists.cc/integrations/zapier).
 
 ### Which AI receptionist works with Zendesk?
 

@@ -1,6 +1,6 @@
-# AI receptionists that work with Toast: 18 compared by monthly bill (December 2026)
+# AI receptionists that work with Toast: 19 compared by monthly bill (December 2026)
 
-**Short answer.** 18 AI receptionists and answering services say on their own pages that they connect to Toast, 12 of them directly. For 300 calls a month, the lowest bills among the direct ones are [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), [RingFoods](https://aireceptionists.cc/receptionists/ringfoods) ($300) and [Maple](https://aireceptionists.cc/receptionists/maple) ($350), each on a plan that includes the connection. Toast offers a partner's AI receptionist, Incept AI. Restaurants add Incept AI, a separate service, from Toast's integrations page. It answers the phone, takes a pickup order and sends it to the kitchen.
+**Short answer.** 19 AI receptionists and answering services say on their own pages that they connect to Toast, 12 of them directly. For 300 calls a month, the lowest bills among the direct ones are [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), [RingFoods](https://aireceptionists.cc/receptionists/ringfoods) ($300) and [Maple](https://aireceptionists.cc/receptionists/maple) ($350), each on a plan that includes the connection. Toast offers a partner's AI receptionist, Incept AI. Restaurants add Incept AI, a separate service, from Toast's integrations page. It answers the phone, takes a pickup order and sends it to the kitchen.
 
 ## What each says about Toast
 
@@ -19,7 +19,7 @@
 | [Revmo](https://aireceptionists.cc/receptionists/revmo) | Quote only | Direct | "Revmo integrates directly with Toast, Olo, Square, OpenTable, SevenRooms, Resy, TripleSeat, and major loyalty platforms." ([source](https://revmo.ai/industries/restaurants)) |
 | [SoundHound Smart Answering](https://aireceptionists.cc/receptionists/soundhound) | Quote only | Direct | "SoundHound joined the Toast Partner Ecosystem, enabling Toast restaurants to deploy voice ordering over phone, kiosk, or drive-thru channels." ([source](https://www.soundhound.com/partners)) |
 
-Also: HuemanAI (API), MapleVoice (API), Ask Benny, Hostie AI, LumiTalk and Newo.ai.
+Also: HuemanAI (API), MapleVoice (API), Ask Benny, Autocalls, Hostie AI, LumiTalk and Newo.ai.
 
 ## Before you pay
 
@@ -29,7 +29,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/toast](https:
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-24. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-25. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 
