@@ -688,3 +688,5 @@ AIreceptionists.cc (2027). *2027 SMB AI Receptionist Pricing & Integration Bench
 ## Corrections
 
 A figure a vendor has changed: write to the address on [aireceptionists.cc/contact](https://aireceptionists.cc/contact) with the page that states the new one.
+
+- **Standardistes IA en français (2027, EUR/+33/RGPD):** [`french_standardistes_ia_2027.csv`](./french_standardistes_ia_2027.csv) · [Comparatif interactif GitHub Pages](/fr/) · [AIreceptionists.cc/fr](https://aireceptionists.cc/fr) ([médical](https://aireceptionists.cc/fr/cabinet-medical), [artisans](https://aireceptionists.cc/fr/artisans), [avocats](https://aireceptionists.cc/fr/avocats), [immobilier](https://aireceptionists.cc/fr/immobilier))
