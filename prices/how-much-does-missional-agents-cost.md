@@ -29,7 +29,7 @@ What 300 calls a month cost at Missional Agents cannot be worked out from its pa
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | None of the same |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | None of the same |
 | [Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute) | $256 | None of the same |
-| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | None of the same |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | None of the same |
 
 ## More about Missional Agents
 
@@ -55,7 +55,7 @@ Missional Agents names one trade on its own pages: churches.
 
 ### What are the alternatives to Missional Agents?
 
-143 other AI receptionists and answering services serve the same trades. Missional Agents alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+146 other AI receptionists and answering services serve the same trades. Missional Agents alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

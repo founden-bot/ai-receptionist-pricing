@@ -1,6 +1,6 @@
 # How much does RingOperator cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** RingOperator is an AI receptionist. Its lowest published plan is $25 a month with 100 minutes, and an extra minute costs from $0.15. 300 calls a month of about 3 minutes come to $180 a month on its published prices. Read on ringoperator.com, Dec 11, 2026.
+**Short answer.** RingOperator is an AI receptionist. Its lowest published plan is $25 a month with 100 minutes, and an extra minute on it costs $0.25. 300 calls a month of about 3 minutes come to $180 a month on its published prices. Read on ringoperator.com, Dec 24, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Growth | $100 | 500 minutes | $0.20 a minute |
 | Scale | $300 | 2,000 minutes | $0.15 a minute |
 
-Prices read on [its own page](https://www.ringoperator.com/#pricing), 2026-12-11.
+Prices read on [its own page](https://www.ringoperator.com/#pricing), 2026-12-24.
 
 ## What a real month comes to
 
@@ -38,19 +38,23 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does RingOperator cost a year?
 
-RingOperator's lowest published plan, Starter, is $25 a month, $300 a year. At 300 calls a month of about 3 minutes it comes to $180 a month, $2,160 a year. These are its published prices carried over twelve months (ringoperator.com, read Dec 11, 2026); a plan change, an overage or a renewal price can change them.
+RingOperator's lowest published plan, Starter, is $25 a month, $300 a year. At 300 calls a month of about 3 minutes it comes to $180 a month, $2,160 a year. These are its published prices carried over twelve months (ringoperator.com, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
+
+### Has RingOperator raised its prices?
+
+No. Its lowest price is $25 a month (100 minutes), as on a copy of its pricing page from May 10, 2026. Its plans cost the same today. From dated copies of ringoperator.com in the Common Crawl web archive and its prices as we read them on Dec 24, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is RingOperator cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, RingOperator's lowest plan comes to $180 a month on its published prices. Of the 85 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 26 cost less (the lowest, RingReady, $39) and 58 cost more. Across every kind of product, 40 of 129 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than RingOperator](https://aireceptionists.cc/receptionists/ringoperator/alternatives).
+At 300 calls a month of about 3 minutes, the plan of RingOperator that costs least at that volume comes to $180 a month on its published prices. Of the 86 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 26 cost less (the lowest, RingReady, $39) 1 the same, and 59 cost more. Across every kind of product for the same trades, 40 of 132 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than RingOperator](https://aireceptionists.cc/receptionists/ringoperator/alternatives).
 
 ### Is RingOperator or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, RingOperator costs less: $180 a month against $633 for AgentZap, on their published prices (read Dec 11, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs RingOperator, side by side](https://aireceptionists.cc/compare/agentzap-vs-ringoperator).
+At 300 calls a month of about 3 minutes, RingOperator costs less: $180 a month against $633 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs RingOperator, side by side](https://aireceptionists.cc/compare/agentzap-vs-ringoperator).
 
 ### Is RingOperator or Allo AI Receptionist cheaper?
 
-At 300 calls a month of about 3 minutes, Allo AI Receptionist costs less: $90 a month against $180 for RingOperator, on their published prices (read Dec 11, 2026 and Dec 22, 2026). At another volume the order can change. [Allo AI Receptionist vs RingOperator, side by side](https://aireceptionists.cc/compare/allo-vs-ringoperator).
+At 300 calls a month of about 3 minutes, Allo AI Receptionist costs less: $90 a month against $180 for RingOperator, on their published prices (read Dec 24, 2026 and Dec 22, 2026). At another volume the order can change. [Allo AI Receptionist vs RingOperator, side by side](https://aireceptionists.cc/compare/allo-vs-ringoperator).
 
 ### Does RingOperator have a free trial?
 
@@ -58,7 +62,7 @@ Yes: RingOperator states a 30-day free trial, and its plans then start at $25 a 
 
 ### Is RingOperator HIPAA compliant?
 
-The pages of RingOperator we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+RingOperator's own words say it is not for patient information as it is sold: "It is not sold as a HIPAA-compliant clinical system, and we'd rather say that plainly than sell you a compliance problem". A dental, medical or med spa practice whose calls carry patient information needs a receptionist that signs a business associate agreement (BAA). [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does RingOperator handle emergency calls?
 
@@ -66,7 +70,7 @@ RingOperator's own pages say it alerts your on-call person and books the first s
 
 ### What does RingOperator integrate with?
 
-RingOperator says it connects to Google Calendar, according to its own pages (read Dec 11, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+RingOperator says it connects to Google Calendar, according to its own pages (read Dec 24, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is RingOperator for?
 
@@ -74,7 +78,7 @@ RingOperator names 10 trades on its own pages: medical practices, HVAC contracto
 
 ### What are the alternatives to RingOperator?
 
-215 other AI receptionists and answering services serve the same trades or any small business. RingOperator alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+218 other AI receptionists and answering services serve the same trades or any small business. RingOperator alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

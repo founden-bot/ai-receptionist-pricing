@@ -1,6 +1,6 @@
 # How much does Answrr cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Answrr is an AI receptionist. Its lowest published plan is $49 a month with 250 minutes, and an extra minute costs from $0.15. 300 calls a month of about 3 minutes come to $139 a month on its published prices. Read on tryanswrr.com, Dec 1, 2026.
+**Short answer.** Answrr is an AI receptionist. Its lowest published plan is $49 a month with 250 minutes, and an extra minute on it costs $0.25. 300 calls a month of about 3 minutes come to $139 a month on its published prices. Read on tryanswrr.com, Dec 1, 2026.
 
 ## Every plan
 
@@ -40,9 +40,13 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 Answrr's lowest published plan, Solo, is $49 a month, $588 a year. At 300 calls a month of about 3 minutes it comes to $139 a month, $1,668 a year. These are its published prices carried over twelve months (tryanswrr.com, read Dec 1, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has Answrr raised its prices?
+
+No, it got cheaper. Its lowest price was $99 a month (300 minutes) on Apr 15, 2026 and is $49 a month (250 minutes) today. A month of 300 calls of three minutes came to $232 then and comes to $139 now. From dated copies of tryanswrr.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 1, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is Answrr cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Answrr's lowest plan comes to $139 a month on its published prices. Of the 70 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 8 cost less (the lowest, RingReady, $39) and 61 cost more. Across every kind of product, 19 of 109 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Answrr](https://aireceptionists.cc/receptionists/answrr/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Answrr that costs least at that volume comes to $139 a month on its published prices. Of the 71 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 8 cost less (the lowest, RingReady, $39) and 63 cost more. Across every kind of product for the same trades, 18 of 112 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Answrr](https://aireceptionists.cc/receptionists/answrr/alternatives).
 
 ### Is Answrr or Ask Benny cheaper?
 
@@ -74,7 +78,7 @@ Answrr names 3 trades on its own pages: water and fire restoration companies, la
 
 ### What are the alternatives to Answrr?
 
-167 other AI receptionists and answering services serve the same trades or any small business. Answrr alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+170 other AI receptionists and answering services serve the same trades or any small business. Answrr alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -1,6 +1,6 @@
 # How much does Boulevard AI Receptionist cost? Every published plan (December 2026)
 
-**Short answer.** Boulevard AI Receptionist is AI phone answering built into practice or business software. Its lowest published plan is $149 a month, the add-on alone (the plan it is added to is priced apart) with 100 minutes, and an extra minute costs from $0.50. Read on joinblvd.com, Dec 1, 2026.
+**Short answer.** Boulevard AI Receptionist is AI phone answering built into practice or business software. Its lowest published plan is $149 a month, the add-on alone (the plan it is added to is priced apart) with 100 minutes, and an extra minute on it costs $0.50. Read on joinblvd.com, Dec 1, 2026.
 
 ## Every plan
 
@@ -23,7 +23,7 @@ What 300 calls a month cost at Boulevard AI Receptionist cannot be worked out fr
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Apple Calendar, Zapier |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Google Calendar, Zapier |
 | [Voka AI](https://aireceptionists.cc/receptionists/voka-ai) | $203 | Google Calendar, Zapier |
-| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | Google Calendar, Zapier |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | Google Calendar, Zapier |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Google Calendar, Apple Calendar, Zapier |
 
 ## More about Boulevard AI Receptionist
@@ -50,7 +50,7 @@ Boulevard AI Receptionist names 3 trades on its own pages: med spas, salons and 
 
 ### What are the alternatives to Boulevard AI Receptionist?
 
-165 other AI receptionists and answering services serve the same trades. Boulevard AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+168 other AI receptionists and answering services serve the same trades. Boulevard AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

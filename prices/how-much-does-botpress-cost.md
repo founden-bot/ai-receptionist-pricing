@@ -1,6 +1,6 @@
 # How much does Botpress Voice cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Botpress Voice is an AI receptionist. It does not publish its prices. Read on botpress.com, Dec 24, 2026.
+**Short answer.** Botpress Voice is an AI receptionist. The price of its AI receptionist is a quote; only the plans it is added to have a published price. Read on botpress.com, Dec 24, 2026.
 
 ## Every plan
 
@@ -26,11 +26,15 @@ What 300 calls a month cost at Botpress Voice cannot be worked out from its page
 
 ### Does Botpress Voice have a free trial?
 
-The pages of Botpress Voice we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Botpress Voice's pages state no free trial of a set length. What they say about trying it: "Start for free with no upfront commitment: Free plan ($0/mo) includes 100 conversations and voice mode in webchat". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Can I hear Botpress Voice before I buy?
+
+Botpress Voice's site has a demo you can listen to or talk to (botpress.com/voice, read Dec 24, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
 
 ### Is Botpress Voice HIPAA compliant?
 
-The pages of Botpress Voice we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Botpress Voice says on its own pages that it signs a business associate agreement (BAA), on its Enterprise plan only. As we read it: "HIPAA BAAs available on the Enterprise plan". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### What does Botpress Voice integrate with?
 
@@ -42,7 +46,7 @@ Botpress Voice sells to any small business and names no trade in particular.
 
 ### What are the alternatives to Botpress Voice?
 
-142 other AI receptionists and answering services serve the same trades or any small business. Botpress Voice alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+145 other AI receptionists and answering services serve the same trades or any small business. Botpress Voice alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

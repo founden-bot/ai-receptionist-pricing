@@ -40,7 +40,7 @@ dolfyn's lowest published plan, Starting price, is $179 a month, $2,148 a year. 
 
 ### Is dolfyn cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, dolfyn's lowest plan comes to $179 a month on its published prices. Of the 88 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 21 cost less (the lowest, RingReady, $39) and 65 cost more. Across every kind of product, 36 of 132 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than dolfyn](https://aireceptionists.cc/receptionists/dolfyn/alternatives).
+At 300 calls a month of about 3 minutes, the plan of dolfyn that costs least at that volume comes to $179 a month on its published prices. Of the 89 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 21 cost less (the lowest, RingReady, $39) 2 the same, and 66 cost more. Across every kind of product for the same trades, 36 of 135 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than dolfyn](https://aireceptionists.cc/receptionists/dolfyn/alternatives).
 
 ### Is dolfyn or AgentZap cheaper?
 
@@ -68,7 +68,7 @@ dolfyn names 16 trades on its own pages: dental offices, medical practices, HVAC
 
 ### What are the alternatives to dolfyn?
 
-222 other AI receptionists and answering services serve the same trades or any small business. dolfyn alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+225 other AI receptionists and answering services serve the same trades or any small business. dolfyn alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

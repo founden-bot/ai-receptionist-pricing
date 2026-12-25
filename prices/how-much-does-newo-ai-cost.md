@@ -1,6 +1,6 @@
 # How much does Newo.ai cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Newo.ai is an AI receptionist. It has a free plan with 0 calls, and an extra call costs from $1.50. 300 calls a month of about 3 minutes come to $449 a month on its published prices. Read on newo.ai, Dec 24, 2026.
+**Short answer.** Newo.ai is an AI receptionist. It has a free plan with 0 calls, and an extra call on it costs $1.75. 300 calls a month of about 3 minutes come to $449 a month on its published prices. Read on newo.ai, Dec 24, 2026.
 
 ## Every plan
 
@@ -29,15 +29,19 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | --- | ---: | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Housecall Pro, Square Appointments |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Housecall Pro, Square Appointments |
-| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | Google Calendar |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | Google Calendar |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Google Calendar, Housecall Pro |
 | [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $409 | Google Calendar |
 
 ## More about Newo.ai
 
+### Has Newo.ai raised its prices?
+
+Its plans changed. Below about 170 calls a month its plan without a monthly fee, $1.75 a call, now costs less than the $299 one. Its lowest price was $99 a month (60 calls) on Jan 17, 2026 and is $299 a month (200 calls) today. A page that says Newo.ai starts at $99 gives an earlier price, last seen on its own page on Apr 12, 2026. From dated copies of newo.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 24, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is Newo.ai cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Newo.ai's lowest plan comes to $449 a month on its published prices. Of the 86 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 72 cost less (the lowest, RingReady, $39) and 14 cost more. Across every kind of product, 100 of 127 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Newo.ai](https://aireceptionists.cc/receptionists/newo-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Newo.ai that costs least at that volume comes to $449 a month on its published prices. Of the 87 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 73 cost less (the lowest, RingReady, $39) and 14 cost more. Across every kind of product for the same trades, 103 of 130 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Newo.ai](https://aireceptionists.cc/receptionists/newo-ai/alternatives).
 
 ### Is Newo.ai or Frontivo.io cheaper?
 
@@ -65,7 +69,7 @@ Newo.ai's own pages say it puts the caller through when a call is urgent: "The a
 
 ### What does Newo.ai integrate with?
 
-Newo.ai says it connects to Practice software, calendars, CRM and field service, Open Dental, Dentrix, Dentrix Ascend, Eaglesoft, OrthoTrac, Dolphin Management, Dolphin Cloud, tab32, Denticon, Cloud 9, OpenEMR and 28 more, according to its own pages (read Dec 24, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Newo.ai says it connects to Practice software, calendars, field service, Open Dental, Dentrix, Dentrix Ascend, Eaglesoft, OrthoTrac, Dolphin Management, Dolphin Cloud, tab32, Denticon, Cloud 9, OpenEMR and 28 more, according to its own pages (read Dec 24, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Newo.ai for?
 
@@ -73,7 +77,7 @@ Newo.ai names 7 trades on its own pages: dental offices, medical practices, home
 
 ### What are the alternatives to Newo.ai?
 
-217 other AI receptionists and answering services serve the same trades or any small business. Newo.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+220 other AI receptionists and answering services serve the same trades or any small business. Newo.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

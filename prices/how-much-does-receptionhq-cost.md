@@ -1,6 +1,6 @@
 # How much does ReceptionHQ cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** ReceptionHQ is an AI receptionist backed by human receptionists. Its lowest published plan is $10 a month with 10 calls, and an extra call costs from $1.99. 300 calls a month of about 3 minutes come to $270 a month on its published prices. Read on receptionhq.com, Dec 10, 2026.
+**Short answer.** ReceptionHQ is an AI receptionist backed by human receptionists. Its lowest published plan is $10 a month with 10 calls. 300 calls a month of about 3 minutes come to $270 a month on its published prices. Read on receptionhq.com, Dec 10, 2026.
 
 ## Every plan
 
@@ -37,9 +37,13 @@ Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fe
 
 ReceptionHQ's lowest published plan, MyAI Receptionist 10, is $10 a month, $120 a year. At 300 calls a month of about 3 minutes it comes to $270 a month, $3,240 a year. These are its published prices carried over twelve months (receptionhq.com, read Dec 10, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has ReceptionHQ raised its prices?
+
+No. Its lowest price is $10 a month (10 calls), as on 2 dated copies of its pricing page from Jul 20 to Oct 12, 2026. Its plans cost the same today. From dated copies of receptionhq.com/service/hybrid-ai-phone-answering in the Common Crawl web archive and its prices as we read them on Dec 10, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is ReceptionHQ cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, ReceptionHQ's lowest plan comes to $270 a month on its published prices. Of the 6 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 0 cost less and 6 cost more. Across every kind of product, 65 of 123 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq/alternatives).
+At 300 calls a month of about 3 minutes, the plan of ReceptionHQ that costs least at that volume comes to $270 a month on its published prices. Of the 6 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 0 cost less and 6 cost more. Across every kind of product for the same trades, 68 of 126 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq/alternatives).
 
 ### Is ReceptionHQ or Bland AI cheaper?
 
@@ -52,6 +56,10 @@ At 300 calls a month of about 3 minutes, ReceptionHQ costs less: $270 a month ag
 ### Does ReceptionHQ have a free trial?
 
 Yes: ReceptionHQ states a 7-day free trial, and its plans then start at $10 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Can I call ReceptionHQ's AI receptionist before I buy?
+
+Yes: ReceptionHQ publishes a demo phone number on its site (receptionhq.com/service/hybrid-ai-phone-answering, read Dec 10, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
 
 ### Is ReceptionHQ HIPAA compliant?
 
@@ -67,7 +75,7 @@ ReceptionHQ names 9 trades on its own pages: medical practices, HVAC contractors
 
 ### What are the alternatives to ReceptionHQ?
 
-205 other AI receptionists and answering services serve the same trades or any small business. ReceptionHQ alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+208 other AI receptionists and answering services serve the same trades or any small business. ReceptionHQ alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

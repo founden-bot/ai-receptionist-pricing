@@ -29,9 +29,13 @@ What 300 calls a month cost at Talopet cannot be worked out from its pages. The 
 
 Talopet's lowest published plan, Growth, is $199 a month, $2,388 a year. These are its published prices carried over twelve months (talopet.com, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has Talopet raised its prices?
+
+No. The lowest price of its plans with the AI receptionist is $199 a month (100 minutes), as on a copy of its pricing page from Jul 16, 2026. Its plans cost the same today. From dated copies of talopet.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 24, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Does Talopet have a free trial?
 
-The pages of Talopet we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Talopet's pages state no free trial of a set length. What they say about trying it: "Your first month on any plan is free". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
 ### Is Talopet HIPAA compliant?
 
@@ -47,7 +51,7 @@ Talopet names one trade on its own pages: pet groomers.
 
 ### What are the alternatives to Talopet?
 
-149 other AI receptionists and answering services serve the same trades. Talopet alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+152 other AI receptionists and answering services serve the same trades. Talopet alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

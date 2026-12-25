@@ -43,7 +43,7 @@ Yes: 9th Island AI (Nova) states a 30-day free trial, and its plans then start a
 
 ### Is 9th Island AI (Nova) HIPAA compliant?
 
-9th Island AI (Nova)'s own words leave HIPAA to the customer: "HIPAA-aware". A dental, medical or med spa practice should ask whether it signs a BAA before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+9th Island AI (Nova)'s own words leave HIPAA to the customer: "HIPAA-aware; full compliance in progress". A dental, medical or med spa practice should ask whether it signs a BAA before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does 9th Island AI (Nova) handle emergency calls?
 
@@ -59,7 +59,7 @@ Yes: 9th Island AI (Nova) states a 30-day free trial, and its plans then start a
 
 ### What are the alternatives to 9th Island AI (Nova)?
 
-192 other AI receptionists and answering services serve the same trades. 9th Island AI (Nova) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+195 other AI receptionists and answering services serve the same trades. 9th Island AI (Nova) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

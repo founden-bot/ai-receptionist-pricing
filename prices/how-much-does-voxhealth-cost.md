@@ -12,7 +12,7 @@ What 300 calls a month cost at VoxHealth cannot be worked out from its pages. Th
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | None of the same |
 | [Aira](https://aireceptionists.cc/receptionists/aira) | $160 | None of the same |
 | [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | None of the same |
-| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | None of the same |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | None of the same |
 
 ## More about VoxHealth
 
@@ -38,7 +38,7 @@ VoxHealth names 5 trades on its own pages: dental offices, medical practices, th
 
 ### What are the alternatives to VoxHealth?
 
-182 other AI receptionists and answering services serve the same trades. VoxHealth alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+185 other AI receptionists and answering services serve the same trades. VoxHealth alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

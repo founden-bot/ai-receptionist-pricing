@@ -56,7 +56,7 @@ WeLoveJoe (Joe) names one trade on its own pages: home service businesses. It al
 
 ### What are the alternatives to WeLoveJoe (Joe)?
 
-166 other AI receptionists and answering services serve the same trades or any small business. WeLoveJoe (Joe) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+169 other AI receptionists and answering services serve the same trades or any small business. WeLoveJoe (Joe) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

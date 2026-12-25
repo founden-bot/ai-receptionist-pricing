@@ -20,6 +20,10 @@ What 300 calls a month cost at SignpostAI cannot be worked out from its pages. T
 
 The pages of SignpostAI we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
+### Can I call SignpostAI's AI receptionist before I buy?
+
+Yes: SignpostAI publishes a demo phone number on its site (signpost.com/solutions/ai-voice, read Dec 20, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
+
 ### Is SignpostAI HIPAA compliant?
 
 The pages of SignpostAI we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
@@ -34,7 +38,7 @@ SignpostAI names 7 trades on its own pages: HVAC contractors, plumbers, electric
 
 ### What are the alternatives to SignpostAI?
 
-174 other AI receptionists and answering services serve the same trades or any small business. SignpostAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+177 other AI receptionists and answering services serve the same trades or any small business. SignpostAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

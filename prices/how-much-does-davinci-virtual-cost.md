@@ -1,6 +1,6 @@
 # How much does Davinci Virtual cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Davinci Virtual is a live answering service. Its lowest published plan is $129 a month with 50 minutes, and an extra minute costs from $1.75. 300 calls a month of about 3 minutes come to $1,617 a month on its published prices. Read on davincivirtual.com, Dec 8, 2026.
+**Short answer.** Davinci Virtual is a live answering service. Its lowest published plan is $129 a month with 50 minutes, and an extra minute on it costs $1.75. 300 calls a month of about 3 minutes come to $1,617 a month on its published prices. Read on davincivirtual.com, Dec 8, 2026.
 
 ## Every plan
 
@@ -46,9 +46,13 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 Davinci Virtual's lowest published plan, Business 50, is $129 a month, $1,548 a year. At 300 calls a month of about 3 minutes it comes to $1,617 a month, $19,398 a year. These are its published prices carried over twelve months (davincivirtual.com, read Dec 8, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has Davinci Virtual raised its prices?
+
+No. Its lowest price is $129 a month (50 minutes), as on 2 dated copies of its pricing page from Jan 21 to Apr 22, 2026. Its plans cost the same today. From dated copies of davincivirtual.com/live-receptionists in the Common Crawl web archive and its prices as we read them on Dec 8, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is Davinci Virtual cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Davinci Virtual's lowest plan comes to $1,617 a month on its published prices. Of the 4 other live answering services that serve the same trades whose prices can be worked out at that volume, 4 cost less (the lowest, Signius Communications, $1,124) and 0 cost more. Across every kind of product, 128 of 129 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Davinci Virtual](https://aireceptionists.cc/receptionists/davinci-virtual/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Davinci Virtual that costs least at that volume comes to $1,617 a month on its published prices. Of the 4 other live answering services that serve the same trades whose prices can be worked out at that volume, 4 cost less (the lowest, Signius Communications, $1,124) and 0 cost more. Across every kind of product for the same trades, 131 of 132 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Davinci Virtual](https://aireceptionists.cc/receptionists/davinci-virtual/alternatives).
 
 ### Is Davinci Virtual or AgentZap cheaper?
 
@@ -80,7 +84,7 @@ Davinci Virtual names 12 trades on its own pages: dental offices, medical practi
 
 ### What are the alternatives to Davinci Virtual?
 
-221 other AI receptionists and answering services serve the same trades or any small business. Davinci Virtual alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+224 other AI receptionists and answering services serve the same trades or any small business. Davinci Virtual alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

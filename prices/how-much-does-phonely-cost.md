@@ -1,6 +1,6 @@
 # How much does Phonely cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Phonely is a platform for building your own AI voice agent. Its lowest published plan is $50 a month with 250 minutes, and an extra minute costs from $0.25. 300 calls a month of about 3 minutes come to $195 a month on its published prices. Read on phonely.ai, Nov 30, 2026.
+**Short answer.** Phonely is a platform for building your own AI voice agent. Its lowest published plan is $50 a month with 250 minutes, and an extra minute on it costs $0.25. 300 calls a month of about 3 minutes come to $195 a month on its published prices. Read on phonely.ai, Nov 30, 2026.
 
 ## Every plan
 
@@ -44,9 +44,13 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 Phonely's lowest published plan, Starter, is $50 a month, $600 a year; billed annually it is $33 a month, $396 a year. At 300 calls a month of about 3 minutes it comes to $195 a month, $2,340 a year. These are its published prices carried over twelve months (phonely.ai, read Nov 30, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has Phonely raised its prices?
+
+No, it got cheaper. Its lowest price is still $50 a month: it held 200 minutes on May 12, 2026 and holds 250 minutes today. A month of 300 calls of three minutes came to $225 then and comes to $195 now. From dated copies of phonely.ai/pricing in the Common Crawl web archive and its prices as we read them on Nov 30, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is Phonely cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Phonely's lowest plan comes to $195 a month on its published prices. Of the 10 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 8 cost less (the lowest, Millis AI, $18) and 2 cost more. Across every kind of product, 43 of 139 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Phonely](https://aireceptionists.cc/receptionists/phonely/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Phonely that costs least at that volume comes to $195 a month on its published prices. Of the 12 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 10 cost less (the lowest, Retell AI, $63) and 2 cost more. Across every kind of product for the same trades, 44 of 142 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Phonely](https://aireceptionists.cc/receptionists/phonely/alternatives).
 
 ### Is Phonely or AgentZap cheaper?
 
@@ -58,11 +62,11 @@ At 300 calls a month of about 3 minutes, Phonely costs less: $195 a month agains
 
 ### Does Phonely have a free trial?
 
-The pages of Phonely we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Phonely's pages state no free trial of a set length. What they say about trying it: "Try for free | Plans from Free to Enterprise". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
 ### Is Phonely HIPAA compliant?
 
-Phonely says on its own pages that it signs a business associate agreement (BAA), on an enterprise or top plan or for an added fee. As we read it: "Phonely supports HIPAA-compliant deployments and can sign a Business Associate Agreement (BAA) for Enterprise customers". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Phonely says on its own pages that it signs a business associate agreement (BAA), on its Enterprise plan only. As we read it: "Phonely supports HIPAA-compliant deployments and can sign a Business Associate Agreement (BAA) for Enterprise customers". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does Phonely handle emergency calls?
 
@@ -78,7 +82,7 @@ Phonely names 18 trades on its own pages: dental offices, medical practices, plu
 
 ### What are the alternatives to Phonely?
 
-234 other AI receptionists and answering services serve the same trades or any small business. Phonely alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+237 other AI receptionists and answering services serve the same trades or any small business. Phonely alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

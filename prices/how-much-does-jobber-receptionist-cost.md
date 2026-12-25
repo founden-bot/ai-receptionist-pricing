@@ -1,6 +1,6 @@
 # How much does Jobber Receptionist cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Jobber Receptionist is AI phone answering built into practice or business software. Its lowest published plan is $148 a month with 100 calls, and an extra call costs from $0.79. 300 calls a month of about 3 minutes come to $306 a month on its published prices. Read on getjobber.com, Dec 23, 2026.
+**Short answer.** Jobber Receptionist is AI phone answering built into practice or business software. Its lowest published plan is $148 a month with 100 calls, and an extra call on it costs $0.79. 300 calls a month of about 3 minutes come to $306 a month on its published prices. Read on getjobber.com, Dec 23, 2026.
 
 ## Every plan
 
@@ -30,9 +30,9 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | --- | ---: | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Jobber |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Jobber |
-| [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) | $139 | Jobber |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | Jobber |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Jobber |
+| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Jobber |
 
 ## More about Jobber Receptionist
 
@@ -44,9 +44,13 @@ Yes: Jobber Receptionist. It answers calls and texts around the clock, books vis
 
 Jobber Receptionist's lowest published plan, AI Receptionist add-on (for Core, Connect, Grow), is $148 a month, $1,776 a year. At 300 calls a month of about 3 minutes it comes to $306 a month, $3,672 a year. These are its published prices carried over twelve months (getjobber.com, read Dec 23, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has Jobber Receptionist raised its prices?
+
+No. The lowest price of its AI Receptionist is $99 a month, as on 3 dated copies of its pricing page from Feb 16 to Jun 17, 2026. Its plans cost the same today. Its pricing page called it a $99 value from February to June. No copy we read gives $29 for it, the figure some pages quote: on that page $29 was the price of an extra user. From dated copies of getjobber.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 23, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is Jobber Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Jobber Receptionist's lowest plan comes to $306 a month on its published prices. Of the 2 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 0 cost less and 2 cost more. Across every kind of product, 73 of 112 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Jobber Receptionist](https://aireceptionists.cc/receptionists/jobber-receptionist/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Jobber Receptionist that costs least at that volume comes to $306 a month on its published prices. Of the 3 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Crevio, $225) and 2 cost more. Across every kind of product for the same trades, 75 of 115 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Jobber Receptionist](https://aireceptionists.cc/receptionists/jobber-receptionist/alternatives).
 
 ### Is Jobber Receptionist or Kate by Markate cheaper?
 
@@ -63,6 +67,10 @@ Jobber Receptionist gives a new customer who signs up through our link 20% off y
 ### Does Jobber Receptionist have a free trial?
 
 Jobber Receptionist offers a free trial, but the pages we read do not state how long it runs. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Can I call Jobber Receptionist's AI receptionist before I buy?
+
+Yes: Jobber Receptionist publishes a number you can call to hear its receptionist answer, 737-388-0043 (getjobber.com/features/ai-receptionist, read Dec 23, 2026). What picks up: Jobber's AI, answering as a home service business. Have an address ready and book a visit, then call again: it should know who you are. Start your trial or signup through our link above after you call. [Every demo line you can call](https://aireceptionists.cc/demo).
 
 ### Is Jobber Receptionist HIPAA compliant?
 
@@ -82,7 +90,7 @@ Jobber Receptionist names one trade on its own pages: home service businesses.
 
 ### What are the alternatives to Jobber Receptionist?
 
-166 other AI receptionists and answering services serve the same trades. Jobber Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+169 other AI receptionists and answering services serve the same trades. Jobber Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

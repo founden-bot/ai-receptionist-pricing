@@ -34,7 +34,7 @@ ConverseNow names one trade on its own pages: restaurants.
 
 ### What are the alternatives to ConverseNow?
 
-158 other AI receptionists and answering services serve the same trades. ConverseNow alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+161 other AI receptionists and answering services serve the same trades. ConverseNow alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -31,7 +31,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | None of the same |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | None of the same |
 | [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | None of the same |
-| [AI Phone 360](https://aireceptionists.cc/receptionists/ai-phone-360) | $266 | None of the same |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | None of the same |
 
 ## More about Aida
 
@@ -41,7 +41,7 @@ Aida's lowest published plan, Aida, is $350 a month, $4,200 a year; billed annua
 
 ### Is Aida cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Aida's lowest plan comes to $350 a month on its published prices. Of the 78 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 55 cost less (the lowest, RingReady, $39) and 22 cost more. Across every kind of product, 79 of 118 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Aida](https://aireceptionists.cc/receptionists/aida/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Aida that costs least at that volume comes to $350 a month on its published prices. Of the 79 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 56 cost less (the lowest, RingReady, $39) 1 the same, and 22 cost more. Across every kind of product for the same trades, 83 of 121 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Aida](https://aireceptionists.cc/receptionists/aida/alternatives).
 
 ### Is Aida or AgentZap cheaper?
 
@@ -55,9 +55,9 @@ At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266 a month a
 
 Yes: Aida states a 30-day free trial, and its plans then start at $350 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
-### Can I hear Aida before I buy?
+### Can I call Aida's AI receptionist before I buy?
 
-Aida's site has a demo you can listen to or talk to (attainmentlabs.com/requestdemo, read Dec 24, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
+Yes: Aida publishes a demo phone number on its site (attainmentlabs.com/requestdemo, read Dec 24, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
 
 ### Is Aida HIPAA compliant?
 
@@ -73,7 +73,7 @@ Aida names 4 trades on its own pages: dental offices, medical practices, med spa
 
 ### What are the alternatives to Aida?
 
-186 other AI receptionists and answering services serve the same trades. Aida alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+189 other AI receptionists and answering services serve the same trades. Aida alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

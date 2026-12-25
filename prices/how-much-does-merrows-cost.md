@@ -1,6 +1,6 @@
 # How much does Merrows cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Merrows is an AI receptionist. Its lowest published plan is $148 a month with 83 calls, and an extra call costs from $0.96. 300 calls a month of about 3 minutes come to $441 a month on its published prices. Read on merrows.ai, Dec 7, 2026.
+**Short answer.** Merrows is an AI receptionist. Its lowest published plan is $148 a month with 83 calls, and an extra call on it costs $1.35. 300 calls a month of about 3 minutes come to $441 a month on its published prices. Read on merrows.ai, Dec 7, 2026.
 
 ## Every plan
 
@@ -47,7 +47,7 @@ Merrows' lowest published plan, Starter with Voice add-on, is $148 a month, $1,7
 
 ### Is Merrows cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Merrows' lowest plan comes to $441 a month on its published prices. Of the 71 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 62 cost less (the lowest, RingReady, $39) and 9 cost more. Across every kind of product, 89 of 111 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Merrows](https://aireceptionists.cc/receptionists/merrows/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Merrows that costs least at that volume comes to $441 a month on its published prices. Of the 72 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 63 cost less (the lowest, RingReady, $39) and 9 cost more. Across every kind of product for the same trades, 92 of 114 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Merrows](https://aireceptionists.cc/receptionists/merrows/alternatives).
 
 ### Is Merrows or AI Phone 360 cheaper?
 
@@ -79,7 +79,7 @@ Merrows names 2 trades on its own pages: auto repair shops and restaurants.
 
 ### What are the alternatives to Merrows?
 
-163 other AI receptionists and answering services serve the same trades. Merrows alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+166 other AI receptionists and answering services serve the same trades. Merrows alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

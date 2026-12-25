@@ -20,9 +20,9 @@ What 300 calls a month cost at OpenCall.ai cannot be worked out from its pages. 
 
 The pages of OpenCall.ai we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
-### Can I hear OpenCall.ai before I buy?
+### Can I call OpenCall.ai's AI receptionist before I buy?
 
-OpenCall.ai's site has a demo you can listen to or talk to (opencall.ai, read Dec 8, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
+Yes: OpenCall.ai publishes a demo phone number on its site (opencall.ai/demo, read Dec 8, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
 
 ### Is OpenCall.ai HIPAA compliant?
 
@@ -42,7 +42,7 @@ OpenCall.ai names 3 trades on its own pages: dental offices, medical practices a
 
 ### What are the alternatives to OpenCall.ai?
 
-177 other AI receptionists and answering services serve the same trades. OpenCall.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+180 other AI receptionists and answering services serve the same trades. OpenCall.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

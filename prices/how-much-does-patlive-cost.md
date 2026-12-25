@@ -1,6 +1,6 @@
 # How much does PATLive cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** PATLive is a live answering service. Its lowest published plan is $49 a month with 0 minutes, and an extra minute costs from $1.49. 300 calls a month of about 3 minutes come to $1,475 a month on its published prices. Read on patlive.com, Dec 1, 2026.
+**Short answer.** PATLive is a live answering service. Its lowest published plan is $49 a month with 0 minutes, and an extra minute on it costs $2.99. 300 calls a month of about 3 minutes come to $1,475 a month on its published prices. Read on patlive.com, Dec 1, 2026.
 
 ## Every plan
 
@@ -48,9 +48,13 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 PATLive's lowest published plan, Live Call Answering: Pay as you go, is $49 a month, $588 a year. At 300 calls a month of about 3 minutes it comes to $1,475 a month, $17,700 a year. These are its published prices carried over twelve months (patlive.com, read Dec 1, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has PATLive raised its prices?
+
+No, it got cheaper. Its lowest price was $235 a month (75 minutes) on Nov 17, 2025 and is $49 a month (plus $2.99 a minute) today. A month of 300 calls of three minutes came to $1,605 then and comes to $1,475 now. A page that says PATLive starts at $235 or $75 gives an earlier price: $235 was last seen on its own page on Nov 17, 2025, $75 was last seen on its own page on Jun 18, 2026. From dated copies of patlive.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 1, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is PATLive cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, PATLive's lowest plan comes to $1,475 a month on its published prices. Of the 4 other live answering services that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, Signius Communications, $1,124) and 1 cost more. Across every kind of product, 123 of 125 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than PATLive](https://aireceptionists.cc/receptionists/patlive/alternatives).
+At 300 calls a month of about 3 minutes, the plan of PATLive that costs least at that volume comes to $1,475 a month on its published prices. Of the 4 other live answering services that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, Signius Communications, $1,124) and 1 cost more. Across every kind of product for the same trades, 126 of 128 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than PATLive](https://aireceptionists.cc/receptionists/patlive/alternatives).
 
 ### Is PATLive or AgentZap cheaper?
 
@@ -82,7 +86,7 @@ PATLive names 14 trades on its own pages: medical practices, HVAC contractors, p
 
 ### What are the alternatives to PATLive?
 
-210 other AI receptionists and answering services serve the same trades or any small business. PATLive alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+213 other AI receptionists and answering services serve the same trades or any small business. PATLive alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

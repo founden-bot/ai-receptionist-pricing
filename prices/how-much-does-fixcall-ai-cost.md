@@ -45,7 +45,7 @@ FixCall AI's lowest published plan, 120 calls, is $279 a month, $3,348 a year. A
 
 ### Is FixCall AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, FixCall AI's lowest plan comes to $449 a month on its published prices. Of the 71 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 60 cost less (the lowest, RingReady, $39) and 10 cost more. Across every kind of product, 85 of 109 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than FixCall AI](https://aireceptionists.cc/receptionists/fixcall-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of FixCall AI that costs least at that volume comes to $449 a month on its published prices. Of the 72 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 61 cost less (the lowest, RingReady, $39) 1 the same, and 10 cost more. Across every kind of product for the same trades, 88 of 112 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than FixCall AI](https://aireceptionists.cc/receptionists/fixcall-ai/alternatives).
 
 ### Is FixCall AI or Ask Benny cheaper?
 
@@ -73,7 +73,7 @@ FixCall AI names one trade on its own pages: appliance repair companies.
 
 ### What are the alternatives to FixCall AI?
 
-152 other AI receptionists and answering services serve the same trades. FixCall AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+155 other AI receptionists and answering services serve the same trades. FixCall AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

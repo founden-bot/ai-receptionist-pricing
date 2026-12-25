@@ -1,6 +1,6 @@
 # How much does Hailey cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Hailey is an AI receptionist. Its lowest published plan is $199 a month with 500 minutes, and an extra minute costs from $0.25. 300 calls a month of about 3 minutes come to $299 a month on its published prices. Read on usehailey.com, Dec 24, 2026.
+**Short answer.** Hailey is an AI receptionist. Its lowest published plan is $199 a month with 500 minutes, and an extra minute on it costs $0.25. 300 calls a month of about 3 minutes come to $299 a month on its published prices. Read on usehailey.com, Dec 24, 2026.
 
 ## Every plan
 
@@ -30,7 +30,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [Aira](https://aireceptionists.cc/receptionists/aira) | $160 | None of the same |
 | [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | None of the same |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | None of the same |
-| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | None of the same |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | None of the same |
 
 ## More about Hailey
 
@@ -40,7 +40,7 @@ Hailey's lowest published plan, 500 inbound minutes, is $199 a month, $2,388 a y
 
 ### Is Hailey cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Hailey's lowest plan comes to $299 a month on its published prices. Of the 99 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 54 cost less (the lowest, RingReady, $39) and 40 cost more. Across every kind of product, 77 of 142 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Hailey](https://aireceptionists.cc/receptionists/hailey/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Hailey that costs least at that volume comes to $299 a month on its published prices. Of the 100 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 53 cost less (the lowest, RingReady, $39) 5 the same, and 42 cost more. Across every kind of product for the same trades, 79 of 145 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Hailey](https://aireceptionists.cc/receptionists/hailey/alternatives).
 
 ### Is Hailey or Ask Benny cheaper?
 
@@ -52,7 +52,7 @@ At 300 calls a month of about 3 minutes, Hailey costs less: $299 a month against
 
 ### Does Hailey have a free trial?
 
-The pages of Hailey we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Hailey's pages state no free trial of a set length. What they say about trying it: "try Hailey free". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
 ### Is Hailey HIPAA compliant?
 
@@ -68,7 +68,7 @@ Hailey names 28 trades on its own pages: dental offices, medical practices, med 
 
 ### What are the alternatives to Hailey?
 
-251 other AI receptionists and answering services serve the same trades or any small business. Hailey alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+254 other AI receptionists and answering services serve the same trades or any small business. Hailey alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

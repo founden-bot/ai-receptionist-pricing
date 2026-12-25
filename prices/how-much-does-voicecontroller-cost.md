@@ -1,6 +1,6 @@
 # How much does VoiceController cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** VoiceController is an AI receptionist. Its lowest published plan is $89 a month billed annually with 100 minutes, and an extra minute costs from $0.50. 300 calls a month of about 3 minutes come to $359 a month on its published prices. Read on voicecontroller.ai, Dec 24, 2026.
+**Short answer.** VoiceController is an AI receptionist. Its lowest published plan is $89 a month billed annually with 100 minutes, and an extra minute on it costs $0.50. 300 calls a month of about 3 minutes come to $359 a month on its published prices. Read on voicecontroller.ai, Dec 24, 2026.
 
 ## Every plan
 
@@ -32,7 +32,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Google Calendar, Zapier |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Shopmonkey |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, Zapier |
-| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | Google Calendar, Zapier |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | Google Calendar, Zapier |
 | [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $349 | Google Calendar, Zapier |
 
 ## More about VoiceController
@@ -43,7 +43,7 @@ VoiceController's lowest published plan, Starter, is $89 a month billed annually
 
 ### Is VoiceController cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, VoiceController's lowest plan comes to $359 a month on its published prices. Of the 78 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 56 cost less (the lowest, RingReady, $39) and 21 cost more. Across every kind of product, 82 of 119 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VoiceController](https://aireceptionists.cc/receptionists/voicecontroller/alternatives).
+At 300 calls a month of about 3 minutes, the plan of VoiceController that costs least at that volume comes to $359 a month on its published prices. Of the 79 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 57 cost less (the lowest, RingReady, $39) 1 the same, and 21 cost more. Across every kind of product for the same trades, 86 of 122 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VoiceController](https://aireceptionists.cc/receptionists/voicecontroller/alternatives).
 
 ### Is VoiceController or Dialzara cheaper?
 
@@ -75,7 +75,7 @@ VoiceController names 6 trades on its own pages: HVAC contractors, plumbers, tow
 
 ### What are the alternatives to VoiceController?
 
-185 other AI receptionists and answering services serve the same trades. VoiceController alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+188 other AI receptionists and answering services serve the same trades. VoiceController alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

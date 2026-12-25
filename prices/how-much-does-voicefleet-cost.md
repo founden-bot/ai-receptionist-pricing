@@ -35,7 +35,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, Calendly, Cal.com |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Microsoft Outlook, Calendly, Cal.com |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Calendly, Google Calendar, Square, Microsoft Outlook |
-| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | Google Calendar, Microsoft Outlook, Cal.com |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | Google Calendar, Microsoft Outlook, Cal.com |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Google Calendar, Calendly, Cal.com, Square |
 
 ## More about VoiceFleet
@@ -46,7 +46,7 @@ VoiceFleet's lowest published plan, Starter, is $99 a month, $1,188 a year. At 3
 
 ### Is VoiceFleet cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, VoiceFleet's lowest plan comes to $299 a month on its published prices. Of the 98 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 53 cost less (the lowest, RingReady, $39) and 40 cost more. Across every kind of product, 77 of 142 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet/alternatives).
+At 300 calls a month of about 3 minutes, the plan of VoiceFleet that costs least at that volume comes to $299 a month on its published prices. Of the 99 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 52 cost less (the lowest, RingReady, $39) 5 the same, and 42 cost more. Across every kind of product for the same trades, 79 of 145 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet/alternatives).
 
 ### Is VoiceFleet or Frontivo.io cheaper?
 
@@ -70,7 +70,7 @@ VoiceFleet's site has a demo you can listen to or talk to (voicefleet.ai/demo, r
 
 ### Is VoiceFleet HIPAA compliant?
 
-VoiceFleet's own words leave HIPAA to the customer: "Unless VoiceFleet confirms an appropriate configuration in writing, you must not submit US protected health information subject to HIPAA". A dental, medical or med spa practice should ask whether it signs a BAA before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+VoiceFleet's own words say it is not for patient information as it is sold: "Unless VoiceFleet confirms an appropriate configuration in writing, you must not submit US protected health information subject to HIPAA". A dental, medical or med spa practice whose calls carry patient information needs a receptionist that signs a business associate agreement (BAA). [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does VoiceFleet handle emergency calls?
 
@@ -86,7 +86,7 @@ VoiceFleet names 18 trades on its own pages: dental offices, medical practices, 
 
 ### What are the alternatives to VoiceFleet?
 
-248 other AI receptionists and answering services serve the same trades or any small business. VoiceFleet alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+251 other AI receptionists and answering services serve the same trades or any small business. VoiceFleet alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

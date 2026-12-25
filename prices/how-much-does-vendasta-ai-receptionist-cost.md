@@ -28,13 +28,17 @@ What 300 calls a month cost at Vendasta AI Receptionist cannot be worked out fro
 
 Yes: Vendasta AI Receptionist states a 14-day free trial with no card needed. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
+### Can I call Vendasta AI Receptionist's AI receptionist before I buy?
+
+Yes: Vendasta AI Receptionist publishes a demo phone number on its site (vendasta.com, read Dec 8, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
+
 ### Is Vendasta AI Receptionist HIPAA compliant?
 
-Vendasta AI Receptionist's own words leave HIPAA to the customer: "The AI Receptionist is not HIPAA compliant, which means it should not handle PHI". A dental, medical or med spa practice should ask whether it signs a BAA before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Vendasta AI Receptionist's own words say it is not for patient information as it is sold: "The AI Receptionist is not HIPAA compliant, which means it should not handle PHI". A dental, medical or med spa practice whose calls carry patient information needs a receptionist that signs a business associate agreement (BAA). [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### What does Vendasta AI Receptionist integrate with?
 
-Vendasta AI Receptionist says it connects to Google Calendar, Outlook and Microsoft calendar, CRM (not named in the vendor copy), ServiceTitan, Clio, Microsoft Outlook, Kixie, HubSpot, Salesforce, Dentrix, Mindbody, Housecall Pro, Jobber and 7 more, according to its own pages (read Dec 8, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Vendasta AI Receptionist says it connects to Microsoft Outlook, CRM (not named in the vendor copy), ServiceTitan, Clio, Kixie, HubSpot, Salesforce, Dentrix, Mindbody, Housecall Pro, Jobber, FieldEdge and 6 more, according to its own pages (read Dec 8, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Vendasta AI Receptionist for?
 
@@ -42,7 +46,7 @@ Vendasta AI Receptionist sells to any small business and names no trade in parti
 
 ### What are the alternatives to Vendasta AI Receptionist?
 
-142 other AI receptionists and answering services serve the same trades or any small business. Vendasta AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+145 other AI receptionists and answering services serve the same trades or any small business. Vendasta AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

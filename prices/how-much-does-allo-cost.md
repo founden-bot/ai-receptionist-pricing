@@ -45,7 +45,7 @@ Allo AI Receptionist's lowest published plan, AI Receptionist (add-on, per agent
 
 ### Is Allo AI Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Allo AI Receptionist's lowest plan comes to $90 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 0 cost less and 14 cost more. Across every kind of product, 10 of 141 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Allo AI Receptionist that costs least at that volume comes to $90 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 0 cost less and 13 cost more. Across every kind of product for the same trades, 9 of 144 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo/alternatives).
 
 ### Is Allo AI Receptionist or Frontivo.io cheaper?
 
@@ -53,7 +53,7 @@ At 300 calls a month of about 3 minutes, Allo AI Receptionist costs less: $90 a 
 
 ### Is Allo AI Receptionist or My AI Front Desk cheaper?
 
-At 300 calls a month of about 3 minutes, Allo AI Receptionist costs less: $90 a month against $274 for My AI Front Desk, on their published prices (read Dec 22, 2026 and Nov 30, 2026). At another volume the order can change. [Allo AI Receptionist vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/allo-vs-my-ai-front-desk).
+At 300 calls a month of about 3 minutes, Allo AI Receptionist costs less: $90 a month against $264 for My AI Front Desk, on their published prices (read Dec 22, 2026 and Nov 30, 2026). At another volume the order can change. [Allo AI Receptionist vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/allo-vs-my-ai-front-desk).
 
 ### Does Allo AI Receptionist have a promo code or discount?
 
@@ -69,7 +69,7 @@ Yes: Allo AI Receptionist publishes a number you can call to hear its receptioni
 
 ### Is Allo AI Receptionist HIPAA compliant?
 
-Allo AI Receptionist says on its own pages that it signs a business associate agreement (BAA). As we read it: "Yes. Allo signs a HIPAA Business Associate Agreement (BAA) with healthcare teams. It is a $50 a month add-on for the whole workspace, on the Business and Ultra plans". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Allo AI Receptionist says on its own pages that it signs a business associate agreement (BAA), as a $50 a month add-on on its Business and Ultra plans. As we read it: "Yes. Allo signs a HIPAA Business Associate Agreement (BAA) with healthcare teams. It is a $50 a month add-on for the whole workspace, on the Business and Ultra plans". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does Allo AI Receptionist handle emergency calls?
 
@@ -85,7 +85,7 @@ Allo AI Receptionist names 18 trades on its own pages: dental offices, medical p
 
 ### What are the alternatives to Allo AI Receptionist?
 
-245 other AI receptionists and answering services serve the same trades or any small business. Allo AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+248 other AI receptionists and answering services serve the same trades or any small business. Allo AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -42,7 +42,7 @@ Workiz Genius Answering names 18 trades on its own pages: HVAC contractors, plum
 
 ### What are the alternatives to Workiz Genius Answering?
 
-174 other AI receptionists and answering services serve the same trades. Workiz Genius Answering alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+177 other AI receptionists and answering services serve the same trades. Workiz Genius Answering alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -40,7 +40,7 @@ Futuro AI's lowest published plan, Small Business, is $200 a month, $2,400 a yea
 
 ### Is Futuro AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Futuro AI's lowest plan comes to $200 a month on its published prices. Of the 90 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 36 cost less (the lowest, RingReady, $39) and 54 cost more. Across every kind of product, 51 of 132 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Futuro AI](https://aireceptionists.cc/receptionists/futuro/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Futuro AI that costs least at that volume comes to $200 a month on its published prices. Of the 91 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 36 cost less (the lowest, RingReady, $39) and 55 cost more. Across every kind of product for the same trades, 53 of 135 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Futuro AI](https://aireceptionists.cc/receptionists/futuro/alternatives).
 
 ### Is Futuro AI or Frontivo.io cheaper?
 
@@ -54,9 +54,9 @@ At 300 calls a month of about 3 minutes, Futuro AI costs less: $200 a month agai
 
 Yes: Futuro AI states a 7-day free trial with no card needed, and its plans then start at $200 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
-### Can I hear Futuro AI before I buy?
+### Can I call Futuro AI's AI receptionist before I buy?
 
-Futuro AI's site has a demo you can listen to or talk to (futurocorp.com/demo, read Dec 24, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
+Yes: Futuro AI publishes a demo phone number on its site (futurocorp.com/blogs/hvac-missed-call-benchmark, read Dec 24, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
 
 ### Is Futuro AI HIPAA compliant?
 
@@ -72,7 +72,7 @@ Futuro AI names 10 trades on its own pages: dental offices, HVAC contractors, pl
 
 ### What are the alternatives to Futuro AI?
 
-217 other AI receptionists and answering services serve the same trades or any small business. Futuro AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+220 other AI receptionists and answering services serve the same trades or any small business. Futuro AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

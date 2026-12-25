@@ -18,7 +18,7 @@ What 300 calls a month cost at LeadTruffle cannot be worked out from its pages. 
 
 ### Does LeadTruffle have a free trial?
 
-The pages of LeadTruffle we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+LeadTruffle's pages state no free trial of a set length. What they say about trying it: "No long-term contracts, month-to-month, cancel anytime; demo required for pricing". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
 ### Can I call LeadTruffle's AI receptionist before I buy?
 
@@ -42,7 +42,7 @@ LeadTruffle names 10 trades on its own pages: HVAC contractors, plumbers, electr
 
 ### What are the alternatives to LeadTruffle?
 
-174 other AI receptionists and answering services serve the same trades. LeadTruffle alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+177 other AI receptionists and answering services serve the same trades. LeadTruffle alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

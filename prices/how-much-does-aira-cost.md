@@ -1,6 +1,6 @@
 # How much does Aira cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Aira is an AI receptionist. Its lowest published plan is $25 a month with 30 calls, and an extra call costs from $0.70. 300 calls a month of about 3 minutes come to $160 a month on its published prices. Read on getaira.io, Dec 8, 2026.
+**Short answer.** Aira is an AI receptionist. Its lowest published plan is $25 a month with 30 calls, and an extra call on it costs $1.50. 300 calls a month of about 3 minutes come to $160 a month on its published prices. Read on getaira.io, Dec 8, 2026.
 
 ## Every plan
 
@@ -47,7 +47,7 @@ Aira's lowest published plan, Starter, is $25 a month, $299 a year; billed annua
 
 ### Is Aira cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Aira's lowest plan comes to $160 a month on its published prices. Of the 101 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 19 cost less (the lowest, RingReady, $39) and 81 cost more. Across every kind of product, 33 of 144 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Aira](https://aireceptionists.cc/receptionists/aira/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Aira that costs least at that volume comes to $160 a month on its published prices. Of the 102 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 19 cost less (the lowest, RingReady, $39) 1 the same, and 82 cost more. Across every kind of product for the same trades, 32 of 147 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Aira](https://aireceptionists.cc/receptionists/aira/alternatives).
 
 ### Is Aira or Ask Benny cheaper?
 
@@ -60,6 +60,10 @@ At 300 calls a month of about 3 minutes, Aira costs less: $160 a month against $
 ### Does Aira have a free trial?
 
 The pages of Aira we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Can I hear Aira before I buy?
+
+Aira's site has a demo you can listen to or talk to (getaira.io/receptionist/pricing, read Dec 8, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
 
 ### Is Aira HIPAA compliant?
 
@@ -79,7 +83,7 @@ Aira names 38 trades on its own pages: dental offices, medical practices, HVAC c
 
 ### What are the alternatives to Aira?
 
-253 other AI receptionists and answering services serve the same trades or any small business. Aira alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+256 other AI receptionists and answering services serve the same trades or any small business. Aira alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

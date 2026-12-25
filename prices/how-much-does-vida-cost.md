@@ -1,6 +1,6 @@
 # How much does Vida cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Vida is a platform for building your own AI voice agent. Its lowest published plan is $250 a month, and an extra minute costs from $0.15. 300 calls a month of about 3 minutes come to $385 a month on its published prices. Read on vida.io, Dec 1, 2026.
+**Short answer.** Vida is a platform for building your own AI voice agent. Its lowest published plan is $250 a month, and an extra minute on it costs $0.15. 300 calls a month of about 3 minutes come to $385 a month on its published prices. Read on vida.io, Dec 1, 2026.
 
 ## Every plan
 
@@ -37,7 +37,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar, Zapier |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar |
 | [Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute) | $256 | Google Calendar |
-| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | Google Calendar, Zapier |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | Google Calendar, Zapier |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Google Calendar, Zapier, athenahealth |
 
 ## More about Vida
@@ -46,9 +46,13 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 Vida's lowest published plan, Starter (1 agent, usage billed), is $250 a month, $3,000 a year. At 300 calls a month of about 3 minutes it comes to $385 a month, $4,620 a year. These are its published prices carried over twelve months (vida.io, read Dec 1, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has Vida raised its prices?
+
+Its plans changed. Until the spring it sold a $500 plan with 2,500 minutes, in April a $20 one with 50 minutes, and now $250 a month with calls at $0.15 a minute on top. Its lowest price was $500 a month (2,500 minutes) on Nov 18, 2025 and is $250 a month (plus $0.15 a minute) today. A page that says Vida starts at $500 or $20 gives an earlier price: $500 was last seen on its own page on Mar 5, 2026, $20 was last seen on its own page on Apr 21, 2026. From dated copies of vida.io/pricing in the Common Crawl web archive and its prices as we read them on Dec 1, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is Vida cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Vida's lowest plan comes to $385 a month on its published prices. Of the 10 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 10 cost less (the lowest, Millis AI, $18) and 0 cost more. Across every kind of product, 90 of 129 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Vida](https://aireceptionists.cc/receptionists/vida/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Vida that costs least at that volume comes to $385 a month on its published prices. Of the 12 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 12 cost less (the lowest, Retell AI, $63) and 0 cost more. Across every kind of product for the same trades, 94 of 132 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Vida](https://aireceptionists.cc/receptionists/vida/alternatives).
 
 ### Is Vida or Frontivo.io cheaper?
 
@@ -68,7 +72,7 @@ Yes: Vida publishes a number you can call to hear its receptionist answer, +1 84
 
 ### Is Vida HIPAA compliant?
 
-Vida says on its own pages that it signs a business associate agreement (BAA). As we read it: "Vida supports HIPAA-regulated workflows through designated configurations and an applicable Business Associate Agreement (BAA)...". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Vida says on its own pages that it signs a business associate agreement (BAA), with its Advanced Privacy setup. As we read it: "Vida supports HIPAA-regulated workflows through designated configurations and an applicable Business Associate Agreement (BAA)...". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does Vida handle emergency calls?
 
@@ -76,7 +80,7 @@ Vida's own pages say it puts the caller through when a call is urgent: "Connect 
 
 ### What does Vida integrate with?
 
-Vida says it connects to Calendar, CRM and other systems, Webhooks and API, Computer use (agent works inside your own software), athenahealth, Google Calendar, Zapier, according to its own pages (read Dec 1, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Vida says it connects to CRM, other systems, Webhooks and API, Computer use (agent works inside your own software), athenahealth, Google Calendar, Zapier, according to its own pages (read Dec 1, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Vida for?
 
@@ -84,7 +88,7 @@ Vida names 14 trades on its own pages: medical practices, HVAC contractors, plum
 
 ### What are the alternatives to Vida?
 
-219 other AI receptionists and answering services serve the same trades or any small business. Vida alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+222 other AI receptionists and answering services serve the same trades or any small business. Vida alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

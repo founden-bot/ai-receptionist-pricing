@@ -38,9 +38,13 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 GetHelpdesk.AI's lowest published plan, Per location, is $399 a month, $4,788 a year. At 300 calls a month of about 3 minutes it comes to $399 a month, $4,788 a year. These are its published prices carried over twelve months (gethelpdesk.ai, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has GetHelpdesk.AI raised its prices?
+
+No. Its lowest price is $399 a month, as on 2 dated copies of its pricing page from Mar 13 to Jun 8, 2026. Its plans cost the same today. From dated copies of gethelpdesk.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 24, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is GetHelpdesk.AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, GetHelpdesk.AI's lowest plan comes to $399 a month on its published prices. Of the 71 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 56 cost less (the lowest, RingReady, $39) and 13 cost more. Across every kind of product, 80 of 109 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than GetHelpdesk.AI](https://aireceptionists.cc/receptionists/gethelpdesk-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of GetHelpdesk.AI that costs least at that volume comes to $399 a month on its published prices. Of the 72 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 57 cost less (the lowest, RingReady, $39) 2 the same, and 13 cost more. Across every kind of product for the same trades, 84 of 112 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than GetHelpdesk.AI](https://aireceptionists.cc/receptionists/gethelpdesk-ai/alternatives).
 
 ### Is GetHelpdesk.AI or AgentZap cheaper?
 
@@ -72,7 +76,7 @@ GetHelpdesk.AI names one trade on its own pages: dental offices.
 
 ### What are the alternatives to GetHelpdesk.AI?
 
-163 other AI receptionists and answering services serve the same trades. GetHelpdesk.AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+166 other AI receptionists and answering services serve the same trades. GetHelpdesk.AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

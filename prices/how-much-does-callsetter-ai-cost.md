@@ -1,6 +1,6 @@
 # How much does CallSetter AI cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** CallSetter AI is an AI receptionist. Its lowest published plan is $497 a month with 600 minutes, and an extra minute costs from $0.30. 300 calls a month of about 3 minutes come to $587 a month on its published prices. Read on callsetter.ai, Dec 23, 2026.
+**Short answer.** CallSetter AI is an AI receptionist. Its lowest published plan is $497 a month with 600 minutes, and an extra minute on it costs $0.30. 300 calls a month of about 3 minutes come to $587 a month on its published prices. Read on callsetter.ai, Dec 23, 2026.
 
 ## Every plan
 
@@ -40,9 +40,13 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 CallSetter AI's lowest published plan, Starter, is $497 a month, $5,964 a year. At 300 calls a month of about 3 minutes it comes to $587 a month, $7,044 a year. These are its published prices carried over twelve months (callsetter.ai, read Dec 23, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has CallSetter AI raised its prices?
+
+Its plans changed. The one-time setup fee of $997 is gone, and the plan holds fewer minutes. Its lowest price is still $497 a month: it held 1,400 minutes on May 20, 2026 and holds 600 minutes today. From dated copies of callsetter.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 23, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is CallSetter AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, CallSetter AI's lowest plan comes to $587 a month on its published prices. Of the 97 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 87 cost less (the lowest, RingReady, $39) and 10 cost more. Across every kind of product, 123 of 140 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CallSetter AI](https://aireceptionists.cc/receptionists/callsetter-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of CallSetter AI that costs least at that volume comes to $587 a month on its published prices. Of the 98 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 88 cost less (the lowest, RingReady, $39) and 10 cost more. Across every kind of product for the same trades, 126 of 143 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CallSetter AI](https://aireceptionists.cc/receptionists/callsetter-ai/alternatives).
 
 ### Is CallSetter AI or Marlie AI cheaper?
 
@@ -74,7 +78,7 @@ CallSetter AI names 33 trades on its own pages: dental offices, medical practice
 
 ### What are the alternatives to CallSetter AI?
 
-245 other AI receptionists and answering services serve the same trades or any small business. CallSetter AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+248 other AI receptionists and answering services serve the same trades or any small business. CallSetter AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

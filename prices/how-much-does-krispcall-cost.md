@@ -22,7 +22,7 @@ Not yet. KrispCall marks its AI Voice Agent as coming soon and states no price f
 
 ### Does KrispCall have a free trial?
 
-The pages of KrispCall we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+KrispCall's pages state no free trial of a set length. What they say about trying it: "14 days refund on subscription only; $1 testing credit (Call/SMS)". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
 ### Is KrispCall HIPAA compliant?
 
@@ -42,7 +42,7 @@ KrispCall names 8 trades on its own pages: medical practices, home service busin
 
 ### What are the alternatives to KrispCall?
 
-209 other AI receptionists and answering services serve the same trades or any small business. KrispCall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+212 other AI receptionists and answering services serve the same trades or any small business. KrispCall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

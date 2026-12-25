@@ -12,7 +12,7 @@ What 300 calls a month cost at Echo Booking cannot be worked out from its pages.
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Dentrix Ascend, Open Dental, athenahealth, eClinicalWorks |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Open Dental, eClinicalWorks, athenahealth, Epic |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Open Dental, athenahealth, eClinicalWorks, NextGen |
-| [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $995 | eClinicalWorks, athenahealth, NextGen |
+| [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $679 | eClinicalWorks, athenahealth, NextGen |
 
 ## More about Echo Booking
 
@@ -38,7 +38,7 @@ Echo Booking names 4 trades on its own pages: dental offices, medical practices,
 
 ### What are the alternatives to Echo Booking?
 
-177 other AI receptionists and answering services serve the same trades. Echo Booking alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+180 other AI receptionists and answering services serve the same trades. Echo Booking alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

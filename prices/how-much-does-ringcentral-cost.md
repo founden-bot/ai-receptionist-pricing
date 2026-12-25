@@ -1,6 +1,6 @@
 # How much does RingCentral AI Receptionist cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** RingCentral AI Receptionist is a business phone system with an AI receptionist add-on. Its lowest published plan is $49 a month with 100 minutes, and an extra minute costs from $0.50. 300 calls a month of about 3 minutes come to $449 a month on its published prices. Read on ringcentral.com, Nov 30, 2026.
+**Short answer.** RingCentral AI Receptionist is a business phone system with an AI receptionist add-on. Its lowest published plan is $49 a month with 100 minutes, and an extra minute on it costs $0.50. 300 calls a month of about 3 minutes come to $449 a month on its published prices. Read on ringcentral.com, Nov 30, 2026.
 
 ## Every plan
 
@@ -46,7 +46,7 @@ RingCentral AI Receptionist's lowest published plan, AI Receptionist standalone,
 
 ### Is RingCentral AI Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, RingCentral AI Receptionist's lowest plan comes to $449 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 12 cost less (the lowest, Allo AI Receptionist, $90) and 1 cost more. Across every kind of product, 89 of 113 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than RingCentral AI Receptionist](https://aireceptionists.cc/receptionists/ringcentral/alternatives).
+At 300 calls a month of about 3 minutes, the plan of RingCentral AI Receptionist that costs least at that volume comes to $449 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 11 cost less (the lowest, Allo AI Receptionist, $90) 1 the same, and 1 cost more. Across every kind of product for the same trades, 92 of 116 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than RingCentral AI Receptionist](https://aireceptionists.cc/receptionists/ringcentral/alternatives).
 
 ### Is RingCentral AI Receptionist or Aira cheaper?
 
@@ -60,6 +60,10 @@ At 300 calls a month of about 3 minutes, Dialzara costs less: $349 a month again
 
 Yes: RingCentral AI Receptionist states a 14-day free trial, and its plans then start at $49 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
+### Can I call RingCentral AI Receptionist's AI receptionist before I buy?
+
+Yes: RingCentral AI Receptionist publishes a demo phone number on its site (ringcentral.com/ai-receptionist, read Nov 30, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
+
 ### Is RingCentral AI Receptionist HIPAA compliant?
 
 RingCentral AI Receptionist calls itself HIPAA compliant, but the pages we read do not say it signs a business associate agreement (BAA). As we read it: "HIPAA & SOC2 compliant | RingCentral AI Receptionist is designed to support HIPAA compliance". Ask for the BAA in writing, and which plan it comes with, before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
@@ -70,7 +74,7 @@ RingCentral AI Receptionist's own pages say it puts the caller through when a ca
 
 ### What does RingCentral AI Receptionist integrate with?
 
-RingCentral AI Receptionist says it connects to Google Calendar, Microsoft Outlook, Calendly, Salesforce, Zoho CRM, HubSpot, Shopify, WhatsApp, Zendesk, Slack, according to its own pages (read Nov 30, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+RingCentral AI Receptionist says it connects to Google Calendar, Microsoft Outlook, Calendly, Salesforce, Zoho CRM, HubSpot, Zendesk, Slack, according to its own pages (read Nov 30, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is RingCentral AI Receptionist for?
 
@@ -78,7 +82,7 @@ RingCentral AI Receptionist names 7 trades on its own pages: medical practices, 
 
 ### What are the alternatives to RingCentral AI Receptionist?
 
-183 other AI receptionists and answering services serve the same trades or any small business. RingCentral AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+186 other AI receptionists and answering services serve the same trades or any small business. RingCentral AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

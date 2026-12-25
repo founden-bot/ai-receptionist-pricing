@@ -1,6 +1,6 @@
 # How much does echowin cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** echowin is a platform for building your own AI voice agent. Its lowest published plan is $45 a month with 250 minutes, and an extra minute costs from $0.14. 300 calls a month of about 3 minutes come to $144 a month on its published prices. Read on echo.win, Dec 8, 2026.
+**Short answer.** echowin is a platform for building your own AI voice agent. Its lowest published plan is $45 a month with 250 minutes, and an extra minute on it costs $0.18. 300 calls a month of about 3 minutes come to $144 a month on its published prices. Read on echo.win, Dec 8, 2026.
 
 ## Every plan
 
@@ -41,9 +41,13 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 echowin's lowest published plan, Launch, is $45 a month, $540 a year. At 300 calls a month of about 3 minutes it comes to $144 a month, $1,728 a year. These are its published prices carried over twelve months (echo.win, read Dec 8, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has echowin raised its prices?
+
+No, it got cheaper. Its lowest price was $49.99 a month (100 minutes) on Mar 13, 2026 and is $45 a month (250 minutes) today. A month of 300 calls of three minutes came to $178 then and comes to $144 now. A page that says echowin starts at $49.99 gives an earlier price, last seen on its own page on Mar 13, 2026. From dated copies of echo.win/pricing in the Common Crawl web archive and its prices as we read them on Dec 8, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is echowin cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, echowin's lowest plan comes to $144 a month on its published prices. Of the 10 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 7 cost less (the lowest, Millis AI, $18) and 3 cost more. Across every kind of product, 22 of 122 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than echowin](https://aireceptionists.cc/receptionists/echowin/alternatives).
+At 300 calls a month of about 3 minutes, the plan of echowin that costs least at that volume comes to $144 a month on its published prices. Of the 12 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 7 cost less (the lowest, Retell AI, $63) and 5 cost more. Across every kind of product for the same trades, 20 of 125 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than echowin](https://aireceptionists.cc/receptionists/echowin/alternatives).
 
 ### Is echowin or AgentZap cheaper?
 
@@ -55,7 +59,7 @@ At 300 calls a month of about 3 minutes, both come to $144 a month on their publ
 
 ### Does echowin have a free trial?
 
-The pages of echowin we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+echowin's pages state no free trial of a set length. What they say about trying it: "Build and test free. No card needed". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
 ### Can I call echowin's AI receptionist before I buy?
 
@@ -79,7 +83,7 @@ echowin names 5 trades on its own pages: roofers, home service businesses, law f
 
 ### What are the alternatives to echowin?
 
-190 other AI receptionists and answering services serve the same trades or any small business. echowin alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+193 other AI receptionists and answering services serve the same trades or any small business. echowin alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

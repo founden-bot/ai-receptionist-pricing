@@ -1,6 +1,6 @@
 # How much does AI Phone 360 cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** AI Phone 360 is an AI receptionist. Its lowest published plan is $20 a month with 0 minutes, and an extra minute costs from $0.18. 300 calls a month of about 3 minutes come to $266 a month on its published prices. Read on aiphone360.com, Dec 21, 2026.
+**Short answer.** AI Phone 360 is an AI receptionist. Its lowest published plan is $20 a month with 0 minutes, and an extra minute on it costs $0.35. 300 calls a month of about 3 minutes come to $266 a month on its published prices. Read on aiphone360.com, Dec 21, 2026.
 
 ## Every plan
 
@@ -32,7 +32,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, HubSpot, Salesforce, Zendesk |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | HubSpot |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Shopify, HubSpot |
-| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Zendesk |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | HubSpot, Google Calendar |
 
 ## More about AI Phone 360
 
@@ -40,9 +40,13 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 AI Phone 360's lowest published plan, Basic, is $20 a month, $240 a year. At 300 calls a month of about 3 minutes it comes to $266 a month, $3,195 a year. These are its published prices carried over twelve months (aiphone360.com, read Dec 21, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has AI Phone 360 raised its prices?
+
+No, it got cheaper. Its lowest price is still $19.99 a month (plus $0.35 a minute). A month of 300 calls of three minutes came to $285 then and comes to $266 now. From dated copies of aiphone360.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 21, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is AI Phone 360 cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, AI Phone 360's lowest plan comes to $266 a month on its published prices. Of the 95 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 48 cost less (the lowest, RingReady, $39) and 47 cost more. Across every kind of product, 69 of 138 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AI Phone 360](https://aireceptionists.cc/receptionists/ai-phone-360/alternatives).
+At 300 calls a month of about 3 minutes, the plan of AI Phone 360 that costs least at that volume comes to $266 a month on its published prices. Of the 96 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 48 cost less (the lowest, RingReady, $39) and 48 cost more. Across every kind of product for the same trades, 72 of 141 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AI Phone 360](https://aireceptionists.cc/receptionists/ai-phone-360/alternatives).
 
 ### Is AI Phone 360 or Ask Benny cheaper?
 
@@ -74,7 +78,7 @@ AI Phone 360 names 13 trades on its own pages: dental offices, medical practices
 
 ### What are the alternatives to AI Phone 360?
 
-243 other AI receptionists and answering services serve the same trades or any small business. AI Phone 360 alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+246 other AI receptionists and answering services serve the same trades or any small business. AI Phone 360 alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -10,7 +10,7 @@ What 300 calls a month cost at Haven cannot be worked out from its pages. The 5 
 | --- | ---: | --- |
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
 | [Property Answer AI](https://aireceptionists.cc/receptionists/property-answer-ai) | $199 | AppFolio |
-| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | AppFolio |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | AppFolio |
 | [Super](https://aireceptionists.cc/receptionists/super) | $415 | AppFolio |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | AppFolio |
 
@@ -38,7 +38,7 @@ Haven names one trade on its own pages: property managers.
 
 ### What are the alternatives to Haven?
 
-153 other AI receptionists and answering services serve the same trades. Haven alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+156 other AI receptionists and answering services serve the same trades. Haven alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

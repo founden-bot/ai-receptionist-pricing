@@ -20,13 +20,17 @@ What 300 calls a month cost at Marblism cannot be worked out from its pages. The
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Microsoft Outlook |
 | [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $149 | Google Calendar, Microsoft Outlook |
-| [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | Google Calendar, Microsoft Outlook |
+| [Zeeg](https://aireceptionists.cc/receptionists/zeeg) | $157 | Google Calendar, Microsoft Outlook |
 
 ## More about Marblism
 
 ### How much does Marblism cost a year?
 
 Marblism's lowest published plan, All 7 AI employees, Receptionist Rachel included, is $44 a month, $528 a year; billed annually it is $24 a month, $288 a year. These are its published prices carried over twelve months (marblism.com, read Dec 22, 2026); a plan change, an overage or a renewal price can change them.
+
+### Has Marblism raised its prices?
+
+No. Its lowest price is $44 a month, as on 6 dated copies of its pricing page from Jan 18 to Aug 17, 2026. Its plans cost the same today. From dated copies of marblism.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 22, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Does Marblism have a promo code or discount?
 
@@ -58,7 +62,7 @@ Marblism names one trade on its own pages: home service businesses. It also sell
 
 ### What are the alternatives to Marblism?
 
-166 other AI receptionists and answering services serve the same trades or any small business. Marblism alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+169 other AI receptionists and answering services serve the same trades or any small business. Marblism alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

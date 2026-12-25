@@ -1,6 +1,6 @@
 # How much does Dialzara cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Dialzara is an AI receptionist. Its lowest published plan is $29 a month with 60 minutes, and an extra minute costs from $0.35. 300 calls a month of about 3 minutes come to $349 a month on its published prices. Read on dialzara.com, Nov 30, 2026.
+**Short answer.** Dialzara is an AI receptionist. Its lowest published plan is $29 a month with 60 minutes, and an extra minute on it costs $0.48. 300 calls a month of about 3 minutes come to $349 a month on its published prices. Read on dialzara.com, Nov 30, 2026.
 
 ## Every plan
 
@@ -39,7 +39,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | HubSpot, Zoho CRM, Pipedrive, Google Calendar |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Google Calendar, Microsoft Outlook, Zapier, Make |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, HubSpot, Zapier, Microsoft Outlook |
-| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | HubSpot, Google Calendar, Microsoft Outlook, Slack |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | HubSpot, Google Calendar, Microsoft Outlook, Slack |
 
 ## More about Dialzara
 
@@ -47,9 +47,13 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 Dialzara's lowest published plan, Business Lite, is $29 a month, $348 a year. At 300 calls a month of about 3 minutes it comes to $349 a month, $4,188 a year. These are its published prices carried over twelve months (dialzara.com, read Nov 30, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has Dialzara raised its prices?
+
+No, it got cheaper. Its lowest price is still $29 a month (60 minutes). A month of 300 calls of three minutes came to $391 then and comes to $349 now. From dated copies of dialzara.com/pricing in the Common Crawl web archive and its prices as we read them on Nov 30, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is Dialzara cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Dialzara's lowest plan comes to $349 a month on its published prices. Of the 102 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 66 cost less (the lowest, RingReady, $39) and 36 cost more. Across every kind of product, 92 of 146 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Dialzara](https://aireceptionists.cc/receptionists/dialzara/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Dialzara that costs least at that volume comes to $349 a month on its published prices. Of the 103 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 66 cost less (the lowest, RingReady, $39) 1 the same, and 36 cost more. Across every kind of product for the same trades, 95 of 149 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Dialzara](https://aireceptionists.cc/receptionists/dialzara/alternatives).
 
 ### Is Dialzara or Upfirst cheaper?
 
@@ -63,9 +67,9 @@ At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month agai
 
 Yes: Dialzara states a 7-day free trial, and its plans then start at $29 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
-### Can I hear Dialzara before I buy?
+### Can I call Dialzara's AI receptionist before I buy?
 
-Dialzara's site has a demo you can listen to or talk to (dialzara.com/meet, read Nov 30, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
+Yes: Dialzara publishes a demo phone number on its site (dialzara.com, read Nov 30, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
 
 ### Is Dialzara HIPAA compliant?
 
@@ -85,7 +89,7 @@ Dialzara names 42 trades on its own pages: dental offices, medical practices, HV
 
 ### What are the alternatives to Dialzara?
 
-256 other AI receptionists and answering services serve the same trades or any small business. Dialzara alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+259 other AI receptionists and answering services serve the same trades or any small business. Dialzara alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

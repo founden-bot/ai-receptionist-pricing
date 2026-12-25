@@ -41,7 +41,7 @@ YourAtlas (Atlas)'s lowest published plan, AI Sales Department (self-serve), is 
 
 ### Is YourAtlas (Atlas) cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, YourAtlas (Atlas)'s lowest plan comes to $499 a month on its published prices. Of the 71 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 62 cost less (the lowest, RingReady, $39) and 9 cost more. Across every kind of product, 93 of 112 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than YourAtlas (Atlas)](https://aireceptionists.cc/receptionists/youratlas/alternatives).
+At 300 calls a month of about 3 minutes, the plan of YourAtlas (Atlas) that costs least at that volume comes to $499 a month on its published prices. Of the 72 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 63 cost less (the lowest, RingReady, $39) and 9 cost more. Across every kind of product for the same trades, 96 of 115 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than YourAtlas (Atlas)](https://aireceptionists.cc/receptionists/youratlas/alternatives).
 
 ### Is YourAtlas (Atlas) or AgentZap cheaper?
 
@@ -73,7 +73,7 @@ YourAtlas (Atlas) names one trade on its own pages: home service businesses. It 
 
 ### What are the alternatives to YourAtlas (Atlas)?
 
-166 other AI receptionists and answering services serve the same trades or any small business. YourAtlas (Atlas) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+169 other AI receptionists and answering services serve the same trades or any small business. YourAtlas (Atlas) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -38,7 +38,7 @@ Yes: Lindy states a 7-day free trial, and its plans then start at $50 a month. [
 
 ### Is Lindy HIPAA compliant?
 
-Lindy says on its own pages that it signs a business associate agreement (BAA), on an enterprise or top plan or for an added fee. As we read it: "with HIPAA and a signed BAA on Enterprise". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Lindy says on its own pages that it signs a business associate agreement (BAA), on its Enterprise plan only. As we read it: "with HIPAA and a signed BAA on Enterprise". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### What does Lindy integrate with?
 
@@ -50,7 +50,7 @@ Lindy sells to any small business and names no trade in particular.
 
 ### What are the alternatives to Lindy?
 
-142 other AI receptionists and answering services serve the same trades or any small business. Lindy alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+145 other AI receptionists and answering services serve the same trades or any small business. Lindy alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

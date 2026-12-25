@@ -67,7 +67,7 @@ QuoteIQ names 23 trades on its own pages: HVAC contractors, plumbers, electricia
 
 ### What are the alternatives to QuoteIQ?
 
-182 other AI receptionists and answering services serve the same trades or any small business. QuoteIQ alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+185 other AI receptionists and answering services serve the same trades or any small business. QuoteIQ alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

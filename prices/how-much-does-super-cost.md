@@ -31,7 +31,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | HubSpot, Slack |
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $146 | HubSpot, Slack |
 | [Property Answer AI](https://aireceptionists.cc/receptionists/property-answer-ai) | $199 | AppFolio, Buildium, Rent Manager, Yardi |
-| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | HubSpot, Slack, AppFolio, Yardi |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | HubSpot, Slack, AppFolio, Yardi |
 
 ## More about Super
 
@@ -41,7 +41,7 @@ Super's lowest published plan, After hours, is $250 a month, $3,000 a year. At 3
 
 ### Is Super cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Super's lowest plan comes to $415 a month on its published prices. Of the 70 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 59 cost less (the lowest, RingReady, $39) and 11 cost more. Across every kind of product, 85 of 109 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Super](https://aireceptionists.cc/receptionists/super/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Super that costs least at that volume comes to $415 a month on its published prices. Of the 71 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 60 cost less (the lowest, RingReady, $39) and 11 cost more. Across every kind of product for the same trades, 88 of 112 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Super](https://aireceptionists.cc/receptionists/super/alternatives).
 
 ### Is Super or AgentZap cheaper?
 
@@ -73,7 +73,7 @@ Super names 2 trades on its own pages: real estate agents and property managers.
 
 ### What are the alternatives to Super?
 
-155 other AI receptionists and answering services serve the same trades. Super alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+158 other AI receptionists and answering services serve the same trades. Super alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

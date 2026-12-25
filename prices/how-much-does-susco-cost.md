@@ -1,6 +1,6 @@
 # How much does Susco Solutions cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Susco Solutions is an AI receptionist. It does not publish its prices. Read on suscosolutions.com, Dec 24, 2026.
+**Short answer.** Susco Solutions is an AI receptionist. It does not publish its prices. Billed on top: No software fee to Susco: it hands the finished app over to you, and you pay its hosting and AI model costs directly (its founder and CEO, by email to us, 24 December 2026). Read on suscosolutions.com, Dec 24, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -38,7 +38,7 @@ Susco Solutions names 2 trades on its own pages: medical practices and contracto
 
 ### What are the alternatives to Susco Solutions?
 
-169 other AI receptionists and answering services serve the same trades. Susco Solutions alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+172 other AI receptionists and answering services serve the same trades. Susco Solutions alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -22,9 +22,9 @@ What 300 calls a month cost at Ooma AI Receptionist cannot be worked out from it
 | --- | ---: | --- |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar, Microsoft Outlook |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Microsoft Outlook |
+| [Zeeg](https://aireceptionists.cc/receptionists/zeeg) | $157 | Google Calendar, Microsoft Outlook |
 | [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | Google Calendar, Microsoft Outlook |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Microsoft Outlook |
-| [NuTalk](https://aireceptionists.cc/receptionists/nutalk) | $215 | Google Calendar, Microsoft Outlook |
 
 ## More about Ooma AI Receptionist
 
@@ -58,7 +58,7 @@ Ooma AI Receptionist names 2 trades on its own pages: medical practices and prop
 
 ### What are the alternatives to Ooma AI Receptionist?
 
-173 other AI receptionists and answering services serve the same trades or any small business. Ooma AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+176 other AI receptionists and answering services serve the same trades or any small business. Ooma AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

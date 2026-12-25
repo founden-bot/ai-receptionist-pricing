@@ -22,7 +22,7 @@ What 300 calls a month cost at OnceHub cannot be worked out from its pages. The 
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $154 | Google Calendar |
-| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar |
+| [Zeeg](https://aireceptionists.cc/receptionists/zeeg) | $157 | Google Calendar |
 
 ## More about OnceHub
 
@@ -52,7 +52,7 @@ OnceHub names 2 trades on its own pages: medical practices and financial advisor
 
 ### What are the alternatives to OnceHub?
 
-166 other AI receptionists and answering services serve the same trades or any small business. OnceHub alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+169 other AI receptionists and answering services serve the same trades or any small business. OnceHub alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

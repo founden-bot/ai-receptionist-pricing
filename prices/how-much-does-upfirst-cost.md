@@ -1,6 +1,6 @@
 # How much does Upfirst cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Upfirst is an AI receptionist. Its lowest published plan is $25 a month with 30 calls, and an extra call costs from $0.70. 300 calls a month of about 3 minutes come to $160 a month on its published prices. Read on upfirst.ai, Nov 30, 2026.
+**Short answer.** Upfirst is an AI receptionist. Its lowest published plan is $25 a month with 30 calls, and an extra call on it costs $1.50. 300 calls a month of about 3 minutes come to $160 a month on its published prices. Read on upfirst.ai, Nov 30, 2026.
 
 ## Every plan
 
@@ -46,9 +46,13 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 Upfirst's lowest published plan, Starter, is $25 a month, $299 a year; billed annually it is $20 a month, $240 a year. At 300 calls a month of about 3 minutes it comes to $160 a month, $1,919 a year. These are its published prices carried over twelve months (upfirst.ai, read Nov 30, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has Upfirst raised its prices?
+
+No. Its lowest price is $24.95 a month (30 calls), as on 5 dated copies of its pricing page from Nov 7, 2025 to Nov 17, 2026. Its plans cost the same today. From dated copies of upfirst.ai/pricing in the Common Crawl web archive and its prices as we read them on Nov 30, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is Upfirst cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Upfirst's lowest plan comes to $160 a month on its published prices. Of the 102 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 20 cost less (the lowest, RingReady, $39) and 81 cost more. Across every kind of product, 34 of 146 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Upfirst](https://aireceptionists.cc/receptionists/upfirst/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Upfirst that costs least at that volume comes to $160 a month on its published prices. Of the 103 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 20 cost less (the lowest, RingReady, $39) 1 the same, and 82 cost more. Across every kind of product for the same trades, 33 of 149 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Upfirst](https://aireceptionists.cc/receptionists/upfirst/alternatives).
 
 ### Is Upfirst or Dialzara cheaper?
 
@@ -68,7 +72,7 @@ Yes: Upfirst publishes a demo phone number on its site (upfirst.ai/industries/sa
 
 ### Is Upfirst HIPAA compliant?
 
-Upfirst says on its own pages that it signs a business associate agreement (BAA), on an enterprise or top plan or for an added fee. As we read it: "Enterprise only: BAAs for compliance | Business Associate Agreements for HIPAA-regulated businesses". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Upfirst says on its own pages that it signs a business associate agreement (BAA), on its Enterprise plan only. As we read it: "BAAs for compliance Business Associate Agreements for HIPAA-regulated businesses". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does Upfirst handle emergency calls?
 
@@ -84,7 +88,7 @@ Upfirst names 44 trades on its own pages: dental offices, HVAC contractors, plum
 
 ### What are the alternatives to Upfirst?
 
-254 other AI receptionists and answering services serve the same trades or any small business. Upfirst alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+257 other AI receptionists and answering services serve the same trades or any small business. Upfirst alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

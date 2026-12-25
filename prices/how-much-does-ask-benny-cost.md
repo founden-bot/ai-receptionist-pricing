@@ -1,6 +1,6 @@
 # How much does Ask Benny cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Ask Benny is an AI receptionist. Its lowest published plan is $69 a month with 300 minutes, and an extra minute costs from $0.24. 300 calls a month of about 3 minutes come to $160 a month on its published prices. Billed on top: Billed in Canadian dollars (C$99, C$149 and C$399 a month). The US dollar figures use the Bank of Canada rate of December 23, 2026. Read on askbenny.ca, Dec 24, 2026.
+**Short answer.** Ask Benny is an AI receptionist. Its lowest published plan is $69 a month with 300 minutes, and an extra minute on it costs $0.31. 300 calls a month of about 3 minutes come to $160 a month on its published prices. Billed on top: Billed in Canadian dollars (C$99, C$149 and C$399 a month). The US dollar figures use the Bank of Canada rate of December 23, 2026. Read on askbenny.ca, Dec 24, 2026.
 
 ## Every plan
 
@@ -22,6 +22,10 @@ Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fe
 | 300 | $160 | Business PRO (C$149): $104 a month with 700 minutes included, plus 200 extra minutes at $0.28 |
 | 600 | $278 | Enterprise (C$399): $278 a month (2,500 minutes included) |
 
+## What costs more
+
+- The HIPAA agreement: from the Enterprise (C$399) plan ("Execution of a BAA, as required by HIPAA, is available exclusively for Enterprise tier subscriptions.", [source](https://askbenny.ca/hipaa)).
+
 ## Closest ones that cost less for the same month
 
 The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
@@ -42,7 +46,7 @@ Ask Benny's lowest published plan, Starter (C$99), is $69 a month, $828 a year; 
 
 ### Is Ask Benny cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Ask Benny's lowest plan comes to $160 a month on its published prices. Of the 102 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 21 cost less (the lowest, RingReady, $39) and 81 cost more. Across every kind of product, 35 of 145 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Ask Benny](https://aireceptionists.cc/receptionists/ask-benny/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Ask Benny that costs least at that volume comes to $160 a month on its published prices. Of the 103 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 21 cost less (the lowest, RingReady, $39) and 82 cost more. Across every kind of product for the same trades, 34 of 148 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Ask Benny](https://aireceptionists.cc/receptionists/ask-benny/alternatives).
 
 ### Is Ask Benny or Frontivo.io cheaper?
 
@@ -62,7 +66,7 @@ Yes: Ask Benny publishes a demo phone number on its site (askbenny.ca, read Dec 
 
 ### Is Ask Benny HIPAA compliant?
 
-Ask Benny says on its own pages that it signs a business associate agreement (BAA), on an enterprise or top plan or for an added fee. As we read it: "Execution of a BAA, as required by HIPAA, is available exclusively for Enterprise tier subscriptions". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Ask Benny says on its own pages that it signs a business associate agreement (BAA), on its Enterprise plan only. As we read it: "Execution of a BAA, as required by HIPAA, is available exclusively for Enterprise tier subscriptions". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### What does Ask Benny integrate with?
 
@@ -74,7 +78,7 @@ Ask Benny names 44 trades on its own pages: dental offices, medical practices, m
 
 ### What are the alternatives to Ask Benny?
 
-255 other AI receptionists and answering services serve the same trades or any small business. Ask Benny alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+258 other AI receptionists and answering services serve the same trades or any small business. Ask Benny alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

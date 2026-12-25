@@ -1,6 +1,6 @@
 # How much does Keragon cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Keragon is a platform for building your own AI voice agent. It does not publish its prices. Billed on top: The voice AI it answers with (Retell AI or Vapi) is a separate account of yours. Read on keragon.com, Dec 24, 2026.
+**Short answer.** Keragon is a platform for building your own AI voice agent. The price of its AI receptionist is a quote; only the plans it is added to have a published price. Billed on top: The voice AI it answers with (Retell AI or Vapi) is a separate account of yours. Read on keragon.com, Dec 24, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -12,7 +12,7 @@ What 300 calls a month cost at Keragon cannot be worked out from its pages. The 
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Open Dental, athenahealth, Tebra, DrChrono |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Open Dental, ModMed, GoHighLevel, Salesforce |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Open Dental, athenahealth, Tebra, DrChrono |
-| [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $995 | ModMed, eClinicalWorks, athenahealth |
+| [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $679 | ModMed, eClinicalWorks, athenahealth |
 
 ## More about Keragon
 
@@ -34,7 +34,7 @@ Keragon names 5 trades on its own pages: dental offices, medical practices, med 
 
 ### What are the alternatives to Keragon?
 
-183 other AI receptionists and answering services serve the same trades. Keragon alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+186 other AI receptionists and answering services serve the same trades. Keragon alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

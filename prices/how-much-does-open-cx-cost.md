@@ -1,6 +1,6 @@
 # How much does Open.cx cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Open.cx is AI phone answering built into practice or business software. It does not publish its prices. Billed on top: It charges per conversation it resolves, $0.75 to $0.90 each, and nothing by the month. Read on open.cx, Dec 24, 2026.
+**Short answer.** Open.cx is AI phone answering built into practice or business software. It prints no plan with a monthly price. Its pages say: "Open charges $0.75–$0.90 for each conversation its AI agent fully resolves" Billed on top: It charges per conversation it resolves, $0.75 to $0.90 each, and nothing by the month. Read on open.cx, Dec 24, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -22,7 +22,7 @@ The pages of Open.cx we read do not mention a free trial. [Every AI receptionist
 
 ### Is Open.cx HIPAA compliant?
 
-Open.cx's own words leave HIPAA to the customer: "Open does not permit PHI under its standard terms unless the Cover Page of your agreement allows it". A dental, medical or med spa practice should ask whether it signs a BAA before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Open.cx's own words say it is not for patient information as it is sold: "Open does not permit PHI under its standard terms unless the Cover Page of your agreement allows it". A dental, medical or med spa practice whose calls carry patient information needs a receptionist that signs a business associate agreement (BAA). [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### What does Open.cx integrate with?
 
@@ -34,7 +34,7 @@ Open.cx names 9 trades on its own pages: dental offices, medical practices, HVAC
 
 ### What are the alternatives to Open.cx?
 
-220 other AI receptionists and answering services serve the same trades or any small business. Open.cx alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+223 other AI receptionists and answering services serve the same trades or any small business. Open.cx alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

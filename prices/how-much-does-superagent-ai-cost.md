@@ -30,7 +30,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | --- | ---: | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, Calendly, Cal.com |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | AgencyZoom, Google Calendar, Microsoft Outlook, Calendly |
-| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | Google Calendar, Microsoft Outlook, Cal.com, Zapier |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | Google Calendar, Microsoft Outlook, Cal.com, Zapier |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Google Calendar, Calendly, Cal.com, Zapier |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Google Calendar, Microsoft Outlook, Calendly, HawkSoft |
 
@@ -40,9 +40,13 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 SUPERAGENT AI's lowest published plan, Starter, is $299 a month, $3,588 a year. At 300 calls a month of about 3 minutes it comes to $999 a month, $11,988 a year. These are its published prices carried over twelve months (getsuperagent.com, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has SUPERAGENT AI raised its prices?
+
+Yes. Its lowest price was $249 a month on Jan 21, 2026 and is $299 a month today. A page that says SUPERAGENT AI starts at $249 gives an earlier price, last seen on its own page on Jan 21, 2026. From dated copies of getsuperagent.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 24, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is SUPERAGENT AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, SUPERAGENT AI's lowest plan comes to $999 a month on its published prices. Of the 66 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 66 cost less (the lowest, RingReady, $39) and 0 cost more. Across every kind of product, 98 of 105 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than SUPERAGENT AI](https://aireceptionists.cc/receptionists/superagent-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of SUPERAGENT AI that costs least at that volume comes to $999 a month on its published prices. Of the 67 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 67 cost less (the lowest, RingReady, $39) and 0 cost more. Across every kind of product for the same trades, 101 of 108 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than SUPERAGENT AI](https://aireceptionists.cc/receptionists/superagent-ai/alternatives).
 
 ### Is SUPERAGENT AI or AgentZap cheaper?
 
@@ -70,7 +74,7 @@ SUPERAGENT AI names one trade on its own pages: insurance agencies.
 
 ### What are the alternatives to SUPERAGENT AI?
 
-148 other AI receptionists and answering services serve the same trades. SUPERAGENT AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+151 other AI receptionists and answering services serve the same trades. SUPERAGENT AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

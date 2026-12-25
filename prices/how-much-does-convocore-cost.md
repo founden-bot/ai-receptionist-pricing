@@ -1,0 +1,87 @@
+# How much does Convocore cost? Every plan and the real monthly bill (December 2026)
+
+**Short answer.** Convocore is a platform for building your own AI voice agent. Its lowest published plan is $99 a month with 208 minutes, and an extra minute on it costs $0.12. 300 calls a month of about 3 minutes come to $182 a month on its published prices. Billed on top: Speech, model and phone line are billed at the providers' own rates. We count $0.12 a minute, the top of Convocore's own estimate; a US phone line adds about 1 cent a minute. Read on convocore.app, Dec 24, 2026.
+
+## Every plan
+
+| Plan | A month | Included | Each extra |
+| --- | ---: | --- | --- |
+| Business | $99 | 208 minutes | $0.12 a minute |
+
+Prices read on [its own page](https://convocore.app/pricing), 2026-12-24.
+
+## What a real month comes to
+
+Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fees are not in it.
+
+| Calls a month | The bill | How |
+| ---: | ---: | --- |
+| 100 | $110 | Business: $99 a month with 208 minutes included, plus 92 extra minutes at $0.12 |
+| 300 | $182 | Business: $99 a month with 208 minutes included, plus 692 extra minutes at $0.12 |
+| 600 | $290 | Business: $99 a month with 208 minutes included, plus 1,592 extra minutes at $0.12 |
+
+## Closest ones that cost less for the same month
+
+The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar, Microsoft Outlook |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, Calendly |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Microsoft Outlook, Calendly |
+| [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Calendly, Google Calendar, Microsoft Outlook |
+| [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | None of the same |
+
+## More about Convocore
+
+### How much does Convocore cost a year?
+
+Convocore's lowest published plan, Business, is $99 a month, $1,188 a year; billed annually it is $66 a month, $792 a year. At 300 calls a month of about 3 minutes it comes to $182 a month, $2,184 a year. These are its published prices carried over twelve months (convocore.app, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
+
+### Has Convocore raised its prices?
+
+No. The lowest price of its Business plan is $99 a month, as on a copy of its pricing page from Sep 9, 2026. Its plans cost the same today. From dated copies of convocore.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 24, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
+### Is Convocore cheaper than other AI receptionists?
+
+At 300 calls a month of about 3 minutes, the plan of Convocore that costs least at that volume comes to $182 a month on its published prices. Of the 12 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 9 cost less (the lowest, Retell AI, $63) and 3 cost more. Across every kind of product for the same trades, 43 of 142 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Convocore](https://aireceptionists.cc/receptionists/convocore/alternatives).
+
+### Is Convocore or Ask Benny cheaper?
+
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $182 for Convocore, on their published prices (read Dec 24, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Convocore, side by side](https://aireceptionists.cc/compare/ask-benny-vs-convocore).
+
+### Is Convocore or Frontivo.io cheaper?
+
+At 300 calls a month of about 3 minutes, Convocore costs less: $182 a month against $409 for Frontivo.io, on their published prices (read Dec 24, 2026 and Dec 13, 2026). At another volume the order can change. [Convocore vs Frontivo.io, side by side](https://aireceptionists.cc/compare/convocore-vs-frontivo).
+
+### Does Convocore have a free trial?
+
+Convocore's pages state no free trial of a set length. What they say about trying it: "You can build and test on the free plan first". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Can I call Convocore's AI receptionist before I buy?
+
+Yes: Convocore publishes a number you can call to hear its receptionist answer, +1 (507) 605-1354 (convocore.app, read Dec 24, 2026). What picks up: A sample dental clinic, day or night. Ask about a treatment or book an appointment. Start your trial or signup through our link above after you call. [Every demo line you can call](https://aireceptionists.cc/demo).
+
+### Is Convocore HIPAA compliant?
+
+Convocore's own words say it is not for patient information as it is sold: "AI receptionist for medical offices answers calls, books appointments, and forwards urgent calls 24/7. Not for PHI". A dental, medical or med spa practice whose calls carry patient information needs a receptionist that signs a business associate agreement (BAA). [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+
+### What does Convocore integrate with?
+
+Convocore says it connects to Google Calendar, Microsoft Outlook, Calendly, HubSpot, Zapier, according to its own pages (read Dec 24, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+
+### What kinds of business is Convocore for?
+
+Convocore names 16 trades on its own pages: dental offices, medical practices, med spas, HVAC contractors, plumbers, chiropractors, law firms, salons and spas, veterinary clinics, auto repair shops, accounting firms, gyms and fitness studios, hotels and inns, real estate agents, restaurants and insurance agencies. It also sells to any small business.
+
+### What are the alternatives to Convocore?
+
+246 other AI receptionists and answering services serve the same trades or any small business. Convocore alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+
+## Check it yourself
+
+The current page for Convocore, with its trial and any reader offer: [aireceptionists.cc/receptionists/convocore](https://aireceptionists.cc/receptionists/convocore). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+Some of the links are from our partners. We might earn a commission if you click one.
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

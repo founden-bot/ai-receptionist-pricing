@@ -1,6 +1,6 @@
 # How much does motel4 cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** motel4 is an AI receptionist. Its lowest published plan is $149 a month with 500 minutes, and an extra minute costs from $0.18. 300 calls a month of about 3 minutes come to $221 a month on its published prices. Billed on top: A cheaper plan, Inn at $79 a month with 200 minutes, answers after hours only. Read on motel4.ai, Dec 24, 2026.
+**Short answer.** motel4 is an AI receptionist. Its lowest published plan is $149 a month with 500 minutes, and an extra minute on it costs $0.18. 300 calls a month of about 3 minutes come to $221 a month on its published prices. Billed on top: A cheaper plan, Inn at $79 a month with 200 minutes, answers after hours only. Read on motel4.ai, Dec 24, 2026.
 
 ## Every plan
 
@@ -42,7 +42,7 @@ motel4's lowest published plan, Starter, is $149 a month, $1,788 a year. At 300 
 
 ### Is motel4 cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, motel4's lowest plan comes to $221 a month on its published prices. Of the 65 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 35 cost less (the lowest, RingReady, $39) and 30 cost more. Across every kind of product, 50 of 103 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than motel4](https://aireceptionists.cc/receptionists/motel4/alternatives).
+At 300 calls a month of about 3 minutes, the plan of motel4 that costs least at that volume comes to $221 a month on its published prices. Of the 66 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 35 cost less (the lowest, RingReady, $39) and 31 cost more. Across every kind of product for the same trades, 52 of 106 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than motel4](https://aireceptionists.cc/receptionists/motel4/alternatives).
 
 ### Is motel4 or AgentZap cheaper?
 
@@ -74,7 +74,7 @@ motel4 names one trade on its own pages: hotels and inns.
 
 ### What are the alternatives to motel4?
 
-148 other AI receptionists and answering services serve the same trades. motel4 alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+151 other AI receptionists and answering services serve the same trades. motel4 alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

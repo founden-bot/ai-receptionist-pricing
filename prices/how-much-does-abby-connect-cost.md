@@ -1,6 +1,6 @@
 # How much does Abby Connect cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Abby Connect is an AI receptionist backed by human receptionists. Its lowest published plan is $164 a month with 50 minutes, and an extra minute costs from $1.38. 300 calls a month of about 3 minutes come to $1,348 a month on its published prices. Billed on top: Extra minutes are billed at the plan's own rate, which we work out as its price divided by its minutes. Its AI uses half an Abby Minute a minute and a person a whole one, so a plan covers twice as many AI minutes. Read on abby.com, Dec 22, 2026.
+**Short answer.** Abby Connect is an AI receptionist backed by human receptionists. Its lowest published plan is $164 a month with 50 minutes, and an extra minute on it costs $3.28. 300 calls a month of about 3 minutes come to $1,348 a month on its published prices. Billed on top: Extra minutes are billed at the plan's own rate, which we work out as its price divided by its minutes. Its AI uses half an Abby Minute a minute and a person a whole one: the rows for its AI count that already, so 200 Abby Minutes stand there as 400. Read on abby.com, Dec 22, 2026.
 
 ## Every plan
 
@@ -46,9 +46,13 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 Abby Connect's lowest published plan, Starter, is $164 a month, $1,968 a year. At 300 calls a month of about 3 minutes it comes to $1,348 a month, $16,176 a year. These are its published prices carried over twelve months (abby.com, read Dec 22, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has Abby Connect raised its prices?
+
+Its plans changed. Its AI had plans of its own until the spring, from $99 for 50 minutes. One set of plans now covers people and AI, and a minute of AI counts half. The lowest price of its AI answering was $99 a month (50 minutes) on Jan 19, 2026 and is $164 a month (100 minutes) today. A page that says Abby Connect starts at $99 gives an earlier price, last seen on its own page on Apr 15, 2026. From dated copies of abby.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 22, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is Abby Connect cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Abby Connect's lowest plan comes to $1,348 a month on its published prices. Of the 6 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 5 cost less (the lowest, ReceptionHQ, $270) and 1 cost more. Across every kind of product, 128 of 131 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Abby Connect](https://aireceptionists.cc/receptionists/abby-connect/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Abby Connect that costs least at that volume comes to $1,348 a month on its published prices. Of the 6 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 5 cost less (the lowest, ReceptionHQ, $270) and 1 cost more. Across every kind of product for the same trades, 131 of 134 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Abby Connect](https://aireceptionists.cc/receptionists/abby-connect/alternatives).
 
 ### Is Abby Connect or AgentZap cheaper?
 
@@ -84,7 +88,7 @@ Abby Connect names 13 trades on its own pages: dental offices, medical practices
 
 ### What are the alternatives to Abby Connect?
 
-222 other AI receptionists and answering services serve the same trades or any small business. Abby Connect alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+225 other AI receptionists and answering services serve the same trades or any small business. Abby Connect alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

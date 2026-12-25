@@ -1,6 +1,6 @@
-# How much does Millis AI cost? The real monthly bill (December 2026)
+# How much does Millis AI cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Millis AI is a platform for building your own AI voice agent. It charges by the minute, from $0.02 a minute. 300 calls a month of about 3 minutes come to $18 a month on its published prices. Read on docs.millis.ai, Dec 23, 2026.
+**Short answer.** Millis AI is a platform for building your own AI voice agent. It prints no plan with a monthly price. Its pages say: "Platform base charge $0.02 per minute; speech-to-text $0.0043 per minute; LLM and voice (TTS) costs added by provider chosen; your own LLM: no charge." Read on docs.millis.ai, Dec 23, 2026.
 
 ## Every plan
 
@@ -10,33 +10,27 @@
 
 Prices read on [its own page](https://docs.millis.ai/pricing), 2026-12-23.
 
-## What a real month comes to
+## Closest ones with a price you can work out
 
-Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fees are not in it.
+What 300 calls a month cost at Millis AI cannot be worked out from its pages. The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
 
-| Calls a month | The bill | How |
-| ---: | ---: | --- |
-| 100 | $6 | 300 minutes at $0.02 a minute, the lowest all-in rate stated |
-| 300 | $18 | 900 minutes at $0.02 a minute, the lowest all-in rate stated |
-| 600 | $36 | 1,800 minutes at $0.02 a minute, the lowest all-in rate stated |
+| Receptionist | 300 calls a month | Also connects directly to |
+| --- | ---: | --- |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Make |
+| [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | Make |
+| [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Make |
+| [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | Make |
+| [VoiceAI Connect](https://aireceptionists.cc/receptionists/voiceai-connect) | $189 | Make |
 
 ## More about Millis AI
-
-### Is Millis AI cheaper than other AI receptionists?
-
-At 300 calls a month of about 3 minutes, Millis AI's lowest plan comes to $18 a month on its published prices. Of the 10 other build-your-own voice agent platforms that serve any small business whose prices can be worked out at that volume, 0 cost less and 10 cost more. Across every kind of product, 0 of 102 cost less. Each month is worked out from the vendor's own pricing page, with its base plan and overage included.
-
-### Is Millis AI or Bland AI cheaper?
-
-At 300 calls a month of about 3 minutes, Millis AI costs less: $18 a month against $126 for Bland AI, on their published prices (read Dec 23, 2026 and Dec 24, 2026). At another volume the order can change. [Bland AI vs Millis AI, side by side](https://aireceptionists.cc/compare/bland-ai-vs-millis-ai).
-
-### Is Millis AI or echowin cheaper?
-
-At 300 calls a month of about 3 minutes, Millis AI costs less: $18 a month against $144 for echowin, on their published prices (read Dec 23, 2026 and Dec 8, 2026). At another volume the order can change. [echowin vs Millis AI, side by side](https://aireceptionists.cc/compare/echowin-vs-millis-ai).
 
 ### Does Millis AI have a free trial?
 
 The pages of Millis AI we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Can I hear Millis AI before I buy?
+
+Millis AI's site has a demo you can listen to or talk to (demo.millis.ai, read Dec 23, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
 
 ### Is Millis AI HIPAA compliant?
 
@@ -52,7 +46,7 @@ Millis AI sells to any small business and names no trade in particular.
 
 ### What are the alternatives to Millis AI?
 
-142 other AI receptionists and answering services serve the same trades or any small business. Millis AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+145 other AI receptionists and answering services serve the same trades or any small business. Millis AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -44,7 +44,7 @@ Call Crew's lowest published plan, Flat Monthly Retainer, is $497 a month, $5,96
 
 ### Is Call Crew cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Call Crew's lowest plan comes to $497 a month on its published prices. Of the 76 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 65 cost less (the lowest, RingReady, $39) and 11 cost more. Across every kind of product, 97 of 118 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Call Crew](https://aireceptionists.cc/receptionists/call-crew/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Call Crew that costs least at that volume comes to $497 a month on its published prices. Of the 77 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 66 cost less (the lowest, RingReady, $39) and 11 cost more. Across every kind of product for the same trades, 100 of 121 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Call Crew](https://aireceptionists.cc/receptionists/call-crew/alternatives).
 
 ### Is Call Crew or CallSetter AI cheaper?
 
@@ -56,7 +56,7 @@ At 300 calls a month of about 3 minutes, Marlie AI costs less: $199 a month agai
 
 ### Does Call Crew have a free trial?
 
-The pages of Call Crew we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Call Crew's pages state no free trial of a set length. What they say about trying it: "No booked job in your first 30 days? We refund the setup fee". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
 ### Is Call Crew HIPAA compliant?
 
@@ -76,7 +76,7 @@ Call Crew names 14 trades on its own pages: HVAC contractors, plumbers, electric
 
 ### What are the alternatives to Call Crew?
 
-175 other AI receptionists and answering services serve the same trades. Call Crew alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+178 other AI receptionists and answering services serve the same trades. Call Crew alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

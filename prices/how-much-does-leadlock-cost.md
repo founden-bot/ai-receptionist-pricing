@@ -1,6 +1,6 @@
 # How much does Leadlock cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Leadlock is an AI receptionist. Its lowest published plan is $97 a month with 0 minutes, and an extra minute costs from $0.12. 300 calls a month of about 3 minutes come to $259 a month on its published prices. Read on leadlock.ai, Dec 12, 2026.
+**Short answer.** Leadlock is an AI receptionist. Its lowest published plan is $97 a month with 0 minutes, and an extra minute on it costs $0.18. 300 calls a month of about 3 minutes come to $259 a month on its published prices. Read on leadlock.ai, Dec 12, 2026.
 
 ## Every plan
 
@@ -18,9 +18,9 @@ Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fe
 
 | Calls a month | The bill | How |
 | ---: | ---: | --- |
-| 100 | $151 | Starter: $97 a month with 0 minutes included, plus 300 extra minutes at $0.18 |
-| 300 | $259 | Starter: $97 a month with 0 minutes included, plus 900 extra minutes at $0.18 |
-| 600 | $421 | Starter: $97 a month with 0 minutes included, plus 1,800 extra minutes at $0.18 |
+| 100 | $151 | Starter: $97 a month, plus 300 minutes at $0.18 |
+| 300 | $259 | Starter: $97 a month, plus 900 minutes at $0.18 |
+| 600 | $421 | Starter: $97 a month, plus 1,800 minutes at $0.18 |
 
 ## What costs more
 
@@ -46,7 +46,7 @@ Leadlock's lowest published plan, Starter, is $97 a month, $1,164 a year. At 300
 
 ### Is Leadlock cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Leadlock's lowest plan comes to $259 a month on its published prices. Of the 82 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 41 cost less (the lowest, RingReady, $39) and 41 cost more. Across every kind of product, 61 of 124 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Leadlock](https://aireceptionists.cc/receptionists/leadlock/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Leadlock that costs least at that volume comes to $259 a month on its published prices. Of the 83 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 40 cost less (the lowest, RingReady, $39) and 43 cost more. Across every kind of product for the same trades, 63 of 127 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Leadlock](https://aireceptionists.cc/receptionists/leadlock/alternatives).
 
 ### Is Leadlock or AgentZap cheaper?
 
@@ -59,6 +59,10 @@ At 300 calls a month of about 3 minutes, Leadlock costs less: $259 a month again
 ### Does Leadlock have a free trial?
 
 Yes: Leadlock states a 7-day free trial, and its plans then start at $97 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Can I hear Leadlock before I buy?
+
+Leadlock's site has a demo you can listen to or talk to (leadlock.ai, read Dec 12, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
 
 ### Is Leadlock HIPAA compliant?
 
@@ -78,7 +82,7 @@ Leadlock names 9 trades on its own pages: dental offices, HVAC contractors, plum
 
 ### What are the alternatives to Leadlock?
 
-203 other AI receptionists and answering services serve the same trades or any small business. Leadlock alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+206 other AI receptionists and answering services serve the same trades or any small business. Leadlock alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

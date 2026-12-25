@@ -1,6 +1,6 @@
 # How much does Groomify cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Groomify is AI phone answering built into practice or business software. Its lowest published plan is $148 a month with 150 minutes, and an extra minute costs from $0.85. 300 calls a month of about 3 minutes come to $786 a month on its published prices. Read on groomify.ai, Dec 24, 2026.
+**Short answer.** Groomify is AI phone answering built into practice or business software. Its lowest published plan is $148 a month with 150 minutes, and an extra minute on it costs $0.85. 300 calls a month of about 3 minutes come to $786 a month on its published prices. Read on groomify.ai, Dec 24, 2026.
 
 ## Every plan
 
@@ -46,9 +46,13 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 Groomify's lowest published plan, AI Receptionist (150 minutes), is $148 a month, $1,776 a year. At 300 calls a month of about 3 minutes it comes to $786 a month, $9,426 a year. These are its published prices carried over twelve months (groomify.ai, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has Groomify raised its prices?
+
+No. The lowest price of its AI receptionist is $109 a month (150 minutes), as on a copy of its pricing page from Aug 14, 2026. Its plans cost the same today. From dated copies of groomify.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 24, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is Groomify cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Groomify's lowest plan comes to $786 a month on its published prices. None of the other AI answering built into practice software that serve the same trades publishes enough to compare at that volume. Across every kind of product, 99 of 107 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Groomify](https://aireceptionists.cc/receptionists/groomify/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Groomify that costs least at that volume comes to $786 a month on its published prices. Of the 1 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Crevio, $225) and 0 cost more. Across every kind of product for the same trades, 102 of 110 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Groomify](https://aireceptionists.cc/receptionists/groomify/alternatives).
 
 ### Is Groomify or AgentZap cheaper?
 
@@ -76,7 +80,7 @@ Groomify names one trade on its own pages: pet groomers.
 
 ### What are the alternatives to Groomify?
 
-149 other AI receptionists and answering services serve the same trades. Groomify alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+152 other AI receptionists and answering services serve the same trades. Groomify alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

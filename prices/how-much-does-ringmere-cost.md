@@ -1,6 +1,6 @@
 # How much does Ringmere cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Ringmere is an AI receptionist. Its lowest published plan is $63 a month with 150 minutes, and an extra minute costs from $0.26. 300 calls a month of about 3 minutes come to $303 a month on its published prices. Billed on top: Billed in pounds: £49, £99 and £249 a month, plus VAT. The dollar figures use the European Central Bank rate of December 23, 2026. Read on ringmere.com, Dec 24, 2026.
+**Short answer.** Ringmere is an AI receptionist. Its lowest published plan is $63 a month with 150 minutes, and an extra minute on it costs $0.32. 300 calls a month of about 3 minutes come to $303 a month on its published prices. Billed on top: Billed in pounds: £49, £99 and £249 a month, plus VAT. The dollar figures use the European Central Bank rate of December 23, 2026. Read on ringmere.com, Dec 24, 2026.
 
 ## Every plan
 
@@ -32,7 +32,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Google Calendar, Microsoft Outlook |
 | [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | None of the same |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Microsoft Outlook |
-| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | Google Calendar, Microsoft Outlook |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | Google Calendar, Microsoft Outlook |
 
 ## More about Ringmere
 
@@ -42,7 +42,7 @@ Ringmere's lowest published plan, Starter (£49 + VAT), is $63 a month, $756 a y
 
 ### Is Ringmere cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Ringmere's lowest plan comes to $303 a month on its published prices. Of the 92 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 60 cost less (the lowest, RingReady, $39) and 32 cost more. Across every kind of product, 85 of 135 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Ringmere](https://aireceptionists.cc/receptionists/ringmere/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Ringmere that costs least at that volume comes to $303 a month on its published prices. Of the 93 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 59 cost less (the lowest, RingReady, $39) and 34 cost more. Across every kind of product for the same trades, 87 of 138 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Ringmere](https://aireceptionists.cc/receptionists/ringmere/alternatives).
 
 ### Is Ringmere or Frontivo.io cheaper?
 
@@ -50,15 +50,15 @@ At 300 calls a month of about 3 minutes, Ringmere costs less: $303 a month again
 
 ### Is Ringmere or My AI Front Desk cheaper?
 
-At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $274 a month against $303 for Ringmere, on their published prices (read Dec 24, 2026 and Nov 30, 2026). At another volume the order can change. [My AI Front Desk vs Ringmere, side by side](https://aireceptionists.cc/compare/my-ai-front-desk-vs-ringmere).
+At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $264 a month against $303 for Ringmere, on their published prices (read Dec 24, 2026 and Nov 30, 2026). At another volume the order can change. [My AI Front Desk vs Ringmere, side by side](https://aireceptionists.cc/compare/my-ai-front-desk-vs-ringmere).
 
 ### Does Ringmere have a free trial?
 
 Yes: Ringmere states a 7-day free trial, and its plans then start at $63 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
-### Can I hear Ringmere before I buy?
+### Can I call Ringmere's AI receptionist before I buy?
 
-Ringmere's site has a demo you can listen to or talk to (ringmere.com, read Dec 24, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
+Yes: Ringmere publishes a demo phone number on its site (ringmere.com/ai-receptionist-uk, read Dec 24, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
 
 ### Is Ringmere HIPAA compliant?
 
@@ -74,7 +74,7 @@ Ringmere names 17 trades on its own pages: dental offices, medical practices, me
 
 ### What are the alternatives to Ringmere?
 
-231 other AI receptionists and answering services serve the same trades or any small business. Ringmere alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+234 other AI receptionists and answering services serve the same trades or any small business. Ringmere alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -1,6 +1,6 @@
 # How much does OutboundCalls.ai cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** OutboundCalls.ai is an AI receptionist. Its lowest published plan is $59 a month with 200 minutes, and an extra minute costs from $0.25. 300 calls a month of about 3 minutes come to $234 a month on its published prices. Read on outboundcalls.ai, Dec 24, 2026.
+**Short answer.** OutboundCalls.ai is an AI receptionist. Its lowest published plan is $59 a month with 200 minutes, and an extra minute on it costs $0.25. 300 calls a month of about 3 minutes come to $234 a month on its published prices. Read on outboundcalls.ai, Dec 24, 2026.
 
 ## Every plan
 
@@ -45,9 +45,13 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 OutboundCalls.ai's lowest published plan, Solo, is $59 a month, $708 a year. At 300 calls a month of about 3 minutes it comes to $234 a month, $2,808 a year. These are its published prices carried over twelve months (outboundcalls.ai, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has OutboundCalls.ai raised its prices?
+
+Yes. Its lowest price was $54 a month (200 minutes) on Dec 12, 2026 and is $59 a month (200 minutes) today. A month of 100 calls of three minutes came to $219 then and comes to $229 now. A page that says OutboundCalls.ai starts at $54 gives an earlier price, last seen on its own page on Dec 21, 2026. From our own earlier readings of outboundcalls.ai/pricing and its prices as we read them on Dec 24, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is OutboundCalls.ai cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, OutboundCalls.ai's lowest plan comes to $234 a month on its published prices. Of the 69 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 35 cost less (the lowest, RingReady, $39) and 34 cost more. Across every kind of product, 50 of 108 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than OutboundCalls.ai](https://aireceptionists.cc/receptionists/outboundcalls-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of OutboundCalls.ai that costs least at that volume comes to $234 a month on its published prices. Of the 70 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 35 cost less (the lowest, RingReady, $39) and 35 cost more. Across every kind of product for the same trades, 53 of 111 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than OutboundCalls.ai](https://aireceptionists.cc/receptionists/outboundcalls-ai/alternatives).
 
 ### Is OutboundCalls.ai or AgentZap cheaper?
 
@@ -59,7 +63,7 @@ At 300 calls a month of about 3 minutes, OutboundCalls.ai costs less: $234 a mon
 
 ### Does OutboundCalls.ai have a free trial?
 
-The pages of OutboundCalls.ai we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+OutboundCalls.ai's pages state no free trial of a set length. What they say about trying it: "Cancel anytime; pay-as-you-go credit packs available". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
 ### Is OutboundCalls.ai HIPAA compliant?
 
@@ -75,7 +79,7 @@ OutboundCalls.ai names one trade on its own pages: medical practices. It also se
 
 ### What are the alternatives to OutboundCalls.ai?
 
-166 other AI receptionists and answering services serve the same trades or any small business. OutboundCalls.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+169 other AI receptionists and answering services serve the same trades or any small business. OutboundCalls.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

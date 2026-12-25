@@ -28,6 +28,10 @@ What 300 calls a month cost at AnswerFirst cannot be worked out from its pages. 
 
 AnswerFirst's lowest published plan, Pay As You Go, is $30 a month, $360 a year. These are its published prices carried over twelve months (answerfirst.com, read Dec 8, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has AnswerFirst raised its prices?
+
+No. Its lowest price is $30 a month, as on 5 dated copies of its pricing page from Feb 10 to Aug 14, 2026. Its plans cost the same today. From dated copies of answerfirst.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 8, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Does AnswerFirst have a free trial?
 
 The pages of AnswerFirst we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
@@ -50,7 +54,7 @@ AnswerFirst names 10 trades on its own pages: dental offices, medical practices,
 
 ### What are the alternatives to AnswerFirst?
 
-217 other AI receptionists and answering services serve the same trades or any small business. AnswerFirst alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+220 other AI receptionists and answering services serve the same trades or any small business. AnswerFirst alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -20,7 +20,7 @@ What 300 calls a month cost at JustCall cannot be worked out from its pages. The
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Jobber, Follow Up Boss, Google Calendar, Microsoft Outlook |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, HubSpot, Zapier, Jobber |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Calendly, Google Calendar, Jobber, Follow Up Boss |
-| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | HubSpot, GoHighLevel, Google Calendar, Microsoft Outlook |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | HubSpot, GoHighLevel, Google Calendar, Microsoft Outlook |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Google Calendar, Microsoft Outlook, Calendly, Jobber |
 
 ## More about JustCall
@@ -51,7 +51,7 @@ JustCall names 23 trades on its own pages: dental offices, medical practices, HV
 
 ### What are the alternatives to JustCall?
 
-240 other AI receptionists and answering services serve the same trades or any small business. JustCall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+243 other AI receptionists and answering services serve the same trades or any small business. JustCall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

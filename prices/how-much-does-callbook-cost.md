@@ -1,6 +1,6 @@
 # How much does Callbook cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Callbook is an AI receptionist. Its lowest published plan is $149 a month with 300 minutes, and an extra minute costs from $0.30. 300 calls a month of about 3 minutes come to $359 a month on its published prices. Read on getcallbook.com, Dec 23, 2026.
+**Short answer.** Callbook is an AI receptionist. Its lowest published plan is $149 a month with 300 minutes, and an extra minute on it costs $0.40. 300 calls a month of about 3 minutes come to $359 a month on its published prices. Read on getcallbook.com, Dec 23, 2026.
 
 ## Every plan
 
@@ -41,9 +41,13 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 Callbook's lowest published plan, Solo, is $149 a month, $1,788 a year. At 300 calls a month of about 3 minutes it comes to $359 a month, $4,308 a year. These are its published prices carried over twelve months (getcallbook.com, read Dec 23, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has Callbook raised its prices?
+
+Yes. Its lowest price was $79 a month (250 minutes) on Sep 17, 2026 and is $149 a month (300 minutes) today. A month of 300 calls of three minutes came to $299 then and comes to $359 now. A page that says Callbook starts at $79 gives an earlier price, last seen on its own page on Sep 17, 2026. From dated copies of getcallbook.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 23, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is Callbook cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Callbook's lowest plan comes to $359 a month on its published prices. Of the 85 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 59 cost less (the lowest, RingReady, $39) and 25 cost more. Across every kind of product, 86 of 128 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Callbook](https://aireceptionists.cc/receptionists/callbook/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Callbook that costs least at that volume comes to $359 a month on its published prices. Of the 86 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 60 cost less (the lowest, RingReady, $39) 1 the same, and 25 cost more. Across every kind of product for the same trades, 90 of 131 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Callbook](https://aireceptionists.cc/receptionists/callbook/alternatives).
 
 ### Is Callbook or Frontivo.io cheaper?
 
@@ -61,9 +65,13 @@ Callbook publishes no promo code, and we never guess one. What every new custome
 
 The pages of Callbook we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
+### Can I call Callbook's AI receptionist before I buy?
+
+Yes: Callbook publishes a number you can call to hear its receptionist answer, (904) 799-5138 (getcallbook.com/ai-receptionist, read Dec 23, 2026). Start your trial or signup through our link above after you call. [Every demo line you can call](https://aireceptionists.cc/demo).
+
 ### Is Callbook HIPAA compliant?
 
-Callbook's own words leave HIPAA to the customer: "Callbook is not currently HIPAA-certified". A dental, medical or med spa practice should ask whether it signs a BAA before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Callbook's own words say it is not for patient information as it is sold: "Callbook is not currently HIPAA-certified". A dental, medical or med spa practice whose calls carry patient information needs a receptionist that signs a business associate agreement (BAA). [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### What does Callbook integrate with?
 
@@ -75,10 +83,12 @@ Callbook names 22 trades on its own pages: medical practices, HVAC contractors, 
 
 ### What are the alternatives to Callbook?
 
-207 other AI receptionists and answering services serve the same trades. Callbook alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+210 other AI receptionists and answering services serve the same trades. Callbook alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 
 The current page for Callbook, with its trial and any reader offer: [aireceptionists.cc/receptionists/callbook](https://aireceptionists.cc/receptionists/callbook). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+Some of the links are from our partners. We might earn a commission if you click one.
 
 License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

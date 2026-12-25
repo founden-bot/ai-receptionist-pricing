@@ -12,7 +12,7 @@ What 300 calls a month cost at Luma Health cannot be worked out from its pages. 
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | athenahealth, eClinicalWorks, Epic, NextGen |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | eClinicalWorks, athenahealth, Epic |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | athenahealth, eClinicalWorks, NextGen |
-| [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $995 | eClinicalWorks, athenahealth, NextGen |
+| [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $679 | eClinicalWorks, athenahealth, NextGen |
 
 ## More about Luma Health
 
@@ -34,7 +34,7 @@ Luma Health names one trade on its own pages: medical practices.
 
 ### What are the alternatives to Luma Health?
 
-166 other AI receptionists and answering services serve the same trades. Luma Health alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+169 other AI receptionists and answering services serve the same trades. Luma Health alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

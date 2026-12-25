@@ -38,7 +38,7 @@ Dextr AI names 3 trades on its own pages: salons and spas, hotels and inns and p
 
 ### What are the alternatives to Dextr AI?
 
-168 other AI receptionists and answering services serve the same trades. Dextr AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+171 other AI receptionists and answering services serve the same trades. Dextr AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

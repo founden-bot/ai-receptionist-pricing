@@ -34,7 +34,7 @@ Introva AI names 8 trades on its own pages: medical practices, roofers, auto rep
 
 ### What are the alternatives to Introva AI?
 
-196 other AI receptionists and answering services serve the same trades or any small business. Introva AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+199 other AI receptionists and answering services serve the same trades or any small business. Introva AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

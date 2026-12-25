@@ -12,7 +12,7 @@ What 300 calls a month cost at FlowHealth cannot be worked out from its pages. T
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | athenahealth, eClinicalWorks, ModMed |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | ModMed, eClinicalWorks, athenahealth, DrChrono |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | athenahealth, DrChrono, eClinicalWorks, ModMed |
-| [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $995 | ModMed, eClinicalWorks, athenahealth |
+| [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $679 | ModMed, eClinicalWorks, athenahealth |
 
 ## More about FlowHealth
 
@@ -34,7 +34,7 @@ FlowHealth names 3 trades on its own pages: medical practices, med spas and ther
 
 ### What are the alternatives to FlowHealth?
 
-174 other AI receptionists and answering services serve the same trades. FlowHealth alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+177 other AI receptionists and answering services serve the same trades. FlowHealth alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

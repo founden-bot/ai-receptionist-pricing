@@ -1,6 +1,6 @@
 # How much does Zolie cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Zolie is an AI receptionist. Its lowest published plan is $49 a month with 10 calls, and an extra call costs from $2.50. 300 calls a month of about 3 minutes come to $149 a month on its published prices. Read on getzolie.com, Dec 24, 2026.
+**Short answer.** Zolie is an AI receptionist. Its lowest published plan is $49 a month with 10 calls, and an extra call on it costs $2.50. 300 calls a month of about 3 minutes come to $149 a month on its published prices. Read on getzolie.com, Dec 24, 2026.
 
 ## Every plan
 
@@ -42,7 +42,7 @@ Zolie's lowest published plan, Starter, is $49 a month, $588 a year. At 300 call
 
 ### Is Zolie cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Zolie's lowest plan comes to $149 a month on its published prices. Of the 70 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 11 cost less (the lowest, RingReady, $39) and 55 cost more. Across every kind of product, 24 of 109 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Zolie](https://aireceptionists.cc/receptionists/zolie/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Zolie that costs least at that volume comes to $149 a month on its published prices. Of the 71 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 10 cost less (the lowest, RingReady, $39) 4 the same, and 57 cost more. Across every kind of product for the same trades, 22 of 112 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Zolie](https://aireceptionists.cc/receptionists/zolie/alternatives).
 
 ### Is Zolie or AgentZap cheaper?
 
@@ -62,7 +62,7 @@ Zolie's site has a demo you can listen to or talk to (getzolie.com, read Dec 24,
 
 ### Is Zolie HIPAA compliant?
 
-Zolie's own words leave HIPAA to the customer: "The Service is not designed for protected health information (PHI) under HIPAA". A dental, medical or med spa practice should ask whether it signs a BAA before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Zolie's own words say it is not for patient information as it is sold: "The Service is not designed for protected health information (PHI) under HIPAA". A dental, medical or med spa practice whose calls carry patient information needs a receptionist that signs a business associate agreement (BAA). [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### What does Zolie integrate with?
 
@@ -74,7 +74,7 @@ Zolie names 2 trades on its own pages: salons and spas and barbershops.
 
 ### What are the alternatives to Zolie?
 
-156 other AI receptionists and answering services serve the same trades. Zolie alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+159 other AI receptionists and answering services serve the same trades. Zolie alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -11,7 +11,7 @@ What 300 calls a month cost at TeleWizard cannot be worked out from its pages. T
 | [Aira](https://aireceptionists.cc/receptionists/aira) | $160 | None of the same |
 | [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | None of the same |
 | [Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute) | $256 | None of the same |
-| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | None of the same |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | None of the same |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | None of the same |
 
 ## More about TeleWizard
@@ -38,7 +38,7 @@ TeleWizard names 5 trades on its own pages: medical practices, law firms, hotels
 
 ### What are the alternatives to TeleWizard?
 
-188 other AI receptionists and answering services serve the same trades. TeleWizard alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+191 other AI receptionists and answering services serve the same trades. TeleWizard alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

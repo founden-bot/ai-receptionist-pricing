@@ -34,7 +34,7 @@ Alivo names 2 trades on its own pages: roofers and fence companies.
 
 ### What are the alternatives to Alivo?
 
-165 other AI receptionists and answering services serve the same trades. Alivo alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+168 other AI receptionists and answering services serve the same trades. Alivo alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

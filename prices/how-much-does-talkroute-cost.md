@@ -1,6 +1,6 @@
 # How much does Talkroute AI Receptionist cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Talkroute AI Receptionist is a business phone system with an AI receptionist add-on. Its lowest published plan is $58 a month, and an extra minute costs from $0.25. 300 calls a month of about 3 minutes come to $256 a month on its published prices. Read on talkroute.com, Dec 1, 2026.
+**Short answer.** Talkroute AI Receptionist is a business phone system with an AI receptionist add-on. Its lowest published plan is $58 a month, and an extra minute on it costs $0.40. 300 calls a month of about 3 minutes come to $256 a month on its published prices. Read on talkroute.com, Dec 1, 2026.
 
 ## Every plan
 
@@ -57,7 +57,7 @@ Talkroute AI Receptionist's lowest published plan, AI Receptionist Pay as You Go
 
 ### Is Talkroute AI Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Talkroute AI Receptionist's lowest plan comes to $256 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 8 cost less (the lowest, Allo AI Receptionist, $90) and 6 cost more. Across every kind of product, 68 of 139 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Talkroute AI Receptionist that costs least at that volume comes to $256 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 8 cost less (the lowest, Allo AI Receptionist, $90) and 5 cost more. Across every kind of product for the same trades, 70 of 142 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute/alternatives).
 
 ### Is Talkroute AI Receptionist or Frontivo.io cheaper?
 
@@ -73,7 +73,7 @@ Yes: Talkroute AI Receptionist states a 7-day free trial, and its plans then sta
 
 ### Is Talkroute AI Receptionist HIPAA compliant?
 
-Talkroute AI Receptionist says on its own pages that it signs a business associate agreement (BAA), on an enterprise or top plan or for an added fee. As we read it: "AI Receptionist is HIPAA-compliant by default, and we sign BAAs (Business Associate Agreements) for healthcare customers on Pro and Enterprise plans". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Talkroute AI Receptionist says on its own pages that it signs a business associate agreement (BAA), on its Pro and Enterprise plans. As we read it: "AI Receptionist is HIPAA-compliant by default, and we sign BAAs (Business Associate Agreements) for healthcare customers on Pro and Enterprise plans". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does Talkroute AI Receptionist handle emergency calls?
 
@@ -89,7 +89,7 @@ Talkroute AI Receptionist names 26 trades on its own pages: medical practices, H
 
 ### What are the alternatives to Talkroute AI Receptionist?
 
-242 other AI receptionists and answering services serve the same trades or any small business. Talkroute AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+245 other AI receptionists and answering services serve the same trades or any small business. Talkroute AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

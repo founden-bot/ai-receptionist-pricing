@@ -10,7 +10,7 @@ What 300 calls a month cost at Hello Patient cannot be worked out from its pages
 | --- | ---: | --- |
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
 | [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | None of the same |
-| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | None of the same |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | None of the same |
 | [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $409 | None of the same |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | None of the same |
 
@@ -42,7 +42,7 @@ Hello Patient names 5 trades on its own pages: dental offices, medical practices
 
 ### What are the alternatives to Hello Patient?
 
-187 other AI receptionists and answering services serve the same trades. Hello Patient alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+190 other AI receptionists and answering services serve the same trades. Hello Patient alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -1,6 +1,6 @@
 # How much does Bigly Sales cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Bigly Sales is an AI receptionist. Its lowest published plan is $99 a month with 500 minutes, and an extra minute costs from $0.08. 300 calls a month of about 3 minutes come to $179 a month on its published prices. Read on biglysales.com, Dec 23, 2026.
+**Short answer.** Bigly Sales is an AI receptionist. Its lowest published plan is $99 a month with 500 minutes, and an extra minute on it costs $0.20. 300 calls a month of about 3 minutes come to $179 a month on its published prices. Read on biglysales.com, Dec 23, 2026.
 
 ## Every plan
 
@@ -44,7 +44,7 @@ Bigly Sales' lowest published plan, Scout, is $99 a month, $1,188 a year; billed
 
 ### Is Bigly Sales cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Bigly Sales' lowest plan comes to $179 a month on its published prices. Of the 80 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 21 cost less (the lowest, RingReady, $39) and 57 cost more. Across every kind of product, 35 of 122 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Bigly Sales](https://aireceptionists.cc/receptionists/bigly-sales/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Bigly Sales that costs least at that volume comes to $179 a month on its published prices. Of the 81 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 21 cost less (the lowest, RingReady, $39) 2 the same, and 58 cost more. Across every kind of product for the same trades, 35 of 125 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Bigly Sales](https://aireceptionists.cc/receptionists/bigly-sales/alternatives).
 
 ### Is Bigly Sales or Frontivo.io cheaper?
 
@@ -60,7 +60,7 @@ The pages of Bigly Sales we read do not mention a free trial. [Every AI receptio
 
 ### Can I call Bigly Sales' AI receptionist before I buy?
 
-Yes: Bigly Sales publishes a number you can call to hear its receptionist answer, (855) 525-4843 (biglysales.com, read Dec 23, 2026). What picks up: Bigly's own AI, or the agent it built for home-service companies. Start your trial or signup through our link above after you call. [Every demo line you can call](https://aireceptionists.cc/demo).
+Yes: Bigly Sales publishes a number you can call to hear its receptionist answer, (855) 525-4843 (biglysales.com, read Dec 23, 2026). What picks up: Bigly's own AI, or one of the four agents it built: home services, health insurance, staffing and debt relief. Start your trial or signup through our link above after you call. [Every demo line you can call](https://aireceptionists.cc/demo).
 
 ### Is Bigly Sales HIPAA compliant?
 
@@ -76,7 +76,7 @@ Bigly Sales names 9 trades on its own pages: medical practices, roofers, home se
 
 ### What are the alternatives to Bigly Sales?
 
-206 other AI receptionists and answering services serve the same trades or any small business. Bigly Sales alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+209 other AI receptionists and answering services serve the same trades or any small business. Bigly Sales alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

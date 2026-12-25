@@ -44,7 +44,7 @@ Roofr AI Receptionist's lowest published plan, AI Receptionist add-on, is $99 a 
 
 ### Is Roofr AI Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Roofr AI Receptionist's lowest plan comes to $99 a month on its published prices. Of the 1 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 0 cost less and 1 cost more. Across every kind of product, 11 of 110 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Roofr AI Receptionist](https://aireceptionists.cc/receptionists/roofr-ai-receptionist/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Roofr AI Receptionist that costs least at that volume comes to $99 a month on its published prices. Of the 2 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 0 cost less and 2 cost more. Across every kind of product for the same trades, 10 of 113 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Roofr AI Receptionist](https://aireceptionists.cc/receptionists/roofr-ai-receptionist/alternatives).
 
 ### Is Roofr AI Receptionist or AgentZap cheaper?
 
@@ -56,7 +56,7 @@ At 300 calls a month of about 3 minutes, Roofr AI Receptionist costs less: $99 a
 
 ### Does Roofr AI Receptionist have a free trial?
 
-The pages of Roofr AI Receptionist we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Yes: Roofr AI Receptionist states a 30-day free trial, and its plans then start at $99 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
 ### Is Roofr AI Receptionist HIPAA compliant?
 
@@ -72,7 +72,7 @@ Roofr AI Receptionist names one trade on its own pages: roofers.
 
 ### What are the alternatives to Roofr AI Receptionist?
 
-164 other AI receptionists and answering services serve the same trades. Roofr AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+167 other AI receptionists and answering services serve the same trades. Roofr AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -27,7 +27,7 @@ What 300 calls a month cost at Trillet Juney cannot be worked out from its pages
 | --- | ---: | --- |
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | ServiceTitan |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Google Calendar, Microsoft Outlook |
-| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | GoHighLevel, Google Calendar, Microsoft Outlook, Cal.com |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | GoHighLevel, Google Calendar, Microsoft Outlook, Cal.com |
 | [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $409 | Google Calendar, Microsoft Outlook, Cal.com, GoHighLevel |
 | [Local Call AI](https://aireceptionists.cc/receptionists/local-call-ai) | $525 | Google Calendar, Microsoft Outlook, Cal.com, GoHighLevel |
 
@@ -37,9 +37,13 @@ What 300 calls a month cost at Trillet Juney cannot be worked out from its pages
 
 Trillet Juney's lowest published plan, Juney Starter, is $49 a month, $588 a year. These are its published prices carried over twelve months (trillet.ai, read Dec 1, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has Trillet Juney raised its prices?
+
+Yes. The lowest price of its one-business receptionist was $29 a month (150 minutes) on Jan 18, 2026 and is $49 a month (200 minutes) today. A month of 100 calls of three minutes came to $58 then and comes to $99 now. A page that says Trillet Juney starts at $29 gives an earlier price, last seen on its own page on Jan 18, 2026. From dated copies of trillet.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 1, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Does Trillet Juney have a free trial?
 
-The pages of Trillet Juney we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Yes: Trillet Juney states a 7-day free trial, and its plans then start at $49 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
 ### Is Trillet Juney HIPAA compliant?
 
@@ -59,7 +63,7 @@ Trillet Juney names 27 trades on its own pages: dental offices, medical practice
 
 ### What are the alternatives to Trillet Juney?
 
-225 other AI receptionists and answering services serve the same trades or any small business. Trillet Juney alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+228 other AI receptionists and answering services serve the same trades or any small business. Trillet Juney alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

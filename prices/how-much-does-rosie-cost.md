@@ -45,9 +45,13 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 Rosie's lowest published plan, Professional, is $49 a month, $588 a year; billed annually it is $41 a month, $492 a year. At 300 calls a month of about 3 minutes it comes to $149 a month, $1,788 a year. These are its published prices carried over twelve months (heyrosie.com, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has Rosie raised its prices?
+
+No. Its lowest price is $49 a month, as on 6 dated copies of its pricing page from Jan 23 to Aug 12, 2026. Its plans cost the same today. From dated copies of heyrosie.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 24, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is Rosie cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Rosie's lowest plan comes to $149 a month on its published prices. Of the 100 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 12 cost less (the lowest, RingReady, $39) and 84 cost more. Across every kind of product, 26 of 146 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Rosie](https://aireceptionists.cc/receptionists/rosie/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Rosie that costs least at that volume comes to $149 a month on its published prices. Of the 101 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 11 cost less (the lowest, RingReady, $39) 4 the same, and 86 cost more. Across every kind of product for the same trades, 24 of 149 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Rosie](https://aireceptionists.cc/receptionists/rosie/alternatives).
 
 ### Is Rosie or Frontivo.io cheaper?
 
@@ -83,7 +87,7 @@ Rosie names 25 trades on its own pages: dental offices, medical practices, HVAC 
 
 ### What are the alternatives to Rosie?
 
-253 other AI receptionists and answering services serve the same trades or any small business. Rosie alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+256 other AI receptionists and answering services serve the same trades or any small business. Rosie alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -39,9 +39,13 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 BuzzWisely's lowest published plan, Nectar, is $289 a month, $3,468 a year. At 300 calls a month of about 3 minutes it comes to $389 a month, $4,668 a year. These are its published prices carried over twelve months (buzzwisely.com, read Dec 11, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has BuzzWisely raised its prices?
+
+Its plans changed. The $99 plan for one-person businesses is gone. Its lowest price was $99 a month (200 minutes) on Aug 13, 2026 and is $289 a month (775 minutes) today. A page that says BuzzWisely starts at $99 gives an earlier price, last seen on its own page on Aug 13, 2026. From dated copies of buzzwisely.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 11, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is BuzzWisely cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, BuzzWisely's lowest plan comes to $389 a month on its published prices. Of the 92 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 67 cost less (the lowest, RingReady, $39) and 25 cost more. Across every kind of product, 92 of 132 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely/alternatives).
+At 300 calls a month of about 3 minutes, the plan of BuzzWisely that costs least at that volume comes to $389 a month on its published prices. Of the 93 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 68 cost less (the lowest, RingReady, $39) and 25 cost more. Across every kind of product for the same trades, 96 of 135 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely/alternatives).
 
 ### Is BuzzWisely or Ask Benny cheaper?
 
@@ -54,6 +58,10 @@ At 300 calls a month of about 3 minutes, BuzzWisely costs less: $389 a month aga
 ### Does BuzzWisely have a free trial?
 
 The pages of BuzzWisely we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Can I call BuzzWisely's AI receptionist before I buy?
+
+Yes: BuzzWisely publishes a demo phone number on its site (buzzwisely.com/pricing, read Dec 11, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
 
 ### Is BuzzWisely HIPAA compliant?
 
@@ -73,7 +81,7 @@ BuzzWisely names 9 trades on its own pages: dental offices, medical practices, H
 
 ### What are the alternatives to BuzzWisely?
 
-232 other AI receptionists and answering services serve the same trades or any small business. BuzzWisely alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+235 other AI receptionists and answering services serve the same trades or any small business. BuzzWisely alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

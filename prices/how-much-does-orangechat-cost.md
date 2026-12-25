@@ -1,6 +1,6 @@
 # How much does OrangeChat cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** OrangeChat is an AI receptionist. Its lowest published plan is $49 a month with 250 minutes, and an extra minute costs from $0.50. 300 calls a month of about 3 minutes come to $149 a month on its published prices. Read on orangechat.ai, Dec 24, 2026. On our identical test call it scored 95 of 100.
+**Short answer.** OrangeChat is an AI receptionist. Its lowest published plan is $49 a month with 250 minutes, and an extra minute on it costs $0.50. 300 calls a month of about 3 minutes come to $149 a month on its published prices. Read on orangechat.ai, Dec 24, 2026. On our identical test call it scored 95 of 100.
 
 ## Every plan
 
@@ -26,6 +26,7 @@ Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fe
 
 - Booking: from the Growth plan ("Google Calendar booking & availability", [source](https://orangechat.ai/pricing)).
 - Other languages: from the Growth plan ("English + Chinese bilingual AI", [source](https://orangechat.ai/pricing)).
+- The HIPAA agreement: from the Growth plan ("We sign BAAs (HIPAA) and DPAs (PIPEDA/PHIPA) with paying clinics on the Growth plan and above.", [source](https://orangechat.ai/ai-receptionist-for-clinic)).
 
 ## Closest ones that cost less for the same month
 
@@ -47,7 +48,7 @@ OrangeChat's lowest published plan, Starter, is $49 a month, $588 a year. At 300
 
 ### Is OrangeChat cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, OrangeChat's lowest plan comes to $149 a month on its published prices. Of the 81 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 11 cost less (the lowest, RingReady, $39) and 67 cost more. Across every kind of product, 25 of 123 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than OrangeChat](https://aireceptionists.cc/receptionists/orangechat/alternatives).
+At 300 calls a month of about 3 minutes, the plan of OrangeChat that costs least at that volume comes to $149 a month on its published prices. Of the 82 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 10 cost less (the lowest, RingReady, $39) 3 the same, and 69 cost more. Across every kind of product for the same trades, 23 of 126 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than OrangeChat](https://aireceptionists.cc/receptionists/orangechat/alternatives).
 
 ### Is OrangeChat or AgentZap cheaper?
 
@@ -59,7 +60,7 @@ At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month 
 
 ### Does OrangeChat have a promo code or discount?
 
-OrangeChat gives a new customer 30% off your first payment with code CHRISTIE (plus 14-day free trial, no card required), typed at checkout, as its own page states. We do not test offers at checkout, so check that it shows before you pay. [OrangeChat discount: the terms, and what you pay after it](https://aireceptionists.cc/receptionists/orangechat/promo-code).
+OrangeChat gives a new customer 30% off your first payment with code CHRISTIE, after a 14-day free trial, typed at checkout, as its own page states. We do not test offers at checkout, so check that it shows before you pay. [OrangeChat discount: the terms, and what you pay after it](https://aireceptionists.cc/receptionists/orangechat/promo-code).
 
 ### Does OrangeChat have a free trial?
 
@@ -71,7 +72,7 @@ Yes: OrangeChat publishes a number you can call to hear its receptionist answer,
 
 ### Is OrangeChat HIPAA compliant?
 
-OrangeChat says on its own pages that it signs a business associate agreement (BAA). As we read it: "We sign BAAs (HIPAA) and DPAs (PIPEDA/PHIPA) with paying clinics on the Growth plan and above". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+OrangeChat says on its own pages that it signs a business associate agreement (BAA), on its Growth plan and above. As we read it: "We sign BAAs (HIPAA) and DPAs (PIPEDA/PHIPA) with paying clinics on the Growth plan and above". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does OrangeChat handle emergency calls?
 
@@ -87,7 +88,7 @@ OrangeChat names 6 trades on its own pages: dental offices, medical practices, H
 
 ### What are the alternatives to OrangeChat?
 
-202 other AI receptionists and answering services serve the same trades or any small business. OrangeChat alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+205 other AI receptionists and answering services serve the same trades or any small business. OrangeChat alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

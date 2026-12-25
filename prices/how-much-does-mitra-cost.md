@@ -30,7 +30,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | None of the same |
 | [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | None of the same |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | None of the same |
-| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | None of the same |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | None of the same |
 | [Hailey](https://aireceptionists.cc/receptionists/hailey) | $299 | None of the same |
 
 ## More about Mitra
@@ -41,7 +41,7 @@ Mitra's lowest published plan, Mitra Pro, is $30 a month, $360 a year; billed an
 
 ### Is Mitra cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Mitra's lowest plan comes to $300 a month on its published prices. Of the 91 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 56 cost less (the lowest, RingReady, $39) and 35 cost more. Across every kind of product, 82 of 136 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Mitra](https://aireceptionists.cc/receptionists/mitra/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Mitra that costs least at that volume comes to $300 a month on its published prices. Of the 92 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 55 cost less (the lowest, RingReady, $39) and 37 cost more. Across every kind of product for the same trades, 84 of 139 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Mitra](https://aireceptionists.cc/receptionists/mitra/alternatives).
 
 ### Is Mitra or AgentZap cheaper?
 
@@ -49,7 +49,7 @@ At 300 calls a month of about 3 minutes, Mitra costs less: $300 a month against 
 
 ### Is Mitra or My AI Front Desk cheaper?
 
-At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $274 a month against $300 for Mitra, on their published prices (read Dec 24, 2026 and Nov 30, 2026). At another volume the order can change. [Mitra vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/mitra-vs-my-ai-front-desk).
+At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $264 a month against $300 for Mitra, on their published prices (read Dec 24, 2026 and Nov 30, 2026). At another volume the order can change. [Mitra vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/mitra-vs-my-ai-front-desk).
 
 ### Does Mitra have a free trial?
 
@@ -69,7 +69,7 @@ Mitra names 18 trades on its own pages: dental offices, medical practices, med s
 
 ### What are the alternatives to Mitra?
 
-231 other AI receptionists and answering services serve the same trades or any small business. Mitra alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+234 other AI receptionists and answering services serve the same trades or any small business. Mitra alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

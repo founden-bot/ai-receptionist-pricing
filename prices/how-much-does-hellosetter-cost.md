@@ -39,7 +39,7 @@ HelloSetter's lowest published plan, AI Receptionist, is $297 a month, $3,564 a 
 
 ### Is HelloSetter cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, HelloSetter's lowest plan comes to $297 a month on its published prices. Of the 76 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 44 cost less (the lowest, RingReady, $39) and 32 cost more. Across every kind of product, 66 of 118 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than HelloSetter](https://aireceptionists.cc/receptionists/hellosetter/alternatives).
+At 300 calls a month of about 3 minutes, the plan of HelloSetter that costs least at that volume comes to $297 a month on its published prices. Of the 77 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 43 cost less (the lowest, RingReady, $39) and 34 cost more. Across every kind of product for the same trades, 68 of 121 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than HelloSetter](https://aireceptionists.cc/receptionists/hellosetter/alternatives).
 
 ### Is HelloSetter or CallSetter AI cheaper?
 
@@ -71,7 +71,7 @@ HelloSetter names 20 trades on its own pages: HVAC contractors, plumbers, electr
 
 ### What are the alternatives to HelloSetter?
 
-177 other AI receptionists and answering services serve the same trades. HelloSetter alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+180 other AI receptionists and answering services serve the same trades. HelloSetter alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

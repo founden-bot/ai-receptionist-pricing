@@ -30,9 +30,17 @@ What 300 calls a month cost at Alert Communications cannot be worked out from it
 
 Alert Communications' lowest published plan, Basic, is $240 a month, $2,880 a year. These are its published prices carried over twelve months (alertcommunications.com, read Dec 8, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has Alert Communications raised its prices?
+
+Its plans changed. Its $240 plan has not moved. The Premier plan went from $550 to $575. Its lowest price is still $240 a month (100 minutes). From dated copies of alertcommunications.com/plans in the Common Crawl web archive and its prices as we read them on Dec 8, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Does Alert Communications have a free trial?
 
 The pages of Alert Communications we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Can I call Alert Communications' AI receptionist before I buy?
+
+Yes: Alert Communications publishes a demo phone number on its site (alertcommunications.com/demo, read Dec 8, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
 
 ### Is Alert Communications HIPAA compliant?
 
@@ -52,7 +60,7 @@ Alert Communications names one trade on its own pages: law firms.
 
 ### What are the alternatives to Alert Communications?
 
-158 other AI receptionists and answering services serve the same trades. Alert Communications alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+161 other AI receptionists and answering services serve the same trades. Alert Communications alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

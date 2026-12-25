@@ -1,6 +1,6 @@
 # How much does Kate by Markate cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Kate by Markate is AI phone answering built into practice or business software. Its lowest published plan is $50 a month, and an extra call costs from $1. 300 calls a month of about 3 minutes come to $350 a month on its published prices. Read on markate.com, Dec 8, 2026.
+**Short answer.** Kate by Markate is AI phone answering built into practice or business software. Its lowest published plan is $50 a month, and an extra call on it costs $1. 300 calls a month of about 3 minutes come to $350 a month on its published prices. Read on markate.com, Dec 8, 2026.
 
 ## Every plan
 
@@ -44,7 +44,7 @@ Kate by Markate's lowest published plan, Owner Operator, is $50 a month, $599 a 
 
 ### Is Kate by Markate cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Kate by Markate's lowest plan comes to $350 a month on its published prices. Of the 2 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 2 cost less (the lowest, Jobber Receptionist, $306) and 0 cost more. Across every kind of product, 77 of 112 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Kate by Markate](https://aireceptionists.cc/receptionists/markate-kate/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Kate by Markate that costs least at that volume comes to $350 a month on its published prices. Of the 3 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, Crevio, $225) and 0 cost more. Across every kind of product for the same trades, 81 of 115 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Kate by Markate](https://aireceptionists.cc/receptionists/markate-kate/alternatives).
 
 ### Is Kate by Markate or Jobber Receptionist cheaper?
 
@@ -68,7 +68,7 @@ Kate by Markate's pages say nothing specific about urgent or emergency calls. As
 
 ### What does Kate by Markate integrate with?
 
-Kate by Markate says it connects to Markate CRM, Google Calendar / iCloud, Google Contacts, Zapier, NiceJob, Responsibid, Square, Google Calendar, CompanyCam, according to its own pages (read Dec 8, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Kate by Markate says it connects to Markate CRM, iCloud, Google Contacts, Zapier, NiceJob, Responsibid, Square, Google Calendar, CompanyCam, according to its own pages (read Dec 8, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Kate by Markate for?
 
@@ -76,7 +76,7 @@ Kate by Markate names one trade on its own pages: home service businesses.
 
 ### What are the alternatives to Kate by Markate?
 
-166 other AI receptionists and answering services serve the same trades. Kate by Markate alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+169 other AI receptionists and answering services serve the same trades. Kate by Markate alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

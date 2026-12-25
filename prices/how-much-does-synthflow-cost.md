@@ -46,7 +46,7 @@ Synthflow names 13 trades on its own pages: dental offices, medical practices, H
 
 ### What are the alternatives to Synthflow?
 
-232 other AI receptionists and answering services serve the same trades or any small business. Synthflow alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+235 other AI receptionists and answering services serve the same trades or any small business. Synthflow alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

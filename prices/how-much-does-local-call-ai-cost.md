@@ -1,6 +1,6 @@
 # How much does Local Call AI cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Local Call AI is an AI receptionist. Its lowest published plan is $297 a month with 250 minutes, and an extra minute costs from $0.35. 300 calls a month of about 3 minutes come to $525 a month on its published prices. Read on getlocalcall.com, Nov 30, 2026.
+**Short answer.** Local Call AI is an AI receptionist. Its lowest published plan is $297 a month with 250 minutes, and an extra minute on it costs $0.35. 300 calls a month of about 3 minutes come to $525 a month on its published prices. Read on getlocalcall.com, Nov 30, 2026.
 
 ## Every plan
 
@@ -48,7 +48,7 @@ Local Call AI's lowest published plan, Standard, is $297 a month, $3,564 a year.
 
 ### Is Local Call AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Local Call AI's lowest plan comes to $525 a month on its published prices. Of the 89 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 79 cost less (the lowest, RingReady, $39) and 10 cost more. Across every kind of product, 110 of 129 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Local Call AI](https://aireceptionists.cc/receptionists/local-call-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Local Call AI that costs least at that volume comes to $525 a month on its published prices. Of the 90 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 80 cost less (the lowest, RingReady, $39) and 10 cost more. Across every kind of product for the same trades, 113 of 132 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Local Call AI](https://aireceptionists.cc/receptionists/local-call-ai/alternatives).
 
 ### Is Local Call AI or Upfirst cheaper?
 
@@ -76,7 +76,7 @@ Local Call AI's own pages say it puts the caller through, alerts your on-call pe
 
 ### What does Local Call AI integrate with?
 
-Local Call AI says it connects to Jobber, ServiceTitan, Workiz, FieldEdge, Service Fusion, FieldPulse, JobNimbus, Kickserv, Sera, AccuLynx, RoofSnap, JobTread, GoHighLevel, Thryv, Google Calendar / Cal.com / Outlook, Webhook (Zapier/Make), AccuLynx, Kickserv and 6 more, according to its own pages (read Nov 30, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Local Call AI says it connects to Jobber, ServiceTitan, Workiz, FieldEdge, Service Fusion, FieldPulse, JobNimbus, Sera, RoofSnap, Webhook (Zapier/Make), AccuLynx, Kickserv, Thryv and 5 more, according to its own pages (read Nov 30, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Local Call AI for?
 
@@ -84,7 +84,7 @@ Local Call AI names 27 trades on its own pages: dental offices, medical practice
 
 ### What are the alternatives to Local Call AI?
 
-221 other AI receptionists and answering services serve the same trades. Local Call AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+224 other AI receptionists and answering services serve the same trades. Local Call AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

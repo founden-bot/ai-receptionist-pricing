@@ -1,6 +1,6 @@
 # How much does Aircall AI Receptionist cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Aircall AI Receptionist is a business phone system with an AI receptionist add-on. Its lowest published plan is $99 a month with 341 minutes, and an extra minute costs from $0.29. 300 calls a month of about 3 minutes come to $250 a month on its published prices. Billed on top: Its price page states a $99 a month minimum for the receptionist without an Aircall phone system. We read that as covering its first 341 minutes at the page's $0.29 a minute. The minute bundles need a yearly commitment. Read on aircall.io, Dec 22, 2026.
+**Short answer.** Aircall AI Receptionist is a business phone system with an AI receptionist add-on. Its lowest published plan is $99 a month with 341 minutes, and an extra minute on it costs $0.29. 300 calls a month of about 3 minutes come to $250 a month on its published prices. Billed on top: Its price page states a $99 a month minimum for the receptionist without an Aircall phone system. We read that as covering its first 341 minutes at the page's $0.29 a minute. The minute bundles need a yearly commitment. Read on aircall.io, Dec 22, 2026.
 
 ## Every plan
 
@@ -51,7 +51,7 @@ Aircall AI Receptionist's lowest published plan, AI Voice Agents: standalone, fr
 
 ### Is Aircall AI Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Aircall AI Receptionist's lowest plan comes to $250 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 7 cost less (the lowest, Allo AI Receptionist, $90) and 7 cost more. Across every kind of product, 58 of 112 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Aircall AI Receptionist](https://aireceptionists.cc/receptionists/aircall/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Aircall AI Receptionist that costs least at that volume comes to $250 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 7 cost less (the lowest, Allo AI Receptionist, $90) and 6 cost more. Across every kind of product for the same trades, 60 of 115 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Aircall AI Receptionist](https://aireceptionists.cc/receptionists/aircall/alternatives).
 
 ### Is Aircall AI Receptionist or Aira cheaper?
 
@@ -83,7 +83,7 @@ Aircall AI Receptionist names 4 trades on its own pages: medical practices, hote
 
 ### What are the alternatives to Aircall AI Receptionist?
 
-174 other AI receptionists and answering services serve the same trades or any small business. Aircall AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+177 other AI receptionists and answering services serve the same trades or any small business. Aircall AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

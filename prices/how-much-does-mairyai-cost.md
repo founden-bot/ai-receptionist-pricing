@@ -1,6 +1,6 @@
 # How much does MairyAI cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** MairyAI is an AI receptionist. Its lowest published plan is $199 a month with 500 minutes, and an extra minute costs from $0.35. 300 calls a month of about 3 minutes come to $379 a month on its published prices. Read on mairyai.com, Dec 23, 2026.
+**Short answer.** MairyAI is an AI receptionist. Its lowest published plan is $199 a month with 500 minutes, and an extra minute on it costs $0.45. 300 calls a month of about 3 minutes come to $379 a month on its published prices. Read on mairyai.com, Dec 23, 2026.
 
 ## Every plan
 
@@ -32,7 +32,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, HubSpot |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, HubSpot, Microsoft Outlook, Salesforce |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Microsoft Outlook |
-| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | HubSpot, Google Calendar, Microsoft Outlook |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | HubSpot, Google Calendar, Microsoft Outlook |
 
 ## More about MairyAI
 
@@ -42,7 +42,7 @@ MairyAI's lowest published plan, Starter, is $199 a month, $2,388 a year. At 300
 
 ### Is MairyAI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, MairyAI's lowest plan comes to $379 a month on its published prices. Of the 79 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 57 cost less (the lowest, RingReady, $39) and 22 cost more. Across every kind of product, 86 of 123 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MairyAI](https://aireceptionists.cc/receptionists/mairyai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of MairyAI that costs least at that volume comes to $379 a month on its published prices. Of the 80 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 58 cost less (the lowest, RingReady, $39) and 22 cost more. Across every kind of product for the same trades, 90 of 126 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MairyAI](https://aireceptionists.cc/receptionists/mairyai/alternatives).
 
 ### Is MairyAI or AgentZap cheaper?
 
@@ -62,7 +62,7 @@ Yes: MairyAI states a 14-day free trial, and its plans then start at $199 a mont
 
 ### Is MairyAI HIPAA compliant?
 
-The pages of MairyAI we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+MairyAI's own words say it is not for patient information as it is sold: "We do not offer a HIPAA business associate agreement and the Service is not HIPAA-compliant". A dental, medical or med spa practice whose calls carry patient information needs a receptionist that signs a business associate agreement (BAA). [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does MairyAI handle emergency calls?
 
@@ -78,7 +78,7 @@ MairyAI names 11 trades on its own pages: HVAC contractors, plumbers, electricia
 
 ### What are the alternatives to MairyAI?
 
-185 other AI receptionists and answering services serve the same trades or any small business. MairyAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+188 other AI receptionists and answering services serve the same trades or any small business. MairyAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

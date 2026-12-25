@@ -1,6 +1,6 @@
 # How much does Signius Communications cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Signius Communications is a live answering service. Its lowest published plan is $45 a month with 0 minutes, and an extra minute costs from $1.25. 300 calls a month of about 3 minutes come to $1,124 a month on its published prices. Read on signius.com, Dec 8, 2026.
+**Short answer.** Signius Communications is a live answering service. Its lowest published plan is $45 a month with 0 minutes, and an extra minute on it costs $1.35. 300 calls a month of about 3 minutes come to $1,124 a month on its published prices. Read on signius.com, Dec 8, 2026.
 
 ## Every plan
 
@@ -39,9 +39,13 @@ The 4 that serve the most of the same trades and connect to the most of the same
 
 Signius Communications' lowest published plan, Starter, is $45 a month, $540 a year. At 300 calls a month of about 3 minutes it comes to $1,124 a month, $13,485 a year. These are its published prices carried over twelve months (signius.com, read Dec 8, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has Signius Communications raised its prices?
+
+No. Its lowest price is $45 a month (plus $1.35 a minute), as on 4 dated copies of its pricing page from Jan 17 to Aug 19, 2026. Its plans cost the same today. From dated copies of signius.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 8, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is Signius Communications cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Signius Communications' lowest plan comes to $1,124 a month on its published prices. Of the 4 other live answering services that serve the same trades whose prices can be worked out at that volume, 0 cost less and 4 cost more. Across every kind of product, 118 of 124 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Signius Communications](https://aireceptionists.cc/receptionists/signius/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Signius Communications that costs least at that volume comes to $1,124 a month on its published prices. Of the 4 other live answering services that serve the same trades whose prices can be worked out at that volume, 0 cost less and 4 cost more. Across every kind of product for the same trades, 121 of 127 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Signius Communications](https://aireceptionists.cc/receptionists/signius/alternatives).
 
 ### Is Signius Communications or AgentZap cheaper?
 
@@ -53,7 +57,7 @@ At 300 calls a month of about 3 minutes, Aira costs less: $160 a month against $
 
 ### Does Signius Communications have a free trial?
 
-The pages of Signius Communications we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Yes: Signius Communications states a 7-day free trial with no card needed, and its plans then start at $45 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
 ### Is Signius Communications HIPAA compliant?
 
@@ -73,7 +77,7 @@ Signius Communications names 7 trades on its own pages: dental offices, medical 
 
 ### What are the alternatives to Signius Communications?
 
-210 other AI receptionists and answering services serve the same trades or any small business. Signius Communications alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+213 other AI receptionists and answering services serve the same trades or any small business. Signius Communications alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

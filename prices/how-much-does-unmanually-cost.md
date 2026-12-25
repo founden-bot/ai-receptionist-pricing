@@ -39,7 +39,7 @@ Unmanually's site has a demo you can listen to or talk to (unmanually.com/pricin
 
 ### Is Unmanually HIPAA compliant?
 
-Unmanually's own words leave HIPAA to the customer: "Use the Services to process protected health information (PHI) or other regulated data types unless". A dental, medical or med spa practice should ask whether it signs a BAA before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Unmanually's own words say it is not for patient information as it is sold: "You agree not to use the Services to: ... Use the Services to process protected health information (PHI) or other regulated data types unless". A dental, medical or med spa practice whose calls carry patient information needs a receptionist that signs a business associate agreement (BAA). [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### What does Unmanually integrate with?
 
@@ -51,7 +51,7 @@ Unmanually names 32 trades on its own pages: dental offices, medical practices, 
 
 ### What are the alternatives to Unmanually?
 
-244 other AI receptionists and answering services serve the same trades or any small business. Unmanually alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+247 other AI receptionists and answering services serve the same trades or any small business. Unmanually alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

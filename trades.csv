@@ -279,6 +279,15 @@ ask-benny,car_dealerships,Car Dealers,https://askbenny.ca/industries
 ask-benny,auto,Auto Repair Shops,https://askbenny.ca/industries
 assort-health,medical,specialty practices,https://www.assorthealth.com/about-us
 assort-health,mental_health,Behavioral Health,https://www.assorthealth.com
+autocalls,plumbing,AI Receptionist for Plumbers & HVAC,https://autocalls.ai/industries/home-services-and-hvac
+autocalls,hvac,"The best AI answering service for plumbers, HVAC companies, electricians, and contractors that want every service call answered and every job booked.",https://autocalls.ai/industries/home-services-and-hvac
+autocalls,electrical,"Handles power outage calls, panel upgrade inquiries, outlet and wiring issues, and EV charger installations.",https://autocalls.ai/industries/home-services-and-hvac
+autocalls,home_services,"An AI receptionist for home service businesses that handles emergency dispatch, appointment scheduling, and customer calls",https://autocalls.ai/industries/home-services-and-hvac
+autocalls,medical,"A HIPAA-compliant AI receptionist for doctors that handles patient scheduling, prescription refill requests, insurance verification, and after-hours triage",https://autocalls.ai/medical
+autocalls,legal,"Your AI receptionist captures case details, qualifies the lead, and books consultations",https://autocalls.ai/ai-receptionist
+autocalls,real_estate,"An AI voice agent for real estate that qualifies buyer leads, schedules property showings, answers listing inquiries",https://autocalls.ai/real-estate
+autocalls,salon_spa,"The AI receptionist books appointments, checks stylist availability, answers service and pricing questions, and sends confirmations",https://autocalls.ai/ai-receptionist
+autocalls,restaurants,"Takes reservations by phone with date, time, party size, and special requests.",https://autocalls.ai/industries/restaurant
 autoleap-air,auto,AI RECEPTIONIST BUILT FOR AUTO REPAIR SHOPS,https://www.autoleap.com/air
 automatenexus-voice,dental,Industries: Dental,https://automatenexusvoice.com/pricing
 automatenexus-voice,real_estate,Industries: Real Estate,https://automatenexusvoice.com/pricing
@@ -567,6 +576,22 @@ cloudtalk,hotels,AI Customer Service for Hotels That Speaks Every Guest’s Lang
 cloudtalk,schools,The Phone System for Schools and Education Providers,https://www.cloudtalk.io/voip-school-phone-system/
 conversenow,restaurants,Built for Restaurants.,https://www.conversenow.ai/
 conversenow,restaurants,Handle phone orders 24/7 with our advanced voice AI order taker.,https://www.conversenow.ai/products.html
+convocore,dental,"AI receptionist for dental offices answers calls 24/7, books appointments into your calendar",https://convocore.app/ai-receptionist
+convocore,medical,"AI receptionist for medical offices answers calls, books appointments, and forwards urgent calls 24/7. Not for PHI.",https://convocore.app/ai-receptionist
+convocore,legal,"AI receptionist for law firms answers calls 24/7, screens callers, and books consultations.",https://convocore.app/ai-receptionist
+convocore,real_estate,"AI receptionist for real estate answers buyer and seller inquiries instantly, qualifies leads, and books showings 24/7.",https://convocore.app/ai-receptionist
+convocore,salon_spa,AI receptionist for hair salons and beauty shops.,https://convocore.app/ai-receptionist
+convocore,med_spa,"AI receptionist for med spas qualifies leads, books consultations, and answers treatment questions.",https://convocore.app/ai-receptionist
+convocore,veterinary,"AI receptionist for vet clinics handles booking, emergency call forwarding, and pet parent questions 24/7.",https://convocore.app/ai-receptionist
+convocore,insurance,AI receptionist for insurance agencies captures quote requests,https://convocore.app/ai-receptionist
+convocore,hvac,"AI receptionist for HVAC companies answers emergency calls, books service visits, and forwards to your on-call tech.",https://convocore.app/ai-receptionist
+convocore,plumbing,AI receptionist for plumbing companies answers emergency calls,https://convocore.app/ai-receptionist
+convocore,auto,"AI receptionist for car dealerships handles sales inquiries, service booking, and department routing, 24/7.",https://convocore.app/ai-receptionist
+convocore,restaurants,"Convocore answers your restaurant phone, takes reservations and takeout orders",https://convocore.app/ai-receptionist
+convocore,chiropractic,AI receptionist for chiropractic offices.,https://convocore.app/ai-receptionist
+convocore,hotels,"AI receptionist for hotels answers reservation, guest and concierge questions 24/7",https://convocore.app/ai-receptionist
+convocore,fitness,"Convocore answers calls, WhatsApp and Instagram DMs for yoga, pilates and fitness studios and books trial classes.",https://convocore.app/ai-receptionist
+convocore,accounting,AI receptionist for CPAs and accounting firms.,https://convocore.app/ai-receptionist
 dapta,home_services,Home Services,https://dapta.ai/
 dapta,plumbing,"Whether it’s plumbing, HVAC, or landscaping",https://dapta.ai/ai-text-agent-for-ai-sms/
 dapta,hvac,"Whether it’s plumbing, HVAC, or landscaping",https://dapta.ai/ai-text-agent-for-ai-sms/
@@ -2090,6 +2115,7 @@ specialty-answering-service,pest_control,Pest Control Answering Service,https://
 specialty-answering-service,mental_health,Mental Health Answering Service,https://www.specialtyansweringservice.net/industries/healthcare/mental-health/
 specialty-answering-service,landscaping,Landscapers Answering Service,https://www.specialtyansweringservice.net/industries/construction/landscapers/
 stable,mental_health,BUILT FOR BEHAVIORAL HEALTH,https://stablehealth.io/
+stammer-ai,home_services,Do you offer emergency plumbing? I have a burst pipe.,https://stammer.ai
 sully,medical,health systems,https://www.sully.ai/
 super,property_management,Property management doesn't stop at 5pm.,https://www.hiresuper.com/
 super,real_estate,Voice AI for realestate.,https://www.hiresuper.com/

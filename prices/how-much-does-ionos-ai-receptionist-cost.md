@@ -1,6 +1,6 @@
 # How much does IONOS AI Receptionist cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** IONOS AI Receptionist is an AI receptionist. Its lowest published plan is $39 a month with 30 calls, and an extra call costs from $0.39. 300 calls a month of about 3 minutes come to $99 a month on its published prices. Read on ionos.com, Dec 1, 2026.
+**Short answer.** IONOS AI Receptionist is an AI receptionist. Its lowest published plan is $39 a month with 30 calls, and an extra call on it costs $0.49. 300 calls a month of about 3 minutes come to $99 a month on its published prices. Read on ionos.com, Dec 1, 2026.
 
 ## Every plan
 
@@ -43,9 +43,13 @@ The 4 that serve the most of the same trades and connect to the most of the same
 
 IONOS AI Receptionist's lowest published plan, Flex, is $39 a month, $468 a year. At 300 calls a month of about 3 minutes it comes to $99 a month, $1,188 a year. These are its published prices carried over twelve months (ionos.com, read Dec 1, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has IONOS AI Receptionist raised its prices?
+
+Yes. Its lowest price was $9 a month (30 calls) on Mar 7, 2026 and is $39 a month (30 calls) today. A month of 300 calls of three minutes came to $29 then and comes to $99 now. The spring prices were a launch sale: the page then showed $29 and $49 crossed out for the two larger plans. A page that says IONOS AI Receptionist starts at $9 gives an earlier price, last seen on its own page on Jun 17, 2026. From dated copies of ionos.com/momentum/ai-receptionist in the Common Crawl web archive and its prices as we read them on Dec 1, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is IONOS AI Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, IONOS AI Receptionist's lowest plan comes to $99 a month on its published prices. Of the 64 other AI receptionists that serve any small business whose prices can be worked out at that volume, 6 cost less (the lowest, RingReady, $39) and 58 cost more. Across every kind of product, 11 of 102 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist/alternatives).
+At 300 calls a month of about 3 minutes, the plan of IONOS AI Receptionist that costs least at that volume comes to $99 a month on its published prices. Of the 65 other AI receptionists that serve any small business whose prices can be worked out at that volume, 6 cost less (the lowest, RingReady, $39) and 59 cost more. Across every kind of product for the same trades, 10 of 105 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist/alternatives).
 
 ### Is IONOS AI Receptionist or AgentZap cheaper?
 
@@ -81,7 +85,7 @@ IONOS AI Receptionist sells to any small business and names no trade in particul
 
 ### What are the alternatives to IONOS AI Receptionist?
 
-142 other AI receptionists and answering services serve the same trades or any small business. IONOS AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+145 other AI receptionists and answering services serve the same trades or any small business. IONOS AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

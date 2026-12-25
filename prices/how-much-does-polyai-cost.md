@@ -1,6 +1,6 @@
 # How much does PolyAI cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** PolyAI is a platform for building your own AI voice agent. Its lowest published plan is $49 a month with 250 minutes, and an extra minute costs from $0.10. 300 calls a month of about 3 minutes come to $199 a month on its published prices. Read on poly.ai, Dec 8, 2026.
+**Short answer.** PolyAI is a platform for building your own AI voice agent. Its lowest published plan is $49 a month with 250 minutes, and an extra minute on it costs $0.30. 300 calls a month of about 3 minutes come to $199 a month on its published prices. Read on poly.ai, Dec 8, 2026.
 
 ## Every plan
 
@@ -49,7 +49,7 @@ PolyAI's lowest published plan, Essentials, is $49 a month, $588 a year. At 300 
 
 ### Is PolyAI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, PolyAI's lowest plan comes to $199 a month on its published prices. Of the 10 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 9 cost less (the lowest, Millis AI, $18) and 1 cost more. Across every kind of product, 41 of 115 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than PolyAI](https://aireceptionists.cc/receptionists/polyai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of PolyAI that costs least at that volume comes to $199 a month on its published prices. Of the 12 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 11 cost less (the lowest, Retell AI, $63) and 1 cost more. Across every kind of product for the same trades, 42 of 118 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than PolyAI](https://aireceptionists.cc/receptionists/polyai/alternatives).
 
 ### Is PolyAI or Aira cheaper?
 
@@ -81,7 +81,7 @@ PolyAI names 4 trades on its own pages: medical practices, therapists and counse
 
 ### What are the alternatives to PolyAI?
 
-186 other AI receptionists and answering services serve the same trades or any small business. PolyAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+189 other AI receptionists and answering services serve the same trades or any small business. PolyAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -1,6 +1,6 @@
 # How much does Goodcall cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Goodcall is a platform for building your own AI voice agent. Its lowest published plan is $79 a month with 100 calls, and an extra call costs from $0.15. 300 calls a month of about 3 minutes come to $129 a month on its published prices. Read on goodcall.com, Dec 23, 2026.
+**Short answer.** Goodcall is a platform for building your own AI voice agent. Its lowest published plan is $79 a month with 100 calls, and an extra call on it costs $0.79. 300 calls a month of about 3 minutes come to $129 a month on its published prices. Read on goodcall.com, Dec 23, 2026.
 
 ## Every plan
 
@@ -45,9 +45,13 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 Goodcall's lowest published plan, Starter, is $79 a month, $948 a year. At 300 calls a month of about 3 minutes it comes to $129 a month, $1,548 a year. These are its published prices carried over twelve months (goodcall.com, read Dec 23, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has Goodcall raised its prices?
+
+No, it got cheaper. Its lowest price is still $79 a month (100 calls). A month of 300 calls of three minutes came to $154 then and comes to $129 now. Goodcall counts callers, not calls: the same person ringing twice in a month is one. From dated copies of goodcall.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 23, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is Goodcall cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Goodcall's lowest plan comes to $129 a month on its published prices. Of the 10 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 6 cost less (the lowest, Millis AI, $18) and 4 cost more. Across every kind of product, 19 of 142 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Goodcall](https://aireceptionists.cc/receptionists/goodcall/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Goodcall that costs least at that volume comes to $129 a month on its published prices. Of the 12 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 5 cost less (the lowest, Retell AI, $63) and 7 cost more. Across every kind of product for the same trades, 17 of 145 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Goodcall](https://aireceptionists.cc/receptionists/goodcall/alternatives).
 
 ### Is Goodcall or Ask Benny cheaper?
 
@@ -59,11 +63,11 @@ At 300 calls a month of about 3 minutes, Goodcall costs less: $129 a month again
 
 ### Does Goodcall have a free trial?
 
-The pages of Goodcall we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Goodcall's pages state no free trial of a set length. What they say about trying it: "A free demo agent. Build it, test it, hear it answer, and only pay when you connect a number". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
 ### Is Goodcall HIPAA compliant?
 
-Goodcall says on its own pages that it signs a business associate agreement (BAA), on an enterprise or top plan or for an added fee. As we read it: "To use Goodcall with protected health information, choose the Scale plan or Enterprise and sign our Business Associate Agreement (BAA) before your agent takes calls that involve patient information". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Goodcall says on its own pages that it signs a business associate agreement (BAA), on its Scale and Enterprise plans. As we read it: "To use Goodcall with protected health information, choose the Scale plan or Enterprise and sign our Business Associate Agreement (BAA) before your agent takes calls that involve patient information". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does Goodcall handle emergency calls?
 
@@ -71,7 +75,7 @@ Goodcall's own pages say it puts the caller through when a call is urgent: "Good
 
 ### What does Goodcall integrate with?
 
-Goodcall says it connects to Google Calendar, Google Sheets, GoHighLevel, Zapier, API / MCP server tools, ServiceTitan / Housecall Pro / Jobber, Dentrix, Housecall Pro, Connecteam, HubSpot, Salesforce, Zoho CRM, according to its own pages (read Dec 23, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Goodcall says it connects to Google Calendar, Google Sheets, GoHighLevel, Zapier, API / MCP server tools, ServiceTitan, Jobber, Dentrix, Housecall Pro, Connecteam, HubSpot, Salesforce, Zoho CRM, according to its own pages (read Dec 23, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Goodcall for?
 
@@ -79,7 +83,7 @@ Goodcall names 38 trades on its own pages: dental offices, medical practices, me
 
 ### What are the alternatives to Goodcall?
 
-242 other AI receptionists and answering services serve the same trades or any small business. Goodcall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+245 other AI receptionists and answering services serve the same trades or any small business. Goodcall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -1,6 +1,6 @@
 # How much does Moneypenny cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Moneypenny is an AI receptionist backed by human receptionists. Its lowest published plan is $99 a month with 50 calls, and an extra minute costs from $2.09. 300 calls a month of about 3 minutes come to $530 a month on its published prices. Read on moneypenny.com, Dec 8, 2026.
+**Short answer.** Moneypenny is an AI receptionist backed by human receptionists. Its lowest published plan is $99 a month with 50 calls, and an extra call on it costs $2.39. 300 calls a month of about 3 minutes come to $530 a month on its published prices. Read on moneypenny.com, Dec 8, 2026.
 
 ## Every plan
 
@@ -45,7 +45,7 @@ Moneypenny's lowest published plan, AI Receptionist 50 calls, is $99 a month, $1
 
 ### Is Moneypenny cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Moneypenny's lowest plan comes to $530 a month on its published prices. Of the 6 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, ReceptionHQ, $270) and 3 cost more. Across every kind of product, 115 of 133 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Moneypenny](https://aireceptionists.cc/receptionists/moneypenny/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Moneypenny that costs least at that volume comes to $530 a month on its published prices. Of the 6 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, ReceptionHQ, $270) and 3 cost more. Across every kind of product for the same trades, 118 of 136 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Moneypenny](https://aireceptionists.cc/receptionists/moneypenny/alternatives).
 
 ### Is Moneypenny or Frontivo.io cheaper?
 
@@ -53,7 +53,7 @@ At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month ag
 
 ### Is Moneypenny or My AI Front Desk cheaper?
 
-At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $274 a month against $530 for Moneypenny, on their published prices (read Dec 8, 2026 and Nov 30, 2026). At another volume the order can change. [Moneypenny vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/moneypenny-vs-my-ai-front-desk).
+At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $264 a month against $530 for Moneypenny, on their published prices (read Dec 8, 2026 and Nov 30, 2026). At another volume the order can change. [Moneypenny vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/moneypenny-vs-my-ai-front-desk).
 
 ### Does Moneypenny have a free trial?
 
@@ -65,7 +65,7 @@ Yes: Moneypenny publishes a demo phone number on its site (moneypenny.com/us/ai-
 
 ### Is Moneypenny HIPAA compliant?
 
-Moneypenny says on its own pages that it signs a business associate agreement (BAA). As we read it: "Yes. Our live receptionist service is HIPAA-compliant, and we sign a BAA with every healthcare client as standard, at no extra cost". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Moneypenny says on its own pages that it signs a business associate agreement (BAA), for calls its live receptionists answer, not the AI. As we read it: "Yes. Our live receptionist service is HIPAA-compliant, and we sign a BAA with every healthcare client as standard, at no extra cost". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does Moneypenny handle emergency calls?
 
@@ -81,7 +81,7 @@ Moneypenny names 13 trades on its own pages: dental offices, medical practices, 
 
 ### What are the alternatives to Moneypenny?
 
-226 other AI receptionists and answering services serve the same trades or any small business. Moneypenny alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+229 other AI receptionists and answering services serve the same trades or any small business. Moneypenny alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -1,6 +1,6 @@
 # How much does MedPhone cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** MedPhone is an AI receptionist. Its lowest published plan is $150 a month with 500 minutes, and an extra minute costs from $0.18. 300 calls a month of about 3 minutes come to $270 a month on its published prices. Read on medphone.ai, Dec 24, 2026.
+**Short answer.** MedPhone is an AI receptionist. Its lowest published plan is $150 a month with 500 minutes, and an extra minute on it costs $0.30. 300 calls a month of about 3 minutes come to $270 a month on its published prices. Read on medphone.ai, Dec 24, 2026.
 
 ## Every plan
 
@@ -42,7 +42,7 @@ MedPhone's lowest published plan, Starter, is $150 a month, $1,800 a year. At 30
 
 ### Is MedPhone cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, MedPhone's lowest plan comes to $270 a month on its published prices. Of the 69 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 42 cost less (the lowest, RingReady, $39) and 27 cost more. Across every kind of product, 61 of 108 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MedPhone](https://aireceptionists.cc/receptionists/medphone/alternatives).
+At 300 calls a month of about 3 minutes, the plan of MedPhone that costs least at that volume comes to $270 a month on its published prices. Of the 70 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 42 cost less (the lowest, RingReady, $39) and 28 cost more. Across every kind of product for the same trades, 64 of 111 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MedPhone](https://aireceptionists.cc/receptionists/medphone/alternatives).
 
 ### Is MedPhone or AgentZap cheaper?
 
@@ -70,7 +70,7 @@ MedPhone names one trade on its own pages: medical practices.
 
 ### What are the alternatives to MedPhone?
 
-166 other AI receptionists and answering services serve the same trades. MedPhone alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+169 other AI receptionists and answering services serve the same trades. MedPhone alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -1,6 +1,6 @@
 # How much does Answering Service Care cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Answering Service Care is an AI receptionist backed by human receptionists. Its lowest published plan is $25 a month with 0 minutes, and an extra minute costs from $0.65. 300 calls a month of about 3 minutes come to $585 a month on its published prices. Read on answeringservicecare.com, Dec 24, 2026.
+**Short answer.** Answering Service Care is an AI receptionist backed by human receptionists. Its lowest published plan is $25 a month with 0 minutes, and an extra minute on it costs $0.80. 300 calls a month of about 3 minutes come to $585 a month on its published prices. Read on answeringservicecare.com, Dec 24, 2026.
 
 ## Every plan
 
@@ -46,7 +46,7 @@ Answering Service Care's lowest published plan, AI Starter, is $25 a month, $300
 
 ### Is Answering Service Care cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Answering Service Care's lowest plan comes to $585 a month on its published prices. Of the 6 other AI + human receptionist services that serve any small business whose prices can be worked out at that volume, 4 cost less (the lowest, ReceptionHQ, $270) and 2 cost more. Across every kind of product, 90 of 102 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Answering Service Care](https://aireceptionists.cc/receptionists/answering-service-care/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Answering Service Care that costs least at that volume comes to $585 a month on its published prices. Of the 6 other AI + human receptionist services that serve any small business whose prices can be worked out at that volume, 4 cost less (the lowest, ReceptionHQ, $270) and 2 cost more. Across every kind of product for the same trades, 93 of 105 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Answering Service Care](https://aireceptionists.cc/receptionists/answering-service-care/alternatives).
 
 ### Is Answering Service Care or Abby Connect cheaper?
 
@@ -58,7 +58,7 @@ At 300 calls a month of about 3 minutes, Go Answer costs less: $299 a month agai
 
 ### Does Answering Service Care have a free trial?
 
-The pages of Answering Service Care we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Yes: Answering Service Care states a 30-day free trial, and its plans then start at $25 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
 ### Can I hear Answering Service Care before I buy?
 
@@ -82,7 +82,7 @@ Answering Service Care sells to any small business and names no trade in particu
 
 ### What are the alternatives to Answering Service Care?
 
-142 other AI receptionists and answering services serve the same trades or any small business. Answering Service Care alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+145 other AI receptionists and answering services serve the same trades or any small business. Answering Service Care alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

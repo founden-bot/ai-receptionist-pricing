@@ -12,13 +12,13 @@ What 300 calls a month cost at Twine cannot be worked out from its pages. The 5 
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Zapier |
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $146 | Zapier |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Zapier |
-| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | Zapier |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | Zapier |
 
 ## More about Twine
 
 ### Does Twine have a free trial?
 
-The pages of Twine we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Twine's pages state no free trial of a set length. What they say about trying it: "Set up your AI assistant for free". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
 ### Is Twine HIPAA compliant?
 
@@ -38,7 +38,7 @@ Twine names 4 trades on its own pages: home service businesses, law firms, salon
 
 ### What are the alternatives to Twine?
 
-189 other AI receptionists and answering services serve the same trades or any small business. Twine alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+192 other AI receptionists and answering services serve the same trades or any small business. Twine alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

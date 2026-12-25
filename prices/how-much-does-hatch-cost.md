@@ -1,6 +1,6 @@
 # How much does Hatch cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Hatch is an AI receptionist backed by human receptionists. It does not publish its prices. Read on usehatchapp.com, Dec 23, 2026.
+**Short answer.** Hatch is an AI receptionist. It does not publish its prices. Read on usehatchapp.com, Dec 23, 2026.
 
 ## Every plan
 
@@ -18,11 +18,11 @@ What 300 calls a month cost at Hatch cannot be worked out from its pages. The 5 
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | Zapier |
-| [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) | $1,161 | None of the same |
-| [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) | $1,185 | None of the same |
-| [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | ServiceTitan, Google Calendar, Calendly, HubSpot |
-| [PATLive](https://aireceptionists.cc/receptionists/patlive) | $1,475 | Calendly, Google Calendar |
+| [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Calendly, Google Calendar, Zapier |
+| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, HubSpot, Zapier, ServiceTitan |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | HubSpot, Google Calendar, Zapier |
+| [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | HubSpot, Salesforce, Google Calendar, Calendly |
+| [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Google Calendar, Calendly, HubSpot, Salesforce |
 
 ## More about Hatch
 
@@ -44,7 +44,7 @@ Hatch's own pages say it puts the caller through when a call is urgent: "AI call
 
 ### What does Hatch integrate with?
 
-Hatch says it connects to Housecall Pro, ServiceTitan, Jobber, AccuLynx, Other CRMs on request, Google Calendar / Calendly, JobNimbus, Google Calendar, Calendly, HubSpot, Salesforce, ServiceMinder and 2 more, according to its own pages (read Dec 23, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Hatch says it connects to Housecall Pro, ServiceTitan, Jobber, AccuLynx, Other CRMs on request, JobNimbus, Google Calendar, Calendly, HubSpot, Salesforce, ServiceMinder, CompanyCam and 1 more, according to its own pages (read Dec 23, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Hatch for?
 
@@ -52,7 +52,7 @@ Hatch names 8 trades on its own pages: HVAC contractors, roofers, home service b
 
 ### What are the alternatives to Hatch?
 
-174 other AI receptionists and answering services serve the same trades. Hatch alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+177 other AI receptionists and answering services serve the same trades. Hatch alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

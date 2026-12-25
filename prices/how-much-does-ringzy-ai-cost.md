@@ -1,6 +1,6 @@
 # How much does Ringzy AI cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Ringzy AI is an AI receptionist. Its lowest published plan is $39 a month with 200 minutes, and an extra minute costs from $0.15. 300 calls a month of about 3 minutes come to $179 a month on its published prices. Read on ringzy.ai, Dec 23, 2026.
+**Short answer.** Ringzy AI is an AI receptionist. Its lowest published plan is $39 a month with 200 minutes, and an extra minute on it costs $0.25. 300 calls a month of about 3 minutes come to $179 a month on its published prices. Read on ringzy.ai, Dec 23, 2026.
 
 ## Every plan
 
@@ -45,9 +45,13 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 Ringzy AI's lowest published plan, Basic, is $39 a month, $468 a year. At 300 calls a month of about 3 minutes it comes to $179 a month, $2,148 a year. These are its published prices carried over twelve months (ringzy.ai, read Dec 23, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has Ringzy AI raised its prices?
+
+No. Its lowest price is $39 a month (200 minutes), as on a copy of its pricing page from Jun 10, 2026. Its plans cost the same today. From dated copies of ringzy.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 23, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is Ringzy AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Ringzy AI's lowest plan comes to $179 a month on its published prices. Of the 87 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 23 cost less (the lowest, RingReady, $39) and 62 cost more. Across every kind of product, 36 of 129 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Ringzy AI](https://aireceptionists.cc/receptionists/ringzy-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Ringzy AI that costs least at that volume comes to $179 a month on its published prices. Of the 88 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 23 cost less (the lowest, RingReady, $39) 2 the same, and 63 cost more. Across every kind of product for the same trades, 36 of 132 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Ringzy AI](https://aireceptionists.cc/receptionists/ringzy-ai/alternatives).
 
 ### Is Ringzy AI or AgentZap cheaper?
 
@@ -87,7 +91,7 @@ Ringzy AI names 7 trades on its own pages: dental offices, HVAC contractors, plu
 
 ### What are the alternatives to Ringzy AI?
 
-211 other AI receptionists and answering services serve the same trades or any small business. Ringzy AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+214 other AI receptionists and answering services serve the same trades or any small business. Ringzy AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -21,7 +21,7 @@ What 300 calls a month cost at Roof AI Lead Recovery cannot be worked out from i
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | None of the same |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | None of the same |
-| [Beside](https://aireceptionists.cc/receptionists/beside) | $99 | None of the same |
+| [EverAnswer](https://aireceptionists.cc/receptionists/everanswer) | $99 | None of the same |
 
 ## More about Roof AI Lead Recovery
 
@@ -51,7 +51,7 @@ Roof AI Lead Recovery names one trade on its own pages: roofers.
 
 ### What are the alternatives to Roof AI Lead Recovery?
 
-164 other AI receptionists and answering services serve the same trades. Roof AI Lead Recovery alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+167 other AI receptionists and answering services serve the same trades. Roof AI Lead Recovery alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

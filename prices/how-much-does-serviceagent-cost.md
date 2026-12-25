@@ -32,7 +32,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | Jobber |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Jobber |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Jobber |
-| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | None of the same |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | None of the same |
 
 ## More about ServiceAgent
 
@@ -40,9 +40,13 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ServiceAgent's lowest published plan, Core, is $49 a month, $588 a year; billed annually it is $39 a month, $468 a year. At 300 calls a month of about 3 minutes it comes to $349 a month, $4,188 a year. These are its published prices carried over twelve months (serviceagent.ai, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has ServiceAgent raised its prices?
+
+No. Its lowest price is $49 a month, as on 3 dated copies of its pricing page from May 13 to Aug 11, 2026. Its plans cost the same today. From dated copies of serviceagent.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 24, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is ServiceAgent cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, ServiceAgent's lowest plan comes to $349 a month on its published prices. Of the 3 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 2 cost less (the lowest, Roofr AI Receptionist, $99) and 1 cost more. Across every kind of product, 79 of 125 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than ServiceAgent](https://aireceptionists.cc/receptionists/serviceagent/alternatives).
+At 300 calls a month of about 3 minutes, the plan of ServiceAgent that costs least at that volume comes to $349 a month on its published prices. Of the 4 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, Roofr AI Receptionist, $99) and 1 cost more. Across every kind of product for the same trades, 82 of 128 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than ServiceAgent](https://aireceptionists.cc/receptionists/serviceagent/alternatives).
 
 ### Is ServiceAgent or AgentZap cheaper?
 
@@ -70,7 +74,7 @@ ServiceAgent names 13 trades on its own pages: medical practices, HVAC contracto
 
 ### What are the alternatives to ServiceAgent?
 
-208 other AI receptionists and answering services serve the same trades. ServiceAgent alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+211 other AI receptionists and answering services serve the same trades. ServiceAgent alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

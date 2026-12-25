@@ -1,6 +1,6 @@
 # How much does ServiceTitan Virtual Agent cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** ServiceTitan Virtual Agent is AI phone answering built into practice or business software. It does not publish its prices. Read on servicetitan.com, Dec 24, 2026.
+**Short answer.** ServiceTitan Virtual Agent is AI phone answering built into practice or business software. It prints no plan with a monthly price. Its pages say: "The product is usage-based, starting at $2.75 per call, with lower rates available through volume or commitment pricing." Read on servicetitan.com, Dec 24, 2026.
 
 ## Every plan
 
@@ -18,7 +18,7 @@ What 300 calls a month cost at ServiceTitan Virtual Agent cannot be worked out f
 | --- | ---: | --- |
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | ServiceTitan |
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
-| [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) | $139 | ServiceTitan |
+| [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) | $349 | ServiceTitan |
 | [Call Crew](https://aireceptionists.cc/receptionists/call-crew) | $497 | ServiceTitan |
 | [Sameday AI](https://aireceptionists.cc/receptionists/sameday-ai) | $789 | ServiceTitan |
 
@@ -54,7 +54,7 @@ ServiceTitan Virtual Agent names 5 trades on its own pages: HVAC contractors, pl
 
 ### What are the alternatives to ServiceTitan Virtual Agent?
 
-173 other AI receptionists and answering services serve the same trades. ServiceTitan Virtual Agent alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+176 other AI receptionists and answering services serve the same trades. ServiceTitan Virtual Agent alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

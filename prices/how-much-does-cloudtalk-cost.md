@@ -48,9 +48,13 @@ Yes: CloudTalk AI Receptionist. It answers at any hour, books appointments and h
 
 CloudTalk AI Receptionist's lowest published plan, AI Receptionist: 200 minutes, is $99 a month, $1,188 a year; billed annually it is $79 a month, $948 a year. At 300 calls a month of about 3 minutes it comes to $239 a month, $2,868 a year. These are its published prices carried over twelve months (cloudtalk.io, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has CloudTalk AI Receptionist raised its prices?
+
+Its plans changed. Its AI Receptionist has not moved. Its AI Specialist, for work beyond answering, went from $349 for 1,000 minutes to $499 for 1,500. Its lowest price is still $99 a month (200 minutes). From dated copies of cloudtalk.io/ai-receptionist in the Common Crawl web archive and its prices as we read them on Dec 24, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is CloudTalk AI Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, CloudTalk AI Receptionist's lowest plan comes to $239 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 5 cost less (the lowest, Allo AI Receptionist, $90) and 9 cost more. Across every kind of product, 56 of 132 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk/alternatives).
+At 300 calls a month of about 3 minutes, the plan of CloudTalk AI Receptionist that costs least at that volume comes to $239 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 5 cost less (the lowest, Allo AI Receptionist, $90) and 8 cost more. Across every kind of product for the same trades, 59 of 135 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk/alternatives).
 
 ### Is CloudTalk AI Receptionist or MapleVoice cheaper?
 
@@ -86,7 +90,7 @@ CloudTalk AI Receptionist names 12 trades on its own pages: dental offices, medi
 
 ### What are the alternatives to CloudTalk AI Receptionist?
 
-233 other AI receptionists and answering services serve the same trades or any small business. CloudTalk AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+236 other AI receptionists and answering services serve the same trades or any small business. CloudTalk AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -56,7 +56,7 @@ GoTo Connect AI Receptionist sells to any small business and names no trade in p
 
 ### What are the alternatives to GoTo Connect AI Receptionist?
 
-142 other AI receptionists and answering services serve the same trades or any small business. GoTo Connect AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+145 other AI receptionists and answering services serve the same trades or any small business. GoTo Connect AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

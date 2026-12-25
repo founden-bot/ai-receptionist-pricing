@@ -1,6 +1,6 @@
 # How much does EchoCall cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** EchoCall is an AI receptionist. It has a free plan with 0 minutes, and an extra minute costs from $0.20. 300 calls a month of about 3 minutes come to $180 a month on its published prices. Read on echocall.de, Dec 23, 2026.
+**Short answer.** EchoCall is an AI receptionist. It has a free plan with 0 minutes, and an extra minute on it costs $0.20. 300 calls a month of about 3 minutes come to $180 a month on its published prices. Read on echocall.de, Dec 23, 2026.
 
 ## Every plan
 
@@ -16,9 +16,9 @@ Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fe
 
 | Calls a month | The bill | How |
 | ---: | ---: | --- |
-| 100 | $60 | Pay as you go: no monthly fee with 0 minutes included, plus 300 extra minutes at $0.20 |
-| 300 | $180 | Pay as you go: no monthly fee with 0 minutes included, plus 900 extra minutes at $0.20 |
-| 600 | $360 | Pay as you go: no monthly fee with 0 minutes included, plus 1,800 extra minutes at $0.20 |
+| 100 | $60 | Pay as you go: no monthly fee, plus 300 minutes at $0.20 |
+| 300 | $180 | Pay as you go: no monthly fee, plus 900 minutes at $0.20 |
+| 600 | $360 | Pay as you go: no monthly fee, plus 1,800 minutes at $0.20 |
 
 ## Closest ones that cost less for the same month
 
@@ -36,7 +36,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Is EchoCall cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, EchoCall's lowest plan comes to $180 a month on its published prices. Of the 79 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 24 cost less (the lowest, RingReady, $39) and 54 cost more. Across every kind of product, 37 of 120 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than EchoCall](https://aireceptionists.cc/receptionists/echocall/alternatives).
+At 300 calls a month of about 3 minutes, the plan of EchoCall that costs least at that volume comes to $180 a month on its published prices. Of the 80 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 24 cost less (the lowest, RingReady, $39) 1 the same, and 55 cost more. Across every kind of product for the same trades, 37 of 123 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than EchoCall](https://aireceptionists.cc/receptionists/echocall/alternatives).
 
 ### Is EchoCall or AgentZap cheaper?
 
@@ -68,7 +68,7 @@ EchoCall names 5 trades on its own pages: medical practices, home service busine
 
 ### What are the alternatives to EchoCall?
 
-196 other AI receptionists and answering services serve the same trades or any small business. EchoCall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+199 other AI receptionists and answering services serve the same trades or any small business. EchoCall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

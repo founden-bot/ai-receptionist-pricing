@@ -44,7 +44,7 @@ Winston Ops' lowest published plan, Up to 40 units, is $200 a month, $2,400 a ye
 
 ### Is Winston Ops cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Winston Ops' lowest plan comes to $200 a month on its published prices. Of the 69 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 32 cost less (the lowest, RingReady, $39) and 36 cost more. Across every kind of product, 47 of 107 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Winston Ops](https://aireceptionists.cc/receptionists/winston-ops/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Winston Ops that costs least at that volume comes to $200 a month on its published prices. Of the 70 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 32 cost less (the lowest, RingReady, $39) 1 the same, and 37 cost more. Across every kind of product for the same trades, 49 of 110 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Winston Ops](https://aireceptionists.cc/receptionists/winston-ops/alternatives).
 
 ### Is Winston Ops or AgentZap cheaper?
 
@@ -76,7 +76,7 @@ Winston Ops names one trade on its own pages: property managers.
 
 ### What are the alternatives to Winston Ops?
 
-153 other AI receptionists and answering services serve the same trades. Winston Ops alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+156 other AI receptionists and answering services serve the same trades. Winston Ops alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

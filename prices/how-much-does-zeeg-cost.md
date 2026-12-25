@@ -1,19 +1,19 @@
 # How much does Zeeg cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Zeeg is an AI receptionist. Its lowest published plan is $59 a month with 250 minutes. 300 calls a month of about 3 minutes come to $239 a month on its published prices. Read on zeeg.me, Dec 8, 2026.
+**Short answer.** Zeeg is an AI receptionist. Its lowest published plan is $59 a month with 250 minutes, and an extra minute on it costs $0.25. 300 calls a month of about 3 minutes come to $157 a month on its published prices. Read on zeeg.me, Dec 24, 2026.
 
 ## Every plan
 
 | Plan | A month | Included | Each extra |
 | --- | ---: | --- | --- |
-| Package XS | $59 | 250 minutes | Not stated |
-| Package S | $119 | 750 minutes | Not stated |
-| Package M | $239 | 1,550 minutes | Not stated |
-| Package L | $359 | 2,500 minutes | Not stated |
-| Package XL | $599 | 4,400 minutes | Not stated |
-| Package XXL | $1,199 | 9,000 minutes | Not stated |
+| Package XS | $59 | 250 minutes | $0.25 a minute |
+| Package S | $119 | 750 minutes | $0.25 a minute |
+| Package M | $239 | 1,550 minutes | $0.25 a minute |
+| Package L | $359 | 2,500 minutes | $0.25 a minute |
+| Package XL | $599 | 4,400 minutes | $0.25 a minute |
+| Package XXL | $1,199 | 9,000 minutes | $0.25 a minute |
 
-Prices read on [its own page](https://zeeg.me/en/pricing), 2026-12-08.
+Prices read on [its own page](https://zeeg.me/en/pricing), 2026-12-24.
 
 ## What a real month comes to
 
@@ -21,9 +21,9 @@ Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fe
 
 | Calls a month | The bill | How |
 | ---: | ---: | --- |
-| 100 | $119 | Package S: $119 a month (750 minutes included) |
-| 300 | $239 | Package M: $239 a month (1,550 minutes included) |
-| 600 | $359 | Package L: $359 a month (2,500 minutes included) |
+| 100 | $72 | Package XS: $59 a month with 250 minutes included, plus 50 extra minutes at $0.25 |
+| 300 | $157 | Package S: $119 a month with 750 minutes included, plus 150 extra minutes at $0.25 |
+| 600 | $302 | Package M: $239 a month with 1,550 minutes included, plus 250 extra minutes at $0.25 |
 
 ## Closest ones that cost less for the same month
 
@@ -33,27 +33,27 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | --- | ---: | --- |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | HubSpot, Pipedrive, Google Calendar, Microsoft Outlook |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, HubSpot, Salesforce |
+| [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | Google Calendar, HubSpot, Salesforce, Zapier |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Microsoft Outlook, HubSpot, Salesforce |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Zapier, HubSpot, Pipedrive |
-| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, HubSpot, Zapier, Microsoft Outlook |
 
 ## More about Zeeg
 
 ### How much does Zeeg cost a year?
 
-Zeeg's lowest published plan, Package XS, is $59 a month, $708 a year; billed annually it is $49 a month, $588 a year. At 300 calls a month of about 3 minutes it comes to $239 a month, $2,868 a year. These are its published prices carried over twelve months (zeeg.me, read Dec 8, 2026); a plan change, an overage or a renewal price can change them.
+Zeeg's lowest published plan, Package XS, is $59 a month, $708 a year; billed annually it is $49 a month, $588 a year. At 300 calls a month of about 3 minutes it comes to $157 a month, $1,878 a year. These are its published prices carried over twelve months (zeeg.me, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
 
 ### Is Zeeg cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Zeeg's lowest plan comes to $239 a month on its published prices. Of the 87 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 39 cost less (the lowest, RingReady, $39) and 48 cost more. Across every kind of product, 54 of 128 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Zeeg](https://aireceptionists.cc/receptionists/zeeg/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Zeeg that costs least at that volume comes to $157 a month on its published prices. Of the 88 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 15 cost less (the lowest, RingReady, $39) and 73 cost more. Across every kind of product for the same trades, 27 of 131 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Zeeg](https://aireceptionists.cc/receptionists/zeeg/alternatives).
 
 ### Is Zeeg or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Zeeg costs less: $239 a month against $633 for AgentZap, on their published prices (read Dec 8, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Zeeg, side by side](https://aireceptionists.cc/compare/agentzap-vs-zeeg).
+At 300 calls a month of about 3 minutes, Zeeg costs less: $157 a month against $633 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Zeeg, side by side](https://aireceptionists.cc/compare/agentzap-vs-zeeg).
 
 ### Is Zeeg or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Zeeg costs less: $239 a month against $409 for Frontivo.io, on their published prices (read Dec 8, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs Zeeg, side by side](https://aireceptionists.cc/compare/frontivo-vs-zeeg).
+At 300 calls a month of about 3 minutes, Zeeg costs less: $157 a month against $409 for Frontivo.io, on their published prices (read Dec 24, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs Zeeg, side by side](https://aireceptionists.cc/compare/frontivo-vs-zeeg).
 
 ### Does Zeeg have a promo code or discount?
 
@@ -61,11 +61,11 @@ Zeeg gives a new customer 10% off for life on all license plans and AI voice min
 
 ### Does Zeeg have a free trial?
 
-Yes: Zeeg states a 14-day free trial with no card needed, and its plans then start at $59 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Zeeg's pages state no free trial of a set length. What they say about trying it: "For the AI phone agent, every new account gets 5 free minutes". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
 ### Can I call Zeeg's AI receptionist before I buy?
 
-Yes: Zeeg publishes a number you can call to hear its receptionist answer, +49 30 75425551 (zeeg.me/en/ai-phone-agent, read Dec 8, 2026). What picks up: An agent that books you an appointment, as your own customers would. It's a Berlin number, so a call from the US is international. Start your trial or signup through our link above after you call (or mention code AIRECEPTIONISTS10). [Every demo line you can call](https://aireceptionists.cc/demo).
+Yes: Zeeg publishes a number you can call to hear its receptionist answer, +49 30 75425551 (zeeg.me/en/ai-phone-agent, read Dec 24, 2026). What picks up: An agent that books you an appointment, as your own customers would. It's a Berlin number, so a call from the US is international. Start your trial or signup through our link above after you call (or mention code AIRECEPTIONISTS10). [Every demo line you can call](https://aireceptionists.cc/demo).
 
 ### Is Zeeg HIPAA compliant?
 
@@ -77,7 +77,7 @@ Zeeg's own pages say it puts the caller through when a call is urgent: "The agen
 
 ### What does Zeeg integrate with?
 
-Zeeg says it connects to Google Calendar, Microsoft Outlook, HubSpot, Pipedrive, Salesforce, Zapier, Webhook / API (call data to your CRM), according to its own pages (read Dec 8, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Zeeg says it connects to Google Calendar, Microsoft Outlook, HubSpot, Pipedrive, Salesforce, Zapier, Webhook / API (call data to your CRM), according to its own pages (read Dec 24, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Zeeg for?
 
@@ -85,7 +85,7 @@ Zeeg names 10 trades on its own pages: dental offices, medical practices, electr
 
 ### What are the alternatives to Zeeg?
 
-217 other AI receptionists and answering services serve the same trades or any small business. Zeeg alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+220 other AI receptionists and answering services serve the same trades or any small business. Zeeg alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

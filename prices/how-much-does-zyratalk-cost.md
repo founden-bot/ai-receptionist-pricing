@@ -22,7 +22,7 @@ The pages of ZyraTalk we read do not mention a free trial; it sells through a de
 
 ### Is ZyraTalk HIPAA compliant?
 
-ZyraTalk's own words leave HIPAA to the customer: "store data on the Service that is regulated by the HIPAA Privacy Rules or the PCI Data Standards". A dental, medical or med spa practice should ask whether it signs a BAA before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+ZyraTalk's own words say it is not for patient information as it is sold: "Customer will not: ... store data on the Service that is regulated by the HIPAA Privacy Rules or the PCI Data Standards". A dental, medical or med spa practice whose calls carry patient information needs a receptionist that signs a business associate agreement (BAA). [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### What does ZyraTalk integrate with?
 
@@ -34,7 +34,7 @@ ZyraTalk names 9 trades on its own pages: HVAC contractors, plumbers, electricia
 
 ### What are the alternatives to ZyraTalk?
 
-186 other AI receptionists and answering services serve the same trades. ZyraTalk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+189 other AI receptionists and answering services serve the same trades. ZyraTalk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

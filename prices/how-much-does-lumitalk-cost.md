@@ -30,7 +30,7 @@ LumiTalk says on its own pages that it signs a business associate agreement (BAA
 
 ### What does LumiTalk integrate with?
 
-LumiTalk says it connects to Dentrix, Eaglesoft, Open Dental, Curve Dental, Denticon, CareStack, Calendly, Zapier / Nango, Shopify, WooCommerce, Square, Wix, Webflow, BigCommerce, DrChrono, SimplePractice, ServiceTitan and 27 more, according to its own pages (read Dec 20, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+LumiTalk says it connects to Dentrix, Eaglesoft, Open Dental, Curve Dental, Denticon, CareStack, Calendly, Nango, Shopify, WooCommerce, Wix, Webflow, BigCommerce, DrChrono, SimplePractice, ServiceTitan and 27 more, according to its own pages (read Dec 20, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is LumiTalk for?
 
@@ -38,7 +38,7 @@ LumiTalk names 18 trades on its own pages: dental offices, HVAC contractors, plu
 
 ### What are the alternatives to LumiTalk?
 
-213 other AI receptionists and answering services serve the same trades or any small business. LumiTalk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+216 other AI receptionists and answering services serve the same trades or any small business. LumiTalk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

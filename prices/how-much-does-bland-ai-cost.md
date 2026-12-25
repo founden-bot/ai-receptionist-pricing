@@ -1,6 +1,6 @@
 # How much does Bland AI cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Bland AI is a platform for building your own AI voice agent. It has a free plan, and an extra minute costs from $0.12. 300 calls a month of about 3 minutes come to $126 a month on its published prices. Billed on top: Plus the phone line, billed separately on your own carrier or Bland's at pass-through cost. Read on bland.ai, Dec 24, 2026.
+**Short answer.** Bland AI is a platform for building your own AI voice agent. It has a free plan, and an extra minute on it costs $0.14. 300 calls a month of about 3 minutes come to $126 a month on its published prices. Billed on top: Plus the phone line, billed separately on your own carrier or Bland's at pass-through cost. Read on bland.ai, Dec 24, 2026.
 
 ## Every plan
 
@@ -45,7 +45,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Is Bland AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Bland AI's lowest plan comes to $126 a month on its published prices. Of the 10 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 5 cost less (the lowest, Millis AI, $18) and 5 cost more. Across every kind of product, 18 of 145 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Bland AI](https://aireceptionists.cc/receptionists/bland-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Bland AI that costs least at that volume comes to $126 a month on its published prices. Of the 12 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 4 cost less (the lowest, Retell AI, $63) and 8 cost more. Across every kind of product for the same trades, 16 of 148 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Bland AI](https://aireceptionists.cc/receptionists/bland-ai/alternatives).
 
 ### Is Bland AI or Ask Benny cheaper?
 
@@ -61,7 +61,7 @@ Bland AI has a plan that costs nothing a month or starts you with free credits, 
 
 ### Is Bland AI HIPAA compliant?
 
-Bland AI says on its own pages that it signs a business associate agreement (BAA), on an enterprise or top plan or for an added fee. As we read it: "Enterprise: HIPAA compliant with a signed BAA". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Bland AI says on its own pages that it signs a business associate agreement (BAA), on its Enterprise plan only. As we read it: "Enterprise: HIPAA compliant with a signed BAA". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does Bland AI handle emergency calls?
 
@@ -77,7 +77,7 @@ Bland AI names 34 trades on its own pages: dental offices, medical practices, HV
 
 ### What are the alternatives to Bland AI?
 
-253 other AI receptionists and answering services serve the same trades or any small business. Bland AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+256 other AI receptionists and answering services serve the same trades or any small business. Bland AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

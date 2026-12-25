@@ -1,6 +1,6 @@
 # How much does Alayic cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Alayic is an AI receptionist. Its lowest published plan is $3 a month with 0 minutes, and an extra minute costs from $0.13. 300 calls a month of about 3 minutes come to $246 a month on its published prices. Read on alayic.com, Dec 12, 2026.
+**Short answer.** Alayic is an AI receptionist. Its lowest published plan is $3 a month with 0 minutes, and an extra minute on it costs $0.45. 300 calls a month of about 3 minutes come to $246 a month on its published prices. Read on alayic.com, Dec 12, 2026.
 
 ## Every plan
 
@@ -42,7 +42,7 @@ Alayic's lowest published plan, Pay As You Go, is $3 a month, $36 a year. At 300
 
 ### Is Alayic cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Alayic's lowest plan comes to $246 a month on its published prices. Of the 65 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 38 cost less (the lowest, RingReady, $39) and 27 cost more. Across every kind of product, 54 of 103 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Alayic](https://aireceptionists.cc/receptionists/alayic/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Alayic that costs least at that volume comes to $246 a month on its published prices. Of the 66 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 37 cost less (the lowest, RingReady, $39) and 29 cost more. Across every kind of product for the same trades, 56 of 106 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Alayic](https://aireceptionists.cc/receptionists/alayic/alternatives).
 
 ### Is Alayic or AgentZap cheaper?
 
@@ -66,7 +66,7 @@ Alayic names one trade on its own pages: hotels and inns. It also sells to any s
 
 ### What are the alternatives to Alayic?
 
-148 other AI receptionists and answering services serve the same trades or any small business. Alayic alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+151 other AI receptionists and answering services serve the same trades or any small business. Alayic alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

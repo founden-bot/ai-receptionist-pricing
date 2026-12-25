@@ -46,9 +46,13 @@ The 2 that serve the most of the same trades and connect to the most of the same
 
 Jodie's lowest published plan, Basic, is $49 a month, $588 a year. At 300 calls a month of about 3 minutes it comes to $49 a month, $588 a year. These are its published prices carried over twelve months (heyjodie.com, read Dec 23, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has Jodie raised its prices?
+
+No. Its lowest price is $49 a month, as on 2 dated copies of its pricing page from Mar 17 to Jun 6, 2026. Its plans cost the same today. From dated copies of heyjodie.com/en-us/pricing in the Common Crawl web archive and its prices as we read them on Dec 23, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is Jodie cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Jodie's lowest plan comes to $49 a month on its published prices. Of the 98 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 2 cost less (the lowest, RingReady, $39) and 96 cost more. Across every kind of product, 3 of 144 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Jodie](https://aireceptionists.cc/receptionists/jodie/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Jodie that costs least at that volume comes to $49 a month on its published prices. Of the 99 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 2 cost less (the lowest, RingReady, $39) and 97 cost more. Across every kind of product for the same trades, 2 of 147 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Jodie](https://aireceptionists.cc/receptionists/jodie/alternatives).
 
 ### Is Jodie or Frontivo.io cheaper?
 
@@ -84,7 +88,7 @@ Jodie names 35 trades on its own pages: dental offices, medical practices, HVAC 
 
 ### What are the alternatives to Jodie?
 
-242 other AI receptionists and answering services serve the same trades or any small business. Jodie alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+245 other AI receptionists and answering services serve the same trades or any small business. Jodie alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

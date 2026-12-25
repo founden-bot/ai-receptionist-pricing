@@ -1,6 +1,6 @@
 # How much does Posh Virtual Receptionists cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Posh Virtual Receptionists is an AI receptionist backed by human receptionists. Its lowest published plan is $65 a month with 0 minutes, and an extra minute costs from $1.90. 300 calls a month of about 3 minutes come to $1,755 a month on its published prices. Read on posh.com, Dec 8, 2026.
+**Short answer.** Posh Virtual Receptionists is an AI receptionist backed by human receptionists. Its lowest published plan is $65 a month with 0 minutes, and an extra minute on it costs $2.35. 300 calls a month of about 3 minutes come to $1,755 a month on its published prices. Read on posh.com, Dec 8, 2026.
 
 ## Every plan
 
@@ -51,9 +51,13 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 Posh Virtual Receptionists' lowest published plan, Chïc, is $65 a month, $780 a year. At 300 calls a month of about 3 minutes it comes to $1,755 a month, $21,060 a year. These are its published prices carried over twelve months (posh.com, read Dec 8, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has Posh Virtual Receptionists raised its prices?
+
+Yes. The lowest price of its live receptionists is still $65 a month, plus $2.30 a minute on Mar 16, 2026 and plus $2.35 a minute today. A month of 300 calls of three minutes came to $1,755 then and comes to $1,805 now. From dated copies of posh.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 8, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is Posh Virtual Receptionists cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Posh Virtual Receptionists' lowest plan comes to $1,755 a month on its published prices. Of the 6 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 6 cost less (the lowest, ReceptionHQ, $270) and 0 cost more. Across every kind of product, 140 of 140 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Posh Virtual Receptionists](https://aireceptionists.cc/receptionists/posh/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Posh Virtual Receptionists that costs least at that volume comes to $1,755 a month on its published prices. Of the 6 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 6 cost less (the lowest, ReceptionHQ, $270) and 0 cost more. Across every kind of product for the same trades, 143 of 143 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Posh Virtual Receptionists](https://aireceptionists.cc/receptionists/posh/alternatives).
 
 ### Is Posh Virtual Receptionists or Frontivo.io cheaper?
 
@@ -61,7 +65,7 @@ At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month ag
 
 ### Is Posh Virtual Receptionists or My AI Front Desk cheaper?
 
-At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $274 a month against $1,755 for Posh Virtual Receptionists, on their published prices (read Dec 8, 2026 and Nov 30, 2026). At another volume the order can change. [My AI Front Desk vs Posh Virtual Receptionists, side by side](https://aireceptionists.cc/compare/my-ai-front-desk-vs-posh).
+At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $264 a month against $1,755 for Posh Virtual Receptionists, on their published prices (read Dec 8, 2026 and Nov 30, 2026). At another volume the order can change. [My AI Front Desk vs Posh Virtual Receptionists, side by side](https://aireceptionists.cc/compare/my-ai-front-desk-vs-posh).
 
 ### Does Posh Virtual Receptionists have a free trial?
 
@@ -85,7 +89,7 @@ Posh Virtual Receptionists names 17 trades on its own pages: dental offices, med
 
 ### What are the alternatives to Posh Virtual Receptionists?
 
-245 other AI receptionists and answering services serve the same trades or any small business. Posh Virtual Receptionists alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+248 other AI receptionists and answering services serve the same trades or any small business. Posh Virtual Receptionists alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

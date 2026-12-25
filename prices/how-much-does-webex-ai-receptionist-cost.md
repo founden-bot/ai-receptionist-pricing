@@ -1,6 +1,6 @@
 # How much does Webex AI Receptionist (Cisco) cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Webex AI Receptionist (Cisco) is a business phone system with an AI receptionist add-on. It does not publish its prices. Read on blog.webex.com, Dec 8, 2026.
+**Short answer.** Webex AI Receptionist (Cisco) is a business phone system with an AI receptionist add-on. It prints no plan with a monthly price. Its pages say: "Each AI Receptionist includes a 250-minute bundle for $100." Read on blog.webex.com, Dec 8, 2026.
 
 ## Every plan
 
@@ -18,7 +18,7 @@ Yes: Webex AI Receptionist. It answers calls, replies to common questions from y
 
 ### Does Webex AI Receptionist (Cisco) have a free trial?
 
-The pages of Webex AI Receptionist (Cisco) we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Webex AI Receptionist (Cisco)'s pages state no free trial of a set length. What they say about trying it: "The trials include an entitlement to 2 bundles of the AI Receptionist agent, with each bundle providing 250 minutes of usage". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
 ### Is Webex AI Receptionist (Cisco) HIPAA compliant?
 
@@ -34,7 +34,7 @@ Webex AI Receptionist (Cisco) sells to any small business and names no trade in 
 
 ### What are the alternatives to Webex AI Receptionist (Cisco)?
 
-142 other AI receptionists and answering services serve the same trades or any small business. Webex AI Receptionist (Cisco) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+145 other AI receptionists and answering services serve the same trades or any small business. Webex AI Receptionist (Cisco) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

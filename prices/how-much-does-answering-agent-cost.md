@@ -40,7 +40,7 @@ Answering Agent's lowest published plan, One location, is $249 a month, $2,988 a
 
 ### Is Answering Agent cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Answering Agent's lowest plan comes to $249 a month on its published prices. Of the 69 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 39 cost less (the lowest, RingReady, $39) and 30 cost more. Across every kind of product, 56 of 110 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Answering Agent](https://aireceptionists.cc/receptionists/answering-agent/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Answering Agent that costs least at that volume comes to $249 a month on its published prices. Of the 70 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 38 cost less (the lowest, RingReady, $39) and 32 cost more. Across every kind of product for the same trades, 58 of 113 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Answering Agent](https://aireceptionists.cc/receptionists/answering-agent/alternatives).
 
 ### Is Answering Agent or Ask Benny cheaper?
 
@@ -76,7 +76,7 @@ Answering Agent names 3 trades on its own pages: auto repair shops, gyms and fit
 
 ### What are the alternatives to Answering Agent?
 
-153 other AI receptionists and answering services serve the same trades or any small business. Answering Agent alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+156 other AI receptionists and answering services serve the same trades or any small business. Answering Agent alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

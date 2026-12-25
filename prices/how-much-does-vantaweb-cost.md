@@ -1,6 +1,6 @@
 # How much does VantaWeb cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** VantaWeb is an AI receptionist. Its lowest published plan is $45 a month with 0 minutes, and an extra minute costs from $0.41. 300 calls a month of about 3 minutes come to $414 a month on its published prices. Read on vantaweb.io, Dec 11, 2026.
+**Short answer.** VantaWeb is an AI receptionist. Its lowest published plan is $45 a month with 0 minutes, and an extra minute on it costs $0.41. 300 calls a month of about 3 minutes come to $414 a month on its published prices. Read on vantaweb.io, Dec 11, 2026.
 
 ## Every plan
 
@@ -16,9 +16,9 @@ Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fe
 
 | Calls a month | The bill | How |
 | ---: | ---: | --- |
-| 100 | $168 | Pay per use: $45 a month with 0 minutes included, plus 300 extra minutes at $0.41 |
-| 300 | $414 | Pay per use: $45 a month with 0 minutes included, plus 900 extra minutes at $0.41 |
-| 600 | $783 | Pay per use: $45 a month with 0 minutes included, plus 1,800 extra minutes at $0.41 |
+| 100 | $168 | Pay per use: $45 a month, plus 300 minutes at $0.41 |
+| 300 | $414 | Pay per use: $45 a month, plus 900 minutes at $0.41 |
+| 600 | $783 | Pay per use: $45 a month, plus 1,800 minutes at $0.41 |
 
 ## What costs more
 
@@ -33,7 +33,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Google Calendar |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar |
-| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | Google Calendar |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | Google Calendar |
 | [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $349 | Google Calendar |
 
 ## More about VantaWeb
@@ -44,7 +44,7 @@ VantaWeb's lowest published plan, Pay per use, is $45 a month, $540 a year. At 3
 
 ### Is VantaWeb cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, VantaWeb's lowest plan comes to $414 a month on its published prices. Of the 93 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 71 cost less (the lowest, RingReady, $39) and 22 cost more. Across every kind of product, 100 of 137 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VantaWeb](https://aireceptionists.cc/receptionists/vantaweb/alternatives).
+At 300 calls a month of about 3 minutes, the plan of VantaWeb that costs least at that volume comes to $414 a month on its published prices. Of the 94 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 72 cost less (the lowest, RingReady, $39) and 22 cost more. Across every kind of product for the same trades, 103 of 140 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VantaWeb](https://aireceptionists.cc/receptionists/vantaweb/alternatives).
 
 ### Is VantaWeb or AgentZap cheaper?
 
@@ -56,7 +56,7 @@ At 300 calls a month of about 3 minutes, Upfirst costs less: $160 a month agains
 
 ### Does VantaWeb have a free trial?
 
-The pages of VantaWeb we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+VantaWeb says it offers no free trial: "There is no free trial". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
 ### Is VantaWeb HIPAA compliant?
 
@@ -76,7 +76,7 @@ VantaWeb names 23 trades on its own pages: dental offices, HVAC contractors, plu
 
 ### What are the alternatives to VantaWeb?
 
-218 other AI receptionists and answering services serve the same trades or any small business. VantaWeb alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+221 other AI receptionists and answering services serve the same trades or any small business. VantaWeb alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

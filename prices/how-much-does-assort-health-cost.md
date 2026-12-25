@@ -12,13 +12,17 @@ What 300 calls a month cost at Assort Health cannot be worked out from its pages
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | None of the same |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | athenahealth |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | athenahealth |
-| [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $995 | athenahealth |
+| [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $679 | athenahealth |
 
 ## More about Assort Health
 
 ### Does Assort Health have a free trial?
 
 The pages of Assort Health we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Can I call Assort Health's AI receptionist before I buy?
+
+Yes: Assort Health publishes a demo phone number on its site (assorthealth.com, read Dec 24, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
 
 ### Is Assort Health HIPAA compliant?
 
@@ -34,7 +38,7 @@ Assort Health names 2 trades on its own pages: medical practices and therapists 
 
 ### What are the alternatives to Assort Health?
 
-167 other AI receptionists and answering services serve the same trades. Assort Health alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+170 other AI receptionists and answering services serve the same trades. Assort Health alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

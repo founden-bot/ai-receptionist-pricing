@@ -1,6 +1,6 @@
 # How much does Weave cost? Every published plan (December 2026)
 
-**Short answer.** Weave is AI phone answering built into practice or business software. It does not publish its prices. Read on getweave.com, Dec 23, 2026.
+**Short answer.** Weave is AI phone answering built into practice or business software. The price of its AI receptionist is a quote; only the plans it is added to have a published price. Read on getweave.com, Dec 23, 2026.
 
 ## Every plan
 
@@ -51,7 +51,7 @@ Weave names 6 trades on its own pages: dental offices, medical practices, med sp
 
 ### What are the alternatives to Weave?
 
-187 other AI receptionists and answering services serve the same trades. Weave alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+190 other AI receptionists and answering services serve the same trades. Weave alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

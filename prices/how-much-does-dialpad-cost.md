@@ -1,6 +1,6 @@
 # How much does Dialpad cost? Every published plan (December 2026)
 
-**Short answer.** Dialpad is a business phone system with an AI receptionist add-on. It does not publish its prices. Read on dialpad.com, Dec 24, 2026.
+**Short answer.** Dialpad is a business phone system with an AI receptionist add-on. The price of its AI receptionist is a quote; only the plans it is added to have a published price. Read on dialpad.com, Dec 24, 2026.
 
 ## Every plan
 
@@ -56,7 +56,7 @@ Dialpad names 12 trades on its own pages: dental offices, medical practices, HVA
 
 ### What are the alternatives to Dialpad?
 
-233 other AI receptionists and answering services serve the same trades or any small business. Dialpad alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+236 other AI receptionists and answering services serve the same trades or any small business. Dialpad alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

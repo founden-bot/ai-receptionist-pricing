@@ -1,6 +1,6 @@
 # How much does Intercom Fin Voice cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Intercom Fin Voice is an AI receptionist. Its lowest published plan is $39 a month, and an extra call costs from $1.99. 300 calls a month of about 3 minutes come to $598 a month on its published prices. Billed on top: Intercom Phone numbers and call minutes are billed at list price on top of the $1.99 per resolved voice outcome. With a helpdesk other than Intercom's there is a $49 a month minimum, which we read as covering 24 voice outcomes. Read on intercom.com, Dec 22, 2026.
+**Short answer.** Intercom Fin Voice is an AI receptionist. Its lowest published plan is $39 a month, and an extra call on it costs $1.99. 300 calls a month of about 3 minutes come to $598 a month on its published prices. Billed on top: Intercom Phone numbers and call minutes are billed at list price on top of the $1.99 per resolved voice outcome. With a helpdesk other than Intercom's there is a $49 a month minimum, which we read as covering 24 voice outcomes. Read on intercom.com, Dec 22, 2026.
 
 ## Every plan
 
@@ -47,7 +47,7 @@ Intercom Fin Voice's lowest published plan, Essential + Fin Voice, is $39 a mont
 
 ### Is Intercom Fin Voice cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Intercom Fin Voice's lowest plan comes to $598 a month on its published prices. Of the 64 other AI receptionists that serve any small business whose prices can be worked out at that volume, 61 cost less (the lowest, RingReady, $39) and 3 cost more. Across every kind of product, 92 of 102 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Intercom Fin Voice](https://aireceptionists.cc/receptionists/intercom/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Intercom Fin Voice that costs least at that volume comes to $598 a month on its published prices. Of the 65 other AI receptionists that serve any small business whose prices can be worked out at that volume, 62 cost less (the lowest, RingReady, $39) and 3 cost more. Across every kind of product for the same trades, 95 of 105 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Intercom Fin Voice](https://aireceptionists.cc/receptionists/intercom/alternatives).
 
 ### Is Intercom Fin Voice or AgentZap cheaper?
 
@@ -60,6 +60,10 @@ At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266 a month a
 ### Does Intercom Fin Voice have a free trial?
 
 Yes: Intercom Fin Voice states a 14-day free trial with no card needed, and its plans then start at $39 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Can I hear Intercom Fin Voice before I buy?
+
+Intercom Fin Voice's site has a demo you can listen to or talk to (fin.ai/voice, read Dec 22, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
 
 ### Is Intercom Fin Voice HIPAA compliant?
 
@@ -75,7 +79,7 @@ Intercom Fin Voice sells to any small business and names no trade in particular.
 
 ### What are the alternatives to Intercom Fin Voice?
 
-142 other AI receptionists and answering services serve the same trades or any small business. Intercom Fin Voice alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+145 other AI receptionists and answering services serve the same trades or any small business. Intercom Fin Voice alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

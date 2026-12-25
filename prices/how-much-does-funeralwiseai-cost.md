@@ -44,7 +44,7 @@ FuneralWiseAI's lowest published plan, FuneralWiseAI monthly plan, is $195 a mon
 
 ### Is FuneralWiseAI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, FuneralWiseAI's lowest plan comes to $195 a month on its published prices. Of the 65 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 26 cost less (the lowest, RingReady, $39) and 39 cost more. Across every kind of product, 39 of 103 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than FuneralWiseAI](https://aireceptionists.cc/receptionists/funeralwiseai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of FuneralWiseAI that costs least at that volume comes to $195 a month on its published prices. Of the 66 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 26 cost less (the lowest, RingReady, $39) and 40 cost more. Across every kind of product for the same trades, 40 of 106 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than FuneralWiseAI](https://aireceptionists.cc/receptionists/funeralwiseai/alternatives).
 
 ### Is FuneralWiseAI or Aira cheaper?
 
@@ -72,7 +72,7 @@ FuneralWiseAI names one trade on its own pages: funeral homes.
 
 ### What are the alternatives to FuneralWiseAI?
 
-143 other AI receptionists and answering services serve the same trades. FuneralWiseAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+146 other AI receptionists and answering services serve the same trades. FuneralWiseAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

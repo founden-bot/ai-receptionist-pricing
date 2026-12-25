@@ -40,7 +40,7 @@ Gail's lowest published plan, Gail Agent, is $425 a month, $5,100 a year. At 300
 
 ### Is Gail cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Gail's lowest plan comes to $425 a month on its published prices. Of the 66 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 56 cost less (the lowest, RingReady, $39) and 10 cost more. Across every kind of product, 82 of 105 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Gail](https://aireceptionists.cc/receptionists/gail/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Gail that costs least at that volume comes to $425 a month on its published prices. Of the 67 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 57 cost less (the lowest, RingReady, $39) and 10 cost more. Across every kind of product for the same trades, 85 of 108 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Gail](https://aireceptionists.cc/receptionists/gail/alternatives).
 
 ### Is Gail or AgentZap cheaper?
 
@@ -52,7 +52,7 @@ At 300 calls a month of about 3 minutes, Aira costs less: $160 a month against $
 
 ### Does Gail have a free trial?
 
-The pages of Gail we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Gail's pages state no free trial of a set length. What they say about trying it: "60 min of call time (one-time)". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
 ### Is Gail HIPAA compliant?
 
@@ -68,7 +68,7 @@ Gail names one trade on its own pages: insurance agencies.
 
 ### What are the alternatives to Gail?
 
-148 other AI receptionists and answering services serve the same trades. Gail alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+151 other AI receptionists and answering services serve the same trades. Gail alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

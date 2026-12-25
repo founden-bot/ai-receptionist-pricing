@@ -1,6 +1,6 @@
 # How much does CallSphere cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** CallSphere is an AI receptionist. Its lowest published plan is $19 a month with 0 minutes, and an extra minute costs from $0.15. 300 calls a month of about 3 minutes come to $154 a month on its published prices. Read on callsphere.ai, Dec 23, 2026. On our identical test call it scored 75 of 100.
+**Short answer.** CallSphere is an AI receptionist. Its lowest published plan is $19 a month with 0 minutes, and an extra minute on it costs $0.15. 300 calls a month of about 3 minutes come to $154 a month on its published prices. Read on callsphere.ai, Dec 23, 2026. On our identical test call it scored 75 of 100.
 
 ## Every plan
 
@@ -18,9 +18,9 @@ Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fe
 
 | Calls a month | The bill | How |
 | ---: | ---: | --- |
-| 100 | $64 | Answer: $19 a month with 0 minutes included, plus 300 extra minutes at $0.15 |
-| 300 | $154 | Answer: $19 a month with 0 minutes included, plus 900 extra minutes at $0.15 |
-| 600 | $289 | Answer: $19 a month with 0 minutes included, plus 1,800 extra minutes at $0.15 |
+| 100 | $64 | Answer: $19 a month, plus 300 minutes at $0.15 |
+| 300 | $154 | Answer: $19 a month, plus 900 minutes at $0.15 |
+| 600 | $289 | Answer: $19 a month, plus 1,800 minutes at $0.15 |
 
 ## What costs more
 
@@ -47,9 +47,13 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 CallSphere's lowest published plan, Answer, is $19 a month, $228 a year; billed annually it is $15 a month, $180 a year. At 300 calls a month of about 3 minutes it comes to $154 a month, $1,848 a year. These are its published prices carried over twelve months (callsphere.ai, read Dec 23, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has CallSphere raised its prices?
+
+Its plans changed. Since August the price leaves out what the AI and the phone line use, which is billed on top at cost. Its lowest price was $149 a month (500 calls) on Jun 7, 2026 and is $19 a month (plus $0.15 a minute) today. A page that says CallSphere starts at $149 or $50 gives an earlier price: $149 was last seen on its own page on Jun 7, 2026, $50 was last seen on its own page on Aug 17, 2026. From dated copies of callsphere.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 23, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is CallSphere cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, CallSphere's lowest plan comes to $154 a month on its published prices. Of the 96 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 18 cost less (the lowest, RingReady, $39) and 78 cost more. Across every kind of product, 31 of 138 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CallSphere](https://aireceptionists.cc/receptionists/callsphere/alternatives).
+At 300 calls a month of about 3 minutes, the plan of CallSphere that costs least at that volume comes to $154 a month on its published prices. Of the 97 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 17 cost less (the lowest, RingReady, $39) and 80 cost more. Across every kind of product for the same trades, 29 of 141 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CallSphere](https://aireceptionists.cc/receptionists/callsphere/alternatives).
 
 ### Is CallSphere or Frontivo.io cheaper?
 
@@ -66,6 +70,10 @@ CallSphere publishes no promo code, and we never guess one. What every new custo
 ### Does CallSphere have a free trial?
 
 Yes: CallSphere states a 7-day free trial, and its plans then start at $19 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Can I hear CallSphere before I buy?
+
+CallSphere's site has a demo you can listen to or talk to (callsphere.ai/pricing, read Dec 23, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
 
 ### Is CallSphere HIPAA compliant?
 
@@ -85,7 +93,7 @@ CallSphere names 13 trades on its own pages: dental offices, medical practices, 
 
 ### What are the alternatives to CallSphere?
 
-241 other AI receptionists and answering services serve the same trades or any small business. CallSphere alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+244 other AI receptionists and answering services serve the same trades or any small business. CallSphere alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

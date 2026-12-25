@@ -1,6 +1,6 @@
 # How much does MAP Communications cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** MAP Communications is a live answering service. Its lowest published plan is $49 a month with 0 minutes, and an extra minute costs from $1.28. 300 calls a month of about 3 minutes come to $1,161 a month on its published prices. Read on mapcommunications.com, Dec 8, 2026.
+**Short answer.** MAP Communications is a live answering service. Its lowest published plan is $49 a month with 0 minutes, and an extra minute on it costs $1.37. 300 calls a month of about 3 minutes come to $1,161 a month on its published prices. Read on mapcommunications.com, Dec 8, 2026.
 
 ## Every plan
 
@@ -41,9 +41,13 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 MAP Communications' lowest published plan, Pay As You Go, is $49 a month, $588 a year. At 300 calls a month of about 3 minutes it comes to $1,161 a month, $13,932 a year. These are its published prices carried over twelve months (mapcommunications.com, read Dec 8, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has MAP Communications raised its prices?
+
+No. Its lowest price is $49 a month (plus $1.37 a minute), as on 2 dated copies of its pricing page from Mar 7 to Jul 13, 2026. Its plans cost the same today. From dated copies of mapcommunications.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 8, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is MAP Communications cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, MAP Communications' lowest plan comes to $1,161 a month on its published prices. Of the 4 other live answering services that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Signius Communications, $1,124) and 3 cost more. Across every kind of product, 139 of 144 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MAP Communications](https://aireceptionists.cc/receptionists/map-communications/alternatives).
+At 300 calls a month of about 3 minutes, the plan of MAP Communications that costs least at that volume comes to $1,161 a month on its published prices. Of the 4 other live answering services that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Signius Communications, $1,124) and 3 cost more. Across every kind of product for the same trades, 142 of 147 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MAP Communications](https://aireceptionists.cc/receptionists/map-communications/alternatives).
 
 ### Is MAP Communications or Upfirst cheaper?
 
@@ -75,7 +79,7 @@ MAP Communications names 31 trades on its own pages: dental offices, medical pra
 
 ### What are the alternatives to MAP Communications?
 
-253 other AI receptionists and answering services serve the same trades or any small business. MAP Communications alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+256 other AI receptionists and answering services serve the same trades or any small business. MAP Communications alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

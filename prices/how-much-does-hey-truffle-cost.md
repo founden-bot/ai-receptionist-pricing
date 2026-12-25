@@ -30,7 +30,7 @@ Hey Truffle's lowest published plan, Starting price, is $199 a month, $2,388 a y
 
 ### Does Hey Truffle have a free trial?
 
-The pages of Hey Truffle we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Hey Truffle's pages state no free trial of a set length. What they say about trying it: "90 day pilot. If heytruffle isn’t working for you, you leave at day 90 at no cost". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
 ### Can I call Hey Truffle's AI receptionist before I buy?
 
@@ -50,7 +50,7 @@ Hey Truffle names one trade on its own pages: restaurants.
 
 ### What are the alternatives to Hey Truffle?
 
-158 other AI receptionists and answering services serve the same trades. Hey Truffle alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+161 other AI receptionists and answering services serve the same trades. Hey Truffle alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

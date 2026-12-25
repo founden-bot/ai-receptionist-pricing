@@ -1,6 +1,6 @@
 # How much does QuickVOC cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** QuickVOC is an AI receptionist. Its lowest published plan is $149 a month with 300 minutes, and an extra minute costs from $0.20. 300 calls a month of about 3 minutes come to $299 a month on its published prices. Read on quickvoc.com, Dec 21, 2026. On our identical test call it scored 98 of 100.
+**Short answer.** QuickVOC is an AI receptionist. Its lowest published plan is $149 a month with 300 minutes, and an extra minute on it costs $0.25. 300 calls a month of about 3 minutes come to $299 a month on its published prices. Read on quickvoc.com, Dec 21, 2026. On our identical test call it scored 98 of 100.
 
 ## Every plan
 
@@ -42,7 +42,7 @@ QuickVOC's lowest published plan, Starter, is $149 a month, $1,788 a year; bille
 
 ### Is QuickVOC cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, QuickVOC's lowest plan comes to $299 a month on its published prices. Of the 85 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 47 cost less (the lowest, RingReady, $39) and 34 cost more. Across every kind of product, 72 of 128 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than QuickVOC](https://aireceptionists.cc/receptionists/quickvoc/alternatives).
+At 300 calls a month of about 3 minutes, the plan of QuickVOC that costs least at that volume comes to $299 a month on its published prices. Of the 86 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 46 cost less (the lowest, RingReady, $39) 4 the same, and 36 cost more. Across every kind of product for the same trades, 74 of 131 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than QuickVOC](https://aireceptionists.cc/receptionists/quickvoc/alternatives).
 
 ### Is QuickVOC or AgentZap cheaper?
 
@@ -56,9 +56,13 @@ At 300 calls a month of about 3 minutes, QuickVOC costs less: $299 a month again
 
 Yes: QuickVOC states a 7-day free trial, and its plans then start at $149 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
+### Can I hear QuickVOC before I buy?
+
+QuickVOC's site has a demo you can listen to or talk to (quickvoc.com, read Dec 21, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
+
 ### Is QuickVOC HIPAA compliant?
 
-QuickVOC's own words leave HIPAA to the customer: "No. QuickVOC is not for patient health records (HIPAA). Dental offices use it for calls and scheduling, without symptoms or treatment details". A dental, medical or med spa practice should ask whether it signs a BAA before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+QuickVOC's own words say it is not for patient information as it is sold: "No. QuickVOC is not for patient health records (HIPAA). Dental offices use it for calls and scheduling, without symptoms or treatment details". A dental, medical or med spa practice whose calls carry patient information needs a receptionist that signs a business associate agreement (BAA). [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### What does QuickVOC integrate with?
 
@@ -70,7 +74,7 @@ QuickVOC names 15 trades on its own pages: dental offices, HVAC contractors, plu
 
 ### What are the alternatives to QuickVOC?
 
-203 other AI receptionists and answering services serve the same trades or any small business. QuickVOC alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+206 other AI receptionists and answering services serve the same trades or any small business. QuickVOC alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

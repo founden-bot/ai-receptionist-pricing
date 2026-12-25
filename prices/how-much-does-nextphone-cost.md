@@ -44,9 +44,13 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 NextPhone's lowest published plan, Pro, is $199 a month, $2,388 a year; billed annually it is $166 a month, $1,992 a year. At 300 calls a month of about 3 minutes it comes to $199 a month, $2,388 a year. These are its published prices carried over twelve months (getnextphone.com, read Dec 8, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has NextPhone raised its prices?
+
+No. Its lowest price is $199 a month, as on 3 dated copies of its pricing page from Mar 6 to Jul 17, 2026. Its plans cost the same today. From dated copies of getnextphone.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 8, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is NextPhone cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, NextPhone's lowest plan comes to $199 a month on its published prices. Of the 94 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 32 cost less (the lowest, RingReady, $39) and 58 cost more. Across every kind of product, 48 of 138 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than NextPhone](https://aireceptionists.cc/receptionists/nextphone/alternatives).
+At 300 calls a month of about 3 minutes, the plan of NextPhone that costs least at that volume comes to $199 a month on its published prices. Of the 95 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 32 cost less (the lowest, RingReady, $39) 4 the same, and 59 cost more. Across every kind of product for the same trades, 49 of 141 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than NextPhone](https://aireceptionists.cc/receptionists/nextphone/alternatives).
 
 ### Is NextPhone or Upfirst cheaper?
 
@@ -62,7 +66,7 @@ Yes: NextPhone states a 7-day free trial, and its plans then start at $199 a mon
 
 ### Is NextPhone HIPAA compliant?
 
-The pages of NextPhone we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+NextPhone's own words say it is not for patient information as it is sold: "You may not use NextPhone to create, receive, maintain, or transmit protected health information". A dental, medical or med spa practice whose calls carry patient information needs a receptionist that signs a business associate agreement (BAA). [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does NextPhone handle emergency calls?
 
@@ -78,7 +82,7 @@ NextPhone names 34 trades on its own pages: HVAC contractors, plumbers, electric
 
 ### What are the alternatives to NextPhone?
 
-230 other AI receptionists and answering services serve the same trades or any small business. NextPhone alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+233 other AI receptionists and answering services serve the same trades or any small business. NextPhone alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

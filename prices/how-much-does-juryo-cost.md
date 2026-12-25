@@ -1,6 +1,6 @@
 # How much does Juryo cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Juryo is an AI receptionist backed by human receptionists. It does not publish its prices. Read on juryo.ai, Dec 24, 2026.
+**Short answer.** Juryo is an AI receptionist. It does not publish its prices. Read on juryo.ai, Dec 24, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -8,11 +8,11 @@ What 300 calls a month cost at Juryo cannot be worked out from its pages. The 5 
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) | $270 | None of the same |
-| [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | $299 | None of the same |
-| [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | None of the same |
-| [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) | $530 | None of the same |
-| [Signius Communications](https://aireceptionists.cc/receptionists/signius) | $1,124 | None of the same |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
+| [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
+| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | None of the same |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | None of the same |
+| [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $69 | None of the same |
 
 ## More about Juryo
 
@@ -34,7 +34,7 @@ Juryo names one trade on its own pages: law firms.
 
 ### What are the alternatives to Juryo?
 
-158 other AI receptionists and answering services serve the same trades. Juryo alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+161 other AI receptionists and answering services serve the same trades. Juryo alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

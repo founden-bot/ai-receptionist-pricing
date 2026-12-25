@@ -1,6 +1,6 @@
 # How much does Ringly cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Ringly is an AI receptionist. Its lowest published plan is $99 a month with 50 calls, and an extra call costs from $1.99. 300 calls a month of about 3 minutes come to $597 a month on its published prices. Read on ringly.io, Dec 8, 2026.
+**Short answer.** Ringly is an AI receptionist. Its lowest published plan is $99 a month with 50 calls, and an extra call on it costs $1.99. 300 calls a month of about 3 minutes come to $597 a month on its published prices. Read on ringly.io, Dec 8, 2026.
 
 ## Every plan
 
@@ -38,9 +38,13 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 Ringly's lowest published plan, Pay per call, is $99 a month, $1,188 a year. At 300 calls a month of about 3 minutes it comes to $597 a month, $7,158 a year. These are its published prices carried over twelve months (ringly.io, read Dec 8, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has Ringly raised its prices?
+
+Its plans changed. It charges by the conversation now, not by the minute: cheaper for a quiet phone, dearer for a busy one. Its lowest price was $349 a month (1,000 minutes) on Mar 13, 2026 and is $99 a month (50 calls) today. A month of 300 calls of three minutes came to $349 then and comes to $597 now. A page that says Ringly starts at $349 gives an earlier price, last seen on its own page on Jun 11, 2026. From dated copies of ringly.io/pricing in the Common Crawl web archive and its prices as we read them on Dec 8, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is Ringly cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Ringly's lowest plan comes to $597 a month on its published prices. Of the 65 other AI receptionists that serve any small business whose prices can be worked out at that volume, 61 cost less (the lowest, RingReady, $39) and 4 cost more. Across every kind of product, 92 of 103 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Ringly](https://aireceptionists.cc/receptionists/ringly/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Ringly that costs least at that volume comes to $597 a month on its published prices. Of the 66 other AI receptionists that serve any small business whose prices can be worked out at that volume, 62 cost less (the lowest, RingReady, $39) and 4 cost more. Across every kind of product for the same trades, 95 of 106 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Ringly](https://aireceptionists.cc/receptionists/ringly/alternatives).
 
 ### Is Ringly or AgentZap cheaper?
 
@@ -72,7 +76,7 @@ Ringly's pages name no trade.
 
 ### What are the alternatives to Ringly?
 
-143 other AI receptionists and answering services serve the same trades. Ringly alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+146 other AI receptionists and answering services serve the same trades. Ringly alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

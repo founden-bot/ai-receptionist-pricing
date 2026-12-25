@@ -1,6 +1,6 @@
 # How much does Voicecon cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Voicecon is a platform for building your own AI voice agent. It has a free plan with 0 minutes, and an extra minute costs from $0.13. 300 calls a month of about 3 minutes come to $117 a month on its published prices. Read on voicecon.ai, Dec 21, 2026.
+**Short answer.** Voicecon is a platform for building your own AI voice agent. It has a free plan with 0 minutes, and an extra minute on it costs $0.13. 300 calls a month of about 3 minutes come to $117 a month on its published prices. Read on voicecon.ai, Dec 21, 2026.
 
 ## Every plan
 
@@ -20,9 +20,9 @@ Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fe
 
 | Calls a month | The bill | How |
 | ---: | ---: | --- |
-| 100 | $39 | Pay As You Go: no monthly fee with 0 minutes included, plus 300 extra minutes at $0.13 |
-| 300 | $117 | Pay As You Go: no monthly fee with 0 minutes included, plus 900 extra minutes at $0.13 |
-| 600 | $234 | Pay As You Go: no monthly fee with 0 minutes included, plus 1,800 extra minutes at $0.13 |
+| 100 | $39 | Pay As You Go: no monthly fee, plus 300 minutes at $0.13 |
+| 300 | $117 | Pay As You Go: no monthly fee, plus 900 minutes at $0.13 |
+| 600 | $234 | Pay As You Go: no monthly fee, plus 1,800 minutes at $0.13 |
 
 ## What costs more
 
@@ -46,7 +46,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Is Voicecon cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Voicecon's lowest plan comes to $117 a month on its published prices. Of the 10 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 4 cost less (the lowest, Millis AI, $18) and 6 cost more. Across every kind of product, 16 of 125 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Voicecon](https://aireceptionists.cc/receptionists/voicecon/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Voicecon that costs least at that volume comes to $117 a month on its published prices. Of the 12 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, Retell AI, $63) and 9 cost more. Across every kind of product for the same trades, 14 of 128 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Voicecon](https://aireceptionists.cc/receptionists/voicecon/alternatives).
 
 ### Is Voicecon or Aira cheaper?
 
@@ -62,7 +62,7 @@ Voicecon has a plan that costs nothing a month or starts you with free credits, 
 
 ### Is Voicecon HIPAA compliant?
 
-Voicecon's own words leave HIPAA to the customer: "Unless we have signed a separate written agreement that covers it, you must not use the Service to collect or store protected health information under HIPAA". A dental, medical or med spa practice should ask whether it signs a BAA before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Voicecon's own words say it is not for patient information as it is sold: "Unless we have signed a separate written agreement that covers it, you must not use the Service to collect or store protected health information under HIPAA". A dental, medical or med spa practice whose calls carry patient information needs a receptionist that signs a business associate agreement (BAA). [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### What does Voicecon integrate with?
 
@@ -74,7 +74,7 @@ Voicecon names 4 trades on its own pages: home service businesses, salons and sp
 
 ### What are the alternatives to Voicecon?
 
-196 other AI receptionists and answering services serve the same trades or any small business. Voicecon alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+199 other AI receptionists and answering services serve the same trades or any small business. Voicecon alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

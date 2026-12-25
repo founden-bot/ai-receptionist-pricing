@@ -34,7 +34,7 @@ Lexidesk's own pages say it puts the caller through when a call is urgent: "scre
 
 ### What does Lexidesk integrate with?
 
-Lexidesk says it connects to Clio, Lawmatics, HubSpot, Actionstep, GoHighLevel, Assembly Neos, CallRail, CallTrackingMetrics, Calendly, Acuity Scheduling, Zapier, Make or custom webhook, MyCase and 11 more, according to its own pages (read Dec 8, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Lexidesk says it connects to Clio, Lawmatics, HubSpot, Actionstep, GoHighLevel, Assembly Neos, CallRail, CallTrackingMetrics, Calendly, Acuity Scheduling, Make or custom webhook, MyCase and 11 more, according to its own pages (read Dec 8, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Lexidesk for?
 
@@ -42,7 +42,7 @@ Lexidesk names one trade on its own pages: law firms.
 
 ### What are the alternatives to Lexidesk?
 
-158 other AI receptionists and answering services serve the same trades. Lexidesk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+161 other AI receptionists and answering services serve the same trades. Lexidesk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

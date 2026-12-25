@@ -1,15 +1,14 @@
 # How much does Beside cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Beside is a business phone system with an AI receptionist add-on. Its lowest published plan is $29 a month with 30 calls. 300 calls a month of about 3 minutes come to $99 a month on its published prices. Read on beside.com, Dec 1, 2026.
+**Short answer.** Beside is a business phone system with an AI receptionist add-on. Its lowest published plan is $199 a month. 300 calls a month of about 3 minutes come to $199 a month on its published prices. Read on help.beside.com, Dec 24, 2026.
 
 ## Every plan
 
 | Plan | A month | Included | Each extra |
 | --- | ---: | --- | --- |
-| Beside Phone Baseline | $29 | 30 calls | Not stated |
-| Beside Phone Unlimited | $99 | No limit | None |
+| Beside Pro | $199 | No limit | None |
 
-Prices read on [its own page](https://www.beside.com/phone/pricing), 2026-12-01.
+Prices read on [its own page](https://help.beside.com/en/articles/10509427-beside-plans-and-pricing), 2026-12-24.
 
 ## What a real month comes to
 
@@ -17,9 +16,9 @@ Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fe
 
 | Calls a month | The bill | How |
 | ---: | ---: | --- |
-| 100 | $99 | Beside Phone Unlimited: $99 a month (no call limit stated) |
-| 300 | $99 | Beside Phone Unlimited: $99 a month (no call limit stated) |
-| 600 | $99 | Beside Phone Unlimited: $99 a month (no call limit stated) |
+| 100 | $199 | Beside Pro: $199 a month (no call limit stated) |
+| 300 | $199 | Beside Pro: $199 a month (no call limit stated) |
+| 600 | $199 | Beside Pro: $199 a month (no call limit stated) |
 
 ## Closest ones that cost less for the same month
 
@@ -30,34 +29,34 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | None of the same |
-| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | None of the same |
-| [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $69 | None of the same |
+| [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $146 | None of the same |
+| [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | None of the same |
 
 ## More about Beside
 
 ### How much does Beside cost a year?
 
-Beside's lowest published plan, Beside Phone Baseline, is $29 a month, $348 a year. At 300 calls a month of about 3 minutes it comes to $99 a month, $1,188 a year. These are its published prices carried over twelve months (beside.com, read Dec 1, 2026); a plan change, an overage or a renewal price can change them.
+Beside's lowest published plan, Beside Pro, is $199 a month, $2,388 a year. At 300 calls a month of about 3 minutes it comes to $199 a month, $2,388 a year. These are its published prices carried over twelve months (help.beside.com, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
 
 ### Is Beside cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Beside's lowest plan comes to $99 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Allo AI Receptionist, $90) and 11 cost more. Across every kind of product, 11 of 126 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Beside](https://aireceptionists.cc/receptionists/beside/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Beside that costs least at that volume comes to $199 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 4 cost less (the lowest, Allo AI Receptionist, $90) and 9 cost more. Across every kind of product for the same trades, 45 of 129 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Beside](https://aireceptionists.cc/receptionists/beside/alternatives).
 
 ### Is Beside or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Beside costs less: $99 a month against $633 for AgentZap, on their published prices (read Dec 1, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Beside, side by side](https://aireceptionists.cc/compare/agentzap-vs-beside).
+At 300 calls a month of about 3 minutes, Beside costs less: $199 a month against $633 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Beside, side by side](https://aireceptionists.cc/compare/agentzap-vs-beside).
 
 ### Is Beside or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Beside costs less: $99 a month against $160 for Ask Benny, on their published prices (read Dec 1, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Beside, side by side](https://aireceptionists.cc/compare/ask-benny-vs-beside).
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $199 for Beside, on their published prices (read Dec 24, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Beside, side by side](https://aireceptionists.cc/compare/ask-benny-vs-beside).
 
 ### Does Beside have a free trial?
 
-Yes: Beside states a 7-day free trial, and its plans then start at $29 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Yes: Beside states a 7-day free trial, and its plans then start at $199 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
 ### Can I call Beside's AI receptionist before I buy?
 
-Yes: Beside publishes a demo phone number on its site (beside.com/ai-receptionist, read Dec 1, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
+Yes: Beside publishes a demo phone number on its site (beside.com/ai-receptionist, read Dec 24, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
 
 ### Is Beside HIPAA compliant?
 
@@ -69,7 +68,7 @@ Beside's own pages say it puts the caller through when a call is urgent: "Transf
 
 ### What does Beside integrate with?
 
-Beside says it connects to HubSpot, Salesforce, Follow Up Boss, Attio, Pipedrive, monday.com, Odoo, Notion, Google Contacts, Google Sheets, Microsoft Teams, Slack and 6 more, according to its own pages (read Dec 1, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Beside says it connects to HubSpot, Salesforce, Follow Up Boss, Attio, Pipedrive, monday.com, Odoo, Notion, Google Contacts, Google Sheets, Microsoft Teams, Slack and 6 more, according to its own pages (read Dec 24, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Beside for?
 
@@ -77,7 +76,7 @@ Beside names 12 trades on its own pages: HVAC contractors, plumbers, electrician
 
 ### What are the alternatives to Beside?
 
-204 other AI receptionists and answering services serve the same trades or any small business. Beside alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+207 other AI receptionists and answering services serve the same trades or any small business. Beside alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

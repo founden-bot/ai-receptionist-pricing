@@ -1,6 +1,6 @@
 # How much does Vapi cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Vapi is a platform for building your own AI voice agent. It has a free plan, and an extra minute costs from $0.08. 300 calls a month of about 3 minutes come to $74 a month on its published prices. Billed on top: All-in rate from Vapi's own 1,000-minute estimate ($82 to $129); the model and voice you pick move it within that range. Read on vapi.ai, Nov 30, 2026.
+**Short answer.** Vapi is a platform for building your own AI voice agent. It has a free plan, and an extra minute on it costs $0.082. 300 calls a month of about 3 minutes come to $74 a month on its published prices. Billed on top: All-in rate from Vapi's own 1,000-minute estimate ($82 to $129); the model and voice you pick move it within that range. Read on vapi.ai, Nov 30, 2026.
 
 ## Every plan
 
@@ -41,7 +41,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Is Vapi cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Vapi's lowest plan comes to $74 a month on its published prices. Of the 10 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, Millis AI, $18) and 7 cost more. Across every kind of product, 8 of 115 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Vapi](https://aireceptionists.cc/receptionists/vapi/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Vapi that costs least at that volume comes to $74 a month on its published prices. Of the 12 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 2 cost less (the lowest, Retell AI, $63) and 10 cost more. Across every kind of product for the same trades, 7 of 118 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Vapi](https://aireceptionists.cc/receptionists/vapi/alternatives).
 
 ### Is Vapi or AgentZap cheaper?
 
@@ -55,13 +55,13 @@ At 300 calls a month of about 3 minutes, Vapi costs less: $74 a month against $1
 
 Vapi has a plan that costs nothing a month or starts you with free credits, capped at what its pricing page states. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
-### Can I hear Vapi before I buy?
+### Can I call Vapi's AI receptionist before I buy?
 
-Vapi's site has a demo you can listen to or talk to (vapi.ai/pricing, read Nov 30, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
+Yes: Vapi publishes a demo phone number on its site (vapi.ai, read Nov 30, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
 
 ### Is Vapi HIPAA compliant?
 
-Vapi says on its own pages that it signs a business associate agreement (BAA), on an enterprise or top plan or for an added fee. As we read it: "HIPAA compliance: HIPAA eligible data handling. Standard Data Processing Agreement and Business Associate Agreement. $2,000 / month". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Vapi says on its own pages that it signs a business associate agreement (BAA), for $2,000 a month. As we read it: "HIPAA compliance: HIPAA eligible data handling. Standard Data Processing Agreement and Business Associate Agreement. $2,000 / month". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does Vapi handle emergency calls?
 
@@ -73,7 +73,7 @@ Vapi names 4 trades on its own pages: dental offices, medical practices, therapi
 
 ### What are the alternatives to Vapi?
 
-180 other AI receptionists and answering services serve the same trades or any small business. Vapi alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+183 other AI receptionists and answering services serve the same trades or any small business. Vapi alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -30,7 +30,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | --- | ---: | --- |
 | [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | None of the same |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Calendly, Cal.com, Slack |
-| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | Cal.com, Slack |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | Cal.com, Slack |
 | [Hailey](https://aireceptionists.cc/receptionists/hailey) | $299 | None of the same |
 | [VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet) | $299 | Calendly, Cal.com |
 
@@ -42,7 +42,7 @@ Evoriqa's lowest published plan, Starter, is $29 a month, $348 a year. At 300 ca
 
 ### Is Evoriqa cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Evoriqa's lowest plan comes to $399 a month on its published prices. Of the 93 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 70 cost less (the lowest, RingReady, $39) and 23 cost more. Across every kind of product, 97 of 135 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Evoriqa](https://aireceptionists.cc/receptionists/evoriqa/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Evoriqa that costs least at that volume comes to $399 a month on its published prices. Of the 94 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 71 cost less (the lowest, RingReady, $39) and 23 cost more. Across every kind of product for the same trades, 101 of 138 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Evoriqa](https://aireceptionists.cc/receptionists/evoriqa/alternatives).
 
 ### Is Evoriqa or Bland AI cheaper?
 
@@ -62,7 +62,7 @@ Evoriqa's site has a demo you can listen to or talk to (evoriqa.com, read Dec 24
 
 ### Is Evoriqa HIPAA compliant?
 
-Evoriqa's own words leave HIPAA to the customer: "You may not process protected health information". A dental, medical or med spa practice should ask whether it signs a BAA before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Evoriqa's own words say it is not for patient information as it is sold: "You may not process protected health information". A dental, medical or med spa practice whose calls carry patient information needs a receptionist that signs a business associate agreement (BAA). [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### What does Evoriqa integrate with?
 
@@ -74,7 +74,7 @@ Evoriqa names 15 trades on its own pages: medical practices, HVAC contractors, p
 
 ### What are the alternatives to Evoriqa?
 
-234 other AI receptionists and answering services serve the same trades or any small business. Evoriqa alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+237 other AI receptionists and answering services serve the same trades or any small business. Evoriqa alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -1,6 +1,6 @@
 # How much does Housecall Pro CSR AI cost? Every published plan (December 2026)
 
-**Short answer.** Housecall Pro CSR AI is AI phone answering built into practice or business software. It does not publish its prices. Read on housecallpro.com, Nov 30, 2026.
+**Short answer.** Housecall Pro CSR AI is AI phone answering built into practice or business software. The price of its AI receptionist is a quote; only the plans it is added to have a published price. Read on housecallpro.com, Nov 30, 2026.
 
 ## Every plan
 
@@ -50,7 +50,7 @@ Housecall Pro CSR AI names 4 trades on its own pages: HVAC contractors, plumbers
 
 ### What are the alternatives to Housecall Pro CSR AI?
 
-170 other AI receptionists and answering services serve the same trades. Housecall Pro CSR AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+173 other AI receptionists and answering services serve the same trades. Housecall Pro CSR AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

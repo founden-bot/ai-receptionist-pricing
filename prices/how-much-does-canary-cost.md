@@ -34,7 +34,7 @@ Canary Technologies names one trade on its own pages: hotels and inns.
 
 ### What are the alternatives to Canary Technologies?
 
-148 other AI receptionists and answering services serve the same trades. Canary Technologies alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+151 other AI receptionists and answering services serve the same trades. Canary Technologies alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

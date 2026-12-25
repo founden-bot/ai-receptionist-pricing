@@ -1,12 +1,12 @@
 # How much does MooseCRM cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** MooseCRM is an AI receptionist. Its lowest published plan is $5 a month with 10 minutes. 300 calls a month of about 3 minutes come to $69 a month on its published prices. Billed on top: The hours past a plan's own (5, 7 or 9) are paid with its included AI tokens, so using those tokens elsewhere leaves less for calls. An AI number on the free plan has a one-time $10 setup. Read on moosecrm.com, Dec 22, 2026.
+**Short answer.** MooseCRM is an AI receptionist. Its lowest published plan is $5 a month with 10 minutes. 300 calls a month of about 3 minutes come to $69 a month on its published prices. Billed on top: A plan's minutes here are its own call hours (5, 7 or 9) plus the calls its included AI tokens pay for, so using those tokens elsewhere leaves less for calls. An AI number on the free plan has a one-time $10 setup. Read on moosecrm.com, Dec 22, 2026.
 
 ## Every plan
 
 | Plan | A month | Included | Each extra |
 | --- | ---: | --- | --- |
-| Free plan with an AI number | $5 | 10 minutes | Not stated |
+| AI number on the free plan | $5 | 10 minutes | Not stated |
 | Starter | $69 | 900 minutes | Not stated |
 | Team | $149 | 1,080 minutes | Not stated |
 | Brokerage | $249 | 960 minutes | Not stated |
@@ -37,11 +37,11 @@ The 4 that serve the most of the same trades and connect to the most of the same
 
 ### How much does MooseCRM cost a year?
 
-MooseCRM's lowest published plan, Free plan with an AI number, is $5 a month, $60 a year. At 300 calls a month of about 3 minutes it comes to $69 a month, $828 a year. These are its published prices carried over twelve months (moosecrm.com, read Dec 22, 2026); a plan change, an overage or a renewal price can change them.
+MooseCRM's lowest published plan, AI number on the free plan, is $5 a month, $60 a year. At 300 calls a month of about 3 minutes it comes to $69 a month, $828 a year. These are its published prices carried over twelve months (moosecrm.com, read Dec 22, 2026); a plan change, an overage or a renewal price can change them.
 
 ### Is MooseCRM cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, MooseCRM's lowest plan comes to $69 a month on its published prices. Of the 90 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 4 cost less (the lowest, RingReady, $39) and 86 cost more. Across every kind of product, 6 of 132 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MooseCRM](https://aireceptionists.cc/receptionists/moosecrm/alternatives).
+At 300 calls a month of about 3 minutes, the plan of MooseCRM that costs least at that volume comes to $69 a month on its published prices. Of the 91 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 4 cost less (the lowest, RingReady, $39) and 87 cost more. Across every kind of product for the same trades, 5 of 135 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MooseCRM](https://aireceptionists.cc/receptionists/moosecrm/alternatives).
 
 ### Is MooseCRM or Ask Benny cheaper?
 
@@ -53,7 +53,7 @@ At 300 calls a month of about 3 minutes, MooseCRM costs less: $69 a month agains
 
 ### Does MooseCRM have a free trial?
 
-The pages of MooseCRM we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+MooseCRM's pages state no free trial of a set length. What they say about trying it: "Free forever plan, no credit card required; optional AI number $5/month". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
 ### Can I call MooseCRM's AI receptionist before I buy?
 
@@ -61,7 +61,7 @@ Yes: MooseCRM publishes a number you can call to hear its receptionist answer, (
 
 ### Is MooseCRM HIPAA compliant?
 
-The pages of MooseCRM we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+MooseCRM's own words leave HIPAA to the customer: "Healthcare customers subject to HIPAA (United States) must not store protected health information in MooseCRM unless we have signed a business associate agreement with them". A dental, medical or med spa practice should ask whether it signs a BAA before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does MooseCRM handle emergency calls?
 
@@ -77,7 +77,7 @@ MooseCRM names 18 trades on its own pages: dental offices, medical practices, me
 
 ### What are the alternatives to MooseCRM?
 
-222 other AI receptionists and answering services serve the same trades or any small business. MooseCRM alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+225 other AI receptionists and answering services serve the same trades or any small business. MooseCRM alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

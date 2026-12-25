@@ -31,7 +31,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Google Calendar |
 | [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | None of the same |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar |
-| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | Google Calendar |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | Google Calendar |
 | [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $409 | Google Calendar |
 
 ## More about ZenOp
@@ -40,9 +40,13 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ZenOp's lowest published plan, Starter, is $150 a month, $1,800 a year. At 300 calls a month of about 3 minutes it comes to $550 a month, $6,600 a year. These are its published prices carried over twelve months (thezenop.com, read Dec 21, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has ZenOp raised its prices?
+
+Yes. Its lowest price was $97 a month (50 minutes) on Jun 9, 2026 and is $150 a month (100 minutes) today. A month of 300 calls of three minutes came to $497 then and comes to $550 now. A page that says ZenOp starts at $97 gives an earlier price, last seen on its own page on Jun 9, 2026. From dated copies of thezenop.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 21, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is ZenOp cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, ZenOp's lowest plan comes to $550 a month on its published prices. Of the 95 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 84 cost less (the lowest, RingReady, $39) and 11 cost more. Across every kind of product, 119 of 138 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than ZenOp](https://aireceptionists.cc/receptionists/zenop/alternatives).
+At 300 calls a month of about 3 minutes, the plan of ZenOp that costs least at that volume comes to $550 a month on its published prices. Of the 96 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 85 cost less (the lowest, RingReady, $39) and 11 cost more. Across every kind of product for the same trades, 122 of 141 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than ZenOp](https://aireceptionists.cc/receptionists/zenop/alternatives).
 
 ### Is ZenOp or Ask Benny cheaper?
 
@@ -62,7 +66,7 @@ Yes: ZenOp publishes a demo phone number on its site (thezenop.com/hear-a-real-c
 
 ### Is ZenOp HIPAA compliant?
 
-ZenOp's own words leave HIPAA to the customer: "No. ZenOp is not currently HIPAA compliant. If your business requires HIPAA compliance for handling protected health information, ZenOp is not the right fit at this time". A dental, medical or med spa practice should ask whether it signs a BAA before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+ZenOp's own words say it is not for patient information as it is sold: "No. ZenOp is not currently HIPAA compliant. If your business requires HIPAA compliance for handling protected health information, ZenOp is not the right fit at this time". A dental, medical or med spa practice whose calls carry patient information needs a receptionist that signs a business associate agreement (BAA). [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### What does ZenOp integrate with?
 
@@ -74,7 +78,7 @@ ZenOp names 14 trades on its own pages: dental offices, med spas, HVAC contracto
 
 ### What are the alternatives to ZenOp?
 
-230 other AI receptionists and answering services serve the same trades or any small business. ZenOp alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+233 other AI receptionists and answering services serve the same trades or any small business. ZenOp alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

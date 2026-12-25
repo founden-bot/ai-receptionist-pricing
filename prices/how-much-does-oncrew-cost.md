@@ -1,6 +1,6 @@
 # How much does OnCrew cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** OnCrew is an AI receptionist. Its lowest published plan is $49 a month with 250 minutes, and an extra minute costs from $0.29. 300 calls a month of about 3 minutes come to $149 a month on its published prices. Read on oncrew.ai, Dec 24, 2026.
+**Short answer.** OnCrew is an AI receptionist. Its lowest published plan is $49 a month with 250 minutes, and an extra minute on it costs $0.49. 300 calls a month of about 3 minutes come to $149 a month on its published prices. Read on oncrew.ai, Dec 24, 2026.
 
 ## Every plan
 
@@ -40,9 +40,13 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 OnCrew's lowest published plan, Starter, is $49 a month, $588 a year; billed annually it is $41 a month, $492 a year. At 300 calls a month of about 3 minutes it comes to $149 a month, $1,788 a year. These are its published prices carried over twelve months (oncrew.ai, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has OnCrew raised its prices?
+
+Its plans changed. The prices have not moved, but it counted calls until the summer and counts minutes now. Its lowest price is still $49 a month: it held 100 calls on Jun 14, 2026 and holds 250 minutes today. From dated copies of oncrew.ai in the Common Crawl web archive and its prices as we read them on Dec 24, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is OnCrew cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, OnCrew's lowest plan comes to $149 a month on its published prices. Of the 79 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 11 cost less (the lowest, RingReady, $39) and 65 cost more. Across every kind of product, 25 of 121 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than OnCrew](https://aireceptionists.cc/receptionists/oncrew/alternatives).
+At 300 calls a month of about 3 minutes, the plan of OnCrew that costs least at that volume comes to $149 a month on its published prices. Of the 80 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 10 cost less (the lowest, RingReady, $39) 3 the same, and 67 cost more. Across every kind of product for the same trades, 23 of 124 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than OnCrew](https://aireceptionists.cc/receptionists/oncrew/alternatives).
 
 ### Is OnCrew or CallSetter AI cheaper?
 
@@ -66,7 +70,7 @@ Yes: OnCrew publishes a number you can call to hear its receptionist answer, (21
 
 ### Is OnCrew HIPAA compliant?
 
-OnCrew's own words leave HIPAA to the customer: "We do not claim SOC 2, HIPAA, PCI DSS, or ISO 27001". A dental, medical or med spa practice should ask whether it signs a BAA before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+OnCrew's own words say it is not for patient information as it is sold: "We do not claim SOC 2, HIPAA, PCI DSS, or ISO 27001". A dental, medical or med spa practice whose calls carry patient information needs a receptionist that signs a business associate agreement (BAA). [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does OnCrew handle emergency calls?
 
@@ -82,7 +86,7 @@ OnCrew names 15 trades on its own pages: HVAC contractors, plumbers, electrician
 
 ### What are the alternatives to OnCrew?
 
-183 other AI receptionists and answering services serve the same trades or any small business. OnCrew alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+186 other AI receptionists and answering services serve the same trades or any small business. OnCrew alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

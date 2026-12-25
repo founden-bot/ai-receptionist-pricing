@@ -1,6 +1,6 @@
 # How much does AI-Receptionist.com cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** AI-Receptionist.com is an AI receptionist. Its lowest published plan is $14 a month with 75 minutes, and an extra minute costs from $0.25. 300 calls a month of about 3 minutes come to $199 a month on its published prices. Read on ai-receptionist.com, Dec 23, 2026.
+**Short answer.** AI-Receptionist.com is an AI receptionist. Its lowest published plan is $14 a month with 75 minutes, and an extra minute on it costs $0.25. 300 calls a month of about 3 minutes come to $199 a month on its published prices. Read on ai-receptionist.com, Dec 23, 2026.
 
 ## Every plan
 
@@ -45,9 +45,13 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 AI-Receptionist.com's lowest published plan, Essential, is $14 a month, $168 a year; billed annually it is $12 a month, $140 a year. At 300 calls a month of about 3 minutes it comes to $199 a month, $2,388 a year. These are its published prices carried over twelve months (ai-receptionist.com, read Dec 23, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has AI-Receptionist.com raised its prices?
+
+No, it got cheaper. Its lowest price is still $14 a month: it held 60 minutes on Mar 9, 2026 and holds 75 minutes today. A month of 300 calls of three minutes came to $224 then and comes to $199 now. From dated copies of ai-receptionist.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 23, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is AI-Receptionist.com cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, AI-Receptionist.com's lowest plan comes to $199 a month on its published prices. Of the 81 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 28 cost less (the lowest, RingReady, $39) and 49 cost more. Across every kind of product, 42 of 121 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AI-Receptionist.com](https://aireceptionists.cc/receptionists/ai-receptionist-com/alternatives).
+At 300 calls a month of about 3 minutes, the plan of AI-Receptionist.com that costs least at that volume comes to $199 a month on its published prices. Of the 82 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 28 cost less (the lowest, RingReady, $39) 4 the same, and 50 cost more. Across every kind of product for the same trades, 43 of 124 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AI-Receptionist.com](https://aireceptionists.cc/receptionists/ai-receptionist-com/alternatives).
 
 ### Is AI-Receptionist.com or Dialzara cheaper?
 
@@ -67,7 +71,7 @@ Yes: AI-Receptionist.com publishes a number you can call to hear its receptionis
 
 ### Is AI-Receptionist.com HIPAA compliant?
 
-AI-Receptionist.com's own words leave HIPAA to the customer: "We're working toward full HIPAA compliance". A dental, medical or med spa practice should ask whether it signs a BAA before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+AI-Receptionist.com's own words say it is not for patient information as it is sold: "We're working toward full HIPAA compliance". A dental, medical or med spa practice whose calls carry patient information needs a receptionist that signs a business associate agreement (BAA). [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does AI-Receptionist.com handle emergency calls?
 
@@ -83,7 +87,7 @@ AI-Receptionist.com names 7 trades on its own pages: plumbers, veterinary clinic
 
 ### What are the alternatives to AI-Receptionist.com?
 
-183 other AI receptionists and answering services serve the same trades or any small business. AI-Receptionist.com alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+186 other AI receptionists and answering services serve the same trades or any small business. AI-Receptionist.com alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

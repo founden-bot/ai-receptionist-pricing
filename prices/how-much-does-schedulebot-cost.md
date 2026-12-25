@@ -38,7 +38,7 @@ ScheduleBot names 11 trades on its own pages: HVAC contractors, plumbers, electr
 
 ### What are the alternatives to ScheduleBot?
 
-174 other AI receptionists and answering services serve the same trades. ScheduleBot alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+177 other AI receptionists and answering services serve the same trades. ScheduleBot alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

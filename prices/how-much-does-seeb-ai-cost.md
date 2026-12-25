@@ -35,7 +35,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | Zapier |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Zapier |
 | [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | None of the same |
-| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | Zapier |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | Zapier |
 | [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $349 | Zapier |
 
 ## More about SEEB AI
@@ -46,7 +46,7 @@ SEEB AI's lowest published plan, Solopreneur, is $195 a month, $2,340 a year. At
 
 ### Is SEEB AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, SEEB AI's lowest plan comes to $395 a month on its published prices. Of the 98 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 71 cost less (the lowest, RingReady, $39) and 27 cost more. Across every kind of product, 98 of 140 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than SEEB AI](https://aireceptionists.cc/receptionists/seeb-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of SEEB AI that costs least at that volume comes to $395 a month on its published prices. Of the 99 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 72 cost less (the lowest, RingReady, $39) and 27 cost more. Across every kind of product for the same trades, 102 of 143 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than SEEB AI](https://aireceptionists.cc/receptionists/seeb-ai/alternatives).
 
 ### Is SEEB AI or Ask Benny cheaper?
 
@@ -74,7 +74,7 @@ SEEB AI names 20 trades on its own pages: dental offices, medical practices, med
 
 ### What are the alternatives to SEEB AI?
 
-244 other AI receptionists and answering services serve the same trades or any small business. SEEB AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+247 other AI receptionists and answering services serve the same trades or any small business. SEEB AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

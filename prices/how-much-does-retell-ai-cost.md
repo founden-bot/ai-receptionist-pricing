@@ -1,6 +1,6 @@
 # How much does Retell AI cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Retell AI is a platform for building your own AI voice agent. It has a free plan, and an extra minute costs from $0.07. 300 calls a month of about 3 minutes come to $63 a month on its published prices. Billed on top: Plus a phone number if you use Retell's own (its calculator shows telephony at $0 with your own carrier). Read on retellai.com, Dec 24, 2026.
+**Short answer.** Retell AI is a platform for building your own AI voice agent. It has a free plan, and an extra minute on it costs $0.07. 300 calls a month of about 3 minutes come to $63 a month on its published prices. Billed on top: Plus a phone number if you use Retell's own (its calculator shows telephony at $0 with your own carrier). Read on retellai.com, Dec 24, 2026.
 
 ## Every plan
 
@@ -17,9 +17,9 @@ Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fe
 
 | Calls a month | The bill | How |
 | ---: | ---: | --- |
-| 100 | $21 | 300 minutes at $0.07 a minute, the lowest all-in rate stated |
-| 300 | $63 | 900 minutes at $0.07 a minute, the lowest all-in rate stated |
-| 600 | $126 | 1,800 minutes at $0.07 a minute, the lowest all-in rate stated |
+| 100 | $21 | 300 minutes at $0.07 a minute, the lowest rate stated |
+| 300 | $63 | 900 minutes at $0.07 a minute, the lowest rate stated |
+| 600 | $126 | 1,800 minutes at $0.07 a minute, the lowest rate stated |
 
 ## Closest ones that cost less for the same month
 
@@ -36,7 +36,7 @@ The 4 that serve the most of the same trades and connect to the most of the same
 
 ### Is Retell AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Retell AI's lowest plan comes to $63 a month on its published prices. Of the 10 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Millis AI, $18) and 9 cost more. Across every kind of product, 5 of 124 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Retell AI](https://aireceptionists.cc/receptionists/retell-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Retell AI that costs least at that volume comes to $63 a month on its published prices. Of the 12 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 0 cost less and 12 cost more. Across every kind of product for the same trades, 4 of 127 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Retell AI](https://aireceptionists.cc/receptionists/retell-ai/alternatives).
 
 ### Is Retell AI or Aira cheaper?
 
@@ -60,7 +60,7 @@ Retell AI's own pages say it dispatches the on-call tech when a call is urgent: 
 
 ### What does Retell AI integrate with?
 
-Retell AI says it connects to Cal.com, Google Calendar, HubSpot, Salesforce, GoHighLevel, Zapier / n8n / webhook, Twilio, Vonage, Telnyx, Genesys, Five9, Amazon Connect, Dentrix, Open Dental, eClinicalWorks, Epic, Jane and 12 more, according to its own pages (read Dec 24, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Retell AI says it connects to Cal.com, Google Calendar, HubSpot, Salesforce, GoHighLevel, webhook, Twilio, Vonage, Telnyx, Genesys, Five9, Amazon Connect, Dentrix, Open Dental, eClinicalWorks, Epic, Jane and 12 more, according to its own pages (read Dec 24, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Retell AI for?
 
@@ -68,7 +68,7 @@ Retell AI names 8 trades on its own pages: dental offices, medical practices, ho
 
 ### What are the alternatives to Retell AI?
 
-213 other AI receptionists and answering services serve the same trades or any small business. Retell AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+216 other AI receptionists and answering services serve the same trades or any small business. Retell AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

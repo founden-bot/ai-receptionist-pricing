@@ -1,6 +1,6 @@
 # How much does Specialty Answering Service cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Specialty Answering Service is a live answering service. Its lowest published plan is $44 a month, and an extra minute costs from $1.09. 300 calls a month of about 3 minutes come to $1,185 a month on its published prices. Read on specialtyansweringservice.net, Dec 8, 2026.
+**Short answer.** Specialty Answering Service is a live answering service. Its lowest published plan is $44 a month, and an extra minute on it costs $1.54. 300 calls a month of about 3 minutes come to $1,185 a month on its published prices. Read on specialtyansweringservice.net, Dec 8, 2026.
 
 ## Every plan
 
@@ -45,9 +45,13 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 Specialty Answering Service's lowest published plan, Economy, is $44 a month, $528 a year. At 300 calls a month of about 3 minutes it comes to $1,185 a month, $14,220 a year. These are its published prices carried over twelve months (specialtyansweringservice.net, read Dec 8, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has Specialty Answering Service raised its prices?
+
+No. Its lowest price is $44 a month (plus $1.54 a minute), as on 2 dated copies of its pricing page from Apr 21 to May 17, 2026. Its plans cost the same today. From dated copies of specialtyansweringservice.net/pricing in the Common Crawl web archive and its prices as we read them on Dec 8, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is Specialty Answering Service cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Specialty Answering Service's lowest plan comes to $1,185 a month on its published prices. Of the 4 other live answering services that serve the same trades whose prices can be worked out at that volume, 2 cost less (the lowest, Signius Communications, $1,124) and 2 cost more. Across every kind of product, 135 of 139 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Specialty Answering Service that costs least at that volume comes to $1,185 a month on its published prices. Of the 4 other live answering services that serve the same trades whose prices can be worked out at that volume, 2 cost less (the lowest, Signius Communications, $1,124) and 2 cost more. Across every kind of product for the same trades, 138 of 142 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service/alternatives).
 
 ### Is Specialty Answering Service or Ask Benny cheaper?
 
@@ -75,7 +79,7 @@ Specialty Answering Service names 26 trades on its own pages: dental offices, me
 
 ### What are the alternatives to Specialty Answering Service?
 
-239 other AI receptionists and answering services serve the same trades or any small business. Specialty Answering Service alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+242 other AI receptionists and answering services serve the same trades or any small business. Specialty Answering Service alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

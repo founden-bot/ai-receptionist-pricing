@@ -40,7 +40,7 @@ Stable's lowest published plan, Small practices, is $99 a month, $1,188 a year. 
 
 ### Is Stable cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Stable's lowest plan comes to $299 a month on its published prices. Of the 66 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 43 cost less (the lowest, RingReady, $39) and 20 cost more. Across every kind of product, 65 of 104 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Stable](https://aireceptionists.cc/receptionists/stable/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Stable that costs least at that volume comes to $299 a month on its published prices. Of the 67 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 42 cost less (the lowest, RingReady, $39) 3 the same, and 22 cost more. Across every kind of product for the same trades, 67 of 107 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Stable](https://aireceptionists.cc/receptionists/stable/alternatives).
 
 ### Is Stable or AgentZap cheaper?
 
@@ -68,7 +68,7 @@ Stable names one trade on its own pages: therapists and counselors.
 
 ### What are the alternatives to Stable?
 
-152 other AI receptionists and answering services serve the same trades. Stable alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+155 other AI receptionists and answering services serve the same trades. Stable alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

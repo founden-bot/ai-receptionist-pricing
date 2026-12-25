@@ -31,7 +31,7 @@ BarberReceptionist's lowest published plan, Starter, is $39 a month, $468 a year
 
 ### Does BarberReceptionist have a free trial?
 
-The pages of BarberReceptionist we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+BarberReceptionist's pages state no free trial of a set length. What they say about trying it: "Every account starts with 15 free minutes, no card required". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
 ### Can I hear BarberReceptionist before I buy?
 
@@ -51,7 +51,7 @@ BarberReceptionist names 2 trades on its own pages: salons and spas and barbersh
 
 ### What are the alternatives to BarberReceptionist?
 
-156 other AI receptionists and answering services serve the same trades. BarberReceptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+159 other AI receptionists and answering services serve the same trades. BarberReceptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

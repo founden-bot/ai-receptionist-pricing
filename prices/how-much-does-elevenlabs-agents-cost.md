@@ -1,6 +1,6 @@
 # How much does ElevenLabs Agents cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** ElevenLabs Agents is a platform for building your own AI voice agent. It has a free plan with 15 minutes, and an extra minute costs from $0.08. 300 calls a month of about 3 minutes come to $72 a month on its published prices. Billed on top: Plus the language model you choose and the phone line, both billed at cost. Read on elevenlabs.io, Nov 30, 2026. On our identical test call it scored 98 of 100.
+**Short answer.** ElevenLabs Agents is a platform for building your own AI voice agent. It has a free plan with 15 minutes, and an extra minute on it costs $0.08. 300 calls a month of about 3 minutes come to $72 a month on its published prices. Billed on top: Plus the language model you choose and the phone line, both billed at cost. Read on elevenlabs.io, Nov 30, 2026. On our identical test call it scored 98 of 100.
 
 ## Every plan
 
@@ -25,6 +25,10 @@ Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fe
 | 300 | $72 | Starter: $6 a month with 75 minutes included, plus 825 extra minutes at $0.08 |
 | 600 | $144 | Pro: $99 a month with 1,238 minutes included, plus 562 extra minutes at $0.08 |
 
+## What costs more
+
+- The HIPAA agreement: on a plan or add-on without a published price ("Enterprise: BAAs for HIPAA customers", [source](https://elevenlabs.io/conversational-ai)).
+
 ## Closest ones that cost less for the same month
 
 The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
@@ -39,9 +43,13 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ## More about ElevenLabs Agents
 
+### Has ElevenLabs Agents raised its prices?
+
+No. Its lowest price is $6 a month (75 minutes), as on a copy of its pricing page from Jun 7, 2026. Its plans cost the same today. From dated copies of elevenlabs.io/pricing/agents in the Common Crawl web archive and its prices as we read them on Nov 30, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is ElevenLabs Agents cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, ElevenLabs Agents' lowest plan comes to $72 a month on its published prices. Of the 10 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 2 cost less (the lowest, Millis AI, $18) and 8 cost more. Across every kind of product, 7 of 124 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than ElevenLabs Agents](https://aireceptionists.cc/receptionists/elevenlabs-agents/alternatives).
+At 300 calls a month of about 3 minutes, the plan of ElevenLabs Agents that costs least at that volume comes to $72 a month on its published prices. Of the 12 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Retell AI, $63) and 11 cost more. Across every kind of product for the same trades, 6 of 127 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than ElevenLabs Agents](https://aireceptionists.cc/receptionists/elevenlabs-agents/alternatives).
 
 ### Is ElevenLabs Agents or AgentZap cheaper?
 
@@ -61,7 +69,7 @@ ElevenLabs Agents' site has a demo you can listen to or talk to (elevenlabs.io/a
 
 ### Is ElevenLabs Agents HIPAA compliant?
 
-ElevenLabs Agents says on its own pages that it signs a business associate agreement (BAA), on an enterprise or top plan or for an added fee. As we read it: "Data is encrypted in transit and at rest, with support for SOC 2, HIPAA, and GDPR compliance. | Enterprise: BAAs for HIPAA customers". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+ElevenLabs Agents says on its own pages that it signs a business associate agreement (BAA), on its Enterprise plan only. As we read it: "Data is encrypted in transit and at rest, with support for SOC 2, HIPAA, and GDPR compliance. | Enterprise: BAAs for HIPAA customers". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does ElevenLabs Agents handle emergency calls?
 
@@ -77,7 +85,7 @@ ElevenLabs Agents names 7 trades on its own pages: medical practices, plumbers, 
 
 ### What are the alternatives to ElevenLabs Agents?
 
-208 other AI receptionists and answering services serve the same trades or any small business. ElevenLabs Agents alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+211 other AI receptionists and answering services serve the same trades or any small business. ElevenLabs Agents alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

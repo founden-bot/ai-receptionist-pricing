@@ -34,11 +34,11 @@ Solvea's site has a demo you can listen to or talk to (solvea.cx/demo, read Dec 
 
 ### Is Solvea HIPAA compliant?
 
-Solvea says on its own pages that it does not sign a business associate agreement (BAA): "Security page lists only 'ISO/IEC 27001:2022' and 'SOC 2 report'; no HIPAA or BAA statement found". A dental, medical or med spa practice whose calls carry patient information needs a receptionist that signs one. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+The pages of Solvea we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### What does Solvea integrate with?
 
-Solvea says it connects to Google Calendar, HubSpot, Shopify, Zendesk and Freshdesk, Google Sheets, WhatsApp and LINE, Zendesk, LiveChat, Slack, according to its own pages (read Dec 20, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Solvea says it connects to Google Calendar, HubSpot, Shopify, Freshdesk, Google Sheets, WhatsApp and LINE, Zendesk, LiveChat, Slack, according to its own pages (read Dec 20, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Solvea for?
 
@@ -46,7 +46,7 @@ Solvea names 7 trades on its own pages: dental offices, medical practices, HVAC 
 
 ### What are the alternatives to Solvea?
 
-216 other AI receptionists and answering services serve the same trades or any small business. Solvea alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+219 other AI receptionists and answering services serve the same trades or any small business. Solvea alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

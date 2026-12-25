@@ -23,7 +23,7 @@ What 300 calls a month cost at Zanus AI cannot be worked out from its pages. The
 | [Aira](https://aireceptionists.cc/receptionists/aira) | $160 | None of the same |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Microsoft Outlook |
 | [Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute) | $256 | Google Calendar, Microsoft Outlook |
-| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $274 | Google Calendar, Microsoft Outlook |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | Google Calendar, Microsoft Outlook |
 | [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $409 | Google Calendar, Microsoft Outlook |
 
 ## More about Zanus AI
@@ -50,7 +50,7 @@ Zanus AI names 16 trades on its own pages: medical practices, home service busin
 
 ### What are the alternatives to Zanus AI?
 
-225 other AI receptionists and answering services serve the same trades or any small business. Zanus AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+228 other AI receptionists and answering services serve the same trades or any small business. Zanus AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

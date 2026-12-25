@@ -1,6 +1,6 @@
 # How much does Thread cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Thread is AI phone answering built into practice or business software. It does not publish its prices. Billed on top: Its phone agent costs $15 a month per managed customer on top of AI Pro at $34, so $49 for each customer you look after. Read on getthread.com, Dec 24, 2026.
+**Short answer.** Thread is AI phone answering built into practice or business software. The price of its AI receptionist is a quote; only the plans it is added to have a published price. Billed on top: Its phone agent costs $15 a month per managed customer on top of AI Pro at $34, so $49 for each customer you look after. Read on getthread.com, Dec 24, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -34,7 +34,7 @@ Thread names one trade on its own pages: IT companies and MSPs.
 
 ### What are the alternatives to Thread?
 
-144 other AI receptionists and answering services serve the same trades. Thread alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+147 other AI receptionists and answering services serve the same trades. Thread alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

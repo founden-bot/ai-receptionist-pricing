@@ -1,6 +1,6 @@
 # How much does LobbyStack cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** LobbyStack is an AI receptionist. Its lowest published plan is $30 a month with 150 minutes, and an extra minute costs from $0.18. 300 calls a month of about 3 minutes come to $172 a month on its published prices. Read on lobbystack.com, Dec 22, 2026.
+**Short answer.** LobbyStack is an AI receptionist. Its lowest published plan is $30 a month with 150 minutes, and an extra minute on it costs $0.20. 300 calls a month of about 3 minutes come to $172 a month on its published prices. Read on lobbystack.com, Dec 22, 2026.
 
 ## Every plan
 
@@ -44,9 +44,13 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 LobbyStack's lowest published plan, Starter, is $30 a month, $360 a year; billed annually it is $24 a month, $288 a year. At 300 calls a month of about 3 minutes it comes to $172 a month, $2,064 a year. These are its published prices carried over twelve months (lobbystack.com, read Dec 22, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has LobbyStack raised its prices?
+
+No. Its lowest price is $30 a month (150 minutes), as on 4 dated copies of its pricing page from Jul 14 to Oct 7, 2026. Its plans cost the same today. The free plan went from 30 to 15 minutes a month. From dated copies of lobbystack.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 22, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is LobbyStack cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, LobbyStack's lowest plan comes to $172 a month on its published prices. Of the 88 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 22 cost less (the lowest, RingReady, $39) and 66 cost more. Across every kind of product, 36 of 131 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than LobbyStack](https://aireceptionists.cc/receptionists/lobbystack/alternatives).
+At 300 calls a month of about 3 minutes, the plan of LobbyStack that costs least at that volume comes to $172 a month on its published prices. Of the 89 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 22 cost less (the lowest, RingReady, $39) and 67 cost more. Across every kind of product for the same trades, 36 of 134 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than LobbyStack](https://aireceptionists.cc/receptionists/lobbystack/alternatives).
 
 ### Is LobbyStack or Bland AI cheaper?
 
@@ -56,9 +60,13 @@ At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month again
 
 At 300 calls a month of about 3 minutes, LobbyStack costs less: $172 a month against $587 for CallSetter AI, on their published prices (read Dec 22, 2026 and Dec 23, 2026). At another volume the order can change. [CallSetter AI vs LobbyStack, side by side](https://aireceptionists.cc/compare/callsetter-ai-vs-lobbystack).
 
+### Does LobbyStack have a promo code or discount?
+
+LobbyStack publishes no promo code, and we never guess one. What every new customer gets is a 14-day free trial, in its pricing page's words: "Start free with 30 voice minutes a month and a phone number for 14 days." (lobbystack.com, read Dec 22, 2026). [LobbyStack promo code and 14-day free trial](https://aireceptionists.cc/receptionists/lobbystack/promo-code).
+
 ### Does LobbyStack have a free trial?
 
-The pages of LobbyStack we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Yes: LobbyStack states a 14-day free trial, and its plans then start at $30 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
 ### Is LobbyStack HIPAA compliant?
 
@@ -78,7 +86,7 @@ LobbyStack names 12 trades on its own pages: dental offices, HVAC contractors, p
 
 ### What are the alternatives to LobbyStack?
 
-209 other AI receptionists and answering services serve the same trades or any small business. LobbyStack alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+212 other AI receptionists and answering services serve the same trades or any small business. LobbyStack alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

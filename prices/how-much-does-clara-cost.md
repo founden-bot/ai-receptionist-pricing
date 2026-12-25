@@ -42,7 +42,7 @@ Clara's lowest published plan, Clara, is $40 a month, $480 a year; billed annual
 
 ### Is Clara cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Clara's lowest plan comes to $40 a month on its published prices. Of the 94 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, RingReady, $39) and 93 cost more. Across every kind of product, 2 of 140 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Clara](https://aireceptionists.cc/receptionists/clara/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Clara that costs least at that volume comes to $40 a month on its published prices. Of the 95 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, RingReady, $39) and 94 cost more. Across every kind of product for the same trades, 1 of 143 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Clara](https://aireceptionists.cc/receptionists/clara/alternatives).
 
 ### Is Clara or Frontivo.io cheaper?
 
@@ -56,13 +56,17 @@ At 300 calls a month of about 3 minutes, Clara costs less: $40 a month against $
 
 Yes: Clara states a 7-day free trial, and its plans then start at $40 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
+### Can I call Clara's AI receptionist before I buy?
+
+Yes: Clara publishes a demo phone number on its site (heyitsclara.com/us, read Dec 22, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
+
 ### Is Clara HIPAA compliant?
 
 The pages of Clara we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does Clara handle emergency calls?
 
-Clara's own pages say it puts the caller through and alerts your on-call person when a call is urgent: "Clara listens for the words that mean it can't wait: a leak, no heat, a lockout. Your phone rings before Clara takes a message." You set what counts as urgent. The plan it names for this: Clara Pro. Test an urgent call at night during the trial before real calls go through it. [What every receptionist does with an emergency call](https://aireceptionists.cc/emergency-calls).
+Clara's own pages say it puts the caller through when a call is urgent: "Clara listens for the words that mean it can't wait: a leak, no heat, a lockout. Your phone rings before Clara takes a message." You set what counts as urgent. The plan it names for this: Clara Pro. Test an urgent call at night during the trial before real calls go through it. [What every receptionist does with an emergency call](https://aireceptionists.cc/emergency-calls).
 
 ### What kinds of business is Clara for?
 
@@ -70,7 +74,7 @@ Clara names 27 trades on its own pages: dental offices, HVAC contractors, plumbe
 
 ### What are the alternatives to Clara?
 
-230 other AI receptionists and answering services serve the same trades or any small business. Clara alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+233 other AI receptionists and answering services serve the same trades or any small business. Clara alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

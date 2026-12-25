@@ -38,7 +38,7 @@ Broccoli AI names 8 trades on its own pages: HVAC contractors, plumbers, electri
 
 ### What are the alternatives to Broccoli AI?
 
-172 other AI receptionists and answering services serve the same trades. Broccoli AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+175 other AI receptionists and answering services serve the same trades. Broccoli AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

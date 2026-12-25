@@ -40,7 +40,7 @@ OpenVBX's lowest published plan, AI Ultimate, is $249 a month, $2,988 a year. At
 
 ### Is OpenVBX cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, OpenVBX's lowest plan comes to $249 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 6 cost less (the lowest, Allo AI Receptionist, $90) and 8 cost more. Across every kind of product, 57 of 127 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than OpenVBX](https://aireceptionists.cc/receptionists/openvbx/alternatives).
+At 300 calls a month of about 3 minutes, the plan of OpenVBX that costs least at that volume comes to $249 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 6 cost less (the lowest, Allo AI Receptionist, $90) and 7 cost more. Across every kind of product for the same trades, 59 of 130 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than OpenVBX](https://aireceptionists.cc/receptionists/openvbx/alternatives).
 
 ### Is OpenVBX or Aira cheaper?
 
@@ -72,7 +72,7 @@ OpenVBX names 7 trades on its own pages: dental offices, medical practices, HVAC
 
 ### What are the alternatives to OpenVBX?
 
-224 other AI receptionists and answering services serve the same trades or any small business. OpenVBX alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+227 other AI receptionists and answering services serve the same trades or any small business. OpenVBX alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

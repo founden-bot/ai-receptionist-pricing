@@ -34,7 +34,7 @@ EliseAI names 2 trades on its own pages: medical practices and property managers
 
 ### What are the alternatives to EliseAI?
 
-173 other AI receptionists and answering services serve the same trades. EliseAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+176 other AI receptionists and answering services serve the same trades. EliseAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

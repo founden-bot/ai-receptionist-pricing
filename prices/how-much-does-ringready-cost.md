@@ -28,9 +28,13 @@ Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fe
 
 RingReady's lowest published plan, Professional, is $39 a month, $468 a year. At 300 calls a month of about 3 minutes it comes to $39 a month, $468 a year. These are its published prices carried over twelve months (ring-ready.com, read Dec 8, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has RingReady raised its prices?
+
+Its plans changed. Its $39 plan has not moved. The larger Growth plan was added at $129 and costs $99 now. Its lowest price is still $39 a month (unlimited). From dated copies of ring-ready.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 8, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is RingReady cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, RingReady's lowest plan comes to $39 a month on its published prices. Of the 99 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 0 cost less and 99 cost more. Across every kind of product, 1 of 143 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than RingReady](https://aireceptionists.cc/receptionists/ringready/alternatives).
+At 300 calls a month of about 3 minutes, the plan of RingReady that costs least at that volume comes to $39 a month on its published prices. Of the 100 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 0 cost less and 100 cost more. Across every kind of product for the same trades, 0 of 146 cost less. Each month is worked out from the vendor's own pricing page, with its base plan and overage included.
 
 ### Is RingReady or Frontivo.io cheaper?
 
@@ -43,6 +47,10 @@ At 300 calls a month of about 3 minutes, RingReady costs less: $39 a month again
 ### Does RingReady have a free trial?
 
 Yes: RingReady states a 7-day free trial, and its plans then start at $39 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+
+### Can I call RingReady's AI receptionist before I buy?
+
+Yes: RingReady publishes a demo phone number on its site (ring-ready.com, read Dec 8, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
 
 ### Is RingReady HIPAA compliant?
 
@@ -62,7 +70,7 @@ RingReady names 39 trades on its own pages: dental offices, medical practices, m
 
 ### What are the alternatives to RingReady?
 
-242 other AI receptionists and answering services serve the same trades or any small business. RingReady alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+245 other AI receptionists and answering services serve the same trades or any small business. RingReady alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

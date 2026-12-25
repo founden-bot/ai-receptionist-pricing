@@ -34,7 +34,7 @@ SoundHound Smart Answering names 3 trades on its own pages: medical practices, r
 
 ### What are the alternatives to SoundHound Smart Answering?
 
-186 other AI receptionists and answering services serve the same trades or any small business. SoundHound Smart Answering alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+189 other AI receptionists and answering services serve the same trades or any small business. SoundHound Smart Answering alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

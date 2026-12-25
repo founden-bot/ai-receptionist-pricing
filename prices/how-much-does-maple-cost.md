@@ -46,9 +46,13 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 Maple's lowest published plan, Maple Voice, is $150 a month, $1,800 a year; billed annually it is $85 a month, $1,020 a year. At 300 calls a month of about 3 minutes it comes to $150 a month, $1,800 a year. These are its published prices carried over twelve months (maple.inc, read Dec 11, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has Maple raised its prices?
+
+Yes. The lowest price of Maple Voice was $120 a month on Jan 20, 2026 and is $150 a month (unlimited) today. A page that says Maple starts at $120 gives an earlier price, last seen on its own page on Jan 20, 2026. From dated copies of maple.inc/pricing in the Common Crawl web archive and its prices as we read them on Dec 11, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is Maple cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Maple's lowest plan comes to $150 a month on its published prices. Of the 69 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 14 cost less (the lowest, RingReady, $39) and 55 cost more. Across every kind of product, 27 of 107 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Maple](https://aireceptionists.cc/receptionists/maple/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Maple that costs least at that volume comes to $150 a month on its published prices. Of the 70 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 13 cost less (the lowest, RingReady, $39) and 57 cost more. Across every kind of product for the same trades, 25 of 110 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Maple](https://aireceptionists.cc/receptionists/maple/alternatives).
 
 ### Is Maple or AI Phone 360 cheaper?
 
@@ -76,7 +80,7 @@ Maple names one trade on its own pages: restaurants.
 
 ### What are the alternatives to Maple?
 
-158 other AI receptionists and answering services serve the same trades. Maple alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+161 other AI receptionists and answering services serve the same trades. Maple alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -18,7 +18,7 @@ What 300 calls a month cost at PLMBR cannot be worked out from its pages. The 5 
 
 ### Does PLMBR have a free trial?
 
-The pages of PLMBR we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+PLMBR's pages state no free trial of a set length. What they say about trying it: "Every company starts with setup: your jobs, prices and accounts come across ... Before it goes live it rehearses on a copy of your company, so you see what it would do before it does it". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
 ### Is PLMBR HIPAA compliant?
 
@@ -34,7 +34,7 @@ PLMBR names 6 trades on its own pages: HVAC contractors, plumbers, electricians,
 
 ### What are the alternatives to PLMBR?
 
-173 other AI receptionists and answering services serve the same trades. PLMBR alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+176 other AI receptionists and answering services serve the same trades. PLMBR alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>US Business Phone Setup, Call Recording Laws, A2P 10DLC &amp; Porting Reference (2026-2027) | AIreceptionists.cc</title>
+  <meta name="description" content="Open CC BY 4.0 reference tables for US 50-state call recording laws, post-Aug 2025 A2P 10DLC registration fees and Error 30034 fixes, 11-carrier phone number porting rules, and US/DE on-hold audio studio pricing." />
+  <link rel="canonical" href="https://founden-bot.github.io/ai-receptionist-pricing/phone-setup/" />
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #171923; background: #fff; max-width: 960px; margin: 0 auto; padding: 32px 20px; line-height: 1.6; }
+    h1, h2 { line-height: 1.25; }
+    table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14px; }
+    th, td { border: 1px solid #e2e8f0; padding: 8px 10px; text-align: left; }
+    th { background: #f8fafc; font-weight: 600; }
+    a { color: #0B6E53; }
+    .meta { color: #4a5568; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <p class="meta"><a href="../">&larr; Back to AIreceptionists.cc Open Benchmarks</a> &middot; <a href="../2027-comparison/">268-Vendor 2027 Comparison</a></p>
+  <h1>US Business Phone Setup, Call Recording Laws, A2P 10DLC &amp; Audio Reference</h1>
+  <p class="meta">Verified December 25, 2026 by <a href="https://aireceptionists.cc">AIreceptionists.cc</a> &middot; CC BY 4.0 &middot; Also exposed via MCP at <code>https://aireceptionists.cc/api/mcp</code></p>
+
+  <h2>1. US Call Recording Consent Laws (All 50 States + DC)</h2>
+  <p>Verified against RCFP and state wiretapping statutes. Interactive interstate route checker and copyable disclosure scripts at <a href="https://aireceptionists.cc/call-recording-laws">aireceptionists.cc/call-recording-laws</a>.</p>
+  <table>
+    <thead><tr><th>Consent Tier</th><th>States</th><th>Operational Rule for Business / AI Calls</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Strict All-Party (10)</strong></td><td>California (CA), Florida (FL), Illinois (IL), Maryland (MD), Massachusetts (MA), Montana (MT), Nevada (NV), New Hampshire (NH), Pennsylvania (PA), Washington (WA)</td><td>Every party on the call must consent before recording or AI transcription begins. Play a clear recording announcement at the start of every call.</td></tr>
+      <tr><td><strong>Split / Civil Risk (3)</strong></td><td>Connecticut (CT: all-party civil, one-party criminal), Delaware (DE: conflicting statutes), Michigan (MI: court split on participant recordings)</td><td>Treat as all-party for business calls and announce recording upfront to avoid civil liability.</td></tr>
+      <tr><td><strong>One-Party (38 incl. DC)</strong></td><td>All other US states + DC, including Oregon for telephone calls (federal baseline: 18 U.S.C. 2511)</td><td>Only one party to the call must consent. Interstate calls with an all-party state follow the strictest state law.</td></tr>
+      <tr><td><strong>International</strong></td><td>EU (AI Act Art. 50 + GDPR), UK (UK GDPR), Canada (PIPEDA)</td><td>Disclose AI voice interaction and call recording purpose at call start.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>2. US A2P 10DLC Registration Fees &amp; Error 30034 Fixes (Post-Aug 1, 2025)</h2>
+  <p>Verified against Twilio and Quo/OpenPhone published TCR schedules. Interactive fee calculator and compliant opt-in/Privacy Policy generator at <a href="https://aireceptionists.cc/a2p-10dlc">aireceptionists.cc/a2p-10dlc</a>.</p>
+  <table>
+    <thead><tr><th>TCR Fee / Rejection</th><th>Published Rate / Cause</th><th>Action</th></tr></thead>
+    <tbody>
+      <tr><td>Brand Registration (Standard / Sole Prop)</td><td>$4.50 one-time (up from $4.00 on Aug 1, 2025)</td><td>Match legal business name and EIN exactly to IRS CP 575 / 147C letter.</td></tr>
+      <tr><td>Secondary Brand Vetting</td><td>$15.00 one-time</td><td>Required for high-volume Standard brands to lift daily T-Mobile caps.</td></tr>
+      <tr><td>Low Volume Mixed Campaign</td><td>$15.00 vetting + $1.50/month</td><td>Best for local service businesses sending appointment texts (&lt;6,000/day).</td></tr>
+      <tr><td>Sole Proprietor Campaign</td><td>$15.00 vetting + $2.00/month</td><td>For US/CA businesses without an EIN (1 number, 1 campaign).</td></tr>
+      <tr><td>Toll-Free Verification (Alternative)</td><td>$0 TCR registration &amp; $0 monthly campaign fee</td><td>Often faster and cheaper for small teams sending missed-call text-backs.</td></tr>
+      <tr><td>Twilio Error 30034</td><td>Sending US SMS from an unregistered 10DLC number</td><td>Link the number to an approved campaign Messaging Service or switch to verified Toll-Free.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>3. US Business Phone Number Porting (11 Carriers)</h2>
+  <p>Full carrier-by-carrier CSR, account number, and PIN instructions at <a href="https://aireceptionists.cc/port-phone-number">aireceptionists.cc/port-phone-number</a>. To test an AI receptionist today without porting, use conditional call forwarding (<a href="https://aireceptionists.cc/call-forwarding">aireceptionists.cc/call-forwarding</a>).</p>
+  <table>
+    <thead><tr><th>Carrier Type</th><th>Carriers Covered</th><th>Typical Port Timeline</th></tr></thead>
+    <tbody>
+      <tr><td>Mobile Carriers</td><td>AT&amp;T Wireless &amp; Business (4d/14d PIN), Verizon Wireless &amp; Business (7d PIN, #PORT), T-Mobile &amp; Business (7d PIN)</td><td>Often 1 business day (single-line wireless); disable Account/Port Lock first</td></tr>
+      <tr><td>Cable / Landline</td><td>Comcast / Xfinity Business &amp; Voice (4-digit landline / 6-digit mobile PIN, 7d expiry)</td><td>1 to 2 weeks (exact CSR billing name and address required)</td></tr>
+      <tr><td>VoIP / Virtual</td><td>Google Voice personal ($3 unlock), Google Voice Workspace (Admin PIN), RingCentral (voicemail PIN), Dialpad (dialpad.com/portout), Grasshopper (Primary PIN), Vonage Business, Aircall (PIN 0000)</td><td>3 to 10 business days (never cancel old line until port completes)</td></tr>
+    </tbody>
+  </table>
+
+  <h2>4. Business On-Hold Messages &amp; Multilingual Voicemail Greetings</h2>
+  <table>
+    <thead><tr><th>Tool / Market</th><th>What You Get</th><th>Price vs Traditional Studios</th></tr></thead>
+    <tbody>
+      <tr><td><a href="https://aireceptionists.cc/on-hold-message-generator">US/EN On-Hold Message Studio</a></td><td>Custom script, natural voice, CC0 music bed, 8 kHz &amp; 16 kHz PBX WAV + MP3</td><td><strong>$29 once</strong> (vs $75 to $399 traditional studios)</td></tr>
+      <tr><td><a href="https://aireceptionists.cc/de/warteschleifen-ansage">DE Warteschleifen-Ansage (GEMA-frei)</a></td><td>German script, voice, CC0 GEMA-free music, 16 kHz WAV (FRITZ!Box, 3CX, Starface, Placetel)</td><td><strong>29 EUR once</strong> (vs 49 to 290 EUR studios + 215.40 EUR/yr GEMA)</td></tr>
+      <tr><td><a href="https://aireceptionists.cc/voicemail-greeting-generator">EN</a> &middot; <a href="https://aireceptionists.cc/es/mensaje-buzon-de-voz">ES</a> &middot; <a href="https://aireceptionists.cc/fr/message-repondeur-professionnel">FR</a> Voicemail Makers</td><td>Instant custom business voicemail greeting + MP3 &amp; PBX WAV download</td><td><strong>Free</strong></td></tr>
+    </tbody>
+  </table>
+</body>
+</html>

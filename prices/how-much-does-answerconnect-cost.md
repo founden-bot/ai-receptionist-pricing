@@ -20,7 +20,7 @@ What 300 calls a month cost at AnswerConnect cannot be worked out from its pages
 
 AnswerConnect says it offers no free trial: "There is no trial period available for new clients. However, with AnswerConnect you're never tied into a contract". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
-### Can I call AnswerConnect's AI receptionist before I buy?
+### Can I call AnswerConnect before I buy?
 
 Yes: AnswerConnect publishes a demo phone number on its site (answerconnect.com, read Nov 30, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
 
@@ -42,7 +42,7 @@ AnswerConnect names 12 trades on its own pages: dental offices, medical practice
 
 ### What are the alternatives to AnswerConnect?
 
-219 other AI receptionists and answering services serve the same trades or any small business. AnswerConnect alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+222 other AI receptionists and answering services serve the same trades or any small business. AnswerConnect alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -1,6 +1,14 @@
-# How much does Hazel cost? What it publishes, and who shows a price (December 2026)
+# How much does Hazel cost? Every published plan (December 2026)
 
-**Short answer.** Hazel is an AI receptionist. It does not publish its prices. Read on hazelhere.com, Dec 24, 2026.
+**Short answer.** Hazel is an AI receptionist. Its lowest published plan is $49 a month. Read on hazelhere.com, Dec 24, 2026.
+
+## Every plan
+
+| Plan | A month | Included | Each extra |
+| --- | ---: | --- | --- |
+| Starting plan | $49 | Not stated | Not stated |
+
+Prices read on [its own page](https://hazelhere.com/pricing), 2026-12-24.
 
 ## Closest ones with a price you can work out
 
@@ -16,6 +24,10 @@ What 300 calls a month cost at Hazel cannot be worked out from its pages. The 5 
 
 ## More about Hazel
 
+### How much does Hazel cost a year?
+
+Hazel's lowest published plan, Starting plan, is $49 a month, $588 a year. These are its published prices carried over twelve months (hazelhere.com, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
+
 ### Does Hazel have a free trial?
 
 The pages of Hazel we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
@@ -26,7 +38,7 @@ Yes: Hazel publishes a demo phone number on its site (hazelhere.com/try-it/walkt
 
 ### Is Hazel HIPAA compliant?
 
-Hazel says on its own pages that it does not sign a business associate agreement (BAA): "Use the Service to handle records subject to HIPAA without a separate Business Associate Agreement (we don't offer one by default)". A dental, medical or med spa practice whose calls carry patient information needs a receptionist that signs one. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Hazel says on its own pages that it does not sign a business associate agreement (BAA): "You agree not to: ... Use the Service to handle records subject to HIPAA without a separate Business Associate Agreement (we don't offer one by default)". A dental, medical or med spa practice whose calls carry patient information needs a receptionist that signs one. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### What does Hazel integrate with?
 
@@ -38,7 +50,7 @@ Hazel names one trade on its own pages: schools.
 
 ### What are the alternatives to Hazel?
 
-144 other AI receptionists and answering services serve the same trades. Hazel alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+147 other AI receptionists and answering services serve the same trades. Hazel alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

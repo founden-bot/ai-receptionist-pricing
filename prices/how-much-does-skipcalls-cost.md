@@ -1,6 +1,6 @@
 # How much does SkipCalls cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** SkipCalls is an AI receptionist. Its lowest published plan is $30 a month with 200 calls, and an extra minute costs from $0.19. 300 calls a month of about 3 minutes come to $50 a month on its published prices. Read on skipcalls.com, Dec 16, 2026.
+**Short answer.** SkipCalls is an AI receptionist. Its lowest published plan is $30 a month with 200 calls. 300 calls a month of about 3 minutes come to $50 a month on its published prices. Read on skipcalls.com, Dec 16, 2026.
 
 ## Every plan
 
@@ -42,13 +42,17 @@ The 3 that serve the most of the same trades and connect to the most of the same
 
 SkipCalls' lowest published plan, Starter, is $30 a month, $360 a year; billed annually it is $21 a month, $252 a year. At 300 calls a month of about 3 minutes it comes to $50 a month, $600 a year. These are its published prices carried over twelve months (skipcalls.com, read Dec 16, 2026); a plan change, an overage or a renewal price can change them.
 
+### Has SkipCalls raised its prices?
+
+Yes. Its lowest price was $19.99 a month on May 17, 2026 and is $29.99 a month (200 calls) today. In January it asked $99 for a whole year. A year costs $249.99 now. A page that says SkipCalls starts at $19.99 gives an earlier price, last seen on its own page on Aug 18, 2026. From dated copies of skipcalls.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 16, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is SkipCalls cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, SkipCalls' lowest plan comes to $50 a month on its published prices. Of the 98 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, RingReady, $39) and 95 cost more. Across every kind of product, 4 of 144 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than SkipCalls](https://aireceptionists.cc/receptionists/skipcalls/alternatives).
+At 300 calls a month of about 3 minutes, the plan of SkipCalls that costs least at that volume comes to $50 a month on its published prices. Of the 99 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, RingReady, $39) and 96 cost more. Across every kind of product for the same trades, 3 of 147 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than SkipCalls](https://aireceptionists.cc/receptionists/skipcalls/alternatives).
 
 ### Is SkipCalls or My AI Front Desk cheaper?
 
-At 300 calls a month of about 3 minutes, SkipCalls costs less: $50 a month against $274 for My AI Front Desk, on their published prices (read Dec 16, 2026 and Nov 30, 2026). At another volume the order can change. [My AI Front Desk vs SkipCalls, side by side](https://aireceptionists.cc/compare/my-ai-front-desk-vs-skipcalls).
+At 300 calls a month of about 3 minutes, SkipCalls costs less: $50 a month against $264 for My AI Front Desk, on their published prices (read Dec 16, 2026 and Nov 30, 2026). At another volume the order can change. [My AI Front Desk vs SkipCalls, side by side](https://aireceptionists.cc/compare/my-ai-front-desk-vs-skipcalls).
 
 ### Is SkipCalls or Dialzara cheaper?
 
@@ -84,7 +88,7 @@ SkipCalls names 28 trades on its own pages: dental offices, HVAC contractors, pl
 
 ### What are the alternatives to SkipCalls?
 
-245 other AI receptionists and answering services serve the same trades or any small business. SkipCalls alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+248 other AI receptionists and answering services serve the same trades or any small business. SkipCalls alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

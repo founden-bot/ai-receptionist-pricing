@@ -1,6 +1,6 @@
 # How much does Go Answer cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Go Answer is an AI receptionist backed by human receptionists. It has a free plan with 25 calls, and an extra minute costs from $0.35. 300 calls a month of about 3 minutes come to $299 a month on its published prices. Read on goanswer.io, Dec 8, 2026.
+**Short answer.** Go Answer is an AI receptionist backed by human receptionists. It has a free plan with 25 calls, and an extra call on it costs $2.50. 300 calls a month of about 3 minutes come to $299 a month on its published prices. Read on goanswer.io, Dec 8, 2026.
 
 ## Every plan
 
@@ -10,6 +10,14 @@
 | Virtual Receptionist 50 (live) | $120 | 50 minutes | $2 a minute |
 | Virtual Receptionist 100 (live) | $175 | 100 minutes | $1.75 a minute |
 | Virtual Receptionist 200 (live) | $300 | 200 minutes | $1.75 a minute |
+| Virtual Receptionist 300 (live) | $345 | 300 minutes | $1.50 a minute |
+| Virtual Receptionist 500 (live) | $550 | 500 minutes | $1.50 a minute |
+| Virtual Receptionist 750 (live) | $825 | 750 minutes | $1.50 a minute |
+| Virtual Receptionist 1000 (live) | $1,100 | 1,000 minutes | $1.50 a minute |
+| Virtual Receptionist 1700 (live) | $1,870 | 1,700 minutes | $1.40 a minute |
+| Virtual Receptionist 2500 (live) | $2,750 | 2,500 minutes | $1.25 a minute |
+| Virtual Receptionist 5000 (live) | $5,500 | 5,000 minutes | $1.25 a minute |
+| Virtual Receptionist 10000 (live) | $11,000 | 10,000 minutes | $1.25 a minute |
 | Free (AI receptionist) | $0 | 25 calls | $2.50 a call |
 | Starter (AI receptionist) | $49 | 100 minutes | $0.60 a minute |
 | Growth (AI receptionist) | $149 | 400 minutes | $0.45 a minute |
@@ -37,9 +45,13 @@ The one that serves the most of the same trades and connect to the most of the s
 
 ## More about Go Answer
 
+### Has Go Answer raised its prices?
+
+Its plans changed. Two smaller plans were added under the $175 one. The others kept their prices. The lowest price of its live receptionists was $175 a month (100 minutes) on Jan 13, 2026 and is $75 a month (30 minutes) today. From dated copies of goanswer.io/live-receptionist/pricing in the Common Crawl web archive and its prices as we read them on Dec 8, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+
 ### Is Go Answer cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, Go Answer's lowest plan comes to $299 a month on its published prices. Of the 6 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, ReceptionHQ, $270) and 5 cost more. Across every kind of product, 70 of 128 cost less, the lowest Millis AI, a platform for building your own AI voice agent, at $18. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Go Answer](https://aireceptionists.cc/receptionists/go-answer/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Go Answer that costs least at that volume comes to $299 a month on its published prices. Of the 6 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, ReceptionHQ, $270) and 5 cost more. Across every kind of product for the same trades, 72 of 131 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Go Answer](https://aireceptionists.cc/receptionists/go-answer/alternatives).
 
 ### Is Go Answer or AgentZap cheaper?
 
@@ -71,7 +83,7 @@ Go Answer names 9 trades on its own pages: dental offices, medical practices, HV
 
 ### What are the alternatives to Go Answer?
 
-216 other AI receptionists and answering services serve the same trades or any small business. Go Answer alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+219 other AI receptionists and answering services serve the same trades or any small business. Go Answer alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 
