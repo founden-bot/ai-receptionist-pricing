@@ -1,0 +1,771 @@
+{
+  "published_utc": "2026-12-26",
+  "source": "https://aireceptionists.cc",
+  "license": "CC-BY-4.0",
+  "verticals": [
+    {
+      "slug": "dental-offices",
+      "label": "Dental Offices",
+      "spike_title": "January Insurance-Reset Call Spike",
+      "typical_monthly_missed_call_loss_usd": 23187,
+      "verified_300_call_range_usd": [
+        89,
+        1348
+      ],
+      "hipaa_required": true,
+      "crm_focus": [
+        "Dentrix",
+        "Open Dental",
+        "Eaglesoft",
+        "Weave"
+      ],
+      "live_comparison_url": "https://aireceptionists.cc/for/dental-offices",
+      "roi_calculator_url": "https://aireceptionists.cc/missed-call-calculator/dental-offices",
+      "top_providers": [
+        {
+          "name": "Newo.ai",
+          "slug": "newo-ai",
+          "starts_at_usd": 299,
+          "est_300_calls_usd": 449,
+          "hipaa_baa": "Yes (BAA)",
+          "integrations": [
+            "Open Dental",
+            "Dentrix",
+            "Dentrix Ascend",
+            "Eaglesoft",
+            "OrthoTrac"
+          ]
+        },
+        {
+          "name": "Nextiva XBert",
+          "slug": "nextiva",
+          "starts_at_usd": 15,
+          "est_300_calls_usd": 298,
+          "hipaa_baa": "Yes (BAA)",
+          "integrations": [
+            "Google Calendar",
+            "Calendly",
+            "Cal.com",
+            "Housecall Pro",
+            "Zoho CRM"
+          ]
+        },
+        {
+          "name": "MedReception AI",
+          "slug": "medreception-ai",
+          "starts_at_usd": 299,
+          "est_300_calls_usd": 679,
+          "hipaa_baa": "Yes (BAA)",
+          "integrations": [
+            "ModMed",
+            "eClinicalWorks",
+            "athenahealth",
+            "Elation Health",
+            "Tebra"
+          ]
+        },
+        {
+          "name": "CallSphere",
+          "slug": "callsphere",
+          "starts_at_usd": 19,
+          "est_300_calls_usd": 154,
+          "hipaa_baa": "Yes (BAA)",
+          "integrations": [
+            "SimplePractice",
+            "ServiceTitan",
+            "Square",
+            "Google Calendar",
+            "Calendly"
+          ]
+        },
+        {
+          "name": "OrangeChat",
+          "slug": "orangechat",
+          "starts_at_usd": 49,
+          "est_300_calls_usd": 149,
+          "hipaa_baa": "Yes (BAA)",
+          "integrations": [
+            "Google Calendar"
+          ]
+        },
+        {
+          "name": "Ruby",
+          "slug": "ruby",
+          "starts_at_usd": 143,
+          "est_300_calls_usd": null,
+          "hipaa_baa": "Yes (BAA)",
+          "integrations": [
+            "Clio",
+            "Zapier",
+            "Calendly",
+            "Google Calendar",
+            "FieldPulse"
+          ]
+        },
+        {
+          "name": "Abby Connect",
+          "slug": "abby-connect",
+          "starts_at_usd": 164,
+          "est_300_calls_usd": 1348,
+          "hipaa_baa": "Yes (BAA)",
+          "integrations": [
+            "Clio",
+            "Lawmatics",
+            "MyCase",
+            "PracticePanther",
+            "Smokeball"
+          ]
+        },
+        {
+          "name": "AutomateNexus Voice",
+          "slug": "automatenexus-voice",
+          "starts_at_usd": 49,
+          "est_300_calls_usd": 89,
+          "hipaa_baa": "Yes (BAA)",
+          "integrations": [
+            "Google Calendar",
+            "HubSpot",
+            "Salesforce",
+            "GoHighLevel",
+            "Zapier"
+          ]
+        },
+        {
+          "name": "Allo AI Receptionist",
+          "slug": "allo",
+          "starts_at_usd": 45,
+          "est_300_calls_usd": 90,
+          "hipaa_baa": "Yes (BAA)",
+          "integrations": [
+            "Clio",
+            "JobNimbus",
+            "Zapier",
+            "AgencyZoom",
+            "Dentrix"
+          ]
+        },
+        {
+          "name": "Goodcall",
+          "slug": "goodcall",
+          "starts_at_usd": 79,
+          "est_300_calls_usd": 129,
+          "hipaa_baa": "Yes (BAA)",
+          "integrations": [
+            "Google Calendar",
+            "Google Sheets",
+            "GoHighLevel",
+            "Zapier",
+            "Dentrix"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "hvac",
+      "label": "HVAC Contractors",
+      "spike_title": "January Freeze & 2am No-Heat Emergency Spike",
+      "typical_monthly_missed_call_loss_usd": 24768,
+      "verified_300_call_range_usd": [
+        69,
+        587
+      ],
+      "hipaa_required": false,
+      "crm_focus": [
+        "ServiceTitan",
+        "Housecall Pro",
+        "Jobber",
+        "Workiz"
+      ],
+      "live_comparison_url": "https://aireceptionists.cc/for/hvac",
+      "roi_calculator_url": "https://aireceptionists.cc/missed-call-calculator/hvac",
+      "top_providers": [
+        {
+          "name": "Call Crew",
+          "slug": "call-crew",
+          "starts_at_usd": 497,
+          "est_300_calls_usd": 497,
+          "hipaa_baa": "Verify",
+          "integrations": [
+            "ServiceTitan",
+            "Housecall Pro",
+            "Jobber",
+            "Workiz",
+            "Service Fusion"
+          ]
+        },
+        {
+          "name": "MairyAI",
+          "slug": "mairyai",
+          "starts_at_usd": 199,
+          "est_300_calls_usd": 379,
+          "hipaa_baa": "No",
+          "integrations": [
+            "Google Calendar",
+            "Microsoft Outlook",
+            "HubSpot",
+            "Salesforce"
+          ]
+        },
+        {
+          "name": "NextPhone",
+          "slug": "nextphone",
+          "starts_at_usd": 199,
+          "est_300_calls_usd": 199,
+          "hipaa_baa": "No",
+          "integrations": [
+            "Google Calendar",
+            "Clio",
+            "HubSpot",
+            "Zapier",
+            "Jobber"
+          ]
+        },
+        {
+          "name": "CallSetter AI",
+          "slug": "callsetter-ai",
+          "starts_at_usd": 497,
+          "est_300_calls_usd": 587,
+          "hipaa_baa": "Verify",
+          "integrations": []
+        },
+        {
+          "name": "Aira",
+          "slug": "aira",
+          "starts_at_usd": 25,
+          "est_300_calls_usd": 160,
+          "hipaa_baa": "No",
+          "integrations": [
+            "ServiceTitan",
+            "Housecall Pro",
+            "Jobber",
+            "AccuLynx",
+            "FieldEdge"
+          ]
+        },
+        {
+          "name": "MooseCRM",
+          "slug": "moosecrm",
+          "starts_at_usd": 5,
+          "est_300_calls_usd": 69,
+          "hipaa_baa": "Verify",
+          "integrations": [
+            "Zapier",
+            "Make",
+            "Google Sheets"
+          ]
+        },
+        {
+          "name": "Nextiva XBert",
+          "slug": "nextiva",
+          "starts_at_usd": 15,
+          "est_300_calls_usd": 298,
+          "hipaa_baa": "Yes (BAA)",
+          "integrations": [
+            "Google Calendar",
+            "Calendly",
+            "Cal.com",
+            "Housecall Pro",
+            "Zoho CRM"
+          ]
+        },
+        {
+          "name": "Convocore",
+          "slug": "convocore",
+          "starts_at_usd": 99,
+          "est_300_calls_usd": 182,
+          "hipaa_baa": "No",
+          "integrations": [
+            "Google Calendar",
+            "Microsoft Outlook",
+            "Calendly",
+            "HubSpot",
+            "Zapier"
+          ]
+        },
+        {
+          "name": "CallSphere",
+          "slug": "callsphere",
+          "starts_at_usd": 19,
+          "est_300_calls_usd": 154,
+          "hipaa_baa": "Yes (BAA)",
+          "integrations": [
+            "SimplePractice",
+            "ServiceTitan",
+            "Square",
+            "Google Calendar",
+            "Calendly"
+          ]
+        },
+        {
+          "name": "OnCrew",
+          "slug": "oncrew",
+          "starts_at_usd": 49,
+          "est_300_calls_usd": 149,
+          "hipaa_baa": "No",
+          "integrations": [
+            "Google Calendar",
+            "Cal.com",
+            "Housecall Pro",
+            "Jobber",
+            "ServiceTitan"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "plumbers",
+      "label": "Plumbing Contractors",
+      "spike_title": "January Burst-Pipe & After-Hours Dispatch Spike",
+      "typical_monthly_missed_call_loss_usd": 20005,
+      "verified_300_call_range_usd": [
+        69,
+        587
+      ],
+      "hipaa_required": false,
+      "crm_focus": [
+        "ServiceTitan",
+        "Housecall Pro",
+        "Jobber",
+        "Workiz"
+      ],
+      "live_comparison_url": "https://aireceptionists.cc/for/plumbers",
+      "roi_calculator_url": "https://aireceptionists.cc/missed-call-calculator/plumbers",
+      "top_providers": [
+        {
+          "name": "Call Crew",
+          "slug": "call-crew",
+          "starts_at_usd": 497,
+          "est_300_calls_usd": 497,
+          "hipaa_baa": "Verify",
+          "integrations": [
+            "ServiceTitan",
+            "Housecall Pro",
+            "Jobber",
+            "Workiz",
+            "Service Fusion"
+          ]
+        },
+        {
+          "name": "MairyAI",
+          "slug": "mairyai",
+          "starts_at_usd": 199,
+          "est_300_calls_usd": 379,
+          "hipaa_baa": "No",
+          "integrations": [
+            "Google Calendar",
+            "Microsoft Outlook",
+            "HubSpot",
+            "Salesforce"
+          ]
+        },
+        {
+          "name": "NextPhone",
+          "slug": "nextphone",
+          "starts_at_usd": 199,
+          "est_300_calls_usd": 199,
+          "hipaa_baa": "No",
+          "integrations": [
+            "Google Calendar",
+            "Clio",
+            "HubSpot",
+            "Zapier",
+            "Jobber"
+          ]
+        },
+        {
+          "name": "CallSetter AI",
+          "slug": "callsetter-ai",
+          "starts_at_usd": 497,
+          "est_300_calls_usd": 587,
+          "hipaa_baa": "Verify",
+          "integrations": []
+        },
+        {
+          "name": "MooseCRM",
+          "slug": "moosecrm",
+          "starts_at_usd": 5,
+          "est_300_calls_usd": 69,
+          "hipaa_baa": "Verify",
+          "integrations": [
+            "Zapier",
+            "Make",
+            "Google Sheets"
+          ]
+        },
+        {
+          "name": "Nextiva XBert",
+          "slug": "nextiva",
+          "starts_at_usd": 15,
+          "est_300_calls_usd": 298,
+          "hipaa_baa": "Yes (BAA)",
+          "integrations": [
+            "Google Calendar",
+            "Calendly",
+            "Cal.com",
+            "Housecall Pro",
+            "Zoho CRM"
+          ]
+        },
+        {
+          "name": "Convocore",
+          "slug": "convocore",
+          "starts_at_usd": 99,
+          "est_300_calls_usd": 182,
+          "hipaa_baa": "No",
+          "integrations": [
+            "Google Calendar",
+            "Microsoft Outlook",
+            "Calendly",
+            "HubSpot",
+            "Zapier"
+          ]
+        },
+        {
+          "name": "OnCrew",
+          "slug": "oncrew",
+          "starts_at_usd": 49,
+          "est_300_calls_usd": 149,
+          "hipaa_baa": "No",
+          "integrations": [
+            "Google Calendar",
+            "Cal.com",
+            "Housecall Pro",
+            "Jobber",
+            "ServiceTitan"
+          ]
+        },
+        {
+          "name": "QuoteIQ",
+          "slug": "quoteiq",
+          "starts_at_usd": 30,
+          "est_300_calls_usd": null,
+          "hipaa_baa": "Verify",
+          "integrations": [
+            "Google Calendar",
+            "QuickBooks"
+          ]
+        },
+        {
+          "name": "OrangeChat",
+          "slug": "orangechat",
+          "starts_at_usd": 49,
+          "est_300_calls_usd": 149,
+          "hipaa_baa": "Yes (BAA)",
+          "integrations": [
+            "Google Calendar"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "law-firms",
+      "label": "Solo & Small Law Firms",
+      "spike_title": "January New-Year Legal Intake & Retainer Spike",
+      "typical_monthly_missed_call_loss_usd": 28578,
+      "verified_300_call_range_usd": [
+        69,
+        587
+      ],
+      "hipaa_required": false,
+      "crm_focus": [
+        "Clio",
+        "MyCase",
+        "Lawmatics",
+        "Filevine"
+      ],
+      "live_comparison_url": "https://aireceptionists.cc/for/law-firms",
+      "roi_calculator_url": "https://aireceptionists.cc/missed-call-calculator/law-firms",
+      "top_providers": [
+        {
+          "name": "NextPhone",
+          "slug": "nextphone",
+          "starts_at_usd": 199,
+          "est_300_calls_usd": 199,
+          "hipaa_baa": "No",
+          "integrations": [
+            "Google Calendar",
+            "Clio",
+            "HubSpot",
+            "Zapier",
+            "Jobber"
+          ]
+        },
+        {
+          "name": "CallSetter AI",
+          "slug": "callsetter-ai",
+          "starts_at_usd": 497,
+          "est_300_calls_usd": 587,
+          "hipaa_baa": "Verify",
+          "integrations": []
+        },
+        {
+          "name": "Aira",
+          "slug": "aira",
+          "starts_at_usd": 25,
+          "est_300_calls_usd": 160,
+          "hipaa_baa": "No",
+          "integrations": [
+            "ServiceTitan",
+            "Housecall Pro",
+            "Jobber",
+            "AccuLynx",
+            "FieldEdge"
+          ]
+        },
+        {
+          "name": "MooseCRM",
+          "slug": "moosecrm",
+          "starts_at_usd": 5,
+          "est_300_calls_usd": 69,
+          "hipaa_baa": "Verify",
+          "integrations": [
+            "Zapier",
+            "Make",
+            "Google Sheets"
+          ]
+        },
+        {
+          "name": "Aloware",
+          "slug": "aloware",
+          "starts_at_usd": 40,
+          "est_300_calls_usd": 449,
+          "hipaa_baa": "Verify",
+          "integrations": [
+            "HubSpot",
+            "Salesforce",
+            "Pipedrive",
+            "GoHighLevel",
+            "Zoho CRM"
+          ]
+        },
+        {
+          "name": "Nextiva XBert",
+          "slug": "nextiva",
+          "starts_at_usd": 15,
+          "est_300_calls_usd": 298,
+          "hipaa_baa": "Yes (BAA)",
+          "integrations": [
+            "Google Calendar",
+            "Calendly",
+            "Cal.com",
+            "Housecall Pro",
+            "Zoho CRM"
+          ]
+        },
+        {
+          "name": "Convocore",
+          "slug": "convocore",
+          "starts_at_usd": 99,
+          "est_300_calls_usd": 182,
+          "hipaa_baa": "No",
+          "integrations": [
+            "Google Calendar",
+            "Microsoft Outlook",
+            "Calendly",
+            "HubSpot",
+            "Zapier"
+          ]
+        },
+        {
+          "name": "CallSphere",
+          "slug": "callsphere",
+          "starts_at_usd": 19,
+          "est_300_calls_usd": 154,
+          "hipaa_baa": "Yes (BAA)",
+          "integrations": [
+            "SimplePractice",
+            "ServiceTitan",
+            "Square",
+            "Google Calendar",
+            "Calendly"
+          ]
+        },
+        {
+          "name": "Zeeg",
+          "slug": "zeeg",
+          "starts_at_usd": 59,
+          "est_300_calls_usd": 157,
+          "hipaa_baa": "Verify",
+          "integrations": [
+            "Google Calendar",
+            "Microsoft Outlook",
+            "HubSpot",
+            "Pipedrive",
+            "Salesforce"
+          ]
+        },
+        {
+          "name": "Bigly Sales",
+          "slug": "bigly-sales",
+          "starts_at_usd": 99,
+          "est_300_calls_usd": 179,
+          "hipaa_baa": "Verify",
+          "integrations": [
+            "HubSpot",
+            "Salesforce",
+            "GoHighLevel",
+            "Pipedrive",
+            "Follow Up Boss"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "med-spas",
+      "label": "MedSpas & Aesthetic Clinics",
+      "spike_title": "January New-Year Consult & Package Booking Spike",
+      "typical_monthly_missed_call_loss_usd": 19745,
+      "verified_300_call_range_usd": [
+        90,
+        1348
+      ],
+      "hipaa_required": true,
+      "crm_focus": [
+        "Mindbody",
+        "Boulevard",
+        "Jane App",
+        "Vagaro"
+      ],
+      "live_comparison_url": "https://aireceptionists.cc/for/med-spas",
+      "roi_calculator_url": "https://aireceptionists.cc/missed-call-calculator/med-spas",
+      "top_providers": [
+        {
+          "name": "MedReception AI",
+          "slug": "medreception-ai",
+          "starts_at_usd": 299,
+          "est_300_calls_usd": 679,
+          "hipaa_baa": "Yes (BAA)",
+          "integrations": [
+            "ModMed",
+            "eClinicalWorks",
+            "athenahealth",
+            "Elation Health",
+            "Tebra"
+          ]
+        },
+        {
+          "name": "Abby Connect",
+          "slug": "abby-connect",
+          "starts_at_usd": 164,
+          "est_300_calls_usd": 1348,
+          "hipaa_baa": "Yes (BAA)",
+          "integrations": [
+            "Clio",
+            "Lawmatics",
+            "MyCase",
+            "PracticePanther",
+            "Smokeball"
+          ]
+        },
+        {
+          "name": "Allo AI Receptionist",
+          "slug": "allo",
+          "starts_at_usd": 45,
+          "est_300_calls_usd": 90,
+          "hipaa_baa": "Yes (BAA)",
+          "integrations": [
+            "Clio",
+            "JobNimbus",
+            "Zapier",
+            "AgencyZoom",
+            "Dentrix"
+          ]
+        },
+        {
+          "name": "Goodcall",
+          "slug": "goodcall",
+          "starts_at_usd": 79,
+          "est_300_calls_usd": 129,
+          "hipaa_baa": "Yes (BAA)",
+          "integrations": [
+            "Google Calendar",
+            "Google Sheets",
+            "GoHighLevel",
+            "Zapier",
+            "Dentrix"
+          ]
+        },
+        {
+          "name": "Newo.ai",
+          "slug": "newo-ai",
+          "starts_at_usd": 299,
+          "est_300_calls_usd": 449,
+          "hipaa_baa": "Yes (BAA)",
+          "integrations": [
+            "Open Dental",
+            "Dentrix",
+            "Dentrix Ascend",
+            "Eaglesoft",
+            "OrthoTrac"
+          ]
+        },
+        {
+          "name": "Botpress Voice",
+          "slug": "botpress",
+          "starts_at_usd": 189,
+          "est_300_calls_usd": null,
+          "hipaa_baa": "Yes (BAA)",
+          "integrations": [
+            "HubSpot",
+            "Salesforce",
+            "Google Calendar",
+            "Calendly",
+            "Cal.com"
+          ]
+        },
+        {
+          "name": "Nextiva XBert",
+          "slug": "nextiva",
+          "starts_at_usd": 15,
+          "est_300_calls_usd": 298,
+          "hipaa_baa": "Yes (BAA)",
+          "integrations": [
+            "Google Calendar",
+            "Calendly",
+            "Cal.com",
+            "Housecall Pro",
+            "Zoho CRM"
+          ]
+        },
+        {
+          "name": "CallSphere",
+          "slug": "callsphere",
+          "starts_at_usd": 19,
+          "est_300_calls_usd": 154,
+          "hipaa_baa": "Yes (BAA)",
+          "integrations": [
+            "SimplePractice",
+            "ServiceTitan",
+            "Square",
+            "Google Calendar",
+            "Calendly"
+          ]
+        },
+        {
+          "name": "Intercom Fin Voice",
+          "slug": "intercom",
+          "starts_at_usd": 39,
+          "est_300_calls_usd": 598,
+          "hipaa_baa": "Yes (BAA)",
+          "integrations": [
+            "Salesforce",
+            "HubSpot",
+            "Zendesk",
+            "Slack",
+            "Cal.com"
+          ]
+        },
+        {
+          "name": "OrangeChat",
+          "slug": "orangechat",
+          "starts_at_usd": 49,
+          "est_300_calls_usd": 149,
+          "hipaa_baa": "Yes (BAA)",
+          "integrations": [
+            "Google Calendar"
+          ]
+        }
+      ]
+    }
+  ]
+}
