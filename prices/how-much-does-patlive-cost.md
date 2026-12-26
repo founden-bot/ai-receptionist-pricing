@@ -70,7 +70,7 @@ Yes: PATLive states a 14-day free trial, and its plans then start at $49 a month
 
 ### Is PATLive HIPAA compliant?
 
-PATLive calls itself HIPAA compliant, but the pages we read do not say it signs a business associate agreement (BAA). As we read it: "PATLive is capable of supporting HIPAA-compliant use of its Services; however, HIPAA coverage is not enabled by default". Ask for the BAA in writing, and which plan it comes with, before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+PATLive says on its own pages that it signs a business associate agreement (BAA). As we read it: "You must first enter into a separate, written Business Associate Agreement (“BAA”) with PATLive". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does PATLive handle emergency calls?
 

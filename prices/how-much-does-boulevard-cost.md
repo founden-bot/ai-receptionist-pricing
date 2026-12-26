@@ -38,7 +38,7 @@ The pages of Boulevard AI Receptionist we read do not mention a free trial. [Eve
 
 ### Is Boulevard AI Receptionist HIPAA compliant?
 
-The pages of Boulevard AI Receptionist we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Boulevard AI Receptionist says on its own pages that it signs a business associate agreement (BAA). As we read it: "And yes, we will of course sign a business associate agreement upon request". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### What does Boulevard AI Receptionist integrate with?
 

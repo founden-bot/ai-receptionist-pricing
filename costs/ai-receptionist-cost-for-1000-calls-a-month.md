@@ -12,15 +12,15 @@ With an AI receptionist, 1,000 calls of about 3 minutes cost from $39 a month (R
 | Texts the caller | $39 (RingReady) | 76 |
 | Those three on one plan | $70 (Clara) | 62 |
 | Answers in Spanish | $39 (RingReady) | 56 |
-| Signs a HIPAA agreement (BAA) | $140 (Allo AI Receptionist) | 18 |
+| Signs a HIPAA agreement (BAA) | $140 (Allo AI Receptionist) | 24 |
 
 ## 1,000 calls a month, by business
 
 | Business | Lowest bill | At | Middle bill |
 | --- | ---: | --- | ---: |
-| Dental offices (BAA signed) | $140 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $559 |
-| Medical practices (BAA signed) | $140 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $719 |
-| Med spas (BAA signed) | $140 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $398 |
+| Dental offices (BAA signed) | $140 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $649 |
+| Medical practices (BAA signed) | $140 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $805 |
+| Med spas (BAA signed) | $140 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $500 |
 | Law firms | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $531 |
 | HVAC contractors | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $590 |
 | Plumbers | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $600 |

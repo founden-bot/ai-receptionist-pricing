@@ -60,7 +60,7 @@ VantaWeb says it offers no free trial: "There is no free trial". [Every AI recep
 
 ### Is VantaWeb HIPAA compliant?
 
-The pages of VantaWeb we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+VantaWeb says on its own pages that it does not sign a business associate agreement (BAA): "VantaWeb is not currently offered for PHI or HIPAA-regulated workflows and does not execute Business Associate Agreements on any account". A dental, medical or med spa practice whose calls carry patient information needs a receptionist that signs one. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does VantaWeb handle emergency calls?
 

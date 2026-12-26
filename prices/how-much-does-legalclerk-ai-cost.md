@@ -61,7 +61,7 @@ Yes: LegalClerk.ai states a 7-day free trial, and its plans then start at $400 a
 
 ### Is LegalClerk.ai HIPAA compliant?
 
-LegalClerk.ai calls itself HIPAA compliant, but the pages we read do not say it signs a business associate agreement (BAA). As we read it: "HIPAA & ABA-compliant". Ask for the BAA in writing, and which plan it comes with, before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+LegalClerk.ai says on its own pages that it signs a business associate agreement (BAA). As we read it: "LegalClerk.ai is proud to offer BAAs to all our law firm clients". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### What does LegalClerk.ai integrate with?
 

@@ -30,7 +30,7 @@ Synthflow says it offers no free trial: "It has no free plan or trial". [Every A
 
 ### Is Synthflow HIPAA compliant?
 
-Synthflow calls itself HIPAA compliant, but the pages we read do not say it signs a business associate agreement (BAA). As we read it: "HIPAA (self-attested)". Ask for the BAA in writing, and which plan it comes with, before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Synthflow says on its own pages that it signs a business associate agreement (BAA). As we read it: "Synthflow signs a BAA on request". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does Synthflow handle emergency calls?
 

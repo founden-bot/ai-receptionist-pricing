@@ -61,7 +61,7 @@ VoiceAI Connect's site has a demo you can listen to or talk to (myvoiceaiconnect
 
 ### Is VoiceAI Connect HIPAA compliant?
 
-The pages of VoiceAI Connect we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+VoiceAI Connect says on its own pages that it does not sign a business associate agreement (BAA): "VoiceAI Connect is not set up to handle protected health information under HIPAA, and we don’t sign BAAs, so it isn’t the right fit for a practice that needs either". A dental, medical or med spa practice whose calls carry patient information needs a receptionist that signs one. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does VoiceAI Connect handle emergency calls?
 

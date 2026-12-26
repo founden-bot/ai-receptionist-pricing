@@ -56,7 +56,7 @@ Gail's pages state no free trial of a set length. What they say about trying it:
 
 ### Is Gail HIPAA compliant?
 
-The pages of Gail we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Gail says on its own pages that it signs a business associate agreement (BAA). As we read it: "These standard Business Associate Agreement terms are published for transparency and incorporation by reference. This BAA applies only when mutually executed in writing". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### What does Gail integrate with?
 

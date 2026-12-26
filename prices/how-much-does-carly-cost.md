@@ -38,7 +38,7 @@ Yes: Carly publishes a demo phone number on its site (usecarly.com, read Dec 24,
 
 ### Is Carly HIPAA compliant?
 
-The pages of Carly we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Carly says on its own pages that it signs a business associate agreement (BAA). As we read it: "Is Carly HIPAA compliant? Yes, for Carly’s calls, texts and email. HIPAA coverage starts once your practice signs a BAA with us". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### What does Carly integrate with?
 

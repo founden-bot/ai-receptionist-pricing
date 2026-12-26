@@ -4,9 +4,9 @@ US dollars a month. Each cell is the lowest published bill and whose it is, then
 
 | Business | 100 calls | 300 calls | 500 calls | 1,000 calls |
 |---|---|---|---|---|
-| [Dental offices](https://aireceptionists.cc/cost/dental-offices) | $49 (AutomateNexus Voice), middle $200 | $89 (AutomateNexus Voice), middle $296 | $140 (Allo AI Receptionist), middle $375 | $140 (Allo AI Receptionist), middle $559 |
-| [Medical practices](https://aireceptionists.cc/cost/medical-practices) | $49 (AutomateNexus Voice), middle $173 | $89 (AutomateNexus Voice), middle $278 | $140 (Allo AI Receptionist), middle $382 | $140 (Allo AI Receptionist), middle $719 |
-| [Med spas](https://aireceptionists.cc/cost/med-spas) | $64 (CallSphere), middle $218 | $140 (Allo AI Receptionist), middle $271 | $140 (Allo AI Receptionist), middle $278 | $140 (Allo AI Receptionist), middle $398 |
+| [Dental offices](https://aireceptionists.cc/cost/dental-offices) | $49 (AutomateNexus Voice), middle $197 | $89 (AutomateNexus Voice), middle $299 | $140 (Allo AI Receptionist), middle $399 | $140 (Allo AI Receptionist), middle $649 |
+| [Medical practices](https://aireceptionists.cc/cost/medical-practices) | $49 (AutomateNexus Voice), middle $175 | $89 (AutomateNexus Voice), middle $296 | $140 (Allo AI Receptionist), middle $430 | $140 (Allo AI Receptionist), middle $805 |
+| [Med spas](https://aireceptionists.cc/cost/med-spas) | $64 (CallSphere), middle $200 | $140 (Allo AI Receptionist), middle $297 | $140 (Allo AI Receptionist), middle $414 | $140 (Allo AI Receptionist), middle $500 |
 | [Law firms](https://aireceptionists.cc/cost/law-firms) | $30 (SkipCalls), middle $107 | $39 (RingReady), middle $215 | $39 (RingReady), middle $300 | $39 (RingReady), middle $531 |
 | [HVAC contractors](https://aireceptionists.cc/cost/hvac) | $30 (SkipCalls), middle $129 | $39 (RingReady), middle $257 | $39 (RingReady), middle $342 | $39 (RingReady), middle $590 |
 | [Plumbers](https://aireceptionists.cc/cost/plumbers) | $30 (SkipCalls), middle $122 | $39 (RingReady), middle $259 | $39 (RingReady), middle $339 | $39 (RingReady), middle $600 |

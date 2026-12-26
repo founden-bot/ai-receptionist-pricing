@@ -62,7 +62,7 @@ The pages of SEEB AI we read do not mention a free trial. [Every AI receptionist
 
 ### Is SEEB AI HIPAA compliant?
 
-The pages of SEEB AI we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+SEEB AI says on its own pages that it signs a business associate agreement (BAA). As we read it: "HIPAA-ready, BAA available". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### What does SEEB AI integrate with?
 

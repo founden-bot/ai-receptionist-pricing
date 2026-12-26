@@ -26,7 +26,7 @@ Yes: OpenCall.ai publishes a demo phone number on its site (opencall.ai/demo, re
 
 ### Is OpenCall.ai HIPAA compliant?
 
-OpenCall.ai calls itself HIPAA compliant, but the pages we read do not say it signs a business associate agreement (BAA). As we read it: "OpenCall is HIPAA-compliant and never trains on your patient data". Ask for the BAA in writing, and which plan it comes with, before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+OpenCall.ai says on its own pages that it signs a business associate agreement (BAA). As we read it: "OpenCall is HIPAA compliant with AES-256 encryption at rest, TLS in transit, role-based access, full audit trails, and a BAA included". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does OpenCall.ai handle emergency calls?
 

@@ -67,7 +67,7 @@ Intercom Fin Voice's site has a demo you can listen to or talk to (fin.ai/voice,
 
 ### Is Intercom Fin Voice HIPAA compliant?
 
-Intercom Fin Voice calls itself HIPAA compliant, but the pages we read do not say it signs a business associate agreement (BAA). As we read it: "Intercom supports GDPR and CCPA compliance, and HIPAA on the Expert plan". Ask for the BAA in writing, and which plan it comes with, before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Intercom Fin Voice says on its own pages that it signs a business associate agreement (BAA), on its Expert plan only. As we read it: "We can now enter into Business Associate Agreements with businesses in the healthcare industry". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### What does Intercom Fin Voice integrate with?
 

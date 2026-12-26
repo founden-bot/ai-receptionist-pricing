@@ -67,7 +67,7 @@ Go Answer has a plan that costs nothing a month or starts you with free credits,
 
 ### Is Go Answer HIPAA compliant?
 
-Go Answer calls itself HIPAA compliant, but the pages we read do not say it signs a business associate agreement (BAA). As we read it: "Agents trained to handle PHI in alignment with HIPAA requirements". Ask for the BAA in writing, and which plan it comes with, before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Go Answer says on its own pages that it signs a business associate agreement (BAA). As we read it: "HIPAA-ready: we sign BAAs, apply Security Rule controls, and treat audio/transcripts as ePHI". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does Go Answer handle emergency calls?
 

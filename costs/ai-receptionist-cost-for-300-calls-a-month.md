@@ -12,15 +12,15 @@ With an AI receptionist, 300 calls of about 3 minutes cost from $39 a month (Rin
 | Texts the caller | $39 (RingReady) | 87 |
 | Those three on one plan | $50 (SkipCalls) | 73 |
 | Answers in Spanish | $39 (RingReady) | 64 |
-| Signs a HIPAA agreement (BAA) | $89 (AutomateNexus Voice) | 19 |
+| Signs a HIPAA agreement (BAA) | $89 (AutomateNexus Voice) | 25 |
 
 ## 300 calls a month, by business
 
 | Business | Lowest bill | At | Middle bill |
 | --- | ---: | --- | ---: |
-| Dental offices (BAA signed) | $89 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $296 |
-| Medical practices (BAA signed) | $89 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $278 |
-| Med spas (BAA signed) | $140 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $271 |
+| Dental offices (BAA signed) | $89 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $299 |
+| Medical practices (BAA signed) | $89 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $296 |
+| Med spas (BAA signed) | $140 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $297 |
 | Law firms | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $215 |
 | HVAC contractors | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $257 |
 | Plumbers | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $259 |

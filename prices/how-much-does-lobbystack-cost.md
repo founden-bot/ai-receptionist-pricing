@@ -70,7 +70,7 @@ Yes: LobbyStack states a 14-day free trial, and its plans then start at $30 a mo
 
 ### Is LobbyStack HIPAA compliant?
 
-The pages of LobbyStack we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+LobbyStack says on its own pages that it does not sign a business associate agreement (BAA): "LobbyStack is not designed to process protected health information under HIPAA. We do not sign business associate agreements unless we agree to one in a signed writing". A dental, medical or med spa practice whose calls carry patient information needs a receptionist that signs one. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does LobbyStack handle emergency calls?
 

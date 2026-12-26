@@ -22,7 +22,7 @@ Yes: AnswerNet states a 14-day free trial with no card needed. [Every AI recepti
 
 ### Is AnswerNet HIPAA compliant?
 
-AnswerNet calls itself HIPAA compliant, but the pages we read do not say it signs a business associate agreement (BAA). As we read it: "Yes, AnswerNet is 100% HIPAA compliant and is fully capable of supporting various healthcare-related solutions requiring this strict compliance". Ask for the BAA in writing, and which plan it comes with, before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+AnswerNet says on its own pages that it signs a business associate agreement (BAA). As we read it: "We operate under a full Business Associate Agreement (BAA) and meet all HIPAA requirements". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does AnswerNet handle emergency calls?
 

@@ -58,7 +58,7 @@ Yes: While You Work states a 7-day free trial with no card needed, and its plans
 
 ### Is While You Work HIPAA compliant?
 
-The pages of While You Work we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+While You Work says on its own pages that it does not sign a business associate agreement (BAA): "You may not use the service if you are a healthcare provider, health plan or other "covered entity" under HIPAA, or to receive protected health information, because we do not currently offer a business associate...". A dental, medical or med spa practice whose calls carry patient information needs a receptionist that signs one. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### What does While You Work integrate with?
 

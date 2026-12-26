@@ -70,7 +70,7 @@ Nextiva XBert's site has a demo you can listen to or talk to (nextiva.com/produc
 
 ### Is Nextiva XBert HIPAA compliant?
 
-Nextiva XBert calls itself HIPAA compliant, but the pages we read do not say it signs a business associate agreement (BAA). As we read it: "Healthcare & Dental: Schedule patient appointments, answer insurance questions, maintain HIPAA compliance. | HIPAA Compliant". Ask for the BAA in writing, and which plan it comes with, before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Nextiva XBert says on its own pages that it signs a business associate agreement (BAA), for the services it covers. As we read it: "We sign Business Associate Agreements (BAAs) for covered services and protect PHI with encryption and access controls". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does Nextiva XBert handle emergency calls?
 

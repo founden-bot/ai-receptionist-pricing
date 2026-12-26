@@ -26,7 +26,7 @@ The pages of Zenoti AI Receptionist we read do not mention a free trial; it sell
 
 ### Is Zenoti AI Receptionist HIPAA compliant?
 
-The pages of Zenoti AI Receptionist we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Zenoti AI Receptionist says on its own pages that it signs a business associate agreement (BAA). As we read it: "Any use of the Services to process protected health information may be subject to additional requirements, including: (a) complying with any security configuration requirements provided by Zenoti in the documentation...". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### What does Zenoti AI Receptionist integrate with?
 

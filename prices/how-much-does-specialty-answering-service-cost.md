@@ -67,7 +67,7 @@ Yes: Specialty Answering Service states a 14-day free trial with no card needed,
 
 ### Is Specialty Answering Service HIPAA compliant?
 
-Specialty Answering Service calls itself HIPAA compliant, but the pages we read do not say it signs a business associate agreement (BAA). As we read it: "HIPAA compliant service for the entire healthcare industry". Ask for the BAA in writing, and which plan it comes with, before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Specialty Answering Service says on its own pages that it signs a business associate agreement (BAA). As we read it: "we also offer a BAA that both parties (SAS and yourself) can sign to maintain PHI security". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does Specialty Answering Service handle emergency calls?
 

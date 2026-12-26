@@ -56,7 +56,7 @@ Hailey's pages state no free trial of a set length. What they say about trying i
 
 ### Is Hailey HIPAA compliant?
 
-Hailey calls itself HIPAA compliant, but the pages we read do not say it signs a business associate agreement (BAA). As we read it: "Hailey is fully HIPAA compliant". Ask for the BAA in writing, and which plan it comes with, before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Hailey says on its own pages that it signs a business associate agreement (BAA). As we read it: "we sign a Business Associate Agreement (BAA) with every practice". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### What does Hailey integrate with?
 

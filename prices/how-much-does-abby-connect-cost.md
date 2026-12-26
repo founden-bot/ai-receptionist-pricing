@@ -72,7 +72,7 @@ Yes: Abby Connect states a 14-day free trial, and its plans then start at $164 a
 
 ### Is Abby Connect HIPAA compliant?
 
-Abby Connect calls itself HIPAA compliant, but the pages we read do not say it signs a business associate agreement (BAA). As we read it: "HIPAA Compliance Options | [Human only] | For healthcare and other regulated industries". Ask for the BAA in writing, and which plan it comes with, before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Abby Connect says on its own pages that it signs a business associate agreement (BAA). As we read it: "HIPAA support covers our AI and Human Receptionists once the BAA is signed and setup is confirmed. Do you sign a BAA? Yes. Abby signs a BAA with you before your account is made HIPAA compliant". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does Abby Connect handle emergency calls?
 

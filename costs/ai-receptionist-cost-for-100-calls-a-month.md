@@ -12,15 +12,15 @@ With an AI receptionist, 100 calls of about 3 minutes cost from $30 a month (Ski
 | Texts the caller | $30 (SkipCalls) | 88 |
 | Those three on one plan | $30 (SkipCalls) | 74 |
 | Answers in Spanish | $30 (SkipCalls) | 66 |
-| Signs a HIPAA agreement (BAA) | $49 (AutomateNexus Voice) | 19 |
+| Signs a HIPAA agreement (BAA) | $49 (AutomateNexus Voice) | 25 |
 
 ## 100 calls a month, by business
 
 | Business | Lowest bill | At | Middle bill |
 | --- | ---: | --- | ---: |
-| Dental offices (BAA signed) | $49 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $200 |
-| Medical practices (BAA signed) | $49 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $173 |
-| Med spas (BAA signed) | $64 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $218 |
+| Dental offices (BAA signed) | $49 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $197 |
+| Medical practices (BAA signed) | $49 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $175 |
+| Med spas (BAA signed) | $64 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $200 |
 | Law firms | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $107 |
 | HVAC contractors | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $129 |
 | Plumbers | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $122 |

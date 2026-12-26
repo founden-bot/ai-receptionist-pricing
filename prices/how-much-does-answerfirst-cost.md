@@ -38,7 +38,7 @@ The pages of AnswerFirst we read do not mention a free trial. [Every AI receptio
 
 ### Is AnswerFirst HIPAA compliant?
 
-AnswerFirst calls itself HIPAA compliant, but the pages we read do not say it signs a business associate agreement (BAA). As we read it: "As a HIPAA-compliant medical answering service, we safeguard patient information". Ask for the BAA in writing, and which plan it comes with, before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+AnswerFirst says on its own pages that it signs a business associate agreement (BAA). As we read it: "Healthcare customers are covered by Business Associate Agreements (BAAs)". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does AnswerFirst handle emergency calls?
 

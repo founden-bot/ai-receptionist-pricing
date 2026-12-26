@@ -66,7 +66,7 @@ Mangomint Mira offers a free trial, but the pages we read do not state how long 
 
 ### Is Mangomint Mira HIPAA compliant?
 
-The pages of Mangomint Mira we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Mangomint Mira says on its own pages that it signs a business associate agreement (BAA). As we read it: "Note as of August 1, 2026: HIPAA compliance is now available to all Mangomint customers for free (with a signed BAA)". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### What does Mangomint Mira integrate with?
 

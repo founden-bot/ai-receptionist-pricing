@@ -54,7 +54,7 @@ Yes: RingReady publishes a demo phone number on its site (ring-ready.com, read D
 
 ### Is RingReady HIPAA compliant?
 
-RingReady's own words leave HIPAA to the customer: "HIPAA-compliant infrastructure". A dental, medical or med spa practice should ask whether it signs a BAA before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+RingReady says on its own pages that it does not sign a business associate agreement (BAA): "Does RingReady sign a BAA? No. RingReady's AI is configured to avoid collecting protected health information during routine call handling, which means it doesn't function as a HIPAA business associate and doesn't...". A dental, medical or med spa practice whose calls carry patient information needs a receptionist that signs one. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does RingReady handle emergency calls?
 

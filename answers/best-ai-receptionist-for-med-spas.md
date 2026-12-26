@@ -1,6 +1,6 @@
 # Best AI receptionist for med spas: real monthly bills compared (December 2026)
 
-**Short answer.** 89 AI receptionists and answering services say on their own pages that they serve med spas. For 300 calls a month, the lowest bills on a plan with a signed HIPAA agreement (BAA) are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($140), [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) ($144) and [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150). If your bookings live in Boulevard, start with the ones that connect to it directly: [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150), [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389). On our identical test call, CallPad scored 79, CallSphere scored 75 and Call Agent AI scored 66 of 100.
+**Short answer.** 89 AI receptionists and answering services say on their own pages that they serve med spas. For 300 calls a month, the lowest bills on a plan with a signed HIPAA agreement (BAA) are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($140), [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) ($144) and [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150). If your bookings live in Boulevard, start with the ones that connect to it directly: [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150), [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389). If a caller must be able to reach a person outside your team, look at [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) ($1,185) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348). On our identical test call, CallPad scored 79, CallSphere scored 75 and Call Agent AI scored 66 of 100.
 
 Med spa calls are mostly consultations and price questions for treatments like injectables, laser and body contouring, from people comparing two or three clinics at once. The clinic that answers and books the consultation first usually wins the client.
 
@@ -17,23 +17,24 @@ Med spa calls are mostly consultations and price questions for treatments like i
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $114 | $264 | $489 | Yes |  |
 | [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $278 | $278 | $278 | Yes |  |
 | [Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute) | $173 | $296 | $521 | A wider trade |  |
+| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $100 | $298 | $595 | A wider trade |  |
+| [Hailey](https://aireceptionists.cc/receptionists/hailey) | $199 | $299 | $524 | Yes |  |
 | [Aida](https://aireceptionists.cc/receptionists/aida) | $350 | $350 | $350 | Yes |  |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $289 | $389 |  | A wider trade | Boulevard, Mindbody |
-| [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $237 | $633 | $1,109 | Yes | Zenoti, Mindbody, Mangomint |
-| [MapleVoice](https://aireceptionists.cc/receptionists/maplevoice) | $376 | $730 | $1,101 | A wider trade |  |
-| [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $495 | $995 | $1,495 | Yes |  |
+| [SEEB AI](https://aireceptionists.cc/receptionists/seeb-ai) | $195 | $395 | $995 | Yes |  |
+| [Mangomint Mira](https://aireceptionists.cc/receptionists/mangomint) | $500 | $500 | $500 | Yes | Mangomint |
 
-75 do not state a BAA or do not publish a price. All of them, with free trials and what each books into: [aireceptionists.cc/for/med-spas](https://aireceptionists.cc/for/med-spas).
+5 more have a published price. 69 do not state a BAA or do not publish a price. All of them, with free trials and what each books into: [aireceptionists.cc/for/med-spas](https://aireceptionists.cc/for/med-spas).
 
 ## By the software you already use
 
 The bill for 300 calls a month on the cheapest plan with that connection and a signed BAA, direct connections only.
 
-- **Boulevard:** [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150), [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389).
-- **Zenoti:** [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150) and [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633).
-- **Mindbody:** [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150), [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200), [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389) and [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633).
-- **Vagaro:** [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150) and [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200).
-- **Mangomint:** [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633).
+- **Boulevard:** [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150), [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200), [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348).
+- **Zenoti:** [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150), [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348).
+- **Mindbody:** [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150), [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200), [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389) and [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633), and 2 more.
+- **Vagaro:** [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150), [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200), [LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai) ($400) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348).
+- **Mangomint:** [Mangomint Mira](https://aireceptionists.cc/receptionists/mangomint) ($500) and [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633).
 
 ## What to ask before you sign
 

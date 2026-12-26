@@ -22,7 +22,7 @@ The pages of FlowHealth we read do not mention a free trial; it sells through a 
 
 ### Is FlowHealth HIPAA compliant?
 
-FlowHealth calls itself HIPAA compliant, but the pages we read do not say it signs a business associate agreement (BAA). As we read it: "HIPAA-compliant infrastructure, encrypted calls, and audit trails". Ask for the BAA in writing, and which plan it comes with, before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+FlowHealth says on its own pages that it signs a business associate agreement (BAA). As we read it: "FlowHealth signs a HIPAA Business Associate Agreement (BAA) with every practice we work with. The BAA is in place before Emma handles a single patient call". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### What does FlowHealth integrate with?
 

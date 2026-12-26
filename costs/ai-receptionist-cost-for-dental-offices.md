@@ -1,17 +1,17 @@
 # What does an AI receptionist cost a dental office? (December 2026)
 
-An AI receptionist costs a dental office from $89 a month (AutomateNexus Voice) for 300 calls of about 3 minutes, and the middle of 21 published bills is $296. For 100 calls it starts at $49 (AutomateNexus Voice) and for 500 and 1,000 calls at $140 (Allo AI Receptionist). For 300 calls on a plan that connects directly to Dentrix it starts at $140 (Allo AI Receptionist), to Dentrix Ascend at $350 (Viva AI) and to Eaglesoft at $350 (Viva AI). Every one of these is for a plan that comes with a signed HIPAA agreement (BAA).
+An AI receptionist costs a dental office from $89 a month (AutomateNexus Voice) for 300 calls of about 3 minutes, and the middle of 26 published bills is $299. For 100 calls it starts at $49 (AutomateNexus Voice) and for 500 and 1,000 calls at $140 (Allo AI Receptionist). For 300 calls on a plan that connects directly to Dentrix it starts at $140 (Allo AI Receptionist), to Dentrix Ascend at $299 (Dentina) and to Eaglesoft at $299 (Dentina). Every one of these is for a plan that comes with a signed HIPAA agreement (BAA).
 
 ## By number of calls
 
 | Calls a month | Lowest bill | At | Middle bill | Bills published |
 | ---: | ---: | --- | ---: | ---: |
-| 100 | $49 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $200 | 21 |
-| 200 | $59 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $278 | 21 |
-| 300 | $89 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $296 | 21 |
-| 500 | $140* | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $375 | 20 |
-| 1,000 | $140* | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $559 | 20 |
-| 2,000 | $140* | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $1,279 | 20 |
+| 100 | $49 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $197 | 26 |
+| 200 | $59 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $268 | 26 |
+| 300 | $89 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $299 | 26 |
+| 500 | $140* | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $399 | 25 |
+| 1,000 | $140* | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $649 | 25 |
+| 2,000 | $140* | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $1,440 | 25 |
 
 A plan marked * prints no number of calls it stops at; its terms may still limit unusual use.
 
@@ -19,26 +19,27 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 
 | The plan | Lowest at 300 calls | Lowest at 1,000 calls | To choose from |
 | --- | --- | --- | ---: |
-| Books the appointment | $89 (AutomateNexus Voice) | $140 (Allo AI Receptionist) | 21 |
-| Puts urgent calls through to you | $89 (AutomateNexus Voice) | $140 (Allo AI Receptionist) | 20 |
-| Texts the caller | $89 (AutomateNexus Voice) | $140 (Allo AI Receptionist) | 20 |
-| All three on one plan | $89 (AutomateNexus Voice) | $140 (Allo AI Receptionist) | 19 |
-| Answers in Spanish | $140 (Allo AI Receptionist) | $140 (Allo AI Receptionist) | 18 |
-| Prints how much use is included | $89 (AutomateNexus Voice) | $250 (NeverClosed.AI) | 17 |
+| Books the appointment | $89 (AutomateNexus Voice) | $140 (Allo AI Receptionist) | 26 |
+| Puts urgent calls through to you | $89 (AutomateNexus Voice) | $140 (Allo AI Receptionist) | 25 |
+| Texts the caller | $89 (AutomateNexus Voice) | $140 (Allo AI Receptionist) | 25 |
+| All three on one plan | $89 (AutomateNexus Voice) | $140 (Allo AI Receptionist) | 24 |
+| Answers in Spanish | $140 (Allo AI Receptionist) | $140 (Allo AI Receptionist) | 21 |
+| Prints how much use is included | $89 (AutomateNexus Voice) | $250 (NeverClosed.AI) | 20 |
 
 ## The software dental offices use
 
 | Connects directly to | Lowest at 300 calls | Lowest at 1,000 calls | To choose from |
 | --- | --- | --- | ---: |
-| Dentrix | $140 (Allo AI Receptionist) | $140 (Allo AI Receptionist) | 4 |
-| Dentrix Ascend | $350 (Viva AI) | $350 (Viva AI) | 2 |
-| Eaglesoft | $350 (Viva AI) | $350 (Viva AI) | 3 |
-| Open Dental | $140 (Allo AI Receptionist) | $140 (Allo AI Receptionist) | 4 |
-| Curve Dental | $140 (Allo AI Receptionist) | $140 (Allo AI Receptionist) | 4 |
-| Denticon | $633 (AgentZap) | $1,949 (AgentZap) | 1 |
+| Dentrix | $140 (Allo AI Receptionist) | $140 (Allo AI Receptionist) | 5 |
+| Dentrix Ascend | $299 (Dentina) | $299 (Dentina) | 3 |
+| Eaglesoft | $299 (Dentina) | $299 (Dentina) | 4 |
+| Open Dental | $140 (Allo AI Receptionist) | $140 (Allo AI Receptionist) | 5 |
+| Curve Dental | $140 (Allo AI Receptionist) | $140 (Allo AI Receptionist) | 5 |
+| Denticon | $299 (Dentina) | $299 (Dentina) | 2 |
 | Weave | $995 (MedReception AI) | $2,445 (MedReception AI) | 1 |
 | CareStack | $350 (Viva AI) | $350 (Viva AI) | 1 |
-| Cloud 9 | $350 (Viva AI) | $350 (Viva AI) | 1 |
+| Cloud 9 | $299 (Dentina) | $299 (Dentina) | 2 |
+| OrthoTrac | $299 (Dentina) | $299 (Dentina) | 1 |
 
 ## Every published bill, lowest first
 
@@ -49,15 +50,20 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $120 | $144 | $225 | $390 |
 | [OrangeChat](https://aireceptionists.cc/receptionists/orangechat) | $149 | $149 | $299 | $649 |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $64 | $154 | $244 | $469 |
+| [dolfyn](https://aireceptionists.cc/receptionists/dolfyn) | $179 | $179 | $179 | $179 |
 | [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | $200 | $200 | $200 |
 | [NeverClosed.AI](https://aireceptionists.cc/receptionists/neverclosed-ai) | $250 | $250 | $250 | $250 |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $114 | $264 | $414 | $789 |
 | [MedPhone](https://aireceptionists.cc/receptionists/medphone) | $150 | $270 | $450 | $900 |
 | [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $278 | $278 | $278 | $398 |
 | [Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute) | $173 | $296 | $446 | $821 |
+| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $100 | $298 | $496 | $991 |
+| [Dentina](https://aireceptionists.cc/receptionists/dentina) | $299 | $299 | $299 | $299 |
+| [Hailey](https://aireceptionists.cc/receptionists/hailey) | $199 | $299 | $449 | $824 |
 | [Aida](https://aireceptionists.cc/receptionists/aida) | $350 | $350 | $350 | $350 |
 | [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) | $349 | $350 | $350 | $350 |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $289 | at most $389 | ask | ask |
+| [SEEB AI](https://aireceptionists.cc/receptionists/seeb-ai) | $195 | $395 | $595 | $995 |
 | [GetHelpdesk.AI](https://aireceptionists.cc/receptionists/gethelpdesk-ai) | $399 | $399 | $399 | $399 |
 | [TensorLinks AI](https://aireceptionists.cc/receptionists/tensorlinks-ai) | $399 | $399 | $544 | $979 |
 | [Newo.ai](https://aireceptionists.cc/receptionists/newo-ai) | $175 | $449 | $749 | $1,499 |
@@ -74,11 +80,11 @@ For 100 calls a month $49 (AutomateNexus Voice), for 300 calls a month $89 (Auto
 
 **Which AI receptionists connect to Dentrix, Dentrix Ascend or Eaglesoft?**
 
-Dentrix: 4 with a published bill, from $140 (Allo AI Receptionist) for 300 calls. Dentrix Ascend: 2 with a published bill, from $350 (Viva AI) for 300 calls. Eaglesoft: 3 with a published bill, from $350 (Viva AI) for 300 calls. Open Dental: 4 with a published bill, from $140 (Allo AI Receptionist) for 300 calls. Curve Dental: 4 with a published bill, from $140 (Allo AI Receptionist) for 300 calls. Denticon: 1 with a published bill, from $633 (AgentZap) for 300 calls. Each price is for the plan that has the connection.
+Dentrix: 5 with a published bill, from $140 (Allo AI Receptionist) for 300 calls. Dentrix Ascend: 3 with a published bill, from $299 (Dentina) for 300 calls. Eaglesoft: 4 with a published bill, from $299 (Dentina) for 300 calls. Open Dental: 5 with a published bill, from $140 (Allo AI Receptionist) for 300 calls. Curve Dental: 5 with a published bill, from $140 (Allo AI Receptionist) for 300 calls. Denticon: 2 with a published bill, from $299 (Dentina) for 300 calls. Each price is for the plan that has the connection.
 
 **Does the price include a signed HIPAA agreement?**
 
-Yes, in every figure on this page. Callers tell a dental office about their health, so the vendor has to sign a business associate agreement (BAA). Of the 113 AI receptionists that name dental offices, 21 say they sign one and publish a price for a plan that has it.
+Yes, in every figure on this page. Callers tell a dental office about their health, so the vendor has to sign a business associate agreement (BAA). Of the 113 AI receptionists that name dental offices, 26 say they sign one and publish a price for a plan that has it.
 
 **Do I pay for every call or only for the missed ones?**
 
@@ -86,11 +92,11 @@ For the calls you forward. Set your phone to forward only when nobody answers an
 
 **What happens when a month is busier than the plan?**
 
-Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. One of the 21 priced here has no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
+Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. One of the 26 priced here has no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
 
 **Is an AI receptionist cheaper than an answering service?**
 
-Usually. Where people answer, 300 calls of 3 minutes start at $1,124 (Signius Communications) a month on the prices 5 services publish, against $296 for the middle AI receptionist here. A person is still the better choice where callers are upset or no two conversations are alike.
+Usually. Where people answer, 300 calls of 3 minutes start at $1,124 (Signius Communications) a month on the prices 5 services publish, against $299 for the middle AI receptionist here. A person is still the better choice where callers are upset or no two conversations are alike.
 
 ---
 

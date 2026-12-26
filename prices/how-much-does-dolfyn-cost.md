@@ -56,7 +56,7 @@ Yes: dolfyn states a 14-day free trial with no card needed, and its plans then s
 
 ### Is dolfyn HIPAA compliant?
 
-The pages of dolfyn we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+dolfyn says on its own pages that it signs a business associate agreement (BAA). As we read it: "For a practice that requires it, dolfyn can stand up a HIPAA-compliant setup, with signed business associate agreements across the call stack and protected health information kept only within covered systems". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### What does dolfyn integrate with?
 

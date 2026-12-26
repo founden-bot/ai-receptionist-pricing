@@ -67,7 +67,7 @@ OutboundCalls.ai's pages state no free trial of a set length. What they say abou
 
 ### Is OutboundCalls.ai HIPAA compliant?
 
-The pages of OutboundCalls.ai we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+OutboundCalls.ai says on its own pages that it does not sign a business associate agreement (BAA): "OutboundCalls.ai is not HIPAA-certified and we do not sign Business Associate Agreements". A dental, medical or med spa practice whose calls carry patient information needs a receptionist that signs one. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### What does OutboundCalls.ai integrate with?
 

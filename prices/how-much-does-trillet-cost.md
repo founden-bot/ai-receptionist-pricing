@@ -19,6 +19,10 @@ Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fe
 | ---: | ---: | --- |
 | 100 | $99 | Juney Pro: $99 a month (800 minutes included) |
 
+## What costs more
+
+- The HIPAA agreement: from the Trillet Agency plan ("BAAs are available on Agency and Enterprise after the standard process.", [source](https://trillet.ai/blogs/vapi-vs-retell-hipaa-soc2-compliance)).
+
 ## Closest ones with a price you can work out
 
 What 300 calls a month cost at Trillet Juney cannot be worked out from its pages. The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
@@ -47,7 +51,7 @@ Yes: Trillet Juney states a 7-day free trial, and its plans then start at $49 a 
 
 ### Is Trillet Juney HIPAA compliant?
 
-Trillet Juney calls itself HIPAA compliant, but the pages we read do not say it signs a business associate agreement (BAA). As we read it: "A per-agent switch on Studio, Agency and Enterprise". Ask for the BAA in writing, and which plan it comes with, before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Trillet Juney says on its own pages that it signs a business associate agreement (BAA), on its Agency and Enterprise plans. As we read it: "BAAs are available on Agency and Enterprise after the standard process". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does Trillet Juney handle emergency calls?
 

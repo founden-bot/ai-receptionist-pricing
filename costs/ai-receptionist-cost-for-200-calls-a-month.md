@@ -12,14 +12,14 @@ With an AI receptionist, 200 calls of about 3 minutes cost from $30 a month (Ski
 | Texts the caller | $30 (SkipCalls) | 88 |
 | Those three on one plan | $30 (SkipCalls) | 74 |
 | Answers in Spanish | $30 (SkipCalls) | 65 |
-| Signs a HIPAA agreement (BAA) | $59 (AutomateNexus Voice) | 19 |
+| Signs a HIPAA agreement (BAA) | $59 (AutomateNexus Voice) | 25 |
 
 ## 200 calls a month, by business
 
 | Business | Lowest bill | At | Middle bill |
 | --- | ---: | --- | ---: |
-| Dental offices (BAA signed) | $59 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $278 |
-| Medical practices (BAA signed) | $59 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $258 |
+| Dental offices (BAA signed) | $59 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $268 |
+| Medical practices (BAA signed) | $59 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $250 |
 | Med spas (BAA signed) | $109 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $254 |
 | Law firms | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $186 |
 | HVAC contractors | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $200 |

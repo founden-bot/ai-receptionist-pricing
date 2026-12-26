@@ -26,7 +26,7 @@ Yes: VoxHealth publishes a demo phone number on its site. [Every demo line you c
 
 ### Is VoxHealth HIPAA compliant?
 
-VoxHealth calls itself HIPAA compliant, but the pages we read do not say it signs a business associate agreement (BAA). As we read it: "Yes. VoxHealth is HIPAA compliant". Ask for the BAA in writing, and which plan it comes with, before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+VoxHealth says on its own pages that it signs a business associate agreement (BAA). As we read it: "signs a Business Associate Agreement with every practice". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### What does VoxHealth integrate with?
 

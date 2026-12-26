@@ -67,7 +67,7 @@ Aira's site has a demo you can listen to or talk to (getaira.io/receptionist/pri
 
 ### Is Aira HIPAA compliant?
 
-The pages of Aira we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Aira says on its own pages that it does not sign a business associate agreement (BAA): "As of April 2026, Aira is not HIPAA covered. ... That means: Aira does not sign Business Associate Agreements with healthcare providers". A dental, medical or med spa practice whose calls carry patient information needs a receptionist that signs one. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does Aira handle emergency calls?
 

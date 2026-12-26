@@ -38,7 +38,7 @@ Yes: Zanus AI states a 7-day free trial with no card needed, and its plans then 
 
 ### Is Zanus AI HIPAA compliant?
 
-The pages of Zanus AI we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Zanus AI says on its own pages that it signs a business associate agreement (BAA). As we read it: "on-premises architecture with RBAC, encryption, and audit trails supports HIPAA Security Rule requirements. BAA available". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### What does Zanus AI integrate with?
 

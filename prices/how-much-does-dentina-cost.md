@@ -65,7 +65,7 @@ Yes: Dentina publishes a demo phone number on its site (dentina.ai, read Nov 30,
 
 ### Is Dentina HIPAA compliant?
 
-Dentina calls itself HIPAA compliant, but the pages we read do not say it signs a business associate agreement (BAA). As we read it: "HIPAA-compliant by design". Ask for the BAA in writing, and which plan it comes with, before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Dentina says on its own pages that it signs a business associate agreement (BAA). As we read it: "Dentina works as your HIPAA business associate under a signed BAA". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does Dentina handle emergency calls?
 

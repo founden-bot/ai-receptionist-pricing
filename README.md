@@ -16,7 +16,7 @@ With an AI receptionist, 300 calls of about 3 minutes cost from $39 a month (Rin
 | What does one of them charge, plan by plan? | [A price file for each](prices/README.md) |
 | Does the phone company or software I already have offer one? | [103 checked](guides/which-business-software-has-an-ai-receptionist.md) |
 | Which have unlimited minutes? | [And what stops them](answers/ai-receptionists-with-unlimited-minutes.md) |
-| Which sign a HIPAA agreement, and which is cheapest? | [With a signed BAA](answers/cheapest-hipaa-ai-receptionist-with-a-baa.md) |
+| Which sign a HIPAA agreement, and which is cheapest? | [With a signed BAA](answers/cheapest-hipaa-ai-receptionist-with-a-baa.md), [company by company](answers/README.md#is-it-hipaa-compliant-and-does-it-sign-a-baa) |
 | Which put an urgent call through at 2am? | [In their own words](answers/ai-receptionists-that-transfer-emergency-calls-at-night.md) |
 | What do my missed calls cost me? | [Missed-call calculator](https://aireceptionists.cc/calculators/missed-call-roi) |
 | Can I sell one under my own brand, and what do agencies charge? | [Platforms and their cost](answers/white-label-ai-receptionist-platforms-and-cost.md), [agencies' prices](answers/how-much-do-agencies-charge-for-an-ai-receptionist.md) |
@@ -31,9 +31,9 @@ US dollars a month. Each cell is the lowest published bill and whose it is, then
 
 | Business | 100 calls | 300 calls | 500 calls | 1,000 calls |
 |---|---|---|---|---|
-| [Dental offices](https://aireceptionists.cc/cost/dental-offices) | $49 (AutomateNexus Voice), middle $200 | $89 (AutomateNexus Voice), middle $296 | $140 (Allo AI Receptionist), middle $375 | $140 (Allo AI Receptionist), middle $559 |
-| [Medical practices](https://aireceptionists.cc/cost/medical-practices) | $49 (AutomateNexus Voice), middle $173 | $89 (AutomateNexus Voice), middle $278 | $140 (Allo AI Receptionist), middle $382 | $140 (Allo AI Receptionist), middle $719 |
-| [Med spas](https://aireceptionists.cc/cost/med-spas) | $64 (CallSphere), middle $218 | $140 (Allo AI Receptionist), middle $271 | $140 (Allo AI Receptionist), middle $278 | $140 (Allo AI Receptionist), middle $398 |
+| [Dental offices](https://aireceptionists.cc/cost/dental-offices) | $49 (AutomateNexus Voice), middle $197 | $89 (AutomateNexus Voice), middle $299 | $140 (Allo AI Receptionist), middle $399 | $140 (Allo AI Receptionist), middle $649 |
+| [Medical practices](https://aireceptionists.cc/cost/medical-practices) | $49 (AutomateNexus Voice), middle $175 | $89 (AutomateNexus Voice), middle $296 | $140 (Allo AI Receptionist), middle $430 | $140 (Allo AI Receptionist), middle $805 |
+| [Med spas](https://aireceptionists.cc/cost/med-spas) | $64 (CallSphere), middle $200 | $140 (Allo AI Receptionist), middle $297 | $140 (Allo AI Receptionist), middle $414 | $140 (Allo AI Receptionist), middle $500 |
 | [Law firms](https://aireceptionists.cc/cost/law-firms) | $30 (SkipCalls), middle $107 | $39 (RingReady), middle $215 | $39 (RingReady), middle $300 | $39 (RingReady), middle $531 |
 | [HVAC contractors](https://aireceptionists.cc/cost/hvac) | $30 (SkipCalls), middle $129 | $39 (RingReady), middle $257 | $39 (RingReady), middle $342 | $39 (RingReady), middle $590 |
 | [Plumbers](https://aireceptionists.cc/cost/plumbers) | $30 (SkipCalls), middle $122 | $39 (RingReady), middle $259 | $39 (RingReady), middle $339 | $39 (RingReady), middle $600 |
@@ -96,7 +96,7 @@ Computed from these files, each figure with its own address on [aireceptionists.
 - **Do AI receptionists charge setup fees or need a year up front?** 10 of the 185 products that publish a price charge a setup fee (median $174), and for 2 the lowest advertised price is the rate billed annually. ([source](https://aireceptionists.cc/statistics#setup-fees))
 - **Are AI receptionists getting more expensive?** Of 77 AI receptionists and answering services with earlier price lists on record since Nov 2025, 13 raised their prices, 12 cut them, 16 rearranged their plans and 36 charge the same; the middle rise was 25% and the middle cut 15%. ([source](https://aireceptionists.cc/statistics#price-changes))
 - **How many AI receptionists have a free trial?** 133 of 268 products let a business start free: 10 with a free plan or free credits and 123 with a free trial, whose median stated length is 14 days. 36 say no card is needed. ([source](https://aireceptionists.cc/statistics#free-trials))
-- **How many AI receptionists sign a HIPAA BAA?** 53 of 268 products say they sign a HIPAA business associate agreement, 24 say they do not or that they are not for patient information, and 142 say nothing about HIPAA on the pages read. ([source](https://aireceptionists.cc/statistics#hipaa-baa))
+- **How many AI receptionists sign a HIPAA BAA?** 79 of 268 products say they sign a HIPAA business associate agreement, 31 say they do not or that they are not for patient information, and 128 say nothing about HIPAA on the pages read. ([source](https://aireceptionists.cc/statistics#hipaa-baa))
 - **How many AI receptionists answer in Spanish?** 122 of 268 products name Spanish among the languages they answer in, 22 of them with live bilingual people behind the line. ([source](https://aireceptionists.cc/statistics#spanish))
 - **How many answer around the clock?** 240 of 268 products state that they answer 24/7 or around the clock. ([source](https://aireceptionists.cc/statistics#around-the-clock))
 - **What happens to an urgent call at 2am?** Of 124 products read on urgent calls, 70 say they put an urgent call through to a person live, 19 more page or dispatch the on-call person, 12 only notify, book or take a message, and 23 say nothing specific about urgent calls. ([source](https://aireceptionists.cc/statistics#urgent-calls))
