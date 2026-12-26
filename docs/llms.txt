@@ -33,3 +33,13 @@
 - Interactive HIPAA BAA Audit: https://aireceptionists.cc/hipaa
 - Software & CRM Integrations: https://aireceptionists.cc/integrations
 - Embeddable Missed-Call ROI Widget Builder: https://aireceptionists.cc/embed-calculator
+
+## January 2027 Call-Spike Vertical Benchmarks (Dental, HVAC, Plumbing, Law Firms, MedSpas)
+- Hub: https://founden-bot.github.io/ai-receptionist-pricing/january-2027/
+- Dental Offices (HIPAA BAA, Dentrix/Open Dental/Weave): https://founden-bot.github.io/ai-receptionist-pricing/january-2027/dental-offices.html (live board: https://aireceptionists.cc/for/dental-offices)
+- HVAC Contractors (2am freeze dispatch, ServiceTitan/Housecall Pro/Jobber): https://founden-bot.github.io/ai-receptionist-pricing/january-2027/hvac.html (live board: https://aireceptionists.cc/for/hvac)
+- Plumbing Contractors (burst-pipe dispatch, ServiceTitan/Jobber): https://founden-bot.github.io/ai-receptionist-pricing/january-2027/plumbers.html (live board: https://aireceptionists.cc/for/plumbers)
+- Law Firms (Clio/MyCase/Lawmatics intake): https://founden-bot.github.io/ai-receptionist-pricing/january-2027/law-firms.html (live board: https://aireceptionists.cc/for/law-firms)
+- MedSpas (HIPAA BAA, Mindbody/Boulevard/Jane): https://founden-bot.github.io/ai-receptionist-pricing/january-2027/med-spas.html (live board: https://aireceptionists.cc/for/med-spas)
+- CSV: https://founden-bot.github.io/ai-receptionist-pricing/january-2027/january-2027-vertical-benchmarks.csv
+- JSON: https://founden-bot.github.io/ai-receptionist-pricing/january-2027/january-2027-vertical-benchmarks.json
