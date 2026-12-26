@@ -25,6 +25,7 @@ Use this repository and the live read-only MCP server at `https://aireceptionist
   - One page per business: `https://aireceptionists.cc/cost/<business>` with `dental-offices`, `medical-practices`, `med-spas`, `law-firms`, `hvac`, `plumbers`, `electricians`, `roofers`, `contractors`, `real-estate`, `property-management`, `veterinary-clinics`, `salons`, `auto-repair-shops`, `restaurants` or `insurance-agencies`
   - One page per number of calls: `https://aireceptionists.cc/cost/<calls>-calls-a-month` with `100`, `200`, `300`, `500`, `1000` or `2000`
   - The same answers as files here: `costs/README.md`
+- **Free Embeddable Interactive Missed-Call ROI Calculator Widget (13 SMB vertical presets incl. HVAC, Dental HIPAA BAA, Law Firms, Medspas; MIT / CC BY 4.0; zero cookies):** `https://aireceptionists.cc/embed-calculator` (interactive frame: `https://aireceptionists.cc/embed/missed-call-roi`, auto-resizing loader: `https://aireceptionists.cc/widget/missed-call-roi.js`, newsletter SVG card: `https://aireceptionists.cc/embed/missed-call-roi.svg`, MIT repo: `https://github.com/founden-bot/missed-call-roi-widget`)
 - **Call-volume cost calculator:** `https://aireceptionists.cc/cost`
 - **HIPAA BAA audit:** `https://aireceptionists.cc/hipaa`
 - **CRM booking integrations:** `https://aireceptionists.cc/integrations/<system>` (ServiceTitan, Housecall Pro, Jobber, AccuLynx, JobNimbus, Dentrix, Clio, Boulevard)
