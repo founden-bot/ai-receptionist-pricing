@@ -4,6 +4,14 @@ What 268 AI receptionists and answering services charge, which trades they serve
 
 With an AI receptionist, 300 calls of about 3 minutes cost from $39 a month (RingReady), and the middle of 130 published bills is $269.
 
+## Start here: Live 2027 buyer tools (updated Dec 26, 2026)
+
+- **Instant 3-vendor 2027 quote by trade & call volume:** [aireceptionists.cc/quote](https://aireceptionists.cc/quote?utm_source=github&utm_medium=repo&utm_campaign=deals-2027)
+- **16 verified New Year 2027 sales & reader discounts:** [aireceptionists.cc/deals](https://aireceptionists.cc/deals?utm_source=github&utm_medium=repo&utm_campaign=deals-2027) (also in [DEALS-2027.md](DEALS-2027.md) and [deals-2027.csv](deals-2027.csv))
+- **Interactive Deals & Trials Finder (Hugging Face Space):** [aireceptionists/2027-ai-receptionist-deals-and-trials](https://huggingface.co/spaces/aireceptionists/2027-ai-receptionist-deals-and-trials)
+- **27 verified free trials & live demo numbers:** [aireceptionists.cc/free-trial](https://aireceptionists.cc/free-trial?utm_source=github&utm_medium=repo&utm_campaign=deals-2027)
+- **Live vertical boards:** [HVAC](https://aireceptionists.cc/for/hvac?utm_source=github&utm_medium=repo&utm_campaign=deals-2027) | [Plumbers](https://aireceptionists.cc/for/plumbers?utm_source=github&utm_medium=repo&utm_campaign=deals-2027) | [Dental HIPAA](https://aireceptionists.cc/for/dental-offices?utm_source=github&utm_medium=repo&utm_campaign=deals-2027) | [Law Firms](https://aireceptionists.cc/for/law-firms?utm_source=github&utm_medium=repo&utm_campaign=deals-2027) | [Med Spas](https://aireceptionists.cc/for/med-spas?utm_source=github&utm_medium=repo&utm_campaign=deals-2027) | [Restaurants](https://aireceptionists.cc/for/restaurants?utm_source=github&utm_medium=repo&utm_campaign=deals-2027)
+
 ## Find yours
 
 | Your question | Where it is answered |
