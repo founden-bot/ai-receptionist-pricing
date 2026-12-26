@@ -1,0 +1,10 @@
+slug,name,kind,local_currency_billing,french_support,au_trade_software,books_appointments,emergency_transfer,sms_followup,free_trial,start_usd,cost_100_calls_usd,cost_300_calls_usd,cost_500_calls_usd,checked_on,canonical_url
+jodie,Jodie,ai-receptionist,GBP billing,true,true,true,true,true,true,49,49,49,49,2026-12-23,https://aireceptionists.cc/receptionists/jodie
+aircall,Aircall AI Receptionist,phone-system,GBP billing,false,false,true,true,true,true,99,99,250,435,2026-12-23,https://aireceptionists.cc/receptionists/aircall
+voicefleet,VoiceFleet,ai-receptionist,EUR billing,false,false,true,true,true,false,99,99,299,599,2026-12-23,https://aireceptionists.cc/receptionists/voicefleet
+skipcalls,SkipCalls,ai-receptionist,,false,false,true,true,true,true,30,30,50,224,2026-12-23,https://aireceptionists.cc/receptionists/skipcalls
+call-crew,Call Crew,ai-receptionist,,false,true,true,true,true,false,497,497,497,497,2026-12-25,https://aireceptionists.cc/receptionists/call-crew
+aloware,Aloware,phone-system,,false,false,true,false,true,true,449,449,449,449,2026-12-23,https://aireceptionists.cc/receptionists/aloware
+marblism,Marblism,ai-receptionist,,true,false,true,false,false,false,44,,,,2026-12-23,https://aireceptionists.cc/receptionists/marblism
+alayic,Alayic,ai-receptionist,,false,false,false,false,false,true,3,114,246,358,2026-12-12,https://aireceptionists.cc/receptionists/alayic
+outboundcalls-ai,OutboundCalls.ai,ai-receptionist,,true,false,true,false,false,false,59,84,234,384,2026-12-24,https://aireceptionists.cc/receptionists/outboundcalls-ai
