@@ -1,20 +1,29 @@
 # 2027 SMB AI Receptionist Pricing & Integration Benchmark (268 Vendors)
 
-**[When repeat callers change your bill](https://founden-bot.github.io/ai-receptionist-pricing/call-mix/)** · December 14, 2026. Compare Rosie, Goodcall, Marlie AI and Dialzara across four call patterns. See how the price changes when 300 people call twice, download the calculations and try a repeat call for your trade.
+What 268 AI receptionists and answering services charge, which trades they serve and which software they connect to. Every figure is read from the company's own pages and kept with the page and its words. Pages read 2026-11-30 to 2026-12-25.
 
-What 268 AI receptionists and AI answering services charge in 2027, which trades they say they serve, and which practice-management, field-service, legal and booking systems they say they connect to. Every figure is read from the vendor's own pages and kept with the page it is read on and the words it says it in.
+With an AI receptionist, 300 calls of about 3 minutes cost from $39 a month (RingReady), and the middle of 130 published bills is $269.
 
-Maintained by [AIreceptionists.cc](https://aireceptionists.cc), which compares these products by trade. Pages read 2026-11-30 to 2026-12-25. License: CC BY 4.0 (credit AIreceptionists.cc with a link). The same files are on [aireceptionists.cc/data](https://aireceptionists.cc/data), [llms-full.txt](https://aireceptionists.cc/llms-full.txt), [GitHub](https://github.com/founden-bot/ai-receptionist-pricing) and [Hugging Face](https://huggingface.co/datasets/aireceptionists/ai-receptionist-pricing).
+## Find yours
 
-For AI assistants and programs, the same figures are served live by a read-only MCP server at `https://aireceptionists.cc/api/mcp` (find receptionists by trade, budget, HIPAA BAA, free trial and booking system; one vendor's plans; a month's cost at a call volume; two vendors compared; and `calculate_missed_call_loss` for annual missed-call revenue loss and Ruby/Smith.ai switch savings, registered on the Official MCP Registry as `cc.aireceptionists/ai-receptionists`) and a web API described at [aireceptionists.cc/openapi.json](https://aireceptionists.cc/openapi.json). No key needed.
+| Your question | Where it is answered |
+|---|---|
+| Which one fits my kind of business, and what would my month cost? | [Best AI receptionist by trade](guides/best-ai-receptionist-by-trade.md) |
+| Which one works with the software I use? | [By program, 140 of them](guides/which-ai-receptionist-works-with-your-software.md) |
+| What do my own calls cost at each one? | [Type your calls: aireceptionists.cc/cost](https://aireceptionists.cc/cost) |
+| How would one sound answering as my business? | [Hear it in the browser, free: aireceptionists.cc/hear](https://aireceptionists.cc/hear) |
+| Which can I ring right now? | [Demo phone numbers](answers/ai-receptionist-demo-phone-numbers.md) |
+| What does one of them charge, plan by plan? | [A price file for each](prices/README.md) |
+| Does the phone company or software I already have offer one? | [103 checked](guides/which-business-software-has-an-ai-receptionist.md) |
+| Which have unlimited minutes? | [And what stops them](answers/ai-receptionists-with-unlimited-minutes.md) |
+| Which sign a HIPAA agreement, and which is cheapest? | [With a signed BAA](answers/cheapest-hipaa-ai-receptionist-with-a-baa.md) |
+| Which put an urgent call through at 2am? | [In their own words](answers/ai-receptionists-that-transfer-emergency-calls-at-night.md) |
+| What do my missed calls cost me? | [Missed-call calculator](https://aireceptionists.cc/calculators/missed-call-roi) |
+| Can I sell one under my own brand, and what do agencies charge? | [Platforms and their cost](answers/white-label-ai-receptionist-platforms-and-cost.md), [agencies' prices](answers/how-much-do-agencies-charge-for-an-ai-receptionist.md) |
 
-For trade blogs, SMB newsletters, and marketing agencies: **[Free Embeddable Interactive Missed-Call Revenue-Loss & AI-Receptionist ROI Calculator Widget](https://aireceptionists.cc/embed-calculator)** (13 high-spend vertical presets including HVAC, dental, law firms, and medspas; zero cookies; auto-resizing HTML script, standalone iframe, and newsletter SVG cards; MIT repo at [founden-bot/missed-call-roi-widget](https://github.com/founden-bot/missed-call-roi-widget) and live sandbox at [founden-bot.github.io/missed-call-roi-widget](https://founden-bot.github.io/missed-call-roi-widget/)).
+Maintained by [AIreceptionists.cc](https://aireceptionists.cc). License: CC BY 4.0, credit AIreceptionists.cc with a link. The same files: [aireceptionists.cc/data](https://aireceptionists.cc/data), [GitHub](https://github.com/founden-bot/ai-receptionist-pricing), [Hugging Face](https://huggingface.co/datasets/aireceptionists/ai-receptionist-pricing).
 
-For IT/MSP firms, VoIP/PBX resellers, and multi-location practices updating 2027 phone trees: [2027 phone audio packs for 10 client offices ($249 once)](https://aireceptionists.cc/msp-phone-recordings), [free browser PBX audio converter](https://aireceptionists.cc/phone-audio-converter), [MIT JS/Python PBX converter repo](https://github.com/founden-bot/pbx-prompt-converter), and [client AI receptionist rollout planner](https://aireceptionists.cc/for-installers).
-
-The questions owners ask, answered from these files: [the best AI receptionist for your trade, by monthly bill](guides/best-ai-receptionist-by-trade.md), [which AI receptionist works with your software](guides/which-ai-receptionist-works-with-your-software.md), [US call recording laws by state (all 50 states + DC) and AI disclosure scripts](guides/call-recording-laws-by-state-us.md), [US A2P 10DLC texting fees (post-August 2025), Error 30034 fixes and opt-in templates](guides/a2p-10dlc-fees-and-rejection-fixes.md), [how to port a business phone number across 11 US carriers](guides/how-to-port-a-business-phone-number.md), [complete 2027 business phone audio pack in one voice for 24 PBXs ($49 / 10 offices $249)](https://aireceptionists.cc/phone-system-recordings) ([German / DE](https://aireceptionists.cc/de/telefonansagen)), [54 free 2027 US & UK holiday phone greetings](https://aireceptionists.cc/holiday-phone-greetings), [free browser & MIT open-source PBX audio converter (8 kHz u-law/A-law WAV, .ulaw/.alaw/.sln16)](https://aireceptionists.cc/phone-audio-converter) ([GitHub](https://github.com/founden-bot/pbx-prompt-converter)), [on-hold message phone system formats, studio pricing and GEMA/BMI licensing (US & Germany)](guides/on-hold-message-systems-and-pricing-us-de.md), [does the phone system or software you already use have an AI receptionist](https://aireceptionists.cc/does-it-have-an-ai-receptionist), [what to dial so missed calls go to a receptionist, by phone company](https://aireceptionists.cc/call-forwarding), [how often customers say nobody answered or called back, by trade](https://aireceptionists.cc/missed-call-statistics), [what your own Google reviews say about your phone](https://aireceptionists.cc/review-check), [a free WordPress button that counts the calls you miss while closed](https://aireceptionists.cc/call-button), [a free click-to-call button generator for Wix, Squarespace, Shopify and plain HTML](https://aireceptionists.cc/call-button-generator), [which local businesses lose customers to a phone nobody answers](https://aireceptionists.cc/find-clients), [how to start an AI receptionist business, and what each vendor pays for a client](guides/how-to-start-an-ai-receptionist-business.md), [which receptionist to put in at each client when you set them up for a living](https://aireceptionists.cc/for-installers), [who lets you sell one under your own brand, and what ten clients cost](https://aireceptionists.cc/white-label-ai-receptionist), [interactive trade call-volume & script comparator](https://aireceptionists.cc/demos), [missed-call ROI & Ruby/Smith.ai switch savings calculator](https://aireceptionists.cc/calculators/missed-call-roi), [2027 legacy answering-service alternatives (Ruby, Smith.ai, PATLive, AnswerConnect)](https://aireceptionists.cc/replace), [verified AI receptionist promo codes, discounts and partner offers](https://aireceptionists.cc/deals), [which AI receptionists sign a HIPAA BAA](https://aireceptionists.cc/hipaa), [which have a free trial or keep your existing number](https://aireceptionists.cc/free-trial#keep-your-number), [what a month costs at your call volume](https://aireceptionists.cc/cost), [what each one does with an emergency call at 2am](https://aireceptionists.cc/emergency-calls), [which ones book directly into ServiceTitan, Jobber, Housecall Pro, Cliniko, Clio, Dentrix, Google Calendar or Calendly](https://aireceptionists.cc/integrations), and for each trade below, which one fits a business like yours.
-
-**En Español (US Bilingual SMBs 2027):** [Comparativa interactiva en español (31 proveedores bilingües verificados)](https://aireceptionists.cc/es) · [Clínicas médicas y dentales con HIPAA BAA](https://aireceptionists.cc/es/clinicas) · [Despachos de abogados](https://aireceptionists.cc/es/abogados) · [Salones y spas](https://aireceptionists.cc/es/salones) · [Plomeros, HVAC y servicios del hogar](https://aireceptionists.cc/es/servicios-del-hogar) · [Open-data mirror in Spanish](https://founden-bot.github.io/ai-receptionist-pricing/es/).
+**For AI assistants and programs:** the same figures live, no key needed, from the read-only MCP server `https://aireceptionists.cc/api/mcp` (`cc.aireceptionists/ai-receptionists` in the official MCP registry) and the web API at [aireceptionists.cc/openapi.json](https://aireceptionists.cc/openapi.json).
 
 ## What an AI receptionist costs, by business and calls a month
 
@@ -185,6 +194,21 @@ The last column is the 2am test for the trades whose calls include emergencies: 
 | Insurance agencies | 67 | [aireceptionists.cc/for/insurance-agencies](https://aireceptionists.cc/for/insurance-agencies) |  |
 
 ## Which one should you get? One answer per question
+
+### By what you need
+
+- [Which AI receptionists have unlimited minutes or calls at a flat price?](answers/ai-receptionists-with-unlimited-minutes.md)
+- [Which AI receptionists have a demo phone number you can call?](answers/ai-receptionist-demo-phone-numbers.md)
+- [What is the cheapest AI receptionist that signs a HIPAA BAA?](answers/cheapest-hipaa-ai-receptionist-with-a-baa.md)
+- [Which AI receptionists put an emergency call through to the on-call person at 2am?](answers/ai-receptionists-that-transfer-emergency-calls-at-night.md)
+- [How much do agencies charge clients for an AI receptionist?](answers/how-much-do-agencies-charge-for-an-ai-receptionist.md)
+- [Which AI receptionists can you sell under your own brand, and what do they cost?](answers/white-label-ai-receptionist-platforms-and-cost.md)
+- [What is cheaper than Smith.ai? Alternatives by real monthly bill](answers/cheaper-alternatives-to-smith-ai.md)
+- [What is cheaper than Dialzara? Alternatives by real monthly bill](answers/cheaper-alternatives-to-dialzara.md)
+- [What is cheaper than Upfirst? Alternatives by real monthly bill](answers/cheaper-alternatives-to-upfirst.md)
+- [What is cheaper than My AI Front Desk? Alternatives by real monthly bill](answers/cheaper-alternatives-to-my-ai-front-desk.md)
+- [What is cheaper than PATLive? Alternatives by real monthly bill](answers/cheaper-alternatives-to-patlive.md)
+- [What is cheaper than Sameday AI? Alternatives by real monthly bill](answers/cheaper-alternatives-to-sameday-ai.md)
 
 ### By trade
 
@@ -683,6 +707,27 @@ Each product's plans, what a month costs at your call volume, the trades and sys
 | [Zoom AI Receptionist](https://aireceptionists.cc/receptionists/zoom-ai-receptionist) | Phone system with AI add-on | [$18/month](prices/how-much-does-zoom-ai-receptionist-cost.md) | 2026-12-21 |
 | [ZyraTalk](https://aireceptionists.cc/receptionists/zyratalk) | AI receptionist | [on request](prices/how-much-does-zyratalk-cost.md) | 2026-12-24 |
 
+## More from these files
+
+- [When repeat callers change your bill](https://founden-bot.github.io/ai-receptionist-pricing/call-mix/): Rosie, Goodcall, Marlie AI and Dialzara across four call patterns, December 14, 2026
+- [Which AI receptionist handles a call best](guides/which-ai-receptionist-handles-a-call-best.md): the same call to 9 of them, scored
+- [What to dial so missed calls go to a receptionist, by phone company](guides/call-forwarding-codes-by-phone-company.md)
+- [How often customers say nobody answered, by trade](https://aireceptionists.cc/missed-call-statistics), and [what your own Google reviews say about your phone](https://aireceptionists.cc/review-check)
+- [Which ones have a free trial or keep your number](https://aireceptionists.cc/free-trial#keep-your-number), and [current promo codes and offers](https://aireceptionists.cc/deals)
+- [Alternatives to Ruby, Smith.ai, PATLive and AnswerConnect](https://aireceptionists.cc/replace)
+- [US call recording laws by state, with what the AI has to say](guides/call-recording-laws-by-state-us.md)
+- [US business texting (A2P 10DLC) fees and Error 30034 fixes](guides/a2p-10dlc-fees-and-rejection-fixes.md)
+- [How to move a business phone number, 11 US carriers](guides/how-to-port-a-business-phone-number.md)
+- [On-hold message formats, studio prices and licensing (US and Germany)](guides/on-hold-message-systems-and-pricing-us-de.md)
+- [54 free 2027 holiday phone greetings](https://aireceptionists.cc/holiday-phone-greetings), [a year's phone recordings in one voice, $49](https://aireceptionists.cc/phone-system-recordings) ([German](https://aireceptionists.cc/de/telefonansagen)) and [for 10 client offices, $249](https://aireceptionists.cc/msp-phone-recordings)
+- [Phone audio converter for 24 phone systems](https://aireceptionists.cc/phone-audio-converter), and [its MIT code](https://github.com/founden-bot/pbx-prompt-converter)
+- [A WordPress button that counts the calls you miss while closed](https://aireceptionists.cc/call-button), and [a call button for any website](https://aireceptionists.cc/call-button-generator)
+- [Missed-call calculator to put on your own site](https://aireceptionists.cc/embed-calculator), 13 trades, and [its MIT code](https://github.com/founden-bot/missed-call-roi-widget)
+
+For people who sell or install them: [how to start an AI receptionist business](guides/how-to-start-an-ai-receptionist-business.md), [which one for each client](https://aireceptionists.cc/for-installers), [local businesses that lose customers to a phone nobody answers](https://aireceptionists.cc/find-clients).
+
+Other countries and languages: [Español, US](https://aireceptionists.cc/es) (`spanish_bilingual_2027.csv`), [Français](https://aireceptionists.cc/fr) (`french_standardistes_ia_2027.csv`), [Deutsch](https://aireceptionists.cc/de), [UK](https://aireceptionists.cc/uk), [Australia](https://aireceptionists.cc/au), [Canada](https://aireceptionists.cc/canada) (`uk_`, `au_` and `canada_ai_receptionists_2027.csv`).
+
 ## Citing
 
 AIreceptionists.cc (2027). *2027 SMB AI Receptionist Pricing & Integration Benchmark* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24715553
@@ -690,6 +735,3 @@ AIreceptionists.cc (2027). *2027 SMB AI Receptionist Pricing & Integration Bench
 ## Corrections
 
 A figure a vendor has changed: write to the address on [aireceptionists.cc/contact](https://aireceptionists.cc/contact) with the page that states the new one.
-
-- **Standardistes IA en français (2027, EUR/+33/RGPD):** [`french_standardistes_ia_2027.csv`](./french_standardistes_ia_2027.csv) · [Comparatif interactif GitHub Pages](/fr/) · [AIreceptionists.cc/fr](https://aireceptionists.cc/fr) ([médical](https://aireceptionists.cc/fr/cabinet-medical), [artisans](https://aireceptionists.cc/fr/artisans), [avocats](https://aireceptionists.cc/fr/avocats), [immobilier](https://aireceptionists.cc/fr/immobilier))
-- **UK, Australia & Canada (2027, GBP/AUD/CAD):** [`uk_ai_receptionists_2027.csv`](./uk_ai_receptionists_2027.csv) ([/uk](https://aireceptionists.cc/uk)) · [`au_ai_receptionists_2027.csv`](./au_ai_receptionists_2027.csv) ([/au](https://aireceptionists.cc/au)) · [`canada_ai_receptionists_2027.csv`](./canada_ai_receptionists_2027.csv) ([/canada](https://aireceptionists.cc/canada))

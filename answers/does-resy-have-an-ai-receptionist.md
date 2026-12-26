@@ -1,0 +1,23 @@
+# Does Resy have an AI receptionist? (December 2026)
+
+**Short answer.** No. Resy lets diners book inside ChatGPT. Its own pages offer nothing that answers the restaurant's phone.
+
+In its own words: "Restaurant-goers can now book Resy restaurant reservations directly in ChatGPT." ([source](https://blog.resy.com/newsroom/resy-launches-reservations-in-chatgpt/), read December 24, 2026).
+
+This counts only an AI that answers the business's calls and talks with the caller. A phone menu, voicemail transcripts, a text after a missed call or a website chatbot is not one.
+
+## Others that connect to Resy
+
+10 others say on their own pages that they connect to Resy, 8 of them directly. The lowest bills on a plan that includes the connection:
+
+| Receptionist | 100 calls | 300 calls | 600 calls |
+| --- | ---: | ---: | ---: |
+| [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | $200 | $200 |
+| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $299 | $299 | $299 |
+| [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $289 | $389 | Not stated |
+
+A bill is the plan plus the extra minutes or calls it would charge, at 3 minutes a call, on the cheapest plan for that month. Taxes and setup fees are not in it. Nobody pays for a place: the order is the bill. All of them, in their own words: [AI receptionists that work with Resy](ai-receptionist-that-works-with-resy.md).
+
+Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). The same question for 103 phone companies and programs: [aireceptionists.cc/does-it-have-an-ai-receptionist](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.
