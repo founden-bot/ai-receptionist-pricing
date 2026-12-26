@@ -23,7 +23,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | Puts urgent calls through to you | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 43 |
 | Texts the caller | $39 (RingReady) | $39 (RingReady) | 45 |
 | All three on one plan | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 40 |
-| Answers in Spanish | $39 (RingReady) | $39 (RingReady) | 34 |
+| Answers in Spanish | $39 (RingReady) | $39 (RingReady) | 35 |
 | Prints how much use is included | $49 (Jodie) | $49 (Jodie) | 40 |
 
 ## The software property managers use

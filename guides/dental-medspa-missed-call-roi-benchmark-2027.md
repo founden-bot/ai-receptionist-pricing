@@ -1,13 +1,13 @@
 # 2027 Dental & Medspa Missed-Call ROI Benchmark: Patient Value, HIPAA BAAs & Verified 300-Call Pricing
 
-> Canonical live guide with interactive calculators and verified reader offers: https://aireceptionists.cc/blog/dental-medspa-missed-call-roi-benchmark-2027
-> Updated: 2026-12-19 | Dataset: 155 AI receptionists & answering services (CC BY 4.0)
+> Canonical live guide, with calculators and current offers: https://aireceptionists.cc/blog/dental-medspa-missed-call-roi-benchmark-2027
+> Updated: 2026-12-26 | Dataset: 268 AI receptionists and answering services (CC BY 4.0)
 
-**Direct answer (updated December 2026 for Q1 2027 dental & medspa budgets):** In our editable starting scenarios, a single-location dental office missing **12 calls/week at $500 initial patient value and 40% booking conversion** leaves **$10,392/month ($124,704/year)** on the table, while a med spa missing **10 calls/week at $450 average treatment value and 40% conversion** leaves **$7,794/month ($93,528/year)** unbooked (and a single missed Invisalign, dental implant, or laser package worth $2,500 to $5,500 pays for an entire year of AI reception). Across 52 vendors naming dental offices and 18 naming med spas in our 155-vendor open dataset, published 300-call monthly bills start from [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39/mo) for dental offices and [Goodcall](https://aireceptionists.cc/receptionists/goodcall) ($129/mo) for med spas, with **30 vendors site-wide explicitly stating they sign a written HIPAA Business Associate Agreement (BAA)**.
+**Direct answer (updated December 2026 for Q1 2027 dental & medspa budgets):** In our editable starting scenarios, a single-location dental office missing **12 calls/week at $500 initial patient value and 40% booking conversion** leaves **$10,392/month ($124,704/year)** on the table, while a med spa missing **10 calls/week at $450 average treatment value and 40% conversion** leaves **$7,794/month ($93,528/year)** unbooked (and a single missed Invisalign, dental implant, or laser package worth $2,500 to $5,500 pays for most of a year of AI reception or more). Across 100 vendors naming dental offices and 42 naming med spas in our 268-vendor open dataset, published 300-call monthly bills on a plan that comes with a HIPAA BAA start from [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89/mo) for dental offices and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($140/mo) for med spas, with **79 vendors stating on their own pages that they sign a HIPAA Business Associate Agreement (BAA)**.
 
 Front-desk coordinators at dental clinics and aesthetic practices check patients in, verify PPO benefits, collect copays, and turn over operatories at the exact hours prospective new patients call. When line two rolls to voicemail during lunch or after 5pm, callers rarely wait for a next-day callback.
 
-Every price, HIPAA BAA statement, free trial, and practice-management integration below is generated live from our 155-vendor CC BY 4.0 open dataset on [/data](https://aireceptionists.cc/data).
+Every price, HIPAA BAA statement, free trial, and practice-management integration below is generated live from our 268-vendor CC BY 4.0 open dataset on [/data](https://aireceptionists.cc/data).
 
 ## 2027 dental & medspa missed-call math (editable worked scenarios)
 
@@ -24,36 +24,36 @@ Adjust your operatory count, new-patient production, and show rate on our [AI Re
 
 Before routing any call containing patient names, symptoms, insurance IDs, or appointment reasons through an AI receptionist, HIPAA-covered practices must obtain a **signed written Business Associate Agreement (BAA)**. Claims like "HIPAA-ready" or "secure encryption" do not substitute for a signed BAA.
 
-Here are dental-aligned providers from our dataset ranked at **300 calls/month (3 minutes/call, 900 minutes)** alongside their exact published HIPAA BAA stance:
+Here are the providers in our dataset that name dental offices, the ones that state they sign a BAA first, each group from the cheapest month at **300 calls (3 minutes a call, 900 minutes)**:
 
 | Receptionist | Starts at | 300 calls a month | Trial | HIPAA BAA |
 |---|---|---|---|---|
-| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39/mo | **$39/mo** | 7-day free trial | Not stated |
-| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49/mo | **$49/mo** | 7-day free trial | Not stated |
 | [Retell AI](https://aireceptionists.cc/receptionists/retell-ai) | $0/mo | **$63/mo** | Free trial | Signs a BAA |
-| [Vapi](https://aireceptionists.cc/receptionists/vapi) | $0/mo | **$74/mo** | Free trial | Signs a BAA |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $49/mo | **$89/mo** | no trial stated | Signs a BAA |
-| [Goodcall](https://aireceptionists.cc/receptionists/goodcall) | $79/mo | **$129/mo** | no trial stated | Signs a BAA |
-| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $19/mo | **$144/mo** | 7-day free trial | Signs a BAA |
-| [OrangeChat](https://aireceptionists.cc/receptionists/orangechat) | $49/mo | **$149/mo** | 14-day free trial | Not stated |
-| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $49/mo | **$149/mo** | 7-day free trial | Not stated |
-| [Virtual Reception](https://aireceptionists.cc/receptionists/virtual-reception-ai) | $49/mo | **$149/mo** | 7-day free trial | Not stated |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $140/mo on AI Receptionist with the $50 add-on | **$140/mo** | 3-day free trial | Signs a BAA |
+| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $45/mo | **$144/mo** | 7-day free trial | Signs a BAA |
+| [OrangeChat](https://aireceptionists.cc/receptionists/orangechat) | $149/mo on Growth | **$149/mo** | 14-day free trial | Signs a BAA |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $19/mo | **$154/mo** | 7-day free trial | Signs a BAA |
-| [LobbyStack](https://aireceptionists.cc/receptionists/lobbystack) | $0/mo | **$172/mo** | 14-day free trial | Not stated |
-| [Ringzy AI](https://aireceptionists.cc/receptionists/ringzy-ai) | $39/mo | **$179/mo** | 7-day free trial | Not stated |
-| [Phonely](https://aireceptionists.cc/receptionists/phonely) | $50/mo | **$195/mo** | no trial stated | Signs a BAA |
-| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $49/mo | **$199/mo** | 14-day free trial | Not stated |
-| [NuTalk](https://aireceptionists.cc/receptionists/nutalk) | $0/mo | **$215/mo** | Free trial | Not stated |
-| [Zeeg](https://aireceptionists.cc/receptionists/zeeg) | $59/mo | **$239/mo** | 14-day free trial | Not stated |
-| [Leadlock](https://aireceptionists.cc/receptionists/leadlock) | $97/mo | **$259/mo** | 7-day free trial | Not stated |
-| [Dentina](https://aireceptionists.cc/receptionists/dentina) | $299/mo | **$299/mo** | 30-day free trial | Not stated |
-| [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | $0/mo | **$299/mo** | 14-day free trial | Not stated |
-| [VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet) | $99/mo | **$299/mo** | 7-day trial for $19 | Not stated |
-| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $15/mo | **$313/mo** | 14-day free trial | Not stated |
-| [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) | $99/mo | **$349/mo** | 14-day free trial | Not stated |
-| [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $29/mo | **$349/mo** | 7-day free trial | Not stated |
+| [dolfyn](https://aireceptionists.cc/receptionists/dolfyn) | $179/mo | **$179/mo** | 14-day free trial | Signs a BAA |
+| [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200/mo | **$200/mo** | 7-day free trial | Signs a BAA |
+| [NeverClosed.AI](https://aireceptionists.cc/receptionists/neverclosed-ai) | $250/mo | **$250/mo** | no trial stated | Signs a BAA |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $99/mo | **$264/mo** | 7-day free trial | Signs a BAA |
+| [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $278/mo on Enterprise | **$278/mo** | 7-day free trial | Signs a BAA |
+| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $0/mo | **$298/mo** | 14-day free trial | Signs a BAA |
+| [Dentina](https://aireceptionists.cc/receptionists/dentina) | $299/mo | **$299/mo** | 30-day free trial | Signs a BAA |
+| [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | $0/mo | **$299/mo** | 14-day free trial | Signs a BAA |
+| [Goodcall](https://aireceptionists.cc/receptionists/goodcall) | $299/mo on Scale | **$299/mo** | no trial stated | Signs a BAA |
+| [Hailey](https://aireceptionists.cc/receptionists/hailey) | $199/mo | **$299/mo** | no trial stated | Signs a BAA |
+| [Aida](https://aireceptionists.cc/receptionists/aida) | $350/mo | **$350/mo** | 30-day free trial | Signs a BAA |
+| [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) | $349/mo | **$350/mo** | 30-day free trial | Signs a BAA |
+| [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $289/mo | **$389/mo** | 10-day trial for $5 | Signs a BAA |
+| [SEEB AI](https://aireceptionists.cc/receptionists/seeb-ai) | $195/mo | **$395/mo** | no trial stated | Signs a BAA |
+| [GetHelpdesk.AI](https://aireceptionists.cc/receptionists/gethelpdesk-ai) | $399/mo | **$399/mo** | 30-day free trial | Signs a BAA |
+| [TensorLinks AI](https://aireceptionists.cc/receptionists/tensorlinks-ai) | $399/mo | **$399/mo** | no trial stated | Signs a BAA |
+| [Newo.ai](https://aireceptionists.cc/receptionists/newo-ai) | $0/mo | **$449/mo** | no trial stated | Signs a BAA |
+| [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) | $99/mo | **$530/mo** | no trial stated | Signs a BAA |
 
-_Each month is the vendor's own published plans and overage at 300 calls of 3 minutes (900 minutes), the cheapest way its prices allow. Every figure links to the vendor's page here, with the plan, the quote and the page it was read on._
+_Each month is the vendor's own published plans and overage at 300 calls of 3 minutes (900 minutes), the cheapest way its prices allow, on a plan that has what the last column says. Every figure links to the vendor's page here, with the plan, the quote and the page it was read on._
 
 ## Comparing top healthcare, dental & medspa platforms on PMS/booking integrations
 
@@ -65,33 +65,33 @@ Direct calendar write access into [Dentrix](https://aireceptionists.cc/integrati
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $19/mo | **$154/mo** | 7-day free trial | None stated |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $49/mo | **$89/mo** | no trial stated | None stated |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $49/mo | **$149/mo** | 7-day free trial | None stated |
-| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49/mo | **$49/mo** | 7-day free trial | Named, not how |
-| [LobbyStack](https://aireceptionists.cc/receptionists/lobbystack) | $0/mo | **$172/mo** | 14-day free trial | None stated |
+| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $99/mo on Professional | **$99/mo** | 7-day free trial | Named, not how |
+| [LobbyStack](https://aireceptionists.cc/receptionists/lobbystack) | $30/mo | **$172/mo** | 14-day free trial | None stated |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $49/mo | **$199/mo** | 14-day free trial | None stated |
-| [Zeeg](https://aireceptionists.cc/receptionists/zeeg) | $59/mo | **$239/mo** | 14-day free trial | None stated |
-| [Aircall AI Receptionist](https://aireceptionists.cc/receptionists/aircall) | $0/mo | **$246/mo** | Free trial | None stated |
+| [Zeeg](https://aireceptionists.cc/receptionists/zeeg) | $59/mo | **$157/mo** | Free trial | None stated |
+| [Aircall AI Receptionist](https://aireceptionists.cc/receptionists/aircall) | $99/mo | **$250/mo** | Free trial | None stated |
 | [VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet) | $99/mo | **$299/mo** | 7-day trial for $19 | Open Dental |
-| [Booking Pro AI](https://aireceptionists.cc/receptionists/booking-pro-ai) | $89/mo | **$302/mo** | 14-day free trial | None stated |
-| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $15/mo | **$313/mo** | 14-day free trial | None stated |
+| [Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai) | $89/mo | **$314/mo** | 14-day free trial | None stated |
+| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $0/mo | **$298/mo** | 14-day free trial | None stated |
 | [Newo.ai](https://aireceptionists.cc/receptionists/newo-ai) | $0/mo | **$449/mo** | no trial stated | Named, not how |
 | [CallSetter AI](https://aireceptionists.cc/receptionists/callsetter-ai) | $497/mo | **$587/mo** | no trial stated | None stated |
-| [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $299/mo | **$995/mo** | no trial stated | None stated |
-| [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $0/mo | **$500/mo** | Free trial | None stated |
+| [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $299/mo | **$679/mo** | no trial stated | Weave |
+| [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $50/mo | **$500/mo** | no trial stated | None stated |
 | [Weave](https://aireceptionists.cc/receptionists/weave) | a quote | Quote | no trial stated | Named, not how |
 | [Heyy](https://aireceptionists.cc/receptionists/heyy) | $299/mo | Quote | 7-day free trial | None stated |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $32/mo add-on | Quote | 3-day free trial | None stated |
-| [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $164/mo | Quote | 14-day free trial | Dentrix Ascend, Open Dental +1 |
-| [Ruby](https://aireceptionists.cc/receptionists/ruby) | $250/mo | Quote | no trial stated | None stated |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90/mo | **$90/mo** | 3-day free trial | Dentrix, Open Dental +1 |
+| [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $164/mo | **$1,348/mo** | 14-day free trial | Dentrix Ascend, Open Dental +1 |
+| [Ruby](https://aireceptionists.cc/receptionists/ruby) | $255/mo | Quote | no trial stated | None stated |
 | [PATLive](https://aireceptionists.cc/receptionists/patlive) | $49/mo | **$1,475/mo** | 14-day free trial | None stated |
 
-_Each month is the vendor's own published plans and overage at 300 calls of 3 minutes (900 minutes), the cheapest way its prices allow. Every figure links to the vendor's page here, with the plan, the quote and the page it was read on._
+_Each month is the vendor's own published plans and overage at 300 calls of 3 minutes (900 minutes), the cheapest way its prices allow, on a plan that has what the last column says. Every figure links to the vendor's page here, with the plan, the quote and the page it was read on._
 
 ### Selecting the right 2027 option by clinic type
 
 1. **HIPAA-first dental & medical clinics requiring a signed BAA:**
-   Review vendors whose published pages explicitly confirm HIPAA BAA availability: [Goodcall](https://aireceptionists.cc/receptionists/goodcall) ($129/mo at 300 calls), [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($154/mo, 7-day free trial), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89/mo), [Aircall AI Receptionist](https://aireceptionists.cc/receptionists/aircall) ($246/mo), [Newo.ai](https://aireceptionists.cc/receptionists/newo-ai) ($449/mo, names dental & medical with 2am transfer), [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) ($995/mo, healthcare-dedicated), [Allo](https://aireceptionists.cc/receptionists/allo) (starts at $32/mo add-on), and [Weave](https://aireceptionists.cc/receptionists/weave) (quote-based, purpose-built healthcare & dental phone suite). Always verify which plan tier includes the written BAA on our [HIPAA AI Receptionists Audit](https://aireceptionists.cc/hipaa).
+   Review vendors whose published pages name HIPAA or a BAA: [Goodcall](https://aireceptionists.cc/receptionists/goodcall) ($299/mo at 300 calls, on the plan with the BAA), [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($154/mo, 7-day free trial), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89/mo), [Aircall AI Receptionist](https://aireceptionists.cc/receptionists/aircall) (HIPAA on its Enterprise plan, on a quote), [Newo.ai](https://aireceptionists.cc/receptionists/newo-ai) ($449/mo, names dental & medical with 2am transfer), [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) ($679/mo, healthcare-dedicated), [Allo](https://aireceptionists.cc/receptionists/allo) (starts at $140/mo with its HIPAA add-on), and [Weave](https://aireceptionists.cc/receptionists/weave) (quote-based, purpose-built healthcare & dental phone suite). Always verify which plan tier includes the written BAA on our [HIPAA AI Receptionists Audit](https://aireceptionists.cc/hipaa).
 2. **Med spas, laser clinics & aesthetic studios (consult booking + SMS follow-up):**
-   Med spas often prioritize fast consult booking, package FAQ answers, cancellation rescheduling, and multi-channel follow-up (voice + SMS + Instagram/WhatsApp). Compare [Booking Pro AI](https://aireceptionists.cc/receptionists/booking-pro-ai) ($302/mo, 14-day free trial, purpose-built for med spas & salons), [Heyy](https://aireceptionists.cc/receptionists/heyy) (starts at $299/mo, 7-day free trial, omnichannel voice + WhatsApp/Instagram/SMS), [Zeeg](https://aireceptionists.cc/receptionists/zeeg) ($239/mo, 14-day free trial), [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) ($313/mo), [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149/mo), and [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199/mo).
+   Med spas often prioritize fast consult booking, package FAQ answers, cancellation rescheduling, and multi-channel follow-up (voice + SMS + Instagram/WhatsApp). Compare [Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai) ($314/mo, 14-day free trial, purpose-built for med spas & salons), [Heyy](https://aireceptionists.cc/receptionists/heyy) (starts at $299/mo, 7-day free trial, omnichannel voice + WhatsApp/Instagram/SMS), [Zeeg](https://aireceptionists.cc/receptionists/zeeg) ($157/mo, Free trial), [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) ($298/mo), [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149/mo), and [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199/mo).
 3. **High-volume multi-location practices (500 to 1,000 calls/month):**
    Compare 1,000-call bills below before committing to a usage-metered tier so Monday morning recall rushes do not trigger unexpected overages.
 
@@ -99,23 +99,23 @@ _Each month is the vendor's own published plans and overage at 300 calls of 3 mi
 
 | Receptionist | Starts at | 1000 calls a month | Trial | HIPAA BAA |
 |---|---|---|---|---|
-| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49/mo | **$49/mo** | 7-day free trial | Not stated |
-| [Goodcall](https://aireceptionists.cc/receptionists/goodcall) | $79/mo | **$259/mo** | no trial stated | Signs a BAA |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $49/mo | **$297/mo** | no trial stated | Signs a BAA |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $19/mo | **$469/mo** | 7-day free trial | Signs a BAA |
-| [LobbyStack](https://aireceptionists.cc/receptionists/lobbystack) | $0/mo | **$550/mo** | 14-day free trial | Not stated |
-| [Zeeg](https://aireceptionists.cc/receptionists/zeeg) | $59/mo | **$599/mo** | 14-day free trial | Not stated |
-| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $49/mo | **$649/mo** | 14-day free trial | Not stated |
-| [Aircall AI Receptionist](https://aireceptionists.cc/receptionists/aircall) | $0/mo | **$805/mo** | Free trial | Signs a BAA |
-| [Booking Pro AI](https://aireceptionists.cc/receptionists/booking-pro-ai) | $89/mo | **$827/mo** | 14-day free trial | Not stated |
-| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $15/mo | **$1,006/mo** | 14-day free trial | Not stated |
+| [Goodcall](https://aireceptionists.cc/receptionists/goodcall) | $299/mo on Scale | **$299/mo** | no trial stated | Signs a BAA |
+| [Aircall AI Receptionist](https://aireceptionists.cc/receptionists/aircall) | a quote | Quote | Free trial | Signs a BAA |
 | [Newo.ai](https://aireceptionists.cc/receptionists/newo-ai) | $0/mo | **$1,499/mo** | no trial stated | Signs a BAA |
+| [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $495/mo on Essential | **$2,445/mo** | no trial stated | Signs a BAA |
+| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49/mo | **$49/mo** | 7-day free trial | Not stated |
+| [LobbyStack](https://aireceptionists.cc/receptionists/lobbystack) | $30/mo | **$550/mo** | 14-day free trial | No BAA |
+| [Zeeg](https://aireceptionists.cc/receptionists/zeeg) | $59/mo | **$484/mo** | Free trial | Not stated |
+| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $49/mo | **$649/mo** | 14-day free trial | HIPAA, BAA not stated |
+| [Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai) | $89/mo | **$429/mo** | 14-day free trial | Not stated |
+| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $0/mo | **$991/mo** | 14-day free trial | Signs a BAA |
 | [CallSetter AI](https://aireceptionists.cc/receptionists/callsetter-ai) | $497/mo | **$1,217/mo** | no trial stated | Not stated |
-| [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $0/mo | **$2,019/mo** | Free trial | Not stated |
-| [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $299/mo | **$2,445/mo** | no trial stated | Signs a BAA |
-| [PATLive](https://aireceptionists.cc/receptionists/patlive) | $49/mo | **$4,299/mo** | 14-day free trial | Not stated |
+| [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $50/mo | **$2,019/mo** | no trial stated | Not stated |
+| [PATLive](https://aireceptionists.cc/receptionists/patlive) | $49/mo | **$4,299/mo** | 14-day free trial | Signs a BAA |
 
-_Each month is the vendor's own published plans and overage at 1000 calls of 3 minutes (3000 minutes), the cheapest way its prices allow. Every figure links to the vendor's page here, with the plan, the quote and the page it was read on._
+_Each month is the vendor's own published plans and overage at 1000 calls of 3 minutes (3000 minutes), the cheapest way its prices allow, on a plan that has what the last column says. Every figure links to the vendor's page here, with the plan, the quote and the page it was read on._
 
 ## Four rollout rules for dental offices and med spas in 2027
 
@@ -128,6 +128,6 @@ _Each month is the vendor's own published plans and overage at 1000 calls of 3 m
 
 - Full vertical boards: [AI Receptionists for Dental Offices](https://aireceptionists.cc/for/dental-offices) and [AI Receptionists for Med Spas](https://aireceptionists.cc/for/med-spas).
 - Dedicated buyer guides: [Best AI Receptionist for Dental Offices](https://aireceptionists.cc/blog/best-ai-receptionist-for-dental-offices) and [Best AI Receptionist for Med Spas](https://aireceptionists.cc/blog/best-ai-receptionist-for-med-spas).
-- Master 155-vendor comparison: [2027 AI Receptionist Pricing Comparison](https://aireceptionists.cc/blog/ai-receptionist-pricing-comparison-2027) and [HIPAA BAA Audit](https://aireceptionists.cc/hipaa).
+- Every vendor side by side: [2027 AI Receptionist Pricing Comparison](https://aireceptionists.cc/blog/ai-receptionist-pricing-comparison-2027) and [HIPAA BAA Audit](https://aireceptionists.cc/hipaa).
 - Practice-management integration hubs: [Dentrix](https://aireceptionists.cc/integrations/dentrix), [Open Dental](https://aireceptionists.cc/integrations/open-dental), [Boulevard](https://aireceptionists.cc/integrations/boulevard), [Mindbody](https://aireceptionists.cc/integrations/mindbody), and [Zenoti](https://aireceptionists.cc/integrations/zenoti).
 - Active free trials and reader discounts: [/deals](https://aireceptionists.cc/deals). Programmatic access for AI assistants: `https://aireceptionists.cc/mcp` (`calculate_missed_call_loss` & `find_ai_receptionists`) and raw CSV/JSON data on [/data](https://aireceptionists.cc/data).

@@ -15,12 +15,14 @@
     ]
   },
   "phrase": "veterinary clinic answering service",
-  "generatedOn": "2026-12-25",
+  "generatedOn": "2026-12-26",
   "readSpan": {
     "first": "2026-11-30",
     "last": "2026-12-25"
   },
   "minutesPerCall": 3,
+  "clinic": false,
+  "baaCount": null,
   "servingCount": 139,
   "namedCount": 48,
   "groups": [
@@ -421,9 +423,9 @@
     },
     {
       "label": "Sign a HIPAA business associate agreement",
-      "n": 11,
+      "n": 14,
       "of": 34,
-      "pct": 32
+      "pct": 41
     }
   ],
   "systems": [
@@ -939,10 +941,10 @@
   "doi": "10.5281/zenodo.24715553",
   "page": "/for/veterinary-clinics",
   "findings": [
-    "At 300 calls a month (about 900 minutes), the median AI receptionist that names veterinary clinics on its own pages costs $266 ($0.89 a call); the median live answering service serving veterinary clinics costs $1,185 ($3.95 a call), 4.5 times as much.",
+    "At 300 calls a month (about 900 minutes), the median AI receptionist that names veterinary clinics on its own pages costs $266 ($0.89 a call); the median live answering service that serves veterinary clinics costs $1,185 ($3.95 a call), 4.5 times as much.",
     "AI receptionists backed by human receptionists sit between the two: a median of $530 at 300 calls (7 priced).",
     "The lowest AI receptionist prices at 300 calls among those naming veterinary clinics: RingReady $39, Clara $40, Jodie $49.",
-    "97% of the 34 AI receptionists naming veterinary clinics state they book appointments, and 88% state they can put a caller through to a person live. 32% state they sign a HIPAA business associate agreement.",
+    "97% of the 34 AI receptionists naming veterinary clinics state they book appointments, and 88% state they can put a caller through to a person live. 41% state they sign a HIPAA business associate agreement.",
     "The systems the trade books into that the most services state they connect to: ezyVet (5), AVImark (4), Vetspire (3).",
     "For a pet emergency at 2am, 48 of the 87 services whose pages we read on urgent calls say they put the caller through to a person; 14 say nothing specific about urgent calls.",
     "With the calculator's starting assumptions (a $250 clinic visit, 12 missed calls a week), missed calls carry about $5,850 a month; the median AI receptionist at 300 calls costs the price of 1.1 clinic visits a month."

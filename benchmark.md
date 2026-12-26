@@ -52,9 +52,9 @@ Worked starting scenarios (editable by each shop owner in the calculator) pairin
 | Plumbers | 10 | $450 | 35% | $81,840/yr | $299/mo | 1 | 2d | [Compare](https://aireceptionists.cc/for/plumbers) |
 | HVAC contractors | 12 | $600 | 35% | $130,944/yr | $298/mo | 1 | 1d | [Compare](https://aireceptionists.cc/for/hvac) |
 | Roofers | 8 | $1,500 | 25% | $155,880/yr | $298/mo | 1 | 1d | [Compare](https://aireceptionists.cc/for/roofers) |
-| Dental offices | 12 | $500 | 40% | $124,704/yr | $298/mo | 1 | 1d | [Compare](https://aireceptionists.cc/for/dental-offices) |
+| Dental offices | 12 | $500 | 40% | $124,704/yr | $299/mo | 1 | 1d | [Compare](https://aireceptionists.cc/for/dental-offices) |
 | Law firms | 8 | $2,500 | 20% | $207,840/yr | $262/mo | 1 | 1d | [Compare](https://aireceptionists.cc/for/law-firms) |
-| Med spas | 10 | $450 | 40% | $93,528/yr | $264/mo | 1 | 2d | [Compare](https://aireceptionists.cc/for/med-spas) |
+| Med spas | 10 | $450 | 40% | $93,528/yr | $299/mo | 1 | 2d | [Compare](https://aireceptionists.cc/for/med-spas) |
 | Auto repair shops | 12 | $550 | 40% | $137,172/yr | $265/mo | 1 | 1d | [Compare](https://aireceptionists.cc/for/auto-repair-shops) |
 | Property managers | 12 | $900 | 25% | $140,292/yr | $256/mo | 1 | 1d | [Compare](https://aireceptionists.cc/for/property-management) |
 | Electricians | 10 | $500 | 35% | $90,924/yr | $299/mo | 1 | 2d | [Compare](https://aireceptionists.cc/for/electricians) |
@@ -68,15 +68,15 @@ Worked starting scenarios (editable by each shop owner in the calculator) pairin
 
 ## Trade-Specific Pricing Benchmark (Top 20 Local Trades)
 
-Costs below reflect standalone ready-to-run receptionists (excluding developer voice-API platforms) using each vendor's own published pricing at 300 calls/month (3 minutes/call, overages included).
+Costs below reflect standalone ready-to-run receptionists (excluding developer voice-API platforms) using each vendor's own published pricing at 300 calls/month (3 minutes/call, overages included). For dental offices, med spas, medical practices and other clinics the prices are those of vendors that state they sign a HIPAA Business Associate Agreement (BAA), on the plan that comes with it: a clinic may not let one without it take a patient's call.
 
 | Trade | Vendors | Lowest Plan | Lowest at 300 Calls | Median at 300 Calls | HIPAA BAA | 2am Transfer | Full Comparison |
 |---|---:|---|---|---|---:|---:|---|
-| Dental offices | 142 | $5/mo (MooseCRM) | $39/mo (RingReady) | $298/mo | 58 | 42 | [Compare](https://aireceptionists.cc/for/dental-offices) |
+| Dental offices | 142 | $10/mo (OnceHub) | $89/mo (AutomateNexus Voice) | $299/mo | 58 | 42 | [Compare](https://aireceptionists.cc/for/dental-offices) |
 | HVAC contractors | 142 | $5/mo (MooseCRM) | $39/mo (RingReady) | $298/mo | 34 | 47 | [Compare](https://aireceptionists.cc/for/hvac) |
 | Plumbers | 142 | $5/mo (MooseCRM) | $39/mo (RingReady) | $299/mo | 34 | 48 | [Compare](https://aireceptionists.cc/for/plumbers) |
 | Law firms | 106 | $5/mo (MooseCRM) | $39/mo (RingReady) | $262/mo | 30 | 36 | [Compare](https://aireceptionists.cc/for/law-firms) |
-| Med spas | 89 | $5/mo (MooseCRM) | $39/mo (RingReady) | $264/mo | 29 | 29 | [Compare](https://aireceptionists.cc/for/med-spas) |
+| Med spas | 89 | $19/mo (CallSphere) | $140/mo (Allo AI Receptionist) | $299/mo | 29 | 29 | [Compare](https://aireceptionists.cc/for/med-spas) |
 | Electricians | 132 | $5/mo (MooseCRM) | $39/mo (RingReady) | $299/mo | 31 | 45 | [Compare](https://aireceptionists.cc/for/electricians) |
 | Roofers | 134 | $5/mo (MooseCRM) | $39/mo (RingReady) | $298/mo | 30 | 45 | [Compare](https://aireceptionists.cc/for/roofers) |
 | Auto repair shops | 65 | $19/mo (Voka AI) | $39/mo (RingReady) | $265/mo | 20 | 23 | [Compare](https://aireceptionists.cc/for/auto-repair-shops) |
@@ -91,24 +91,24 @@ Costs below reflect standalone ready-to-run receptionists (excluding developer v
 | Pest control companies | 131 | $5/mo (MooseCRM) | $39/mo (RingReady) | $299/mo | 31 | 44 | [Compare](https://aireceptionists.cc/for/pest-control) |
 | Restaurants | 71 | $19/mo (CallSphere) | $50/mo (SkipCalls) | $250/mo | 19 | 17 | [Compare](https://aireceptionists.cc/for/restaurants) |
 | Salons and spas | 75 | $19/mo (Voka AI) | $39/mo (RingReady) | $253/mo | 23 | 26 | [Compare](https://aireceptionists.cc/for/salons) |
-| Medical practices | 119 | $5/mo (MooseCRM) | $39/mo (RingReady) | $270/mo | 47 | 35 | [Compare](https://aireceptionists.cc/for/medical-practices) |
+| Medical practices | 119 | $10/mo (OnceHub) | $89/mo (AutomateNexus Voice) | $299/mo | 47 | 35 | [Compare](https://aireceptionists.cc/for/medical-practices) |
 
 ## Top 5 Trade Benchmarks (Vendor Breakdown)
 
 ### Dental offices
 
-142 vendors explicitly name dental offices (or a covering trade). Full breakdown: https://aireceptionists.cc/for/dental-offices | Missed-call ROI calculator: https://aireceptionists.cc/missed-call-calculator/dental-offices
+142 vendors explicitly name dental offices (or a covering trade). 58 of them state they sign a HIPAA BAA, which a clinic needs; the table prices those, on the plan that comes with it. Full breakdown: https://aireceptionists.cc/for/dental-offices | Missed-call ROI calculator: https://aireceptionists.cc/missed-call-calculator/dental-offices
 
 | Vendor | Type | Starting Price | 300 Calls/mo | Free Trial | HIPAA BAA | Key Integrations |
 |---|---|---:|---:|---:|---|---|
-| [RingReady](https://aireceptionists.cc/receptionists/ringready) | AI receptionist | $39/mo | $39/mo | 7d | - | Zapier, ServiceTitan, Jobber, Clio |
-| [Clara](https://aireceptionists.cc/receptionists/clara) | AI receptionist | $39.99/mo | $40/mo | 7d | - | - |
-| [Jodie](https://aireceptionists.cc/receptionists/jodie) | AI receptionist | $49/mo | $49/mo | 7d | - | ServiceM8, GorillaDesk, HubSpot, Zoho CRM |
-| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | AI receptionist | $29.99/mo | $50/mo | 7d | - | Google Calendar, Microsoft Outlook, Apple Calendar, Calendly |
-| [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | AI receptionist | $5/mo | $69/mo | - | - | Zapier, Google Sheets |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | AI receptionist | $49/mo | $89/mo | - | Yes | Google Calendar, HubSpot, Salesforce, GoHighLevel |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | Phone system with AI add-on | $140/mo | $140/mo | 3d | Yes | Clio, JobNimbus, AgencyZoom, Dentrix |
+| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | AI receptionist | $45/mo | $144/mo | 7d | Yes | Zoho CRM, HubSpot, Jobber, Cal.com |
+| [OrangeChat](https://aireceptionists.cc/receptionists/orangechat) | AI receptionist | $149/mo | $149/mo | 14d | Yes | Google Calendar |
+| [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | AI receptionist | $19/mo | $154/mo | 7d | Yes | SimplePractice, ServiceTitan, Square, Google Calendar |
+| [dolfyn](https://aireceptionists.cc/receptionists/dolfyn) | AI receptionist | $179/mo | $179/mo | 14d | Yes | - |
 | [Rondah](https://aireceptionists.cc/receptionists/rondah) | AI receptionist | $600/mo | Quote | 30d | Yes | ABELDent, athenahealth, CareStack, Cloud 9 |
-| [Adit](https://aireceptionists.cc/receptionists/adit) | Built into practice software | Quote | Quote | - | - | AbelDent, Carestream Dental, ClearDent, Cloud 9 |
+| [Arini](https://aireceptionists.cc/receptionists/arini) | AI receptionist | Quote | Quote | - | Yes | Dentrix Ascend |
 
 ### HVAC contractors
 
@@ -157,18 +157,18 @@ Costs below reflect standalone ready-to-run receptionists (excluding developer v
 
 ### Med spas
 
-89 vendors explicitly name med spas (or a covering trade). Full breakdown: https://aireceptionists.cc/for/med-spas | Missed-call ROI calculator: https://aireceptionists.cc/missed-call-calculator/med-spas
+89 vendors explicitly name med spas (or a covering trade). 29 of them state they sign a HIPAA BAA, which a clinic needs; the table prices those, on the plan that comes with it. Full breakdown: https://aireceptionists.cc/for/med-spas | Missed-call ROI calculator: https://aireceptionists.cc/missed-call-calculator/med-spas
 
 | Vendor | Type | Starting Price | 300 Calls/mo | Free Trial | HIPAA BAA | Key Integrations |
 |---|---|---:|---:|---:|---|---|
-| [RingReady](https://aireceptionists.cc/receptionists/ringready) | AI receptionist | $39/mo | $39/mo | 7d | - | Zapier, ServiceTitan, Jobber, Clio |
-| [Clara](https://aireceptionists.cc/receptionists/clara) | AI receptionist | $39.99/mo | $40/mo | 7d | - | - |
-| [Jodie](https://aireceptionists.cc/receptionists/jodie) | AI receptionist | $49/mo | $49/mo | 7d | - | ServiceM8, GorillaDesk, HubSpot, Zoho CRM |
-| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | AI receptionist | $29.99/mo | $50/mo | 7d | - | Google Calendar, Microsoft Outlook, Apple Calendar, Calendly |
-| [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | AI receptionist | $5/mo | $69/mo | - | - | Zapier, Google Sheets |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | Phone system with AI add-on | $90/mo | $90/mo | 3d | Yes | Clio, JobNimbus, AgencyZoom, Dentrix |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | Phone system with AI add-on | $140/mo | $140/mo | 3d | Yes | Clio, JobNimbus, AgencyZoom, Dentrix |
+| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | AI receptionist | $45/mo | $144/mo | 7d | Yes | Zoho CRM, HubSpot, Jobber, Cal.com |
+| [CallPad](https://aireceptionists.cc/receptionists/callpad) | AI receptionist | $150/mo | $150/mo | 30d | Yes | Zenoti, Vagaro, Meevo, Cliniko |
+| [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | AI receptionist | $19/mo | $154/mo | 7d | Yes | SimplePractice, ServiceTitan, Square, Google Calendar |
+| [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | AI receptionist | $200/mo | $200/mo | 7d | Yes | Vagaro, Square Appointments, Fresha, Boulevard |
+| [NeverClosed.AI](https://aireceptionists.cc/receptionists/neverclosed-ai) | AI receptionist | $250/mo | $250/mo | - | Yes | Square |
 | [Lucent](https://aireceptionists.cc/receptionists/lucent) | AI receptionist | Quote | Quote | - | Yes | Boulevard, Vagaro, Zenoti, Mangomint |
-| [AutoRev](https://aireceptionists.cc/receptionists/autorev) | AI receptionist | Quote | Quote | 14d | - | ServiceTitan, Housecall Pro, Jobber, FieldEdge |
+| [Lippy](https://aireceptionists.cc/receptionists/lippy) | AI receptionist | Quote | Quote | - | Yes | Open Dental, ModMed, HubSpot, GoHighLevel |
 
 ## Calendar & CRM Integration Coverage
 

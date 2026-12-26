@@ -23,7 +23,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | Puts urgent calls through to you | $50 (SkipCalls) | $70 (Clara) | 60 |
 | Texts the caller | $39 (RingReady) | $39 (RingReady) | 59 |
 | All three on one plan | $50 (SkipCalls) | $70 (Clara) | 52 |
-| Answers in Spanish | $39 (RingReady) | $39 (RingReady) | 46 |
+| Answers in Spanish | $39 (RingReady) | $39 (RingReady) | 47 |
 | Prints how much use is included | $49 (Jodie) | $49 (Jodie) | 55 |
 
 ## The software real estate agents use

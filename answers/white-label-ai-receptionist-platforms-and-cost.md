@@ -42,7 +42,7 @@ How each month at ten clients comes about:
 - **echowin:** $500 for the plan, 9,000 minutes at $0.20.
 - **Call Crew:** $200 a client, 4,000 minutes at $0.20.
 
-Own brand, price on request: Aira, VirtualPBX, Goodcall, CallSphere, EchoCall, Call Agent AI, Reception, YourAtlas (Atlas), Newo.ai, ReceptionHQ, Vida, Dialzara, Smith.ai, AgentZap, Abby Connect, KickCall, LeadTruffle, LumiTalk, Revmo, Synthflow, Vendasta AI Receptionist and WeLoveJoe (Joe).
+Own brand, price on request: Aira, VirtualPBX, CallSphere, EchoCall, Goodcall, Call Agent AI, Reception, YourAtlas (Atlas), Newo.ai, ReceptionHQ, Vida, Dialzara, Smith.ai, AgentZap, Abby Connect, KickCall, LeadTruffle, LumiTalk, Revmo, Synthflow, Vendasta AI Receptionist and WeLoveJoe (Joe).
 
 With your own clients and calls, and what catches an agency out at each: [aireceptionists.cc/white-label-ai-receptionist](https://aireceptionists.cc/white-label-ai-receptionist). What agencies ask their clients: [the published prices](how-much-do-agencies-charge-for-an-ai-receptionist.md).
 

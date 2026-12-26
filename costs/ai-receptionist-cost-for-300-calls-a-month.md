@@ -11,7 +11,7 @@ With an AI receptionist, 300 calls of about 3 minutes cost from $39 a month (Rin
 | Puts urgent calls through to you | $50 (SkipCalls) | 90 |
 | Texts the caller | $39 (RingReady) | 87 |
 | Those three on one plan | $50 (SkipCalls) | 73 |
-| Answers in Spanish | $39 (RingReady) | 64 |
+| Answers in Spanish | $39 (RingReady) | 65 |
 | Signs a HIPAA agreement (BAA) | $89 (AutomateNexus Voice) | 25 |
 
 ## 300 calls a month, by business

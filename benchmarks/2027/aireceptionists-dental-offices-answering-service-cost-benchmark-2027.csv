@@ -1,26 +1,19 @@
 trade,service,kind,names_trade,usd_100_calls,usd_300_calls,usd_1000_calls,plan_at_300_calls,trial,books_appointments,live_transfer,prices_read_on,page
-dental-offices,RingReady,AI receptionist,yes,39,39,39,Professional,7 days free,yes,yes,2026-12-08,https://aireceptionists.cc/receptionists/ringready
-dental-offices,Jodie,AI receptionist,yes,49,49,49,Basic,7 days free,yes,yes,2026-12-08,https://aireceptionists.cc/receptionists/jodie
-dental-offices,AutomateNexus Voice,AI receptionist,yes,49,89,297,Call Catcher,,yes,yes,2026-12-11,https://aireceptionists.cc/receptionists/automatenexus-voice
+dental-offices,AutomateNexus Voice,AI receptionist,yes,49,89,297,Call Catcher,,yes,yes,2026-12-23,https://aireceptionists.cc/receptionists/automatenexus-voice
+dental-offices,Allo AI Receptionist,Phone system with AI add-on,yes,140,140,140,"AI Receptionist (add-on, per agent) with the $50 add-on",3 days free,yes,yes,2026-12-22,https://aireceptionists.cc/receptionists/allo
 dental-offices,Call Agent AI,AI receptionist,yes,120,144,390.1,Phone Growth,7 days free,yes,yes,2026-12-08,https://aireceptionists.cc/receptionists/callagentai
-dental-offices,OrangeChat,AI receptionist,yes,149,149,,Growth,14 days free,yes,yes,2026-12-12,https://aireceptionists.cc/receptionists/orangechat
-dental-offices,Rosie,AI receptionist,yes,149,149,,Scale,7 days free,yes,yes,2026-11-30,https://aireceptionists.cc/receptionists/rosie
-dental-offices,Virtual Reception,AI receptionist,yes,149,149,,Business,7 days free,yes,yes,2026-12-08,https://aireceptionists.cc/receptionists/virtual-reception-ai
-dental-offices,CallSphere,AI receptionist,yes,64,154,469,Answer,7 days free,yes,yes,2026-12-12,https://aireceptionists.cc/receptionists/callsphere
-dental-offices,LobbyStack,AI receptionist,yes,60,172,550,Pro,14 days free,yes,yes,2026-12-09,https://aireceptionists.cc/receptionists/lobbystack
-dental-offices,Ringzy AI,AI receptionist,yes,64,179,449,Pro,7 days free,yes,yes,2026-12-10,https://aireceptionists.cc/receptionists/ringzy-ai
-dental-offices,Marlie AI,AI receptionist,yes,66.5,199,649,Pro,14 days free,yes,yes,2026-12-01,https://aireceptionists.cc/receptionists/marlie-ai
-dental-offices,NuTalk,AI receptionist,yes,65,215,299,Pay as you go,,yes,,2026-12-08,https://aireceptionists.cc/receptionists/nutalk
-dental-offices,ReceptionHQ,AI + human receptionists,no,90,270,2015,MyAI Receptionist 300,7 days free,yes,yes,2026-12-10,https://aireceptionists.cc/receptionists/receptionhq
+dental-offices,OrangeChat,AI receptionist,yes,149,149,649,Growth,14 days free,yes,yes,2026-12-24,https://aireceptionists.cc/receptionists/orangechat
+dental-offices,CallSphere,AI receptionist,yes,64,154,469,Answer,7 days free,yes,yes,2026-12-23,https://aireceptionists.cc/receptionists/callsphere
+dental-offices,dolfyn,AI receptionist,yes,179,179,179,Starting price,14 days free,yes,yes,2026-12-24,https://aireceptionists.cc/receptionists/dolfyn
+dental-offices,Futuro AI,AI receptionist,yes,200,200,200,Small Business,7 days free,yes,yes,2026-12-24,https://aireceptionists.cc/receptionists/futuro
+dental-offices,NeverClosed.AI,AI receptionist,yes,250,250,250,Starter,,yes,yes,2026-12-21,https://aireceptionists.cc/receptionists/neverclosed-ai
+dental-offices,My AI Front Desk,AI receptionist,yes,114,264,789,Business-in-a-Box,7 days free,yes,yes,2026-11-30,https://aireceptionists.cc/receptionists/my-ai-front-desk
+dental-offices,Ask Benny,AI receptionist,yes,278,278,398,Enterprise (C$399),7 days free,yes,yes,2026-12-24,https://aireceptionists.cc/receptionists/ask-benny
+dental-offices,Nextiva XBert,Phone system with AI add-on,yes,100,298,991,XBert Premium,14 days free,yes,yes,2026-12-24,https://aireceptionists.cc/receptionists/nextiva
+dental-offices,Dentina,AI receptionist,yes,299,299,299,Standard (Inbound),30 days free,yes,yes,2026-11-30,https://aireceptionists.cc/receptionists/dentina
 dental-offices,Go Answer,AI + human receptionists,yes,149,299,999,Scale (AI receptionist),14 days free,yes,yes,2026-12-08,https://aireceptionists.cc/receptionists/go-answer
-dental-offices,Smith.ai,AI + human receptionists,no,212.5,500,2019,AI-first Pro (300 calls),,yes,yes,2026-11-30,https://aireceptionists.cc/receptionists/smith-ai
 dental-offices,Moneypenny,AI + human receptionists,yes,199,529.5,1620,AI Receptionist 250 calls,,yes,yes,2026-12-08,https://aireceptionists.cc/receptionists/moneypenny
-dental-offices,Answering Service Care,AI + human receptionists,no,210,585,1950,AI Enterprise,,,,2026-12-01,https://aireceptionists.cc/receptionists/answering-service-care
-dental-offices,Signius Communications,Live answering service,yes,373.75,1123.75,3748.75,Premier,,yes,yes,2026-12-08,https://aireceptionists.cc/receptionists/signius
-dental-offices,MAP Communications,Live answering service,yes,403,1161,3849,Premium,7 days free,yes,yes,2026-12-08,https://aireceptionists.cc/receptionists/map-communications
 dental-offices,Specialty Answering Service,Live answering service,yes,384.2,1185,3524,500 Minute,14 days free,yes,yes,2026-12-08,https://aireceptionists.cc/receptionists/specialty-answering-service
+dental-offices,Abby Connect,AI + human receptionists,yes,492,1348,4140,Professional (its AI answers),14 days free,yes,yes,2026-12-22,https://aireceptionists.cc/receptionists/abby-connect
 dental-offices,PATLive,Live answering service,no,479,1475,4299,Live Call Answering: 500 minutes,14 days free,yes,yes,2026-12-01,https://aireceptionists.cc/receptionists/patlive
-dental-offices,Davinci Virtual,Live answering service,yes,566.5,1616.5,5291.5,Business 50,,yes,yes,2026-12-08,https://aireceptionists.cc/receptionists/davinci-virtual
-dental-offices,Posh Virtual Receptionists,AI + human receptionists,yes,630,1755,5700,Lavish AI (mixed minutes),7 days free,yes,yes,2026-12-08,https://aireceptionists.cc/receptionists/posh
-dental-offices,Abby Connect,AI + human receptionists,yes,1380,,,,14 days free,yes,yes,2026-11-30,https://aireceptionists.cc/receptionists/abby-connect
-dental-offices,Ruby,Live answering service,yes,1725,,,,,yes,,2026-11-30,https://aireceptionists.cc/receptionists/ruby
+dental-offices,Ruby,Live answering service,yes,1770,,,,,yes,yes,2026-12-24,https://aireceptionists.cc/receptionists/ruby

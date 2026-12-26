@@ -15,12 +15,14 @@
     ]
   },
   "phrase": "garage door answering service",
-  "generatedOn": "2026-12-25",
+  "generatedOn": "2026-12-26",
   "readSpan": {
     "first": "2026-11-30",
     "last": "2026-12-25"
   },
   "minutesPerCall": 3,
+  "clinic": false,
+  "baaCount": null,
   "servingCount": 157,
   "namedCount": 36,
   "groups": [
@@ -953,7 +955,7 @@
   "doi": "10.5281/zenodo.24715553",
   "page": "/for/garage-door",
   "findings": [
-    "At 300 calls a month (about 900 minutes), the median AI receptionist that names garage door companies on its own pages costs $199 ($0.66 a call); the median live answering service serving garage door companies costs $1,185 ($3.95 a call), 6.0 times as much.",
+    "At 300 calls a month (about 900 minutes), the median AI receptionist that names garage door companies on its own pages costs $199 ($0.66 a call); the median live answering service that serves garage door companies costs $1,185 ($3.95 a call), 6.0 times as much.",
     "AI receptionists backed by human receptionists sit between the two: a median of $530 at 300 calls (7 priced).",
     "The lowest AI receptionist prices at 300 calls among those naming garage door companies: RingReady $39, Jodie $49, SkipCalls $50.",
     "93% of the 29 AI receptionists naming garage door companies state they book appointments, and 90% state they can put a caller through to a person live.",

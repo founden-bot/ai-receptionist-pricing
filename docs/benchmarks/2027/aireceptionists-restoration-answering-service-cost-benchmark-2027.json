@@ -15,12 +15,14 @@
     ]
   },
   "phrase": "restoration company answering service",
-  "generatedOn": "2026-12-25",
+  "generatedOn": "2026-12-26",
   "readSpan": {
     "first": "2026-11-30",
     "last": "2026-12-25"
   },
   "minutesPerCall": 3,
+  "clinic": false,
+  "baaCount": null,
   "servingCount": 155,
   "namedCount": 33,
   "groups": [
@@ -948,7 +950,7 @@
   "doi": "10.5281/zenodo.24715553",
   "page": "/for/restoration",
   "findings": [
-    "At 300 calls a month (about 900 minutes), the median AI receptionist that names water and fire restoration companies on its own pages costs $199 ($0.66 a call); the median live answering service serving water and fire restoration companies costs $1,185 ($3.95 a call), 6.0 times as much.",
+    "At 300 calls a month (about 900 minutes), the median AI receptionist that names water and fire restoration companies on its own pages costs $199 ($0.66 a call); the median live answering service that serves water and fire restoration companies costs $1,185 ($3.95 a call), 6.0 times as much.",
     "AI receptionists backed by human receptionists sit between the two: a median of $530 at 300 calls (7 priced).",
     "The lowest AI receptionist prices at 300 calls among those naming water and fire restoration companies: RingReady $39, EverAnswer $99, Answrr $139.",
     "91% of the 23 AI receptionists naming water and fire restoration companies state they book appointments, and 91% state they can put a caller through to a person live.",

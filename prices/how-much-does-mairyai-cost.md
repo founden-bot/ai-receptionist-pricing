@@ -54,7 +54,7 @@ At 300 calls a month of about 3 minutes, dolfyn costs less: $179 a month against
 
 ### Does MairyAI have a promo code or discount?
 
-MairyAI publishes no promo code, and we never guess one. What every new customer gets is a 14-day free trial, in its pricing page's words: "$0 for 14 days, 50 minutes included; card confirmed, nothing charged, trial ends automatically unless you choose to continue." (mairyai.com, read Dec 23, 2026). [MairyAI promo code and 14-day free trial](https://aireceptionists.cc/receptionists/mairyai/promo-code).
+MairyAI gives a new customer who signs up through our link 10% off your first 3 monthly payments on any plan (applied automatically at checkout), as its own terms state. No code is needed: the offer comes with the link. We do not test offers at checkout, so check that it shows before you pay. [MairyAI discount: the terms, and what you pay after it](https://aireceptionists.cc/receptionists/mairyai/promo-code).
 
 ### Does MairyAI have a free trial?
 
@@ -83,5 +83,7 @@ MairyAI names 11 trades on its own pages: HVAC contractors, plumbers, electricia
 ## Check it yourself
 
 The current page for MairyAI, with its trial and any reader offer: [aireceptionists.cc/receptionists/mairyai](https://aireceptionists.cc/receptionists/mairyai). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+Some of the links are from our partners. We might earn a commission if you click one.
 
 License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

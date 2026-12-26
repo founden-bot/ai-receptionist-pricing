@@ -15,12 +15,14 @@
     ]
   },
   "phrase": "locksmith answering service",
-  "generatedOn": "2026-12-25",
+  "generatedOn": "2026-12-26",
   "readSpan": {
     "first": "2026-11-30",
     "last": "2026-12-25"
   },
   "minutesPerCall": 3,
+  "clinic": false,
+  "baaCount": null,
   "servingCount": 156,
   "namedCount": 39,
   "groups": [
@@ -948,7 +950,7 @@
   "doi": "10.5281/zenodo.24715553",
   "page": "/for/locksmiths",
   "findings": [
-    "At 300 calls a month (about 900 minutes), the median AI receptionist that names locksmiths on its own pages costs $297 ($0.99 a call); the median live answering service serving locksmiths costs $1,185 ($3.95 a call), 4.0 times as much.",
+    "At 300 calls a month (about 900 minutes), the median AI receptionist that names locksmiths on its own pages costs $297 ($0.99 a call); the median live answering service that serves locksmiths costs $1,185 ($3.95 a call), 4.0 times as much.",
     "AI receptionists backed by human receptionists sit between the two: a median of $530 at 300 calls (7 priced).",
     "The lowest AI receptionist prices at 300 calls among those naming locksmiths: RingReady $39, Clara $40, Jodie $49.",
     "94% of the 31 AI receptionists naming locksmiths state they book appointments, and 90% state they can put a caller through to a person live.",

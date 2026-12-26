@@ -23,7 +23,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | Puts urgent calls through to you | $50 (SkipCalls) | $70 (Clara) | 73 |
 | Texts the caller | $39 (RingReady) | $39 (RingReady) | 72 |
 | All three on one plan | $50 (SkipCalls) | $70 (Clara) | 63 |
-| Answers in Spanish | $39 (RingReady) | $39 (RingReady) | 52 |
+| Answers in Spanish | $39 (RingReady) | $39 (RingReady) | 53 |
 | Prints how much use is included | $49 (Jodie) | $49 (Jodie) | 70 |
 
 ## The software HVAC contractors use

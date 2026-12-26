@@ -15,12 +15,14 @@
     ]
   },
   "phrase": "roofer answering service",
-  "generatedOn": "2026-12-25",
+  "generatedOn": "2026-12-26",
   "readSpan": {
     "first": "2026-11-30",
     "last": "2026-12-25"
   },
   "minutesPerCall": 3,
+  "clinic": false,
+  "baaCount": null,
   "servingCount": 159,
   "namedCount": 88,
   "groups": [
