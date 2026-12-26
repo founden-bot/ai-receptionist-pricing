@@ -1,117 +1,147 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Q1 2027 SMB Missed-Call ROI Embed Kit (CC BY 4.0) | AIreceptionists.cc</title>
-<meta name="description" content="Free, zero-script, zero-cookie embeddable Missed-Call Revenue Loss & 2027 AI Receptionist Payback widgets for HVAC, plumbing, roofing, dental, medspa, legal, real estate, and auto-repair newsletters, blogs, and agencies.">
-<style>
-:root{--bg:#f8faf9;--card:#ffffff;--fg:#111816;--muted:#52605a;--line:#dde5e1;--accent:#0B6E53;--accent-fg:#ffffff}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-main{max-width:960px;margin:0 auto;padding:36px 20px 64px}
-.kicker{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
-h1{margin:6px 0 10px;font-size:32px;line-height:1.18;letter-spacing:-.02em}
-.lede{margin:0 0 24px;max-width:740px;color:var(--muted);font-size:16px}
-.cta-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
-.btn{display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:8px;font-weight:600;font-size:14px;text-decoration:none;border:1px solid var(--line);background:var(--card);color:var(--fg)}
-.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-fg)}
-.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
-.tab{padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--fg);font-size:13.5px;font-weight:600;cursor:pointer}
-.tab.active{background:var(--accent);border-color:var(--accent);color:var(--accent-fg)}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;margin-bottom:24px}
-.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-bottom:16px}
-label{display:block;font-size:12px;font-weight:600;color:var(--muted);margin-bottom:4px}
-input{width:100%;padding:9px 11px;border:1px solid var(--line);border-radius:8px;font:inherit;font-size:14px}
-iframe{width:100%;height:410px;border:1px solid var(--line);border-radius:10px;background:#fff}
-pre{overflow-x:auto;white-space:pre-wrap;word-break:break-all;background:#f1f5f3;border:1px solid var(--line);border-radius:8px;padding:12px;font-size:12.5px;line-height:1.5;margin:10px 0 0}
-.copy-row{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-top:14px}
-.small{font-size:13px;color:var(--muted)}
-a{color:var(--accent)}
-</style>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Free Embeddable Missed-Call ROI Calculator Widget | AIreceptionists.cc</title>
+  <meta name="description" content="Zero-cookie interactive Missed-Call Revenue-Loss & AI-Receptionist ROI Calculator widget for trade blogs, SMB newsletters, and agency sites. 13 vertical presets (HVAC, dental, law firms, medspas). MIT license." />
+  <link rel="canonical" href="https://aireceptionists.cc/embed-calculator" />
+  <style>
+    :root{--bg:#ffffff;--card:#f8faf9;--fg:#111816;--muted:#52605a;--line:#e2e8e5;--accent:#0B6E53;--accent-fg:#ffffff}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+    main{max-width:960px;margin:0 auto;padding:32px 20px 56px}
+    h1{margin:0 0 8px;font-size:28px;line-height:1.2;letter-spacing:-0.02em}
+    h2{margin:32px 0 10px;font-size:19px;line-height:1.3}
+    p{margin:0 0 14px;color:var(--muted);max-width:68ch}
+    a{color:var(--accent);text-decoration:none;font-weight:500}
+    a:hover{text-decoration:underline}
+    .bar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+    .btn{appearance:none;border:1px solid var(--line);background:#fff;color:var(--fg);font:inherit;font-size:13px;font-weight:500;padding:7px 13px;border-radius:999px;cursor:pointer}
+    .btn:hover{border-color:var(--accent)}
+    .btn.active{background:var(--accent);border-color:var(--accent);color:var(--accent-fg);font-weight:600}
+    .box{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:16px;margin:16px 0}
+    pre{margin:8px 0 0;padding:12px;background:#fff;border:1px solid var(--line);border-radius:8px;overflow-x:auto;font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:pre-wrap;word-break:break-all;color:var(--fg)}
+    .row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+    .copy{appearance:none;border:1px solid var(--line);background:#fff;color:var(--fg);font:inherit;font-size:12px;font-weight:600;padding:6px 12px;border-radius:8px;cursor:pointer}
+    .copy:hover{border-color:var(--accent)}
+    table{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:10px}
+    th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left}
+    th{font-size:11.5px;text-transform:uppercase;letter-spacing:0.04em;color:var(--muted)}
+    code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px}
+  </style>
 </head>
 <body>
-<main>
-  <div class="kicker">CC BY 4.0 Trade Newsletter &amp; Agency Partner Kit</div>
-  <h1>Embed the 2027 SMB Missed-Call ROI Calculator</h1>
-  <p class="lede">Built for US HVAC, plumbing, roofing, dental, medspa, law-firm, real-estate, and auto-repair newsletters, trade podcasts, contractor coaches, and local-service agencies. Zero JavaScript, zero cookies, auto-updated from published vendor pricing across 153 AI receptionists.</p>
-  <div class="cta-bar">
-    <a class="btn primary" href="https://aireceptionists.cc/tools/missed-call-roi?utm_source=github_embed_kit&utm_medium=embed_kit&utm_campaign=q1-2027-buyers">Open full interactive ROI calculator &rarr;</a>
-    <a class="btn" href="https://aireceptionists.cc/deals?utm_source=github_embed_kit&utm_medium=embed_kit&utm_campaign=q1-2027-buyers">Verified Q1 2027 reader deals &amp; free trials</a>
-    <a class="btn" href="https://aireceptionists.cc/after-hours?utm_source=github_embed_kit&utm_medium=embed_kit&utm_campaign=q1-2027-buyers">After-hours &amp; 2am emergency answering</a>
-  </div>
+  <main>
+    <p style="font-size:12px;text-transform:uppercase;letter-spacing:0.06em;font-weight:600;color:var(--accent);margin-bottom:6px">MIT License &middot; CC BY 4.0 Pricing Data &middot; Zero Cookies</p>
+    <h1>Interactive Missed-Call ROI Calculator Widget</h1>
+    <p>Drop a live Missed-Call Revenue-Loss &amp; AI-Receptionist Payback calculator into any trade blog, SMB newsletter, WordPress site, or agency proposal. Pre-loaded with 13 local-service presets and backed by verified 2027 AI receptionist pricing on <a href="https://aireceptionists.cc/embed-calculator">AIreceptionists.cc</a>.</p>
 
-  <div class="panel">
-    <div class="tabs" id="tabs"></div>
-    <div class="grid">
-      <div><label for="src">Your newsletter / site slug</label><input id="src" value="your-newsletter" placeholder="e.g. hvac-weekly"></div>
-      <div><label for="missed">Missed calls / week</label><input id="missed" type="number" min="2" max="60" value="14"></div>
-      <div><label for="ticket">Avg job / patient value ($)</label><input id="ticket" type="number" min="100" max="5000" step="25" value="650"></div>
-      <div><label for="calls">Total monthly calls</label><input id="calls" type="number" min="50" max="1000" step="25" value="300"></div>
+    <div class="bar" role="group" aria-label="Try industry presets">
+      <button type="button" class="btn active" data-v="hvac">HVAC</button>
+      <button type="button" class="btn" data-v="dental">Dental (HIPAA BAA)</button>
+      <button type="button" class="btn" data-v="law-firms">Law Firms</button>
+      <button type="button" class="btn" data-v="medspa">Medspas</button>
+      <button type="button" class="btn" data-v="plumbing">Plumbing</button>
+      <button type="button" class="btn" data-v="roofing">Roofing</button>
+      <button type="button" class="btn" data-v="auto-repair">Auto Repair</button>
+      <button type="button" class="btn" data-v="veterinary">Veterinary</button>
     </div>
-    <iframe id="preview" title="2027 Missed-Call ROI Calculator Preview" loading="lazy"></iframe>
-    <div class="copy-row">
-      <span class="small">Paste into WordPress, Webflow, Ghost, Squarespace, Wix, or Beehiiv (HTML block).</span>
-      <button class="tab" id="copyBtn" type="button">Copy HTML iframe</button>
+
+    <div id="live-demo">
+      <div data-aireceptionists-roi data-vertical="hvac" data-theme="light" data-source="github-pages-widget"></div>
     </div>
-    <pre id="code"></pre>
-  </div>
 
-  <p class="small">Data source: <a href="https://aireceptionists.cc/data?utm_source=github_embed_kit&utm_medium=embed_kit&utm_campaign=q1-2027-buyers">AIreceptionists.cc open dataset</a> (CC BY 4.0) &middot; <a href="https://github.com/founden-bot/ai-receptionist-pricing">GitHub repository</a>.</p>
-</main>
-<script>
-const VERTICALS = [
-  { id: "hvac", label: "HVAC", missed: 14, ticket: 650, calls: 300 },
-  { id: "plumbing", label: "Plumbing", missed: 14, ticket: 550, calls: 300 },
-  { id: "roofing", label: "Roofing", missed: 10, ticket: 2500, calls: 200 },
-  { id: "dental", label: "Dental", missed: 15, ticket: 850, calls: 350 },
-  { id: "medspa", label: "Medspa", missed: 12, ticket: 700, calls: 300 },
-  { id: "law-firms", label: "Law Firms", missed: 10, ticket: 2500, calls: 250 },
-  { id: "real-estate", label: "Real Estate", missed: 12, ticket: 2000, calls: 300 },
-  { id: "auto-repair", label: "Auto Repair", missed: 15, ticket: 500, calls: 350 },
-];
-let current = VERTICALS[0];
-const tabsEl = document.getElementById("tabs");
-const srcEl = document.getElementById("src");
-const missedEl = document.getElementById("missed");
-const ticketEl = document.getElementById("ticket");
-const callsEl = document.getElementById("calls");
-const previewEl = document.getElementById("preview");
-const codeEl = document.getElementById("code");
-const copyBtn = document.getElementById("copyBtn");
+    <h2>Copy-paste embed code</h2>
+    <div class="box">
+      <div class="row">
+        <strong>1. Auto-resizing script embed (WordPress, Webflow, Ghost, Shopify, HTML)</strong>
+        <button type="button" class="copy" id="copy-script">Copy script</button>
+      </div>
+      <pre id="code-script"></pre>
+    </div>
 
-function render() {
-  const cleanSrc = (srcEl.value || "your-newsletter").toLowerCase().replace(/[^a-z0-9-]/g, "").slice(0, 40) || "your-newsletter";
-  const m = Math.min(60, Math.max(2, parseInt(missedEl.value, 10) || current.missed));
-  const t = Math.min(5000, Math.max(100, parseInt(ticketEl.value, 10) || current.ticket));
-  const c = Math.min(1000, Math.max(50, parseInt(callsEl.value, 10) || current.calls));
-  const url = `https://aireceptionists.cc/embed/missed-call-roi?vertical=${current.id}&missed=${m}&ticket=${t}&calls=${c}&source=${cleanSrc}`;
-  previewEl.src = url;
-  codeEl.textContent = `<iframe src="${url}" title="2027 Missed-Call ROI Calculator: ${current.label}" width="100%" height="410" loading="lazy" style="border:1px solid #e2e8e5;border-radius:10px"></iframe>`;
-}
+    <div class="box">
+      <div class="row">
+        <strong>2. Standalone iframe embed (Squarespace, Wix, Notion)</strong>
+        <button type="button" class="copy" id="copy-iframe">Copy iframe</button>
+      </div>
+      <pre id="code-iframe"></pre>
+    </div>
 
-VERTICALS.forEach((v, i) => {
-  const b = document.createElement("button");
-  b.type = "button";
-  b.className = "tab" + (i === 0 ? " active" : "");
-  b.textContent = v.label;
-  b.onclick = () => {
-    current = v;
-    missedEl.value = v.missed;
-    ticketEl.value = v.ticket;
-    callsEl.value = v.calls;
-    document.querySelectorAll(".tabs .tab").forEach((el) => el.classList.remove("active"));
-    b.classList.add("active");
-    render();
-  };
-  tabsEl.appendChild(b);
-});
+    <div class="box">
+      <div class="row">
+        <strong>3. Live SVG benchmark card for email newsletters (Substack, Beehiiv, ConvertKit, Markdown)</strong>
+        <button type="button" class="copy" id="copy-svg">Copy newsletter HTML</button>
+      </div>
+      <pre id="code-svg"></pre>
+    </div>
 
-[srcEl, missedEl, ticketEl, callsEl].forEach((el) => el.addEventListener("input", render));
-copyBtn.onclick = async () => {
-  try { await navigator.clipboard.writeText(codeEl.textContent); copyBtn.textContent = "Copied!"; setTimeout(() => copyBtn.textContent = "Copy HTML iframe", 1800); } catch {}
-};
-render();
-</script>
+    <h2>All 13 vertical presets</h2>
+    <table>
+      <thead><tr><th>Vertical</th><th><code>data-vertical</code></th><th>Starting avg ticket</th><th>Full 2027 comparison</th></tr></thead>
+      <tbody>
+        <tr><td>HVAC</td><td><code>hvac</code></td><td>$600</td><td><a href="https://aireceptionists.cc/for/hvac">HVAC AI receptionists</a></td></tr>
+        <tr><td>Dental</td><td><code>dental</code></td><td>$500 (HIPAA BAA)</td><td><a href="https://aireceptionists.cc/for/dental-offices">Dental AI receptionists</a></td></tr>
+        <tr><td>Law Firms</td><td><code>law-firms</code></td><td>$2,500</td><td><a href="https://aireceptionists.cc/for/law-firms">Law firm AI receptionists</a></td></tr>
+        <tr><td>Medspas</td><td><code>medspa</code></td><td>$450 (HIPAA BAA)</td><td><a href="https://aireceptionists.cc/for/med-spas">Medspa AI receptionists</a></td></tr>
+        <tr><td>Plumbing</td><td><code>plumbing</code></td><td>$450</td><td><a href="https://aireceptionists.cc/for/plumbers">Plumber AI receptionists</a></td></tr>
+        <tr><td>Roofing</td><td><code>roofing</code></td><td>$1,500</td><td><a href="https://aireceptionists.cc/for/roofers">Roofer AI receptionists</a></td></tr>
+        <tr><td>Auto Repair</td><td><code>auto-repair</code></td><td>$550</td><td><a href="https://aireceptionists.cc/for/auto-repair-shops">Auto repair AI receptionists</a></td></tr>
+        <tr><td>Veterinary</td><td><code>veterinary</code></td><td>$250</td><td><a href="https://aireceptionists.cc/for/veterinary-clinics">Vet clinic AI receptionists</a></td></tr>
+        <tr><td>Real Estate</td><td><code>real-estate</code></td><td>$3,000</td><td><a href="https://aireceptionists.cc/for/real-estate">Real estate AI receptionists</a></td></tr>
+        <tr><td>Chiropractic &amp; PT</td><td><code>chiro-pt</code></td><td>$450 (HIPAA BAA)</td><td><a href="https://aireceptionists.cc/for/chiropractors">Chiro AI receptionists</a></td></tr>
+        <tr><td>Accounting &amp; CPA</td><td><code>accounting</code></td><td>$1,800</td><td><a href="https://aireceptionists.cc/for/accounting-firms">Accounting AI receptionists</a></td></tr>
+        <tr><td>Insurance</td><td><code>insurance</code></td><td>$1,200</td><td><a href="https://aireceptionists.cc/for/insurance-agencies">Insurance AI receptionists</a></td></tr>
+        <tr><td>Salons &amp; Spas</td><td><code>salons</code></td><td>$150</td><td><a href="https://aireceptionists.cc/for/salons">Salon AI receptionists</a></td></tr>
+      </tbody>
+    </table>
+
+    <p style="margin-top:28px;font-size:13px">Full configurator with dark mode, locked presets, and custom starting numbers: <a href="https://aireceptionists.cc/embed-calculator">aireceptionists.cc/embed-calculator</a> &middot; Source repository: <a href="https://github.com/founden-bot/missed-call-roi-widget">github.com/founden-bot/missed-call-roi-widget</a> &middot; Open 2027 dataset: <a href="https://aireceptionists.cc/data">aireceptionists.cc/data</a></p>
+  </main>
+
+  <script src="https://aireceptionists.cc/widget/missed-call-roi.js" async></script>
+  <script>
+    (function () {
+      var active = "hvac";
+      var demo = document.getElementById("live-demo");
+      var codeScript = document.getElementById("code-script");
+      var codeIframe = document.getElementById("code-iframe");
+      var codeSvg = document.getElementById("code-svg");
+      var buttons = document.querySelectorAll("[data-v]");
+
+      function update(v) {
+        active = v;
+        codeScript.textContent = '<div data-aireceptionists-roi data-vertical="' + v + '" data-theme="light" data-source="your-site"></div>\n<script src="https://aireceptionists.cc/widget/missed-call-roi.js" async></' + 'script>';
+        codeIframe.textContent = '<iframe src="https://aireceptionists.cc/embed/missed-call-roi?vertical=' + v + '&theme=light&source=your-site" title="Missed-Call ROI Calculator" width="100%" height="580" loading="lazy" style="border:1px solid #e2e8e5;border-radius:12px"></iframe>';
+        codeSvg.textContent = '<a href="https://aireceptionists.cc/tools/missed-call-roi?vertical=' + v + '&utm_source=your-newsletter&utm_medium=newsletter_card" target="_blank" rel="noopener">\n  <img src="https://aireceptionists.cc/embed/missed-call-roi.svg?vertical=' + v + '" alt="2027 Missed-Call ROI Benchmark" width="680" style="max-width:100%;height:auto;border:0;border-radius:12px" />\n</a>';
+        demo.innerHTML = '<iframe src="https://aireceptionists.cc/embed/missed-call-roi?vertical=' + encodeURIComponent(v) + '&theme=light&source=github-pages-widget" title="Interactive Missed-Call ROI Calculator" width="100%" height="600" style="border:1px solid #e2e8e5;border-radius:12px;display:block"></iframe>';
+        for (var i = 0; i < buttons.length; i++) {
+          buttons[i].classList.toggle("active", buttons[i].getAttribute("data-v") === v);
+        }
+      }
+
+      for (var i = 0; i < buttons.length; i++) {
+        buttons[i].addEventListener("click", function (ev) {
+          update(ev.currentTarget.getAttribute("data-v"));
+        });
+      }
+
+      function bindCopy(btnId, preEl) {
+        var b = document.getElementById(btnId);
+        b.addEventListener("click", function () {
+          navigator.clipboard.writeText(preEl.textContent).then(function () {
+            var old = b.textContent;
+            b.textContent = "Copied";
+            setTimeout(function () { b.textContent = old; }, 1800);
+          });
+        });
+      }
+      bindCopy("copy-script", codeScript);
+      bindCopy("copy-iframe", codeIframe);
+      bindCopy("copy-svg", codeSvg);
+      update("hvac");
+    })();
+  </script>
 </body>
 </html>
