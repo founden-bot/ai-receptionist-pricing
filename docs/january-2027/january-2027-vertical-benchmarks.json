@@ -53,8 +53,8 @@
         {
           "name": "MedReception AI",
           "slug": "medreception-ai",
-          "starts_at_usd": 299,
-          "est_300_calls_usd": 679,
+          "starts_at_usd": 495,
+          "est_300_calls_usd": 995,
           "hipaa_baa": "Yes (BAA)",
           "integrations": [
             "ModMed",
@@ -81,7 +81,7 @@
         {
           "name": "OrangeChat",
           "slug": "orangechat",
-          "starts_at_usd": 49,
+          "starts_at_usd": 149,
           "est_300_calls_usd": 149,
           "hipaa_baa": "Yes (BAA)",
           "integrations": [
@@ -91,7 +91,7 @@
         {
           "name": "Ruby",
           "slug": "ruby",
-          "starts_at_usd": 143,
+          "starts_at_usd": 255,
           "est_300_calls_usd": null,
           "hipaa_baa": "Yes (BAA)",
           "integrations": [
@@ -133,8 +133,8 @@
         {
           "name": "Allo AI Receptionist",
           "slug": "allo",
-          "starts_at_usd": 45,
-          "est_300_calls_usd": 90,
+          "starts_at_usd": 140,
+          "est_300_calls_usd": 140,
           "hipaa_baa": "Yes (BAA)",
           "integrations": [
             "Clio",
@@ -147,8 +147,8 @@
         {
           "name": "Goodcall",
           "slug": "goodcall",
-          "starts_at_usd": 79,
-          "est_300_calls_usd": 129,
+          "starts_at_usd": 299,
+          "est_300_calls_usd": 299,
           "hipaa_baa": "Yes (BAA)",
           "integrations": [
             "Google Calendar",
@@ -632,8 +632,8 @@
         {
           "name": "MedReception AI",
           "slug": "medreception-ai",
-          "starts_at_usd": 299,
-          "est_300_calls_usd": 679,
+          "starts_at_usd": 495,
+          "est_300_calls_usd": 995,
           "hipaa_baa": "Yes (BAA)",
           "integrations": [
             "ModMed",
@@ -660,8 +660,8 @@
         {
           "name": "Allo AI Receptionist",
           "slug": "allo",
-          "starts_at_usd": 45,
-          "est_300_calls_usd": 90,
+          "starts_at_usd": 140,
+          "est_300_calls_usd": 140,
           "hipaa_baa": "Yes (BAA)",
           "integrations": [
             "Clio",
@@ -674,8 +674,8 @@
         {
           "name": "Goodcall",
           "slug": "goodcall",
-          "starts_at_usd": 79,
-          "est_300_calls_usd": 129,
+          "starts_at_usd": 299,
+          "est_300_calls_usd": 299,
           "hipaa_baa": "Yes (BAA)",
           "integrations": [
             "Google Calendar",
@@ -702,7 +702,7 @@
         {
           "name": "Botpress Voice",
           "slug": "botpress",
-          "starts_at_usd": 189,
+          "starts_at_usd": null,
           "est_300_calls_usd": null,
           "hipaa_baa": "Yes (BAA)",
           "integrations": [
@@ -744,8 +744,8 @@
         {
           "name": "Intercom Fin Voice",
           "slug": "intercom",
-          "starts_at_usd": 39,
-          "est_300_calls_usd": 598,
+          "starts_at_usd": 139,
+          "est_300_calls_usd": 736,
           "hipaa_baa": "Yes (BAA)",
           "integrations": [
             "Salesforce",
@@ -758,7 +758,7 @@
         {
           "name": "OrangeChat",
           "slug": "orangechat",
-          "starts_at_usd": 49,
+          "starts_at_usd": 149,
           "est_300_calls_usd": 149,
           "hipaa_baa": "Yes (BAA)",
           "integrations": [
