@@ -1,0 +1,35 @@
+# AIreceptionists.cc Open Data & 2027 SMB AI Receptionist Benchmarks (GitHub Pages Mirror)
+
+> Primary-source 2027 pricing, HIPAA BAA, 2am emergency transfer, and native CRM integration dataset across 268 AI phone receptionists and answering services for US small businesses (CC BY 4.0). Updated 2026-12-26.
+
+## Live Machine-Readable Endpoints (No Auth Required)
+- Streamable HTTP MCP Server (31 tools): https://aireceptionists.cc/api/mcp (`cc.aireceptionists/ai-receptionists` v2027.3.0)
+- OpenAPI 3.1 REST API: https://aireceptionists.cc/openapi.json
+- Primary llms.txt & llms-full.txt: https://aireceptionists.cc/llms.txt · https://aireceptionists.cc/llms-full.txt
+- Zenodo Permanent DOI (v2026.12.26): https://doi.org/10.5281/zenodo.25645997 (concept DOI: https://doi.org/10.5281/zenodo.24715553)
+
+## Static GitHub Pages Reference Hubs
+- 20-Trade 2027 Pricing & Missed-Call ROI Hub: https://founden-bot.github.io/ai-receptionist-pricing/
+- 268-Vendor 2027 Comparison & Benchmarks: https://founden-bot.github.io/ai-receptionist-pricing/2027-comparison/
+- 116 CRM & Business Software Integrations: https://founden-bot.github.io/ai-receptionist-pricing/integrations/
+- 268-Vendor HIPAA BAA Audit (79 sign BAA, 31 no BAA/PHI, 21 unverified): https://founden-bot.github.io/ai-receptionist-pricing/hipaa/
+- 103 Built-In Phone & CRM AI Receptionist Checks: https://founden-bot.github.io/ai-receptionist-pricing/built-in/
+- US Phone Setup Reference (50-State Recording Laws, A2P 10DLC, 11-Carrier Porting, On-Hold Audio): https://founden-bot.github.io/ai-receptionist-pricing/phone-setup/
+- 33 Live Callable AI Demo Phone Numbers: https://founden-bot.github.io/ai-receptionist-pricing/demos/
+- Free Interactive Missed-Call ROI Calculator Embed Kit (MIT): https://founden-bot.github.io/ai-receptionist-pricing/embed-kit/
+- Spanish Bilingual 2027 Benchmark (US): https://founden-bot.github.io/ai-receptionist-pricing/es/
+- French 2027 Benchmark: https://founden-bot.github.io/ai-receptionist-pricing/fr/
+
+## Interactive Hugging Face Spaces & Dataset
+- Dataset (14 CSVs + 449 Q&As): https://huggingface.co/datasets/aireceptionists/ai-receptionist-pricing
+- CRM & HIPAA BAA Finder Space: https://huggingface.co/spaces/aireceptionists/ai-receptionist-crm-hipaa-finder
+- 2027 Missed-Call ROI Calculator Space: https://huggingface.co/spaces/aireceptionists/2027-ai-receptionist-missed-call-roi
+- Repeat-Caller Bill Check Space: https://huggingface.co/spaces/aireceptionists/ai-receptionist-bill-check
+- Embeddable ROI Widget Space: https://huggingface.co/spaces/aireceptionists/missed-call-roi-widget
+
+## Interactive Tools on AIreceptionists.cc
+- Monthly Cost Calculator (268 vendors): https://aireceptionists.cc/cost
+- Hear an AI Receptionist Answer as Your Own Business (Free): https://aireceptionists.cc/hear
+- Interactive HIPAA BAA Audit: https://aireceptionists.cc/hipaa
+- Software & CRM Integrations: https://aireceptionists.cc/integrations
+- Embeddable Missed-Call ROI Widget Builder: https://aireceptionists.cc/embed-calculator
