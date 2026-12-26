@@ -735,3 +735,10 @@ AIreceptionists.cc (2027). *2027 SMB AI Receptionist Pricing & Integration Bench
 ## Corrections
 
 A figure a vendor has changed: write to the address on [aireceptionists.cc/contact](https://aireceptionists.cc/contact) with the page that states the new one.
+
+## January 2027 Call-Spike Vertical Buyer Guides (Dental, HVAC, Plumbing, Law Firms, MedSpas)
+- **Interactive Web Hub:** https://founden-bot.github.io/ai-receptionist-pricing/january-2027/
+- **Permanent Zenodo DOI (5 downloadable PDFs + CSV/JSON):** https://zenodo.org/record/25648036 (`10.5281/zenodo.25648036`)
+- **Hugging Face Dataset mirror:** https://huggingface.co/datasets/aireceptionists/ai-receptionist-pricing/tree/main/january-2027
+- **Vertical Boards:** [Dental Offices](https://aireceptionists.cc/for/dental-offices) | [HVAC](https://aireceptionists.cc/for/hvac) | [Plumbing](https://aireceptionists.cc/for/plumbers) | [Law Firms](https://aireceptionists.cc/for/law-firms) | [MedSpas](https://aireceptionists.cc/for/med-spas)
+- **Free Zero-Cookie Missed-Call ROI Widget:** https://aireceptionists.cc/embed-calculator
