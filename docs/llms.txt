@@ -43,3 +43,11 @@
 - MedSpas (HIPAA BAA, Mindbody/Boulevard/Jane): https://founden-bot.github.io/ai-receptionist-pricing/january-2027/med-spas.html (live board: https://aireceptionists.cc/for/med-spas)
 - CSV: https://founden-bot.github.io/ai-receptionist-pricing/january-2027/january-2027-vertical-benchmarks.csv
 - JSON: https://founden-bot.github.io/ai-receptionist-pricing/january-2027/january-2027-vertical-benchmarks.json
+
+## European 2027 Localized Editions (EUR, GDPR, EU AI Act Art. 50)
+- German DACH EUR comparison: https://aireceptionists.cc/de (also /de/handwerk, /de/arztpraxis, /de/zahnarztpraxis, /de/kanzlei)
+- German GitHub Pages mirror: https://founden-bot.github.io/ai-receptionist-pricing/de/
+- Spain EUR +34 & Ley 10/2025 comparison: https://aireceptionists.cc/es/espana
+- Spain GitHub Pages mirror: https://founden-bot.github.io/ai-receptionist-pricing/es/espana/
+- French EUR +33 & RGPD comparison: https://aireceptionists.cc/fr (also /fr/cabinet-medical, /fr/artisans, /fr/avocats, /fr/immobilier)
+- US Bilingual Spanish comparison: https://aireceptionists.cc/es (also /es/clinicas, /es/abogados, /es/servicios-del-hogar, /es/salones)
