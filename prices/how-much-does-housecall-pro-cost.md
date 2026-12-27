@@ -1,6 +1,6 @@
 # How much does Housecall Pro CSR AI cost? Every published plan (December 2026)
 
-**Short answer.** Housecall Pro CSR AI is AI phone answering built into practice or business software. The AI receptionist requires a separate quote on top of the base plan. Read on housecallpro.com, Nov 30, 2026.
+**Short answer.** Housecall Pro CSR AI is AI phone answering built into practice or business software. The AI receptionist requires a separate quote on top of the base plan. Read on housecallpro.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -8,7 +8,7 @@
 | --- | ---: | --- | --- |
 | Housecall Pro Basic (the phone or software plan it needs) | $79 | Not stated | Not stated |
 
-Prices read on [its own page](https://www.housecallpro.com/pricing/), 2026-11-30.
+Prices read on [its own page](https://www.housecallpro.com/pricing/), 2026-12-27.
 
 ## Closest ones with a price you can work out
 

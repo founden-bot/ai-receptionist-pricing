@@ -1,6 +1,6 @@
 # How much does echowin cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** echowin is a platform for building your own AI voice agent. Its lowest published plan is $45 a month with 250 minutes. An extra minute costs $0.18. 300 calls a month of about 3 minutes each come to $144 a month on Steady. Read on echo.win, Dec 8, 2026.
+**Short answer.** echowin is a platform for building your own AI voice agent. Its lowest published plan is $45 a month with 250 minutes. An extra minute costs $0.18. 300 calls a month of about 3 minutes each come to $144 a month on Steady. Read on echo.win, Dec 27, 2026.
 
 ## Every plan
 
@@ -11,7 +11,7 @@
 | Busy | $150 | 1,000 minutes | $0.15 a minute |
 | Volume | $350 | 2,500 minutes | $0.14 a minute |
 
-Prices read on [its own page](https://echo.win/pricing), 2026-12-08.
+Prices read on [its own page](https://echo.win/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -39,11 +39,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does echowin cost a year?
 
-echowin's lowest published plan, Launch, is $45 a month, or $540 a year. For 300 calls a month of 3 minutes each, Steady costs $144 a month, or $1,728 for twelve months at the same usage. Prices from echo.win, read Dec 8, 2026. Renewal prices can change.
+echowin's lowest published plan, Launch, is $45 a month, or $540 a year. For 300 calls a month of 3 minutes each, Steady costs $144 a month, or $1,728 for twelve months at the same usage. Prices from echo.win, read Dec 27, 2026. Renewal prices can change.
 
 ### Has echowin raised its prices?
 
-No, it got cheaper. Its lowest price was $49.99 a month (100 minutes) on Mar 13, 2026 and is $45 a month (250 minutes) today. A month of 300 calls of three minutes came to $178 then and comes to $144 now. A page that says echowin starts at $49.99 gives an earlier price, last seen on its own page on Mar 13, 2026. From dated copies of echo.win/pricing in the Common Crawl web archive and its prices as we read them on Dec 8, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No, it got cheaper. Its lowest price was $49.99 a month (100 minutes) on Mar 13, 2026 and is $45 a month (250 minutes) today. A month of 300 calls of three minutes came to $178 then and comes to $144 now. A page that says echowin starts at $49.99 gives an earlier price, last seen on its own page on Mar 13, 2026. From dated copies of echo.win/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is echowin cheaper than other AI receptionists?
 
@@ -51,11 +51,11 @@ At 300 calls a month of about 3 minutes, the plan of echowin that costs least at
 
 ### Is echowin or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, echowin costs less: $144 a month against $632.50 for AgentZap, on their published prices (read Dec 8, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs echowin, side by side](https://aireceptionists.cc/compare/agentzap-vs-echowin).
+At 300 calls a month of about 3 minutes, echowin costs less: $144 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs echowin, side by side](https://aireceptionists.cc/compare/agentzap-vs-echowin).
 
 ### Is echowin or Call Agent AI cheaper?
 
-At 300 calls a month of about 3 minutes, both come to $144 a month on their published prices (read Dec 8, 2026 and Dec 8, 2026). [Call Agent AI vs echowin, side by side](https://aireceptionists.cc/compare/callagentai-vs-echowin).
+At 300 calls a month of about 3 minutes, both come to $144 a month on their published prices (read Dec 27, 2026 and Dec 27, 2026). [Call Agent AI vs echowin, side by side](https://aireceptionists.cc/compare/callagentai-vs-echowin).
 
 ### Does echowin have a free trial?
 

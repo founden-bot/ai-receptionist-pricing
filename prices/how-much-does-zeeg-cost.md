@@ -57,11 +57,11 @@ At 300 calls a month of about 3 minutes, the plan of Zeeg that costs least at th
 
 ### Is Zeeg or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Zeeg costs less: $156.50 a month against $632.50 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Zeeg, side by side](https://aireceptionists.cc/compare/agentzap-vs-zeeg).
+At 300 calls a month of about 3 minutes, Zeeg costs less: $156.50 a month against $632.50 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Zeeg, side by side](https://aireceptionists.cc/compare/agentzap-vs-zeeg).
 
 ### Is Zeeg or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Zeeg costs less: $156.50 a month against $409 for Frontivo.io, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [Frontivo.io vs Zeeg, side by side](https://aireceptionists.cc/compare/frontivo-vs-zeeg).
+At 300 calls a month of about 3 minutes, Zeeg costs less: $156.50 a month against $409 for Frontivo.io, on their published prices (read Dec 24, 2026 and Dec 27, 2026). At another volume the order can change. [Frontivo.io vs Zeeg, side by side](https://aireceptionists.cc/compare/frontivo-vs-zeeg).
 
 ### Does Zeeg have a promo code or discount?
 

@@ -1,6 +1,6 @@
 # How much does Maple cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Maple is an AI receptionist. Its lowest published plan is $150 a month. 300 calls a month of about 3 minutes each come to $150 a month on Maple Voice. Read on maple.inc, Dec 11, 2026.
+**Short answer.** Maple is an AI receptionist. Its lowest published plan is $150 a month. 300 calls a month of about 3 minutes each come to $150 a month on Maple Voice. Read on maple.inc, Dec 27, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Maple Pro | $350 | No limit | None |
 | Maple Enterprise | On request | Not stated | Not stated |
 
-Prices read on [its own page](https://maple.inc/pricing), 2026-12-11.
+Prices read on [its own page](https://maple.inc/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -44,11 +44,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Maple cost a year?
 
-Maple's lowest published plan, Maple Voice, is $150 a month, or $1,800 a year. With annual billing it is $85 a month, or $1,020 a year. For 300 calls a month of 3 minutes each, Maple Voice costs $150 a month, or $1,800 for twelve months at the same usage. Prices from maple.inc, read Dec 11, 2026. Renewal prices can change.
+Maple's lowest published plan, Maple Voice, is $150 a month, or $1,800 a year. With annual billing it is $85 a month, or $1,020 a year. For 300 calls a month of 3 minutes each, Maple Voice costs $150 a month, or $1,800 for twelve months at the same usage. Prices from maple.inc, read Dec 27, 2026. Renewal prices can change.
 
 ### Has Maple raised its prices?
 
-Yes. The lowest price of Maple Voice was $120 a month on Jan 20, 2026 and is $150 a month (unlimited) today. A page that says Maple starts at $120 gives an earlier price, last seen on its own page on Jan 20, 2026. From dated copies of maple.inc/pricing in the Common Crawl web archive and its prices as we read them on Dec 11, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+Yes. The lowest price of Maple Voice was $120 a month on Jan 20, 2026 and is $150 a month (unlimited) today. A page that says Maple starts at $120 gives an earlier price, last seen on its own page on Jan 20, 2026. From dated copies of maple.inc/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is Maple cheaper than other AI receptionists?
 
@@ -56,11 +56,11 @@ At 300 calls a month of about 3 minutes, the plan of Maple that costs least at t
 
 ### Is Maple or AI Phone 360 cheaper?
 
-At 300 calls a month of about 3 minutes, Maple costs less: $150 a month against $266.24 for AI Phone 360, on their published prices (read Dec 11, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs Maple, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-maple).
+At 300 calls a month of about 3 minutes, Maple costs less: $150 a month against $266.24 for AI Phone 360, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AI Phone 360 vs Maple, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-maple).
 
 ### Is Maple or AI Recepts cheaper?
 
-At 300 calls a month of about 3 minutes, Maple costs less: $150 a month against $219 for AI Recepts, on their published prices (read Dec 11, 2026 and Dec 21, 2026). At another volume the order can change. [AI Recepts vs Maple, side by side](https://aireceptionists.cc/compare/ai-recepts-vs-maple).
+At 300 calls a month of about 3 minutes, Maple costs less: $150 a month against $219 for AI Recepts, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AI Recepts vs Maple, side by side](https://aireceptionists.cc/compare/ai-recepts-vs-maple).
 
 ### Does Maple have a free trial?
 

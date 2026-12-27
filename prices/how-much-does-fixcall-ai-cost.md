@@ -53,7 +53,7 @@ At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month agai
 
 ### Is FixCall AI or Call Crew cheaper?
 
-At 300 calls a month of about 3 minutes, FixCall AI costs less: $449 a month against $497 for Call Crew, on their published prices (read Dec 24, 2026 and Dec 24, 2026). At another volume the order can change. [Call Crew vs FixCall AI, side by side](https://aireceptionists.cc/compare/call-crew-vs-fixcall-ai).
+At 300 calls a month of about 3 minutes, FixCall AI costs less: $449 a month against $497 for Call Crew, on their published prices (read Dec 24, 2026 and Dec 27, 2026). At another volume the order can change. [Call Crew vs FixCall AI, side by side](https://aireceptionists.cc/compare/call-crew-vs-fixcall-ai).
 
 ### Does FixCall AI have a free trial?
 

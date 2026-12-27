@@ -1,6 +1,6 @@
 # How much does AI Recepts cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** AI Recepts is an AI receptionist. Its lowest published plan is $69 a month with 150 minutes. An extra minute costs $0.20. 300 calls a month of about 3 minutes each come to $219 a month on Starter. Read on airecepts.com, Dec 21, 2026.
+**Short answer.** AI Recepts is an AI receptionist. Its lowest published plan is $69 a month with 150 minutes. An extra minute costs $0.20. 300 calls a month of about 3 minutes each come to $219 a month on Starter. Read on airecepts.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -11,7 +11,7 @@
 | Business | $379 | 1,500 minutes | $0.20 a minute |
 | Enterprise | $699 | Unlimited minutes | Not stated |
 
-Prices read on [its own page](https://airecepts.com/pricing), 2026-12-21.
+Prices read on [its own page](https://airecepts.com/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -44,11 +44,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does AI Recepts cost a year?
 
-AI Recepts' lowest published plan, Starter, is $69 a month, or $828 a year. For 300 calls a month of 3 minutes each, Starter costs $219 a month, or $2,628 for twelve months at the same usage. Prices from airecepts.com, read Dec 21, 2026. Renewal prices can change.
+AI Recepts' lowest published plan, Starter, is $69 a month, or $828 a year. For 300 calls a month of 3 minutes each, Starter costs $219 a month, or $2,628 for twelve months at the same usage. Prices from airecepts.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Has AI Recepts raised its prices?
 
-No, it got cheaper. Its lowest price was $100 a month (150 minutes) on Jul 14, 2026 and is $69 a month (150 minutes) today. A month of 300 calls of three minutes came to $250 then and comes to $219 now. A page that says AI Recepts starts at $100 gives an earlier price, last seen on its own page on Jul 14, 2026. From dated copies of airecepts.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 21, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No, it got cheaper. Its lowest price was $100 a month (150 minutes) on Jul 14, 2026 and is $69 a month (150 minutes) today. A month of 300 calls of three minutes came to $250 then and comes to $219 now. A page that says AI Recepts starts at $100 gives an earlier price, last seen on its own page on Jul 14, 2026. From dated copies of airecepts.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is AI Recepts cheaper than other AI receptionists?
 
@@ -56,11 +56,11 @@ At 300 calls a month of about 3 minutes, the plan of AI Recepts that costs least
 
 ### Is AI Recepts or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $219 for AI Recepts, on their published prices (read Dec 21, 2026 and Dec 24, 2026). At another volume the order can change. [AI Recepts vs Ask Benny, side by side](https://aireceptionists.cc/compare/ai-recepts-vs-ask-benny).
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $219 for AI Recepts, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [AI Recepts vs Ask Benny, side by side](https://aireceptionists.cc/compare/ai-recepts-vs-ask-benny).
 
 ### Is AI Recepts or Bland AI cheaper?
 
-At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $219 for AI Recepts, on their published prices (read Dec 21, 2026 and Dec 24, 2026). At another volume the order can change. [AI Recepts vs Bland AI, side by side](https://aireceptionists.cc/compare/ai-recepts-vs-bland-ai).
+At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $219 for AI Recepts, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AI Recepts vs Bland AI, side by side](https://aireceptionists.cc/compare/ai-recepts-vs-bland-ai).
 
 ### Does AI Recepts have a free trial?
 

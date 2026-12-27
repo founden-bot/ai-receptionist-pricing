@@ -1,6 +1,6 @@
 # How much does Bland AI cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Bland AI is a platform for building your own AI voice agent. It charges from $0.14 per minute. 300 calls a month of about 3 minutes each come to $126.00 a month on Start before extras. Billed on top: Plus the phone line, billed separately on your own carrier or Bland's at pass-through cost. Read on bland.ai, Dec 24, 2026.
+**Short answer.** Bland AI is a platform for building your own AI voice agent. It charges from $0.14 per minute. 300 calls a month of about 3 minutes each come to $126.00 a month on Start before extras. Billed on top: Plus the phone line, billed separately on your own carrier or Bland's at pass-through cost. Read on bland.ai, Dec 27, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Build | $299 | 50 concurrent calls, 2,000 calls/day, 50 knowledge bases | $0.12 a minute |
 | Enterprise | On request | Not stated | Not stated |
 
-Prices read on [its own page](https://www.bland.ai/pricing), 2026-12-24.
+Prices read on [its own page](https://www.bland.ai/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -49,11 +49,11 @@ At 300 calls a month of about 3 minutes, the plan of Bland AI that costs least a
 
 ### Is Bland AI or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $160 for Ask Benny, on their published prices (read Dec 24, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Bland AI, side by side](https://aireceptionists.cc/compare/ask-benny-vs-bland-ai).
+At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $160 for Ask Benny, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Bland AI, side by side](https://aireceptionists.cc/compare/ask-benny-vs-bland-ai).
 
 ### Is Bland AI or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $409 for Frontivo.io, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [Bland AI vs Frontivo.io, side by side](https://aireceptionists.cc/compare/bland-ai-vs-frontivo).
+At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $409 for Frontivo.io, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Bland AI vs Frontivo.io, side by side](https://aireceptionists.cc/compare/bland-ai-vs-frontivo).
 
 ### Does Bland AI have a free trial?
 

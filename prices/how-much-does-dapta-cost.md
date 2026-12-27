@@ -1,6 +1,6 @@
 # How much does Dapta cost? Every published plan (December 2026)
 
-**Short answer.** Dapta is a platform for building your own AI voice agent. Its lowest published plan is $99 a month. Billed on top: Each plan holds credits that calls and texts use up. Its pages print no price per minute. Read on dapta.ai, Dec 24, 2026.
+**Short answer.** Dapta is a platform for building your own AI voice agent. Its lowest published plan is $99 a month. Billed on top: Each plan holds credits that calls and texts use up. Its pages print no price per minute. Read on dapta.ai, Dec 27, 2026.
 
 ## Every plan
 
@@ -11,7 +11,7 @@
 | Prime | $1,499 | 1.5M Credits | Not stated |
 | Custom | On request | Consumption-based credits | Not stated |
 
-Prices read on [its own page](https://dapta.ai/pricing/), 2026-12-24.
+Prices read on [its own page](https://dapta.ai/pricing/), 2026-12-27.
 
 ## Closest ones with a price you can work out
 
@@ -29,7 +29,7 @@ What 300 calls a month cost at Dapta cannot be worked out from its pages. The 5 
 
 ### How much does Dapta cost a year?
 
-Dapta's lowest published plan, Pro, is $99 a month, or $1,188 a year. Prices from dapta.ai, read Dec 24, 2026. Renewal prices can change.
+Dapta's lowest published plan, Pro, is $99 a month, or $1,188 a year. Prices from dapta.ai, read Dec 27, 2026. Renewal prices can change.
 
 ### Can I cancel Dapta?
 
@@ -41,7 +41,7 @@ Dapta says a first AI sales agent can be built in two minutes.
 
 ### Has Dapta raised its prices?
 
-No. Its lowest price is $99 a month, as on 3 dated copies of its pricing page from Jan 19 to Jul 20, 2026. Its plans cost the same today. From dated copies of dapta.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 24, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No. Its lowest price is $99 a month, as on 3 dated copies of its pricing page from Jan 19 to Jul 20, 2026. Its plans cost the same today. From dated copies of dapta.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Does Dapta have a free trial?
 

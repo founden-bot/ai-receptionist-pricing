@@ -1,6 +1,6 @@
 # How much does RingCentral AI Receptionist cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** RingCentral AI Receptionist is a business phone system with an AI receptionist add-on. Its lowest published plan is $49 a month with 100 minutes. An extra minute costs $0.50. 300 calls a month of about 3 minutes each come to $449 a month on AI Receptionist standalone. Read on ringcentral.com, Nov 30, 2026.
+**Short answer.** RingCentral AI Receptionist is a business phone system with an AI receptionist add-on. Its lowest published plan is $49 a month with 100 minutes. An extra minute costs $0.50. 300 calls a month of about 3 minutes each come to $449 a month on AI Receptionist standalone. Read on ringcentral.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | AIR + RingEX Core (add-on bundle) | $69 | 100 minutes | $0.50 a minute |
 | Base phone plan required for the add-on: RingEX Core (the phone or software plan it needs) | $30 | Per user. Unlimited domestic calling, SMS/MMS, team messaging. | Not stated |
 
-Prices read on [its own page](https://www.ringcentral.com/pricing/ai-receptionist), 2026-11-30.
+Prices read on [its own page](https://www.ringcentral.com/pricing/ai-receptionist), 2026-12-27.
 
 ## What a real month comes to
 
@@ -42,7 +42,7 @@ Yes: AI Receptionist (AIR). It answers around the clock, books appointments and 
 
 ### How much does RingCentral AI Receptionist cost a year?
 
-RingCentral AI Receptionist's lowest published plan, AI Receptionist standalone, is $49 a month, or $588 a year. For 300 calls a month of 3 minutes each, AI Receptionist standalone costs $449 a month, or $5,388 for twelve months at the same usage. Prices from ringcentral.com, read Nov 30, 2026. Renewal prices can change.
+RingCentral AI Receptionist's lowest published plan, AI Receptionist standalone, is $49 a month, or $588 a year. For 300 calls a month of 3 minutes each, AI Receptionist standalone costs $449 a month, or $5,388 for twelve months at the same usage. Prices from ringcentral.com, read Dec 27, 2026. Renewal prices can change.
 
 ### What do customers say about RingCentral AI Receptionist?
 
@@ -54,11 +54,11 @@ At 300 calls a month of about 3 minutes, the plan of RingCentral AI Receptionist
 
 ### Is RingCentral AI Receptionist or Aira cheaper?
 
-At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $449 for RingCentral AI Receptionist, on their published prices (read Nov 30, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs RingCentral AI Receptionist, side by side](https://aireceptionists.cc/compare/aira-vs-ringcentral).
+At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $449 for RingCentral AI Receptionist, on their published prices (read Dec 27, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs RingCentral AI Receptionist, side by side](https://aireceptionists.cc/compare/aira-vs-ringcentral).
 
 ### Is RingCentral AI Receptionist or Dialzara cheaper?
 
-At 300 calls a month of about 3 minutes, Dialzara costs less: $349 a month against $449 for RingCentral AI Receptionist, on their published prices (read Nov 30, 2026 and Nov 30, 2026). At another volume the order can change. [Dialzara vs RingCentral AI Receptionist, side by side](https://aireceptionists.cc/compare/dialzara-vs-ringcentral).
+At 300 calls a month of about 3 minutes, Dialzara costs less: $349 a month against $449 for RingCentral AI Receptionist, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Dialzara vs RingCentral AI Receptionist, side by side](https://aireceptionists.cc/compare/dialzara-vs-ringcentral).
 
 ### Does RingCentral AI Receptionist have a free trial?
 

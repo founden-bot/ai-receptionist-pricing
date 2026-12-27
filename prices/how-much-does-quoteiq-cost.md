@@ -1,6 +1,6 @@
 # How much does QuoteIQ cost? Every published plan (December 2026)
 
-**Short answer.** QuoteIQ is AI phone answering built into practice or business software. Its lowest published plan is $29.99 a month. Read on myquoteiq.com, Dec 23, 2026.
+**Short answer.** QuoteIQ is AI phone answering built into practice or business software. Its lowest published plan is $29.99 a month. Read on myquoteiq.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -12,7 +12,7 @@
 | Elite | $299.99 | Terms section 05 table: Elite, $299.99 monthly, $2,999.99/yr, up to 10 users, 5,000 IQ Cre | Not stated |
 | Max | $699.99 | Terms section 05 table: Max, $699.99 monthly, $6,999.99/yr, up to 20 users, 8,000 IQ Credi | Not stated |
 
-Prices read on [its own page](https://myquoteiq.com/pricing/), 2026-12-23.
+Prices read on [its own page](https://myquoteiq.com/pricing/), 2026-12-27.
 
 ## What costs more
 
@@ -39,7 +39,7 @@ Yes: AI Virtual Call Team. It answers calls for home service contractors inside 
 
 ### How much does QuoteIQ cost a year?
 
-QuoteIQ's lowest published plan, Essentials, is $29.99 a month, or $359.88 a year. Prices from myquoteiq.com, read Dec 23, 2026. Renewal prices can change.
+QuoteIQ's lowest published plan, Essentials, is $29.99 a month, or $359.88 a year. Prices from myquoteiq.com, read Dec 27, 2026. Renewal prices can change.
 
 ### What do customers say about QuoteIQ?
 
@@ -55,7 +55,7 @@ Signing up takes under two minutes, QuoteIQ says. You then download the app and 
 
 ### Does QuoteIQ have a promo code or discount?
 
-QuoteIQ publishes no promo code, and we never guess one. What every new customer gets is a 14-day free trial, in its pricing page's words: "Every plan has a 14-day free trial." (myquoteiq.com, read Dec 23, 2026). [QuoteIQ promo code and 14-day free trial](https://aireceptionists.cc/receptionists/quoteiq/promo-code).
+QuoteIQ publishes no promo code, and we never guess one. What every new customer gets is a 14-day free trial, in its pricing page's words: "Every plan has a 14-day free trial." (myquoteiq.com, read Dec 27, 2026). [QuoteIQ promo code and 14-day free trial](https://aireceptionists.cc/receptionists/quoteiq/promo-code).
 
 ### Does QuoteIQ have a free trial?
 

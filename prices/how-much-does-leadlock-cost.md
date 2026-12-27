@@ -1,6 +1,6 @@
 # How much does Leadlock cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Leadlock is an AI receptionist. Its lowest published plan is $97 a month. An extra minute costs $0.18. 300 calls a month of about 3 minutes each come to $259 a month on Starter. Read on leadlock.ai, Dec 12, 2026.
+**Short answer.** Leadlock is an AI receptionist. Its lowest published plan is $97 a month. An extra minute costs $0.18. 300 calls a month of about 3 minutes each come to $259 a month on Starter. Read on leadlock.ai, Dec 27, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Agency | $297 | 0 minutes | $0.15 a minute |
 | Pro | $497 | 0 minutes | $0.12 a minute |
 
-Prices read on [its own page](https://www.leadlock.ai/pricing), 2026-12-12.
+Prices read on [its own page](https://www.leadlock.ai/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -42,7 +42,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Leadlock cost a year?
 
-Leadlock's lowest published plan, Starter, is $97 a month, or $1,164 a year. For 300 calls a month of 3 minutes each, Starter costs $259 a month, or $3,108 for twelve months at the same usage. Prices from leadlock.ai, read Dec 12, 2026. Renewal prices can change.
+Leadlock's lowest published plan, Starter, is $97 a month, or $1,164 a year. For 300 calls a month of 3 minutes each, Starter costs $259 a month, or $3,108 for twelve months at the same usage. Prices from leadlock.ai, read Dec 27, 2026. Renewal prices can change.
 
 ### Is Leadlock cheaper than other AI receptionists?
 
@@ -50,11 +50,11 @@ At 300 calls a month of about 3 minutes, the plan of Leadlock that costs least a
 
 ### Is Leadlock or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Leadlock costs less: $259 a month against $632.50 for AgentZap, on their published prices (read Dec 12, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Leadlock, side by side](https://aireceptionists.cc/compare/agentzap-vs-leadlock).
+At 300 calls a month of about 3 minutes, Leadlock costs less: $259 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Leadlock, side by side](https://aireceptionists.cc/compare/agentzap-vs-leadlock).
 
 ### Is Leadlock or CallSetter AI cheaper?
 
-At 300 calls a month of about 3 minutes, Leadlock costs less: $259 a month against $587 for CallSetter AI, on their published prices (read Dec 12, 2026 and Dec 23, 2026). At another volume the order can change. [CallSetter AI vs Leadlock, side by side](https://aireceptionists.cc/compare/callsetter-ai-vs-leadlock).
+At 300 calls a month of about 3 minutes, Leadlock costs less: $259 a month against $587 for CallSetter AI, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [CallSetter AI vs Leadlock, side by side](https://aireceptionists.cc/compare/callsetter-ai-vs-leadlock).
 
 ### Does Leadlock have a free trial?
 

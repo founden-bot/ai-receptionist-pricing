@@ -53,11 +53,11 @@ At 300 calls a month of about 3 minutes, the plan of Aloware that costs least at
 
 ### Is Aloware or Talkroute AI Receptionist cheaper?
 
-At 300 calls a month of about 3 minutes, Talkroute AI Receptionist costs less: $255.50 a month against $449 for Aloware, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [Aloware vs Talkroute AI Receptionist, side by side](https://aireceptionists.cc/compare/aloware-vs-talkroute).
+At 300 calls a month of about 3 minutes, Talkroute AI Receptionist costs less: $255.50 a month against $449 for Aloware, on their published prices (read Dec 24, 2026 and Dec 27, 2026). At another volume the order can change. [Aloware vs Talkroute AI Receptionist, side by side](https://aireceptionists.cc/compare/aloware-vs-talkroute).
 
 ### Is Aloware or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Aloware costs less: $449 a month against $632.50 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Aloware, side by side](https://aireceptionists.cc/compare/agentzap-vs-aloware).
+At 300 calls a month of about 3 minutes, Aloware costs less: $449 a month against $632.50 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Aloware, side by side](https://aireceptionists.cc/compare/agentzap-vs-aloware).
 
 ### Does Aloware have a promo code or discount?
 

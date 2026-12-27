@@ -1,6 +1,6 @@
 # How much does Roofr AI Receptionist cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Roofr AI Receptionist is AI phone answering built into practice or business software. Its lowest published plan is $99 a month with 200 minutes. 300 calls a month of about 3 minutes each come to $99 a month on AI Receptionist add-on. Read on roofr.com, Dec 20, 2026.
+**Short answer.** Roofr AI Receptionist is AI phone answering built into practice or business software. Its lowest published plan is $99 a month with 200 minutes. 300 calls a month of about 3 minutes each come to $99 a month on AI Receptionist add-on. Read on roofr.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -8,7 +8,7 @@
 | --- | ---: | --- | --- |
 | AI Receptionist add-on | $99 | 200 minutes | $0 a minute |
 
-Prices read on [its own page](https://roofr.com/ai-receptionist), 2026-12-20.
+Prices read on [its own page](https://roofr.com/ai-receptionist), 2026-12-27.
 
 ## What a real month comes to
 
@@ -40,7 +40,7 @@ Yes: Roofr AI Receptionist. It answers around the clock, books home visits and l
 
 ### How much does Roofr AI Receptionist cost a year?
 
-Roofr AI Receptionist's lowest published plan, AI Receptionist add-on, is $99 a month, or $1,188 a year. With annual billing it is $85 a month, or $1,020 a year. For 300 calls a month of 3 minutes each, AI Receptionist add-on costs $99 a month, or $1,188 for twelve months at the same usage. Prices from roofr.com, read Dec 20, 2026. Renewal prices can change.
+Roofr AI Receptionist's lowest published plan, AI Receptionist add-on, is $99 a month, or $1,188 a year. With annual billing it is $85 a month, or $1,020 a year. For 300 calls a month of 3 minutes each, AI Receptionist add-on costs $99 a month, or $1,188 for twelve months at the same usage. Prices from roofr.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Is Roofr AI Receptionist cheaper than other AI receptionists?
 
@@ -48,11 +48,11 @@ At 300 calls a month of about 3 minutes, the plan of Roofr AI Receptionist that 
 
 ### Is Roofr AI Receptionist or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Roofr AI Receptionist costs less: $99 a month against $632.50 for AgentZap, on their published prices (read Dec 20, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Roofr AI Receptionist, side by side](https://aireceptionists.cc/compare/agentzap-vs-roofr-ai-receptionist).
+At 300 calls a month of about 3 minutes, Roofr AI Receptionist costs less: $99 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Roofr AI Receptionist, side by side](https://aireceptionists.cc/compare/agentzap-vs-roofr-ai-receptionist).
 
 ### Is Roofr AI Receptionist or AI Phone 360 cheaper?
 
-At 300 calls a month of about 3 minutes, Roofr AI Receptionist costs less: $99 a month against $266.24 for AI Phone 360, on their published prices (read Dec 20, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs Roofr AI Receptionist, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-roofr-ai-receptionist).
+At 300 calls a month of about 3 minutes, Roofr AI Receptionist costs less: $99 a month against $266.24 for AI Phone 360, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AI Phone 360 vs Roofr AI Receptionist, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-roofr-ai-receptionist).
 
 ### Does Roofr AI Receptionist have a free trial?
 

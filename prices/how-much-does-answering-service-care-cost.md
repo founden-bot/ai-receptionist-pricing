@@ -58,7 +58,7 @@ At 300 calls a month of about 3 minutes, the plan of Answering Service Care that
 
 ### Is Answering Service Care or Abby Connect cheaper?
 
-At 300 calls a month of about 3 minutes, Answering Service Care costs less: $585 a month against $1,348 for Abby Connect, on their published prices (read Dec 24, 2026 and Dec 22, 2026). At another volume the order can change. [Abby Connect vs Answering Service Care, side by side](https://aireceptionists.cc/compare/abby-connect-vs-answering-service-care).
+At 300 calls a month of about 3 minutes, Answering Service Care costs less: $585 a month against $1,348 for Abby Connect, on their published prices (read Dec 24, 2026 and Dec 27, 2026). At another volume the order can change. [Abby Connect vs Answering Service Care, side by side](https://aireceptionists.cc/compare/abby-connect-vs-answering-service-care).
 
 ### Is Answering Service Care or Go Answer cheaper?
 

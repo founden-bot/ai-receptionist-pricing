@@ -43,7 +43,7 @@ At 300 calls a month of about 3 minutes, the plan of Ring Jenny that costs least
 
 ### Is Ring Jenny or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Ring Jenny costs less: $171 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Ring Jenny, side by side](https://aireceptionists.cc/compare/agentzap-vs-ring-jenny).
+At 300 calls a month of about 3 minutes, Ring Jenny costs less: $171 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Ring Jenny, side by side](https://aireceptionists.cc/compare/agentzap-vs-ring-jenny).
 
 ### Is Ring Jenny or Balaay cheaper?
 

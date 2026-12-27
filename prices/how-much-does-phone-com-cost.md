@@ -57,7 +57,7 @@ At 300 calls a month of about 3 minutes, the plan of Phone.com AI Receptionist t
 
 ### Is Phone.com AI Receptionist or Aircall AI Receptionist cheaper?
 
-At 300 calls a month of about 3 minutes, Aircall AI Receptionist costs less: $250 a month against $467.99 for Phone.com AI Receptionist, on their published prices (read Dec 23, 2026 and Dec 22, 2026). At another volume the order can change. [Aircall AI Receptionist vs Phone.com AI Receptionist, side by side](https://aireceptionists.cc/compare/aircall-vs-phone-com).
+At 300 calls a month of about 3 minutes, Aircall AI Receptionist costs less: $250 a month against $467.99 for Phone.com AI Receptionist, on their published prices (read Dec 23, 2026 and Dec 27, 2026). At another volume the order can change. [Aircall AI Receptionist vs Phone.com AI Receptionist, side by side](https://aireceptionists.cc/compare/aircall-vs-phone-com).
 
 ### Is Phone.com AI Receptionist or Allo AI Receptionist cheaper?
 

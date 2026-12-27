@@ -1,6 +1,6 @@
 # How much does MapleVoice cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** MapleVoice is an AI receptionist. Its lowest published plan is $199 a month. An extra minute costs $0.59. 300 calls a month of about 3 minutes each come to $730 a month on Essential. Read on maplevoice.ai, Dec 24, 2026.
+**Short answer.** MapleVoice is an AI receptionist. Its lowest published plan is $199 a month. An extra minute costs $0.59. 300 calls a month of about 3 minutes each come to $730 a month on Essential. Read on maplevoice.ai, Dec 27, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Professional | $299 | Not stated | $0.49 a minute |
 | Premium | $399 | Not stated | $0.39 a minute |
 
-Prices read on [its own page](https://www.maplevoice.ai/pricing), 2026-12-24.
+Prices read on [its own page](https://www.maplevoice.ai/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -38,11 +38,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does MapleVoice cost a year?
 
-MapleVoice's lowest published plan, Essential, is $199 a month, or $2,388 a year. For 300 calls a month of 3 minutes each, Essential costs $730 a month, or $8,760 for twelve months at the same usage. Prices from maplevoice.ai, read Dec 24, 2026. Renewal prices can change.
+MapleVoice's lowest published plan, Essential, is $199 a month, or $2,388 a year. For 300 calls a month of 3 minutes each, Essential costs $730 a month, or $8,760 for twelve months at the same usage. Prices from maplevoice.ai, read Dec 27, 2026. Renewal prices can change.
 
 ### Has MapleVoice raised its prices?
 
-No. Its lowest price is $199 a month, as on 2 dated copies of its pricing page from Jun 7 to Jul 18, 2026. Its plans cost the same today. From dated copies of maplevoice.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 24, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No. Its lowest price is $199 a month, as on 2 dated copies of its pricing page from Jun 7 to Jul 18, 2026. Its plans cost the same today. From dated copies of maplevoice.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is MapleVoice cheaper than other AI receptionists?
 
@@ -50,11 +50,11 @@ At 300 calls a month of about 3 minutes, the plan of MapleVoice that costs least
 
 ### Is MapleVoice or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $730 for MapleVoice, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [Frontivo.io vs MapleVoice, side by side](https://aireceptionists.cc/compare/frontivo-vs-maplevoice).
+At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $730 for MapleVoice, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Frontivo.io vs MapleVoice, side by side](https://aireceptionists.cc/compare/frontivo-vs-maplevoice).
 
 ### Is MapleVoice or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, AgentZap costs less: $632.50 a month against $730 for MapleVoice, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs MapleVoice, side by side](https://aireceptionists.cc/compare/agentzap-vs-maplevoice).
+At 300 calls a month of about 3 minutes, AgentZap costs less: $632.50 a month against $730 for MapleVoice, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs MapleVoice, side by side](https://aireceptionists.cc/compare/agentzap-vs-maplevoice).
 
 ### Does MapleVoice have a free trial?
 

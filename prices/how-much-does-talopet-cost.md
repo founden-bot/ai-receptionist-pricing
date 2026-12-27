@@ -1,6 +1,6 @@
 # How much does Talopet cost? Every published plan (December 2026)
 
-**Short answer.** Talopet is AI phone answering built into practice or business software. Its lowest published plan is $199 a month with 100 minutes. Read on talopet.com, Dec 24, 2026.
+**Short answer.** Talopet is AI phone answering built into practice or business software. Its lowest published plan is $199 a month with 100 minutes. Read on talopet.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -9,7 +9,7 @@
 | Growth | $199 | 100 minutes | Not stated |
 | Professional | $299 | 200 minutes | Not stated |
 
-Prices read on [its own page](https://talopet.com/pricing), 2026-12-24.
+Prices read on [its own page](https://talopet.com/pricing), 2026-12-27.
 
 ## Closest ones with a price you can work out
 
@@ -27,11 +27,11 @@ What 300 calls a month cost at Talopet cannot be worked out from its pages. The 
 
 ### How much does Talopet cost a year?
 
-Talopet's lowest published plan, Growth, is $199 a month, or $2,388 a year. Prices from talopet.com, read Dec 24, 2026. Renewal prices can change.
+Talopet's lowest published plan, Growth, is $199 a month, or $2,388 a year. Prices from talopet.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Has Talopet raised its prices?
 
-No. The lowest price of its plans with the AI receptionist is $199 a month (100 minutes), as on a copy of its pricing page from Jul 16, 2026. Its plans cost the same today. From dated copies of talopet.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 24, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No. The lowest price of its plans with the AI receptionist is $199 a month (100 minutes), as on a copy of its pricing page from Jul 16, 2026. Its plans cost the same today. From dated copies of talopet.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Does Talopet have a free trial?
 

@@ -1,17 +1,17 @@
 # How much does Goodcall cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Goodcall is a platform for building your own AI voice agent. Its lowest published plan is $79 a month with 100 calls. An extra call costs $0.79. 300 calls a month of about 3 minutes each come to $129 a month on Growth. Read on goodcall.com, Dec 23, 2026.
+**Short answer.** Goodcall is a platform for building your own AI voice agent. Its lowest published plan is $79 a month with 100 different callers. An extra caller costs $0.79. 300 calls a month of about 3 minutes each come to $129 a month on Growth. Read on goodcall.com, Dec 27, 2026.
 
 ## Every plan
 
 | Plan | A month | Included | Each extra |
 | --- | ---: | --- | --- |
-| Starter | $79 | 100 calls | $0.79 a call |
-| Growth | $129 | 500 calls | $0.26 a call |
-| Scale | $299 | 2,000 calls | $0.15 a call |
+| Starter | $79 | 100 different callers | $0.79 a caller |
+| Growth | $129 | 500 different callers | $0.26 a caller |
+| Scale | $299 | 2,000 different callers | $0.15 a caller |
 | Enterprise | On request | Not stated | Not stated |
 
-Prices read on [its own page](https://www.goodcall.com/pricing), 2026-12-23.
+Prices read on [its own page](https://www.goodcall.com/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -19,9 +19,9 @@ Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fe
 
 | Calls a month | The bill | How |
 | ---: | ---: | --- |
-| 100 | $79 | Starter: $79 a month (100 calls included) |
-| 300 | $129 | Growth: $129 a month (500 calls included) |
-| 600 | $155 | Growth: $129 a month with 500 calls included, plus 100 extra calls at $0.26 |
+| 100 | $79 | Starter: $79 a month (100 different callers included) |
+| 300 | $129 | Growth: $129 a month (500 different callers included) |
+| 600 | $155 | Growth: $129 a month with 500 different callers included, plus 100 more at $0.26 if every call is from a new number |
 
 ## What costs more
 
@@ -43,7 +43,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Goodcall cost a year?
 
-Goodcall's lowest published plan, Starter, is $79 a month, or $948 a year. For 300 calls a month of 3 minutes each, Growth costs $129 a month, or $1,548 for twelve months at the same usage. Prices from goodcall.com, read Dec 23, 2026. Renewal prices can change.
+Goodcall's lowest published plan, Starter, is $79 a month, or $948 a year. For 300 calls a month of 3 minutes each, Growth costs $129 a month, or $1,548 for twelve months at the same usage. Prices from goodcall.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Can I cancel Goodcall?
 
@@ -51,7 +51,7 @@ Goodcall plans are month to month, and you can cancel or downgrade at any time f
 
 ### Has Goodcall raised its prices?
 
-No, it got cheaper. Its lowest price is still $79 a month (100 calls). A month of 300 calls of three minutes came to $154 then and comes to $129 now. Goodcall counts callers, not calls: the same person ringing twice in a month is one. From dated copies of goodcall.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 23, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No, it got cheaper. Its lowest price is still $79 a month (100 calls). A month of 300 calls of three minutes came to $154 then and comes to $129 now. Goodcall counts callers, not calls: the same person ringing twice in a month is one. From dated copies of goodcall.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is Goodcall cheaper than other AI receptionists?
 
@@ -59,11 +59,11 @@ At 300 calls a month of about 3 minutes, the plan of Goodcall that costs least a
 
 ### Is Goodcall or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Goodcall costs less: $129 a month against $160 for Ask Benny, on their published prices (read Dec 23, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Goodcall, side by side](https://aireceptionists.cc/compare/ask-benny-vs-goodcall).
+At 300 calls a month of about 3 minutes, Goodcall costs less: $129 a month against $160 for Ask Benny, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Goodcall, side by side](https://aireceptionists.cc/compare/ask-benny-vs-goodcall).
 
 ### Is Goodcall or Dialzara cheaper?
 
-At 300 calls a month of about 3 minutes, Goodcall costs less: $129 a month against $349 for Dialzara, on their published prices (read Dec 23, 2026 and Nov 30, 2026). At another volume the order can change. [Dialzara vs Goodcall, side by side](https://aireceptionists.cc/compare/dialzara-vs-goodcall).
+At 300 calls a month of about 3 minutes, Goodcall costs less: $129 a month against $349 for Dialzara, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Dialzara vs Goodcall, side by side](https://aireceptionists.cc/compare/dialzara-vs-goodcall).
 
 ### Does Goodcall have a free trial?
 

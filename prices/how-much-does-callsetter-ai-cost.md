@@ -1,6 +1,6 @@
 # How much does CallSetter AI cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** CallSetter AI is an AI receptionist. Its lowest published plan is $497 a month with 600 minutes. An extra minute costs $0.30. 300 calls a month of about 3 minutes each come to $587 a month on Starter. Read on callsetter.ai, Dec 23, 2026.
+**Short answer.** CallSetter AI is an AI receptionist. Its lowest published plan is $497 a month with 600 minutes. An extra minute costs $0.30. 300 calls a month of about 3 minutes each come to $587 a month on Starter. Read on callsetter.ai, Dec 27, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Growth | $1,197 | 600 minutes | $0.30 a minute |
 | Enterprise | $1,997 | Up to 3 locations included | $0.30 a minute |
 
-Prices read on [its own page](https://callsetter.ai/pricing), 2026-12-23.
+Prices read on [its own page](https://callsetter.ai/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -38,7 +38,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does CallSetter AI cost a year?
 
-CallSetter AI's lowest published plan, Starter, is $497 a month, or $5,964 a year. For 300 calls a month of 3 minutes each, Starter costs $587 a month, or $7,044 for twelve months at the same usage. Prices from callsetter.ai, read Dec 23, 2026. Renewal prices can change.
+CallSetter AI's lowest published plan, Starter, is $497 a month, or $5,964 a year. For 300 calls a month of 3 minutes each, Starter costs $587 a month, or $7,044 for twelve months at the same usage. Prices from callsetter.ai, read Dec 27, 2026. Renewal prices can change.
 
 ### Can I cancel CallSetter AI?
 
@@ -50,7 +50,7 @@ CallSetter sets it up for you: call flows, qualification and booking rules, and 
 
 ### Has CallSetter AI raised its prices?
 
-Its plans changed. The one-time setup fee of $997 is gone, and the plan holds fewer minutes. Its lowest price is still $497 a month: it held 1,400 minutes on May 20, 2026 and holds 600 minutes today. From dated copies of callsetter.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 23, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+Its plans changed. The one-time setup fee of $997 is gone, and the plan holds fewer minutes. Its lowest price is still $497 a month: it held 1,400 minutes on May 20, 2026 and holds 600 minutes today. From dated copies of callsetter.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is CallSetter AI cheaper than other AI receptionists?
 
@@ -58,11 +58,11 @@ At 300 calls a month of about 3 minutes, the plan of CallSetter AI that costs le
 
 ### Is CallSetter AI or Marlie AI cheaper?
 
-At 300 calls a month of about 3 minutes, Marlie AI costs less: $199 a month against $587 for CallSetter AI, on their published prices (read Dec 23, 2026 and Dec 23, 2026). At another volume the order can change. [CallSetter AI vs Marlie AI, side by side](https://aireceptionists.cc/compare/callsetter-ai-vs-marlie-ai).
+At 300 calls a month of about 3 minutes, Marlie AI costs less: $199 a month against $587 for CallSetter AI, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [CallSetter AI vs Marlie AI, side by side](https://aireceptionists.cc/compare/callsetter-ai-vs-marlie-ai).
 
 ### Is CallSetter AI or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $587 for CallSetter AI, on their published prices (read Dec 23, 2026 and Dec 23, 2026). At another volume the order can change. [CallSetter AI vs Frontivo.io, side by side](https://aireceptionists.cc/compare/callsetter-ai-vs-frontivo).
+At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $587 for CallSetter AI, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [CallSetter AI vs Frontivo.io, side by side](https://aireceptionists.cc/compare/callsetter-ai-vs-frontivo).
 
 ### Does CallSetter AI have a free trial?
 

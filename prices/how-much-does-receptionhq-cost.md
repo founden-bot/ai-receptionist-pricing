@@ -47,11 +47,11 @@ At 300 calls a month of about 3 minutes, the plan of ReceptionHQ that costs leas
 
 ### Is ReceptionHQ or Bland AI cheaper?
 
-At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $270 for ReceptionHQ, on their published prices (read Dec 10, 2026 and Dec 24, 2026). At another volume the order can change. [Bland AI vs ReceptionHQ, side by side](https://aireceptionists.cc/compare/bland-ai-vs-receptionhq).
+At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $270 for ReceptionHQ, on their published prices (read Dec 10, 2026 and Dec 27, 2026). At another volume the order can change. [Bland AI vs ReceptionHQ, side by side](https://aireceptionists.cc/compare/bland-ai-vs-receptionhq).
 
 ### Is ReceptionHQ or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, ReceptionHQ costs less: $270 a month against $409 for Frontivo.io, on their published prices (read Dec 10, 2026 and Dec 23, 2026). At another volume the order can change. [Frontivo.io vs ReceptionHQ, side by side](https://aireceptionists.cc/compare/frontivo-vs-receptionhq).
+At 300 calls a month of about 3 minutes, ReceptionHQ costs less: $270 a month against $409 for Frontivo.io, on their published prices (read Dec 10, 2026 and Dec 27, 2026). At another volume the order can change. [Frontivo.io vs ReceptionHQ, side by side](https://aireceptionists.cc/compare/frontivo-vs-receptionhq).
 
 ### Does ReceptionHQ have a free trial?
 

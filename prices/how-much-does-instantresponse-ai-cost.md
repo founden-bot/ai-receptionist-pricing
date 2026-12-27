@@ -1,6 +1,6 @@
 # How much does InstantResponse.AI cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** InstantResponse.AI is an AI receptionist. Its lowest published plan is $99 a month. An extra minute costs $0.99. 300 calls a month of about 3 minutes each come to $990 a month on Starter. Read on instantresponse.ai, Dec 21, 2026.
+**Short answer.** InstantResponse.AI is an AI receptionist. Its lowest published plan is $99 a month. An extra minute costs $0.99. 300 calls a month of about 3 minutes each come to $990 a month on Starter. Read on instantresponse.ai, Dec 27, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Growth | $199 | 0 minutes | $0.99 a minute |
 | Scale | $499 | 0 minutes | $0.99 a minute |
 
-Prices read on [its own page](https://www.instantresponse.ai/pricing), 2026-12-21.
+Prices read on [its own page](https://www.instantresponse.ai/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -43,11 +43,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does InstantResponse.AI cost a year?
 
-InstantResponse.AI's lowest published plan, Starter, is $99 a month, or $1,188 a year. With annual billing it is $74.25 a month, or $891 a year. For 300 calls a month of 3 minutes each, Starter costs $990 a month, or $11,880 for twelve months at the same usage. Prices from instantresponse.ai, read Dec 21, 2026. Renewal prices can change.
+InstantResponse.AI's lowest published plan, Starter, is $99 a month, or $1,188 a year. With annual billing it is $74.25 a month, or $891 a year. For 300 calls a month of 3 minutes each, Starter costs $990 a month, or $11,880 for twelve months at the same usage. Prices from instantresponse.ai, read Dec 27, 2026. Renewal prices can change.
 
 ### Has InstantResponse.AI raised its prices?
 
-No. Its lowest price is $99 a month, as on a copy of its pricing page from Aug 19, 2026. Its plans cost the same today. From dated copies of instantresponse.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 21, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No. Its lowest price is $99 a month, as on a copy of its pricing page from Aug 19, 2026. Its plans cost the same today. From dated copies of instantresponse.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is InstantResponse.AI cheaper than other AI receptionists?
 
@@ -55,11 +55,11 @@ At 300 calls a month of about 3 minutes, the plan of InstantResponse.AI that cos
 
 ### Is InstantResponse.AI or Bland AI cheaper?
 
-At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $990 for InstantResponse.AI, on their published prices (read Dec 21, 2026 and Dec 24, 2026). At another volume the order can change. [Bland AI vs InstantResponse.AI, side by side](https://aireceptionists.cc/compare/bland-ai-vs-instantresponse-ai).
+At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $990 for InstantResponse.AI, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Bland AI vs InstantResponse.AI, side by side](https://aireceptionists.cc/compare/bland-ai-vs-instantresponse-ai).
 
 ### Is InstantResponse.AI or CallSetter AI cheaper?
 
-At 300 calls a month of about 3 minutes, CallSetter AI costs less: $587 a month against $990 for InstantResponse.AI, on their published prices (read Dec 21, 2026 and Dec 23, 2026). At another volume the order can change. [CallSetter AI vs InstantResponse.AI, side by side](https://aireceptionists.cc/compare/callsetter-ai-vs-instantresponse-ai).
+At 300 calls a month of about 3 minutes, CallSetter AI costs less: $587 a month against $990 for InstantResponse.AI, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [CallSetter AI vs InstantResponse.AI, side by side](https://aireceptionists.cc/compare/callsetter-ai-vs-instantresponse-ai).
 
 ### Does InstantResponse.AI have a free trial?
 

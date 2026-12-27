@@ -1,6 +1,6 @@
 # How much does Signius Communications cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Signius Communications is a live answering service. Its lowest published plan is $45 a month. An extra minute costs $1.35. 300 calls a month of about 3 minutes each come to $1,123.75 a month on Premier. Read on signius.com, Dec 8, 2026.
+**Short answer.** Signius Communications is a live answering service. Its lowest published plan is $45 a month. An extra minute costs $1.35. 300 calls a month of about 3 minutes each come to $1,123.75 a month on Premier. Read on signius.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Pro | $170 | 125 minutes | $1.25 a minute |
 | Premier | $280 | 225 minutes | $1.25 a minute |
 
-Prices read on [its own page](https://signius.com/pricing/), 2026-12-08.
+Prices read on [its own page](https://signius.com/pricing/), 2026-12-27.
 
 ## What a real month comes to
 
@@ -37,11 +37,11 @@ The 4 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Signius Communications cost a year?
 
-Signius Communications' lowest published plan, Starter, is $45 a month, or $540 a year. For 300 calls a month of 3 minutes each, Premier costs $1,123.75 a month, or $13,485 for twelve months at the same usage. Prices from signius.com, read Dec 8, 2026. Renewal prices can change.
+Signius Communications' lowest published plan, Starter, is $45 a month, or $540 a year. For 300 calls a month of 3 minutes each, Premier costs $1,123.75 a month, or $13,485 for twelve months at the same usage. Prices from signius.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Has Signius Communications raised its prices?
 
-No. Its lowest price is $45 a month (plus $1.35 a minute), as on 4 dated copies of its pricing page from Jan 17 to Aug 19, 2026. Its plans cost the same today. From dated copies of signius.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 8, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No. Its lowest price is $45 a month (plus $1.35 a minute), as on 4 dated copies of its pricing page from Jan 17 to Aug 19, 2026. Its plans cost the same today. From dated copies of signius.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is Signius Communications cheaper than other AI receptionists?
 
@@ -49,11 +49,11 @@ At 300 calls a month of about 3 minutes, the plan of Signius Communications that
 
 ### Is Signius Communications or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, AgentZap costs less: $632.50 a month against $1,123.75 for Signius Communications, on their published prices (read Dec 8, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Signius Communications, side by side](https://aireceptionists.cc/compare/agentzap-vs-signius).
+At 300 calls a month of about 3 minutes, AgentZap costs less: $632.50 a month against $1,123.75 for Signius Communications, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Signius Communications, side by side](https://aireceptionists.cc/compare/agentzap-vs-signius).
 
 ### Is Signius Communications or Aira cheaper?
 
-At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $1,123.75 for Signius Communications, on their published prices (read Dec 8, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs Signius Communications, side by side](https://aireceptionists.cc/compare/aira-vs-signius).
+At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $1,123.75 for Signius Communications, on their published prices (read Dec 27, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs Signius Communications, side by side](https://aireceptionists.cc/compare/aira-vs-signius).
 
 ### Does Signius Communications have a free trial?
 

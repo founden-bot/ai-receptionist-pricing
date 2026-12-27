@@ -51,11 +51,11 @@ At 300 calls a month of about 3 minutes, the plan of MAP Communications that cos
 
 ### Is MAP Communications or Upfirst cheaper?
 
-At 300 calls a month of about 3 minutes, Upfirst costs less: $159.95 a month against $1,161 for MAP Communications, on their published prices (read Dec 8, 2026 and Nov 30, 2026). At another volume the order can change. [MAP Communications vs Upfirst, side by side](https://aireceptionists.cc/compare/map-communications-vs-upfirst).
+At 300 calls a month of about 3 minutes, Upfirst costs less: $159.95 a month against $1,161 for MAP Communications, on their published prices (read Dec 8, 2026 and Dec 27, 2026). At another volume the order can change. [MAP Communications vs Upfirst, side by side](https://aireceptionists.cc/compare/map-communications-vs-upfirst).
 
 ### Is MAP Communications or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $1,161 for MAP Communications, on their published prices (read Dec 8, 2026 and Dec 23, 2026). At another volume the order can change. [Frontivo.io vs MAP Communications, side by side](https://aireceptionists.cc/compare/frontivo-vs-map-communications).
+At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $1,161 for MAP Communications, on their published prices (read Dec 8, 2026 and Dec 27, 2026). At another volume the order can change. [Frontivo.io vs MAP Communications, side by side](https://aireceptionists.cc/compare/frontivo-vs-map-communications).
 
 ### Does MAP Communications have a free trial?
 

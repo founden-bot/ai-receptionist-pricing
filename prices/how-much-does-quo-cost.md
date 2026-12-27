@@ -1,6 +1,6 @@
 # How much does Quo Sona cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Quo Sona is a business phone system with an AI receptionist add-on. Its lowest published plan is $19 a month with 10 calls. An extra call costs $1.00. 300 calls a month of about 3 minutes each come to $145.50 a month on Sona credits Tier 4. Read on quo.com, Nov 30, 2026.
+**Short answer.** Quo Sona is a business phone system with an AI receptionist add-on. Its lowest published plan is $19 a month with 10 calls. An extra call costs $1.00. 300 calls a month of about 3 minutes each come to $145.50 a month on Sona credits Tier 4. Read on quo.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -14,7 +14,7 @@
 | Sona credits Tier 4 | $99 | 250 calls | $0.55 a call |
 | Sona credits Tier 5 | $199 | 600 calls | $0.45 a call |
 
-Prices read on [its own page](https://www.quo.com/pricing), 2026-11-30.
+Prices read on [its own page](https://www.quo.com/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -53,7 +53,7 @@ Yes: Sona. Sona answers calls and texts back leads at any hour, inside the Quo a
 
 ### How much does Quo Sona cost a year?
 
-Quo Sona's lowest published plan, Sona credits Tier 1 (free, included in every Quo plan), is $19 a month, or $228 a year. For 300 calls a month of 3 minutes each, Sona credits Tier 4 costs $145.50 a month, or $1,746 for twelve months at the same usage. Prices from quo.com, read Nov 30, 2026. Renewal prices can change.
+Quo Sona's lowest published plan, Sona credits Tier 1 (free, included in every Quo plan), is $19 a month, or $228 a year. For 300 calls a month of 3 minutes each, Sona credits Tier 4 costs $145.50 a month, or $1,746 for twelve months at the same usage. Prices from quo.com, read Dec 27, 2026. Renewal prices can change.
 
 ### What do customers say about Quo Sona?
 
@@ -65,7 +65,7 @@ When you cancel, the plan runs to the end of the period you paid for.
 
 ### Has Quo Sona raised its prices?
 
-No. The lowest price of its AI agent Sona is $25 a month (40 calls), as on 4 dated copies of its pricing page from Jan 23 to Oct 8, 2026. Its plans cost the same today. From dated copies of quo.com/pricing in the Common Crawl web archive and its prices as we read them on Nov 30, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No. The lowest price of its AI agent Sona is $25 a month (40 calls), as on 4 dated copies of its pricing page from Jan 23 to Oct 8, 2026. Its plans cost the same today. From dated copies of quo.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is Quo Sona cheaper than other AI receptionists?
 
@@ -73,11 +73,11 @@ At 300 calls a month of about 3 minutes, the plan of Quo Sona that costs least a
 
 ### Is Quo Sona or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Quo Sona costs less: $145.50 a month against $632.50 for AgentZap, on their published prices (read Nov 30, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Quo Sona, side by side](https://aireceptionists.cc/compare/agentzap-vs-quo).
+At 300 calls a month of about 3 minutes, Quo Sona costs less: $145.50 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Quo Sona, side by side](https://aireceptionists.cc/compare/agentzap-vs-quo).
 
 ### Is Quo Sona or Aira cheaper?
 
-At 300 calls a month of about 3 minutes, Quo Sona costs less: $145.50 a month against $159.95 for Aira, on their published prices (read Nov 30, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs Quo Sona, side by side](https://aireceptionists.cc/compare/aira-vs-quo).
+At 300 calls a month of about 3 minutes, Quo Sona costs less: $145.50 a month against $159.95 for Aira, on their published prices (read Dec 27, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs Quo Sona, side by side](https://aireceptionists.cc/compare/aira-vs-quo).
 
 ### Does Quo Sona have a free trial?
 

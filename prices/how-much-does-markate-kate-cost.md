@@ -1,6 +1,6 @@
 # How much does Kate by Markate cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Kate by Markate is AI phone answering built into practice or business software. Its lowest published plan is $49.95 a month. An extra call costs $1.00. 300 calls a month of about 3 minutes each come to $349.95 a month on Owner Operator. Read on markate.com, Dec 8, 2026.
+**Short answer.** Kate by Markate is AI phone answering built into practice or business software. Its lowest published plan is $49.95 a month. An extra call costs $1.00. 300 calls a month of about 3 minutes each come to $349.95 a month on Owner Operator. Read on markate.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -8,7 +8,7 @@
 | --- | ---: | --- | --- |
 | Owner Operator | $49.95 | The pricing page does not state included Kate calls for this plan. | $1 a call |
 
-Prices read on [its own page](https://www.markate.com/pricing), 2026-12-08.
+Prices read on [its own page](https://www.markate.com/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -40,7 +40,7 @@ Yes: Kate. Kate answers calls and texts and saves each lead in Markate. Price: $
 
 ### How much does Kate by Markate cost a year?
 
-Kate by Markate's lowest published plan, Owner Operator, is $49.95 a month, or $599.40 a year. With annual billing it is $45.95 a month, or $551.40 a year. For 300 calls a month of 3 minutes each, Owner Operator costs $349.95 a month, or $4,199.40 for twelve months at the same usage. Prices from markate.com, read Dec 8, 2026. Renewal prices can change.
+Kate by Markate's lowest published plan, Owner Operator, is $49.95 a month, or $599.40 a year. With annual billing it is $45.95 a month, or $551.40 a year. For 300 calls a month of 3 minutes each, Owner Operator costs $349.95 a month, or $4,199.40 for twelve months at the same usage. Prices from markate.com, read Dec 27, 2026. Renewal prices can change.
 
 ### What do customers say about Kate by Markate?
 
@@ -52,11 +52,11 @@ At 300 calls a month of about 3 minutes, the plan of Kate by Markate that costs 
 
 ### Is Kate by Markate or Jobber Receptionist cheaper?
 
-At 300 calls a month of about 3 minutes, Jobber Receptionist costs less: $306 a month against $349.95 for Kate by Markate, on their published prices (read Dec 8, 2026 and Dec 23, 2026). At another volume the order can change. [Jobber Receptionist vs Kate by Markate, side by side](https://aireceptionists.cc/compare/jobber-receptionist-vs-markate-kate).
+At 300 calls a month of about 3 minutes, Jobber Receptionist costs less: $306 a month against $349.95 for Kate by Markate, on their published prices (read Dec 27, 2026 and Dec 23, 2026). At another volume the order can change. [Jobber Receptionist vs Kate by Markate, side by side](https://aireceptionists.cc/compare/jobber-receptionist-vs-markate-kate).
 
 ### Is Kate by Markate or ServiceAgent cheaper?
 
-At 300 calls a month of about 3 minutes, ServiceAgent costs less: $349 a month against $349.95 for Kate by Markate, on their published prices (read Dec 8, 2026 and Dec 24, 2026). At another volume the order can change. [Kate by Markate vs ServiceAgent, side by side](https://aireceptionists.cc/compare/markate-kate-vs-serviceagent).
+At 300 calls a month of about 3 minutes, ServiceAgent costs less: $349 a month against $349.95 for Kate by Markate, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Kate by Markate vs ServiceAgent, side by side](https://aireceptionists.cc/compare/markate-kate-vs-serviceagent).
 
 ### Does Kate by Markate have a free trial?
 

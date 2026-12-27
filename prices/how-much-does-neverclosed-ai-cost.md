@@ -1,6 +1,6 @@
 # How much does NeverClosed.AI cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** NeverClosed.AI is an AI receptionist. Its lowest published plan is $250 a month with 1,000 calls. 300 calls a month of about 3 minutes each come to $250 a month on Starter. Read on neverclosed.ai, Dec 21, 2026.
+**Short answer.** NeverClosed.AI is an AI receptionist. Its lowest published plan is $250 a month with 1,000 calls. 300 calls a month of about 3 minutes each come to $250 a month on Starter. Read on neverclosed.ai, Dec 27, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Growth | $450 | 2,500 calls | Not stated |
 | Enterprise | On request | Unlimited calls & bookings Multiple AI agents | Not stated |
 
-Prices read on [its own page](https://neverclosed.ai/pricing.html), 2026-12-21.
+Prices read on [its own page](https://neverclosed.ai/pricing.html), 2026-12-27.
 
 ## What a real month comes to
 
@@ -38,11 +38,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does NeverClosed.AI cost a year?
 
-NeverClosed.AI's lowest published plan, Starter, is $250 a month, or $3,000 a year. For 300 calls a month of 3 minutes each, Starter costs $250 a month, or $3,000 for twelve months at the same usage. Prices from neverclosed.ai, read Dec 21, 2026. Renewal prices can change.
+NeverClosed.AI's lowest published plan, Starter, is $250 a month, or $3,000 a year. For 300 calls a month of 3 minutes each, Starter costs $250 a month, or $3,000 for twelve months at the same usage. Prices from neverclosed.ai, read Dec 27, 2026. Renewal prices can change.
 
 ### Has NeverClosed.AI raised its prices?
 
-No. Its lowest price is $250 a month (1,000 calls), as on a copy of its pricing page from May 8, 2026. Its plans cost the same today. From dated copies of neverclosed.ai/pricing.html in the Common Crawl web archive and its prices as we read them on Dec 21, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No. Its lowest price is $250 a month (1,000 calls), as on a copy of its pricing page from May 8, 2026. Its plans cost the same today. From dated copies of neverclosed.ai/pricing.html in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is NeverClosed.AI cheaper than other AI receptionists?
 
@@ -50,11 +50,11 @@ At 300 calls a month of about 3 minutes, the plan of NeverClosed.AI that costs l
 
 ### Is NeverClosed.AI or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $250 for NeverClosed.AI, on their published prices (read Dec 21, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs NeverClosed.AI, side by side](https://aireceptionists.cc/compare/ask-benny-vs-neverclosed-ai).
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $250 for NeverClosed.AI, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs NeverClosed.AI, side by side](https://aireceptionists.cc/compare/ask-benny-vs-neverclosed-ai).
 
 ### Is NeverClosed.AI or Convocore cheaper?
 
-At 300 calls a month of about 3 minutes, Convocore costs less: $182.04 a month against $250 for NeverClosed.AI, on their published prices (read Dec 21, 2026 and Dec 24, 2026). At another volume the order can change. [Convocore vs NeverClosed.AI, side by side](https://aireceptionists.cc/compare/convocore-vs-neverclosed-ai).
+At 300 calls a month of about 3 minutes, Convocore costs less: $182.04 a month against $250 for NeverClosed.AI, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Convocore vs NeverClosed.AI, side by side](https://aireceptionists.cc/compare/convocore-vs-neverclosed-ai).
 
 ### Does NeverClosed.AI have a free trial?
 

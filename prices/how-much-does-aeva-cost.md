@@ -57,7 +57,7 @@ At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month agai
 
 ### Is Aeva AI or Clara cheaper?
 
-At 300 calls a month of about 3 minutes, Clara costs less: $39.99 a month against $384 for Aeva AI, on their published prices (read Dec 27, 2026 and Dec 22, 2026). At another volume the order can change. [Aeva AI vs Clara, side by side](https://aireceptionists.cc/compare/aeva-vs-clara).
+At 300 calls a month of about 3 minutes, Clara costs less: $39.99 a month against $384 for Aeva AI, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Aeva AI vs Clara, side by side](https://aireceptionists.cc/compare/aeva-vs-clara).
 
 ### Does Aeva AI have a free trial?
 

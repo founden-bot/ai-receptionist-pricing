@@ -55,7 +55,7 @@ At 300 calls a month of about 3 minutes, the plan of Go Answer that costs least 
 
 ### Is Go Answer or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Go Answer costs less: $299 a month against $632.50 for AgentZap, on their published prices (read Dec 8, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Go Answer, side by side](https://aireceptionists.cc/compare/agentzap-vs-go-answer).
+At 300 calls a month of about 3 minutes, Go Answer costs less: $299 a month against $632.50 for AgentZap, on their published prices (read Dec 8, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Go Answer, side by side](https://aireceptionists.cc/compare/agentzap-vs-go-answer).
 
 ### Is Go Answer or Allo AI Receptionist cheaper?
 

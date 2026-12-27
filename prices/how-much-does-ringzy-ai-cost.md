@@ -55,11 +55,11 @@ At 300 calls a month of about 3 minutes, the plan of Ringzy AI that costs least 
 
 ### Is Ringzy AI or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Ringzy AI costs less: $179 a month against $632.50 for AgentZap, on their published prices (read Dec 23, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Ringzy AI, side by side](https://aireceptionists.cc/compare/agentzap-vs-ringzy-ai).
+At 300 calls a month of about 3 minutes, Ringzy AI costs less: $179 a month against $632.50 for AgentZap, on their published prices (read Dec 23, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Ringzy AI, side by side](https://aireceptionists.cc/compare/agentzap-vs-ringzy-ai).
 
 ### Is Ringzy AI or Call Agent AI cheaper?
 
-At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $179 for Ringzy AI, on their published prices (read Dec 23, 2026 and Dec 8, 2026). At another volume the order can change. [Call Agent AI vs Ringzy AI, side by side](https://aireceptionists.cc/compare/callagentai-vs-ringzy-ai).
+At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $179 for Ringzy AI, on their published prices (read Dec 23, 2026 and Dec 27, 2026). At another volume the order can change. [Call Agent AI vs Ringzy AI, side by side](https://aireceptionists.cc/compare/callagentai-vs-ringzy-ai).
 
 ### Does Ringzy AI have a promo code or discount?
 

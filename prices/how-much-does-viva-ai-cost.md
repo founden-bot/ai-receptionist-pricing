@@ -1,6 +1,6 @@
 # How much does Viva AI cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Viva AI is an AI receptionist. Its lowest published plan is $349 a month with 400 minutes. An extra minute costs $1.00. 300 calls a month of about 3 minutes each come to $350 a month on Unlimited. Read on getviva.ai, Dec 8, 2026.
+**Short answer.** Viva AI is an AI receptionist. Its lowest published plan is $349 a month with 400 minutes. An extra minute costs $1.00. 300 calls a month of about 3 minutes each come to $350 a month on Unlimited. Read on getviva.ai, Dec 27, 2026.
 
 ## Every plan
 
@@ -11,7 +11,7 @@
 | Diamond | $1,199 | 1,200 minutes | $0.80 a minute |
 | Unlimited | $350 | No limit | None |
 
-Prices read on [its own page](https://www.getviva.ai/), 2026-12-08.
+Prices read on [its own page](https://www.getviva.ai/), 2026-12-27.
 
 ## What a real month comes to
 
@@ -43,11 +43,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Viva AI cost a year?
 
-Viva AI's lowest published plan, Gold, is $349 a month, or $4,188 a year. For 300 calls a month of 3 minutes each, Unlimited costs $350 a month, or $4,200 for twelve months at the same usage. Prices from getviva.ai, read Dec 8, 2026. Renewal prices can change.
+Viva AI's lowest published plan, Gold, is $349 a month, or $4,188 a year. For 300 calls a month of 3 minutes each, Unlimited costs $350 a month, or $4,200 for twelve months at the same usage. Prices from getviva.ai, read Dec 27, 2026. Renewal prices can change.
 
 ### Has Viva AI raised its prices?
 
-No. Its lowest price is $349 a month, as on 7 dated copies of its pricing page from Jan 25 to Jul 16, 2026. Its plans cost the same today. From dated copies of getviva.ai in the Common Crawl web archive and its prices as we read them on Dec 8, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No. Its lowest price is $349 a month, as on 7 dated copies of its pricing page from Jan 25 to Jul 16, 2026. Its plans cost the same today. From dated copies of getviva.ai in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is Viva AI cheaper than other AI receptionists?
 
@@ -55,11 +55,11 @@ At 300 calls a month of about 3 minutes, the plan of Viva AI that costs least at
 
 ### Is Viva AI or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Viva AI costs less: $350 a month against $632.50 for AgentZap, on their published prices (read Dec 8, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Viva AI, side by side](https://aireceptionists.cc/compare/agentzap-vs-viva-ai).
+At 300 calls a month of about 3 minutes, Viva AI costs less: $350 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Viva AI, side by side](https://aireceptionists.cc/compare/agentzap-vs-viva-ai).
 
 ### Is Viva AI or AI Phone 360 cheaper?
 
-At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266.24 a month against $350 for Viva AI, on their published prices (read Dec 8, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs Viva AI, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-viva-ai).
+At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266.24 a month against $350 for Viva AI, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AI Phone 360 vs Viva AI, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-viva-ai).
 
 ### Does Viva AI have a free trial?
 

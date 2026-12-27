@@ -1,6 +1,6 @@
 # How much does NextPhone cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** NextPhone is an AI receptionist. Its lowest published plan is $199 a month. 300 calls a month of about 3 minutes each come to $199 a month on Pro. Read on getnextphone.com, Dec 23, 2026.
+**Short answer.** NextPhone is an AI receptionist. Its lowest published plan is $199 a month. 300 calls a month of about 3 minutes each come to $199 a month on Pro. Read on getnextphone.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Growth | $299 | No limit | None |
 | Scale | $599 | No limit | None |
 
-Prices read on [its own page](https://www.getnextphone.com/pricing), 2026-12-23.
+Prices read on [its own page](https://www.getnextphone.com/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -42,7 +42,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does NextPhone cost a year?
 
-NextPhone's lowest published plan, Pro, is $199 a month, or $2,388 a year. With annual billing it is $166 a month, or $1,992 a year. For 300 calls a month of 3 minutes each, Pro costs $199 a month, or $2,388 for twelve months at the same usage. Prices from getnextphone.com, read Dec 23, 2026. Renewal prices can change.
+NextPhone's lowest published plan, Pro, is $199 a month, or $2,388 a year. With annual billing it is $166 a month, or $1,992 a year. For 300 calls a month of 3 minutes each, Pro costs $199 a month, or $2,388 for twelve months at the same usage. Prices from getnextphone.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Can I cancel NextPhone?
 
@@ -54,7 +54,7 @@ NextPhone says setup takes about five minutes on Pro: you enter your website and
 
 ### Has NextPhone raised its prices?
 
-No. Its lowest price is $199 a month, as on 3 dated copies of its pricing page from Mar 6 to Jul 17, 2026. Its plans cost the same today. From dated copies of getnextphone.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 23, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No. Its lowest price is $199 a month, as on 3 dated copies of its pricing page from Mar 6 to Jul 17, 2026. Its plans cost the same today. From dated copies of getnextphone.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is NextPhone cheaper than other AI receptionists?
 
@@ -62,11 +62,11 @@ At 300 calls a month of about 3 minutes, the plan of NextPhone that costs least 
 
 ### Is NextPhone or Upfirst cheaper?
 
-At 300 calls a month of about 3 minutes, Upfirst costs less: $159.95 a month against $199 for NextPhone, on their published prices (read Dec 23, 2026 and Nov 30, 2026). At another volume the order can change. [NextPhone vs Upfirst, side by side](https://aireceptionists.cc/compare/nextphone-vs-upfirst).
+At 300 calls a month of about 3 minutes, Upfirst costs less: $159.95 a month against $199 for NextPhone, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [NextPhone vs Upfirst, side by side](https://aireceptionists.cc/compare/nextphone-vs-upfirst).
 
 ### Is NextPhone or Dialzara cheaper?
 
-At 300 calls a month of about 3 minutes, NextPhone costs less: $199 a month against $349 for Dialzara, on their published prices (read Dec 23, 2026 and Nov 30, 2026). At another volume the order can change. [Dialzara vs NextPhone, side by side](https://aireceptionists.cc/compare/dialzara-vs-nextphone).
+At 300 calls a month of about 3 minutes, NextPhone costs less: $199 a month against $349 for Dialzara, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Dialzara vs NextPhone, side by side](https://aireceptionists.cc/compare/dialzara-vs-nextphone).
 
 ### Does NextPhone have a free trial?
 

@@ -1,6 +1,6 @@
 # How much does 9th Island AI (Nova) cost? Every published plan (December 2026)
 
-**Short answer.** 9th Island AI (Nova) is an AI receptionist. Its lowest published plan is $500 a month. Read on 9thislandai.com, Dec 24, 2026.
+**Short answer.** 9th Island AI (Nova) is an AI receptionist. Its lowest published plan is $500 a month. Read on 9thislandai.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Full Replacement | $1,000 | Not stated | Not stated |
 | Custom Integration | $2,500 | One-time setup $5,000+ for Custom Integration | Not stated |
 
-Prices read on [its own page](https://9thislandai.com/pricing), 2026-12-24.
+Prices read on [its own page](https://9thislandai.com/pricing), 2026-12-27.
 
 ## What costs more
 
@@ -35,7 +35,7 @@ What 300 calls a month cost at 9th Island AI (Nova) cannot be worked out from it
 
 ### How much does 9th Island AI (Nova) cost a year?
 
-9th Island AI (Nova)'s lowest published plan, Staff Augmentation, is $500 a month, or $6,000 a year. Prices from 9thislandai.com, read Dec 24, 2026. Renewal prices can change.
+9th Island AI (Nova)'s lowest published plan, Staff Augmentation, is $500 a month, or $6,000 a year. Prices from 9thislandai.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Does 9th Island AI (Nova) have a free trial?
 

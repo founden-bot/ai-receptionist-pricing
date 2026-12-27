@@ -2,7 +2,7 @@
 
 **Short answer.** Yes: CSR AI. CSR AI answers calls and chats day or night and books the job on your Housecall Pro schedule. Price: quoted by its sales team.
 
-Read on [its own page](https://www.housecallpro.com/pricing/), November 30, 2026.
+Read on [its own page](https://www.housecallpro.com/pricing/), December 27, 2026.
 
 This counts only an AI that answers the business's calls and talks with the caller. A phone menu, voicemail transcripts, a text after a missed call or a website chatbot is not one.
 

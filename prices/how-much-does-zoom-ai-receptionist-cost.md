@@ -49,7 +49,7 @@ At 300 calls a month of about 3 minutes, the plan of Zoom AI Receptionist that c
 
 ### Is Zoom AI Receptionist or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Zoom AI Receptionist costs less: $288 a month against $632.50 for AgentZap, on their published prices (read Dec 21, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Zoom AI Receptionist, side by side](https://aireceptionists.cc/compare/agentzap-vs-zoom-ai-receptionist).
+At 300 calls a month of about 3 minutes, Zoom AI Receptionist costs less: $288 a month against $632.50 for AgentZap, on their published prices (read Dec 21, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Zoom AI Receptionist, side by side](https://aireceptionists.cc/compare/agentzap-vs-zoom-ai-receptionist).
 
 ### Is Zoom AI Receptionist or Aira cheaper?
 

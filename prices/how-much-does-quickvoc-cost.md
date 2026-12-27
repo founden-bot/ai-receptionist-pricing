@@ -1,6 +1,6 @@
 # How much does QuickVOC cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** QuickVOC is an AI receptionist. Its lowest published plan is $149 a month with 300 minutes. An extra minute costs $0.25. 300 calls a month of about 3 minutes each come to $299 a month on Starter. Read on quickvoc.com, Dec 21, 2026. On our identical test call it scored 98 of 100.
+**Short answer.** QuickVOC is an AI receptionist. Its lowest published plan is $149 a month with 300 minutes. An extra minute costs $0.25. 300 calls a month of about 3 minutes each come to $299 a month on Starter. Read on quickvoc.com, Dec 27, 2026. On our identical test call it scored 98 of 100.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Pro | $299 | 1,000 minutes | $0.22 a minute |
 | Business | $549 | 2,500 minutes | $0.20 a minute |
 
-Prices read on [its own page](https://www.quickvoc.com/pricing), 2026-12-21.
+Prices read on [its own page](https://www.quickvoc.com/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -38,7 +38,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does QuickVOC cost a year?
 
-QuickVOC's lowest published plan, Starter, is $149 a month, or $1,788 a year. With annual billing it is $124.17 a month, or $1,490.04 a year. For 300 calls a month of 3 minutes each, Starter costs $299 a month, or $3,588 for twelve months at the same usage. Prices from quickvoc.com, read Dec 21, 2026. Renewal prices can change.
+QuickVOC's lowest published plan, Starter, is $149 a month, or $1,788 a year. With annual billing it is $124.17 a month, or $1,490.04 a year. For 300 calls a month of 3 minutes each, Starter costs $299 a month, or $3,588 for twelve months at the same usage. Prices from quickvoc.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Is QuickVOC cheaper than other AI receptionists?
 
@@ -46,11 +46,11 @@ At 300 calls a month of about 3 minutes, the plan of QuickVOC that costs least a
 
 ### Is QuickVOC or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, QuickVOC costs less: $299 a month against $632.50 for AgentZap, on their published prices (read Dec 21, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs QuickVOC, side by side](https://aireceptionists.cc/compare/agentzap-vs-quickvoc).
+At 300 calls a month of about 3 minutes, QuickVOC costs less: $299 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs QuickVOC, side by side](https://aireceptionists.cc/compare/agentzap-vs-quickvoc).
 
 ### Is QuickVOC or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, QuickVOC costs less: $299 a month against $409 for Frontivo.io, on their published prices (read Dec 21, 2026 and Dec 23, 2026). At another volume the order can change. [Frontivo.io vs QuickVOC, side by side](https://aireceptionists.cc/compare/frontivo-vs-quickvoc).
+At 300 calls a month of about 3 minutes, QuickVOC costs less: $299 a month against $409 for Frontivo.io, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Frontivo.io vs QuickVOC, side by side](https://aireceptionists.cc/compare/frontivo-vs-quickvoc).
 
 ### Does QuickVOC have a free trial?
 

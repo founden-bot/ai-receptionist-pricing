@@ -1,6 +1,6 @@
 # How much does Specialty Answering Service cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Specialty Answering Service is a live answering service. Its lowest published plan is $44 a month. An extra minute costs $1.54. 300 calls a month of about 3 minutes each come to $1,185 a month on 500 Minute. Read on specialtyansweringservice.net, Dec 8, 2026.
+**Short answer.** Specialty Answering Service is a live answering service. Its lowest published plan is $44 a month. An extra minute costs $1.54. 300 calls a month of about 3 minutes each come to $1,185 a month on 500 Minute. Read on specialtyansweringservice.net, Dec 27, 2026.
 
 ## Every plan
 
@@ -15,7 +15,7 @@
 | 5,000 Minute | $5,649 | 5,000 minutes | $1.19 a minute |
 | 10,000 Minute | $10,599 | 10,000 minutes | $1.09 a minute |
 
-Prices read on [its own page](https://www.specialtyansweringservice.net/pricing/), 2026-12-08.
+Prices read on [its own page](https://www.specialtyansweringservice.net/pricing/), 2026-12-27.
 
 ## What a real month comes to
 
@@ -43,11 +43,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Specialty Answering Service cost a year?
 
-Specialty Answering Service's lowest published plan, Economy, is $44 a month, or $528 a year. For 300 calls a month of 3 minutes each, 500 Minute costs $1,185 a month, or $14,220 for twelve months at the same usage. Prices from specialtyansweringservice.net, read Dec 8, 2026. Renewal prices can change.
+Specialty Answering Service's lowest published plan, Economy, is $44 a month, or $528 a year. For 300 calls a month of 3 minutes each, 500 Minute costs $1,185 a month, or $14,220 for twelve months at the same usage. Prices from specialtyansweringservice.net, read Dec 27, 2026. Renewal prices can change.
 
 ### Has Specialty Answering Service raised its prices?
 
-No. Its lowest price is $44 a month (plus $1.54 a minute), as on 2 dated copies of its pricing page from Apr 21 to May 17, 2026. Its plans cost the same today. From dated copies of specialtyansweringservice.net/pricing in the Common Crawl web archive and its prices as we read them on Dec 8, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No. Its lowest price is $44 a month (plus $1.54 a minute), as on 2 dated copies of its pricing page from Apr 21 to May 17, 2026. Its plans cost the same today. From dated copies of specialtyansweringservice.net/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is Specialty Answering Service cheaper than other AI receptionists?
 
@@ -55,11 +55,11 @@ At 300 calls a month of about 3 minutes, the plan of Specialty Answering Service
 
 ### Is Specialty Answering Service or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $1,185 for Specialty Answering Service, on their published prices (read Dec 8, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Specialty Answering Service, side by side](https://aireceptionists.cc/compare/ask-benny-vs-specialty-answering-service).
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $1,185 for Specialty Answering Service, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Specialty Answering Service, side by side](https://aireceptionists.cc/compare/ask-benny-vs-specialty-answering-service).
 
 ### Is Specialty Answering Service or Bland AI cheaper?
 
-At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $1,185 for Specialty Answering Service, on their published prices (read Dec 8, 2026 and Dec 24, 2026). At another volume the order can change. [Bland AI vs Specialty Answering Service, side by side](https://aireceptionists.cc/compare/bland-ai-vs-specialty-answering-service).
+At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $1,185 for Specialty Answering Service, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Bland AI vs Specialty Answering Service, side by side](https://aireceptionists.cc/compare/bland-ai-vs-specialty-answering-service).
 
 ### Does Specialty Answering Service have a free trial?
 

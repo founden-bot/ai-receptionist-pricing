@@ -1,6 +1,6 @@
 # How much does Vapi cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Vapi is a platform for building your own AI voice agent. It charges from $0.082 per minute. 300 calls a month of about 3 minutes each come to $73.80 a month on Pay as you go before extras. Billed on top: All-in rate from Vapi's own 1,000-minute estimate ($82 to $129); the model and voice you pick move it within that range. Read on vapi.ai, Nov 30, 2026.
+**Short answer.** Vapi is a platform for building your own AI voice agent. It charges from $0.082 per minute. 300 calls a month of about 3 minutes each come to $73.80 a month on Pay as you go before extras. Billed on top: All-in rate from Vapi's own 1,000-minute estimate ($82 to $129); the model and voice you pick move it within that range. Read on vapi.ai, Dec 27, 2026.
 
 ## Every plan
 
@@ -9,7 +9,7 @@
 | Pay as you go | $0 | 4 concurrent calls, 1 included Vapi phone number, 2 organizations | $0.082 a minute |
 | Premier | On request | Not stated | Not stated |
 
-Prices read on [its own page](https://vapi.ai/pricing), 2026-11-30.
+Prices read on [its own page](https://vapi.ai/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -45,11 +45,11 @@ At 300 calls a month of about 3 minutes, the plan of Vapi that costs least at th
 
 ### Is Vapi or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Vapi costs less: $73.80 a month against $632.50 for AgentZap, on their published prices (read Nov 30, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Vapi, side by side](https://aireceptionists.cc/compare/agentzap-vs-vapi).
+At 300 calls a month of about 3 minutes, Vapi costs less: $73.80 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Vapi, side by side](https://aireceptionists.cc/compare/agentzap-vs-vapi).
 
 ### Is Vapi or Aira cheaper?
 
-At 300 calls a month of about 3 minutes, Vapi costs less: $73.80 a month against $159.95 for Aira, on their published prices (read Nov 30, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs Vapi, side by side](https://aireceptionists.cc/compare/aira-vs-vapi).
+At 300 calls a month of about 3 minutes, Vapi costs less: $73.80 a month against $159.95 for Aira, on their published prices (read Dec 27, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs Vapi, side by side](https://aireceptionists.cc/compare/aira-vs-vapi).
 
 ### Does Vapi have a free trial?
 

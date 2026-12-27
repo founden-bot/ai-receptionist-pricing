@@ -1,6 +1,6 @@
 # How much does RingFoods cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** RingFoods is an AI receptionist. Its lowest published plan is $100 a month with 200 minutes. An extra minute costs $0.35. 300 calls a month of about 3 minutes each come to $300 a month on Enterprise. Read on ringfoods.com, Dec 21, 2026.
+**Short answer.** RingFoods is an AI receptionist. Its lowest published plan is $100 a month with 200 minutes. An extra minute costs $0.35. 300 calls a month of about 3 minutes each come to $300 a month on Enterprise. Read on ringfoods.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Professional | $200 | 500 minutes | $0.30 a minute |
 | Enterprise | $300 | 1,000 minutes | $0.25 a minute |
 
-Prices read on [its own page](https://www.ringfoods.com/), 2026-12-21.
+Prices read on [its own page](https://www.ringfoods.com/), 2026-12-27.
 
 ## What a real month comes to
 
@@ -42,11 +42,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does RingFoods cost a year?
 
-RingFoods' lowest published plan, Basic, is $100 a month, or $1,200 a year. For 300 calls a month of 3 minutes each, Enterprise costs $300 a month, or $3,600 for twelve months at the same usage. Prices from ringfoods.com, read Dec 21, 2026. Renewal prices can change.
+RingFoods' lowest published plan, Basic, is $100 a month, or $1,200 a year. For 300 calls a month of 3 minutes each, Enterprise costs $300 a month, or $3,600 for twelve months at the same usage. Prices from ringfoods.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Has RingFoods raised its prices?
 
-No. Its lowest price is $100 a month (200 minutes), as on 4 dated copies of its pricing page from May 18 to Aug 18, 2026. Its plans cost the same today. From dated copies of ringfoods.com in the Common Crawl web archive and its prices as we read them on Dec 21, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No. Its lowest price is $100 a month (200 minutes), as on 4 dated copies of its pricing page from May 18 to Aug 18, 2026. Its plans cost the same today. From dated copies of ringfoods.com in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is RingFoods cheaper than other AI receptionists?
 
@@ -54,11 +54,11 @@ At 300 calls a month of about 3 minutes, the plan of RingFoods that costs least 
 
 ### Is RingFoods or AI Phone 360 cheaper?
 
-At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266.24 a month against $300 for RingFoods, on their published prices (read Dec 21, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs RingFoods, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-ringfoods).
+At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266.24 a month against $300 for RingFoods, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AI Phone 360 vs RingFoods, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-ringfoods).
 
 ### Is RingFoods or AI Recepts cheaper?
 
-At 300 calls a month of about 3 minutes, AI Recepts costs less: $219 a month against $300 for RingFoods, on their published prices (read Dec 21, 2026 and Dec 21, 2026). At another volume the order can change. [AI Recepts vs RingFoods, side by side](https://aireceptionists.cc/compare/ai-recepts-vs-ringfoods).
+At 300 calls a month of about 3 minutes, AI Recepts costs less: $219 a month against $300 for RingFoods, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AI Recepts vs RingFoods, side by side](https://aireceptionists.cc/compare/ai-recepts-vs-ringfoods).
 
 ### Does RingFoods have a free trial?
 

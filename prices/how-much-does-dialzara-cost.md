@@ -1,6 +1,6 @@
 # How much does Dialzara cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Dialzara is an AI receptionist. Its lowest published plan is $29 a month with 60 minutes. An extra minute costs $0.48. 300 calls a month of about 3 minutes each come to $349 a month on Business Elite. Read on dialzara.com, Nov 30, 2026.
+**Short answer.** Dialzara is an AI receptionist. Its lowest published plan is $29 a month with 60 minutes. An extra minute costs $0.48. 300 calls a month of about 3 minutes each come to $349 a month on Business Elite. Read on dialzara.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -11,7 +11,7 @@
 | Business Plus | $199 | 500 minutes | $0.40 a minute |
 | Business Elite | $349 | 1,000 minutes | $0.35 a minute |
 
-Prices read on [its own page](https://dialzara.com/pricing), 2026-11-30.
+Prices read on [its own page](https://dialzara.com/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -45,7 +45,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Dialzara cost a year?
 
-Dialzara's lowest published plan, Business Lite, is $29 a month, or $348 a year. For 300 calls a month of 3 minutes each, Business Elite costs $349 a month, or $4,188 for twelve months at the same usage. Prices from dialzara.com, read Nov 30, 2026. Renewal prices can change.
+Dialzara's lowest published plan, Business Lite, is $29 a month, or $348 a year. For 300 calls a month of 3 minutes each, Business Elite costs $349 a month, or $4,188 for twelve months at the same usage. Prices from dialzara.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Can I cancel Dialzara?
 
@@ -53,7 +53,7 @@ Dialzara's inbound plans have no contract and can be cancelled at any time.
 
 ### Has Dialzara raised its prices?
 
-No, it got cheaper. Its lowest price is still $29 a month (60 minutes). A month of 300 calls of three minutes came to $391 then and comes to $349 now. From dated copies of dialzara.com/pricing in the Common Crawl web archive and its prices as we read them on Nov 30, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No, it got cheaper. Its lowest price is still $29 a month (60 minutes). A month of 300 calls of three minutes came to $391 then and comes to $349 now. From dated copies of dialzara.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is Dialzara cheaper than other AI receptionists?
 
@@ -61,11 +61,11 @@ At 300 calls a month of about 3 minutes, the plan of Dialzara that costs least a
 
 ### Is Dialzara or Upfirst cheaper?
 
-At 300 calls a month of about 3 minutes, Upfirst costs less: $159.95 a month against $349 for Dialzara, on their published prices (read Nov 30, 2026 and Nov 30, 2026). At another volume the order can change. [Dialzara vs Upfirst, side by side](https://aireceptionists.cc/compare/dialzara-vs-upfirst).
+At 300 calls a month of about 3 minutes, Upfirst costs less: $159.95 a month against $349 for Dialzara, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Dialzara vs Upfirst, side by side](https://aireceptionists.cc/compare/dialzara-vs-upfirst).
 
 ### Is Dialzara or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $349 for Dialzara, on their published prices (read Nov 30, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Dialzara, side by side](https://aireceptionists.cc/compare/ask-benny-vs-dialzara).
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $349 for Dialzara, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Dialzara, side by side](https://aireceptionists.cc/compare/ask-benny-vs-dialzara).
 
 ### Does Dialzara have a free trial?
 

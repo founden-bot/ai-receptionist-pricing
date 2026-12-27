@@ -2,7 +2,7 @@
 
 **Short answer.** Yes: Aircall AI Receptionist. It answers at any hour, books appointments and transfers callers to your team. It is also sold without an Aircall phone plan. Price: from $99 a month, or $0.29 a minute as you go.
 
-Read on [its own page](https://aircall.io/pricing/), December 22, 2026.
+Read on [its own page](https://aircall.io/pricing/), December 27, 2026.
 
 This counts only an AI that answers the business's calls and talks with the caller. A phone menu, voicemail transcripts, a text after a missed call or a website chatbot is not one.
 

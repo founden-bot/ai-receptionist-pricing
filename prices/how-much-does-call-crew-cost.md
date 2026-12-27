@@ -1,6 +1,6 @@
 # How much does Call Crew cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Call Crew is an AI receptionist. Its lowest published plan is $497 a month. 300 calls a month of about 3 minutes each come to $497 a month on Flat Monthly Retainer. Read on callcrewhq.com, Dec 24, 2026.
+**Short answer.** Call Crew is an AI receptionist. Its lowest published plan is $497 a month. 300 calls a month of about 3 minutes each come to $497 a month on Flat Monthly Retainer. Read on callcrewhq.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -8,7 +8,7 @@
 | --- | ---: | --- | --- |
 | Flat Monthly Retainer | $497 | No limit | $0 a minute |
 
-Prices read on [its own page](https://callcrewhq.com/pricing), 2026-12-24.
+Prices read on [its own page](https://callcrewhq.com/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -40,7 +40,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Call Crew cost a year?
 
-Call Crew's lowest published plan, Flat Monthly Retainer, is $497 a month, or $5,964 a year. For 300 calls a month of 3 minutes each, Flat Monthly Retainer costs $497 a month, or $5,964 for twelve months at the same usage. Prices from callcrewhq.com, read Dec 24, 2026. Renewal prices can change.
+Call Crew's lowest published plan, Flat Monthly Retainer, is $497 a month, or $5,964 a year. For 300 calls a month of 3 minutes each, Flat Monthly Retainer costs $497 a month, or $5,964 for twelve months at the same usage. Prices from callcrewhq.com, read Dec 27, 2026. Renewal prices can change.
 
 ### How long does Call Crew take to set up?
 
@@ -52,11 +52,11 @@ At 300 calls a month of about 3 minutes, the plan of Call Crew that costs least 
 
 ### Is Call Crew or CallSetter AI cheaper?
 
-At 300 calls a month of about 3 minutes, Call Crew costs less: $497 a month against $587 for CallSetter AI, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [Call Crew vs CallSetter AI, side by side](https://aireceptionists.cc/compare/call-crew-vs-callsetter-ai).
+At 300 calls a month of about 3 minutes, Call Crew costs less: $497 a month against $587 for CallSetter AI, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Call Crew vs CallSetter AI, side by side](https://aireceptionists.cc/compare/call-crew-vs-callsetter-ai).
 
 ### Is Call Crew or Marlie AI cheaper?
 
-At 300 calls a month of about 3 minutes, Marlie AI costs less: $199 a month against $497 for Call Crew, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [Call Crew vs Marlie AI, side by side](https://aireceptionists.cc/compare/call-crew-vs-marlie-ai).
+At 300 calls a month of about 3 minutes, Marlie AI costs less: $199 a month against $497 for Call Crew, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Call Crew vs Marlie AI, side by side](https://aireceptionists.cc/compare/call-crew-vs-marlie-ai).
 
 ### Does Call Crew have a free trial?
 

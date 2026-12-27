@@ -1,6 +1,6 @@
 # How much does Jodie cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Jodie is an AI receptionist. Its lowest published plan is $49 a month. 300 calls a month of about 3 minutes each come to $49 a month on Basic. Read on heyjodie.com, Dec 25, 2026.
+**Short answer.** Jodie is an AI receptionist. Its lowest published plan is $49 a month. 300 calls a month of about 3 minutes each come to $49 a month on Basic. Read on heyjodie.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -11,7 +11,7 @@
 | Premium | $199 | Unlimited Minutes | $0 a minute |
 | Enterprise | $500 | Not stated | Not stated |
 
-Prices read on [its own page](https://heyjodie.com/en-us/pricing/), 2026-12-25.
+Prices read on [its own page](https://heyjodie.com/en-us/pricing/), 2026-12-27.
 
 ## What a real month comes to
 
@@ -46,7 +46,7 @@ The 4 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Jodie cost a year?
 
-Jodie's lowest published plan, Basic, is $49 a month, or $588 a year. For 300 calls a month of 3 minutes each, Basic costs $49 a month, or $588 for twelve months at the same usage. Prices from heyjodie.com, read Dec 25, 2026. Renewal prices can change.
+Jodie's lowest published plan, Basic, is $49 a month, or $588 a year. For 300 calls a month of 3 minutes each, Basic costs $49 a month, or $588 for twelve months at the same usage. Prices from heyjodie.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Can I cancel Jodie?
 
@@ -58,7 +58,7 @@ Jodie says most businesses are running in under 10 minutes.
 
 ### Has Jodie raised its prices?
 
-No. Its lowest price is $49 a month, as on 2 dated copies of its pricing page from Mar 17 to Jun 6, 2026. Its plans cost the same today. From dated copies of heyjodie.com/en-us/pricing in the Common Crawl web archive and its prices as we read them on Dec 25, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No. Its lowest price is $49 a month, as on 2 dated copies of its pricing page from Mar 17 to Jun 6, 2026. Its plans cost the same today. From dated copies of heyjodie.com/en-us/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is Jodie cheaper than other AI receptionists?
 
@@ -66,15 +66,15 @@ At 300 calls a month of about 3 minutes, the plan of Jodie that costs least at t
 
 ### Is Jodie or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $409 for Frontivo.io, on their published prices (read Dec 25, 2026 and Dec 23, 2026). At another volume the order can change. [Frontivo.io vs Jodie, side by side](https://aireceptionists.cc/compare/frontivo-vs-jodie).
+At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $409 for Frontivo.io, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Frontivo.io vs Jodie, side by side](https://aireceptionists.cc/compare/frontivo-vs-jodie).
 
 ### Is Jodie or Upfirst cheaper?
 
-At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $159.95 for Upfirst, on their published prices (read Dec 25, 2026 and Nov 30, 2026). At another volume the order can change. [Jodie vs Upfirst, side by side](https://aireceptionists.cc/compare/jodie-vs-upfirst).
+At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $159.95 for Upfirst, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Jodie vs Upfirst, side by side](https://aireceptionists.cc/compare/jodie-vs-upfirst).
 
 ### Does Jodie have a promo code or discount?
 
-Jodie publishes no promo code, and we never guess one. What every new customer gets is a 7-day free trial, in its pricing page's words: "Free for your first 7 days. No credit card required. Cancel anytime." (heyjodie.com, read Dec 25, 2026). [Jodie promo code and 7-day free trial](https://aireceptionists.cc/receptionists/jodie/promo-code).
+Jodie publishes no promo code, and we never guess one. What every new customer gets is a 7-day free trial, in its pricing page's words: "Free for your first 7 days. No credit card required. Cancel anytime." (heyjodie.com, read Dec 27, 2026). [Jodie promo code and 7-day free trial](https://aireceptionists.cc/receptionists/jodie/promo-code).
 
 ### Does Jodie have a free trial?
 

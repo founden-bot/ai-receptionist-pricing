@@ -1,6 +1,6 @@
 # How much does Keepdesk cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Keepdesk is an AI receptionist. Its lowest published plan is $149 a month with 300 minutes. An extra minute costs $0.25. 300 calls a month of about 3 minutes each come to $299 a month on Starter. Read on getkeepdesk.com, Dec 24, 2026.
+**Short answer.** Keepdesk is an AI receptionist. Its lowest published plan is $149 a month with 300 minutes. An extra minute costs $0.25. 300 calls a month of about 3 minutes each come to $299 a month on Starter. Read on getkeepdesk.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Front Desk | $297 | 800 minutes | $0.25 a minute |
 | Executive | $497 | 1,500 minutes | $0.25 a minute |
 
-Prices read on [its own page](https://getkeepdesk.com/ai-receptionist), 2026-12-24.
+Prices read on [its own page](https://getkeepdesk.com/ai-receptionist), 2026-12-27.
 
 ## What a real month comes to
 
@@ -42,7 +42,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Keepdesk cost a year?
 
-Keepdesk's lowest published plan, Starter, is $149 a month, or $1,788 a year. For 300 calls a month of 3 minutes each, Starter costs $299 a month, or $3,588 for twelve months at the same usage. Prices from getkeepdesk.com, read Dec 24, 2026. Renewal prices can change.
+Keepdesk's lowest published plan, Starter, is $149 a month, or $1,788 a year. For 300 calls a month of 3 minutes each, Starter costs $299 a month, or $3,588 for twelve months at the same usage. Prices from getkeepdesk.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Is Keepdesk cheaper than other AI receptionists?
 
@@ -50,11 +50,11 @@ At 300 calls a month of about 3 minutes, the plan of Keepdesk that costs least a
 
 ### Is Keepdesk or Dialzara cheaper?
 
-At 300 calls a month of about 3 minutes, Keepdesk costs less: $299 a month against $349 for Dialzara, on their published prices (read Dec 24, 2026 and Nov 30, 2026). At another volume the order can change. [Dialzara vs Keepdesk, side by side](https://aireceptionists.cc/compare/dialzara-vs-keepdesk).
+At 300 calls a month of about 3 minutes, Keepdesk costs less: $299 a month against $349 for Dialzara, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Dialzara vs Keepdesk, side by side](https://aireceptionists.cc/compare/dialzara-vs-keepdesk).
 
 ### Is Keepdesk or Lippy cheaper?
 
-At 300 calls a month of about 3 minutes, Keepdesk costs less: $299 a month against $450 for Lippy, on their published prices (read Dec 24, 2026 and Dec 20, 2026). At another volume the order can change. [Keepdesk vs Lippy, side by side](https://aireceptionists.cc/compare/keepdesk-vs-lippy).
+At 300 calls a month of about 3 minutes, Keepdesk costs less: $299 a month against $450 for Lippy, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Keepdesk vs Lippy, side by side](https://aireceptionists.cc/compare/keepdesk-vs-lippy).
 
 ### Does Keepdesk have a free trial?
 

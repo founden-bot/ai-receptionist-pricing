@@ -46,11 +46,11 @@ At 300 calls a month of about 3 minutes, the plan of Ringmere that costs least a
 
 ### Is Ringmere or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Ringmere costs less: $303 a month against $409 for Frontivo.io, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [Frontivo.io vs Ringmere, side by side](https://aireceptionists.cc/compare/frontivo-vs-ringmere).
+At 300 calls a month of about 3 minutes, Ringmere costs less: $303 a month against $409 for Frontivo.io, on their published prices (read Dec 24, 2026 and Dec 27, 2026). At another volume the order can change. [Frontivo.io vs Ringmere, side by side](https://aireceptionists.cc/compare/frontivo-vs-ringmere).
 
 ### Is Ringmere or My AI Front Desk cheaper?
 
-At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $264 a month against $303 for Ringmere, on their published prices (read Dec 24, 2026 and Nov 30, 2026). At another volume the order can change. [My AI Front Desk vs Ringmere, side by side](https://aireceptionists.cc/compare/my-ai-front-desk-vs-ringmere).
+At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $264 a month against $303 for Ringmere, on their published prices (read Dec 24, 2026 and Dec 27, 2026). At another volume the order can change. [My AI Front Desk vs Ringmere, side by side](https://aireceptionists.cc/compare/my-ai-front-desk-vs-ringmere).
 
 ### Does Ringmere have a free trial?
 

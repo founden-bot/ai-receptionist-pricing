@@ -1,6 +1,6 @@
 # How much does Lindy cost? Every published plan (December 2026)
 
-**Short answer.** Lindy is an AI receptionist. Its lowest published plan is $49.99 a month. Read on lindy.ai, Dec 8, 2026.
+**Short answer.** Lindy is an AI receptionist. Its lowest published plan is $49.99 a month. Read on lindy.ai, Dec 27, 2026.
 
 ## Every plan
 
@@ -8,7 +8,7 @@
 | --- | ---: | --- | --- |
 | Team | $49.99 | 5,000 credits every month | Not stated |
 
-Prices read on [its own page](https://www.lindy.ai/pricing), 2026-12-08.
+Prices read on [its own page](https://www.lindy.ai/pricing), 2026-12-27.
 
 ## What costs more
 
@@ -30,7 +30,7 @@ What 300 calls a month cost at Lindy cannot be worked out from its pages. The 5 
 
 ### How much does Lindy cost a year?
 
-Lindy's lowest published plan, Team, is $49.99 a month, or $599.88 a year. Prices from lindy.ai, read Dec 8, 2026. Renewal prices can change.
+Lindy's lowest published plan, Team, is $49.99 a month, or $599.88 a year. Prices from lindy.ai, read Dec 27, 2026. Renewal prices can change.
 
 ### Does Lindy have a free trial?
 

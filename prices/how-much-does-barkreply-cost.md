@@ -1,6 +1,6 @@
 # How much does BarkReply cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** BarkReply is an AI receptionist. Its lowest published plan is $99 a month. 300 calls a month of about 3 minutes each come to $99 a month on Starter. Read on barkreply.com, Dec 23, 2026.
+**Short answer.** BarkReply is an AI receptionist. Its lowest published plan is $99 a month. 300 calls a month of about 3 minutes each come to $99 a month on Starter. Read on barkreply.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -9,7 +9,7 @@
 | Starter | $99 | No limit | $0 a minute |
 | Pro | $250 | No limit | $0 a minute |
 
-Prices read on [its own page](https://barkreply.com/), 2026-12-23.
+Prices read on [its own page](https://barkreply.com/), 2026-12-27.
 
 ## What a real month comes to
 
@@ -36,7 +36,7 @@ The 4 that serve the most of the same trades and connect to the most of the same
 
 ### How much does BarkReply cost a year?
 
-BarkReply's lowest published plan, Starter, is $99 a month, or $1,188 a year. For 300 calls a month of 3 minutes each, Starter costs $99 a month, or $1,188 for twelve months at the same usage. Prices from barkreply.com, read Dec 23, 2026. Renewal prices can change.
+BarkReply's lowest published plan, Starter, is $99 a month, or $1,188 a year. For 300 calls a month of 3 minutes each, Starter costs $99 a month, or $1,188 for twelve months at the same usage. Prices from barkreply.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Can I cancel BarkReply?
 
@@ -52,11 +52,11 @@ At 300 calls a month of about 3 minutes, the plan of BarkReply that costs least 
 
 ### Is BarkReply or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, BarkReply costs less: $99 a month against $632.50 for AgentZap, on their published prices (read Dec 23, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs BarkReply, side by side](https://aireceptionists.cc/compare/agentzap-vs-barkreply).
+At 300 calls a month of about 3 minutes, BarkReply costs less: $99 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs BarkReply, side by side](https://aireceptionists.cc/compare/agentzap-vs-barkreply).
 
 ### Is BarkReply or AI-Receptionist.com cheaper?
 
-At 300 calls a month of about 3 minutes, BarkReply costs less: $99 a month against $199 for AI-Receptionist.com, on their published prices (read Dec 23, 2026 and Dec 23, 2026). At another volume the order can change. [AI-Receptionist.com vs BarkReply, side by side](https://aireceptionists.cc/compare/ai-receptionist-com-vs-barkreply).
+At 300 calls a month of about 3 minutes, BarkReply costs less: $99 a month against $199 for AI-Receptionist.com, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AI-Receptionist.com vs BarkReply, side by side](https://aireceptionists.cc/compare/ai-receptionist-com-vs-barkreply).
 
 ### Does BarkReply have a free trial?
 

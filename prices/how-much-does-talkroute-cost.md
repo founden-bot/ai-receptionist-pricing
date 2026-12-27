@@ -1,6 +1,6 @@
 # How much does Talkroute AI Receptionist cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Talkroute AI Receptionist is a business phone system with an AI receptionist add-on. Its lowest published plan is $58 a month. An extra minute costs $0.40. 300 calls a month of about 3 minutes each come to $255.50 a month on AI Receptionist Scale. Read on talkroute.com, Dec 1, 2026.
+**Short answer.** Talkroute AI Receptionist is a business phone system with an AI receptionist add-on. Its lowest published plan is $58 a month. An extra minute costs $0.40. 300 calls a month of about 3 minutes each come to $255.50 a month on AI Receptionist Scale. Read on talkroute.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -15,7 +15,7 @@
 | AI Receptionist Scale | $199 | 750 minutes | $0.25 a minute |
 | Base plan required: Business Phone Basic (the phone or software plan it needs) | $19 | Not stated | Not stated |
 
-Prices read on [its own page](https://talkroute.com/pricing/), 2026-12-01.
+Prices read on [its own page](https://talkroute.com/pricing/), 2026-12-27.
 
 ## What a real month comes to
 
@@ -53,7 +53,7 @@ Yes: Talkroute AI Receptionist. It answers calls and chats around the clock, as 
 
 ### How much does Talkroute AI Receptionist cost a year?
 
-Talkroute AI Receptionist's lowest published plan, AI Receptionist Pay as You Go, is $58 a month, or $696 a year. For 300 calls a month of 3 minutes each, AI Receptionist Scale costs $255.50 a month, or $3,066 for twelve months at the same usage. Prices from talkroute.com, read Dec 1, 2026. Renewal prices can change.
+Talkroute AI Receptionist's lowest published plan, AI Receptionist Pay as You Go, is $58 a month, or $696 a year. For 300 calls a month of 3 minutes each, AI Receptionist Scale costs $255.50 a month, or $3,066 for twelve months at the same usage. Prices from talkroute.com, read Dec 27, 2026. Renewal prices can change.
 
 ### What do customers say about Talkroute AI Receptionist?
 
@@ -65,11 +65,11 @@ At 300 calls a month of about 3 minutes, the plan of Talkroute AI Receptionist t
 
 ### Is Talkroute AI Receptionist or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Talkroute AI Receptionist costs less: $255.50 a month against $409 for Frontivo.io, on their published prices (read Dec 1, 2026 and Dec 23, 2026). At another volume the order can change. [Frontivo.io vs Talkroute AI Receptionist, side by side](https://aireceptionists.cc/compare/frontivo-vs-talkroute).
+At 300 calls a month of about 3 minutes, Talkroute AI Receptionist costs less: $255.50 a month against $409 for Frontivo.io, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Frontivo.io vs Talkroute AI Receptionist, side by side](https://aireceptionists.cc/compare/frontivo-vs-talkroute).
 
 ### Is Talkroute AI Receptionist or MAP Communications cheaper?
 
-At 300 calls a month of about 3 minutes, Talkroute AI Receptionist costs less: $255.50 a month against $1,161 for MAP Communications, on their published prices (read Dec 1, 2026 and Dec 8, 2026). At another volume the order can change. [MAP Communications vs Talkroute AI Receptionist, side by side](https://aireceptionists.cc/compare/map-communications-vs-talkroute).
+At 300 calls a month of about 3 minutes, Talkroute AI Receptionist costs less: $255.50 a month against $1,161 for MAP Communications, on their published prices (read Dec 27, 2026 and Dec 8, 2026). At another volume the order can change. [MAP Communications vs Talkroute AI Receptionist, side by side](https://aireceptionists.cc/compare/map-communications-vs-talkroute).
 
 ### Does Talkroute AI Receptionist have a free trial?
 

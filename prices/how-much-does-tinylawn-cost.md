@@ -1,6 +1,6 @@
 # How much does Tinylawn cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Tinylawn is an AI receptionist. Its lowest published plan is $49 a month with 25 calls. An extra call costs $2.00. 300 calls a month of about 3 minutes each come to $489 a month on Scale. Read on gettinylawn.com, Dec 24, 2026.
+**Short answer.** Tinylawn is an AI receptionist. Its lowest published plan is $49 a month with 25 calls. An extra call costs $2.00. 300 calls a month of about 3 minutes each come to $489 a month on Scale. Read on gettinylawn.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -11,7 +11,7 @@
 | Scale | $249 | 150 calls | $1.60 a call |
 | Enterprise | On request | Custom call allowance and pricing | Not stated |
 
-Prices read on [its own page](https://gettinylawn.com/pricing), 2026-12-24.
+Prices read on [its own page](https://gettinylawn.com/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -39,7 +39,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Tinylawn cost a year?
 
-Tinylawn's lowest published plan, Pro, is $49 a month, or $588 a year. For 300 calls a month of 3 minutes each, Scale costs $489 a month, or $5,868 for twelve months at the same usage. Prices from gettinylawn.com, read Dec 24, 2026. Renewal prices can change.
+Tinylawn's lowest published plan, Pro, is $49 a month, or $588 a year. For 300 calls a month of 3 minutes each, Scale costs $489 a month, or $5,868 for twelve months at the same usage. Prices from gettinylawn.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Is Tinylawn cheaper than other AI receptionists?
 
@@ -47,11 +47,11 @@ At 300 calls a month of about 3 minutes, the plan of Tinylawn that costs least a
 
 ### Is Tinylawn or CallSetter AI cheaper?
 
-At 300 calls a month of about 3 minutes, Tinylawn costs less: $489 a month against $587 for CallSetter AI, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [CallSetter AI vs Tinylawn, side by side](https://aireceptionists.cc/compare/callsetter-ai-vs-tinylawn).
+At 300 calls a month of about 3 minutes, Tinylawn costs less: $489 a month against $587 for CallSetter AI, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [CallSetter AI vs Tinylawn, side by side](https://aireceptionists.cc/compare/callsetter-ai-vs-tinylawn).
 
 ### Is Tinylawn or EverAnswer cheaper?
 
-At 300 calls a month of about 3 minutes, EverAnswer costs less: $99 a month against $489 for Tinylawn, on their published prices (read Dec 24, 2026 and Dec 24, 2026). At another volume the order can change. [EverAnswer vs Tinylawn, side by side](https://aireceptionists.cc/compare/everanswer-vs-tinylawn).
+At 300 calls a month of about 3 minutes, EverAnswer costs less: $99 a month against $489 for Tinylawn, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [EverAnswer vs Tinylawn, side by side](https://aireceptionists.cc/compare/everanswer-vs-tinylawn).
 
 ### Does Tinylawn have a free trial?
 

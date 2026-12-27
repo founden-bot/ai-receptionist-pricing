@@ -1,6 +1,6 @@
 # How much does Marblism cost? Every published plan (December 2026)
 
-**Short answer.** Marblism is an AI receptionist. Its lowest published plan is $44 a month. Read on marblism.com, Dec 23, 2026.
+**Short answer.** Marblism is an AI receptionist. Its lowest published plan is $44 a month. Read on marblism.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -8,7 +8,7 @@
 | --- | ---: | --- | --- |
 | All 7 AI employees, Receptionist Rachel included | $44 | Answers every call, 24/7 | Not stated |
 
-Prices read on [its own page](https://www.marblism.com/pricing), 2026-12-23.
+Prices read on [its own page](https://www.marblism.com/pricing), 2026-12-27.
 
 ## Closest ones with a price you can work out
 
@@ -26,7 +26,7 @@ What 300 calls a month cost at Marblism cannot be worked out from its pages. The
 
 ### How much does Marblism cost a year?
 
-Marblism's lowest published plan, All 7 AI employees, Receptionist Rachel included, is $44 a month, or $528 a year. With annual billing it is $24 a month, or $288 a year. Prices from marblism.com, read Dec 23, 2026. Renewal prices can change.
+Marblism's lowest published plan, All 7 AI employees, Receptionist Rachel included, is $44 a month, or $528 a year. With annual billing it is $24 a month, or $288 a year. Prices from marblism.com, read Dec 27, 2026. Renewal prices can change.
 
 ### What do customers say about Marblism?
 
@@ -38,7 +38,7 @@ You give Rachel a new US number or forward your own, then describe your business
 
 ### Has Marblism raised its prices?
 
-No. Its lowest price is $44 a month, as on 6 dated copies of its pricing page from Jan 18 to Aug 17, 2026. Its plans cost the same today. From dated copies of marblism.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 23, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No. Its lowest price is $44 a month, as on 6 dated copies of its pricing page from Jan 18 to Aug 17, 2026. Its plans cost the same today. From dated copies of marblism.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Does Marblism have a promo code or discount?
 

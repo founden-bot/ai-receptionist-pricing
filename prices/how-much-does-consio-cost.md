@@ -1,6 +1,6 @@
 # How much does Consio cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Consio is an AI receptionist. Its lowest published plan is $30 a month with 53 minutes. An extra minute costs $0.28. 300 calls a month of about 3 minutes each come to $267.16 a month on $30 Entry Plan. Read on consio.ai, Dec 22, 2026.
+**Short answer.** Consio is an AI receptionist. Its lowest published plan is $30 a month with 53 minutes. An extra minute costs $0.28. 300 calls a month of about 3 minutes each come to $267.16 a month on $30 Entry Plan. Read on consio.ai, Dec 27, 2026.
 
 ## Every plan
 
@@ -9,7 +9,7 @@
 | $30 Entry Plan | $30 | 53 minutes | $0.28 a minute |
 | $300 Volume Plan | $300 | 1,117 minutes | $0.255 a minute |
 
-Prices read on [its own page](https://www.consio.ai/pricing), 2026-12-22.
+Prices read on [its own page](https://www.consio.ai/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -37,7 +37,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Consio cost a year?
 
-Consio's lowest published plan, $30 Entry Plan, is $30 a month, or $360 a year. For 300 calls a month of 3 minutes each, $30 Entry Plan costs $267.16 a month, or $3,205.92 for twelve months at the same usage. Prices from consio.ai, read Dec 22, 2026. Renewal prices can change.
+Consio's lowest published plan, $30 Entry Plan, is $30 a month, or $360 a year. For 300 calls a month of 3 minutes each, $30 Entry Plan costs $267.16 a month, or $3,205.92 for twelve months at the same usage. Prices from consio.ai, read Dec 27, 2026. Renewal prices can change.
 
 ### Is Consio cheaper than other AI receptionists?
 
@@ -45,11 +45,11 @@ At 300 calls a month of about 3 minutes, the plan of Consio that costs least at 
 
 ### Is Consio or Aeva AI cheaper?
 
-At 300 calls a month of about 3 minutes, Consio costs less: $267.16 a month against $384 for Aeva AI, on their published prices (read Dec 22, 2026 and Dec 27, 2026). At another volume the order can change. [Aeva AI vs Consio, side by side](https://aireceptionists.cc/compare/aeva-vs-consio).
+At 300 calls a month of about 3 minutes, Consio costs less: $267.16 a month against $384 for Aeva AI, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Aeva AI vs Consio, side by side](https://aireceptionists.cc/compare/aeva-vs-consio).
 
 ### Is Consio or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Consio costs less: $267.16 a month against $632.50 for AgentZap, on their published prices (read Dec 22, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Consio, side by side](https://aireceptionists.cc/compare/agentzap-vs-consio).
+At 300 calls a month of about 3 minutes, Consio costs less: $267.16 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Consio, side by side](https://aireceptionists.cc/compare/agentzap-vs-consio).
 
 ### Does Consio have a free trial?
 

@@ -45,11 +45,11 @@ At 300 calls a month of about 3 minutes, the plan of Callers AI that costs least
 
 ### Is Callers AI or Bland AI cheaper?
 
-At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $144 for Callers AI, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Bland AI vs Callers AI, side by side](https://aireceptionists.cc/compare/bland-ai-vs-callers-ai).
+At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $144 for Callers AI, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Bland AI vs Callers AI, side by side](https://aireceptionists.cc/compare/bland-ai-vs-callers-ai).
 
 ### Is Callers AI or Convocore cheaper?
 
-At 300 calls a month of about 3 minutes, Callers AI costs less: $144 a month against $182.04 for Convocore, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Callers AI vs Convocore, side by side](https://aireceptionists.cc/compare/callers-ai-vs-convocore).
+At 300 calls a month of about 3 minutes, Callers AI costs less: $144 a month against $182.04 for Convocore, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Callers AI vs Convocore, side by side](https://aireceptionists.cc/compare/callers-ai-vs-convocore).
 
 ### Does Callers AI have a free trial?
 

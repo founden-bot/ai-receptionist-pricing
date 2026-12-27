@@ -1,6 +1,6 @@
 # How much does CallPad cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** CallPad is an AI receptionist. Its lowest published plan is $150 a month. 300 calls a month of about 3 minutes each come to $150 a month on Basic. Read on callpad.ai, Dec 24, 2026. On our identical test call it scored 79 of 100.
+**Short answer.** CallPad is an AI receptionist. Its lowest published plan is $150 a month. 300 calls a month of about 3 minutes each come to $150 a month on Basic. Read on callpad.ai, Dec 27, 2026. On our identical test call it scored 79 of 100.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Standard | On request | No limit | None |
 | Pro | On request | No limit | None |
 
-Prices read on [its own page](https://www.callpad.ai/pricing), 2026-12-24.
+Prices read on [its own page](https://www.callpad.ai/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -38,7 +38,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does CallPad cost a year?
 
-CallPad's lowest published plan, Basic, is $150 a month, or $1,800 a year. For 300 calls a month of 3 minutes each, Basic costs $150 a month, or $1,800 for twelve months at the same usage. Prices from callpad.ai, read Dec 24, 2026. Renewal prices can change.
+CallPad's lowest published plan, Basic, is $150 a month, or $1,800 a year. For 300 calls a month of 3 minutes each, Basic costs $150 a month, or $1,800 for twelve months at the same usage. Prices from callpad.ai, read Dec 27, 2026. Renewal prices can change.
 
 ### Is CallPad cheaper than other AI receptionists?
 
@@ -46,11 +46,11 @@ At 300 calls a month of about 3 minutes, the plan of CallPad that costs least at
 
 ### Is CallPad or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, CallPad costs less: $150 a month against $632.50 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs CallPad, side by side](https://aireceptionists.cc/compare/agentzap-vs-callpad).
+At 300 calls a month of about 3 minutes, CallPad costs less: $150 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs CallPad, side by side](https://aireceptionists.cc/compare/agentzap-vs-callpad).
 
 ### Is CallPad or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, CallPad costs less: $150 a month against $160 for Ask Benny, on their published prices (read Dec 24, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs CallPad, side by side](https://aireceptionists.cc/compare/ask-benny-vs-callpad).
+At 300 calls a month of about 3 minutes, CallPad costs less: $150 a month against $160 for Ask Benny, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs CallPad, side by side](https://aireceptionists.cc/compare/ask-benny-vs-callpad).
 
 ### Does CallPad have a free trial?
 

@@ -1,6 +1,6 @@
 # How much does SEEB AI cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** SEEB AI is an AI receptionist. Its lowest published plan is $195 a month with 300 minutes. 300 calls a month of about 3 minutes each come to $395 a month on Basic before extras. Billed on top: Plus a one-time deployment charge of $400 or more per agent. Read on seeb.ai, Dec 24, 2026.
+**Short answer.** SEEB AI is an AI receptionist. Its lowest published plan is $195 a month with 300 minutes. 300 calls a month of about 3 minutes each come to $395 a month on Basic before extras. Billed on top: Plus a one-time deployment charge of $400 or more per agent. Read on seeb.ai, Dec 27, 2026.
 
 ## Every plan
 
@@ -14,7 +14,7 @@
 | Platinum | $2,395 | 10,000 minutes | Not stated |
 | Full Office | $15,000 | Not stated | Not stated |
 
-Prices read on [its own page](https://seeb.ai/pricing/), 2026-12-24.
+Prices read on [its own page](https://seeb.ai/pricing/), 2026-12-27.
 
 ## What a real month comes to
 
@@ -42,7 +42,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does SEEB AI cost a year?
 
-SEEB AI's lowest published plan, Solopreneur, is $195 a month, or $2,340 a year. For 300 calls a month of 3 minutes each, Basic costs $395 a month, or $4,740 for twelve months at the same usage before extras. Prices from seeb.ai, read Dec 24, 2026. Renewal prices can change.
+SEEB AI's lowest published plan, Solopreneur, is $195 a month, or $2,340 a year. For 300 calls a month of 3 minutes each, Basic costs $395 a month, or $4,740 for twelve months at the same usage before extras. Prices from seeb.ai, read Dec 27, 2026. Renewal prices can change.
 
 ### Is SEEB AI cheaper than other AI receptionists?
 
@@ -50,11 +50,11 @@ At 300 calls a month of about 3 minutes, the plan of SEEB AI that costs least at
 
 ### Is SEEB AI or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $395 for SEEB AI, on their published prices (read Dec 24, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs SEEB AI, side by side](https://aireceptionists.cc/compare/ask-benny-vs-seeb-ai).
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $395 for SEEB AI, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs SEEB AI, side by side](https://aireceptionists.cc/compare/ask-benny-vs-seeb-ai).
 
 ### Is SEEB AI or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, SEEB AI costs less: $395 a month against $409 for Frontivo.io, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [Frontivo.io vs SEEB AI, side by side](https://aireceptionists.cc/compare/frontivo-vs-seeb-ai).
+At 300 calls a month of about 3 minutes, SEEB AI costs less: $395 a month against $409 for Frontivo.io, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Frontivo.io vs SEEB AI, side by side](https://aireceptionists.cc/compare/frontivo-vs-seeb-ai).
 
 ### Does SEEB AI have a free trial?
 

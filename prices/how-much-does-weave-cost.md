@@ -1,6 +1,6 @@
 # How much does Weave cost? Every published plan (December 2026)
 
-**Short answer.** Weave is AI phone answering built into practice or business software. The AI receptionist requires a separate quote on top of the base plan. Read on getweave.com, Dec 23, 2026.
+**Short answer.** Weave is AI phone answering built into practice or business software. The AI receptionist requires a separate quote on top of the base plan. Read on getweave.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -9,7 +9,7 @@
 | Base Plan (platform, required) (the phone or software plan it needs) | $199 | Base Plan (included) ... Call Pop, Two-way Texting, Missed Call Text, Text to Pay, Mobile  | Not stated |
 | AI Receptionist add-on | On request | Not stated | Not stated |
 
-Prices read on [its own page](https://www.getweave.com/plans/), 2026-12-23.
+Prices read on [its own page](https://www.getweave.com/plans/), 2026-12-27.
 
 ## Closest ones with a price you can work out
 

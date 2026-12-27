@@ -1,6 +1,6 @@
 # How much does GlobCall cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** GlobCall is a business phone system with an AI receptionist add-on. Its lowest published plan is $99 a month. 300 calls a month of about 3 minutes each come to $99 a month on AI receptionist. Read on globcall.com, Dec 24, 2026.
+**Short answer.** GlobCall is a business phone system with an AI receptionist add-on. Its lowest published plan is $99 a month. 300 calls a month of about 3 minutes each come to $99 a month on AI receptionist. Read on globcall.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -8,7 +8,7 @@
 | --- | ---: | --- | --- |
 | AI receptionist | $99 | No limit | None |
 
-Prices read on [its own page](https://globcall.com/ai-receptionist), 2026-12-24.
+Prices read on [its own page](https://globcall.com/ai-receptionist), 2026-12-27.
 
 ## What a real month comes to
 
@@ -36,7 +36,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does GlobCall cost a year?
 
-GlobCall's lowest published plan, AI receptionist, is $99 a month, or $1,188 a year. For 300 calls a month of 3 minutes each, AI receptionist costs $99 a month, or $1,188 for twelve months at the same usage. Prices from globcall.com, read Dec 24, 2026. Renewal prices can change.
+GlobCall's lowest published plan, AI receptionist, is $99 a month, or $1,188 a year. For 300 calls a month of 3 minutes each, AI receptionist costs $99 a month, or $1,188 for twelve months at the same usage. Prices from globcall.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Is GlobCall cheaper than other AI receptionists?
 
@@ -44,11 +44,11 @@ At 300 calls a month of about 3 minutes, the plan of GlobCall that costs least a
 
 ### Is GlobCall or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, GlobCall costs less: $99 a month against $409 for Frontivo.io, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [Frontivo.io vs GlobCall, side by side](https://aireceptionists.cc/compare/frontivo-vs-globcall).
+At 300 calls a month of about 3 minutes, GlobCall costs less: $99 a month against $409 for Frontivo.io, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Frontivo.io vs GlobCall, side by side](https://aireceptionists.cc/compare/frontivo-vs-globcall).
 
 ### Is GlobCall or Allo AI Receptionist cheaper?
 
-At 300 calls a month of about 3 minutes, Allo AI Receptionist costs less: $90 a month against $99 for GlobCall, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [Allo AI Receptionist vs GlobCall, side by side](https://aireceptionists.cc/compare/allo-vs-globcall).
+At 300 calls a month of about 3 minutes, Allo AI Receptionist costs less: $90 a month against $99 for GlobCall, on their published prices (read Dec 27, 2026 and Dec 23, 2026). At another volume the order can change. [Allo AI Receptionist vs GlobCall, side by side](https://aireceptionists.cc/compare/allo-vs-globcall).
 
 ### Does GlobCall have a free trial?
 

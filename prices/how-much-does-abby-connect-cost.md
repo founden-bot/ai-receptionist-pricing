@@ -1,6 +1,6 @@
 # How much does Abby Connect cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Abby Connect is an AI receptionist backed by human receptionists. Its lowest published plan is $164 a month with 50 minutes. An extra minute costs $3.28. 300 calls a month of about 3 minutes each come to $1,348 a month on Professional (its AI answers) before extras. Billed on top: Extra minutes are billed at the plan's own rate, which we work out as its price divided by its minutes. Its AI uses half an Abby Minute a minute and a person a whole one: the rows for its AI count that already, so 200 Abby Minutes stand there as 400. Read on abby.com, Dec 22, 2026.
+**Short answer.** Abby Connect is an AI receptionist backed by human receptionists. Its lowest published plan is $164 a month with 50 minutes. An extra minute costs $3.28. 300 calls a month of about 3 minutes each come to $1,348 a month on Professional (its AI answers) before extras. Billed on top: Extra minutes are billed at the plan's own rate, which we work out as its price divided by its minutes. Its AI uses half an Abby Minute a minute and a person a whole one: the rows for its AI count that already, so 200 Abby Minutes stand there as 400. Read on abby.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -16,7 +16,7 @@
 | Growth (its AI answers) | $1,380 | 1,000 minutes | $1.38 a minute |
 | Enterprise | On request | Not stated | Not stated |
 
-Prices read on [its own page](https://www.abby.com/pricing/), 2026-12-22.
+Prices read on [its own page](https://www.abby.com/pricing/), 2026-12-27.
 
 ## What a real month comes to
 
@@ -44,7 +44,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Abby Connect cost a year?
 
-Abby Connect's lowest published plan, Starter, is $164 a month, or $1,968 a year. For 300 calls a month of 3 minutes each, Professional (its AI answers) costs $1,348 a month, or $16,176 for twelve months at the same usage before extras. Prices from abby.com, read Dec 22, 2026. Renewal prices can change.
+Abby Connect's lowest published plan, Starter, is $164 a month, or $1,968 a year. For 300 calls a month of 3 minutes each, Professional (its AI answers) costs $1,348 a month, or $16,176 for twelve months at the same usage before extras. Prices from abby.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Can I cancel Abby Connect?
 
@@ -52,7 +52,7 @@ Abby gives a full refund if you ask within 22 days of the start. After the first
 
 ### Has Abby Connect raised its prices?
 
-Its plans changed. Its AI had plans of its own until the spring, from $99 for 50 minutes. One set of plans now covers people and AI, and a minute of AI counts half. The lowest price of its AI answering was $99 a month (50 minutes) on Jan 19, 2026 and is $164 a month (100 minutes) today. A page that says Abby Connect starts at $99 gives an earlier price, last seen on its own page on Apr 15, 2026. From dated copies of abby.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 22, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+Its plans changed. Its AI had plans of its own until the spring, from $99 for 50 minutes. One set of plans now covers people and AI, and a minute of AI counts half. The lowest price of its AI answering was $99 a month (50 minutes) on Jan 19, 2026 and is $164 a month (100 minutes) today. A page that says Abby Connect starts at $99 gives an earlier price, last seen on its own page on Apr 15, 2026. From dated copies of abby.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is Abby Connect cheaper than other AI receptionists?
 
@@ -60,15 +60,15 @@ At 300 calls a month of about 3 minutes, the plan of Abby Connect that costs lea
 
 ### Is Abby Connect or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, AgentZap costs less: $632.50 a month against $1,348 for Abby Connect, on their published prices (read Dec 22, 2026 and Dec 1, 2026). At another volume the order can change. [Abby Connect vs AgentZap, side by side](https://aireceptionists.cc/compare/abby-connect-vs-agentzap).
+At 300 calls a month of about 3 minutes, AgentZap costs less: $632.50 a month against $1,348 for Abby Connect, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Abby Connect vs AgentZap, side by side](https://aireceptionists.cc/compare/abby-connect-vs-agentzap).
 
 ### Is Abby Connect or Allo AI Receptionist cheaper?
 
-At 300 calls a month of about 3 minutes, Allo AI Receptionist costs less: $90 a month against $1,348 for Abby Connect, on their published prices (read Dec 22, 2026 and Dec 23, 2026). At another volume the order can change. [Abby Connect vs Allo AI Receptionist, side by side](https://aireceptionists.cc/compare/abby-connect-vs-allo).
+At 300 calls a month of about 3 minutes, Allo AI Receptionist costs less: $90 a month against $1,348 for Abby Connect, on their published prices (read Dec 27, 2026 and Dec 23, 2026). At another volume the order can change. [Abby Connect vs Allo AI Receptionist, side by side](https://aireceptionists.cc/compare/abby-connect-vs-allo).
 
 ### Does Abby Connect have a promo code or discount?
 
-Abby Connect publishes no promo code, and we never guess one. What every new customer gets is a 14-day free trial, in its pricing page's words: "Every Abby plan starts with a free trial: 14 days or 500 Abby Minutes, whichever comes first, with no setup fee." (abby.com, read Dec 22, 2026). [Abby Connect promo code and 14-day free trial](https://aireceptionists.cc/receptionists/abby-connect/promo-code).
+Abby Connect publishes no promo code, and we never guess one. What every new customer gets is a 14-day free trial, in its pricing page's words: "Every Abby plan starts with a free trial: 14 days or 500 Abby Minutes, whichever comes first, with no setup fee." (abby.com, read Dec 27, 2026). [Abby Connect promo code and 14-day free trial](https://aireceptionists.cc/receptionists/abby-connect/promo-code).
 
 ### Does Abby Connect have a free trial?
 

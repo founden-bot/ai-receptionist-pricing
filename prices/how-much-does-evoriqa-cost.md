@@ -1,6 +1,6 @@
 # How much does Evoriqa cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Evoriqa is an AI receptionist. Its lowest published plan is $29 a month with 120 minutes. 300 calls a month of about 3 minutes each come to $399 a month on Business. Read on evoriqa.com, Dec 24, 2026.
+**Short answer.** Evoriqa is an AI receptionist. Its lowest published plan is $29 a month with 120 minutes. 300 calls a month of about 3 minutes each come to $399 a month on Business. Read on evoriqa.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Pro | $99 | 520 minutes | Not stated |
 | Business | $399 | 2,100 minutes | Not stated |
 
-Prices read on [its own page](https://www.evoriqa.com/pricing), 2026-12-24.
+Prices read on [its own page](https://www.evoriqa.com/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -38,7 +38,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Evoriqa cost a year?
 
-Evoriqa's lowest published plan, Starter, is $29 a month, or $348 a year. For 300 calls a month of 3 minutes each, Business costs $399 a month, or $4,788 for twelve months at the same usage. Prices from evoriqa.com, read Dec 24, 2026. Renewal prices can change.
+Evoriqa's lowest published plan, Starter, is $29 a month, or $348 a year. For 300 calls a month of 3 minutes each, Business costs $399 a month, or $4,788 for twelve months at the same usage. Prices from evoriqa.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Is Evoriqa cheaper than other AI receptionists?
 
@@ -46,11 +46,11 @@ At 300 calls a month of about 3 minutes, the plan of Evoriqa that costs least at
 
 ### Is Evoriqa or Bland AI cheaper?
 
-At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $399 for Evoriqa, on their published prices (read Dec 24, 2026 and Dec 24, 2026). At another volume the order can change. [Bland AI vs Evoriqa, side by side](https://aireceptionists.cc/compare/bland-ai-vs-evoriqa).
+At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $399 for Evoriqa, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Bland AI vs Evoriqa, side by side](https://aireceptionists.cc/compare/bland-ai-vs-evoriqa).
 
 ### Is Evoriqa or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Evoriqa costs less: $399 a month against $409 for Frontivo.io, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [Evoriqa vs Frontivo.io, side by side](https://aireceptionists.cc/compare/evoriqa-vs-frontivo).
+At 300 calls a month of about 3 minutes, Evoriqa costs less: $399 a month against $409 for Frontivo.io, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Evoriqa vs Frontivo.io, side by side](https://aireceptionists.cc/compare/evoriqa-vs-frontivo).
 
 ### Does Evoriqa have a free trial?
 

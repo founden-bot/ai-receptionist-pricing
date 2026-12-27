@@ -1,6 +1,6 @@
 # How much does Ringly cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Ringly is an AI receptionist. Its lowest published plan is $99 a month with 50 calls. An extra call costs $1.99. 300 calls a month of about 3 minutes each come to $596.50 a month on Pay per call. Read on ringly.io, Dec 8, 2026.
+**Short answer.** Ringly is an AI receptionist. Its lowest published plan is $99 a month with 50 calls. An extra call costs $1.99. 300 calls a month of about 3 minutes each come to $596.50 a month on Pay per call. Read on ringly.io, Dec 27, 2026.
 
 ## Every plan
 
@@ -8,7 +8,7 @@
 | --- | ---: | --- | --- |
 | Pay per call | $99 | 50 calls | $1.99 a call |
 
-Prices read on [its own page](https://www.ringly.io/pricing), 2026-12-08.
+Prices read on [its own page](https://www.ringly.io/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -36,11 +36,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Ringly cost a year?
 
-Ringly's lowest published plan, Pay per call, is $99 a month, or $1,188 a year. For 300 calls a month of 3 minutes each, Pay per call costs $596.50 a month, or $7,158 for twelve months at the same usage. Prices from ringly.io, read Dec 8, 2026. Renewal prices can change.
+Ringly's lowest published plan, Pay per call, is $99 a month, or $1,188 a year. For 300 calls a month of 3 minutes each, Pay per call costs $596.50 a month, or $7,158 for twelve months at the same usage. Prices from ringly.io, read Dec 27, 2026. Renewal prices can change.
 
 ### Has Ringly raised its prices?
 
-Its plans changed. It charges by the conversation now, not by the minute: cheaper for a quiet phone, dearer for a busy one. Its lowest price was $349 a month (1,000 minutes) on Mar 13, 2026 and is $99 a month (50 calls) today. A month of 300 calls of three minutes came to $349 then and comes to $597 now. A page that says Ringly starts at $349 gives an earlier price, last seen on its own page on Jun 11, 2026. From dated copies of ringly.io/pricing in the Common Crawl web archive and its prices as we read them on Dec 8, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+Its plans changed. It charges by the conversation now, not by the minute: cheaper for a quiet phone, dearer for a busy one. Its lowest price was $349 a month (1,000 minutes) on Mar 13, 2026 and is $99 a month (50 calls) today. A month of 300 calls of three minutes came to $349 then and comes to $597 now. A page that says Ringly starts at $349 gives an earlier price, last seen on its own page on Jun 11, 2026. From dated copies of ringly.io/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is Ringly cheaper than other AI receptionists?
 
@@ -48,11 +48,11 @@ At 300 calls a month of about 3 minutes, the plan of Ringly that costs least at 
 
 ### Is Ringly or Aeva AI cheaper?
 
-At 300 calls a month of about 3 minutes, Aeva AI costs less: $384 a month against $596.50 for Ringly, on their published prices (read Dec 8, 2026 and Dec 27, 2026). At another volume the order can change. [Aeva AI vs Ringly, side by side](https://aireceptionists.cc/compare/aeva-vs-ringly).
+At 300 calls a month of about 3 minutes, Aeva AI costs less: $384 a month against $596.50 for Ringly, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Aeva AI vs Ringly, side by side](https://aireceptionists.cc/compare/aeva-vs-ringly).
 
 ### Is Ringly or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Ringly costs less: $596.50 a month against $632.50 for AgentZap, on their published prices (read Dec 8, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Ringly, side by side](https://aireceptionists.cc/compare/agentzap-vs-ringly).
+At 300 calls a month of about 3 minutes, Ringly costs less: $596.50 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Ringly, side by side](https://aireceptionists.cc/compare/agentzap-vs-ringly).
 
 ### Does Ringly have a free trial?
 

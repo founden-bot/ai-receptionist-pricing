@@ -2,7 +2,7 @@
 
 **Short answer.** Yes: AutoLeap AIR. It answers the phone for auto repair, tire and body shops. Price: $99 a month with 200 calls, then $0.75 a call.
 
-Read on [its own page](https://www.autoleap.com/air), December 20, 2026.
+Read on [its own page](https://www.autoleap.com/air), December 27, 2026.
 
 This counts only an AI that answers the business's calls and talks with the caller. A phone menu, voicemail transcripts, a text after a missed call or a website chatbot is not one.
 

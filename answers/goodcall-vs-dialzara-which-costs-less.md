@@ -11,10 +11,10 @@
 
 How the month of 300 calls comes about:
 
-- **Goodcall:** Growth: $129 a month (500 calls included).
+- **Goodcall:** Growth: $129 a month (500 different callers included).
 - **Dialzara:** Business Elite: $349 a month (1,000 minutes included).
 
-Calls of 3 minutes, on the cheapest plan for the month, without tax and setup fees. Goodcall's pages were read December 23, 2026, Dialzara's November 30, 2026.
+Calls of 3 minutes, on the cheapest plan for the month, without tax and setup fees. Goodcall's pages were read December 27, 2026, Dialzara's December 27, 2026.
 
 ## What else differs
 

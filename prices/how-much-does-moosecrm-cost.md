@@ -1,6 +1,6 @@
 # How much does MooseCRM cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** MooseCRM is an AI receptionist. Its lowest published plan is $5 a month with 10 minutes. 300 calls a month of about 3 minutes each come to $69 a month on Starter before extras. Billed on top: A plan's minutes here are its own call hours (5, 7 or 9) plus the calls its included AI tokens pay for, so using those tokens elsewhere leaves less for calls. An AI number on the free plan has a one-time $10 setup. Read on moosecrm.com, Dec 23, 2026.
+**Short answer.** MooseCRM is an AI receptionist. Its lowest published plan is $5 a month with 10 minutes. 300 calls a month of about 3 minutes each come to $69 a month on Starter before extras. Billed on top: A plan's minutes here are its own call hours (5, 7 or 9) plus the calls its included AI tokens pay for, so using those tokens elsewhere leaves less for calls. An AI number on the free plan has a one-time $10 setup. Read on moosecrm.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -11,7 +11,7 @@
 | Team | $149 | 1,080 minutes | Not stated |
 | Brokerage | $249 | 960 minutes | Not stated |
 
-Prices read on [its own page](https://moosecrm.com/pricing), 2026-12-23.
+Prices read on [its own page](https://moosecrm.com/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -38,7 +38,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does MooseCRM cost a year?
 
-MooseCRM's lowest published plan, AI number on the free plan, is $5 a month, or $60 a year. For 300 calls a month of 3 minutes each, Starter costs $69 a month, or $828 for twelve months at the same usage before extras. Prices from moosecrm.com, read Dec 23, 2026. Renewal prices can change.
+MooseCRM's lowest published plan, AI number on the free plan, is $5 a month, or $60 a year. For 300 calls a month of 3 minutes each, Starter costs $69 a month, or $828 for twelve months at the same usage before extras. Prices from moosecrm.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Can I cancel MooseCRM?
 
@@ -50,11 +50,11 @@ At 300 calls a month of about 3 minutes, the plan of MooseCRM that costs least a
 
 ### Is MooseCRM or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, MooseCRM costs less: $69 a month against $160 for Ask Benny, on their published prices (read Dec 23, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs MooseCRM, side by side](https://aireceptionists.cc/compare/ask-benny-vs-moosecrm).
+At 300 calls a month of about 3 minutes, MooseCRM costs less: $69 a month against $160 for Ask Benny, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs MooseCRM, side by side](https://aireceptionists.cc/compare/ask-benny-vs-moosecrm).
 
 ### Is MooseCRM or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, MooseCRM costs less: $69 a month against $409 for Frontivo.io, on their published prices (read Dec 23, 2026 and Dec 23, 2026). At another volume the order can change. [Frontivo.io vs MooseCRM, side by side](https://aireceptionists.cc/compare/frontivo-vs-moosecrm).
+At 300 calls a month of about 3 minutes, MooseCRM costs less: $69 a month against $409 for Frontivo.io, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Frontivo.io vs MooseCRM, side by side](https://aireceptionists.cc/compare/frontivo-vs-moosecrm).
 
 ### Does MooseCRM have a free trial?
 

@@ -287,9 +287,9 @@ globcall,1000,3,99,AI receptionist,AI receptionist: $99 a month (no call limit s
 go-answer,100,3,149,Growth (AI receptionist),Growth (AI receptionist): $149 a month (400 minutes included),,https://www.goanswer.io/live-receptionist/pricing
 go-answer,300,3,299,Scale (AI receptionist),"Scale (AI receptionist): $299 a month (1,000 minutes included)",,https://www.goanswer.io/live-receptionist/pricing
 go-answer,1000,3,999,Scale (AI receptionist),"Scale (AI receptionist): $299 a month with 1,000 minutes included, plus 2,000 extra minutes at $0.35",,https://www.goanswer.io/live-receptionist/pricing
-goodcall,100,3,79,Starter,Starter: $79 a month (100 calls included),,https://www.goodcall.com/pricing
-goodcall,300,3,129,Growth,Growth: $129 a month (500 calls included),,https://www.goodcall.com/pricing
-goodcall,1000,3,259,Growth,"Growth: $129 a month with 500 calls included, plus 500 extra calls at $0.26",,https://www.goodcall.com/pricing
+goodcall,100,3,79,Starter,Starter: $79 a month (100 different callers included),,https://www.goodcall.com/pricing
+goodcall,300,3,129,Growth,Growth: $129 a month (500 different callers included),,https://www.goodcall.com/pricing
+goodcall,1000,3,259,Growth,"Growth: $129 a month with 500 different callers included, plus 500 more at $0.26 if every call is from a new number",,https://www.goodcall.com/pricing
 goto-connect,100,3,,,not computable from published prices,,https://www.goto.com/pricing/connect
 goto-connect,300,3,,,not computable from published prices,,https://www.goto.com/pricing/connect
 goto-connect,1000,3,,,not computable from published prices,,https://www.goto.com/pricing/connect

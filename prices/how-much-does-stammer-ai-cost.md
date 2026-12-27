@@ -48,11 +48,11 @@ At 300 calls a month of about 3 minutes, the plan of Stammer.ai that costs least
 
 ### Is Stammer.ai or Autocalls cheaper?
 
-At 300 calls a month of about 3 minutes, Stammer.ai costs less: $134.80 a month against $161 for Autocalls, on their published prices (read Dec 24, 2026 and Dec 24, 2026). At another volume the order can change. [Autocalls vs Stammer.ai, side by side](https://aireceptionists.cc/compare/autocalls-vs-stammer-ai).
+At 300 calls a month of about 3 minutes, Stammer.ai costs less: $134.80 a month against $161 for Autocalls, on their published prices (read Dec 24, 2026 and Dec 27, 2026). At another volume the order can change. [Autocalls vs Stammer.ai, side by side](https://aireceptionists.cc/compare/autocalls-vs-stammer-ai).
 
 ### Is Stammer.ai or Bland AI cheaper?
 
-At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $134.80 for Stammer.ai, on their published prices (read Dec 24, 2026 and Dec 24, 2026). At another volume the order can change. [Bland AI vs Stammer.ai, side by side](https://aireceptionists.cc/compare/bland-ai-vs-stammer-ai).
+At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $134.80 for Stammer.ai, on their published prices (read Dec 24, 2026 and Dec 27, 2026). At another volume the order can change. [Bland AI vs Stammer.ai, side by side](https://aireceptionists.cc/compare/bland-ai-vs-stammer-ai).
 
 ### Does Stammer.ai have a free trial?
 

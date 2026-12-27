@@ -1,6 +1,6 @@
 # How much does Sameday AI cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Sameday AI is an AI receptionist. Its lowest published plan is $449 a month with 500 minutes. 300 calls a month of about 3 minutes each come to up to $789 a month on Scale. Read on sameday.ai, Nov 30, 2026.
+**Short answer.** Sameday AI is an AI receptionist. Its lowest published plan is $449 a month with 500 minutes. 300 calls a month of about 3 minutes each come to up to $789 a month on Scale. Read on sameday.ai, Dec 27, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Scale | $789 | 1,000 minutes | Not stated |
 | Enterprise | On request | Not stated | Not stated |
 
-Prices read on [its own page](https://sameday.ai/pricing), 2026-11-30.
+Prices read on [its own page](https://sameday.ai/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -37,7 +37,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Sameday AI cost a year?
 
-Sameday AI's lowest published plan, Launch, is $449 a month, or $5,388 a year. For 300 calls a month of 3 minutes each, Scale costs $789 a month, or $9,468 for twelve months at the same usage. A lower tier may cost less, depending on its unpublished overage rate. Prices from sameday.ai, read Nov 30, 2026. Renewal prices can change.
+Sameday AI's lowest published plan, Launch, is $449 a month, or $5,388 a year. For 300 calls a month of 3 minutes each, Scale costs $789 a month, or $9,468 for twelve months at the same usage. A lower tier may cost less, depending on its unpublished overage rate. Prices from sameday.ai, read Dec 27, 2026. Renewal prices can change.
 
 ### Does Sameday AI have a free trial?
 

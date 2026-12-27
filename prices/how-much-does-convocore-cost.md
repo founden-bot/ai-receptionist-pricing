@@ -1,6 +1,6 @@
 # How much does Convocore cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Convocore is a platform for building your own AI voice agent. Its lowest published plan is $99 a month with 208 minutes. An extra minute costs $0.12. 300 calls a month of about 3 minutes each come to $182.04 a month on Business before extras. Billed on top: Speech, model and phone line are billed at the providers' own rates. We count $0.12 a minute, the top of Convocore's own estimate; a US phone line adds about 1 cent a minute. Read on convocore.app, Dec 24, 2026.
+**Short answer.** Convocore is a platform for building your own AI voice agent. Its lowest published plan is $99 a month with 208 minutes. An extra minute costs $0.12. 300 calls a month of about 3 minutes each come to $182.04 a month on Business before extras. Billed on top: Speech, model and phone line are billed at the providers' own rates. We count $0.12 a minute, the top of Convocore's own estimate; a US phone line adds about 1 cent a minute. Read on convocore.app, Dec 27, 2026.
 
 ## Every plan
 
@@ -8,7 +8,7 @@
 | --- | ---: | --- | --- |
 | Business | $99 | 208 minutes | $0.12 a minute |
 
-Prices read on [its own page](https://convocore.app/pricing), 2026-12-24.
+Prices read on [its own page](https://convocore.app/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -36,11 +36,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Convocore cost a year?
 
-Convocore's lowest published plan, Business, is $99 a month, or $1,188 a year. With annual billing it is $66 a month, or $792 a year. For 300 calls a month of 3 minutes each, Business costs $182.04 a month, or $2,184.48 for twelve months at the same usage before extras. Prices from convocore.app, read Dec 24, 2026. Renewal prices can change.
+Convocore's lowest published plan, Business, is $99 a month, or $1,188 a year. With annual billing it is $66 a month, or $792 a year. For 300 calls a month of 3 minutes each, Business costs $182.04 a month, or $2,184.48 for twelve months at the same usage before extras. Prices from convocore.app, read Dec 27, 2026. Renewal prices can change.
 
 ### Has Convocore raised its prices?
 
-No. The lowest price of its Business plan is $99 a month, as on a copy of its pricing page from Sep 9, 2026. Its plans cost the same today. From dated copies of convocore.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 24, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No. The lowest price of its Business plan is $99 a month, as on a copy of its pricing page from Sep 9, 2026. Its plans cost the same today. From dated copies of convocore.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is Convocore cheaper than other AI receptionists?
 
@@ -48,11 +48,11 @@ At 300 calls a month of about 3 minutes, the plan of Convocore that costs least 
 
 ### Is Convocore or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $182.04 for Convocore, on their published prices (read Dec 24, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Convocore, side by side](https://aireceptionists.cc/compare/ask-benny-vs-convocore).
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $182.04 for Convocore, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Convocore, side by side](https://aireceptionists.cc/compare/ask-benny-vs-convocore).
 
 ### Is Convocore or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Convocore costs less: $182.04 a month against $409 for Frontivo.io, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [Convocore vs Frontivo.io, side by side](https://aireceptionists.cc/compare/convocore-vs-frontivo).
+At 300 calls a month of about 3 minutes, Convocore costs less: $182.04 a month against $409 for Frontivo.io, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Convocore vs Frontivo.io, side by side](https://aireceptionists.cc/compare/convocore-vs-frontivo).
 
 ### Does Convocore have a free trial?
 

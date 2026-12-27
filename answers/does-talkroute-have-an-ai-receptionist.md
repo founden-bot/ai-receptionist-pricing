@@ -2,7 +2,7 @@
 
 **Short answer.** Yes: Talkroute AI Receptionist. It answers calls and chats around the clock, as an add-on to a Talkroute phone plan. Price: from $39 a month plus $0.40 a minute, on top of a phone plan.
 
-Read on [its own page](https://talkroute.com/pricing/), December 1, 2026.
+Read on [its own page](https://talkroute.com/pricing/), December 27, 2026.
 
 This counts only an AI that answers the business's calls and talks with the caller. A phone menu, voicemail transcripts, a text after a missed call or a website chatbot is not one.
 

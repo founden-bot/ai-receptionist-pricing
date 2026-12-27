@@ -48,7 +48,7 @@ At 300 calls a month of about 3 minutes, the plan of EchoCall that costs least a
 
 ### Is EchoCall or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, EchoCall costs less: $180 a month against $632.50 for AgentZap, on their published prices (read Dec 23, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs EchoCall, side by side](https://aireceptionists.cc/compare/agentzap-vs-echocall).
+At 300 calls a month of about 3 minutes, EchoCall costs less: $180 a month against $632.50 for AgentZap, on their published prices (read Dec 23, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs EchoCall, side by side](https://aireceptionists.cc/compare/agentzap-vs-echocall).
 
 ### Is EchoCall or Aira cheaper?
 

@@ -1,6 +1,6 @@
 # How much does YourAtlas (Atlas) cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** YourAtlas (Atlas) is an AI receptionist. Its lowest published plan is $99 a month with 333 minutes. 300 calls a month of about 3 minutes each come to $499 a month on Atlas All-In Monthly. Read on youratlas.com, Dec 24, 2026.
+**Short answer.** YourAtlas (Atlas) is an AI receptionist. Its lowest published plan is $99 a month with 333 minutes. 300 calls a month of about 3 minutes each come to $499 a month on Atlas All-In Monthly. Read on youratlas.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -9,7 +9,7 @@
 | Atlas All-In Monthly | $499 | 50,000 credits per month and two phone numbers. Inbound calls use 30 credits per minute. | Not stated |
 | AI Sales Department (self-serve) | $99 | 333 minutes | Not stated |
 
-Prices read on [its own page](https://www.youratlas.com/all-in?plan=monthly), 2026-12-24.
+Prices read on [its own page](https://www.youratlas.com/all-in?plan=monthly), 2026-12-27.
 
 ## What a real month comes to
 
@@ -37,7 +37,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does YourAtlas (Atlas) cost a year?
 
-YourAtlas (Atlas)'s lowest published plan, AI Sales Department (self-serve), is $99 a month, or $1,188 a year. For 300 calls a month of 3 minutes each, Atlas All-In Monthly costs $499 a month, or $5,988 for twelve months at the same usage. Prices from youratlas.com, read Dec 24, 2026. Renewal prices can change.
+YourAtlas (Atlas)'s lowest published plan, AI Sales Department (self-serve), is $99 a month, or $1,188 a year. For 300 calls a month of 3 minutes each, Atlas All-In Monthly costs $499 a month, or $5,988 for twelve months at the same usage. Prices from youratlas.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Can I cancel YourAtlas (Atlas)?
 
@@ -53,11 +53,11 @@ At 300 calls a month of about 3 minutes, the plan of YourAtlas (Atlas) that cost
 
 ### Is YourAtlas (Atlas) or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, YourAtlas (Atlas) costs less: $499 a month against $632.50 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs YourAtlas (Atlas), side by side](https://aireceptionists.cc/compare/agentzap-vs-youratlas).
+At 300 calls a month of about 3 minutes, YourAtlas (Atlas) costs less: $499 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs YourAtlas (Atlas), side by side](https://aireceptionists.cc/compare/agentzap-vs-youratlas).
 
 ### Is YourAtlas (Atlas) or Aira cheaper?
 
-At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $499 for YourAtlas (Atlas), on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs YourAtlas (Atlas), side by side](https://aireceptionists.cc/compare/aira-vs-youratlas).
+At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $499 for YourAtlas (Atlas), on their published prices (read Dec 27, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs YourAtlas (Atlas), side by side](https://aireceptionists.cc/compare/aira-vs-youratlas).
 
 ### Does YourAtlas (Atlas) have a free trial?
 

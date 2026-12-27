@@ -1,6 +1,6 @@
 # How much does ServiceAgent cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** ServiceAgent is AI phone answering built into practice or business software. Its lowest published plan is $49 a month with 2,000 credits. 300 calls a month of about 3 minutes each come to $349 a month on Franchise. Read on serviceagent.ai, Dec 24, 2026.
+**Short answer.** ServiceAgent is AI phone answering built into practice or business software. Its lowest published plan is $49 a month with 2,000 credits. 300 calls a month of about 3 minutes each come to $349 a month on Franchise. Read on serviceagent.ai, Dec 27, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Growth | $119 | 6,000 credits a month ($180 value) | Not stated |
 | Franchise | $349 | 20,000 credits a month ($600 value) | Not stated |
 
-Prices read on [its own page](https://serviceagent.ai/pricing), 2026-12-24.
+Prices read on [its own page](https://serviceagent.ai/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -38,11 +38,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does ServiceAgent cost a year?
 
-ServiceAgent's lowest published plan, Core, is $49 a month, or $588 a year. With annual billing it is $39 a month, or $468 a year. For 300 calls a month of 3 minutes each, Franchise costs $349 a month, or $4,188 for twelve months at the same usage. Prices from serviceagent.ai, read Dec 24, 2026. Renewal prices can change.
+ServiceAgent's lowest published plan, Core, is $49 a month, or $588 a year. With annual billing it is $39 a month, or $468 a year. For 300 calls a month of 3 minutes each, Franchise costs $349 a month, or $4,188 for twelve months at the same usage. Prices from serviceagent.ai, read Dec 27, 2026. Renewal prices can change.
 
 ### Has ServiceAgent raised its prices?
 
-No. Its lowest price is $49 a month, as on 3 dated copies of its pricing page from May 13 to Aug 11, 2026. Its plans cost the same today. From dated copies of serviceagent.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 24, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No. Its lowest price is $49 a month, as on 3 dated copies of its pricing page from May 13 to Aug 11, 2026. Its plans cost the same today. From dated copies of serviceagent.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is ServiceAgent cheaper than other AI receptionists?
 
@@ -50,11 +50,11 @@ At 300 calls a month of about 3 minutes, the plan of ServiceAgent that costs lea
 
 ### Is ServiceAgent or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, ServiceAgent costs less: $349 a month against $632.50 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs ServiceAgent, side by side](https://aireceptionists.cc/compare/agentzap-vs-serviceagent).
+At 300 calls a month of about 3 minutes, ServiceAgent costs less: $349 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs ServiceAgent, side by side](https://aireceptionists.cc/compare/agentzap-vs-serviceagent).
 
 ### Is ServiceAgent or Jodie cheaper?
 
-At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $349 for ServiceAgent, on their published prices (read Dec 24, 2026 and Dec 25, 2026). At another volume the order can change. [Jodie vs ServiceAgent, side by side](https://aireceptionists.cc/compare/jodie-vs-serviceagent).
+At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $349 for ServiceAgent, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Jodie vs ServiceAgent, side by side](https://aireceptionists.cc/compare/jodie-vs-serviceagent).
 
 ### Does ServiceAgent have a free trial?
 

@@ -1,6 +1,6 @@
 # How much does Newo.ai cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Newo.ai is an AI receptionist. It charges from $1.75 per call. 300 calls a month of about 3 minutes each come to $449 a month on AI Receptionist. Read on newo.ai, Dec 24, 2026.
+**Short answer.** Newo.ai is an AI receptionist. It charges from $1.75 per call. 300 calls a month of about 3 minutes each come to $449 a month on AI Receptionist. Read on newo.ai, Dec 27, 2026.
 
 ## Every plan
 
@@ -9,7 +9,7 @@
 | Pay As You Go | $0 | 0 calls | $1.75 a call |
 | AI Receptionist | $299 | 200 calls | $1.50 a call |
 
-Prices read on [its own page](https://newo.ai/pricing), 2026-12-24.
+Prices read on [its own page](https://newo.ai/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -41,7 +41,7 @@ Your plan renews for the same length again, unless you say no in your account at
 
 ### Has Newo.ai raised its prices?
 
-Its plans changed. Below about 170 calls a month its plan without a monthly fee, $1.75 a call, now costs less than the $299 one. Its lowest price was $99 a month (60 calls) on Jan 17, 2026 and is $299 a month (200 calls) today. A page that says Newo.ai starts at $99 gives an earlier price, last seen on its own page on Apr 12, 2026. From dated copies of newo.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 24, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+Its plans changed. Below about 170 calls a month its plan without a monthly fee, $1.75 a call, now costs less than the $299 one. Its lowest price was $99 a month (60 calls) on Jan 17, 2026 and is $299 a month (200 calls) today. A page that says Newo.ai starts at $99 gives an earlier price, last seen on its own page on Apr 12, 2026. From dated copies of newo.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is Newo.ai cheaper than other AI receptionists?
 
@@ -49,11 +49,11 @@ At 300 calls a month of about 3 minutes, the plan of Newo.ai that costs least at
 
 ### Is Newo.ai or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $449 for Newo.ai, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [Frontivo.io vs Newo.ai, side by side](https://aireceptionists.cc/compare/frontivo-vs-newo-ai).
+At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $449 for Newo.ai, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Frontivo.io vs Newo.ai, side by side](https://aireceptionists.cc/compare/frontivo-vs-newo-ai).
 
 ### Is Newo.ai or Hailey cheaper?
 
-At 300 calls a month of about 3 minutes, Hailey costs less: $299 a month against $449 for Newo.ai, on their published prices (read Dec 24, 2026 and Dec 24, 2026). At another volume the order can change. [Hailey vs Newo.ai, side by side](https://aireceptionists.cc/compare/hailey-vs-newo-ai).
+At 300 calls a month of about 3 minutes, Hailey costs less: $299 a month against $449 for Newo.ai, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Hailey vs Newo.ai, side by side](https://aireceptionists.cc/compare/hailey-vs-newo-ai).
 
 ### Does Newo.ai have a free trial?
 

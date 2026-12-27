@@ -1,6 +1,6 @@
 # How much does Hailey cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Hailey is an AI receptionist. Its lowest published plan is $199 a month with 500 minutes. An extra minute costs $0.25. 300 calls a month of about 3 minutes each come to $299 a month on 500 inbound minutes. Read on usehailey.com, Dec 24, 2026.
+**Short answer.** Hailey is an AI receptionist. Its lowest published plan is $199 a month with 500 minutes. An extra minute costs $0.25. 300 calls a month of about 3 minutes each come to $299 a month on 500 inbound minutes. Read on usehailey.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -8,7 +8,7 @@
 | --- | ---: | --- | --- |
 | 500 inbound minutes | $199 | 500 minutes | $0.25 a minute |
 
-Prices read on [its own page](https://www.usehailey.com), 2026-12-24.
+Prices read on [its own page](https://www.usehailey.com), 2026-12-27.
 
 ## What a real month comes to
 
@@ -36,7 +36,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Hailey cost a year?
 
-Hailey's lowest published plan, 500 inbound minutes, is $199 a month, or $2,388 a year. For 300 calls a month of 3 minutes each, 500 inbound minutes costs $299 a month, or $3,588 for twelve months at the same usage. Prices from usehailey.com, read Dec 24, 2026. Renewal prices can change.
+Hailey's lowest published plan, 500 inbound minutes, is $199 a month, or $2,388 a year. For 300 calls a month of 3 minutes each, 500 inbound minutes costs $299 a month, or $3,588 for twelve months at the same usage. Prices from usehailey.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Is Hailey cheaper than other AI receptionists?
 
@@ -44,11 +44,11 @@ At 300 calls a month of about 3 minutes, the plan of Hailey that costs least at 
 
 ### Is Hailey or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $299 for Hailey, on their published prices (read Dec 24, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Hailey, side by side](https://aireceptionists.cc/compare/ask-benny-vs-hailey).
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $299 for Hailey, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Hailey, side by side](https://aireceptionists.cc/compare/ask-benny-vs-hailey).
 
 ### Is Hailey or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Hailey costs less: $299 a month against $409 for Frontivo.io, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [Frontivo.io vs Hailey, side by side](https://aireceptionists.cc/compare/frontivo-vs-hailey).
+At 300 calls a month of about 3 minutes, Hailey costs less: $299 a month against $409 for Frontivo.io, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Frontivo.io vs Hailey, side by side](https://aireceptionists.cc/compare/frontivo-vs-hailey).
 
 ### Does Hailey have a free trial?
 

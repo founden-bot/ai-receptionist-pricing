@@ -1,6 +1,6 @@
 # How much does NuTalk cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** NuTalk is an AI receptionist. It has a free plan with 40 minutes. An extra minute costs $0.25. 300 calls a month of about 3 minutes each come to $215 a month on Pay as you go. Read on nutalk.ai, Dec 8, 2026.
+**Short answer.** NuTalk is an AI receptionist. It has a free plan with 40 minutes. An extra minute costs $0.25. 300 calls a month of about 3 minutes each come to $215 a month on Pay as you go. Read on nutalk.ai, Dec 27, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | NuTalk SMB | $299 | No limit | None |
 | NuTalk Call Center | $599 | Unlimited AI calls for campaigns, outbound and inbound; fair-use review above 5,000 min/mo | Not stated |
 
-Prices read on [its own page](https://www.nutalk.ai/en/pricing), 2026-12-08.
+Prices read on [its own page](https://www.nutalk.ai/en/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -48,11 +48,11 @@ At 300 calls a month of about 3 minutes, the plan of NuTalk that costs least at 
 
 ### Is NuTalk or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $215 for NuTalk, on their published prices (read Dec 8, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs NuTalk, side by side](https://aireceptionists.cc/compare/ask-benny-vs-nutalk).
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $215 for NuTalk, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs NuTalk, side by side](https://aireceptionists.cc/compare/ask-benny-vs-nutalk).
 
 ### Is NuTalk or Call Agent AI cheaper?
 
-At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $215 for NuTalk, on their published prices (read Dec 8, 2026 and Dec 8, 2026). At another volume the order can change. [Call Agent AI vs NuTalk, side by side](https://aireceptionists.cc/compare/callagentai-vs-nutalk).
+At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $215 for NuTalk, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Call Agent AI vs NuTalk, side by side](https://aireceptionists.cc/compare/callagentai-vs-nutalk).
 
 ### Does NuTalk have a free trial?
 

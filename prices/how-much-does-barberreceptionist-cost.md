@@ -1,6 +1,6 @@
 # How much does BarberReceptionist cost? Every published plan (December 2026)
 
-**Short answer.** BarberReceptionist is an AI receptionist. Its lowest published plan is $39 a month with 100 minutes. Read on barberreceptionist.com, Dec 24, 2026.
+**Short answer.** BarberReceptionist is an AI receptionist. Its lowest published plan is $39 a month with 100 minutes. Read on barberreceptionist.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -9,7 +9,7 @@
 | Starter | $39 | 100 minutes | Not stated |
 | Pro | $89 | 250 minutes | Not stated |
 
-Prices read on [its own page](https://barberreceptionist.com/), 2026-12-24.
+Prices read on [its own page](https://barberreceptionist.com/), 2026-12-27.
 
 ## Closest ones with a price you can work out
 
@@ -27,7 +27,7 @@ What 300 calls a month cost at BarberReceptionist cannot be worked out from its 
 
 ### How much does BarberReceptionist cost a year?
 
-BarberReceptionist's lowest published plan, Starter, is $39 a month, or $468 a year. Prices from barberreceptionist.com, read Dec 24, 2026. Renewal prices can change.
+BarberReceptionist's lowest published plan, Starter, is $39 a month, or $468 a year. Prices from barberreceptionist.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Does BarberReceptionist have a free trial?
 

@@ -1,6 +1,6 @@
 # How much does FetchDesk cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** FetchDesk is an AI receptionist. Its lowest published plan is $500 a month with 500 calls. 300 calls a month of about 3 minutes each come to $500 a month on Up to 500 calls. Read on fetchdeskai.com, Dec 24, 2026.
+**Short answer.** FetchDesk is an AI receptionist. Its lowest published plan is $500 a month with 500 calls. 300 calls a month of about 3 minutes each come to $500 a month on Up to 500 calls. Read on fetchdeskai.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -11,7 +11,7 @@
 | 751 to 1,000 calls | $1,000 | 1,000 calls | Not stated |
 | 1,001+ calls | $1,250 | No limit | None |
 
-Prices read on [its own page](https://fetchdeskai.com/), 2026-12-24.
+Prices read on [its own page](https://fetchdeskai.com/), 2026-12-27.
 
 ## What a real month comes to
 
@@ -39,7 +39,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does FetchDesk cost a year?
 
-FetchDesk's lowest published plan, Up to 500 calls, is $500 a month, or $6,000 a year. For 300 calls a month of 3 minutes each, Up to 500 calls costs $500 a month, or $6,000 for twelve months at the same usage. Prices from fetchdeskai.com, read Dec 24, 2026. Renewal prices can change.
+FetchDesk's lowest published plan, Up to 500 calls, is $500 a month, or $6,000 a year. For 300 calls a month of 3 minutes each, Up to 500 calls costs $500 a month, or $6,000 for twelve months at the same usage. Prices from fetchdeskai.com, read Dec 27, 2026. Renewal prices can change.
 
 ### How long does FetchDesk take to set up?
 
@@ -47,7 +47,7 @@ FetchDesk says setup is free and takes about two hours.
 
 ### Has FetchDesk raised its prices?
 
-No. Its lowest price is $500 a month (500 calls), as on a copy of its pricing page from Feb 10, 2026. Its plans cost the same today. From dated copies of fetchdeskai.com in the Common Crawl web archive and its prices as we read them on Dec 24, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No. Its lowest price is $500 a month (500 calls), as on a copy of its pricing page from Feb 10, 2026. Its plans cost the same today. From dated copies of fetchdeskai.com in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is FetchDesk cheaper than other AI receptionists?
 
@@ -55,11 +55,11 @@ At 300 calls a month of about 3 minutes, the plan of FetchDesk that costs least 
 
 ### Is FetchDesk or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, FetchDesk costs less: $500 a month against $632.50 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs FetchDesk, side by side](https://aireceptionists.cc/compare/agentzap-vs-fetchdesk).
+At 300 calls a month of about 3 minutes, FetchDesk costs less: $500 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs FetchDesk, side by side](https://aireceptionists.cc/compare/agentzap-vs-fetchdesk).
 
 ### Is FetchDesk or AI-Receptionist.com cheaper?
 
-At 300 calls a month of about 3 minutes, AI-Receptionist.com costs less: $199 a month against $500 for FetchDesk, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [AI-Receptionist.com vs FetchDesk, side by side](https://aireceptionists.cc/compare/ai-receptionist-com-vs-fetchdesk).
+At 300 calls a month of about 3 minutes, AI-Receptionist.com costs less: $199 a month against $500 for FetchDesk, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AI-Receptionist.com vs FetchDesk, side by side](https://aireceptionists.cc/compare/ai-receptionist-com-vs-fetchdesk).
 
 ### Does FetchDesk have a free trial?
 

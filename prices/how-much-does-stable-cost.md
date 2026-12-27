@@ -1,6 +1,6 @@
 # How much does Stable cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Stable is an AI receptionist. Its lowest published plan is $99 a month with 100 calls. 300 calls a month of about 3 minutes each come to $299 a month on Group practices. Read on stablehealth.io, Dec 24, 2026.
+**Short answer.** Stable is an AI receptionist. Its lowest published plan is $99 a month with 100 calls. 300 calls a month of about 3 minutes each come to $299 a month on Group practices. Read on stablehealth.io, Dec 27, 2026.
 
 ## Every plan
 
@@ -9,7 +9,7 @@
 | Small practices | $99 | 100 calls | Not stated |
 | Group practices | $299 | 500 calls | Not stated |
 
-Prices read on [its own page](https://stablehealth.io/pricing), 2026-12-24.
+Prices read on [its own page](https://stablehealth.io/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -36,7 +36,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Stable cost a year?
 
-Stable's lowest published plan, Small practices, is $99 a month, or $1,188 a year. For 300 calls a month of 3 minutes each, Group practices costs $299 a month, or $3,588 for twelve months at the same usage. Prices from stablehealth.io, read Dec 24, 2026. Renewal prices can change.
+Stable's lowest published plan, Small practices, is $99 a month, or $1,188 a year. For 300 calls a month of 3 minutes each, Group practices costs $299 a month, or $3,588 for twelve months at the same usage. Prices from stablehealth.io, read Dec 27, 2026. Renewal prices can change.
 
 ### Is Stable cheaper than other AI receptionists?
 
@@ -44,11 +44,11 @@ At 300 calls a month of about 3 minutes, the plan of Stable that costs least at 
 
 ### Is Stable or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Stable costs less: $299 a month against $632.50 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Stable, side by side](https://aireceptionists.cc/compare/agentzap-vs-stable).
+At 300 calls a month of about 3 minutes, Stable costs less: $299 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Stable, side by side](https://aireceptionists.cc/compare/agentzap-vs-stable).
 
 ### Is Stable or Aira cheaper?
 
-At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $299 for Stable, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs Stable, side by side](https://aireceptionists.cc/compare/aira-vs-stable).
+At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $299 for Stable, on their published prices (read Dec 27, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs Stable, side by side](https://aireceptionists.cc/compare/aira-vs-stable).
 
 ### Does Stable have a free trial?
 

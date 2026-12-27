@@ -1,6 +1,6 @@
 # How much does Bookipi AI Receptionist cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Bookipi AI Receptionist is an AI receptionist. Its lowest published plan is $199.99 a month with 500 calls. 300 calls a month of about 3 minutes each come to $199.99 a month on AI Receptionist. Read on bookipi.com, Dec 21, 2026.
+**Short answer.** Bookipi AI Receptionist is an AI receptionist. Its lowest published plan is $199.99 a month with 500 calls. 300 calls a month of about 3 minutes each come to $199.99 a month on AI Receptionist. Read on bookipi.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -8,7 +8,7 @@
 | --- | ---: | --- | --- |
 | AI Receptionist | $199.99 | 500 calls | Not stated |
 
-Prices read on [its own page](https://bookipi.com/pricing/), 2026-12-21.
+Prices read on [its own page](https://bookipi.com/pricing/), 2026-12-27.
 
 ## What a real month comes to
 
@@ -35,11 +35,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Bookipi AI Receptionist cost a year?
 
-Bookipi AI Receptionist's lowest published plan, AI Receptionist, is $199.99 a month, or $2,399.88 a year. For 300 calls a month of 3 minutes each, AI Receptionist costs $199.99 a month, or $2,399.88 for twelve months at the same usage. Prices from bookipi.com, read Dec 21, 2026. Renewal prices can change.
+Bookipi AI Receptionist's lowest published plan, AI Receptionist, is $199.99 a month, or $2,399.88 a year. For 300 calls a month of 3 minutes each, AI Receptionist costs $199.99 a month, or $2,399.88 for twelve months at the same usage. Prices from bookipi.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Has Bookipi AI Receptionist raised its prices?
 
-No. Its lowest price is $199.99 a month, as on 3 dated copies of its pricing page from Mar 10 to Jul 20, 2026. Its plans cost the same today. From dated copies of bookipi.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 21, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No. Its lowest price is $199.99 a month, as on 3 dated copies of its pricing page from Mar 10 to Jul 20, 2026. Its plans cost the same today. From dated copies of bookipi.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is Bookipi AI Receptionist cheaper than other AI receptionists?
 
@@ -47,11 +47,11 @@ At 300 calls a month of about 3 minutes, the plan of Bookipi AI Receptionist tha
 
 ### Is Bookipi AI Receptionist or AI Phone 360 cheaper?
 
-At 300 calls a month of about 3 minutes, Bookipi AI Receptionist costs less: $199.99 a month against $266.24 for AI Phone 360, on their published prices (read Dec 21, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs Bookipi AI Receptionist, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-bookipi-ai-receptionist).
+At 300 calls a month of about 3 minutes, Bookipi AI Receptionist costs less: $199.99 a month against $266.24 for AI Phone 360, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AI Phone 360 vs Bookipi AI Receptionist, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-bookipi-ai-receptionist).
 
 ### Is Bookipi AI Receptionist or AI Recepts cheaper?
 
-At 300 calls a month of about 3 minutes, Bookipi AI Receptionist costs less: $199.99 a month against $219 for AI Recepts, on their published prices (read Dec 21, 2026 and Dec 21, 2026). At another volume the order can change. [AI Recepts vs Bookipi AI Receptionist, side by side](https://aireceptionists.cc/compare/ai-recepts-vs-bookipi-ai-receptionist).
+At 300 calls a month of about 3 minutes, Bookipi AI Receptionist costs less: $199.99 a month against $219 for AI Recepts, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AI Recepts vs Bookipi AI Receptionist, side by side](https://aireceptionists.cc/compare/ai-recepts-vs-bookipi-ai-receptionist).
 
 ### Does Bookipi AI Receptionist have a free trial?
 

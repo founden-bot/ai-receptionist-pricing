@@ -1,6 +1,6 @@
 # How much does SkipCalls cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** SkipCalls is an AI receptionist. Its lowest published plan is $29.99 a month with 200 calls. 300 calls a month of about 3 minutes each come to $49.99 a month on PRO. Read on skipcalls.com, Dec 23, 2026.
+**Short answer.** SkipCalls is an AI receptionist. Its lowest published plan is $29.99 a month with 200 calls. 300 calls a month of about 3 minutes each come to $49.99 a month on PRO. Read on skipcalls.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | PRO | $49.99 | 350 calls | Not stated |
 | Business | $129 | 1,000 minutes | $0.19 a minute |
 
-Prices read on [its own page](https://skipcalls.com/pricing), 2026-12-23.
+Prices read on [its own page](https://skipcalls.com/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -42,7 +42,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does SkipCalls cost a year?
 
-SkipCalls' lowest published plan, Starter, is $29.99 a month, or $359.88 a year. With annual billing it is $21 a month, or $252 a year. For 300 calls a month of 3 minutes each, PRO costs $49.99 a month, or $599.88 for twelve months at the same usage. Prices from skipcalls.com, read Dec 23, 2026. Renewal prices can change.
+SkipCalls' lowest published plan, Starter, is $29.99 a month, or $359.88 a year. With annual billing it is $21 a month, or $252 a year. For 300 calls a month of 3 minutes each, PRO costs $49.99 a month, or $599.88 for twelve months at the same usage. Prices from skipcalls.com, read Dec 27, 2026. Renewal prices can change.
 
 ### What do customers say about SkipCalls?
 
@@ -58,7 +58,7 @@ SkipCalls says its receptionist is set up in about 5 minutes, and Starter monthl
 
 ### Has SkipCalls raised its prices?
 
-Yes. Its lowest price was $19.99 a month on May 17, 2026 and is $29.99 a month (200 calls) today. In January it asked $99 for a whole year. A year costs $249.99 now. A page that says SkipCalls starts at $19.99 gives an earlier price, last seen on its own page on Aug 18, 2026. From dated copies of skipcalls.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 23, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+Yes. Its lowest price was $19.99 a month on May 17, 2026 and is $29.99 a month (200 calls) today. In January it asked $99 for a whole year. A year costs $249.99 now. A page that says SkipCalls starts at $19.99 gives an earlier price, last seen on its own page on Aug 18, 2026. From dated copies of skipcalls.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is SkipCalls cheaper than other AI receptionists?
 
@@ -66,15 +66,15 @@ At 300 calls a month of about 3 minutes, the plan of SkipCalls that costs least 
 
 ### Is SkipCalls or My AI Front Desk cheaper?
 
-At 300 calls a month of about 3 minutes, SkipCalls costs less: $49.99 a month against $264 for My AI Front Desk, on their published prices (read Dec 23, 2026 and Nov 30, 2026). At another volume the order can change. [My AI Front Desk vs SkipCalls, side by side](https://aireceptionists.cc/compare/my-ai-front-desk-vs-skipcalls).
+At 300 calls a month of about 3 minutes, SkipCalls costs less: $49.99 a month against $264 for My AI Front Desk, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [My AI Front Desk vs SkipCalls, side by side](https://aireceptionists.cc/compare/my-ai-front-desk-vs-skipcalls).
 
 ### Is SkipCalls or Dialzara cheaper?
 
-At 300 calls a month of about 3 minutes, SkipCalls costs less: $49.99 a month against $349 for Dialzara, on their published prices (read Dec 23, 2026 and Nov 30, 2026). At another volume the order can change. [Dialzara vs SkipCalls, side by side](https://aireceptionists.cc/compare/dialzara-vs-skipcalls).
+At 300 calls a month of about 3 minutes, SkipCalls costs less: $49.99 a month against $349 for Dialzara, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Dialzara vs SkipCalls, side by side](https://aireceptionists.cc/compare/dialzara-vs-skipcalls).
 
 ### Does SkipCalls have a promo code or discount?
 
-SkipCalls publishes no promo code, and we never guess one. What every new customer gets is a 7-day free trial, in its pricing page's words: "7-day free trial on Starter monthly · card required" (skipcalls.com, read Dec 23, 2026). [SkipCalls promo code and 7-day free trial](https://aireceptionists.cc/receptionists/skipcalls/promo-code).
+SkipCalls publishes no promo code, and we never guess one. What every new customer gets is a 7-day free trial, in its pricing page's words: "7-day free trial on Starter monthly · card required" (skipcalls.com, read Dec 27, 2026). [SkipCalls promo code and 7-day free trial](https://aireceptionists.cc/receptionists/skipcalls/promo-code).
 
 ### Does SkipCalls have a free trial?
 

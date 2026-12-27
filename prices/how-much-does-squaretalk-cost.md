@@ -32,11 +32,11 @@ At 300 calls a month of about 3 minutes, the plan of Squaretalk that costs least
 
 ### Is Squaretalk or Abby Connect cheaper?
 
-At 300 calls a month of about 3 minutes, Squaretalk costs less: $126 a month against $1,348 for Abby Connect, on their published prices (read Dec 27, 2026 and Dec 22, 2026). At another volume the order can change. [Abby Connect vs Squaretalk, side by side](https://aireceptionists.cc/compare/abby-connect-vs-squaretalk).
+At 300 calls a month of about 3 minutes, Squaretalk costs less: $126 a month against $1,348 for Abby Connect, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Abby Connect vs Squaretalk, side by side](https://aireceptionists.cc/compare/abby-connect-vs-squaretalk).
 
 ### Is Squaretalk or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Squaretalk costs less: $126 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Squaretalk, side by side](https://aireceptionists.cc/compare/agentzap-vs-squaretalk).
+At 300 calls a month of about 3 minutes, Squaretalk costs less: $126 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Squaretalk, side by side](https://aireceptionists.cc/compare/agentzap-vs-squaretalk).
 
 ### Does Squaretalk have a free trial?
 

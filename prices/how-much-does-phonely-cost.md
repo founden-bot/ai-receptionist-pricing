@@ -1,6 +1,6 @@
 # How much does Phonely cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Phonely is a platform for building your own AI voice agent. Its lowest published plan is $50 a month with 250 minutes. An extra minute costs $0.25. Only extra minutes cost $0.25 each. 300 calls a month of about 3 minutes each come to $195 a month on Pro. Read on phonely.ai, Nov 30, 2026.
+**Short answer.** Phonely is a platform for building your own AI voice agent. Its lowest published plan is $50 a month with 250 minutes. An extra minute costs $0.25. Only extra minutes cost $0.25 each. 300 calls a month of about 3 minutes each come to $195 a month on Pro. Read on phonely.ai, Dec 27, 2026.
 
 ## Every plan
 
@@ -9,7 +9,7 @@
 | Starter | $50 | 250 minutes | $0.25 a minute |
 | Pro | $150 | 750 minutes | $0.30 a minute |
 
-Prices read on [its own page](https://www.phonely.ai/pricing), 2026-11-30.
+Prices read on [its own page](https://www.phonely.ai/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -42,7 +42,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Phonely cost a year?
 
-Phonely's lowest published plan, Starter, is $50 a month, or $600 a year. With annual billing it is $33 a month, or $396 a year. For 300 calls a month of 3 minutes each, Pro costs $195 a month, or $2,340 for twelve months at the same usage. Prices from phonely.ai, read Nov 30, 2026. Renewal prices can change.
+Phonely's lowest published plan, Starter, is $50 a month, or $600 a year. With annual billing it is $33 a month, or $396 a year. For 300 calls a month of 3 minutes each, Pro costs $195 a month, or $2,340 for twelve months at the same usage. Prices from phonely.ai, read Dec 27, 2026. Renewal prices can change.
 
 ### Can I cancel Phonely?
 
@@ -54,7 +54,7 @@ Phonely says 70% of its customers are set up in under five minutes.
 
 ### Has Phonely raised its prices?
 
-No, it got cheaper. Its lowest price is still $50 a month: it held 200 minutes on May 12, 2026 and holds 250 minutes today. A month of 300 calls of three minutes came to $225 then and comes to $195 now. From dated copies of phonely.ai/pricing in the Common Crawl web archive and its prices as we read them on Nov 30, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No, it got cheaper. Its lowest price is still $50 a month: it held 200 minutes on May 12, 2026 and holds 250 minutes today. A month of 300 calls of three minutes came to $225 then and comes to $195 now. From dated copies of phonely.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is Phonely cheaper than other AI receptionists?
 
@@ -62,11 +62,11 @@ At 300 calls a month of about 3 minutes, the plan of Phonely that costs least at
 
 ### Is Phonely or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Phonely costs less: $195 a month against $632.50 for AgentZap, on their published prices (read Nov 30, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Phonely, side by side](https://aireceptionists.cc/compare/agentzap-vs-phonely).
+At 300 calls a month of about 3 minutes, Phonely costs less: $195 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Phonely, side by side](https://aireceptionists.cc/compare/agentzap-vs-phonely).
 
 ### Is Phonely or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Phonely costs less: $195 a month against $409 for Frontivo.io, on their published prices (read Nov 30, 2026 and Dec 23, 2026). At another volume the order can change. [Frontivo.io vs Phonely, side by side](https://aireceptionists.cc/compare/frontivo-vs-phonely).
+At 300 calls a month of about 3 minutes, Phonely costs less: $195 a month against $409 for Frontivo.io, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Frontivo.io vs Phonely, side by side](https://aireceptionists.cc/compare/frontivo-vs-phonely).
 
 ### Does Phonely have a free trial?
 

@@ -66,11 +66,11 @@ At 300 calls a month of about 3 minutes, the plan of Jobber Receptionist that co
 
 ### Is Jobber Receptionist or Kate by Markate cheaper?
 
-At 300 calls a month of about 3 minutes, Jobber Receptionist costs less: $306 a month against $349.95 for Kate by Markate, on their published prices (read Dec 23, 2026 and Dec 8, 2026). At another volume the order can change. [Jobber Receptionist vs Kate by Markate, side by side](https://aireceptionists.cc/compare/jobber-receptionist-vs-markate-kate).
+At 300 calls a month of about 3 minutes, Jobber Receptionist costs less: $306 a month against $349.95 for Kate by Markate, on their published prices (read Dec 23, 2026 and Dec 27, 2026). At another volume the order can change. [Jobber Receptionist vs Kate by Markate, side by side](https://aireceptionists.cc/compare/jobber-receptionist-vs-markate-kate).
 
 ### Is Jobber Receptionist or Rosie cheaper?
 
-At 300 calls a month of about 3 minutes, Rosie costs less: $149 a month against $306 for Jobber Receptionist, on their published prices (read Dec 23, 2026 and Dec 24, 2026). At another volume the order can change. [Jobber Receptionist vs Rosie, side by side](https://aireceptionists.cc/compare/jobber-receptionist-vs-rosie).
+At 300 calls a month of about 3 minutes, Rosie costs less: $149 a month against $306 for Jobber Receptionist, on their published prices (read Dec 23, 2026 and Dec 27, 2026). At another volume the order can change. [Jobber Receptionist vs Rosie, side by side](https://aireceptionists.cc/compare/jobber-receptionist-vs-rosie).
 
 ### Does Jobber Receptionist have a promo code or discount?
 

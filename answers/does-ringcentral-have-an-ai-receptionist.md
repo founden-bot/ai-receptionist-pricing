@@ -2,7 +2,7 @@
 
 **Short answer.** Yes: AI Receptionist (AIR). It answers around the clock, books appointments and sends the caller to the right person. You can also buy it for a phone line that is not RingCentral's. Price: from $39 a month on top of a RingEX phone plan, or $49 on its own. Both include 100 minutes, then $0.50 a minute.
 
-Read on [its own page](https://www.ringcentral.com/pricing/ai-receptionist), November 30, 2026.
+Read on [its own page](https://www.ringcentral.com/pricing/ai-receptionist), December 27, 2026.
 
 This counts only an AI that answers the business's calls and talks with the caller. A phone menu, voicemail transcripts, a text after a missed call or a website chatbot is not one.
 

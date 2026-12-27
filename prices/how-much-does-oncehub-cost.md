@@ -1,6 +1,6 @@
 # How much does OnceHub cost? Every published plan (December 2026)
 
-**Short answer.** OnceHub is AI phone answering built into practice or business software. Its lowest published plan is $10 a month. Read on oncehub.com, Dec 24, 2026.
+**Short answer.** OnceHub is AI phone answering built into practice or business software. Its lowest published plan is $10 a month. Read on oncehub.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Route | $19 | 2 phone numbers included* | Not stated |
 | Engage | $39 | 3 phone numbers included* | Not stated |
 
-Prices read on [its own page](https://www.oncehub.com/pricing), 2026-12-24.
+Prices read on [its own page](https://www.oncehub.com/pricing), 2026-12-27.
 
 ## Closest ones with a price you can work out
 
@@ -28,7 +28,7 @@ What 300 calls a month cost at OnceHub cannot be worked out from its pages. The 
 
 ### How much does OnceHub cost a year?
 
-OnceHub's lowest published plan, Schedule, is $10 a month, or $120 a year. Prices from oncehub.com, read Dec 24, 2026. Renewal prices can change.
+OnceHub's lowest published plan, Schedule, is $10 a month, or $120 a year. Prices from oncehub.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Does OnceHub have a free trial?
 

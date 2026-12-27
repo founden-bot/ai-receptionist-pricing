@@ -50,11 +50,11 @@ At 300 calls a month of about 3 minutes, the plan of Ask Benny that costs least 
 
 ### Is Ask Benny or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $409 for Frontivo.io, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [Ask Benny vs Frontivo.io, side by side](https://aireceptionists.cc/compare/ask-benny-vs-frontivo).
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $409 for Frontivo.io, on their published prices (read Dec 24, 2026 and Dec 27, 2026). At another volume the order can change. [Ask Benny vs Frontivo.io, side by side](https://aireceptionists.cc/compare/ask-benny-vs-frontivo).
 
 ### Is Ask Benny or Dialzara cheaper?
 
-At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $349 for Dialzara, on their published prices (read Dec 24, 2026 and Nov 30, 2026). At another volume the order can change. [Ask Benny vs Dialzara, side by side](https://aireceptionists.cc/compare/ask-benny-vs-dialzara).
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $349 for Dialzara, on their published prices (read Dec 24, 2026 and Dec 27, 2026). At another volume the order can change. [Ask Benny vs Dialzara, side by side](https://aireceptionists.cc/compare/ask-benny-vs-dialzara).
 
 ### Does Ask Benny have a free trial?
 

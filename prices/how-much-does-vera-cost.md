@@ -49,11 +49,11 @@ At 300 calls a month of about 3 minutes, the plan of Vera by Business Intelligen
 
 ### Is Vera by Business Intelligence DNA or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Vera by Business Intelligence DNA costs less: $199 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Vera by Business Intelligence DNA, side by side](https://aireceptionists.cc/compare/agentzap-vs-vera).
+At 300 calls a month of about 3 minutes, Vera by Business Intelligence DNA costs less: $199 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Vera by Business Intelligence DNA, side by side](https://aireceptionists.cc/compare/agentzap-vs-vera).
 
 ### Is Vera by Business Intelligence DNA or Clara cheaper?
 
-At 300 calls a month of about 3 minutes, Clara costs less: $39.99 a month against $199 for Vera by Business Intelligence DNA, on their published prices (read Dec 27, 2026 and Dec 22, 2026). At another volume the order can change. [Clara vs Vera by Business Intelligence DNA, side by side](https://aireceptionists.cc/compare/clara-vs-vera).
+At 300 calls a month of about 3 minutes, Clara costs less: $39.99 a month against $199 for Vera by Business Intelligence DNA, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Clara vs Vera by Business Intelligence DNA, side by side](https://aireceptionists.cc/compare/clara-vs-vera).
 
 ### Does Vera by Business Intelligence DNA have a free trial?
 

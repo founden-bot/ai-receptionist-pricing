@@ -1,6 +1,6 @@
 # How much does Missional Agents cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Missional Agents is an AI receptionist. Its lowest published plan is $249 a month with 150 minutes. Read on missionalagents.com, Dec 24, 2026.
+**Short answer.** Missional Agents is an AI receptionist. Its lowest published plan is $249 a month with 150 minutes. Read on missionalagents.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -9,7 +9,7 @@
 | Starter | $249 | 150 minutes | Not stated |
 | Growth | $699 | 700 minutes | Not stated |
 
-Prices read on [its own page](https://www.missionalagents.com/ai-receptionist-agent), 2026-12-24.
+Prices read on [its own page](https://www.missionalagents.com/ai-receptionist-agent), 2026-12-27.
 
 ## What a real month comes to
 
@@ -35,7 +35,7 @@ What 300 calls a month cost at Missional Agents cannot be worked out from its pa
 
 ### How much does Missional Agents cost a year?
 
-Missional Agents' lowest published plan, Starter, is $249 a month, or $2,988 a year. Prices from missionalagents.com, read Dec 24, 2026. Renewal prices can change.
+Missional Agents' lowest published plan, Starter, is $249 a month, or $2,988 a year. Prices from missionalagents.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Does Missional Agents have a free trial?
 

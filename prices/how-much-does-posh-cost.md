@@ -1,6 +1,6 @@
 # How much does Posh Virtual Receptionists cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Posh Virtual Receptionists is an AI receptionist backed by human receptionists. Its lowest published plan is $65 a month. An extra minute costs $2.35. 300 calls a month of about 3 minutes each come to $1,755 a month on Lavish AI (mixed minutes). Read on posh.com, Dec 8, 2026.
+**Short answer.** Posh Virtual Receptionists is an AI receptionist backed by human receptionists. Its lowest published plan is $65 a month. An extra minute costs $2.35. 300 calls a month of about 3 minutes each come to $1,755 a month on Lavish AI (mixed minutes). Read on posh.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -21,7 +21,7 @@
 | 1000 Mixed Mins. (AI and live) | $1,900 | 1,000 minutes | $1.90 a minute |
 | On Demand (AI and live) | $65 | 0 minutes | $2.30 a minute |
 
-Prices read on [its own page](https://posh.com/pricing/), 2026-12-08.
+Prices read on [its own page](https://posh.com/pricing/), 2026-12-27.
 
 ## What a real month comes to
 
@@ -49,7 +49,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Posh Virtual Receptionists cost a year?
 
-Posh Virtual Receptionists' lowest published plan, Chïc, is $65 a month, or $780 a year. For 300 calls a month of 3 minutes each, Lavish AI (mixed minutes) costs $1,755 a month, or $21,060 for twelve months at the same usage. Prices from posh.com, read Dec 8, 2026. Renewal prices can change.
+Posh Virtual Receptionists' lowest published plan, Chïc, is $65 a month, or $780 a year. For 300 calls a month of 3 minutes each, Lavish AI (mixed minutes) costs $1,755 a month, or $21,060 for twelve months at the same usage. Prices from posh.com, read Dec 27, 2026. Renewal prices can change.
 
 ### What do customers say about Posh Virtual Receptionists?
 
@@ -57,7 +57,7 @@ Its app has 4.9 of 5 from 182 ratings on Apple's App Store.
 
 ### Has Posh Virtual Receptionists raised its prices?
 
-Yes. The lowest price of its live receptionists is still $65 a month, plus $2.30 a minute on Mar 16, 2026 and plus $2.35 a minute today. A month of 300 calls of three minutes came to $1,755 then and comes to $1,805 now. From dated copies of posh.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 8, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+Yes. The lowest price of its live receptionists is still $65 a month, plus $2.30 a minute on Mar 16, 2026 and plus $2.35 a minute today. A month of 300 calls of three minutes came to $1,755 then and comes to $1,805 now. From dated copies of posh.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is Posh Virtual Receptionists cheaper than other AI receptionists?
 
@@ -65,11 +65,11 @@ At 300 calls a month of about 3 minutes, the plan of Posh Virtual Receptionists 
 
 ### Is Posh Virtual Receptionists or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $1,755 for Posh Virtual Receptionists, on their published prices (read Dec 8, 2026 and Dec 23, 2026). At another volume the order can change. [Frontivo.io vs Posh Virtual Receptionists, side by side](https://aireceptionists.cc/compare/frontivo-vs-posh).
+At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $1,755 for Posh Virtual Receptionists, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Frontivo.io vs Posh Virtual Receptionists, side by side](https://aireceptionists.cc/compare/frontivo-vs-posh).
 
 ### Is Posh Virtual Receptionists or My AI Front Desk cheaper?
 
-At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $264 a month against $1,755 for Posh Virtual Receptionists, on their published prices (read Dec 8, 2026 and Nov 30, 2026). At another volume the order can change. [My AI Front Desk vs Posh Virtual Receptionists, side by side](https://aireceptionists.cc/compare/my-ai-front-desk-vs-posh).
+At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $264 a month against $1,755 for Posh Virtual Receptionists, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [My AI Front Desk vs Posh Virtual Receptionists, side by side](https://aireceptionists.cc/compare/my-ai-front-desk-vs-posh).
 
 ### Does Posh Virtual Receptionists have a free trial?
 

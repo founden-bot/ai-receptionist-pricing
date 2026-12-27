@@ -1,6 +1,6 @@
 # How much does Dialpad cost? Every published plan (December 2026)
 
-**Short answer.** Dialpad is a business phone system with an AI receptionist add-on. The AI receptionist requires a separate quote on top of the base plan. Read on dialpad.com, Dec 24, 2026.
+**Short answer.** Dialpad is a business phone system with an AI receptionist add-on. The AI receptionist requires a separate quote on top of the base plan. Read on dialpad.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Base phone plan: Dialpad Connect Pro (the phone or software plan it needs) | $30 | Per user; key CRM integrations, 24/7 support, multi-office | Not stated |
 | Dialpad AI Agents (the AI receptionist) | On request | Not stated | Not stated |
 
-Prices read on [its own page](https://www.dialpad.com/pricing/), 2026-12-24.
+Prices read on [its own page](https://www.dialpad.com/pricing/), 2026-12-27.
 
 ## What costs more
 

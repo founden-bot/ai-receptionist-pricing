@@ -2,7 +2,7 @@
 
 **Short answer.** Yes: Kate. Kate answers calls and texts and saves each lead in Markate. Price: $1 a call, on top of a Markate plan from $49.95 a month.
 
-Read on [its own page](https://www.markate.com/pricing), December 8, 2026.
+Read on [its own page](https://www.markate.com/pricing), December 27, 2026.
 
 This counts only an AI that answers the business's calls and talks with the caller. A phone menu, voicemail transcripts, a text after a missed call or a website chatbot is not one.
 

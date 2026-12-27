@@ -1,6 +1,6 @@
 # How much does FenceWorks cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** FenceWorks is AI phone answering built into practice or business software. Its lowest published plan is $149 a month with 90 minutes. Billed on top: Founding members pay half the list price for now, while its 19 founder seats last. Read on fenceworks.ai, Dec 24, 2026.
+**Short answer.** FenceWorks is AI phone answering built into practice or business software. Its lowest published plan is $149 a month with 90 minutes. Billed on top: Founding members pay half the list price for now, while its 19 founder seats last. Read on fenceworks.ai, Dec 27, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Growth | $249 | 210 minutes | Not stated |
 | Done For You | $297 | 300 minutes | Not stated |
 
-Prices read on [its own page](https://fenceworks.ai/pricing), 2026-12-24.
+Prices read on [its own page](https://fenceworks.ai/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -36,7 +36,7 @@ What 300 calls a month cost at FenceWorks cannot be worked out from its pages. T
 
 ### How much does FenceWorks cost a year?
 
-FenceWorks' lowest published plan, Pro, is $149 a month, or $1,788 a year. Prices from fenceworks.ai, read Dec 24, 2026. Renewal prices can change.
+FenceWorks' lowest published plan, Pro, is $149 a month, or $1,788 a year. Prices from fenceworks.ai, read Dec 27, 2026. Renewal prices can change.
 
 ### Does FenceWorks have a free trial?
 

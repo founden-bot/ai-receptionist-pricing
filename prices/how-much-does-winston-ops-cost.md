@@ -1,6 +1,6 @@
 # How much does Winston Ops cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Winston Ops is an AI receptionist. Its lowest published plan is $200 a month. 300 calls a month of about 3 minutes each come to $200 a month on Up to 40 units. Read on winstonops.com, Dec 24, 2026.
+**Short answer.** Winston Ops is an AI receptionist. Its lowest published plan is $200 a month. 300 calls a month of about 3 minutes each come to $200 a month on Up to 40 units. Read on winstonops.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -12,7 +12,7 @@
 | 500 units | $2,500 | No limit | None |
 | 1,000 units | $5,000 | No limit | None |
 
-Prices read on [its own page](https://winstonops.com/), 2026-12-24.
+Prices read on [its own page](https://winstonops.com/), 2026-12-27.
 
 ## What a real month comes to
 
@@ -40,7 +40,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Winston Ops cost a year?
 
-Winston Ops' lowest published plan, Up to 40 units, is $200 a month, or $2,400 a year. For 300 calls a month of 3 minutes each, Up to 40 units costs $200 a month, or $2,400 for twelve months at the same usage. Prices from winstonops.com, read Dec 24, 2026. Renewal prices can change.
+Winston Ops' lowest published plan, Up to 40 units, is $200 a month, or $2,400 a year. For 300 calls a month of 3 minutes each, Up to 40 units costs $200 a month, or $2,400 for twelve months at the same usage. Prices from winstonops.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Is Winston Ops cheaper than other AI receptionists?
 
@@ -48,11 +48,11 @@ At 300 calls a month of about 3 minutes, the plan of Winston Ops that costs leas
 
 ### Is Winston Ops or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Winston Ops costs less: $200 a month against $632.50 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Winston Ops, side by side](https://aireceptionists.cc/compare/agentzap-vs-winston-ops).
+At 300 calls a month of about 3 minutes, Winston Ops costs less: $200 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Winston Ops, side by side](https://aireceptionists.cc/compare/agentzap-vs-winston-ops).
 
 ### Is Winston Ops or AI Phone 360 cheaper?
 
-At 300 calls a month of about 3 minutes, Winston Ops costs less: $200 a month against $266.24 for AI Phone 360, on their published prices (read Dec 24, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs Winston Ops, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-winston-ops).
+At 300 calls a month of about 3 minutes, Winston Ops costs less: $200 a month against $266.24 for AI Phone 360, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AI Phone 360 vs Winston Ops, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-winston-ops).
 
 ### Does Winston Ops have a free trial?
 

@@ -1,6 +1,6 @@
 # How much does Voka AI cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Voka AI is an AI receptionist. Its lowest published plan is $19 a month. An extra minute costs $0.45. 300 calls a month of about 3 minutes each come to $203 a month on Value before extras. Billed on top: Booking into Square Appointments or Acuity is a $19.99 a month add-on, Google Calendar or Calendly $9.99. Read on vokaai.com, Dec 24, 2026.
+**Short answer.** Voka AI is an AI receptionist. Its lowest published plan is $19 a month. An extra minute costs $0.45. 300 calls a month of about 3 minutes each come to $203 a month on Value before extras. Billed on top: Booking into Square Appointments or Acuity is a $19.99 a month add-on, Google Calendar or Calendly $9.99. Read on vokaai.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -12,7 +12,7 @@
 | Value | $149 | 600 minutes | $0.18 a minute |
 | Commit | $229 | 1,200 minutes | $0.18 a minute |
 
-Prices read on [its own page](https://vokaai.com/pricing), 2026-12-24.
+Prices read on [its own page](https://vokaai.com/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -40,11 +40,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Voka AI cost a year?
 
-Voka AI's lowest published plan, PAYG, is $19 a month, or $228 a year. For 300 calls a month of 3 minutes each, Value costs $203 a month, or $2,436 for twelve months at the same usage before extras. Prices from vokaai.com, read Dec 24, 2026. Renewal prices can change.
+Voka AI's lowest published plan, PAYG, is $19 a month, or $228 a year. For 300 calls a month of 3 minutes each, Value costs $203 a month, or $2,436 for twelve months at the same usage before extras. Prices from vokaai.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Has Voka AI raised its prices?
 
-No. Its lowest price is $19 a month (plus $0.45 a minute), as on a copy of its pricing page from Jun 7, 2026. Its plans cost the same today. From dated copies of vokaai.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 24, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No. Its lowest price is $19 a month (plus $0.45 a minute), as on a copy of its pricing page from Jun 7, 2026. Its plans cost the same today. From dated copies of vokaai.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is Voka AI cheaper than other AI receptionists?
 
@@ -52,11 +52,11 @@ At 300 calls a month of about 3 minutes, the plan of Voka AI that costs least at
 
 ### Is Voka AI or My AI Front Desk cheaper?
 
-At 300 calls a month of about 3 minutes, Voka AI costs less: $203 a month against $264 for My AI Front Desk, on their published prices (read Dec 24, 2026 and Nov 30, 2026). At another volume the order can change. [My AI Front Desk vs Voka AI, side by side](https://aireceptionists.cc/compare/my-ai-front-desk-vs-voka-ai).
+At 300 calls a month of about 3 minutes, Voka AI costs less: $203 a month against $264 for My AI Front Desk, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [My AI Front Desk vs Voka AI, side by side](https://aireceptionists.cc/compare/my-ai-front-desk-vs-voka-ai).
 
 ### Is Voka AI or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $203 for Voka AI, on their published prices (read Dec 24, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Voka AI, side by side](https://aireceptionists.cc/compare/ask-benny-vs-voka-ai).
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $203 for Voka AI, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Voka AI, side by side](https://aireceptionists.cc/compare/ask-benny-vs-voka-ai).
 
 ### Does Voka AI have a free trial?
 

@@ -1,6 +1,6 @@
 # How much does AgentZap cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** AgentZap is an AI receptionist. Its lowest published plan is $109 a month with 150 minutes. An extra minute costs $0.85. 300 calls a month of about 3 minutes each come to $632.50 a month on Professional. Read on agentzap.ai, Dec 1, 2026.
+**Short answer.** AgentZap is an AI receptionist. Its lowest published plan is $109 a month with 150 minutes. An extra minute costs $0.85. 300 calls a month of about 3 minutes each come to $632.50 a month on Professional. Read on agentzap.ai, Dec 27, 2026.
 
 ## Every plan
 
@@ -11,7 +11,7 @@
 | Business | $899 | 1,500 minutes | $0.70 a minute |
 | Managed | $899 | 1,500 minutes | Not stated |
 
-Prices read on [its own page](https://agentzap.ai/pricing), 2026-12-01.
+Prices read on [its own page](https://agentzap.ai/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -44,7 +44,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does AgentZap cost a year?
 
-AgentZap's lowest published plan, Starter, is $109 a month, or $1,308 a year. For 300 calls a month of 3 minutes each, Professional costs $632.50 a month, or $7,590 for twelve months at the same usage. Prices from agentzap.ai, read Dec 1, 2026. Renewal prices can change.
+AgentZap's lowest published plan, Starter, is $109 a month, or $1,308 a year. For 300 calls a month of 3 minutes each, Professional costs $632.50 a month, or $7,590 for twelve months at the same usage. Prices from agentzap.ai, read Dec 27, 2026. Renewal prices can change.
 
 ### Can I cancel AgentZap?
 
@@ -52,7 +52,7 @@ There is no contract, and you can cancel at any time.
 
 ### Has AgentZap raised its prices?
 
-Yes. Its lowest price was $79 a month (50 calls) on Feb 14, 2026 and is $109 a month (150 minutes) today. A month of 300 calls of three minutes came to $469 then and comes to $633 now. A page that says AgentZap starts at $79 gives an earlier price, last seen on its own page on Feb 14, 2026. From dated copies of agentzap.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 1, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+Yes. Its lowest price was $79 a month (50 calls) on Feb 14, 2026 and is $109 a month (150 minutes) today. A month of 300 calls of three minutes came to $469 then and comes to $633 now. A page that says AgentZap starts at $79 gives an earlier price, last seen on its own page on Feb 14, 2026. From dated copies of agentzap.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is AgentZap cheaper than other AI receptionists?
 
@@ -60,11 +60,11 @@ At 300 calls a month of about 3 minutes, the plan of AgentZap that costs least a
 
 ### Is AgentZap or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $632.50 for AgentZap, on their published prices (read Dec 1, 2026 and Dec 23, 2026). At another volume the order can change. [AgentZap vs Frontivo.io, side by side](https://aireceptionists.cc/compare/agentzap-vs-frontivo).
+At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Frontivo.io, side by side](https://aireceptionists.cc/compare/agentzap-vs-frontivo).
 
 ### Is AgentZap or My AI Front Desk cheaper?
 
-At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $264 a month against $632.50 for AgentZap, on their published prices (read Dec 1, 2026 and Nov 30, 2026). At another volume the order can change. [AgentZap vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/agentzap-vs-my-ai-front-desk).
+At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $264 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/agentzap-vs-my-ai-front-desk).
 
 ### Does AgentZap have a free trial?
 

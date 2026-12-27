@@ -1,6 +1,6 @@
 # How much does CallSphere cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** CallSphere is an AI receptionist. Its lowest published plan is $19 a month. An extra minute costs $0.15. 300 calls a month of about 3 minutes each come to $154 a month on Answer. Read on callsphere.ai, Dec 23, 2026. On our identical test call it scored 75 of 100.
+**Short answer.** CallSphere is an AI receptionist. Its lowest published plan is $19 a month. An extra minute costs $0.15. 300 calls a month of about 3 minutes each come to $154 a month on Answer. Read on callsphere.ai, Dec 27, 2026. On our identical test call it scored 75 of 100.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Act | $49 | 0 minutes | $0.15 a minute |
 | Orchestrate | $99 | 0 minutes | $0.15 a minute |
 
-Prices read on [its own page](https://callsphere.ai/pricing), 2026-12-23.
+Prices read on [its own page](https://callsphere.ai/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -45,7 +45,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does CallSphere cost a year?
 
-CallSphere's lowest published plan, Answer, is $19 a month, or $228 a year. With annual billing it is $15 a month, or $180 a year. For 300 calls a month of 3 minutes each, Answer costs $154 a month, or $1,848 for twelve months at the same usage. Prices from callsphere.ai, read Dec 23, 2026. Renewal prices can change.
+CallSphere's lowest published plan, Answer, is $19 a month, or $228 a year. With annual billing it is $15 a month, or $180 a year. For 300 calls a month of 3 minutes each, Answer costs $154 a month, or $1,848 for twelve months at the same usage. Prices from callsphere.ai, read Dec 27, 2026. Renewal prices can change.
 
 ### How long does CallSphere take to set up?
 
@@ -53,7 +53,7 @@ CallSphere says most customers are live within 24 hours.
 
 ### Has CallSphere raised its prices?
 
-Its plans changed. Since August the price leaves out what the AI and the phone line use, which is billed on top at cost. Its lowest price was $149 a month (500 calls) on Jun 7, 2026 and is $19 a month (plus $0.15 a minute) today. A page that says CallSphere starts at $149 or $50 gives an earlier price: $149 was last seen on its own page on Jun 7, 2026, $50 was last seen on its own page on Aug 17, 2026. From dated copies of callsphere.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 23, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+Its plans changed. Since August the price leaves out what the AI and the phone line use, which is billed on top at cost. Its lowest price was $149 a month (500 calls) on Jun 7, 2026 and is $19 a month (plus $0.15 a minute) today. A page that says CallSphere starts at $149 or $50 gives an earlier price: $149 was last seen on its own page on Jun 7, 2026, $50 was last seen on its own page on Aug 17, 2026. From dated copies of callsphere.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is CallSphere cheaper than other AI receptionists?
 
@@ -61,15 +61,15 @@ At 300 calls a month of about 3 minutes, the plan of CallSphere that costs least
 
 ### Is CallSphere or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, CallSphere costs less: $154 a month against $409 for Frontivo.io, on their published prices (read Dec 23, 2026 and Dec 23, 2026). At another volume the order can change. [CallSphere vs Frontivo.io, side by side](https://aireceptionists.cc/compare/callsphere-vs-frontivo).
+At 300 calls a month of about 3 minutes, CallSphere costs less: $154 a month against $409 for Frontivo.io, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [CallSphere vs Frontivo.io, side by side](https://aireceptionists.cc/compare/callsphere-vs-frontivo).
 
 ### Is CallSphere or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, CallSphere costs less: $154 a month against $632.50 for AgentZap, on their published prices (read Dec 23, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs CallSphere, side by side](https://aireceptionists.cc/compare/agentzap-vs-callsphere).
+At 300 calls a month of about 3 minutes, CallSphere costs less: $154 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs CallSphere, side by side](https://aireceptionists.cc/compare/agentzap-vs-callsphere).
 
 ### Does CallSphere have a promo code or discount?
 
-CallSphere publishes no promo code, and we never guess one. What every new customer gets is a 7-day free trial, in its pricing page's words: "7-day free trial on every plan for new customers ($1 card check, refunded right away). Cancel anytime." (callsphere.ai, read Dec 23, 2026). [CallSphere promo code and 7-day free trial](https://aireceptionists.cc/receptionists/callsphere/promo-code).
+CallSphere publishes no promo code, and we never guess one. What every new customer gets is a 7-day free trial, in its pricing page's words: "7-day free trial on every plan for new customers ($1 card check, refunded right away). Cancel anytime." (callsphere.ai, read Dec 27, 2026). [CallSphere promo code and 7-day free trial](https://aireceptionists.cc/receptionists/callsphere/promo-code).
 
 ### Does CallSphere have a free trial?
 

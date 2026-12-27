@@ -61,11 +61,11 @@ At 300 calls a month of about 3 minutes, the plan of Allo AI Receptionist that c
 
 ### Is Allo AI Receptionist or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Allo AI Receptionist costs less: $90 a month against $409 for Frontivo.io, on their published prices (read Dec 23, 2026 and Dec 23, 2026). At another volume the order can change. [Allo AI Receptionist vs Frontivo.io, side by side](https://aireceptionists.cc/compare/allo-vs-frontivo).
+At 300 calls a month of about 3 minutes, Allo AI Receptionist costs less: $90 a month against $409 for Frontivo.io, on their published prices (read Dec 23, 2026 and Dec 27, 2026). At another volume the order can change. [Allo AI Receptionist vs Frontivo.io, side by side](https://aireceptionists.cc/compare/allo-vs-frontivo).
 
 ### Is Allo AI Receptionist or My AI Front Desk cheaper?
 
-At 300 calls a month of about 3 minutes, Allo AI Receptionist costs less: $90 a month against $264 for My AI Front Desk, on their published prices (read Dec 23, 2026 and Nov 30, 2026). At another volume the order can change. [Allo AI Receptionist vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/allo-vs-my-ai-front-desk).
+At 300 calls a month of about 3 minutes, Allo AI Receptionist costs less: $90 a month against $264 for My AI Front Desk, on their published prices (read Dec 23, 2026 and Dec 27, 2026). At another volume the order can change. [Allo AI Receptionist vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/allo-vs-my-ai-front-desk).
 
 ### Does Allo AI Receptionist have a promo code or discount?
 

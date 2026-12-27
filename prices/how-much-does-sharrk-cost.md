@@ -1,6 +1,6 @@
 # How much does Sharrk cost? Every published plan (December 2026)
 
-**Short answer.** Sharrk is an AI receptionist. Its lowest published plan is $99 a month. Read on sharrk.io, Dec 21, 2026.
+**Short answer.** Sharrk is an AI receptionist. Its lowest published plan is $99 a month. Read on sharrk.io, Dec 27, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Complete | $449 | 185,000 credits a month, a done-for-you build every month, priority support | Not stated |
 | Complete Plus | $999 | 400,000 credits a month, two builds a month, a monthly review call, credit rollover, prior | Not stated |
 
-Prices read on [its own page](https://sharrk.io/pricing), 2026-12-21.
+Prices read on [its own page](https://sharrk.io/pricing), 2026-12-27.
 
 ## Closest ones with a price you can work out
 
@@ -28,7 +28,7 @@ What 300 calls a month cost at Sharrk cannot be worked out from its pages. The 5
 
 ### How much does Sharrk cost a year?
 
-Sharrk's lowest published plan, Core, is $99 a month, or $1,188 a year. With annual billing it is $82.50 a month, or $990 a year. Prices from sharrk.io, read Dec 21, 2026. Renewal prices can change.
+Sharrk's lowest published plan, Core, is $99 a month, or $1,188 a year. With annual billing it is $82.50 a month, or $990 a year. Prices from sharrk.io, read Dec 27, 2026. Renewal prices can change.
 
 ### Does Sharrk have a free trial?
 

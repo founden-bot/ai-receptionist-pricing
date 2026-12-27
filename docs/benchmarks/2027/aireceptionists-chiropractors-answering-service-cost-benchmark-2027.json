@@ -480,7 +480,7 @@
       "trial": "30 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-24"
+      "checked": "2026-12-27"
     },
     {
       "slug": "quo",
@@ -496,7 +496,7 @@
       "trial": "7 days free",
       "books": null,
       "liveTransfer": true,
-      "checked": "2026-11-30"
+      "checked": "2026-12-27"
     },
     {
       "slug": "my-ai-front-desk",
@@ -512,7 +512,7 @@
       "trial": "7 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-11-30"
+      "checked": "2026-12-27"
     },
     {
       "slug": "ask-benny",
@@ -544,7 +544,7 @@
       "trial": null,
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-24"
+      "checked": "2026-12-27"
     },
     {
       "slug": "dialzara",
@@ -560,7 +560,7 @@
       "trial": "7 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-11-30"
+      "checked": "2026-12-27"
     },
     {
       "slug": "buzzwisely",
@@ -576,7 +576,7 @@
       "trial": "10 days, $5",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-11"
+      "checked": "2026-12-27"
     },
     {
       "slug": "callsetter-ai",
@@ -592,7 +592,7 @@
       "trial": null,
       "books": true,
       "liveTransfer": null,
-      "checked": "2026-12-23"
+      "checked": "2026-12-27"
     },
     {
       "slug": "agentzap",
@@ -608,7 +608,7 @@
       "trial": null,
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-01"
+      "checked": "2026-12-27"
     },
     {
       "slug": "medreception-ai",
@@ -624,7 +624,7 @@
       "trial": null,
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-24"
+      "checked": "2026-12-27"
     },
     {
       "slug": "abby-connect",
@@ -640,7 +640,7 @@
       "trial": "14 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-22"
+      "checked": "2026-12-27"
     }
   ],
   "live": [
@@ -674,7 +674,7 @@
       "trial": null,
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-08"
+      "checked": "2026-12-27"
     },
     {
       "slug": "answering-service-care",
@@ -706,7 +706,7 @@
       "trial": "14 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-08"
+      "checked": "2026-12-27"
     },
     {
       "slug": "abby-connect",
@@ -722,7 +722,7 @@
       "trial": "14 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-22"
+      "checked": "2026-12-27"
     },
     {
       "slug": "patlive",
@@ -738,7 +738,7 @@
       "trial": "14 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-01"
+      "checked": "2026-12-27"
     },
     {
       "slug": "ruby",
@@ -754,7 +754,7 @@
       "trial": null,
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-24"
+      "checked": "2026-12-27"
     }
   ],
   "onRequest": [

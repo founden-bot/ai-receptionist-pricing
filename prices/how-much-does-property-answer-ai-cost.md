@@ -1,6 +1,6 @@
 # How much does Property Answer AI cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Property Answer AI is an AI receptionist. Its lowest published plan is $29 a month with 100 minutes. 300 calls a month of about 3 minutes each come to $199 a month on Business. Read on propertyanswerai.com, Dec 24, 2026.
+**Short answer.** Property Answer AI is an AI receptionist. Its lowest published plan is $29 a month with 100 minutes. 300 calls a month of about 3 minutes each come to $199 a month on Business. Read on propertyanswerai.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -11,7 +11,7 @@
 | Pro | $450 | 2,500 minutes | Not stated |
 | Agency | $1,500 | 7,000 minutes | Not stated |
 
-Prices read on [its own page](https://propertyanswerai.com/pricing), 2026-12-24.
+Prices read on [its own page](https://propertyanswerai.com/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -39,7 +39,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Property Answer AI cost a year?
 
-Property Answer AI's lowest published plan, Starter, is $29 a month, or $348 a year. For 300 calls a month of 3 minutes each, Business costs $199 a month, or $2,388 for twelve months at the same usage. Prices from propertyanswerai.com, read Dec 24, 2026. Renewal prices can change.
+Property Answer AI's lowest published plan, Starter, is $29 a month, or $348 a year. For 300 calls a month of 3 minutes each, Business costs $199 a month, or $2,388 for twelve months at the same usage. Prices from propertyanswerai.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Is Property Answer AI cheaper than other AI receptionists?
 
@@ -47,11 +47,11 @@ At 300 calls a month of about 3 minutes, the plan of Property Answer AI that cos
 
 ### Is Property Answer AI or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Property Answer AI costs less: $199 a month against $632.50 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Property Answer AI, side by side](https://aireceptionists.cc/compare/agentzap-vs-property-answer-ai).
+At 300 calls a month of about 3 minutes, Property Answer AI costs less: $199 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Property Answer AI, side by side](https://aireceptionists.cc/compare/agentzap-vs-property-answer-ai).
 
 ### Is Property Answer AI or AI Phone 360 cheaper?
 
-At 300 calls a month of about 3 minutes, Property Answer AI costs less: $199 a month against $266.24 for AI Phone 360, on their published prices (read Dec 24, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs Property Answer AI, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-property-answer-ai).
+At 300 calls a month of about 3 minutes, Property Answer AI costs less: $199 a month against $266.24 for AI Phone 360, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AI Phone 360 vs Property Answer AI, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-property-answer-ai).
 
 ### Does Property Answer AI have a free trial?
 

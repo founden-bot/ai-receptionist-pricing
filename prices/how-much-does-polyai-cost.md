@@ -1,6 +1,6 @@
 # How much does PolyAI cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** PolyAI is a platform for building your own AI voice agent. Its lowest published plan is $49 a month with 250 minutes. An extra minute costs $0.30. 300 calls a month of about 3 minutes each come to $199 a month on Plus. Read on poly.ai, Dec 8, 2026.
+**Short answer.** PolyAI is a platform for building your own AI voice agent. Its lowest published plan is $49 a month with 250 minutes. An extra minute costs $0.30. 300 calls a month of about 3 minutes each come to $199 a month on Plus. Read on poly.ai, Dec 27, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Plus | $199 | 1,000 minutes | $0.25 a minute |
 | Scale | $299 | 1,500 minutes | $0.20 a minute |
 
-Prices read on [its own page](https://poly.ai/pricing), 2026-12-08.
+Prices read on [its own page](https://poly.ai/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -45,7 +45,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does PolyAI cost a year?
 
-PolyAI's lowest published plan, Essentials, is $49 a month, or $588 a year. For 300 calls a month of 3 minutes each, Plus costs $199 a month, or $2,388 for twelve months at the same usage. Prices from poly.ai, read Dec 8, 2026. Renewal prices can change.
+PolyAI's lowest published plan, Essentials, is $49 a month, or $588 a year. For 300 calls a month of 3 minutes each, Plus costs $199 a month, or $2,388 for twelve months at the same usage. Prices from poly.ai, read Dec 27, 2026. Renewal prices can change.
 
 ### Is PolyAI cheaper than other AI receptionists?
 
@@ -53,11 +53,11 @@ At 300 calls a month of about 3 minutes, the plan of PolyAI that costs least at 
 
 ### Is PolyAI or Aira cheaper?
 
-At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $199 for PolyAI, on their published prices (read Dec 8, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs PolyAI, side by side](https://aireceptionists.cc/compare/aira-vs-polyai).
+At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $199 for PolyAI, on their published prices (read Dec 27, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs PolyAI, side by side](https://aireceptionists.cc/compare/aira-vs-polyai).
 
 ### Is PolyAI or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $199 for PolyAI, on their published prices (read Dec 8, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs PolyAI, side by side](https://aireceptionists.cc/compare/ask-benny-vs-polyai).
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $199 for PolyAI, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs PolyAI, side by side](https://aireceptionists.cc/compare/ask-benny-vs-polyai).
 
 ### Does PolyAI have a free trial?
 

@@ -1,6 +1,6 @@
 # How much does Intercom Fin Voice cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Intercom Fin Voice is an AI receptionist. Its lowest published plan is $39 a month. An extra call costs $1.99. 300 calls a month of about 3 minutes each come to $598.24 a month on Standalone (existing helpdesk) before extras. Billed on top: Intercom Phone numbers and call minutes are billed at list price on top of the $1.99 per resolved voice outcome. With a helpdesk other than Intercom's there is a $49 a month minimum, which we read as covering 24 voice outcomes. Read on intercom.com, Dec 22, 2026.
+**Short answer.** Intercom Fin Voice is an AI receptionist. Its lowest published plan is $39 a month. An extra call costs $1.99. 300 calls a month of about 3 minutes each come to $598.24 a month on Standalone (existing helpdesk) before extras. Billed on top: Intercom Phone numbers and call minutes are billed at list price on top of the $1.99 per resolved voice outcome. With a helpdesk other than Intercom's there is a $49 a month minimum, which we read as covering 24 voice outcomes. Read on intercom.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -11,7 +11,7 @@
 | Advanced + Fin Voice | $99 | 1 Intercom Helpdesk seat ($99/mo monthly, $85/mo billed annually) with 20 free Lite seats  | $1.99 a call |
 | Expert + Fin Voice | $139 | 1 Intercom Helpdesk seat ($139/mo monthly, $132/mo billed annually) with SSO, SLAs, 50 fre | $1.99 a call |
 
-Prices read on [its own page](https://www.intercom.com/pricing), 2026-12-22.
+Prices read on [its own page](https://www.intercom.com/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -43,7 +43,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Intercom Fin Voice cost a year?
 
-Intercom Fin Voice's lowest published plan, Essential + Fin Voice, is $39 a month, or $468 a year. With annual billing it is $29 a month, or $348 a year. For 300 calls a month of 3 minutes each, Standalone (existing helpdesk) costs $598.24 a month, or $7,178.88 for twelve months at the same usage before extras. Prices from intercom.com, read Dec 22, 2026. Renewal prices can change.
+Intercom Fin Voice's lowest published plan, Essential + Fin Voice, is $39 a month, or $468 a year. With annual billing it is $29 a month, or $348 a year. For 300 calls a month of 3 minutes each, Standalone (existing helpdesk) costs $598.24 a month, or $7,178.88 for twelve months at the same usage before extras. Prices from intercom.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Can I cancel Intercom Fin Voice?
 
@@ -55,11 +55,11 @@ At 300 calls a month of about 3 minutes, the plan of Intercom Fin Voice that cos
 
 ### Is Intercom Fin Voice or Aeva AI cheaper?
 
-At 300 calls a month of about 3 minutes, Aeva AI costs less: $384 a month against $598.24 for Intercom Fin Voice, on their published prices (read Dec 22, 2026 and Dec 27, 2026). At another volume the order can change. [Aeva AI vs Intercom Fin Voice, side by side](https://aireceptionists.cc/compare/aeva-vs-intercom).
+At 300 calls a month of about 3 minutes, Aeva AI costs less: $384 a month against $598.24 for Intercom Fin Voice, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Aeva AI vs Intercom Fin Voice, side by side](https://aireceptionists.cc/compare/aeva-vs-intercom).
 
 ### Is Intercom Fin Voice or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Intercom Fin Voice costs less: $598.24 a month against $632.50 for AgentZap, on their published prices (read Dec 22, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Intercom Fin Voice, side by side](https://aireceptionists.cc/compare/agentzap-vs-intercom).
+At 300 calls a month of about 3 minutes, Intercom Fin Voice costs less: $598.24 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Intercom Fin Voice, side by side](https://aireceptionists.cc/compare/agentzap-vs-intercom).
 
 ### Does Intercom Fin Voice have a free trial?
 

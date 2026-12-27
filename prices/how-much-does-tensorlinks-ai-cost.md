@@ -1,6 +1,6 @@
 # How much does TensorLinks AI cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** TensorLinks AI is an AI receptionist. Its lowest published plan is $399 a month with 1,000 minutes. An extra minute costs $0.29. 300 calls a month of about 3 minutes each come to $399 a month on AI Front Desk. Read on tensorlinks.com, Dec 24, 2026.
+**Short answer.** TensorLinks AI is an AI receptionist. Its lowest published plan is $399 a month with 1,000 minutes. An extra minute costs $0.29. 300 calls a month of about 3 minutes each come to $399 a month on AI Front Desk. Read on tensorlinks.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -8,7 +8,7 @@
 | --- | ---: | --- | --- |
 | AI Front Desk | $399 | 1,000 minutes | $0.29 a minute |
 
-Prices read on [its own page](https://www.tensorlinks.com/pricing/), 2026-12-24.
+Prices read on [its own page](https://www.tensorlinks.com/pricing/), 2026-12-27.
 
 ## What a real month comes to
 
@@ -40,11 +40,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does TensorLinks AI cost a year?
 
-TensorLinks AI's lowest published plan, AI Front Desk, is $399 a month, or $4,788 a year. For 300 calls a month of 3 minutes each, AI Front Desk costs $399 a month, or $4,788 for twelve months at the same usage. Prices from tensorlinks.com, read Dec 24, 2026. Renewal prices can change.
+TensorLinks AI's lowest published plan, AI Front Desk, is $399 a month, or $4,788 a year. For 300 calls a month of 3 minutes each, AI Front Desk costs $399 a month, or $4,788 for twelve months at the same usage. Prices from tensorlinks.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Has TensorLinks AI raised its prices?
 
-Its plans changed. Its $399 plan has not moved. The larger plans above it are gone. Its lowest price is still $399 a month (1,000 minutes). From dated copies of tensorlinks.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 24, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+Its plans changed. Its $399 plan has not moved. The larger plans above it are gone. Its lowest price is still $399 a month (1,000 minutes). From dated copies of tensorlinks.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is TensorLinks AI cheaper than other AI receptionists?
 
@@ -52,11 +52,11 @@ At 300 calls a month of about 3 minutes, the plan of TensorLinks AI that costs l
 
 ### Is TensorLinks AI or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, TensorLinks AI costs less: $399 a month against $632.50 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs TensorLinks AI, side by side](https://aireceptionists.cc/compare/agentzap-vs-tensorlinks-ai).
+At 300 calls a month of about 3 minutes, TensorLinks AI costs less: $399 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs TensorLinks AI, side by side](https://aireceptionists.cc/compare/agentzap-vs-tensorlinks-ai).
 
 ### Is TensorLinks AI or AI Phone 360 cheaper?
 
-At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266.24 a month against $399 for TensorLinks AI, on their published prices (read Dec 24, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs TensorLinks AI, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-tensorlinks-ai).
+At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266.24 a month against $399 for TensorLinks AI, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AI Phone 360 vs TensorLinks AI, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-tensorlinks-ai).
 
 ### Does TensorLinks AI have a free trial?
 

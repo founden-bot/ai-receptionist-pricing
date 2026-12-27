@@ -1,6 +1,6 @@
 # How much does Alert Communications cost? Every published plan (December 2026)
 
-**Short answer.** Alert Communications is an AI receptionist backed by human receptionists. Its lowest published plan is $240 a month with 100 minutes. Read on alertcommunications.com, Dec 8, 2026.
+**Short answer.** Alert Communications is an AI receptionist backed by human receptionists. Its lowest published plan is $240 a month with 100 minutes. Read on alertcommunications.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Advanced | $590 | 250 minutes | Not stated |
 | Premier | $575 | 250 minutes | Not stated |
 
-Prices read on [its own page](https://www.alertcommunications.com/plans/), 2026-12-08.
+Prices read on [its own page](https://www.alertcommunications.com/plans/), 2026-12-27.
 
 ## Closest ones with a price you can work out
 
@@ -28,11 +28,11 @@ What 300 calls a month cost at Alert Communications cannot be worked out from it
 
 ### How much does Alert Communications cost a year?
 
-Alert Communications' lowest published plan, Basic, is $240 a month, or $2,880 a year. Prices from alertcommunications.com, read Dec 8, 2026. Renewal prices can change.
+Alert Communications' lowest published plan, Basic, is $240 a month, or $2,880 a year. Prices from alertcommunications.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Has Alert Communications raised its prices?
 
-Its plans changed. Its $240 plan has not moved. The Premier plan went from $550 to $575. Its lowest price is still $240 a month (100 minutes). From dated copies of alertcommunications.com/plans in the Common Crawl web archive and its prices as we read them on Dec 8, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+Its plans changed. Its $240 plan has not moved. The Premier plan went from $550 to $575. Its lowest price is still $240 a month (100 minutes). From dated copies of alertcommunications.com/plans in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Does Alert Communications have a free trial?
 

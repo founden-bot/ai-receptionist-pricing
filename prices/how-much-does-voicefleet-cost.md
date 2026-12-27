@@ -1,6 +1,6 @@
 # How much does VoiceFleet cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** VoiceFleet is an AI receptionist. Its lowest published plan is $99 a month with 500 minutes. 300 calls a month of about 3 minutes each come to $299 a month on Growth. Read on voicefleet.ai, Dec 23, 2026. On our identical test call it scored 95 of 100.
+**Short answer.** VoiceFleet is an AI receptionist. Its lowest published plan is $99 a month with 500 minutes. 300 calls a month of about 3 minutes each come to $299 a month on Growth. Read on voicefleet.ai, Dec 27, 2026. On our identical test call it scored 95 of 100.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Growth | $299 | 1,000 minutes | Not stated |
 | Pro | $599 | 2,000 minutes | Not stated |
 
-Prices read on [its own page](https://voicefleet.ai/us), 2026-12-23.
+Prices read on [its own page](https://voicefleet.ai/us), 2026-12-27.
 
 ## What a real month comes to
 
@@ -42,7 +42,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does VoiceFleet cost a year?
 
-VoiceFleet's lowest published plan, Starter, is $99 a month, or $1,188 a year. For 300 calls a month of 3 minutes each, Growth costs $299 a month, or $3,588 for twelve months at the same usage. Prices from voicefleet.ai, read Dec 23, 2026. Renewal prices can change.
+VoiceFleet's lowest published plan, Starter, is $99 a month, or $1,188 a year. For 300 calls a month of 3 minutes each, Growth costs $299 a month, or $3,588 for twelve months at the same usage. Prices from voicefleet.ai, read Dec 27, 2026. Renewal prices can change.
 
 ### Can I cancel VoiceFleet?
 
@@ -54,15 +54,15 @@ At 300 calls a month of about 3 minutes, the plan of VoiceFleet that costs least
 
 ### Is VoiceFleet or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, VoiceFleet costs less: $299 a month against $409 for Frontivo.io, on their published prices (read Dec 23, 2026 and Dec 23, 2026). At another volume the order can change. [Frontivo.io vs VoiceFleet, side by side](https://aireceptionists.cc/compare/frontivo-vs-voicefleet).
+At 300 calls a month of about 3 minutes, VoiceFleet costs less: $299 a month against $409 for Frontivo.io, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Frontivo.io vs VoiceFleet, side by side](https://aireceptionists.cc/compare/frontivo-vs-voicefleet).
 
 ### Is VoiceFleet or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $299 for VoiceFleet, on their published prices (read Dec 23, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs VoiceFleet, side by side](https://aireceptionists.cc/compare/ask-benny-vs-voicefleet).
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $299 for VoiceFleet, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs VoiceFleet, side by side](https://aireceptionists.cc/compare/ask-benny-vs-voicefleet).
 
 ### Does VoiceFleet have a promo code or discount?
 
-VoiceFleet publishes no promo code, and we never guess one. What every new customer gets is a 7-day trial for $19, in its pricing page's words: "Start 7-Day Live Trial. Free browser test · 7-day live trial ($19 credited to Month 1) · Cancel anytime." (voicefleet.ai, read Dec 23, 2026). [VoiceFleet promo code and 7-day trial for $19](https://aireceptionists.cc/receptionists/voicefleet/promo-code).
+VoiceFleet publishes no promo code, and we never guess one. What every new customer gets is a 7-day trial for $19, in its pricing page's words: "Start 7-Day Live Trial. Free browser test · 7-day live trial ($19 credited to Month 1) · Cancel anytime." (voicefleet.ai, read Dec 27, 2026). [VoiceFleet promo code and 7-day trial for $19](https://aireceptionists.cc/receptionists/voicefleet/promo-code).
 
 ### Does VoiceFleet have a free trial?
 

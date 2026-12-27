@@ -1,6 +1,6 @@
 # How much does Rondah cost? Every published plan (December 2026)
 
-**Short answer.** Rondah is an AI receptionist. Its lowest published plan is $600 a month. Read on rondah.ai, Dec 20, 2026.
+**Short answer.** Rondah is an AI receptionist. Its lowest published plan is $600 a month. Read on rondah.ai, Dec 27, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Single Location (AI receptionist + Online scheduling) | $750 | Answers and books 24/7. Takes every call at once. | Not stated |
 | Multi Location/DSOs | On request | Not stated | Not stated |
 
-Prices read on [its own page](https://www.rondah.ai/pricing), 2026-12-20.
+Prices read on [its own page](https://www.rondah.ai/pricing), 2026-12-27.
 
 ## Closest ones with a price you can work out
 
@@ -28,7 +28,7 @@ What 300 calls a month cost at Rondah cannot be worked out from its pages. The 5
 
 ### How much does Rondah cost a year?
 
-Rondah's lowest published plan, Single Location (AI receptionist only), is $600 a month, or $7,200 a year. Prices from rondah.ai, read Dec 20, 2026. Renewal prices can change.
+Rondah's lowest published plan, Single Location (AI receptionist only), is $600 a month, or $7,200 a year. Prices from rondah.ai, read Dec 27, 2026. Renewal prices can change.
 
 ### Does Rondah have a free trial?
 

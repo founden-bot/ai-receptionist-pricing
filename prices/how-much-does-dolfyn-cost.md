@@ -1,6 +1,6 @@
 # How much does dolfyn cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** dolfyn is an AI receptionist. Its lowest published plan is $179 a month. 300 calls a month of about 3 minutes each come to $179 a month on Starting price before extras. Billed on top: $179 is where its prices start; any setup fee is quoted. Read on dolfyn.ai, Dec 24, 2026.
+**Short answer.** dolfyn is an AI receptionist. Its lowest published plan is $179 a month. 300 calls a month of about 3 minutes each come to $179 a month on Starting price before extras. Billed on top: $179 is where its prices start; any setup fee is quoted. Read on dolfyn.ai, Dec 27, 2026.
 
 ## Every plan
 
@@ -8,7 +8,7 @@
 | --- | ---: | --- | --- |
 | Starting price | $179 | No limit | None |
 
-Prices read on [its own page](https://dolfyn.ai/pricing), 2026-12-24.
+Prices read on [its own page](https://dolfyn.ai/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -36,7 +36,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does dolfyn cost a year?
 
-dolfyn's lowest published plan, Starting price, is $179 a month, or $2,148 a year. For 300 calls a month of 3 minutes each, Starting price costs $179 a month, or $2,148 for twelve months at the same usage before extras. Prices from dolfyn.ai, read Dec 24, 2026. Renewal prices can change.
+dolfyn's lowest published plan, Starting price, is $179 a month, or $2,148 a year. For 300 calls a month of 3 minutes each, Starting price costs $179 a month, or $2,148 for twelve months at the same usage before extras. Prices from dolfyn.ai, read Dec 27, 2026. Renewal prices can change.
 
 ### Is dolfyn cheaper than other AI receptionists?
 
@@ -44,11 +44,11 @@ At 300 calls a month of about 3 minutes, the plan of dolfyn that costs least at 
 
 ### Is dolfyn or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, dolfyn costs less: $179 a month against $632.50 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs dolfyn, side by side](https://aireceptionists.cc/compare/agentzap-vs-dolfyn).
+At 300 calls a month of about 3 minutes, dolfyn costs less: $179 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs dolfyn, side by side](https://aireceptionists.cc/compare/agentzap-vs-dolfyn).
 
 ### Is dolfyn or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $179 for dolfyn, on their published prices (read Dec 24, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs dolfyn, side by side](https://aireceptionists.cc/compare/ask-benny-vs-dolfyn).
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $179 for dolfyn, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs dolfyn, side by side](https://aireceptionists.cc/compare/ask-benny-vs-dolfyn).
 
 ### Does dolfyn have a free trial?
 

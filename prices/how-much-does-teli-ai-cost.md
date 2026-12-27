@@ -34,11 +34,11 @@ At 300 calls a month of about 3 minutes, the plan of Teli AI that costs least at
 
 ### Is Teli AI or Autocalls cheaper?
 
-At 300 calls a month of about 3 minutes, Autocalls costs less: $161 a month against $499 for Teli AI, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Autocalls vs Teli AI, side by side](https://aireceptionists.cc/compare/autocalls-vs-teli-ai).
+At 300 calls a month of about 3 minutes, Autocalls costs less: $161 a month against $499 for Teli AI, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Autocalls vs Teli AI, side by side](https://aireceptionists.cc/compare/autocalls-vs-teli-ai).
 
 ### Is Teli AI or Bland AI cheaper?
 
-At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $499 for Teli AI, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Bland AI vs Teli AI, side by side](https://aireceptionists.cc/compare/bland-ai-vs-teli-ai).
+At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $499 for Teli AI, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Bland AI vs Teli AI, side by side](https://aireceptionists.cc/compare/bland-ai-vs-teli-ai).
 
 ### Does Teli AI have a free trial?
 

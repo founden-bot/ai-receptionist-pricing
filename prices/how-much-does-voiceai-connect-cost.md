@@ -1,6 +1,6 @@
 # How much does VoiceAI Connect cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** VoiceAI Connect is an AI receptionist. Its lowest published plan is $99 a month. An extra minute costs $0.10. 300 calls a month of about 3 minutes each come to $189 a month on Professional before extras. Billed on top: A fee per active client a month is added: $9.99 on Professional, $0 on Scale. Read on myvoiceaiconnect.com, Dec 24, 2026.
+**Short answer.** VoiceAI Connect is an AI receptionist. Its lowest published plan is $99 a month. An extra minute costs $0.10. 300 calls a month of about 3 minutes each come to $189 a month on Professional before extras. Billed on top: A fee per active client a month is added: $9.99 on Professional, $0 on Scale. Read on myvoiceaiconnect.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -9,7 +9,7 @@
 | Professional | $99 | 0 minutes | $0.10 a minute |
 | Scale | $499 | 0 minutes | $0.05 a minute |
 
-Prices read on [its own page](https://www.myvoiceaiconnect.com/ai-receptionist-agency-pricing), 2026-12-24.
+Prices read on [its own page](https://www.myvoiceaiconnect.com/ai-receptionist-agency-pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -37,7 +37,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does VoiceAI Connect cost a year?
 
-VoiceAI Connect's lowest published plan, Professional, is $99 a month, or $1,188 a year. For 300 calls a month of 3 minutes each, Professional costs $189 a month, or $2,268 for twelve months at the same usage before extras. Prices from myvoiceaiconnect.com, read Dec 24, 2026. Renewal prices can change.
+VoiceAI Connect's lowest published plan, Professional, is $99 a month, or $1,188 a year. For 300 calls a month of 3 minutes each, Professional costs $189 a month, or $2,268 for twelve months at the same usage before extras. Prices from myvoiceaiconnect.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Is VoiceAI Connect cheaper than other AI receptionists?
 
@@ -45,11 +45,11 @@ At 300 calls a month of about 3 minutes, the plan of VoiceAI Connect that costs 
 
 ### Is VoiceAI Connect or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, VoiceAI Connect costs less: $189 a month against $632.50 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs VoiceAI Connect, side by side](https://aireceptionists.cc/compare/agentzap-vs-voiceai-connect).
+At 300 calls a month of about 3 minutes, VoiceAI Connect costs less: $189 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs VoiceAI Connect, side by side](https://aireceptionists.cc/compare/agentzap-vs-voiceai-connect).
 
 ### Is VoiceAI Connect or Aira cheaper?
 
-At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $189 for VoiceAI Connect, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs VoiceAI Connect, side by side](https://aireceptionists.cc/compare/aira-vs-voiceai-connect).
+At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $189 for VoiceAI Connect, on their published prices (read Dec 27, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs VoiceAI Connect, side by side](https://aireceptionists.cc/compare/aira-vs-voiceai-connect).
 
 ### Does VoiceAI Connect have a free trial?
 

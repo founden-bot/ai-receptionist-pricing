@@ -1,6 +1,6 @@
 # How much does VirtualPBX cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** VirtualPBX is a business phone system with an AI receptionist add-on. Its lowest published plan is $99 a month. 300 calls a month of about 3 minutes each come to $99 a month on Smarter Voice + AI. Read on virtualpbx.com, Dec 21, 2026.
+**Short answer.** VirtualPBX is a business phone system with an AI receptionist add-on. Its lowest published plan is $99 a month. 300 calls a month of about 3 minutes each come to $99 a month on Smarter Voice + AI. Read on virtualpbx.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -8,7 +8,7 @@
 | --- | ---: | --- | --- |
 | Smarter Voice + AI | $99 | No limit | None |
 
-Prices read on [its own page](https://www.virtualpbx.com/pricing/), 2026-12-21.
+Prices read on [its own page](https://www.virtualpbx.com/pricing/), 2026-12-27.
 
 ## What a real month comes to
 
@@ -46,7 +46,7 @@ Yes: AI Employee. It answers after hours, screens calls and sends them to the ri
 
 ### How much does VirtualPBX cost a year?
 
-VirtualPBX's lowest published plan, Smarter Voice + AI, is $99 a month, or $1,188 a year. For 300 calls a month of 3 minutes each, Smarter Voice + AI costs $99 a month, or $1,188 for twelve months at the same usage. Prices from virtualpbx.com, read Dec 21, 2026. Renewal prices can change.
+VirtualPBX's lowest published plan, Smarter Voice + AI, is $99 a month, or $1,188 a year. For 300 calls a month of 3 minutes each, Smarter Voice + AI costs $99 a month, or $1,188 for twelve months at the same usage. Prices from virtualpbx.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Is VirtualPBX cheaper than other AI receptionists?
 
@@ -54,11 +54,11 @@ At 300 calls a month of about 3 minutes, the plan of VirtualPBX that costs least
 
 ### Is VirtualPBX or Aira cheaper?
 
-At 300 calls a month of about 3 minutes, VirtualPBX costs less: $99 a month against $159.95 for Aira, on their published prices (read Dec 21, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs VirtualPBX, side by side](https://aireceptionists.cc/compare/aira-vs-virtualpbx).
+At 300 calls a month of about 3 minutes, VirtualPBX costs less: $99 a month against $159.95 for Aira, on their published prices (read Dec 27, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs VirtualPBX, side by side](https://aireceptionists.cc/compare/aira-vs-virtualpbx).
 
 ### Is VirtualPBX or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, VirtualPBX costs less: $99 a month against $160 for Ask Benny, on their published prices (read Dec 21, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs VirtualPBX, side by side](https://aireceptionists.cc/compare/ask-benny-vs-virtualpbx).
+At 300 calls a month of about 3 minutes, VirtualPBX costs less: $99 a month against $160 for Ask Benny, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs VirtualPBX, side by side](https://aireceptionists.cc/compare/ask-benny-vs-virtualpbx).
 
 ### Does VirtualPBX have a free trial?
 

@@ -1,6 +1,6 @@
 # How much does LucroVox cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** LucroVox is an AI receptionist. Its lowest published plan is $139 a month with 1,000 minutes. 300 calls a month of about 3 minutes each come to $349 a month on Professional. Read on lucrovox.com, Dec 11, 2026.
+**Short answer.** LucroVox is an AI receptionist. Its lowest published plan is $139 a month with 1,000 minutes. 300 calls a month of about 3 minutes each come to $349 a month on Professional. Read on lucrovox.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Professional | $349 | 2,400 minutes | Not stated |
 | Enterprise | $999 | 10,000 minutes | Not stated |
 
-Prices read on [its own page](https://lucrovox.com/pricing), 2026-12-11.
+Prices read on [its own page](https://lucrovox.com/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -38,7 +38,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does LucroVox cost a year?
 
-LucroVox's lowest published plan, Starter, is $139 a month, or $1,668 a year. For 300 calls a month of 3 minutes each, Professional costs $349 a month, or $4,188 for twelve months at the same usage. Prices from lucrovox.com, read Dec 11, 2026. Renewal prices can change.
+LucroVox's lowest published plan, Starter, is $139 a month, or $1,668 a year. For 300 calls a month of 3 minutes each, Professional costs $349 a month, or $4,188 for twelve months at the same usage. Prices from lucrovox.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Is LucroVox cheaper than other AI receptionists?
 
@@ -46,11 +46,11 @@ At 300 calls a month of about 3 minutes, the plan of LucroVox that costs least a
 
 ### Is LucroVox or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, LucroVox costs less: $349 a month against $632.50 for AgentZap, on their published prices (read Dec 11, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs LucroVox, side by side](https://aireceptionists.cc/compare/agentzap-vs-lucrovox).
+At 300 calls a month of about 3 minutes, LucroVox costs less: $349 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs LucroVox, side by side](https://aireceptionists.cc/compare/agentzap-vs-lucrovox).
 
 ### Is LucroVox or Call Agent AI cheaper?
 
-At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $349 for LucroVox, on their published prices (read Dec 11, 2026 and Dec 8, 2026). At another volume the order can change. [Call Agent AI vs LucroVox, side by side](https://aireceptionists.cc/compare/callagentai-vs-lucrovox).
+At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $349 for LucroVox, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Call Agent AI vs LucroVox, side by side](https://aireceptionists.cc/compare/callagentai-vs-lucrovox).
 
 ### Does LucroVox have a free trial?
 

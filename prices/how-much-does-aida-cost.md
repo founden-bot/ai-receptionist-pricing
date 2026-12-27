@@ -53,11 +53,11 @@ At 300 calls a month of about 3 minutes, the plan of Aida that costs least at th
 
 ### Is Aida or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Aida costs less: $450 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Aida, side by side](https://aireceptionists.cc/compare/agentzap-vs-aida).
+At 300 calls a month of about 3 minutes, Aida costs less: $450 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Aida, side by side](https://aireceptionists.cc/compare/agentzap-vs-aida).
 
 ### Is Aida or AI Phone 360 cheaper?
 
-At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266.24 a month against $450 for Aida, on their published prices (read Dec 27, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs Aida, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-aida).
+At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266.24 a month against $450 for Aida, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AI Phone 360 vs Aida, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-aida).
 
 ### Does Aida have a free trial?
 

@@ -1,6 +1,6 @@
 # How much does ZenOp cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** ZenOp is an AI receptionist. Its lowest published plan is $150 a month with 100 minutes. 300 calls a month of about 3 minutes each come to $550 a month on Business. Read on thezenop.com, Dec 21, 2026.
+**Short answer.** ZenOp is an AI receptionist. Its lowest published plan is $150 a month with 100 minutes. 300 calls a month of about 3 minutes each come to $550 a month on Business. Read on thezenop.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -11,7 +11,7 @@
 | Pro | $350 | 400 minutes | Not stated |
 | Business | $550 | 1,000 minutes | Not stated |
 
-Prices read on [its own page](https://thezenop.com/pricing), 2026-12-21.
+Prices read on [its own page](https://thezenop.com/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -38,11 +38,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does ZenOp cost a year?
 
-ZenOp's lowest published plan, Starter, is $150 a month, or $1,800 a year. For 300 calls a month of 3 minutes each, Business costs $550 a month, or $6,600 for twelve months at the same usage. Prices from thezenop.com, read Dec 21, 2026. Renewal prices can change.
+ZenOp's lowest published plan, Starter, is $150 a month, or $1,800 a year. For 300 calls a month of 3 minutes each, Business costs $550 a month, or $6,600 for twelve months at the same usage. Prices from thezenop.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Has ZenOp raised its prices?
 
-Yes. Its lowest price was $97 a month (50 minutes) on Jun 9, 2026 and is $150 a month (100 minutes) today. A month of 300 calls of three minutes came to $497 then and comes to $550 now. A page that says ZenOp starts at $97 gives an earlier price, last seen on its own page on Jun 9, 2026. From dated copies of thezenop.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 21, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+Yes. Its lowest price was $97 a month (50 minutes) on Jun 9, 2026 and is $150 a month (100 minutes) today. A month of 300 calls of three minutes came to $497 then and comes to $550 now. A page that says ZenOp starts at $97 gives an earlier price, last seen on its own page on Jun 9, 2026. From dated copies of thezenop.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is ZenOp cheaper than other AI receptionists?
 
@@ -50,11 +50,11 @@ At 300 calls a month of about 3 minutes, the plan of ZenOp that costs least at t
 
 ### Is ZenOp or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $550 for ZenOp, on their published prices (read Dec 21, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs ZenOp, side by side](https://aireceptionists.cc/compare/ask-benny-vs-zenop).
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $550 for ZenOp, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs ZenOp, side by side](https://aireceptionists.cc/compare/ask-benny-vs-zenop).
 
 ### Is ZenOp or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $550 for ZenOp, on their published prices (read Dec 21, 2026 and Dec 23, 2026). At another volume the order can change. [Frontivo.io vs ZenOp, side by side](https://aireceptionists.cc/compare/frontivo-vs-zenop).
+At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $550 for ZenOp, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Frontivo.io vs ZenOp, side by side](https://aireceptionists.cc/compare/frontivo-vs-zenop).
 
 ### Does ZenOp have a free trial?
 

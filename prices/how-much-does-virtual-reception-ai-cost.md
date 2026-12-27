@@ -1,6 +1,6 @@
 # How much does Virtual Reception cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Virtual Reception is an AI receptionist. Its lowest published plan is $49 a month with 250 minutes. 300 calls a month of about 3 minutes each come to $149 a month on Business. Read on virtualreception.ai, Dec 8, 2026.
+**Short answer.** Virtual Reception is an AI receptionist. Its lowest published plan is $49 a month with 250 minutes. 300 calls a month of about 3 minutes each come to $149 a month on Business. Read on virtualreception.ai, Dec 27, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Business | $149 | 1,000 minutes | Not stated |
 | Growth | $299 | 2,000 minutes | Not stated |
 
-Prices read on [its own page](https://virtualreception.ai/pricing), 2026-12-08.
+Prices read on [its own page](https://virtualreception.ai/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -44,11 +44,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Virtual Reception cost a year?
 
-Virtual Reception's lowest published plan, Answering Service, is $49 a month, or $588 a year. With annual billing it is $41 a month, or $492 a year. For 300 calls a month of 3 minutes each, Business costs $149 a month, or $1,788 for twelve months at the same usage. Prices from virtualreception.ai, read Dec 8, 2026. Renewal prices can change.
+Virtual Reception's lowest published plan, Answering Service, is $49 a month, or $588 a year. With annual billing it is $41 a month, or $492 a year. For 300 calls a month of 3 minutes each, Business costs $149 a month, or $1,788 for twelve months at the same usage. Prices from virtualreception.ai, read Dec 27, 2026. Renewal prices can change.
 
 ### Has Virtual Reception raised its prices?
 
-Its plans changed. The $14 plan for 50 minutes is gone. Its lowest price was $14 a month (50 minutes) on Feb 17, 2026 and is $49 a month (250 minutes) today. A page that says Virtual Reception starts at $14 gives an earlier price, last seen on its own page on Feb 17, 2026. From dated copies of virtualreception.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 8, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+Its plans changed. The $14 plan for 50 minutes is gone. Its lowest price was $14 a month (50 minutes) on Feb 17, 2026 and is $49 a month (250 minutes) today. A page that says Virtual Reception starts at $14 gives an earlier price, last seen on its own page on Feb 17, 2026. From dated copies of virtualreception.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is Virtual Reception cheaper than other AI receptionists?
 
@@ -56,11 +56,11 @@ At 300 calls a month of about 3 minutes, the plan of Virtual Reception that cost
 
 ### Is Virtual Reception or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Virtual Reception costs less: $149 a month against $632.50 for AgentZap, on their published prices (read Dec 8, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Virtual Reception, side by side](https://aireceptionists.cc/compare/agentzap-vs-virtual-reception-ai).
+At 300 calls a month of about 3 minutes, Virtual Reception costs less: $149 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Virtual Reception, side by side](https://aireceptionists.cc/compare/agentzap-vs-virtual-reception-ai).
 
 ### Is Virtual Reception or Call Agent AI cheaper?
 
-At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $149 for Virtual Reception, on their published prices (read Dec 8, 2026 and Dec 8, 2026). At another volume the order can change. [Call Agent AI vs Virtual Reception, side by side](https://aireceptionists.cc/compare/callagentai-vs-virtual-reception-ai).
+At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $149 for Virtual Reception, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Call Agent AI vs Virtual Reception, side by side](https://aireceptionists.cc/compare/callagentai-vs-virtual-reception-ai).
 
 ### Does Virtual Reception have a free trial?
 

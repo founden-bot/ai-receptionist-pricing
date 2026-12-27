@@ -50,11 +50,11 @@ At 300 calls a month of about 3 minutes, the plan of Crevio that costs least at 
 
 ### Is Crevio or AutoLeap AIR cheaper?
 
-At 300 calls a month of about 3 minutes, AutoLeap AIR costs less: $174 a month against $225 for Crevio, on their published prices (read Dec 25, 2026 and Dec 20, 2026). At another volume the order can change. [AutoLeap AIR vs Crevio, side by side](https://aireceptionists.cc/compare/autoleap-air-vs-crevio).
+At 300 calls a month of about 3 minutes, AutoLeap AIR costs less: $174 a month against $225 for Crevio, on their published prices (read Dec 25, 2026 and Dec 27, 2026). At another volume the order can change. [AutoLeap AIR vs Crevio, side by side](https://aireceptionists.cc/compare/autoleap-air-vs-crevio).
 
 ### Is Crevio or Groomify cheaper?
 
-At 300 calls a month of about 3 minutes, Crevio costs less: $225 a month against $785.50 for Groomify, on their published prices (read Dec 25, 2026 and Dec 24, 2026). At another volume the order can change. [Crevio vs Groomify, side by side](https://aireceptionists.cc/compare/crevio-vs-groomify).
+At 300 calls a month of about 3 minutes, Crevio costs less: $225 a month against $785.50 for Groomify, on their published prices (read Dec 25, 2026 and Dec 27, 2026). At another volume the order can change. [Crevio vs Groomify, side by side](https://aireceptionists.cc/compare/crevio-vs-groomify).
 
 ### Does Crevio have a promo code or discount?
 

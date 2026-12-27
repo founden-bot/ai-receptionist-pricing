@@ -1,6 +1,6 @@
 # How much does Callbook cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Callbook is an AI receptionist. Its lowest published plan is $149 a month with 300 minutes. An extra minute costs $0.40. 300 calls a month of about 3 minutes each come to $359 a month on Team. Read on getcallbook.com, Dec 23, 2026.
+**Short answer.** Callbook is an AI receptionist. Its lowest published plan is $149 a month with 300 minutes. An extra minute costs $0.40. 300 calls a month of about 3 minutes each come to $359 a month on Team. Read on getcallbook.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -11,7 +11,7 @@
 | Pro | $499 | 1,500 minutes | $0.35 a minute |
 | Scale | $899 | 3,000 minutes | $0.30 a minute |
 
-Prices read on [its own page](https://getcallbook.com/pricing), 2026-12-23.
+Prices read on [its own page](https://getcallbook.com/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -39,7 +39,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Callbook cost a year?
 
-Callbook's lowest published plan, Solo, is $149 a month, or $1,788 a year. For 300 calls a month of 3 minutes each, Team costs $359 a month, or $4,308 for twelve months at the same usage. Prices from getcallbook.com, read Dec 23, 2026. Renewal prices can change.
+Callbook's lowest published plan, Solo, is $149 a month, or $1,788 a year. For 300 calls a month of 3 minutes each, Team costs $359 a month, or $4,308 for twelve months at the same usage. Prices from getcallbook.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Can I cancel Callbook?
 
@@ -51,7 +51,7 @@ Callbook says most service businesses go live with its AI receptionist in under 
 
 ### Has Callbook raised its prices?
 
-Yes. Its lowest price was $79 a month (250 minutes) on Sep 17, 2026 and is $149 a month (300 minutes) today. A month of 300 calls of three minutes came to $299 then and comes to $359 now. A page that says Callbook starts at $79 gives an earlier price, last seen on its own page on Sep 17, 2026. From dated copies of getcallbook.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 23, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+Yes. Its lowest price was $79 a month (250 minutes) on Sep 17, 2026 and is $149 a month (300 minutes) today. A month of 300 calls of three minutes came to $299 then and comes to $359 now. A page that says Callbook starts at $79 gives an earlier price, last seen on its own page on Sep 17, 2026. From dated copies of getcallbook.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is Callbook cheaper than other AI receptionists?
 
@@ -59,15 +59,15 @@ At 300 calls a month of about 3 minutes, the plan of Callbook that costs least a
 
 ### Is Callbook or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Callbook costs less: $359 a month against $409 for Frontivo.io, on their published prices (read Dec 23, 2026 and Dec 23, 2026). At another volume the order can change. [Callbook vs Frontivo.io, side by side](https://aireceptionists.cc/compare/callbook-vs-frontivo).
+At 300 calls a month of about 3 minutes, Callbook costs less: $359 a month against $409 for Frontivo.io, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Callbook vs Frontivo.io, side by side](https://aireceptionists.cc/compare/callbook-vs-frontivo).
 
 ### Is Callbook or Lippy cheaper?
 
-At 300 calls a month of about 3 minutes, Callbook costs less: $359 a month against $450 for Lippy, on their published prices (read Dec 23, 2026 and Dec 20, 2026). At another volume the order can change. [Callbook vs Lippy, side by side](https://aireceptionists.cc/compare/callbook-vs-lippy).
+At 300 calls a month of about 3 minutes, Callbook costs less: $359 a month against $450 for Lippy, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Callbook vs Lippy, side by side](https://aireceptionists.cc/compare/callbook-vs-lippy).
 
 ### Does Callbook have a promo code or discount?
 
-Callbook publishes no promo code, and we never guess one. What every new customer gets is a 7-day trial for $29, in its pricing page's words: "You pay $29 today for a 7-day trial with up to 60 AI minutes. A card is required. When the trial ends, your plan starts at its normal price unless you cancel before then. It is never free" (getcallbook.com, read Dec 23, 2026). [Callbook promo code and 7-day trial for $29](https://aireceptionists.cc/receptionists/callbook/promo-code).
+Callbook publishes no promo code, and we never guess one. What every new customer gets is a 7-day trial for $29, in its pricing page's words: "You pay $29 today for a 7-day trial with up to 60 AI minutes. A card is required. When the trial ends, your plan starts at its normal price unless you cancel before then. It is never free" (getcallbook.com, read Dec 27, 2026). [Callbook promo code and 7-day trial for $29](https://aireceptionists.cc/receptionists/callbook/promo-code).
 
 ### Does Callbook have a free trial?
 

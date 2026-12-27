@@ -2,7 +2,7 @@
 
 **Short answer.** Yes: Dialpad AI Agents. Its AI Agents answer, schedule and hand off calls. You buy a pool of credits, and a call counts when the AI finds an answer or does something. Price: quoted by its sales team, on top of a phone plan.
 
-Read on [its own page](https://www.dialpad.com/pricing/), December 24, 2026.
+Read on [its own page](https://www.dialpad.com/pricing/), December 27, 2026.
 
 This counts only an AI that answers the business's calls and talks with the caller. A phone menu, voicemail transcripts, a text after a missed call or a website chatbot is not one.
 

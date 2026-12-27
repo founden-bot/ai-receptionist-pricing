@@ -1,6 +1,6 @@
 # How much does Groomify cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Groomify is AI phone answering built into practice or business software. Its lowest published plan is $148 a month with 150 minutes. An extra minute costs $0.85. 300 calls a month of about 3 minutes each come to $785.50 a month on AI Receptionist (150 minutes). Read on groomify.ai, Dec 24, 2026.
+**Short answer.** Groomify is AI phone answering built into practice or business software. Its lowest published plan is $148 a month with 150 minutes. An extra minute costs $0.85. 300 calls a month of about 3 minutes each come to $785.50 a month on AI Receptionist (150 minutes). Read on groomify.ai, Dec 27, 2026.
 
 ## Every plan
 
@@ -16,7 +16,7 @@
 | AI Receptionist (450 minutes) | $295 | 450 minutes | Not stated |
 | AI Receptionist (1,500 minutes) | $899 | 1,500 minutes | Not stated |
 
-Prices read on [its own page](https://groomify.ai/pricing), 2026-12-24.
+Prices read on [its own page](https://groomify.ai/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -44,11 +44,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Groomify cost a year?
 
-Groomify's lowest published plan, AI Receptionist (150 minutes), is $148 a month, or $1,776 a year. For 300 calls a month of 3 minutes each, AI Receptionist (150 minutes) costs $785.50 a month, or $9,426 for twelve months at the same usage. Prices from groomify.ai, read Dec 24, 2026. Renewal prices can change.
+Groomify's lowest published plan, AI Receptionist (150 minutes), is $148 a month, or $1,776 a year. For 300 calls a month of 3 minutes each, AI Receptionist (150 minutes) costs $785.50 a month, or $9,426 for twelve months at the same usage. Prices from groomify.ai, read Dec 27, 2026. Renewal prices can change.
 
 ### Has Groomify raised its prices?
 
-No. The lowest price of its AI receptionist is $109 a month (150 minutes), as on a copy of its pricing page from Aug 14, 2026. Its plans cost the same today. From dated copies of groomify.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 24, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No. The lowest price of its AI receptionist is $109 a month (150 minutes), as on a copy of its pricing page from Aug 14, 2026. Its plans cost the same today. From dated copies of groomify.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is Groomify cheaper than other AI receptionists?
 
@@ -56,11 +56,11 @@ At 300 calls a month of about 3 minutes, the plan of Groomify that costs least a
 
 ### Is Groomify or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, AgentZap costs less: $632.50 a month against $785.50 for Groomify, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Groomify, side by side](https://aireceptionists.cc/compare/agentzap-vs-groomify).
+At 300 calls a month of about 3 minutes, AgentZap costs less: $632.50 a month against $785.50 for Groomify, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Groomify, side by side](https://aireceptionists.cc/compare/agentzap-vs-groomify).
 
 ### Is Groomify or AI-Receptionist.com cheaper?
 
-At 300 calls a month of about 3 minutes, AI-Receptionist.com costs less: $199 a month against $785.50 for Groomify, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [AI-Receptionist.com vs Groomify, side by side](https://aireceptionists.cc/compare/ai-receptionist-com-vs-groomify).
+At 300 calls a month of about 3 minutes, AI-Receptionist.com costs less: $199 a month against $785.50 for Groomify, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AI-Receptionist.com vs Groomify, side by side](https://aireceptionists.cc/compare/ai-receptionist-com-vs-groomify).
 
 ### Does Groomify have a free trial?
 

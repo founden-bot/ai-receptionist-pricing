@@ -1,6 +1,6 @@
 # How much does Hazel cost? Every published plan (December 2026)
 
-**Short answer.** Hazel is an AI receptionist. Its lowest published plan is $49 a month. Read on hazelhere.com, Dec 24, 2026.
+**Short answer.** Hazel is an AI receptionist. Its lowest published plan is $49 a month. Read on hazelhere.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -8,7 +8,7 @@
 | --- | ---: | --- | --- |
 | Starting plan | $49 | Not stated | Not stated |
 
-Prices read on [its own page](https://hazelhere.com/pricing), 2026-12-24.
+Prices read on [its own page](https://hazelhere.com/pricing), 2026-12-27.
 
 ## Closest ones with a price you can work out
 
@@ -26,7 +26,7 @@ What 300 calls a month cost at Hazel cannot be worked out from its pages. The 5 
 
 ### How much does Hazel cost a year?
 
-Hazel's lowest published plan, Starting plan, is $49 a month, or $588 a year. Prices from hazelhere.com, read Dec 24, 2026. Renewal prices can change.
+Hazel's lowest published plan, Starting plan, is $49 a month, or $588 a year. Prices from hazelhere.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Does Hazel have a free trial?
 

@@ -62,7 +62,7 @@ At 300 calls a month of about 3 minutes, the plan of CloudTalk AI Receptionist t
 
 ### Is CloudTalk AI Receptionist or MapleVoice cheaper?
 
-At 300 calls a month of about 3 minutes, CloudTalk AI Receptionist costs less: $239 a month against $730 for MapleVoice, on their published prices (read Dec 24, 2026 and Dec 24, 2026). At another volume the order can change. [CloudTalk AI Receptionist vs MapleVoice, side by side](https://aireceptionists.cc/compare/cloudtalk-vs-maplevoice).
+At 300 calls a month of about 3 minutes, CloudTalk AI Receptionist costs less: $239 a month against $730 for MapleVoice, on their published prices (read Dec 24, 2026 and Dec 27, 2026). At another volume the order can change. [CloudTalk AI Receptionist vs MapleVoice, side by side](https://aireceptionists.cc/compare/cloudtalk-vs-maplevoice).
 
 ### Is CloudTalk AI Receptionist or Ask Benny cheaper?
 

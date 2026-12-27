@@ -1,6 +1,6 @@
 # How much does MasalaVoice cost? Every published plan (December 2026)
 
-**Short answer.** MasalaVoice is an AI receptionist. Its lowest published plan is $99 a month. Read on masalavoice.com, Dec 24, 2026.
+**Short answer.** MasalaVoice is an AI receptionist. Its lowest published plan is $99 a month. Read on masalavoice.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -8,7 +8,7 @@
 | --- | ---: | --- | --- |
 | Starting plan (no published tiers) | $99 | Not stated | Not stated |
 
-Prices read on [its own page](https://www.masalavoice.com/pricing), 2026-12-24.
+Prices read on [its own page](https://www.masalavoice.com/pricing), 2026-12-27.
 
 ## Closest ones with a price you can work out
 
@@ -26,7 +26,7 @@ What 300 calls a month cost at MasalaVoice cannot be worked out from its pages. 
 
 ### How much does MasalaVoice cost a year?
 
-MasalaVoice's lowest published plan, Starting plan (no published tiers), is $99 a month, or $1,188 a year. Prices from masalavoice.com, read Dec 24, 2026. Renewal prices can change.
+MasalaVoice's lowest published plan, Starting plan (no published tiers), is $99 a month, or $1,188 a year. Prices from masalavoice.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Does MasalaVoice have a free trial?
 

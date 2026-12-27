@@ -1,6 +1,6 @@
 # How much does Voicecon cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Voicecon is a platform for building your own AI voice agent. It charges from $0.13 per minute. 300 calls a month of about 3 minutes each come to $117 a month on Pay As You Go. Read on voicecon.ai, Dec 21, 2026.
+**Short answer.** Voicecon is a platform for building your own AI voice agent. It charges from $0.13 per minute. 300 calls a month of about 3 minutes each come to $117 a month on Pay As You Go. Read on voicecon.ai, Dec 27, 2026.
 
 ## Every plan
 
@@ -12,7 +12,7 @@
 | Agency | $499 | 3,000 minutes | $0.17 a minute |
 | Pay As You Go | $0 | 0 minutes | $0.13 a minute |
 
-Prices read on [its own page](https://voicecon.ai/pricing), 2026-12-21.
+Prices read on [its own page](https://voicecon.ai/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -50,11 +50,11 @@ At 300 calls a month of about 3 minutes, the plan of Voicecon that costs least a
 
 ### Is Voicecon or Aira cheaper?
 
-At 300 calls a month of about 3 minutes, Voicecon costs less: $117 a month against $159.95 for Aira, on their published prices (read Dec 21, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs Voicecon, side by side](https://aireceptionists.cc/compare/aira-vs-voicecon).
+At 300 calls a month of about 3 minutes, Voicecon costs less: $117 a month against $159.95 for Aira, on their published prices (read Dec 27, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs Voicecon, side by side](https://aireceptionists.cc/compare/aira-vs-voicecon).
 
 ### Is Voicecon or Allo AI Receptionist cheaper?
 
-At 300 calls a month of about 3 minutes, Allo AI Receptionist costs less: $90 a month against $117 for Voicecon, on their published prices (read Dec 21, 2026 and Dec 23, 2026). At another volume the order can change. [Allo AI Receptionist vs Voicecon, side by side](https://aireceptionists.cc/compare/allo-vs-voicecon).
+At 300 calls a month of about 3 minutes, Allo AI Receptionist costs less: $90 a month against $117 for Voicecon, on their published prices (read Dec 27, 2026 and Dec 23, 2026). At another volume the order can change. [Allo AI Receptionist vs Voicecon, side by side](https://aireceptionists.cc/compare/allo-vs-voicecon).
 
 ### Does Voicecon have a free trial?
 

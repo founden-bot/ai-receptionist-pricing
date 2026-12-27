@@ -1,6 +1,6 @@
 # How much does OrangeChat cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** OrangeChat is an AI receptionist. Its lowest published plan is $49 a month with 250 minutes. An extra minute costs $0.50. 300 calls a month of about 3 minutes each come to $149 a month on Growth. Read on orangechat.ai, Dec 24, 2026. On our identical test call it scored 95 of 100.
+**Short answer.** OrangeChat is an AI receptionist. Its lowest published plan is $49 a month with 250 minutes. An extra minute costs $0.50. 300 calls a month of about 3 minutes each come to $149 a month on Growth. Read on orangechat.ai, Dec 27, 2026. On our identical test call it scored 95 of 100.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Growth | $149 | 1,100 minutes | $0.50 a minute |
 | Pro | $299 | 2,300 minutes | $0.50 a minute |
 
-Prices read on [its own page](https://orangechat.ai/pricing), 2026-12-24.
+Prices read on [its own page](https://orangechat.ai/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -44,7 +44,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does OrangeChat cost a year?
 
-OrangeChat's lowest published plan, Starter, is $49 a month, or $588 a year. For 300 calls a month of 3 minutes each, Growth costs $149 a month, or $1,788 for twelve months at the same usage. Prices from orangechat.ai, read Dec 24, 2026. Renewal prices can change.
+OrangeChat's lowest published plan, Starter, is $49 a month, or $588 a year. For 300 calls a month of 3 minutes each, Growth costs $149 a month, or $1,788 for twelve months at the same usage. Prices from orangechat.ai, read Dec 27, 2026. Renewal prices can change.
 
 ### Can I cancel OrangeChat?
 
@@ -56,11 +56,11 @@ At 300 calls a month of about 3 minutes, the plan of OrangeChat that costs least
 
 ### Is OrangeChat or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, OrangeChat costs less: $149 a month against $632.50 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs OrangeChat, side by side](https://aireceptionists.cc/compare/agentzap-vs-orangechat).
+At 300 calls a month of about 3 minutes, OrangeChat costs less: $149 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs OrangeChat, side by side](https://aireceptionists.cc/compare/agentzap-vs-orangechat).
 
 ### Is OrangeChat or Call Agent AI cheaper?
 
-At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $149 for OrangeChat, on their published prices (read Dec 24, 2026 and Dec 8, 2026). At another volume the order can change. [Call Agent AI vs OrangeChat, side by side](https://aireceptionists.cc/compare/callagentai-vs-orangechat).
+At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $149 for OrangeChat, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Call Agent AI vs OrangeChat, side by side](https://aireceptionists.cc/compare/callagentai-vs-orangechat).
 
 ### Does OrangeChat have a promo code or discount?
 

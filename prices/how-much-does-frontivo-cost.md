@@ -1,6 +1,6 @@
 # How much does Frontivo.io cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Frontivo.io is an AI receptionist. Its lowest published plan is $99 a month with 120 minutes. An extra minute costs $0.35. 300 calls a month of about 3 minutes each come to $409 a month on Phone Only. Read on frontivo.io, Dec 23, 2026.
+**Short answer.** Frontivo.io is an AI receptionist. Its lowest published plan is $99 a month with 120 minutes. An extra minute costs $0.35. 300 calls a month of about 3 minutes each come to $409 a month on Phone Only. Read on frontivo.io, Dec 27, 2026.
 
 ## Every plan
 
@@ -12,7 +12,7 @@
 | Growth | $549 | 450 minutes | $0.35 a minute |
 | Custom | On request | Minutes and conversations sized to your volume | Not stated |
 
-Prices read on [its own page](https://frontivo.io/pricing), 2026-12-23.
+Prices read on [its own page](https://frontivo.io/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -44,7 +44,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Frontivo.io cost a year?
 
-Frontivo.io's lowest published plan, Phone Lite, is $99 a month, or $1,188 a year. With annual billing it is $84 a month, or $1,008 a year. For 300 calls a month of 3 minutes each, Phone Only costs $409 a month, or $4,908 for twelve months at the same usage. Prices from frontivo.io, read Dec 23, 2026. Renewal prices can change.
+Frontivo.io's lowest published plan, Phone Lite, is $99 a month, or $1,188 a year. With annual billing it is $84 a month, or $1,008 a year. For 300 calls a month of 3 minutes each, Phone Only costs $409 a month, or $4,908 for twelve months at the same usage. Prices from frontivo.io, read Dec 27, 2026. Renewal prices can change.
 
 ### Can I cancel Frontivo.io?
 
@@ -60,15 +60,15 @@ At 300 calls a month of about 3 minutes, the plan of Frontivo.io that costs leas
 
 ### Is Frontivo.io or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $409 for Frontivo.io, on their published prices (read Dec 23, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Frontivo.io, side by side](https://aireceptionists.cc/compare/ask-benny-vs-frontivo).
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $409 for Frontivo.io, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Frontivo.io, side by side](https://aireceptionists.cc/compare/ask-benny-vs-frontivo).
 
 ### Is Frontivo.io or My AI Front Desk cheaper?
 
-At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $264 a month against $409 for Frontivo.io, on their published prices (read Dec 23, 2026 and Nov 30, 2026). At another volume the order can change. [Frontivo.io vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/frontivo-vs-my-ai-front-desk).
+At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $264 a month against $409 for Frontivo.io, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Frontivo.io vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/frontivo-vs-my-ai-front-desk).
 
 ### Does Frontivo.io have a promo code or discount?
 
-Frontivo.io publishes no promo code, and we never guess one. What every new customer gets is a 14-day free trial, in its pricing page's words: "14-day free trial with no credit card" (frontivo.io, read Dec 23, 2026). [Frontivo.io promo code and 14-day free trial](https://aireceptionists.cc/receptionists/frontivo/promo-code).
+Frontivo.io publishes no promo code, and we never guess one. What every new customer gets is a 14-day free trial, in its pricing page's words: "14-day free trial with no credit card" (frontivo.io, read Dec 27, 2026). [Frontivo.io promo code and 14-day free trial](https://aireceptionists.cc/receptionists/frontivo/promo-code).
 
 ### Does Frontivo.io have a free trial?
 

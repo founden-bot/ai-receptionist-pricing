@@ -1,6 +1,6 @@
 # How much does Hey Truffle cost? Every published plan (December 2026)
 
-**Short answer.** Hey Truffle is an AI receptionist. Its lowest published plan is $199 a month. Read on heytruffle.ai, Dec 24, 2026.
+**Short answer.** Hey Truffle is an AI receptionist. Its lowest published plan is $199 a month. Read on heytruffle.ai, Dec 27, 2026.
 
 ## Every plan
 
@@ -8,7 +8,7 @@
 | --- | ---: | --- | --- |
 | Starting price | $199 | Not stated | Not stated |
 
-Prices read on [its own page](https://heytruffle.ai/pricing/), 2026-12-24.
+Prices read on [its own page](https://heytruffle.ai/pricing/), 2026-12-27.
 
 ## Closest ones with a price you can work out
 
@@ -26,7 +26,7 @@ What 300 calls a month cost at Hey Truffle cannot be worked out from its pages. 
 
 ### How much does Hey Truffle cost a year?
 
-Hey Truffle's lowest published plan, Starting price, is $199 a month, or $2,388 a year. Prices from heytruffle.ai, read Dec 24, 2026. Renewal prices can change.
+Hey Truffle's lowest published plan, Starting price, is $199 a month, or $2,388 a year. Prices from heytruffle.ai, read Dec 27, 2026. Renewal prices can change.
 
 ### Does Hey Truffle have a free trial?
 

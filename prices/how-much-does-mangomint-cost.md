@@ -1,6 +1,6 @@
 # How much does Mangomint Mira cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Mangomint Mira is AI phone answering built into practice or business software. Its lowest published plan is $500 a month. 300 calls a month of about 3 minutes each come to $500 a month on Mira AI Receptionist, single location. Read on mangomint.com, Dec 1, 2026.
+**Short answer.** Mangomint Mira is AI phone answering built into practice or business software. Its lowest published plan is $500 a month. 300 calls a month of about 3 minutes each come to $500 a month on Mira AI Receptionist, single location. Read on mangomint.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -9,7 +9,7 @@
 | Mira AI Receptionist, single location | $300 | No limit | None |
 | Mangomint (1 location, 1 user) and its Phone line, both required (the phone or software plan it needs) | $200 | Not stated | Not stated |
 
-Prices read on [its own page](https://www.mangomint.com/pricing), 2026-12-01.
+Prices read on [its own page](https://www.mangomint.com/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -46,7 +46,7 @@ Yes: Mira. Mira answers calls and texts and books, moves and cancels appointment
 
 ### How much does Mangomint Mira cost a year?
 
-Mangomint Mira's lowest published plan, Mira AI Receptionist, single location, is $500 a month, or $6,000 a year. For 300 calls a month of 3 minutes each, Mira AI Receptionist, single location costs $500 a month, or $6,000 for twelve months at the same usage. Prices from mangomint.com, read Dec 1, 2026. Renewal prices can change.
+Mangomint Mira's lowest published plan, Mira AI Receptionist, single location, is $500 a month, or $6,000 a year. For 300 calls a month of 3 minutes each, Mira AI Receptionist, single location costs $500 a month, or $6,000 for twelve months at the same usage. Prices from mangomint.com, read Dec 27, 2026. Renewal prices can change.
 
 ### What do customers say about Mangomint Mira?
 
@@ -58,11 +58,11 @@ At 300 calls a month of about 3 minutes, the plan of Mangomint Mira that costs l
 
 ### Is Mangomint Mira or Zendiva cheaper?
 
-At 300 calls a month of about 3 minutes, Zendiva costs less: $314 a month against $500 for Mangomint Mira, on their published prices (read Dec 1, 2026 and Dec 23, 2026). At another volume the order can change. [Zendiva vs Mangomint Mira, side by side](https://aireceptionists.cc/compare/booking-pro-ai-vs-mangomint).
+At 300 calls a month of about 3 minutes, Zendiva costs less: $314 a month against $500 for Mangomint Mira, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Zendiva vs Mangomint Mira, side by side](https://aireceptionists.cc/compare/booking-pro-ai-vs-mangomint).
 
 ### Is Mangomint Mira or My AI Front Desk cheaper?
 
-At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $264 a month against $500 for Mangomint Mira, on their published prices (read Dec 1, 2026 and Nov 30, 2026). At another volume the order can change. [Mangomint Mira vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/mangomint-vs-my-ai-front-desk).
+At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $264 a month against $500 for Mangomint Mira, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Mangomint Mira vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/mangomint-vs-my-ai-front-desk).
 
 ### Does Mangomint Mira have a free trial?
 

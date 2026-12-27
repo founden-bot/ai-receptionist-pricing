@@ -1,6 +1,6 @@
 # How much does Marlie AI cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Marlie AI is an AI receptionist. Its lowest published plan is $49 a month with 250 minutes. An extra minute costs $0.35. 300 calls a month of about 3 minutes each come to $199 a month on Pro. Read on marlie.ai, Dec 23, 2026.
+**Short answer.** Marlie AI is an AI receptionist. Its lowest published plan is $49 a month with 250 minutes. An extra minute costs $0.35. 300 calls a month of about 3 minutes each come to $199 a month on Pro. Read on marlie.ai, Dec 27, 2026.
 
 ## Every plan
 
@@ -11,7 +11,7 @@
 | Pro | $199 | 1,000 minutes | $0.30 a minute |
 | Premium | $399 | 2,000 minutes | $0.25 a minute |
 
-Prices read on [its own page](https://marlie.ai/pricing), 2026-12-23.
+Prices read on [its own page](https://marlie.ai/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -44,7 +44,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Marlie AI cost a year?
 
-Marlie AI's lowest published plan, Basic, is $49 a month, or $588 a year. For 300 calls a month of 3 minutes each, Pro costs $199 a month, or $2,388 for twelve months at the same usage. Prices from marlie.ai, read Dec 23, 2026. Renewal prices can change.
+Marlie AI's lowest published plan, Basic, is $49 a month, or $588 a year. For 300 calls a month of 3 minutes each, Pro costs $199 a month, or $2,388 for twelve months at the same usage. Prices from marlie.ai, read Dec 27, 2026. Renewal prices can change.
 
 ### What do Marlie AI reviews say?
 
@@ -60,7 +60,7 @@ Marlie says your receptionist is made in 15 minutes, from your website and Googl
 
 ### Has Marlie AI raised its prices?
 
-No. Its lowest price is $49 a month (250 minutes), as on 2 dated copies of its pricing page from May 15 to Sep 7, 2026. Its plans cost the same today. From dated copies of marlie.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 23, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No. Its lowest price is $49 a month (250 minutes), as on 2 dated copies of its pricing page from May 15 to Sep 7, 2026. Its plans cost the same today. From dated copies of marlie.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is Marlie AI cheaper than other AI receptionists?
 
@@ -68,15 +68,15 @@ At 300 calls a month of about 3 minutes, the plan of Marlie AI that costs least 
 
 ### Is Marlie AI or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Marlie AI costs less: $199 a month against $409 for Frontivo.io, on their published prices (read Dec 23, 2026 and Dec 23, 2026). At another volume the order can change. [Frontivo.io vs Marlie AI, side by side](https://aireceptionists.cc/compare/frontivo-vs-marlie-ai).
+At 300 calls a month of about 3 minutes, Marlie AI costs less: $199 a month against $409 for Frontivo.io, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Frontivo.io vs Marlie AI, side by side](https://aireceptionists.cc/compare/frontivo-vs-marlie-ai).
 
 ### Is Marlie AI or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Marlie AI costs less: $199 a month against $632.50 for AgentZap, on their published prices (read Dec 23, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Marlie AI, side by side](https://aireceptionists.cc/compare/agentzap-vs-marlie-ai).
+At 300 calls a month of about 3 minutes, Marlie AI costs less: $199 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Marlie AI, side by side](https://aireceptionists.cc/compare/agentzap-vs-marlie-ai).
 
 ### Does Marlie AI have a promo code or discount?
 
-Marlie AI publishes no promo code, and we never guess one. What every new customer gets is a 14-day free trial, in its pricing page's words: "14-day free trial" (marlie.ai, read Dec 23, 2026). [Marlie AI promo code and 14-day free trial](https://aireceptionists.cc/receptionists/marlie-ai/promo-code).
+Marlie AI publishes no promo code, and we never guess one. What every new customer gets is a 14-day free trial, in its pricing page's words: "14-day free trial" (marlie.ai, read Dec 27, 2026). [Marlie AI promo code and 14-day free trial](https://aireceptionists.cc/receptionists/marlie-ai/promo-code).
 
 ### Does Marlie AI have a free trial?
 

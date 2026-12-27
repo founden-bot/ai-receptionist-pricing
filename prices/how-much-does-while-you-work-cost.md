@@ -46,11 +46,11 @@ At 300 calls a month of about 3 minutes, the plan of While You Work that costs l
 
 ### Is While You Work or Upfirst cheaper?
 
-At 300 calls a month of about 3 minutes, Upfirst costs less: $159.95 a month against $165 for While You Work, on their published prices (read Dec 24, 2026 and Nov 30, 2026). At another volume the order can change. [Upfirst vs While You Work, side by side](https://aireceptionists.cc/compare/upfirst-vs-while-you-work).
+At 300 calls a month of about 3 minutes, Upfirst costs less: $159.95 a month against $165 for While You Work, on their published prices (read Dec 24, 2026 and Dec 27, 2026). At another volume the order can change. [Upfirst vs While You Work, side by side](https://aireceptionists.cc/compare/upfirst-vs-while-you-work).
 
 ### Is While You Work or Dialzara cheaper?
 
-At 300 calls a month of about 3 minutes, While You Work costs less: $165 a month against $349 for Dialzara, on their published prices (read Dec 24, 2026 and Nov 30, 2026). At another volume the order can change. [Dialzara vs While You Work, side by side](https://aireceptionists.cc/compare/dialzara-vs-while-you-work).
+At 300 calls a month of about 3 minutes, While You Work costs less: $165 a month against $349 for Dialzara, on their published prices (read Dec 24, 2026 and Dec 27, 2026). At another volume the order can change. [Dialzara vs While You Work, side by side](https://aireceptionists.cc/compare/dialzara-vs-while-you-work).
 
 ### Does While You Work have a free trial?
 

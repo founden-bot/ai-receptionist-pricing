@@ -1,6 +1,6 @@
 # How much does Smith.ai cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Smith.ai is an AI receptionist backed by human receptionists. Its lowest published plan is $50 a month with 25 calls. An extra call costs $3.00. 300 calls a month of about 3 minutes each come to $500 a month on AI-first Pro (300 calls). Read on smith.ai, Dec 21, 2026.
+**Short answer.** Smith.ai is an AI receptionist backed by human receptionists. Its lowest published plan is $50 a month with 25 calls. An extra call costs $3.00. 300 calls a month of about 3 minutes each come to $500 a month on AI-first Pro (300 calls). Read on smith.ai, Dec 27, 2026.
 
 ## Every plan
 
@@ -15,7 +15,7 @@
 | AI-first Pro (300 calls) | $500 | 300 calls | $2.17 a call |
 | Hybrid (New Client Priority preset) | On request | Not stated | Not stated |
 
-Prices read on [its own page](https://smith.ai/pricing), 2026-12-21.
+Prices read on [its own page](https://smith.ai/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -40,7 +40,7 @@ The 2 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Smith.ai cost a year?
 
-Smith.ai's lowest published plan, AI-first Basic, is $50 a month, or $600 a year. For 300 calls a month of 3 minutes each, AI-first Pro (300 calls) costs $500 a month, or $6,000 for twelve months at the same usage. Prices from smith.ai, read Dec 21, 2026. Renewal prices can change.
+Smith.ai's lowest published plan, AI-first Basic, is $50 a month, or $600 a year. For 300 calls a month of 3 minutes each, AI-first Pro (300 calls) costs $500 a month, or $6,000 for twelve months at the same usage. Prices from smith.ai, read Dec 27, 2026. Renewal prices can change.
 
 ### Can I cancel Smith.ai?
 
@@ -52,7 +52,7 @@ Smith says its AI Receptionist is set up in about 15 minutes.
 
 ### Has Smith.ai raised its prices?
 
-No, it got cheaper. The lowest price of its AI receptionist was $95 a month (50 calls) on Nov 11, 2025 and is $50 a month (25 calls) today. A month of 300 calls of three minutes came to $615 then and comes to $500 now. A page that says Smith.ai starts at $95 gives an earlier price, last seen on its own page on May 18, 2026. From dated copies of smith.ai/pricing/ai-receptionist in the Common Crawl web archive and its prices as we read them on Dec 21, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No, it got cheaper. The lowest price of its AI receptionist was $95 a month (50 calls) on Nov 11, 2025 and is $50 a month (25 calls) today. A month of 300 calls of three minutes came to $615 then and comes to $500 now. A page that says Smith.ai starts at $95 gives an earlier price, last seen on its own page on May 18, 2026. From dated copies of smith.ai/pricing/ai-receptionist in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is Smith.ai cheaper than other AI receptionists?
 
@@ -60,11 +60,11 @@ At 300 calls a month of about 3 minutes, the plan of Smith.ai that costs least a
 
 ### Is Smith.ai or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Smith.ai costs less: $500 a month against $632.50 for AgentZap, on their published prices (read Dec 21, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Smith.ai, side by side](https://aireceptionists.cc/compare/agentzap-vs-smith-ai).
+At 300 calls a month of about 3 minutes, Smith.ai costs less: $500 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Smith.ai, side by side](https://aireceptionists.cc/compare/agentzap-vs-smith-ai).
 
 ### Is Smith.ai or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $500 for Smith.ai, on their published prices (read Dec 21, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Smith.ai, side by side](https://aireceptionists.cc/compare/ask-benny-vs-smith-ai).
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $500 for Smith.ai, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Smith.ai, side by side](https://aireceptionists.cc/compare/ask-benny-vs-smith-ai).
 
 ### Does Smith.ai have a free trial?
 

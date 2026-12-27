@@ -1,6 +1,6 @@
 # How much does Local Call AI cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Local Call AI is an AI receptionist. Its lowest published plan is $297 a month with 250 minutes. An extra minute costs $0.35. 300 calls a month of about 3 minutes each come to $524.50 a month on Standard. Read on getlocalcall.com, Nov 30, 2026.
+**Short answer.** Local Call AI is an AI receptionist. Its lowest published plan is $297 a month with 250 minutes. An extra minute costs $0.35. 300 calls a month of about 3 minutes each come to $524.50 a month on Standard. Read on getlocalcall.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Connected | $497 | 500 minutes | $0.35 a minute |
 | Concierge | $750 | 1,000 minutes | $0.35 a minute |
 
-Prices read on [its own page](https://getlocalcall.com/pricing), 2026-11-30.
+Prices read on [its own page](https://getlocalcall.com/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -44,7 +44,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Local Call AI cost a year?
 
-Local Call AI's lowest published plan, Standard, is $297 a month, or $3,564 a year. For 300 calls a month of 3 minutes each, Standard costs $524.50 a month, or $6,294 for twelve months at the same usage. Prices from getlocalcall.com, read Nov 30, 2026. Renewal prices can change.
+Local Call AI's lowest published plan, Standard, is $297 a month, or $3,564 a year. For 300 calls a month of 3 minutes each, Standard costs $524.50 a month, or $6,294 for twelve months at the same usage. Prices from getlocalcall.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Is Local Call AI cheaper than other AI receptionists?
 
@@ -52,11 +52,11 @@ At 300 calls a month of about 3 minutes, the plan of Local Call AI that costs le
 
 ### Is Local Call AI or Upfirst cheaper?
 
-At 300 calls a month of about 3 minutes, Upfirst costs less: $159.95 a month against $524.50 for Local Call AI, on their published prices (read Nov 30, 2026 and Nov 30, 2026). At another volume the order can change. [Local Call AI vs Upfirst, side by side](https://aireceptionists.cc/compare/local-call-ai-vs-upfirst).
+At 300 calls a month of about 3 minutes, Upfirst costs less: $159.95 a month against $524.50 for Local Call AI, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Local Call AI vs Upfirst, side by side](https://aireceptionists.cc/compare/local-call-ai-vs-upfirst).
 
 ### Is Local Call AI or RingReady cheaper?
 
-At 300 calls a month of about 3 minutes, RingReady costs less: $39 a month against $524.50 for Local Call AI, on their published prices (read Nov 30, 2026 and Dec 25, 2026). At another volume the order can change. [Local Call AI vs RingReady, side by side](https://aireceptionists.cc/compare/local-call-ai-vs-ringready).
+At 300 calls a month of about 3 minutes, RingReady costs less: $39 a month against $524.50 for Local Call AI, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Local Call AI vs RingReady, side by side](https://aireceptionists.cc/compare/local-call-ai-vs-ringready).
 
 ### Does Local Call AI have a free trial?
 

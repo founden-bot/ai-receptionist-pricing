@@ -40,11 +40,11 @@ At 300 calls a month of about 3 minutes, the plan of Lace AI that costs least at
 
 ### Is Lace AI or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, AgentZap costs less: $632.50 a month against $891 for Lace AI, on their published prices (read Dec 20, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Lace AI, side by side](https://aireceptionists.cc/compare/agentzap-vs-lace-ai).
+At 300 calls a month of about 3 minutes, AgentZap costs less: $632.50 a month against $891 for Lace AI, on their published prices (read Dec 20, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Lace AI, side by side](https://aireceptionists.cc/compare/agentzap-vs-lace-ai).
 
 ### Is Lace AI or AutomateNexus Voice cheaper?
 
-At 300 calls a month of about 3 minutes, AutomateNexus Voice costs less: $89 a month against $891 for Lace AI, on their published prices (read Dec 20, 2026 and Dec 23, 2026). At another volume the order can change. [AutomateNexus Voice vs Lace AI, side by side](https://aireceptionists.cc/compare/automatenexus-voice-vs-lace-ai).
+At 300 calls a month of about 3 minutes, AutomateNexus Voice costs less: $89 a month against $891 for Lace AI, on their published prices (read Dec 20, 2026 and Dec 27, 2026). At another volume the order can change. [AutomateNexus Voice vs Lace AI, side by side](https://aireceptionists.cc/compare/automatenexus-voice-vs-lace-ai).
 
 ### Does Lace AI have a free trial?
 

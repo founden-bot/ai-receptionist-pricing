@@ -1,6 +1,6 @@
 # How much does Clara cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Clara is an AI receptionist. Its lowest published plan is $39.99 a month. 300 calls a month of about 3 minutes each come to $39.99 a month on Clara before extras. Billed on top: Extra logins cost $29 a month each, on Clara Pro only. Read on heyitsclara.com, Dec 22, 2026.
+**Short answer.** Clara is an AI receptionist. Its lowest published plan is $39.99 a month. 300 calls a month of about 3 minutes each come to $39.99 a month on Clara before extras. Billed on top: Extra logins cost $29 a month each, on Clara Pro only. Read on heyitsclara.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -9,7 +9,7 @@
 | Clara | $39.99 | No limit | None |
 | Clara Pro | $69.99 | No limit | None |
 
-Prices read on [its own page](https://heyitsclara.com/us/pricing/), 2026-12-22.
+Prices read on [its own page](https://heyitsclara.com/us/pricing/), 2026-12-27.
 
 ## What a real month comes to
 
@@ -39,7 +39,7 @@ The 2 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Clara cost a year?
 
-Clara's lowest published plan, Clara, is $39.99 a month, or $479.88 a year. With annual billing it is $33.25 a month, or $399 a year. For 300 calls a month of 3 minutes each, Clara costs $39.99 a month, or $479.88 for twelve months at the same usage before extras. Prices from heyitsclara.com, read Dec 22, 2026. Renewal prices can change.
+Clara's lowest published plan, Clara, is $39.99 a month, or $479.88 a year. With annual billing it is $33.25 a month, or $399 a year. For 300 calls a month of 3 minutes each, Clara costs $39.99 a month, or $479.88 for twelve months at the same usage before extras. Prices from heyitsclara.com, read Dec 27, 2026. Renewal prices can change.
 
 ### What do customers say about Clara?
 
@@ -51,11 +51,11 @@ At 300 calls a month of about 3 minutes, the plan of Clara that costs least at t
 
 ### Is Clara or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Clara costs less: $39.99 a month against $409 for Frontivo.io, on their published prices (read Dec 22, 2026 and Dec 23, 2026). At another volume the order can change. [Clara vs Frontivo.io, side by side](https://aireceptionists.cc/compare/clara-vs-frontivo).
+At 300 calls a month of about 3 minutes, Clara costs less: $39.99 a month against $409 for Frontivo.io, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Clara vs Frontivo.io, side by side](https://aireceptionists.cc/compare/clara-vs-frontivo).
 
 ### Is Clara or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Clara costs less: $39.99 a month against $160 for Ask Benny, on their published prices (read Dec 22, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Clara, side by side](https://aireceptionists.cc/compare/ask-benny-vs-clara).
+At 300 calls a month of about 3 minutes, Clara costs less: $39.99 a month against $160 for Ask Benny, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Clara, side by side](https://aireceptionists.cc/compare/ask-benny-vs-clara).
 
 ### Does Clara have a free trial?
 

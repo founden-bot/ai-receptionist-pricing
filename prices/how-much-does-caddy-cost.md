@@ -35,7 +35,7 @@ At 300 calls a month of about 3 minutes, the plan of Caddy that costs least at t
 
 ### Is Caddy or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Caddy costs less: $19.99 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Caddy, side by side](https://aireceptionists.cc/compare/agentzap-vs-caddy).
+At 300 calls a month of about 3 minutes, Caddy costs less: $19.99 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Caddy, side by side](https://aireceptionists.cc/compare/agentzap-vs-caddy).
 
 ### Is Caddy or Aira cheaper?
 

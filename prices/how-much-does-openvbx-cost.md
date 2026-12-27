@@ -1,6 +1,6 @@
 # How much does OpenVBX cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** OpenVBX is a business phone system with an AI receptionist add-on. Its lowest published plan is $249 a month. 300 calls a month of about 3 minutes each come to $249 a month on AI Ultimate before extras. Billed on top: Plus the calls themselves, billed to your own Twilio, Plivo or Telnyx account at its rates. Read on openvbx.app, Dec 13, 2026.
+**Short answer.** OpenVBX is a business phone system with an AI receptionist add-on. Its lowest published plan is $249 a month. 300 calls a month of about 3 minutes each come to $249 a month on AI Ultimate before extras. Billed on top: Plus the calls themselves, billed to your own Twilio, Plivo or Telnyx account at its rates. Read on openvbx.app, Dec 27, 2026.
 
 ## Every plan
 
@@ -8,7 +8,7 @@
 | --- | ---: | --- | --- |
 | AI Ultimate | $249 | No limit | None |
 
-Prices read on [its own page](https://openvbx.app/pricing/), 2026-12-13.
+Prices read on [its own page](https://openvbx.app/pricing/), 2026-12-27.
 
 ## What a real month comes to
 
@@ -36,7 +36,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does OpenVBX cost a year?
 
-OpenVBX's lowest published plan, AI Ultimate, is $249 a month, or $2,988 a year. For 300 calls a month of 3 minutes each, AI Ultimate costs $249 a month, or $2,988 for twelve months at the same usage before extras. Prices from openvbx.app, read Dec 13, 2026. Renewal prices can change.
+OpenVBX's lowest published plan, AI Ultimate, is $249 a month, or $2,988 a year. For 300 calls a month of 3 minutes each, AI Ultimate costs $249 a month, or $2,988 for twelve months at the same usage before extras. Prices from openvbx.app, read Dec 27, 2026. Renewal prices can change.
 
 ### Is OpenVBX cheaper than other AI receptionists?
 
@@ -44,11 +44,11 @@ At 300 calls a month of about 3 minutes, the plan of OpenVBX that costs least at
 
 ### Is OpenVBX or Aira cheaper?
 
-At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $249 for OpenVBX, on their published prices (read Dec 13, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs OpenVBX, side by side](https://aireceptionists.cc/compare/aira-vs-openvbx).
+At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $249 for OpenVBX, on their published prices (read Dec 27, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs OpenVBX, side by side](https://aireceptionists.cc/compare/aira-vs-openvbx).
 
 ### Is OpenVBX or CloudTalk AI Receptionist cheaper?
 
-At 300 calls a month of about 3 minutes, CloudTalk AI Receptionist costs less: $239 a month against $249 for OpenVBX, on their published prices (read Dec 13, 2026 and Dec 24, 2026). At another volume the order can change. [CloudTalk AI Receptionist vs OpenVBX, side by side](https://aireceptionists.cc/compare/cloudtalk-vs-openvbx).
+At 300 calls a month of about 3 minutes, CloudTalk AI Receptionist costs less: $239 a month against $249 for OpenVBX, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [CloudTalk AI Receptionist vs OpenVBX, side by side](https://aireceptionists.cc/compare/cloudtalk-vs-openvbx).
 
 ### Does OpenVBX have a free trial?
 

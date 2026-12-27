@@ -1,6 +1,6 @@
 # How much does Mitra cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Mitra is an AI receptionist. Its lowest published plan is $30 a month with 150 minutes. 300 calls a month of about 3 minutes each come to up to $300 a month on Mitra Prime. Read on getmitra.com, Dec 24, 2026.
+**Short answer.** Mitra is an AI receptionist. Its lowest published plan is $30 a month with 150 minutes. 300 calls a month of about 3 minutes each come to up to $300 a month on Mitra Prime. Read on getmitra.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Mitra Premier | $90 | 450 minutes | Not stated |
 | Mitra Prime | $300 | 1,500 minutes | Not stated |
 
-Prices read on [its own page](https://www.getmitra.com/pricing), 2026-12-24.
+Prices read on [its own page](https://www.getmitra.com/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -37,7 +37,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Mitra cost a year?
 
-Mitra's lowest published plan, Mitra Pro, is $30 a month, or $360 a year. With annual billing it is $25 a month, or $300 a year. For 300 calls a month of 3 minutes each, Mitra Prime costs $300 a month, or $3,600 for twelve months at the same usage. A lower tier may cost less, depending on its unpublished overage rate. Prices from getmitra.com, read Dec 24, 2026. Renewal prices can change.
+Mitra's lowest published plan, Mitra Pro, is $30 a month, or $360 a year. With annual billing it is $25 a month, or $300 a year. For 300 calls a month of 3 minutes each, Mitra Prime costs $300 a month, or $3,600 for twelve months at the same usage. A lower tier may cost less, depending on its unpublished overage rate. Prices from getmitra.com, read Dec 27, 2026. Renewal prices can change.
 
 ### What do customers say about Mitra?
 

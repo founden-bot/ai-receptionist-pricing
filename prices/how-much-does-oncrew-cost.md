@@ -1,6 +1,6 @@
 # How much does OnCrew cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** OnCrew is an AI receptionist. Its lowest published plan is $49 a month with 250 minutes. An extra minute costs $0.49. 300 calls a month of about 3 minutes each come to $149 a month on Pro. Read on oncrew.ai, Dec 24, 2026.
+**Short answer.** OnCrew is an AI receptionist. Its lowest published plan is $49 a month with 250 minutes. An extra minute costs $0.49. 300 calls a month of about 3 minutes each come to $149 a month on Pro. Read on oncrew.ai, Dec 27, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Pro | $149 | 1,000 minutes | $0.39 a minute |
 | Business | $349 | 2,500 minutes | $0.29 a minute |
 
-Prices read on [its own page](https://oncrew.ai/), 2026-12-24.
+Prices read on [its own page](https://oncrew.ai/), 2026-12-27.
 
 ## What a real month comes to
 
@@ -38,7 +38,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does OnCrew cost a year?
 
-OnCrew's lowest published plan, Starter, is $49 a month, or $588 a year. With annual billing it is $41 a month, or $492 a year. For 300 calls a month of 3 minutes each, Pro costs $149 a month, or $1,788 for twelve months at the same usage. Prices from oncrew.ai, read Dec 24, 2026. Renewal prices can change.
+OnCrew's lowest published plan, Starter, is $49 a month, or $588 a year. With annual billing it is $41 a month, or $492 a year. For 300 calls a month of 3 minutes each, Pro costs $149 a month, or $1,788 for twelve months at the same usage. Prices from oncrew.ai, read Dec 27, 2026. Renewal prices can change.
 
 ### Can I cancel OnCrew?
 
@@ -50,7 +50,7 @@ OnCrew says setting up the line yourself takes about 2 minutes.
 
 ### Has OnCrew raised its prices?
 
-Its plans changed. The prices have not moved, but it counted calls until the summer and counts minutes now. Its lowest price is still $49 a month: it held 100 calls on Jun 14, 2026 and holds 250 minutes today. From dated copies of oncrew.ai in the Common Crawl web archive and its prices as we read them on Dec 24, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+Its plans changed. The prices have not moved, but it counted calls until the summer and counts minutes now. Its lowest price is still $49 a month: it held 100 calls on Jun 14, 2026 and holds 250 minutes today. From dated copies of oncrew.ai in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is OnCrew cheaper than other AI receptionists?
 
@@ -58,11 +58,11 @@ At 300 calls a month of about 3 minutes, the plan of OnCrew that costs least at 
 
 ### Is OnCrew or CallSetter AI cheaper?
 
-At 300 calls a month of about 3 minutes, OnCrew costs less: $149 a month against $587 for CallSetter AI, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [CallSetter AI vs OnCrew, side by side](https://aireceptionists.cc/compare/callsetter-ai-vs-oncrew).
+At 300 calls a month of about 3 minutes, OnCrew costs less: $149 a month against $587 for CallSetter AI, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [CallSetter AI vs OnCrew, side by side](https://aireceptionists.cc/compare/callsetter-ai-vs-oncrew).
 
 ### Is OnCrew or Marlie AI cheaper?
 
-At 300 calls a month of about 3 minutes, OnCrew costs less: $149 a month against $199 for Marlie AI, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [Marlie AI vs OnCrew, side by side](https://aireceptionists.cc/compare/marlie-ai-vs-oncrew).
+At 300 calls a month of about 3 minutes, OnCrew costs less: $149 a month against $199 for Marlie AI, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Marlie AI vs OnCrew, side by side](https://aireceptionists.cc/compare/marlie-ai-vs-oncrew).
 
 ### Does OnCrew have a promo code or discount?
 

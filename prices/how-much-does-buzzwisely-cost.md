@@ -1,6 +1,6 @@
 # How much does BuzzWisely cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** BuzzWisely is an AI receptionist. Its lowest published plan is $289 a month with 775 minutes. 300 calls a month of about 3 minutes each come to up to $389 a month on Honey. Read on buzzwisely.com, Dec 11, 2026.
+**Short answer.** BuzzWisely is an AI receptionist. Its lowest published plan is $289 a month with 775 minutes. 300 calls a month of about 3 minutes each come to up to $389 a month on Honey. Read on buzzwisely.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Honey | $389 | 1,200 minutes | Not stated |
 | Enterprise | On request | Pooled minutes shared across every location | Not stated |
 
-Prices read on [its own page](https://buzzwisely.com/pricing/), 2026-12-11.
+Prices read on [its own page](https://buzzwisely.com/pricing/), 2026-12-27.
 
 ## What a real month comes to
 
@@ -37,11 +37,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does BuzzWisely cost a year?
 
-BuzzWisely's lowest published plan, Nectar, is $289 a month, or $3,468 a year. For 300 calls a month of 3 minutes each, Honey costs $389 a month, or $4,668 for twelve months at the same usage. A lower tier may cost less, depending on its unpublished overage rate. Prices from buzzwisely.com, read Dec 11, 2026. Renewal prices can change.
+BuzzWisely's lowest published plan, Nectar, is $289 a month, or $3,468 a year. For 300 calls a month of 3 minutes each, Honey costs $389 a month, or $4,668 for twelve months at the same usage. A lower tier may cost less, depending on its unpublished overage rate. Prices from buzzwisely.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Has BuzzWisely raised its prices?
 
-Its plans changed. The $99 plan for one-person businesses is gone. Its lowest price was $99 a month (200 minutes) on Aug 13, 2026 and is $289 a month (775 minutes) today. A page that says BuzzWisely starts at $99 gives an earlier price, last seen on its own page on Aug 13, 2026. From dated copies of buzzwisely.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 11, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+Its plans changed. The $99 plan for one-person businesses is gone. Its lowest price was $99 a month (200 minutes) on Aug 13, 2026 and is $289 a month (775 minutes) today. A page that says BuzzWisely starts at $99 gives an earlier price, last seen on its own page on Aug 13, 2026. From dated copies of buzzwisely.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Does BuzzWisely have a free trial?
 

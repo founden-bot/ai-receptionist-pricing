@@ -1,6 +1,6 @@
 # How much does Futuro AI cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Futuro AI is an AI receptionist. Its lowest published plan is $200 a month. 300 calls a month of about 3 minutes each come to $200 a month on Small Business before extras. Billed on top: $200 is where its prices start; the integrations you need decide the rest, up to $1,000. Read on futurocorp.com, Dec 24, 2026.
+**Short answer.** Futuro AI is an AI receptionist. Its lowest published plan is $200 a month. 300 calls a month of about 3 minutes each come to $200 a month on Small Business before extras. Billed on top: $200 is where its prices start; the integrations you need decide the rest, up to $1,000. Read on futurocorp.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -8,7 +8,7 @@
 | --- | ---: | --- | --- |
 | Small Business | $200 | No limit | None |
 
-Prices read on [its own page](https://www.futurocorp.com/pricing), 2026-12-24.
+Prices read on [its own page](https://www.futurocorp.com/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -36,7 +36,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Futuro AI cost a year?
 
-Futuro AI's lowest published plan, Small Business, is $200 a month, or $2,400 a year. For 300 calls a month of 3 minutes each, Small Business costs $200 a month, or $2,400 for twelve months at the same usage before extras. Prices from futurocorp.com, read Dec 24, 2026. Renewal prices can change.
+Futuro AI's lowest published plan, Small Business, is $200 a month, or $2,400 a year. For 300 calls a month of 3 minutes each, Small Business costs $200 a month, or $2,400 for twelve months at the same usage before extras. Prices from futurocorp.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Is Futuro AI cheaper than other AI receptionists?
 
@@ -44,11 +44,11 @@ At 300 calls a month of about 3 minutes, the plan of Futuro AI that costs least 
 
 ### Is Futuro AI or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Futuro AI costs less: $200 a month against $409 for Frontivo.io, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [Frontivo.io vs Futuro AI, side by side](https://aireceptionists.cc/compare/frontivo-vs-futuro).
+At 300 calls a month of about 3 minutes, Futuro AI costs less: $200 a month against $409 for Frontivo.io, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Frontivo.io vs Futuro AI, side by side](https://aireceptionists.cc/compare/frontivo-vs-futuro).
 
 ### Is Futuro AI or Hailey cheaper?
 
-At 300 calls a month of about 3 minutes, Futuro AI costs less: $200 a month against $299 for Hailey, on their published prices (read Dec 24, 2026 and Dec 24, 2026). At another volume the order can change. [Futuro AI vs Hailey, side by side](https://aireceptionists.cc/compare/futuro-vs-hailey).
+At 300 calls a month of about 3 minutes, Futuro AI costs less: $200 a month against $299 for Hailey, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Futuro AI vs Hailey, side by side](https://aireceptionists.cc/compare/futuro-vs-hailey).
 
 ### Does Futuro AI have a free trial?
 

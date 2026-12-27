@@ -1,6 +1,6 @@
 # How much does Reception cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Reception is an AI receptionist. Its lowest published plan is $29 a month with 75 minutes. An extra minute costs $0.40. 300 calls a month of about 3 minutes each come to $199 a month on Premium. Read on reception.ai, Dec 24, 2026. On our identical test call it scored 88 of 100.
+**Short answer.** Reception is an AI receptionist. Its lowest published plan is $29 a month with 75 minutes. An extra minute costs $0.40. 300 calls a month of about 3 minutes each come to $199 a month on Premium. Read on reception.ai, Dec 27, 2026. On our identical test call it scored 88 of 100.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Plus | $79 | 275 minutes | $0.32 a minute |
 | Premium | $199 | 1,000 minutes | $0.22 a minute |
 
-Prices read on [its own page](https://www.reception.ai/pricing), 2026-12-24.
+Prices read on [its own page](https://www.reception.ai/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -38,7 +38,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Reception cost a year?
 
-Reception's lowest published plan, Basic, is $29 a month, or $348 a year. With annual billing it is $24 a month, or $288 a year. For 300 calls a month of 3 minutes each, Premium costs $199 a month, or $2,388 for twelve months at the same usage. Prices from reception.ai, read Dec 24, 2026. Renewal prices can change.
+Reception's lowest published plan, Basic, is $29 a month, or $348 a year. With annual billing it is $24 a month, or $288 a year. For 300 calls a month of 3 minutes each, Premium costs $199 a month, or $2,388 for twelve months at the same usage. Prices from reception.ai, read Dec 27, 2026. Renewal prices can change.
 
 ### Is Reception cheaper than other AI receptionists?
 
@@ -46,11 +46,11 @@ At 300 calls a month of about 3 minutes, the plan of Reception that costs least 
 
 ### Is Reception or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Reception costs less: $199 a month against $632.50 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Reception, side by side](https://aireceptionists.cc/compare/agentzap-vs-reception-ai).
+At 300 calls a month of about 3 minutes, Reception costs less: $199 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Reception, side by side](https://aireceptionists.cc/compare/agentzap-vs-reception-ai).
 
 ### Is Reception or Call Agent AI cheaper?
 
-At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $199 for Reception, on their published prices (read Dec 24, 2026 and Dec 8, 2026). At another volume the order can change. [Call Agent AI vs Reception, side by side](https://aireceptionists.cc/compare/callagentai-vs-reception-ai).
+At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $199 for Reception, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Call Agent AI vs Reception, side by side](https://aireceptionists.cc/compare/callagentai-vs-reception-ai).
 
 ### Does Reception have a free trial?
 

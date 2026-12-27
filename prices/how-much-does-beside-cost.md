@@ -1,6 +1,6 @@
 # How much does Beside cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Beside is a business phone system with an AI receptionist add-on. Its lowest published plan is $199 a month. 300 calls a month of about 3 minutes each come to $199 a month on Beside Pro. Read on help.beside.com, Dec 24, 2026.
+**Short answer.** Beside is a business phone system with an AI receptionist add-on. Its lowest published plan is $199 a month. 300 calls a month of about 3 minutes each come to $199 a month on Beside Pro. Read on help.beside.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -8,7 +8,7 @@
 | --- | ---: | --- | --- |
 | Beside Pro | $199 | No limit | None |
 
-Prices read on [its own page](https://help.beside.com/en/articles/10509427-beside-plans-and-pricing), 2026-12-24.
+Prices read on [its own page](https://help.beside.com/en/articles/10509427-beside-plans-and-pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -36,7 +36,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Beside cost a year?
 
-Beside's lowest published plan, Beside Pro, is $199 a month, or $2,388 a year. For 300 calls a month of 3 minutes each, Beside Pro costs $199 a month, or $2,388 for twelve months at the same usage. Prices from help.beside.com, read Dec 24, 2026. Renewal prices can change.
+Beside's lowest published plan, Beside Pro, is $199 a month, or $2,388 a year. For 300 calls a month of 3 minutes each, Beside Pro costs $199 a month, or $2,388 for twelve months at the same usage. Prices from help.beside.com, read Dec 27, 2026. Renewal prices can change.
 
 ### What do customers say about Beside?
 
@@ -48,11 +48,11 @@ At 300 calls a month of about 3 minutes, the plan of Beside that costs least at 
 
 ### Is Beside or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Beside costs less: $199 a month against $632.50 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Beside, side by side](https://aireceptionists.cc/compare/agentzap-vs-beside).
+At 300 calls a month of about 3 minutes, Beside costs less: $199 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Beside, side by side](https://aireceptionists.cc/compare/agentzap-vs-beside).
 
 ### Is Beside or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $199 for Beside, on their published prices (read Dec 24, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Beside, side by side](https://aireceptionists.cc/compare/ask-benny-vs-beside).
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $199 for Beside, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Beside, side by side](https://aireceptionists.cc/compare/ask-benny-vs-beside).
 
 ### Does Beside have a free trial?
 

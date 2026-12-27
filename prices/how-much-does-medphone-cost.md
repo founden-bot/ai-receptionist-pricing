@@ -1,6 +1,6 @@
 # How much does MedPhone cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** MedPhone is an AI receptionist. Its lowest published plan is $150 a month with 500 minutes. An extra minute costs $0.30. 300 calls a month of about 3 minutes each come to $270 a month on Starter. Read on medphone.ai, Dec 24, 2026.
+**Short answer.** MedPhone is an AI receptionist. Its lowest published plan is $150 a month with 500 minutes. An extra minute costs $0.30. 300 calls a month of about 3 minutes each come to $270 a month on Starter. Read on medphone.ai, Dec 27, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Growth | $960 | 4,000 minutes | $0.24 a minute |
 | Scale | $3,700 | 20,000 minutes | $0.185 a minute |
 
-Prices read on [its own page](https://medphone.ai/), 2026-12-24.
+Prices read on [its own page](https://medphone.ai/), 2026-12-27.
 
 ## What a real month comes to
 
@@ -38,7 +38,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does MedPhone cost a year?
 
-MedPhone's lowest published plan, Starter, is $150 a month, or $1,800 a year. For 300 calls a month of 3 minutes each, Starter costs $270 a month, or $3,240 for twelve months at the same usage. Prices from medphone.ai, read Dec 24, 2026. Renewal prices can change.
+MedPhone's lowest published plan, Starter, is $150 a month, or $1,800 a year. For 300 calls a month of 3 minutes each, Starter costs $270 a month, or $3,240 for twelve months at the same usage. Prices from medphone.ai, read Dec 27, 2026. Renewal prices can change.
 
 ### Is MedPhone cheaper than other AI receptionists?
 
@@ -46,11 +46,11 @@ At 300 calls a month of about 3 minutes, the plan of MedPhone that costs least a
 
 ### Is MedPhone or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, MedPhone costs less: $270 a month against $632.50 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs MedPhone, side by side](https://aireceptionists.cc/compare/agentzap-vs-medphone).
+At 300 calls a month of about 3 minutes, MedPhone costs less: $270 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs MedPhone, side by side](https://aireceptionists.cc/compare/agentzap-vs-medphone).
 
 ### Is MedPhone or AI Phone 360 cheaper?
 
-At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266.24 a month against $270 for MedPhone, on their published prices (read Dec 24, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs MedPhone, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-medphone).
+At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266.24 a month against $270 for MedPhone, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AI Phone 360 vs MedPhone, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-medphone).
 
 ### Does MedPhone have a free trial?
 

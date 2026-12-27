@@ -62,7 +62,7 @@ At 300 calls a month of about 3 minutes, the plan of CallRail Voice Assist that 
 
 ### Is CallRail Voice Assist or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, CallRail Voice Assist costs less: $345 a month against $632.50 for AgentZap, on their published prices (read Dec 25, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs CallRail Voice Assist, side by side](https://aireceptionists.cc/compare/agentzap-vs-callrail).
+At 300 calls a month of about 3 minutes, CallRail Voice Assist costs less: $345 a month against $632.50 for AgentZap, on their published prices (read Dec 25, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs CallRail Voice Assist, side by side](https://aireceptionists.cc/compare/agentzap-vs-callrail).
 
 ### Is CallRail Voice Assist or Aira cheaper?
 

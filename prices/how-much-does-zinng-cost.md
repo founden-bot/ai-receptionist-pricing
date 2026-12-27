@@ -53,7 +53,7 @@ At 300 calls a month of about 3 minutes, the plan of Zinng that costs least at t
 
 ### Is Zinng or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Zinng costs less: $133 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Zinng, side by side](https://aireceptionists.cc/compare/agentzap-vs-zinng).
+At 300 calls a month of about 3 minutes, Zinng costs less: $133 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Zinng, side by side](https://aireceptionists.cc/compare/agentzap-vs-zinng).
 
 ### Is Zinng or Ask Benny cheaper?
 

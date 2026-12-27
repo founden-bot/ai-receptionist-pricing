@@ -1,6 +1,6 @@
 # How much does Alayic cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Alayic is an AI receptionist. Its lowest published plan is $3 a month. An extra minute costs $0.45. 300 calls a month of about 3 minutes each come to $246 a month on Growth. Read on alayic.com, Dec 12, 2026.
+**Short answer.** Alayic is an AI receptionist. Its lowest published plan is $3 a month. An extra minute costs $0.45. 300 calls a month of about 3 minutes each come to $246 a month on Growth. Read on alayic.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Growth | $114 | 300 minutes | $0.22 a minute |
 | Scale | $254 | 700 minutes | $0.13 a minute |
 
-Prices read on [its own page](https://www.alayic.com/pricing-for-ai-voice-agents), 2026-12-12.
+Prices read on [its own page](https://www.alayic.com/pricing-for-ai-voice-agents), 2026-12-27.
 
 ## What a real month comes to
 
@@ -38,7 +38,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Alayic cost a year?
 
-Alayic's lowest published plan, Pay As You Go, is $3 a month, or $36 a year. For 300 calls a month of 3 minutes each, Growth costs $246 a month, or $2,952 for twelve months at the same usage. Prices from alayic.com, read Dec 12, 2026. Renewal prices can change.
+Alayic's lowest published plan, Pay As You Go, is $3 a month, or $36 a year. For 300 calls a month of 3 minutes each, Growth costs $246 a month, or $2,952 for twelve months at the same usage. Prices from alayic.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Is Alayic cheaper than other AI receptionists?
 
@@ -46,11 +46,11 @@ At 300 calls a month of about 3 minutes, the plan of Alayic that costs least at 
 
 ### Is Alayic or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Alayic costs less: $246 a month against $632.50 for AgentZap, on their published prices (read Dec 12, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Alayic, side by side](https://aireceptionists.cc/compare/agentzap-vs-alayic).
+At 300 calls a month of about 3 minutes, Alayic costs less: $246 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Alayic, side by side](https://aireceptionists.cc/compare/agentzap-vs-alayic).
 
 ### Is Alayic or Aira cheaper?
 
-At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $246 for Alayic, on their published prices (read Dec 12, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs Alayic, side by side](https://aireceptionists.cc/compare/aira-vs-alayic).
+At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $246 for Alayic, on their published prices (read Dec 27, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs Alayic, side by side](https://aireceptionists.cc/compare/aira-vs-alayic).
 
 ### Does Alayic have a free trial?
 

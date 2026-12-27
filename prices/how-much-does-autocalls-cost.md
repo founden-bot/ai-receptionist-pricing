@@ -1,6 +1,6 @@
 # How much does Autocalls cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Autocalls is a platform for building your own AI voice agent. Its lowest published plan is $34 a month with 120 minutes. An extra minute costs $0.20. 300 calls a month of about 3 minutes each come to $161 a month on Pro before extras. Billed on top: Plus a phone number from $3.99 a month, or your own number at no charge. Read on autocalls.ai, Dec 24, 2026.
+**Short answer.** Autocalls is a platform for building your own AI voice agent. Its lowest published plan is $34 a month with 120 minutes. An extra minute costs $0.20. 300 calls a month of about 3 minutes each come to $161 a month on Pro before extras. Billed on top: Plus a phone number from $3.99 a month, or your own number at no charge. Read on autocalls.ai, Dec 27, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Pro | $129 | 700 minutes | $0.16 a minute |
 | Agency | $249 | 1,700 minutes | $0.09 a minute |
 
-Prices read on [its own page](https://autocalls.ai/pricing), 2026-12-24.
+Prices read on [its own page](https://autocalls.ai/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -42,7 +42,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Autocalls cost a year?
 
-Autocalls' lowest published plan, Starter, is $34 a month, or $408 a year. For 300 calls a month of 3 minutes each, Pro costs $161 a month, or $1,932 for twelve months at the same usage before extras. Prices from autocalls.ai, read Dec 24, 2026. Renewal prices can change.
+Autocalls' lowest published plan, Starter, is $34 a month, or $408 a year. For 300 calls a month of 3 minutes each, Pro costs $161 a month, or $1,932 for twelve months at the same usage before extras. Prices from autocalls.ai, read Dec 27, 2026. Renewal prices can change.
 
 ### Is Autocalls cheaper than other AI receptionists?
 
@@ -50,11 +50,11 @@ At 300 calls a month of about 3 minutes, the plan of Autocalls that costs least 
 
 ### Is Autocalls or Bland AI cheaper?
 
-At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $161 for Autocalls, on their published prices (read Dec 24, 2026 and Dec 24, 2026). At another volume the order can change. [Autocalls vs Bland AI, side by side](https://aireceptionists.cc/compare/autocalls-vs-bland-ai).
+At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $161 for Autocalls, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Autocalls vs Bland AI, side by side](https://aireceptionists.cc/compare/autocalls-vs-bland-ai).
 
 ### Is Autocalls or Call Agent AI cheaper?
 
-At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $161 for Autocalls, on their published prices (read Dec 24, 2026 and Dec 8, 2026). At another volume the order can change. [Autocalls vs Call Agent AI, side by side](https://aireceptionists.cc/compare/autocalls-vs-callagentai).
+At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $161 for Autocalls, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Autocalls vs Call Agent AI, side by side](https://aireceptionists.cc/compare/autocalls-vs-callagentai).
 
 ### Does Autocalls have a free trial?
 

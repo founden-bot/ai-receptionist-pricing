@@ -1,6 +1,6 @@
 # How much does MairyAI cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** MairyAI is an AI receptionist. Its lowest published plan is $199 a month with 500 minutes. An extra minute costs $0.45. 300 calls a month of about 3 minutes each come to $379 a month on Starter. Read on mairyai.com, Dec 23, 2026.
+**Short answer.** MairyAI is an AI receptionist. Its lowest published plan is $199 a month with 500 minutes. An extra minute costs $0.45. 300 calls a month of about 3 minutes each come to $379 a month on Starter. Read on mairyai.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Premium | $499 | 1,500 minutes | $0.40 a minute |
 | Pro | $1,499 | 5,000 minutes | $0.35 a minute |
 
-Prices read on [its own page](https://mairyai.com/pricing), 2026-12-23.
+Prices read on [its own page](https://mairyai.com/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -38,7 +38,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does MairyAI cost a year?
 
-MairyAI's lowest published plan, Starter, is $199 a month, or $2,388 a year. For 300 calls a month of 3 minutes each, Starter costs $379 a month, or $4,548 for twelve months at the same usage. Prices from mairyai.com, read Dec 23, 2026. Renewal prices can change.
+MairyAI's lowest published plan, Starter, is $199 a month, or $2,388 a year. For 300 calls a month of 3 minutes each, Starter costs $379 a month, or $4,548 for twelve months at the same usage. Prices from mairyai.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Can I cancel MairyAI?
 
@@ -54,11 +54,11 @@ At 300 calls a month of about 3 minutes, the plan of MairyAI that costs least at
 
 ### Is MairyAI or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, MairyAI costs less: $379 a month against $632.50 for AgentZap, on their published prices (read Dec 23, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs MairyAI, side by side](https://aireceptionists.cc/compare/agentzap-vs-mairyai).
+At 300 calls a month of about 3 minutes, MairyAI costs less: $379 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs MairyAI, side by side](https://aireceptionists.cc/compare/agentzap-vs-mairyai).
 
 ### Is MairyAI or dolfyn cheaper?
 
-At 300 calls a month of about 3 minutes, dolfyn costs less: $179 a month against $379 for MairyAI, on their published prices (read Dec 23, 2026 and Dec 24, 2026). At another volume the order can change. [dolfyn vs MairyAI, side by side](https://aireceptionists.cc/compare/dolfyn-vs-mairyai).
+At 300 calls a month of about 3 minutes, dolfyn costs less: $179 a month against $379 for MairyAI, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [dolfyn vs MairyAI, side by side](https://aireceptionists.cc/compare/dolfyn-vs-mairyai).
 
 ### Does MairyAI have a promo code or discount?
 

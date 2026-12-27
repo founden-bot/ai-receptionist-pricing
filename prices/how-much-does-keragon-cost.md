@@ -1,6 +1,6 @@
 # How much does Keragon cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Keragon is a platform for building your own AI voice agent. The AI receptionist requires a separate quote on top of the base plan. Billed on top: The voice AI it answers with (Retell AI or Vapi) is a separate account of yours. Read on keragon.com, Dec 24, 2026.
+**Short answer.** Keragon is a platform for building your own AI voice agent. The AI receptionist requires a separate quote on top of the base plan. Billed on top: The voice AI it answers with (Retell AI or Vapi) is a separate account of yours. Read on keragon.com, Dec 27, 2026.
 
 ## Closest ones with a price you can work out
 

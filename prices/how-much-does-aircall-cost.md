@@ -1,6 +1,6 @@
 # How much does Aircall AI Receptionist cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Aircall AI Receptionist is a business phone system with an AI receptionist add-on. Its lowest published plan is $99 a month with 341 minutes. An extra minute costs $0.29. Only extra minutes cost $0.12 each. 300 calls a month of about 3 minutes each come to $250 a month on AI Receptionist: 1,000 minute bundle before extras. Billed on top: Its price page states a $99 a month minimum for the receptionist without an Aircall phone system. We read that as covering its first 341 minutes at the page's $0.29 a minute. The minute bundles need a yearly commitment. Read on aircall.io, Dec 22, 2026.
+**Short answer.** Aircall AI Receptionist is a business phone system with an AI receptionist add-on. Its lowest published plan is $99 a month with 341 minutes. An extra minute costs $0.29. Only extra minutes cost $0.12 each. 300 calls a month of about 3 minutes each come to $250 a month on AI Receptionist: 1,000 minute bundle before extras. Billed on top: Its price page states a $99 a month minimum for the receptionist without an Aircall phone system. We read that as covering its first 341 minutes at the page's $0.29 a minute. The minute bundles need a yearly commitment. Read on aircall.io, Dec 27, 2026.
 
 ## Every plan
 
@@ -11,7 +11,7 @@
 | AI Receptionist: 3,500 minute bundle | $805 | 3,500 minutes | Not stated |
 | AI Receptionist: 10,000 minute bundle | $1,900 | 10,000 minutes | Not stated |
 
-Prices read on [its own page](https://aircall.io/pricing/), 2026-12-22.
+Prices read on [its own page](https://aircall.io/pricing/), 2026-12-27.
 
 ## What a real month comes to
 
@@ -47,7 +47,7 @@ Yes: Aircall AI Receptionist. It answers at any hour, books appointments and tra
 
 ### How much does Aircall AI Receptionist cost a year?
 
-Aircall AI Receptionist's lowest published plan, AI Voice Agents: standalone, from $99 per month, is $99 a month, or $1,188 a year. For 300 calls a month of 3 minutes each, AI Receptionist: 1,000 minute bundle costs $250 a month, or $3,000 for twelve months at the same usage before extras. Prices from aircall.io, read Dec 22, 2026. Renewal prices can change.
+Aircall AI Receptionist's lowest published plan, AI Voice Agents: standalone, from $99 per month, is $99 a month, or $1,188 a year. For 300 calls a month of 3 minutes each, AI Receptionist: 1,000 minute bundle costs $250 a month, or $3,000 for twelve months at the same usage before extras. Prices from aircall.io, read Dec 27, 2026. Renewal prices can change.
 
 ### What do customers say about Aircall AI Receptionist?
 
@@ -63,11 +63,11 @@ At 300 calls a month of about 3 minutes, the plan of Aircall AI Receptionist tha
 
 ### Is Aircall AI Receptionist or Aira cheaper?
 
-At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $250 for Aircall AI Receptionist, on their published prices (read Dec 22, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs Aircall AI Receptionist, side by side](https://aireceptionists.cc/compare/aira-vs-aircall).
+At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $250 for Aircall AI Receptionist, on their published prices (read Dec 27, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs Aircall AI Receptionist, side by side](https://aireceptionists.cc/compare/aira-vs-aircall).
 
 ### Is Aircall AI Receptionist or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $250 for Aircall AI Receptionist, on their published prices (read Dec 22, 2026 and Dec 24, 2026). At another volume the order can change. [Aircall AI Receptionist vs Ask Benny, side by side](https://aireceptionists.cc/compare/aircall-vs-ask-benny).
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $250 for Aircall AI Receptionist, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Aircall AI Receptionist vs Ask Benny, side by side](https://aireceptionists.cc/compare/aircall-vs-ask-benny).
 
 ### Does Aircall AI Receptionist have a free trial?
 

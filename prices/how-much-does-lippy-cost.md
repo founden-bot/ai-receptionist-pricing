@@ -1,6 +1,6 @@
 # How much does Lippy cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Lippy is an AI receptionist. Its lowest published plan is $185 a month with 420 minutes. 300 calls a month of about 3 minutes each come to $450 a month on Team. Read on lippy.ai, Dec 20, 2026.
+**Short answer.** Lippy is an AI receptionist. Its lowest published plan is $185 a month with 420 minutes. 300 calls a month of about 3 minutes each come to $450 a month on Team. Read on lippy.ai, Dec 27, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Team | $450 | 1,000 minutes | Not stated |
 | Enterprise | On request | Custom minutes/mo, Unlimited agents, HIPAA BAA | Not stated |
 
-Prices read on [its own page](https://www.lippy.ai/pricing), 2026-12-20.
+Prices read on [its own page](https://www.lippy.ai/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -41,7 +41,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Lippy cost a year?
 
-Lippy's lowest published plan, Solo, is $185 a month, or $2,220 a year. With annual billing it is $154 a month, or $1,848 a year. For 300 calls a month of 3 minutes each, Team costs $450 a month, or $5,400 for twelve months at the same usage. Prices from lippy.ai, read Dec 20, 2026. Renewal prices can change.
+Lippy's lowest published plan, Solo, is $185 a month, or $2,220 a year. With annual billing it is $154 a month, or $1,848 a year. For 300 calls a month of 3 minutes each, Team costs $450 a month, or $5,400 for twelve months at the same usage. Prices from lippy.ai, read Dec 27, 2026. Renewal prices can change.
 
 ### Is Lippy cheaper than other AI receptionists?
 
@@ -49,11 +49,11 @@ At 300 calls a month of about 3 minutes, the plan of Lippy that costs least at t
 
 ### Is Lippy or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $450 for Lippy, on their published prices (read Dec 20, 2026 and Dec 23, 2026). At another volume the order can change. [Frontivo.io vs Lippy, side by side](https://aireceptionists.cc/compare/frontivo-vs-lippy).
+At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $450 for Lippy, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Frontivo.io vs Lippy, side by side](https://aireceptionists.cc/compare/frontivo-vs-lippy).
 
 ### Is Lippy or RingReady cheaper?
 
-At 300 calls a month of about 3 minutes, RingReady costs less: $39 a month against $450 for Lippy, on their published prices (read Dec 20, 2026 and Dec 25, 2026). At another volume the order can change. [Lippy vs RingReady, side by side](https://aireceptionists.cc/compare/lippy-vs-ringready).
+At 300 calls a month of about 3 minutes, RingReady costs less: $39 a month against $450 for Lippy, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Lippy vs RingReady, side by side](https://aireceptionists.cc/compare/lippy-vs-ringready).
 
 ### Does Lippy have a free trial?
 

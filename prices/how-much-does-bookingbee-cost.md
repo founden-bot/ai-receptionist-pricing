@@ -1,6 +1,6 @@
 # How much does BookingBee cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** BookingBee is an AI receptionist. It charges from $0.99 per minute. 300 calls a month of about 3 minutes each come to $766 a month on Standard. Read on bookingbee.ai, Dec 21, 2026.
+**Short answer.** BookingBee is an AI receptionist. It charges from $0.99 per minute. 300 calls a month of about 3 minutes each come to $766 a month on Standard. Read on bookingbee.ai, Dec 27, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Standard | $499 | 600 minutes | $0.89 a minute |
 | Enterprise | On request | 50+ staff calendars or 5+ locations; minutes and messages tailored to your volume | Not stated |
 
-Prices read on [its own page](https://www.bookingbee.ai/pricing), 2026-12-21.
+Prices read on [its own page](https://www.bookingbee.ai/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -42,11 +42,11 @@ At 300 calls a month of about 3 minutes, the plan of BookingBee that costs least
 
 ### Is BookingBee or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, AgentZap costs less: $632.50 a month against $766 for BookingBee, on their published prices (read Dec 21, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs BookingBee, side by side](https://aireceptionists.cc/compare/agentzap-vs-bookingbee).
+At 300 calls a month of about 3 minutes, AgentZap costs less: $632.50 a month against $766 for BookingBee, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs BookingBee, side by side](https://aireceptionists.cc/compare/agentzap-vs-bookingbee).
 
 ### Is BookingBee or Zendiva cheaper?
 
-At 300 calls a month of about 3 minutes, Zendiva costs less: $314 a month against $766 for BookingBee, on their published prices (read Dec 21, 2026 and Dec 23, 2026). At another volume the order can change. [Zendiva vs BookingBee, side by side](https://aireceptionists.cc/compare/booking-pro-ai-vs-bookingbee).
+At 300 calls a month of about 3 minutes, Zendiva costs less: $314 a month against $766 for BookingBee, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Zendiva vs BookingBee, side by side](https://aireceptionists.cc/compare/booking-pro-ai-vs-bookingbee).
 
 ### Does BookingBee have a free trial?
 

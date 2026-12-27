@@ -1,6 +1,6 @@
 # How much does Super cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Super is an AI receptionist. Its lowest published plan is $250 a month with 500 minutes. 300 calls a month of about 3 minutes each come to $415 a month on 24/7. Read on hiresuper.com, Dec 24, 2026.
+**Short answer.** Super is an AI receptionist. Its lowest published plan is $250 a month with 500 minutes. 300 calls a month of about 3 minutes each come to $415 a month on 24/7. Read on hiresuper.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | 24/7 | $415 | 1,000 minutes | Not stated |
 | Concierge | $515 | 1,300 minutes | Not stated |
 
-Prices read on [its own page](https://www.hiresuper.com/pricing), 2026-12-24.
+Prices read on [its own page](https://www.hiresuper.com/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -37,7 +37,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Super cost a year?
 
-Super's lowest published plan, After hours, is $250 a month, or $3,000 a year. For 300 calls a month of 3 minutes each, 24/7 costs $415 a month, or $4,980 for twelve months at the same usage. Prices from hiresuper.com, read Dec 24, 2026. Renewal prices can change.
+Super's lowest published plan, After hours, is $250 a month, or $3,000 a year. For 300 calls a month of 3 minutes each, 24/7 costs $415 a month, or $4,980 for twelve months at the same usage. Prices from hiresuper.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Is Super cheaper than other AI receptionists?
 
@@ -45,11 +45,11 @@ At 300 calls a month of about 3 minutes, the plan of Super that costs least at t
 
 ### Is Super or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Super costs less: $415 a month against $632.50 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Super, side by side](https://aireceptionists.cc/compare/agentzap-vs-super).
+At 300 calls a month of about 3 minutes, Super costs less: $415 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Super, side by side](https://aireceptionists.cc/compare/agentzap-vs-super).
 
 ### Is Super or AI Phone 360 cheaper?
 
-At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266.24 a month against $415 for Super, on their published prices (read Dec 24, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs Super, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-super).
+At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266.24 a month against $415 for Super, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AI Phone 360 vs Super, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-super).
 
 ### Does Super have a free trial?
 

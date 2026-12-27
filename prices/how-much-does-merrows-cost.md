@@ -51,7 +51,7 @@ At 300 calls a month of about 3 minutes, the plan of Merrows that costs least at
 
 ### Is Merrows or AI Phone 360 cheaper?
 
-At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266.24 a month against $440.95 for Merrows, on their published prices (read Dec 7, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs Merrows, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-merrows).
+At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266.24 a month against $440.95 for Merrows, on their published prices (read Dec 7, 2026 and Dec 27, 2026). At another volume the order can change. [AI Phone 360 vs Merrows, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-merrows).
 
 ### Is Merrows or Ask Benny cheaper?
 

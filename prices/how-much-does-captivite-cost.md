@@ -53,11 +53,11 @@ At 300 calls a month of about 3 minutes, the plan of Captivite that costs least 
 
 ### Is Captivite or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Captivite costs less: $339 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Captivite, side by side](https://aireceptionists.cc/compare/agentzap-vs-captivite).
+At 300 calls a month of about 3 minutes, Captivite costs less: $339 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Captivite, side by side](https://aireceptionists.cc/compare/agentzap-vs-captivite).
 
 ### Is Captivite or Dialzara cheaper?
 
-At 300 calls a month of about 3 minutes, Captivite costs less: $339 a month against $349 for Dialzara, on their published prices (read Dec 27, 2026 and Nov 30, 2026). At another volume the order can change. [Captivite vs Dialzara, side by side](https://aireceptionists.cc/compare/captivite-vs-dialzara).
+At 300 calls a month of about 3 minutes, Captivite costs less: $339 a month against $349 for Dialzara, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Captivite vs Dialzara, side by side](https://aireceptionists.cc/compare/captivite-vs-dialzara).
 
 ### Does Captivite have a free trial?
 

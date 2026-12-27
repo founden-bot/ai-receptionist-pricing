@@ -1,6 +1,6 @@
 # How much does VetRec cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** VetRec is an AI receptionist. Its lowest published plan is $299 a month with 500 calls. An extra call costs $0.65. 300 calls a month of about 3 minutes each come to $299 a month on Starter. Read on vetrec.io, Nov 30, 2026.
+**Short answer.** VetRec is an AI receptionist. Its lowest published plan is $299 a month with 500 calls. An extra call costs $0.65. 300 calls a month of about 3 minutes each come to $299 a month on Starter. Read on vetrec.io, Dec 27, 2026.
 
 ## Every plan
 
@@ -9,7 +9,7 @@
 | Starter | $299 | 500 calls | $0.65 a call |
 | Plus | $499 | 1,000 calls | $0.65 a call |
 
-Prices read on [its own page](https://vetrec.io/ai-receptionist), 2026-11-30.
+Prices read on [its own page](https://vetrec.io/ai-receptionist), 2026-12-27.
 
 ## What a real month comes to
 
@@ -37,7 +37,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does VetRec cost a year?
 
-VetRec's lowest published plan, Starter, is $299 a month, or $3,588 a year. For 300 calls a month of 3 minutes each, Starter costs $299 a month, or $3,588 for twelve months at the same usage. Prices from vetrec.io, read Nov 30, 2026. Renewal prices can change.
+VetRec's lowest published plan, Starter, is $299 a month, or $3,588 a year. For 300 calls a month of 3 minutes each, Starter costs $299 a month, or $3,588 for twelve months at the same usage. Prices from vetrec.io, read Dec 27, 2026. Renewal prices can change.
 
 ### Is VetRec cheaper than other AI receptionists?
 
@@ -45,11 +45,11 @@ At 300 calls a month of about 3 minutes, the plan of VetRec that costs least at 
 
 ### Is VetRec or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, VetRec costs less: $299 a month against $632.50 for AgentZap, on their published prices (read Nov 30, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs VetRec, side by side](https://aireceptionists.cc/compare/agentzap-vs-vetrec).
+At 300 calls a month of about 3 minutes, VetRec costs less: $299 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs VetRec, side by side](https://aireceptionists.cc/compare/agentzap-vs-vetrec).
 
 ### Is VetRec or AI Phone 360 cheaper?
 
-At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266.24 a month against $299 for VetRec, on their published prices (read Nov 30, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs VetRec, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-vetrec).
+At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266.24 a month against $299 for VetRec, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AI Phone 360 vs VetRec, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-vetrec).
 
 ### Does VetRec have a free trial?
 

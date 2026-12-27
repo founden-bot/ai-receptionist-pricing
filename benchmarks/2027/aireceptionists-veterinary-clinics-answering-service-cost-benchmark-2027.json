@@ -499,7 +499,7 @@
       "trial": "7 days free",
       "books": null,
       "liveTransfer": null,
-      "checked": "2026-12-25"
+      "checked": "2026-12-27"
     },
     {
       "slug": "clara",
@@ -515,7 +515,7 @@
       "trial": "7 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-22"
+      "checked": "2026-12-27"
     },
     {
       "slug": "jodie",
@@ -531,7 +531,7 @@
       "trial": "7 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-25"
+      "checked": "2026-12-27"
     },
     {
       "slug": "skipcalls",
@@ -547,7 +547,7 @@
       "trial": "7 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-23"
+      "checked": "2026-12-27"
     },
     {
       "slug": "balaay",
@@ -579,7 +579,7 @@
       "trial": null,
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-23"
+      "checked": "2026-12-27"
     },
     {
       "slug": "allo",
@@ -611,7 +611,7 @@
       "trial": "7 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-08"
+      "checked": "2026-12-27"
     },
     {
       "slug": "rosie",
@@ -627,7 +627,7 @@
       "trial": "7 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-24"
+      "checked": "2026-12-27"
     },
     {
       "slug": "virtual-reception-ai",
@@ -643,7 +643,7 @@
       "trial": "7 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-08"
+      "checked": "2026-12-27"
     },
     {
       "slug": "aira",
@@ -675,7 +675,7 @@
       "trial": "14 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-11-30"
+      "checked": "2026-12-27"
     }
   ],
   "live": [
@@ -725,7 +725,7 @@
       "trial": null,
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-21"
+      "checked": "2026-12-27"
     },
     {
       "slug": "moneypenny",
@@ -741,7 +741,7 @@
       "trial": null,
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-08"
+      "checked": "2026-12-27"
     },
     {
       "slug": "answering-service-care",
@@ -773,7 +773,7 @@
       "trial": "7 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-08"
+      "checked": "2026-12-27"
     },
     {
       "slug": "map-communications",
@@ -805,7 +805,7 @@
       "trial": "14 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-08"
+      "checked": "2026-12-27"
     },
     {
       "slug": "abby-connect",
@@ -821,7 +821,7 @@
       "trial": "14 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-22"
+      "checked": "2026-12-27"
     },
     {
       "slug": "patlive",
@@ -837,7 +837,7 @@
       "trial": "14 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-01"
+      "checked": "2026-12-27"
     },
     {
       "slug": "davinci-virtual",
@@ -853,7 +853,7 @@
       "trial": null,
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-08"
+      "checked": "2026-12-27"
     },
     {
       "slug": "posh",
@@ -869,7 +869,7 @@
       "trial": "7 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-08"
+      "checked": "2026-12-27"
     },
     {
       "slug": "ruby",
@@ -885,7 +885,7 @@
       "trial": null,
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-24"
+      "checked": "2026-12-27"
     }
   ],
   "onRequest": [

@@ -1,6 +1,6 @@
 # How much does Hostie AI cost? Every published plan (December 2026)
 
-**Short answer.** Hostie AI is an AI receptionist. Its lowest published plan is $199 a month. Read on hostie.ai, Dec 8, 2026.
+**Short answer.** Hostie AI is an AI receptionist. Its lowest published plan is $199 a month. Read on hostie.ai, Dec 27, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Mid tier | $399 | Not stated | Not stated |
 | Top tier | $599 | Not stated | Not stated |
 
-Prices read on [its own page](https://hostie.ai/articles/how-much-does-an-ai-answering-service-cost), 2026-12-08.
+Prices read on [its own page](https://hostie.ai/articles/how-much-does-an-ai-answering-service-cost), 2026-12-27.
 
 ## What costs more
 
@@ -33,7 +33,7 @@ What 300 calls a month cost at Hostie AI cannot be worked out from its pages. Th
 
 ### How much does Hostie AI cost a year?
 
-Hostie AI's lowest published plan, Essential, is $199 a month, or $2,388 a year. Prices from hostie.ai, read Dec 8, 2026. Renewal prices can change.
+Hostie AI's lowest published plan, Essential, is $199 a month, or $2,388 a year. Prices from hostie.ai, read Dec 27, 2026. Renewal prices can change.
 
 ### Does Hostie AI have a free trial?
 

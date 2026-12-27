@@ -1,6 +1,6 @@
 # How much does Bigly Sales cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Bigly Sales is an AI receptionist. Its lowest published plan is $99 a month with 500 minutes. An extra minute costs $0.20. 300 calls a month of about 3 minutes each come to $179 a month on Scout. Read on biglysales.com, Dec 23, 2026.
+**Short answer.** Bigly Sales is an AI receptionist. Its lowest published plan is $99 a month with 500 minutes. An extra minute costs $0.20. 300 calls a month of about 3 minutes each come to $179 a month on Scout. Read on biglysales.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -12,7 +12,7 @@
 | Closer | $4,999 | 50,000 minutes | $0.10 a minute |
 | Rainmaker | $9,999 | 125,000 minutes | $0.08 a minute |
 
-Prices read on [its own page](https://biglysales.com/pricing/), 2026-12-23.
+Prices read on [its own page](https://biglysales.com/pricing/), 2026-12-27.
 
 ## What a real month comes to
 
@@ -40,7 +40,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Bigly Sales cost a year?
 
-Bigly Sales' lowest published plan, Scout, is $99 a month, or $1,188 a year. With annual billing it is $69 a month, or $828 a year. For 300 calls a month of 3 minutes each, Scout costs $179 a month, or $2,148 for twelve months at the same usage. Prices from biglysales.com, read Dec 23, 2026. Renewal prices can change.
+Bigly Sales' lowest published plan, Scout, is $99 a month, or $1,188 a year. With annual billing it is $69 a month, or $828 a year. For 300 calls a month of 3 minutes each, Scout costs $179 a month, or $2,148 for twelve months at the same usage. Prices from biglysales.com, read Dec 27, 2026. Renewal prices can change.
 
 ### How long does Bigly Sales take to set up?
 
@@ -52,11 +52,11 @@ At 300 calls a month of about 3 minutes, the plan of Bigly Sales that costs leas
 
 ### Is Bigly Sales or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Bigly Sales costs less: $179 a month against $409 for Frontivo.io, on their published prices (read Dec 23, 2026 and Dec 23, 2026). At another volume the order can change. [Bigly Sales vs Frontivo.io, side by side](https://aireceptionists.cc/compare/bigly-sales-vs-frontivo).
+At 300 calls a month of about 3 minutes, Bigly Sales costs less: $179 a month against $409 for Frontivo.io, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Bigly Sales vs Frontivo.io, side by side](https://aireceptionists.cc/compare/bigly-sales-vs-frontivo).
 
 ### Is Bigly Sales or Hailey cheaper?
 
-At 300 calls a month of about 3 minutes, Bigly Sales costs less: $179 a month against $299 for Hailey, on their published prices (read Dec 23, 2026 and Dec 24, 2026). At another volume the order can change. [Bigly Sales vs Hailey, side by side](https://aireceptionists.cc/compare/bigly-sales-vs-hailey).
+At 300 calls a month of about 3 minutes, Bigly Sales costs less: $179 a month against $299 for Hailey, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Bigly Sales vs Hailey, side by side](https://aireceptionists.cc/compare/bigly-sales-vs-hailey).
 
 ### Does Bigly Sales have a free trial?
 

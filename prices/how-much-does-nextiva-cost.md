@@ -69,7 +69,7 @@ At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month agai
 
 ### Is Nextiva XBert or Bland AI cheaper?
 
-At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $298 for Nextiva XBert, on their published prices (read Dec 24, 2026 and Dec 24, 2026). At another volume the order can change. [Bland AI vs Nextiva XBert, side by side](https://aireceptionists.cc/compare/bland-ai-vs-nextiva).
+At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $298 for Nextiva XBert, on their published prices (read Dec 24, 2026 and Dec 27, 2026). At another volume the order can change. [Bland AI vs Nextiva XBert, side by side](https://aireceptionists.cc/compare/bland-ai-vs-nextiva).
 
 ### Does Nextiva XBert have a free trial?
 
