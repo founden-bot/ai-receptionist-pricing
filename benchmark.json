@@ -4972,7 +4972,8 @@
         "hvac",
         "plumbing",
         "electrical",
-        "home_services"
+        "home_services",
+        "home_care"
       ],
       "general_smb": true,
       "native_integrations": [
@@ -10978,7 +10979,8 @@
         "landscaping",
         "pest_control",
         "mortgage",
-        "optometry"
+        "optometry",
+        "home_care"
       ],
       "general_smb": true,
       "native_integrations": [],
@@ -11571,7 +11573,8 @@
         "auto",
         "funeral_homes",
         "accounting",
-        "hotels"
+        "hotels",
+        "home_care"
       ],
       "general_smb": true,
       "native_integrations": [
@@ -13125,7 +13128,8 @@
         "hotels",
         "financial_advisors",
         "mental_health",
-        "construction"
+        "construction",
+        "home_care"
       ],
       "general_smb": true,
       "native_integrations": [

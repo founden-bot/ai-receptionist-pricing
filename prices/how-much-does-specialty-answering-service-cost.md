@@ -57,9 +57,9 @@ At 300 calls a month of about 3 minutes, the plan of Specialty Answering Service
 
 At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $1,185 for Specialty Answering Service, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Specialty Answering Service, side by side](https://aireceptionists.cc/compare/ask-benny-vs-specialty-answering-service).
 
-### Is Specialty Answering Service or Aira cheaper?
+### Is Specialty Answering Service or MAP Communications cheaper?
 
-At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $1,185 for Specialty Answering Service, on their published prices (read Dec 27, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs Specialty Answering Service, side by side](https://aireceptionists.cc/compare/aira-vs-specialty-answering-service).
+At 300 calls a month of about 3 minutes, MAP Communications costs less: $1,161 a month against $1,185 for Specialty Answering Service, on their published prices (read Dec 27, 2026 and Dec 8, 2026). At another volume the order can change. [MAP Communications vs Specialty Answering Service, side by side](https://aireceptionists.cc/compare/map-communications-vs-specialty-answering-service).
 
 ### Does Specialty Answering Service have a free trial?
 

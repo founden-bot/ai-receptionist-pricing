@@ -77,7 +77,7 @@ Moneypenny says it connects to Calendly, Google Calendar, Microsoft Bookings, Hu
 
 ### What kinds of business is Moneypenny for?
 
-Moneypenny names 13 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, roofers, home service businesses, law firms, veterinary clinics, auto repair shops, accounting firms, hotels and inns, funeral homes and real estate agents. It also sells to any small business.
+Moneypenny names 14 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, roofers, home service businesses, home care agencies, law firms, veterinary clinics, auto repair shops, accounting firms, hotels and inns, funeral homes and real estate agents. It also sells to any small business.
 
 ### What are the alternatives to Moneypenny?
 

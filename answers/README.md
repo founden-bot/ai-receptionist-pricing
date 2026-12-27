@@ -230,6 +230,11 @@ Each file answers one question from the same dated records: who serves the trade
 - [Can Siri answer your phone calls for you?](can-siri-answer-phone-calls.md)
 - [Can Alexa answer your phone calls?](can-alexa-answer-phone-calls.md)
 - [Can AI answer my phone calls? ChatGPT, Gemini, Claude, Copilot, Siri and Alexa checked](can-ai-answer-my-phone-calls.md)
+- [How much does an answering service with real people cost? 14 services, billed by their own rules](how-much-does-an-answering-service-cost.md)
+- [How much does a home care answering service cost?](how-much-does-a-home-care-answering-service-cost.md)
+- [How much does a funeral home answering service cost?](how-much-does-a-funeral-home-answering-service-cost.md)
+- [How much does a church answering service cost?](how-much-does-a-church-answering-service-cost.md)
+- [How much does a nonprofit answering service cost?](how-much-does-a-nonprofit-answering-service-cost.md)
 
 ### Promo codes, company by company
 

@@ -89,7 +89,7 @@ Posh Virtual Receptionists says it connects to Zapier, Calendly, Acuity Scheduli
 
 ### What kinds of business is Posh Virtual Receptionists for?
 
-Posh Virtual Receptionists names 17 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, electricians, roofers, home service businesses, therapists and counselors, contractors and remodelers, law firms, salons and spas, hotels and inns, financial advisors, real estate agents, property managers, restaurants and insurance agencies. It also sells to any small business.
+Posh Virtual Receptionists names 18 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, electricians, roofers, home service businesses, therapists and counselors, contractors and remodelers, home care agencies, law firms, salons and spas, hotels and inns, financial advisors, real estate agents, property managers, restaurants and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to Posh Virtual Receptionists?
 

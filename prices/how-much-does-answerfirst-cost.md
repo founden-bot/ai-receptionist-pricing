@@ -50,7 +50,7 @@ AnswerFirst says it connects to ServiceTitan, Workiz, FieldPulse, Jobber, HaloPS
 
 ### What kinds of business is AnswerFirst for?
 
-AnswerFirst names 10 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, electricians, home service businesses, law firms, veterinary clinics, real estate agents and property managers. It also sells to any small business.
+AnswerFirst names 11 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, electricians, home service businesses, home care agencies, law firms, veterinary clinics, real estate agents and property managers. It also sells to any small business.
 
 ### What are the alternatives to AnswerFirst?
 

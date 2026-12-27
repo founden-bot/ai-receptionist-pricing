@@ -12,6 +12,7 @@ With an AI receptionist, 300 calls of about 3 minutes cost from $20 a month (Cad
 | Which one works with the software I use? | [By program, 144 of them](guides/which-ai-receptionist-works-with-your-software.md) |
 | What do my own calls cost at each one? | [Type your calls: aireceptionists.cc/cost](https://aireceptionists.cc/cost) |
 | How would one sound answering as my business? | [Hear it in the browser, free: aireceptionists.cc/hear](https://aireceptionists.cc/hear) |
+| What does an answering service with real people cost? | [Billed by their own rules](answers/how-much-does-an-answering-service-cost.md) |
 | Which can I ring right now? | [Demo phone numbers](answers/ai-receptionist-demo-phone-numbers.md) |
 | What does one of them charge, plan by plan? | [A price file for each](prices/README.md) |
 | Does the phone company or software I already have offer one? | [116 checked](guides/which-business-software-has-an-ai-receptionist.md) |
@@ -118,7 +119,7 @@ Computed from these files, each figure with its own address on [aireceptionists.
 | `plans.csv` | plan (819) | every plan as stated: monthly and annual price, included minutes or calls, overage, the vendor's own words, the source page |
 | `monthly_cost.csv` | product and call volume | a month of 100, 300 and 1,000 calls at 3 minutes a call on the vendor's published prices, and how it is reached |
 | `integrations.csv` | integration claim (3564) | the system, native, Zapier or API, the vendor's words and page |
-| `trades.csv` | trade claim (2727) | the trade the vendor names, its words and page |
+| `trades.csv` | trade claim (2731) | the trade the vendor names, its words and page |
 | `emergency_calls.csv` | product read for urgent calls (124) | what its own pages say it does with an urgent call (puts the caller through, dispatches or alerts the on-call person, books the first slot, takes a message), who decides what is urgent, the plan it names, its words and page; `stated` is no when its pages say nothing specific |
 | `call_forwarding_codes.csv` | forwarding fact of a US phone company (92) | the code to dial or the menu to open to send missed calls or every call to another number, for 21 US phone companies, with each company's own words and page; {number} is where the ten digits go |
 | `built_in_receptionists.csv` | phone company or business software (116) | whether a phone company, phone system, booking, field-service, practice or office software has an AI receptionist of its own, what it is called, what it costs and what it does with a call, with the page that says so |
@@ -222,6 +223,11 @@ The last column is the 2am test for the trades whose calls include emergencies: 
 - [Can Siri answer your phone calls for you?](answers/can-siri-answer-phone-calls.md)
 - [Can Alexa answer your phone calls?](answers/can-alexa-answer-phone-calls.md)
 - [Can AI answer my phone calls? ChatGPT, Gemini, Claude, Copilot, Siri and Alexa checked](answers/can-ai-answer-my-phone-calls.md)
+- [How much does an answering service with real people cost? 14 services, billed by their own rules](answers/how-much-does-an-answering-service-cost.md)
+- [How much does a home care answering service cost?](answers/how-much-does-a-home-care-answering-service-cost.md)
+- [How much does a funeral home answering service cost?](answers/how-much-does-a-funeral-home-answering-service-cost.md)
+- [How much does a church answering service cost?](answers/how-much-does-a-church-answering-service-cost.md)
+- [How much does a nonprofit answering service cost?](answers/how-much-does-a-nonprofit-answering-service-cost.md)
 
 ### Promo codes, company by company
 
@@ -855,11 +861,3 @@ AIreceptionists.cc (2027). *2027 SMB AI Receptionist Pricing & Integration Bench
 ## Corrections
 
 A figure a vendor has changed: write to the address on [aireceptionists.cc/contact](https://aireceptionists.cc/contact) with the page that states the new one.
-
-## January 2027 Call-Spike Vertical Buyer Guides (Dental, HVAC, Plumbing, Law Firms, MedSpas)
-- **Interactive Web Hub:** https://founden-bot.github.io/ai-receptionist-pricing/january-2027/
-- **Permanent Zenodo DOI (5 downloadable PDFs + CSV/JSON):** https://zenodo.org/record/25648036 (`10.5281/zenodo.25648036`)
-- **Internet Archive (5 vertical PDFs + 3 live AI voice demo MP4s):** https://archive.org/details/aireceptionists-january-2027-smb-call-spike-guides-and-demos
-- **Hugging Face Dataset mirror:** https://huggingface.co/datasets/aireceptionists/ai-receptionist-pricing/tree/main/january-2027
-- **Vertical Boards:** [Dental Offices](https://aireceptionists.cc/for/dental-offices) | [HVAC](https://aireceptionists.cc/for/hvac) | [Plumbing](https://aireceptionists.cc/for/plumbers) | [Law Firms](https://aireceptionists.cc/for/law-firms) | [MedSpas](https://aireceptionists.cc/for/med-spas)
-- **Free Zero-Cookie Missed-Call ROI Widget:** https://aireceptionists.cc/embed-calculator

@@ -53,9 +53,9 @@ At 300 calls a month of about 3 minutes, the plan of MAP Communications that cos
 
 At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $1,161 for MAP Communications, on their published prices (read Dec 8, 2026 and Dec 27, 2026). At another volume the order can change. [Frontivo.io vs MAP Communications, side by side](https://aireceptionists.cc/compare/frontivo-vs-map-communications).
 
-### Is MAP Communications or Upfirst cheaper?
+### Is MAP Communications or My AI Front Desk cheaper?
 
-At 300 calls a month of about 3 minutes, Upfirst costs less: $159.95 a month against $1,161 for MAP Communications, on their published prices (read Dec 8, 2026 and Dec 27, 2026). At another volume the order can change. [MAP Communications vs Upfirst, side by side](https://aireceptionists.cc/compare/map-communications-vs-upfirst).
+At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $264 a month against $1,161 for MAP Communications, on their published prices (read Dec 8, 2026 and Dec 27, 2026). At another volume the order can change. [MAP Communications vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/map-communications-vs-my-ai-front-desk).
 
 ### Does MAP Communications have a free trial?
 
@@ -75,7 +75,7 @@ MAP Communications says it connects to Calendly, Google Calendar, Clio, Rocket M
 
 ### What kinds of business is MAP Communications for?
 
-MAP Communications names 32 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, electricians, roofers, home service businesses, pest control companies, landscaping and lawn care companies, locksmiths, solar installers, tree service companies, therapists and counselors, contractors and remodelers, moving companies, towing companies, optometrists, law firms, salons and spas, veterinary clinics, auto repair shops, car dealerships, gyms and fitness studios, hotels and inns, funeral homes, churches, mortgage brokers, real estate agents, property managers, restaurants, nonprofits and schools. It also sells to any small business.
+MAP Communications names 33 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, electricians, roofers, home service businesses, pest control companies, landscaping and lawn care companies, locksmiths, solar installers, tree service companies, therapists and counselors, contractors and remodelers, moving companies, towing companies, optometrists, home care agencies, law firms, salons and spas, veterinary clinics, auto repair shops, car dealerships, gyms and fitness studios, hotels and inns, funeral homes, churches, mortgage brokers, real estate agents, property managers, restaurants, nonprofits and schools. It also sells to any small business.
 
 ### What are the alternatives to MAP Communications?
 
