@@ -1,0 +1,53 @@
+# Keeps docs/sitemap-aireceptionists-cc.xml the same as https://aireceptionists.cc/sitemap-google.xml.
+#
+# The robots.txt of aireceptionists.cc names this copy, as search engines allow ("Sitemap cross-submission with robots.txt" in Google's guide).
+# The site stays the one source: nothing is edited here.
+name: Page list of aireceptionists.cc
+
+on:
+  schedule:
+    - cron: "17 5,17 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: page-list
+  cancel-in-progress: false
+
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read the list from the site
+        run: |
+          curl --fail --silent --show-error --retry 3 --max-time 60 \
+            --user-agent "aireceptionists-page-list/1.0 (+https://github.com/founden-bot/ai-receptionist-pricing)" \
+            --output "$RUNNER_TEMP/list.xml" https://aireceptionists.cc/sitemap-google.xml
+          # A short or foreign list never replaces a good one.
+          python3 - "$RUNNER_TEMP/list.xml" <<'PY'
+          import sys
+          import xml.etree.ElementTree as ET
+          ns = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
+          locs = [e.text.strip() for e in ET.parse(sys.argv[1]).getroot().iter(ns + "loc")]
+          assert len(locs) >= 200, f"only {len(locs)} pages"
+          assert all(u == "https://aireceptionists.cc" or u.startswith("https://aireceptionists.cc/") for u in locs), "a page of another site"
+          print(len(locs), "pages")
+          PY
+          mv "$RUNNER_TEMP/list.xml" docs/sitemap-aireceptionists-cc.xml
+      - name: Keep it when it changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- docs/sitemap-aireceptionists-cc.xml; then echo "unchanged"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/sitemap-aireceptionists-cc.xml
+          git commit -m "Page list of aireceptionists.cc"
+          git push
+          # A push made with the workflow's own token starts no Pages build, so the build is asked for.
+          gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds"
