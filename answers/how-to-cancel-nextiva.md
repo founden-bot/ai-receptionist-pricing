@@ -1,6 +1,8 @@
 # How do I cancel Nextiva XBert, and does it have a contract? (December 2026)
 
-**Short answer.** Send an email with your intent to cancel to service@nextiva.com or call Nextiva's Customer Care Department at 1-800-983-4289. It sells a fixed term: a year, paid by the month, with your money back in the first 30 days.
+**Short answer.** To cancel Nextiva, email service@nextiva.com or call 1-800-983-4289, 30 days before your term ends. A minimum term is owed in full if you leave early. It sells a fixed term: a year, paid by the month, with your money back in the first 30 days.
+
+**The steps.** Send an email with your intent to cancel to service@nextiva.com or call Nextiva's Customer Care Department at 1-800-983-4289.
 
 **Contract and fees.** Services automatically renew for the same term length unless cancelled at least 30 days prior; minimum term commitment contracts incur a disconnect fee plus all charges for the entirety of the then-current term.
 

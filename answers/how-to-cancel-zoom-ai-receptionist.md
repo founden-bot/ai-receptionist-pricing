@@ -1,6 +1,8 @@
 # How do I cancel Zoom AI Receptionist (Zoom Phone), and does it have a contract? (December 2026)
 
-**Short answer.** Provide notice of termination or non-renewal via the Zoom billing portal (if available for your account) or by emailing renewals@zoom.us within the Renewal Notice Period. For specific-term subscriptions, termination takes effect on the last day of the then-current term. It wants notice: at least 30 calendar days prior to the start of the next Renewal Term (or the notice period required by applicable law).
+**Short answer.** To cancel Zoom, use its billing portal or email renewals@zoom.us 30 days before the next renewal. A fixed term runs to its last day. It wants notice: at least 30 calendar days prior to the start of the next Renewal Term (or the notice period required by applicable law).
+
+**The steps.** Provide notice of termination or non-renewal via the Zoom billing portal (if available for your account) or by emailing renewals@zoom.us within the Renewal Notice Period. For specific-term subscriptions, termination takes effect on the last day of the then-current term.
 
 **Contract and fees.** Subscriptions automatically renew at the end of each Initial Subscription Term or Renewal Term unless timely notice is given, and you must maintain the minimum quantity on your Order Form for the duration of the term.
 

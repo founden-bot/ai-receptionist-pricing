@@ -1,6 +1,8 @@
 # How do I cancel Vapi, and does it have a contract? (December 2026)
 
-**Short answer.** In the Vapi Dashboard under Billing & Payment (or Packages), turn off Auto-reload and downgrade or remove any Success Package or capacity/compliance add-ons to remain on Usage only. To terminate the Terms completely, send written notice requesting Services no longer be provided (such as via support@vapi.ai). Its pages state no notice period.
+**Short answer.** To cancel Vapi, turn off Auto-reload under Billing & Payment and remove any package or add-on. Usage-only accounts have no lock-in. Its pages state no notice period.
+
+**The steps.** In the Vapi Dashboard under Billing & Payment (or Packages), turn off Auto-reload and downgrade or remove any Success Package or capacity/compliance add-ons to remain on Usage only. To terminate the Terms completely, send written notice requesting Services no longer be provided (such as via support@vapi.ai).
 
 **Contract and fees.** Prepaid credit usage model with no fixed lock-in on Usage-only accounts (usage stops if balance reaches $0 with auto-reload off); optional Success Packages and add-ons charge to Vapi credits on the 1st of each month unless removed beforehand.
 

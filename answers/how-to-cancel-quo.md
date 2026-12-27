@@ -1,6 +1,8 @@
 # How do I cancel Quo Sona (OpenPhone), and does it have a contract? (December 2026)
 
-**Short answer.** In the Quo (formerly OpenPhone) web or desktop app, go to Settings, then Plan & billing, scroll to the bottom, click Cancel Subscription, type 'Cancel' to confirm, and click Yes, cancel. Subscriptions billed via Apple App Store or Google Play must be cancelled in those stores. It wants notice: before your trial ends or before renewal (Order Form agreements require written non-renewal notice at least 30 days prior to the end of the Order Form term).
+**Short answer.** To cancel Quo (OpenPhone), open Settings, Plan & billing, Cancel Subscription. It stays active until the billing period ends; Order Forms need 30 days' notice. It wants notice: before your trial ends or before renewal (Order Form agreements require written non-renewal notice at least 30 days prior to the end of the Order Form term).
+
+**The steps.** In the Quo (formerly OpenPhone) web or desktop app, go to Settings, then Plan & billing, scroll to the bottom, click Cancel Subscription, type 'Cancel' to confirm, and click Yes, cancel. Subscriptions billed via Apple App Store or Google Play must be cancelled in those stores.
 
 **Contract and fees.** Subscriptions remain active until the current billing period ends; Order Form terms automatically renew for successive equal periods unless written non-renewal notice is given at least 30 days prior.
 

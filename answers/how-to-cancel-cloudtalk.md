@@ -1,6 +1,8 @@
 # How do I cancel CloudTalk AI Receptionist, and does it have a contract? (December 2026)
 
-**Short answer.** As an Admin, open Dashboard, then Settings, Billing, and Plan & seats, click Cancel subscription, choose your effective date, click Continue with cancellation, type CANCEL, and click Cancel account. Depending on your plan, you may be required to complete an offboarding call first before returning to finalize cancellation in the dashboard. It wants notice: must be completed before your next billing date to avoid being charged for the next billing cycle.
+**Short answer.** To cancel CloudTalk, an admin opens Settings, Billing, Plan & seats, Cancel subscription before the next billing date. Some plans ask for a call first. It wants notice: must be completed before your next billing date to avoid being charged for the next billing cycle.
+
+**The steps.** As an Admin, open Dashboard, then Settings, Billing, and Plan & seats, click Cancel subscription, choose your effective date, click Continue with cancellation, type CANCEL, and click Cancel account. Depending on your plan, you may be required to complete an offboarding call first before returning to finalize cancellation in the dashboard.
 
 **Contract and fees.** Annual commitments must be fulfilled before switching to monthly billing, and accounts with a contracted minimum seat count cannot reduce seats below that minimum until the contract ends.
 

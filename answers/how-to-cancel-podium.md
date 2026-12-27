@@ -1,6 +1,8 @@
 # How do I cancel Podium, and does it have a contract? (December 2026)
 
-**Short answer.** Send written notice of non-renewal by email to support@podium.com at least 30 days before the end of your current Subscription Term. Mid-term cancellation is not permitted except for uncured material breach (30-day cure period) or qualifying material adverse service modifications. It sells a fixed term: 12 months, then 12 again.
+**Short answer.** To cancel Podium, email support@podium.com 30 days before your term ends. The first term is 12 months, and you cannot leave in the middle of it. It sells a fixed term: 12 months, then 12 again.
+
+**The steps.** Send written notice of non-renewal by email to support@podium.com at least 30 days before the end of your current Subscription Term. Mid-term cancellation is not permitted except for uncured material breach (30-day cure period) or qualifying material adverse service modifications.
 
 **Contract and fees.** Default initial Subscription Term is 12 months and automatically renews for equal periods unless timely non-renewal notice is sent; you cannot cancel mid-term and remain responsible for fees for the entire Subscription Term.
 

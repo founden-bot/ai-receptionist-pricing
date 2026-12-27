@@ -1,6 +1,8 @@
 # How do I cancel RingCentral AI Receptionist, and does it have a contract? (December 2026)
 
-**Short answer.** Give written notice of non-renewal at least 30 days before your term expires (per Section 14C, written notice to RingCentral Legal Dept. with a copy to legal@ringcentral.com, or open a support case at support.ringcentral.com/contact-support.html). It wants notice: at least 30 days before the expiration of the Initial Term or then-current Renewal Term.
+**Short answer.** To cancel RingCentral, give written notice 30 days before your term ends. Leave earlier and you pay the rest of the term. It wants notice: at least 30 days before the expiration of the Initial Term or then-current Renewal Term.
+
+**The steps.** Give written notice of non-renewal at least 30 days before your term expires (per Section 14C, written notice to RingCentral Legal Dept. with a copy to legal@ringcentral.com, or open a support case at support.ringcentral.com/contact-support.html).
 
 **Contract and fees.** Services automatically renew for successive periods equal to the Initial Term unless timely non-renewal notice is given; early termination (other than for RingCentral's material breach or legal/regulatory changes) requires paying all accrued amounts plus all unpaid sums remaining for the rest of the current Term within 30 days.
 

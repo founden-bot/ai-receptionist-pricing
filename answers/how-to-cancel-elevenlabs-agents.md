@@ -1,6 +1,8 @@
 # How do I cancel ElevenLabs Agents (ElevenLabs Conversational AI), and does it have a contract? (December 2026)
 
-**Short answer.** Log in at elevenlabs.io, click your profile icon (top right), open Subscription then Billing, and under Modify Plan click Cancel Plan, Proceed, and Cancel Subscription. Subscriptions billed through Apple App Store or Google Play must be cancelled in those stores. Its pages state no notice period.
+**Short answer.** To cancel ElevenLabs, open Subscription, Billing, Modify Plan, Cancel Plan. It ends with the billing cycle, and unused subscription credits are lost. Its pages state no notice period.
+
+**The steps.** Log in at elevenlabs.io, click your profile icon (top right), open Subscription then Billing, and under Modify Plan click Cancel Plan, Proceed, and Cancel Subscription. Subscriptions billed through Apple App Store or Google Play must be cancelled in those stores.
 
 **Contract and fees.** Recurring subscriptions automatically renew until cancelled; cancellation takes effect at the end of the current billing cycle, downgrading your account to the Free plan and forfeiting unused subscription credits (one-time Prepaid Credits expire after 12 months and are forfeited upon account termination).
 

@@ -1,6 +1,8 @@
 # How do I cancel Housecall Pro CSR AI, and does it have a contract? (December 2026)
 
-**Short answer.** Start a support chat via the Blue Chat Bubble (Support, then Send us a message) or email cancellations@housecallpro.com. Per the Help Center, the Billing team calls within 1 to 3 business days (858 area code) and cannot fully process cancellation or pause billing until speaking with the account owner by phone (Terms state accounts are disabled within 14 days). Its pages state no notice period.
+**Short answer.** To cancel Housecall Pro, use its support chat or email cancellations@housecallpro.com. Billing then phones the owner within 1 to 3 business days to finish it. Its pages state no notice period.
+
+**The steps.** Start a support chat via the Blue Chat Bubble (Support, then Send us a message) or email cancellations@housecallpro.com. Per the Help Center, the Billing team calls within 1 to 3 business days (858 area code) and cannot fully process cancellation or pause billing until speaking with the account owner by phone (Terms state accounts are disabled within 14 days).
 
 **Contract and fees.** Subscriptions (month-to-month, annual, or other agreed duration) automatically renew for an equal period unless terminated prior to auto-renewal; free trials without a payment method close automatically after 14 days.
 

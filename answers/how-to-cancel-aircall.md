@@ -1,6 +1,8 @@
 # How do I cancel Aircall AI Receptionist, and does it have a contract? (December 2026)
 
-**Short answer.** Self-subscribed accounts with 1 to 10 seats (and no annual or contract commitment) can cancel in Aircall Dashboard, then Plan, then Cancel Subscription. Accounts with more than 10 seats or on committed or annual plans must email Aircall's Account Management or Customer Success team. It sells a fixed term: a year, paid by the month.
+**Short answer.** To cancel Aircall with 1 to 10 seats, use Plan, Cancel Subscription in the dashboard. Bigger or yearly accounts give 30 days' written notice. It sells a fixed term: a year, paid by the month.
+
+**The steps.** Self-subscribed accounts with 1 to 10 seats (and no annual or contract commitment) can cancel in Aircall Dashboard, then Plan, then Cancel Subscription. Accounts with more than 10 seats or on committed or annual plans must email Aircall's Account Management or Customer Success team.
 
 **Contract and fees.** Contracts automatically renew unless notice is given; customers on annual or multi-year commitments (such as 1-year or 3-year) must honor the full committed term even when billed monthly.
 

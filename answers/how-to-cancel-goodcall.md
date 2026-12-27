@@ -1,6 +1,8 @@
 # How do I cancel Goodcall, and does it have a contract? (December 2026)
 
-**Short answer.** In the Goodcall app, open Settings, then Billing, and cancel or move to a smaller plan there. The change takes effect at the end of your billing period and you are not charged again. It asks for no notice.
+**Short answer.** To cancel Goodcall, open Settings, Billing in its app. No contract and no notice: it ends with your billing period and you are not charged again. It asks for no notice.
+
+**The steps.** In the Goodcall app, open Settings, then Billing, and cancel or move to a smaller plan there. The change takes effect at the end of your billing period and you are not charged again.
 
 **Contract and fees.** Every plan is month to month with no minimum term. You cannot pause a plan: the smallest one is $79 a month.
 

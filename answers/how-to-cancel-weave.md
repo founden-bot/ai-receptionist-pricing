@@ -1,6 +1,8 @@
 # How do I cancel Weave (Weave Communications), and does it have a contract? (December 2026)
 
-**Short answer.** Send 30 days' advance written termination notice to legal@getweave.com (or via certified mail/overnight delivery with a mandatory email copy to legal@getweave.com per Terms Section 16.4), and port out all account phone numbers before cancellation takes effect. It wants notice: at least 30 days prior to the first day of the next billing period (month-to-month) or at least 30 days prior to the end of an Order Term of 1 year or longer.
+**Short answer.** To cancel Weave, email legal@getweave.com 30 days before your next billing period or the end of your term. Leave a term early and the rest of it is owed. It wants notice: at least 30 days prior to the first day of the next billing period (month-to-month) or at least 30 days prior to the end of an Order Term of 1 year or longer.
+
+**The steps.** Send 30 days' advance written termination notice to legal@getweave.com (or via certified mail/overnight delivery with a mandatory email copy to legal@getweave.com per Terms Section 16.4), and port out all account phone numbers before cancellation takes effect.
 
 **Contract and fees.** Orders with a stated Subscription Term (such as 1 year or longer) auto-renew unless non-renewal notice is given at least 30 days before term end; early termination requires paying the entire remaining subscription fee balance for the full term.
 

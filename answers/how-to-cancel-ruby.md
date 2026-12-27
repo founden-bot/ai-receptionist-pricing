@@ -1,6 +1,8 @@
 # How do I cancel Ruby (Ruby Receptionists), and does it have a contract? (December 2026)
 
-**Short answer.** Contact Ruby by calling 866-611-7829 or emailing billing@ruby.com before your next invoice date. Introductory money-back cancellations take effect immediately; standard cancellations take effect at the end of the current billing period. It wants notice: before your next invoice date.
+**Short answer.** To cancel Ruby, call 866-611-7829 or email billing@ruby.com before your next invoice date. The contract runs 30 days and renews until you cancel. It wants notice: before your next invoice date.
+
+**The steps.** Contact Ruby by calling 866-611-7829 or emailing billing@ruby.com before your next invoice date. Introductory money-back cancellations take effect immediately; standard cancellations take effect at the end of the current billing period.
 
 **Contract and fees.** Customer Contracts have a 30-day duration and automatically renew every 30 days until cancelled or changed.
 
@@ -8,7 +10,7 @@
 
 **Your phone number.** Ruby allows porting away an established number or a forwarding number assigned more than 21 days earlier if your account is in good financial standing; numbers not ported within three months after termination may be released or reassigned.
 
-In its own words: "You may cancel your Customer Contract at any time by contacting Ruby at billing@ruby.com or 866-611-7829 before your next invoice date." ([source](https://www.ruby.com/terms/), read December 23, 2026).
+In its own words: "You may cancel your Customer Contract at any time by contacting Ruby at billing@ruby.com or 866-611-7829 before your next invoice date." ([source](https://www.ruby.com/terms/), read December 27, 2026).
 
 If you leave for the price: 300 calls a month cost a price on request at Ruby. What the same month costs elsewhere, with no contract, starts at [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40).
 

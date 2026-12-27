@@ -1,6 +1,8 @@
 # How do I cancel Dialpad, and does it have a contract? (December 2026)
 
-**Short answer.** Contact Dialpad customer service by email at customersuccessteam@dialpad.com per Dialpad's public Terms of Service. It wants notice: at least 30 days before the end of the then-current Term to prevent automatic renewal (unless otherwise provided in your order).
+**Short answer.** To cancel Dialpad, email customersuccessteam@dialpad.com 30 days before your term ends. End a yearly plan early and you owe the rest of the year. It wants notice: at least 30 days before the end of the then-current Term to prevent automatic renewal (unless otherwise provided in your order).
+
+**The steps.** Contact Dialpad customer service by email at customersuccessteam@dialpad.com per Dialpad's public Terms of Service.
 
 **Contract and fees.** Terms automatically renew for successive equal periods unless non-renewal notice is given 30 days prior; terminating an Annual Service early leaves you responsible for all charges for the remaining Annual Term plus any applicable disconnection fee.
 

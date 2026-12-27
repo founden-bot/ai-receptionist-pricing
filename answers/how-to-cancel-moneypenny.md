@@ -1,6 +1,8 @@
 # How do I cancel Moneypenny, and does it have a contract? (December 2026)
 
-**Short answer.** Call Moneypenny at (800) 334-7558 with one full calendar month's advance notice. It wants notice: one full calendar month's advance notice; because services bill on the 1st of each month, cancelling after the 1st calendar day obligates payment for another full month.
+**Short answer.** To cancel Moneypenny, call (800) 334-7558 with one full calendar month's notice. Its US plans run month to month, with no long-term contract. It wants notice: one full calendar month's advance notice; because services bill on the 1st of each month, cancelling after the 1st calendar day obligates payment for another full month.
+
+**The steps.** Call Moneypenny at (800) 334-7558 with one full calendar month's advance notice.
 
 **Contract and fees.** Month-to-month basis with automatic monthly renewal until cancelled; no long-term contracts on standard US Phone Answering and AI Receptionist plans.
 

@@ -1,6 +1,8 @@
 # How do I cancel JustCall, and does it have a contract? (December 2026)
 
-**Short answer.** Only the account owner can cancel: log in at app.justcall.io, click your profile icon, open Billing then Overview, scroll to Cancel Subscription, and confirm. Your account stays active until the end of your current billing cycle (contact live chat for immediate cancellation). It wants notice: submit cancellation before the current billing cycle ends to avoid being billed for a new billing cycle.
+**Short answer.** To cancel JustCall, the account owner opens Billing, Overview, Cancel Subscription before the billing cycle ends. The account stays active until then. It wants notice: submit cancellation before the current billing cycle ends to avoid being billed for a new billing cycle.
+
+**The steps.** Only the account owner can cancel: log in at app.justcall.io, click your profile icon, open Billing then Overview, scroll to Cancel Subscription, and confirm. Your account stays active until the end of your current billing cycle (contact live chat for immediate cancellation).
 
 **Contract and fees.** Annual plans charge the full subscription amount upfront; a final invoice may still arrive after cancellation for post-billed additions (such as phone numbers, porting, or 10DLC fees), and unused calling credits are forfeited upon closure.
 

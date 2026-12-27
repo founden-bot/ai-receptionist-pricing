@@ -1,6 +1,8 @@
 # How do I cancel CallRail Voice Assist, and does it have a contract? (December 2026)
 
-**Short answer.** Sign in as an account administrator, click the Account icon (top left), open Account Settings then Details, scroll to the bottom and click "I'd like to close this account", choose a reason, and confirm. Its pages state no notice period.
+**Short answer.** To cancel CallRail, an administrator opens Account Settings, Details and closes the account. Monthly plans end any time, yearly ones at the end of the year. Its pages state no notice period.
+
+**The steps.** Sign in as an account administrator, click the Account icon (top left), open Account Settings then Details, scroll to the bottom and click "I'd like to close this account", choose a reason, and confirm.
 
 **Contract and fees.** Monthly plans require no long-term contracts and can be closed at any time (remaining active until billing period end, followed by a final invoice for accrued usage). Annual plans cannot be downgraded to monthly or cancelled early; closing schedules non-renewal at the end of the annual term.
 

@@ -1,6 +1,8 @@
 # How do I cancel Talkroute AI Receptionist, and does it have a contract? (December 2026)
 
-**Short answer.** Log in to account.talkroute.com, open Billing then Plans, scroll to Cancel account at the bottom, and click Cancel account to confirm (effective at the end of your current billing cycle). You can also submit the online cancellation form or call 1-800-747-2140. It asks for no notice.
+**Short answer.** To cancel Talkroute, open Billing, Plans, Cancel account, or call 1-800-747-2140. No contract: it ends with your current billing cycle. It asks for no notice.
+
+**The steps.** Log in to account.talkroute.com, open Billing then Plans, scroll to Cancel account at the bottom, and click Cancel account to confirm (effective at the end of your current billing cycle). You can also submit the online cancellation form or call 1-800-747-2140.
 
 **Contract and fees.** Talkroute Support states there are no contracts or long-term commitments; Terms & Conditions specify a one-time $50 per-number processing fee if porting out a toll-free 800 number when the account is less than 90 days old.
 

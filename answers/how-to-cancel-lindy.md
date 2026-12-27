@@ -1,6 +1,8 @@
 # How do I cancel Lindy (Lindy AI), and does it have a contract? (December 2026)
 
-**Short answer.** As a workspace owner, open Settings then Billing in your Lindy workspace to cancel an eligible paid plan, or contact Lindy at support@lindy.ai or 415-915-7238 per Terms Section 6. Its pages state no notice period.
+**Short answer.** To cancel Lindy, a workspace owner opens Settings, Billing, or emails support@lindy.ai. The paid plan runs to the end of the period you paid for. Its pages state no notice period.
+
+**The steps.** As a workspace owner, open Settings then Billing in your Lindy workspace to cancel an eligible paid plan, or contact Lindy at support@lindy.ai or 415-915-7238 per Terms Section 6.
 
 **Contract and fees.** Subscriptions renew on a recurring basis unless cancelled beforehand; after cancellation, your workspace stays on the paid plan through the end of the current paid period, after which credit-based work pauses.
 

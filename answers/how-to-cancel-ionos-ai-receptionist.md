@@ -1,6 +1,8 @@
 # How do I cancel IONOS AI Receptionist (IONOS), and does it have a contract? (December 2026)
 
-**Short answer.** Log in to your IONOS account, open Menu, My account, and Contracts & subscriptions, click the contract or add-on, select Cancel contract (or Cancel additional item), follow the prompts, confirm data backup, and click Make a note of cancellation now (or call +1 484 424 7392 / email per GTC Section 18.2). It wants notice: 30 days' notice under GTC Section 2.4 (or switch off automatic renewal in the Control Panel before expiration of the current term per Section 2.3, subject to any minimum contract term).
+**Short answer.** To cancel the IONOS AI Receptionist, open My account, Contracts & subscriptions, Cancel contract. Its terms ask 30 days' notice; the plan runs by the month. It wants notice: 30 days' notice under GTC Section 2.4 (or switch off automatic renewal in the Control Panel before expiration of the current term per Section 2.3, subject to any minimum contract term).
+
+**The steps.** Log in to your IONOS account, open Menu, My account, and Contracts & subscriptions, click the contract or add-on, select Cancel contract (or Cancel additional item), follow the prompts, confirm data backup, and click Make a note of cancellation now (or call +1 484 424 7392 / email per GTC Section 18.2).
 
 **Contract and fees.** AI Receptionist plans are advertised as month-to-month ('Cancel anytime') with a 1-month free trial. Under GTC Section 2.2, Extended Term Packages and Minimum Term Contract Packages require paying the full initial term if terminated early.
 

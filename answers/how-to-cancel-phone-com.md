@@ -1,6 +1,8 @@
 # How do I cancel Phone.com AI Receptionist, and does it have a contract? (December 2026)
 
-**Short answer.** Phone.com does not allow online cancellations and requires live account validation by phone. Call the Customer Loyalty Department at 1-877-472-9245 between 10:00 am and 6:30 pm Eastern time, Monday through Friday. Its pages state no notice period.
+**Short answer.** To cancel Phone.com you have to call: 1-877-472-9245, Monday to Friday, 10:00 am to 6:30 pm Eastern. It does not take cancellations online. Its pages state no notice period.
+
+**The steps.** Phone.com does not allow online cancellations and requires live account validation by phone. Call the Customer Loyalty Department at 1-877-472-9245 between 10:00 am and 6:30 pm Eastern time, Monday through Friday.
 
 **Refunds.** 30 days.
 

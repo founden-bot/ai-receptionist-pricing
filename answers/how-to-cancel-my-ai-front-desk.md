@@ -1,6 +1,8 @@
 # How do I cancel My AI Front Desk (Frontdesk), and does it have a contract? (December 2026)
 
-**Short answer.** Cancel in your account settings, or ask My AI Front Desk's customer service team to do it. Use charges run on until you do, a free trial included. Its pages state no notice period.
+**Short answer.** To cancel My AI Front Desk, use your account settings or ask its customer service. Plans renew by the month or the year until you do. Its pages state no notice period.
+
+**The steps.** Cancel in your account settings, or ask My AI Front Desk's customer service team to do it. Use charges run on until you do, a free trial included.
 
 **Contract and fees.** Plans are billed ahead, by the month or by the year, and renew on the date you first subscribed until you cancel.
 

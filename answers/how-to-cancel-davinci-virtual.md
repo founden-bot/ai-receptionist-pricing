@@ -1,6 +1,8 @@
 # How do I cancel Davinci Virtual (Davinci Virtual Office), and does it have a contract? (December 2026)
 
-**Short answer.** Send written notice of termination by email to cancellations@davincivirtual.com at least 30 days prior to the end of your existing term. It wants notice: 30 days prior to the end of the existing term (for Communications Services, terminates on the last day of the following complete recurring billing cycle).
+**Short answer.** To cancel Davinci Virtual, email cancellations@davincivirtual.com 30 days before your term ends. Phone services renew monthly, offices start with 6 months. It wants notice: 30 days prior to the end of the existing term (for Communications Services, terminates on the last day of the following complete recurring billing cycle).
+
+**The steps.** Send written notice of termination by email to cancellations@davincivirtual.com at least 30 days prior to the end of your existing term.
 
 **Contract and fees.** Communications Services carry a 1-month initial term renewing month-to-month; Virtual Office Locations carry a 6-month initial term (unless you pay a one-time $125 Flex Enrollment Fee for month-to-month) and restart a 6-month term if you switch locations.
 
