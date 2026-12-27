@@ -42,7 +42,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does Mangomint have an AI receptionist?
 
-Yes: Mira. Mira answers calls and texts and books, moves and cancels appointments in your Mangomint calendar. Price: $300 a month for one location with no cap on calls, on top of Mangomint itself ($120 a location plus $10 a user) and its phone line ($70). [The same answer for 114 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Mira. Mira answers calls and texts and books, moves and cancels appointments in your Mangomint calendar. Price: $300 a month for one location with no cap on calls, on top of Mangomint itself ($120 a location plus $10 a user) and its phone line ($70). [The same answer for 115 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Mangomint Mira cost a year?
 

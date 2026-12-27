@@ -4149,7 +4149,8 @@
       "emergency_2am_actions": [],
       "trades": [
         "dental",
-        "chiropractic"
+        "chiropractic",
+        "optometry"
       ],
       "general_smb": false,
       "native_integrations": [
@@ -5372,7 +5373,8 @@
         "fitness",
         "hotels",
         "car_dealerships",
-        "auto"
+        "auto",
+        "optometry"
       ],
       "general_smb": true,
       "native_integrations": [
@@ -5404,7 +5406,8 @@
       "emergency_2am_actions": [],
       "trades": [
         "medical",
-        "mental_health"
+        "mental_health",
+        "optometry"
       ],
       "general_smb": false,
       "native_integrations": [
@@ -7194,7 +7197,8 @@
         "chiropractic",
         "hotels",
         "fitness",
-        "accounting"
+        "accounting",
+        "optometry"
       ],
       "general_smb": true,
       "native_integrations": [
@@ -7600,7 +7604,8 @@
         "medical",
         "dental",
         "physical_therapy",
-        "mental_health"
+        "mental_health",
+        "optometry"
       ],
       "general_smb": false,
       "native_integrations": [
@@ -8177,7 +8182,8 @@
         "pressure_washing",
         "mental_health",
         "towing",
-        "tree_service"
+        "tree_service",
+        "optometry"
       ],
       "general_smb": true,
       "native_integrations": [
@@ -8887,7 +8893,8 @@
         "veterinary",
         "medical",
         "med_spa",
-        "mental_health"
+        "mental_health",
+        "optometry"
       ],
       "general_smb": false,
       "native_integrations": [],
@@ -9910,7 +9917,8 @@
         "medical",
         "med_spa",
         "salon_spa",
-        "legal"
+        "legal",
+        "optometry"
       ],
       "general_smb": false,
       "native_integrations": [
@@ -9936,7 +9944,8 @@
         "Meevo",
         "Google Calendar",
         "Cal.com",
-        "GoHighLevel"
+        "GoHighLevel",
+        "iTRUST"
       ],
       "checked_date": "2026-12-08",
       "source_url": "https://www.kickcall.ai/ai-receptionist",
@@ -10852,7 +10861,8 @@
         "dental",
         "medical",
         "chiropractic",
-        "veterinary"
+        "veterinary",
+        "optometry"
       ],
       "general_smb": false,
       "native_integrations": [
@@ -10957,7 +10967,8 @@
         "construction",
         "landscaping",
         "pest_control",
-        "mortgage"
+        "mortgage",
+        "optometry"
       ],
       "general_smb": true,
       "native_integrations": [],
@@ -11307,7 +11318,8 @@
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
       "trades": [
-        "medical"
+        "medical",
+        "optometry"
       ],
       "general_smb": false,
       "native_integrations": [],
@@ -11343,7 +11355,8 @@
         "mental_health",
         "chiropractic",
         "dental",
-        "physical_therapy"
+        "physical_therapy",
+        "optometry"
       ],
       "general_smb": false,
       "native_integrations": [
@@ -11352,7 +11365,8 @@
         "athenahealth",
         "Weave",
         "Jane",
-        "NextGen"
+        "NextGen",
+        "Eye Cloud Pro"
       ],
       "checked_date": "2026-12-27",
       "source_url": "https://www.medreception.ai/pricing",
@@ -11495,7 +11509,8 @@
         "fitness",
         "hotels",
         "moving",
-        "home_services"
+        "home_services",
+        "optometry"
       ],
       "general_smb": true,
       "native_integrations": [
@@ -11704,7 +11719,8 @@
         "pet_grooming",
         "funeral_homes",
         "moving",
-        "pool_service"
+        "pool_service",
+        "optometry"
       ],
       "general_smb": true,
       "native_integrations": [
@@ -12429,7 +12445,8 @@
       "trades": [
         "dental",
         "medical",
-        "mental_health"
+        "mental_health",
+        "optometry"
       ],
       "general_smb": false,
       "native_integrations": [
@@ -12446,7 +12463,11 @@
         "NextGen",
         "Zendesk",
         "Slack",
-        "Google Sheets"
+        "Google Sheets",
+        "RevolutionEHR",
+        "Compulink",
+        "Eyefinity",
+        "Nextech"
       ],
       "checked_date": "2026-12-08",
       "source_url": "https://opencall.ai",
@@ -12986,7 +13007,8 @@
         "restaurants",
         "medical",
         "hotels",
-        "mental_health"
+        "mental_health",
+        "optometry"
       ],
       "general_smb": true,
       "native_integrations": [
@@ -13165,7 +13187,8 @@
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
       "trades": [
-        "medical"
+        "medical",
+        "optometry"
       ],
       "general_smb": false,
       "native_integrations": [
@@ -13952,7 +13975,8 @@
         "it_services",
         "pet_grooming",
         "funeral_homes",
-        "mortgage"
+        "mortgage",
+        "optometry"
       ],
       "general_smb": true,
       "native_integrations": [
@@ -14985,7 +15009,8 @@
       "emergency_2am_actions": [],
       "trades": [
         "dental",
-        "medical"
+        "medical",
+        "optometry"
       ],
       "general_smb": false,
       "native_integrations": [],
@@ -16962,7 +16987,8 @@
         "medical",
         "veterinary",
         "chiropractic",
-        "mental_health"
+        "mental_health",
+        "optometry"
       ],
       "general_smb": false,
       "native_integrations": [],
@@ -17035,7 +17061,8 @@
         "med_spa",
         "veterinary",
         "physical_therapy",
-        "mental_health"
+        "mental_health",
+        "optometry"
       ],
       "general_smb": false,
       "native_integrations": [
@@ -17101,7 +17128,8 @@
         "physical_therapy",
         "chiropractic",
         "mental_health",
-        "med_spa"
+        "med_spa",
+        "optometry"
       ],
       "general_smb": false,
       "native_integrations": [],

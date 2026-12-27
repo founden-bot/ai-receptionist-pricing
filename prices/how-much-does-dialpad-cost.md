@@ -32,7 +32,7 @@ What 300 calls a month cost at Dialpad cannot be worked out from its pages. The 
 
 ### Does Dialpad have an AI receptionist?
 
-Yes: Dialpad AI Agents. Its AI Agents answer, schedule and hand off calls. You buy a pool of credits, and a call counts when the AI finds an answer or does something. Price: quoted by its sales team, on top of a phone plan. [The same answer for 114 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Dialpad AI Agents. Its AI Agents answer, schedule and hand off calls. You buy a pool of credits, and a call counts when the AI finds an answer or does something. Price: quoted by its sales team, on top of a phone plan. [The same answer for 115 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### What do customers say about Dialpad?
 

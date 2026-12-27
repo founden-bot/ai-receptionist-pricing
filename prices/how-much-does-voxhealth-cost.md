@@ -10,9 +10,9 @@ What 300 calls a month cost at VoxHealth cannot be worked out from its pages. Th
 | --- | ---: | --- |
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | None of the same |
-| [Aira](https://aireceptionists.cc/receptionists/aira) | $160 | None of the same |
 | [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | None of the same |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | None of the same |
+| [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $409 | None of the same |
 
 ## More about VoxHealth
 
@@ -34,7 +34,7 @@ VoxHealth says it connects to ModMed, ezDerm, Dentrix, Open Dental, Eaglesoft, C
 
 ### What kinds of business is VoxHealth for?
 
-VoxHealth names 5 trades on its own pages: dental offices, medical practices, therapists and counselors, chiropractors and veterinary clinics.
+VoxHealth names 6 trades on its own pages: dental offices, medical practices, therapists and counselors, chiropractors, optometrists and veterinary clinics.
 
 ### What are the alternatives to VoxHealth?
 

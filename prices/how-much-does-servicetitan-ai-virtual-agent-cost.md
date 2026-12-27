@@ -26,7 +26,7 @@ What 300 calls a month cost at ServiceTitan Virtual Agent cannot be worked out f
 
 ### Does ServiceTitan have an AI receptionist?
 
-Yes: Virtual Agent. It answers incoming calls and books and moves jobs against your live ServiceTitan schedule. Price: from $2.75 a call, less at higher volume. [The same answer for 114 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Virtual Agent. It answers incoming calls and books and moves jobs against your live ServiceTitan schedule. Price: from $2.75 a call, less at higher volume. [The same answer for 115 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### What do customers say about ServiceTitan Virtual Agent?
 

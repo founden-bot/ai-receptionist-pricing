@@ -9,10 +9,10 @@ What 300 calls a month cost at OpenCall.ai cannot be worked out from its pages. 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Dentrix, Open Dental, athenahealth, eClinicalWorks |
-| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | athenahealth, eClinicalWorks, Epic, ModMed |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Dentrix, Dentrix Ascend, Eaglesoft, Open Dental |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Open Dental, ModMed, eClinicalWorks, Zendesk |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Dentrix, Eaglesoft, Open Dental, Denticon |
+| [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $679 | ModMed, eClinicalWorks, athenahealth, NextGen |
 
 ## More about OpenCall.ai
 
@@ -34,11 +34,11 @@ OpenCall.ai's own pages say it puts the caller through when a call is urgent: "W
 
 ### What does OpenCall.ai integrate with?
 
-OpenCall.ai says it connects to Dentrix, Eaglesoft, Cloud 9, Dolphin Management, athenahealth, eClinicalWorks, Google Calendar, Gmail, Dentrix Ascend, Open Dental, Denticon, NexHealth and 6 more, according to its own pages (read Dec 8, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+OpenCall.ai says it connects to Dentrix, Eaglesoft, Cloud 9, Dolphin Management, athenahealth, eClinicalWorks, Google Calendar, Gmail, Dentrix Ascend, Open Dental, Denticon, NexHealth and 10 more, according to its own pages (read Dec 8, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is OpenCall.ai for?
 
-OpenCall.ai names 3 trades on its own pages: dental offices, medical practices and therapists and counselors.
+OpenCall.ai names 4 trades on its own pages: dental offices, medical practices, therapists and counselors and optometrists.
 
 ### What are the alternatives to OpenCall.ai?
 

@@ -137,7 +137,7 @@ With an AI receptionist, 1,000 calls of about 3 minutes cost from $39 a month (R
 | [Keepdesk](https://aireceptionists.cc/receptionists/keepdesk) | $149 | $299 | $449 | $824 |
 | [Callbook](https://aireceptionists.cc/receptionists/callbook) | $149 | $359 | $499 | $899 |
 | [YourAtlas (Atlas)](https://aireceptionists.cc/receptionists/youratlas) | $99 | $499 | $499 | $899 |
-| [MedPhone](https://aireceptionists.cc/receptionists/medphone) (for medical practices) | $150 | $270 | $450 | $900 |
+| [MedPhone](https://aireceptionists.cc/receptionists/medphone) (for medical practices and optometrists) | $150 | $270 | $450 | $900 |
 | [Ringmere](https://aireceptionists.cc/receptionists/ringmere) | $111 | $303 | $495 | $916 |
 | [Johnni AI](https://aireceptionists.cc/receptionists/johnni-ai) | $170 | $365 | $527 | $917 |
 | [Zoom AI Receptionist](https://aireceptionists.cc/receptionists/zoom-ai-receptionist) | $108 | $288 | $468 | $918 |

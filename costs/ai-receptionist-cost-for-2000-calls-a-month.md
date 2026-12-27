@@ -123,7 +123,7 @@ With an AI receptionist, 2,000 calls of about 3 minutes cost from $39 a month (R
 | [AutoLeap AIR](https://aireceptionists.cc/receptionists/autoleap-air) (for auto repair shops) | $99 | $174 | $199 | $574 |
 | [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $74 | $149 | $344 | $494 |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $67 | $199 | $349 | $649 |
-| [MedPhone](https://aireceptionists.cc/receptionists/medphone) (for medical practices) | $150 | $270 | $450 | $900 |
+| [MedPhone](https://aireceptionists.cc/receptionists/medphone) (for medical practices and optometrists) | $150 | $270 | $450 | $900 |
 | [AI-Receptionist.com](https://aireceptionists.cc/receptionists/ai-receptionist-com) | $64 | $199 | $324 | $699 |
 | [Vera by Business Intelligence DNA](https://aireceptionists.cc/receptionists/vera) | $199 | $199 | $324 | $699 |
 | [OutboundCalls.ai](https://aireceptionists.cc/receptionists/outboundcalls-ai) | $84 | $234 | $384 | $729 |

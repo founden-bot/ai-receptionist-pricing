@@ -81,11 +81,11 @@ MedReception AI's own pages say it puts the caller through when a call is urgent
 
 ### What does MedReception AI integrate with?
 
-MedReception AI says it connects to ModMed, eClinicalWorks, athenahealth, Elation Health, Tebra, Nextech, SimplePractice, Epic, Weave, Jane, NextGen, according to its own pages (read Dec 24, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+MedReception AI says it connects to ModMed, eClinicalWorks, athenahealth, Elation Health, Tebra, Nextech, SimplePractice, Epic, Weave, Jane, NextGen, Eye Cloud Pro, according to its own pages (read Dec 24, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is MedReception AI for?
 
-MedReception AI names 6 trades on its own pages: dental offices, medical practices, med spas, therapists and counselors, chiropractors and physical therapy clinics.
+MedReception AI names 7 trades on its own pages: dental offices, medical practices, med spas, therapists and counselors, chiropractors, optometrists and physical therapy clinics.
 
 ### What are the alternatives to MedReception AI?
 

@@ -1,6 +1,6 @@
-# Which phone systems and business software have an AI receptionist of their own? (114 checked)
+# Which phone systems and business software have an AI receptionist of their own? (115 checked)
 
-Of 114 phone companies and programs small businesses use, 66 have an AI that answers the business's calls and talks with the caller, 13 offer a partner's, 8 have announced one and 27 have none. A phone menu, voicemail transcripts or a website chatbot does not count. Read on each company's own pages by 2026-12-27.
+Of 115 phone companies and programs small businesses use, 66 have an AI that answers the business's calls and talks with the caller, 13 offer a partner's, 8 have announced one and 28 have none. A phone menu, voicemail transcripts or a website chatbot does not count. Read on each company's own pages by 2026-12-27.
 
 Type the one you use, and see which receptionists connect to it: [aireceptionists.cc/does-it-have-an-ai-receptionist](https://aireceptionists.cc/does-it-have-an-ai-receptionist). The same facts as a table: [built_in_receptionists.csv](../built_in_receptionists.csv).
 
@@ -163,6 +163,10 @@ Yes, AI Concierge. An add-on priced per location. Its page showed us €28.95 a 
 ### [Does Booksy have an AI receptionist?](../answers/does-booksy-have-an-ai-receptionist.md)
 
 Yes, Booksy AI Receptionist, in beta. Booksy businesses can request access today. It picks up when you cannot and books the appointment, in English and Spanish. Booksy states no price yet. ([source](https://biz.booksy.com/features/ai-receptionist))
+
+### [Does MoeGo have an AI receptionist?](../answers/does-moego-have-an-ai-receptionist.md)
+
+No. MoeGo rings your staff and then takes a voicemail. Its number can forward calls to an AI receptionist for free. ([source](https://help.moego.pet/en/articles/12959386-moego-calling-setup-beta))
 
 ### [Does Vagaro have an AI receptionist?](../answers/does-vagaro-have-an-ai-receptionist.md)
 

@@ -30,7 +30,7 @@ What 300 calls a month cost at Boulevard AI Receptionist cannot be worked out fr
 
 ### Does Boulevard have an AI receptionist?
 
-Yes: Beau. Beau answers the number your clients already call, books them over the phone and takes a message after hours. Price: $149 a month per location with 100 minutes, then $0.50 a minute. [The same answer for 114 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Beau. Beau answers the number your clients already call, books them over the phone and takes a message after hours. Price: $149 a month per location with 100 minutes, then $0.50 a minute. [The same answer for 115 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### What do customers say about Boulevard AI Receptionist?
 

@@ -1,4 +1,4 @@
-# Which AI receptionist works with your software? 156 programs checked
+# Which AI receptionist works with your software? 159 programs checked
 
 For each calendar, booking program, CRM and field service system: how many AI receptionists say on their own pages that they connect to it, how, and which cost least for the same month, 300 calls of 3 minutes a month. A direct connection still differs in what it does: some only log the call, some book. Ask to see a booking land in your own account before you pay. Prices are read from each company's own pages, the oldest on 2026-11-30 and the newest on 2026-12-27. Nobody pays for a place in this list: it is ordered by the bill.
 
@@ -127,6 +127,10 @@ As a table: [integrations.csv](../integrations.csv).
 ### Which AI receptionist works with CompanyCam?
 
 9 AI receptionists and answering services say they connect to CompanyCam, 8 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [Roofr AI Receptionist](https://aireceptionists.cc/receptionists/roofr-ai-receptionist) ($99), [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) ($298) and [Kate by Markate](https://aireceptionists.cc/receptionists/markate-kate) ($350). Every one of them, with what it can do there: [aireceptionists.cc/integrations/companycam](https://aireceptionists.cc/integrations/companycam).
+
+### Which AI receptionist works with Compulink?
+
+3 AI receptionists and answering services say they connect to Compulink, 1 of them directly. They are [OpenCall.ai](https://aireceptionists.cc/receptionists/opencall-ai), [RingReady](https://aireceptionists.cc/receptionists/ringready) and [KickCall](https://aireceptionists.cc/receptionists/kickcall). Every one of them, with what it can do there: [aireceptionists.cc/integrations/compulink](https://aireceptionists.cc/integrations/compulink).
 
 ### Which AI receptionist works with Connecteam?
 
@@ -376,6 +380,10 @@ As a table: [integrations.csv](../integrations.csv).
 
 7 AI receptionists and answering services say they connect to NexHealth, 5 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [Leadlock](https://aireceptionists.cc/receptionists/leadlock) ($259) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348). Every one of them, with what it can do there: [aireceptionists.cc/integrations/nexhealth](https://aireceptionists.cc/integrations/nexhealth).
 
+### Which AI receptionist works with Nextech?
+
+5 AI receptionists and answering services say they connect to Nextech, 3 of them directly. They are [FlowHealth](https://aireceptionists.cc/receptionists/flowhealth), [Luma Health](https://aireceptionists.cc/receptionists/luma-health), [OpenCall.ai](https://aireceptionists.cc/receptionists/opencall-ai), [AutoRev](https://aireceptionists.cc/receptionists/autorev) and [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai). Every one of them, with what it can do there: [aireceptionists.cc/integrations/nextech](https://aireceptionists.cc/integrations/nextech).
+
 ### Which AI receptionist works with NextGen?
 
 17 AI receptionists and answering services say they connect to NextGen, 8 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633) and [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) ($679). Every one of them, with what it can do there: [aireceptionists.cc/integrations/nextgen](https://aireceptionists.cc/integrations/nextgen).
@@ -435,6 +443,10 @@ As a table: [integrations.csv](../integrations.csv).
 ### Which AI receptionist works with Resy?
 
 10 AI receptionists and answering services say they connect to Resy, 8 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($199), [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389). Every one of them, with what it can do there: [aireceptionists.cc/integrations/resy](https://aireceptionists.cc/integrations/resy).
+
+### Which AI receptionist works with RevolutionEHR?
+
+2 AI receptionists and answering services say they connect to RevolutionEHR, 1 of them directly. They are [OpenCall.ai](https://aireceptionists.cc/receptionists/opencall-ai) and [RingReady](https://aireceptionists.cc/receptionists/ringready). Every one of them, with what it can do there: [aireceptionists.cc/integrations/revolutionehr](https://aireceptionists.cc/integrations/revolutionehr).
 
 ### Which AI receptionist works with Rocket Matter?
 

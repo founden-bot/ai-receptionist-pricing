@@ -21,13 +21,13 @@ What 300 calls a month cost at Weave cannot be worked out from its pages. The 5 
 | [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | None of the same |
 | [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $409 | None of the same |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | athenahealth |
-| [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | athenahealth |
+| [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $679 | athenahealth |
 
 ## More about Weave
 
 ### Does Weave have an AI receptionist?
 
-Yes: Weave AI Receptionist. It answers calls and texts and books appointments for dental, medical and optometry offices. Weave calls it early access, and veterinary offices join a waitlist. Price: quoted by its sales team, on top of a Weave plan. [The same answer for 114 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Weave AI Receptionist. It answers calls and texts and books appointments for dental, medical and optometry offices. Weave calls it early access, and veterinary offices join a waitlist. Price: quoted by its sales team, on top of a Weave plan. [The same answer for 115 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### What do customers say about Weave?
 
@@ -55,7 +55,7 @@ Weave says it connects to Dentrix, Eaglesoft, Open Dental, Denticon, Boulevard, 
 
 ### What kinds of business is Weave for?
 
-Weave names 6 trades on its own pages: dental offices, medical practices, med spas, therapists and counselors, veterinary clinics and physical therapy clinics.
+Weave names 7 trades on its own pages: dental offices, medical practices, med spas, therapists and counselors, optometrists, veterinary clinics and physical therapy clinics.
 
 ### What are the alternatives to Weave?
 

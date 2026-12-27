@@ -556,7 +556,7 @@ autorev,,AestheticsPro,unclear,"It plugs into Boulevard, Mangomint, Zenoti, Mind
 autorev,vagaro,Vagaro,unclear,"It plugs into Boulevard, Mangomint, Zenoti, Mindbody, AestheticsPro, Vagaro, PatientNow, Symplast, Nextech, and 500+ other tools.",https://autorev.ai/industries/med-spa
 autorev,,PatientNow,unclear,"It plugs into Boulevard, Mangomint, Zenoti, Mindbody, AestheticsPro, Vagaro, PatientNow, Symplast, Nextech, and 500+ other tools.",https://autorev.ai/industries/med-spa
 autorev,,Symplast,unclear,"It plugs into Boulevard, Mangomint, Zenoti, Mindbody, AestheticsPro, Vagaro, PatientNow, Symplast, Nextech, and 500+ other tools.",https://autorev.ai/industries/med-spa
-autorev,,Nextech,unclear,"It plugs into Boulevard, Mangomint, Zenoti, Mindbody, AestheticsPro, Vagaro, PatientNow, Symplast, Nextech, and 500+ other tools.",https://autorev.ai/industries/med-spa
+autorev,nextech,Nextech,unclear,"It plugs into Boulevard, Mangomint, Zenoti, Mindbody, AestheticsPro, Vagaro, PatientNow, Symplast, Nextech, and 500+ other tools.",https://autorev.ai/industries/med-spa
 autorev,dentrix-ascend,Dentrix Ascend,unclear,"It plugs into Dentrix Ascend, Open Dental, Curve Dental, Denticon, CareStack, tab32, Weave, and 500+ other tools.",https://autorev.ai/industries/dental
 autorev,eaglesoft,Eaglesoft,unclear,"writing new appointments, patient notes, and contacts back into Dentrix, Eaglesoft, Open Dental, and hundreds of other systems.",https://autorev.ai/industries/dental
 autorev,open-dental,Open Dental,unclear,"It plugs into Dentrix Ascend, Open Dental, Curve Dental, Denticon, CareStack, tab32, Weave, and 500+ other tools.",https://autorev.ai/industries/dental
@@ -1134,7 +1134,7 @@ fixcall-ai,workiz,Workiz,native,"FixCall AI writes new jobs directly into the CR
 fixcall-ai,service-fusion,Service Fusion,native,"FixCall AI writes new jobs directly into the CRMs appliance repair companies actually use: ServiceWorks, Rossware Service Desk, Housecall Pro, Jobber, Workiz, Service Fusion, or any other CRM, which the FixCall AI team integrates during setup.",https://www.fixcall.ai/best-ai-receptionist-for-appliance-repair
 flowhealth,athenahealth,athenahealth,native,AI receptionist for athenahealth practices,https://flowhealth.ai/integrations
 flowhealth,modmed,ModMed,native,AI receptionist for ModMed practices,https://flowhealth.ai/integrations
-flowhealth,,Nextech,native,AI receptionist for Nextech practices,https://flowhealth.ai/integrations
+flowhealth,nextech,Nextech,native,AI receptionist for Nextech practices,https://flowhealth.ai/integrations
 flowhealth,eclinicalworks,eClinicalWorks,native,AI receptionist for eClinicalWorks practices,https://flowhealth.ai/integrations
 flowhealth,drchrono,DrChrono,native,AI receptionist for DrChrono practices,https://flowhealth.ai/integrations
 flowhealth,,Azalea Health,native,AI receptionist for Azalea Health practices,https://flowhealth.ai/integrations
@@ -1639,6 +1639,8 @@ kickcall,meevo,Meevo,native,AI Receptionist for Meevo Businesses,https://www.kic
 kickcall,google-calendar,Google Calendar,native,AI Voice Agent Integration with Google Calendar,https://www.kickcall.ai/integrations/google-calendar
 kickcall,cal-com,Cal.com,native,Cal.com,https://www.kickcall.ai/integrations/cal-com
 kickcall,gohighlevel,GoHighLevel,native,AI Outbound Calling for GoHighLevel,https://www.kickcall.ai/integrations/gohighlevel
+kickcall,itrust,iTRUST,native,official integration partner for iTRUST,https://www.kickcall.ai/integrations/itrust-optical-optometry-ehr
+kickcall,compulink,Compulink,unclear,AI Voice Receptionist for Compulink EHR,https://www.kickcall.ai/healthcare/usa/ai-receptionist-for-eye-care-clinics
 krispcall,hubspot,HubSpot,native,100+ integrations across CRM and helpdesk tools.,https://krispcall.com/pricing/
 krispcall,salesforce,Salesforce,native,Salesforce integration included on Advance plan.,https://krispcall.com/pricing/
 krispcall,pipedrive,Pipedrive,native,Native Pipedrive CRM integration listed among 100+ integrations.,https://krispcall.com/pricing/
@@ -1899,7 +1901,7 @@ luma-health,epic,Epic,native,"Luma extends Epic to keep documents, patient acces
 luma-health,,Oracle Health,native,Discover how Luma integrates with Oracle Health to support workflows.,https://www.lumahealth.io/platform/partners
 luma-health,,MEDITECH,native,"Connect Luma directly with MEDITECH Expanse to automate time-consuming workflows, simplify patient access, and help staff accomplish more without bouncing between systems.",https://www.lumahealth.io/platform/integrations/meditech
 luma-health,nextgen,NextGen,native,Luma and NextGen Healthcare have a strategic alliance that brings Luma-powered patient engagement capabilities directly into NextGen Enterprise.,https://www.lumahealth.io/platform/partners
-luma-health,,Nextech,native,Luma connects with Nextech through a bidirectional integration designed to keep patient information accurate,https://www.lumahealth.io/platform/partners
+luma-health,nextech,Nextech,native,Luma connects with Nextech through a bidirectional integration designed to keep patient information accurate,https://www.lumahealth.io/platform/partners
 luma-health,,Greenway Health,native,"Luma and Greenway Health work together to make accessing care, preparing for appointments, and communicating with providers easier.",https://www.lumahealth.io/platform/partners
 luma-health,,PCC,native,"Luma and PCC are bringing patient-centered, AI-enabled communication natively into PCC",https://www.lumahealth.io/platform/partners
 luma-health,,Stripe,native,"Luma processes payments using Stripe, the world-leading payments platform",https://www.lumahealth.io/solutions/revenue/payments
@@ -2129,12 +2131,13 @@ medreception-ai,eclinicalworks,eClinicalWorks,native,"See live EMR integrations 
 medreception-ai,athenahealth,athenahealth,native,"See live EMR integrations (ECW, Athena, others)",https://www.medreception.ai/
 medreception-ai,elation,Elation Health,unclear,EMR Integrations: AI Receptionist for Elation Health,https://www.medreception.ai/pricing
 medreception-ai,tebra,Tebra,unclear,EMR Integrations: AI Receptionist for Tebra,https://www.medreception.ai/pricing
-medreception-ai,,Nextech,unclear,EMR Integrations: AI Receptionist for Nextech,https://www.medreception.ai/pricing
+medreception-ai,nextech,Nextech,unclear,EMR Integrations: AI Receptionist for Nextech,https://www.medreception.ai/pricing
 medreception-ai,simplepractice,SimplePractice,unclear,EMR Integrations: AI Receptionist for SimplePractice,https://www.medreception.ai/pricing
 medreception-ai,epic,Epic,unclear,Available through secure workflow automation,https://www.medreception.ai/integrations
 medreception-ai,weave,Weave,native,MedReception AI integrates with Weave and syncs with your Weave phone system.,https://www.medreception.ai/emr/weave-hub
 medreception-ai,jane-app,Jane,native,Jane App Live AI Receptionist for Jane App,https://www.medreception.ai/integrations
 medreception-ai,nextgen,NextGen,native,NextGen Live AI Receptionist for NextGen Practices,https://www.medreception.ai/integrations
+medreception-ai,eye-cloud-pro,Eye Cloud Pro,native,"Where a direct booking integration exists, as with Eye Cloud Pro and ModMed, Katie writes into the schedule.",https://www.medreception.ai/optometry/working-with-your-practice-management-system
 merrows,tekmetric,Tekmetric,native,"Bookings go onto the Tekmetric calendar and status questions are answered from the repair order, so the advisor stays with the customer at the counter.",https://www.merrows.ai/en/integrations/tekmetric
 merrows,shopmonkey,Shopmonkey,native,"Merrows offers the slots your Shopmonkey calendar has open, writes the appointment with the vehicle and the reason for the visit, and confirms it back by text.",https://www.merrows.ai/en/integrations/shopmonkey
 merrows,mindbody,Mindbody,native,"A client who calls to book is offered the open times on the schedule, the appointment is written to the schedule, and Mindbody sends the confirmation, as it does for a booking made at the front desk.",https://www.merrows.ai/en/integrations/mindbody
@@ -2503,6 +2506,10 @@ opencall-ai,nextgen,NextGen,native,Epic athenahealth eClinicalWorks NextGen ModM
 opencall-ai,zendesk,Zendesk,native,NexHealth Zendesk Google Sheets Google Calendar Gmail Slack,https://opencall.ai/
 opencall-ai,slack,Slack,native,Google Calendar Gmail Slack Show all 24,https://opencall.ai/
 opencall-ai,google-sheets,Google Sheets,native,Zendesk Google Sheets Google Calendar Gmail Slack,https://opencall.ai/
+opencall-ai,revolutionehr,RevolutionEHR,native,"We book straight into the software you run, like RevolutionEHR, Compulink, Eyefinity and Nextech. We confirm yours during setup.",https://opencall.ai/industries/eye-care
+opencall-ai,compulink,Compulink,native,"We book straight into the software you run, like RevolutionEHR, Compulink, Eyefinity and Nextech. We confirm yours during setup.",https://opencall.ai/industries/eye-care
+opencall-ai,eyefinity,Eyefinity,native,"We book straight into the software you run, like RevolutionEHR, Compulink, Eyefinity and Nextech. We confirm yours during setup.",https://opencall.ai/industries/eye-care
+opencall-ai,nextech,Nextech,native,"We book straight into the software you run, like RevolutionEHR, Compulink, Eyefinity and Nextech. We confirm yours during setup.",https://opencall.ai/industries/eye-care
 openvbx,google-calendar,Google Calendar,native,"Share a booking calendar that syncs with Google Calendar and adds Google Meet, Zoom or Microsoft Teams meeting links. Reminders go out automatically, and AI bookings let the voice agent book during a call.",https://openvbx.app/crm-bookings/
 openvbx,,Twilio,native,"OpenVBX works with your own Twilio, Plivo or Telnyx account. Our team can help you set it up and connect it.",https://openvbx.app/pricing/
 openvbx,,Plivo,native,"OpenVBX works with your own Twilio, Plivo or Telnyx account. Our team can help you set it up and connect it.",https://openvbx.app/pricing/
@@ -2776,6 +2783,10 @@ ringready,salesforce,Salesforce,zapier,Connecting RingReady to Salesforce via Za
 ringready,pipedrive,Pipedrive,zapier,"Create a new CRM contact in HubSpot, Salesforce, or Pipedrive for every caller",https://www.ring-ready.com/blog/integrate-ringready-with-zapier
 ringready,slack,Slack,native,RingReady + Slack: Instant Call Notifications for Your Team,https://www.ring-ready.com/blog/integrate-ringready-with-slack
 ringready,google-sheets,Google Sheets,zapier,RingReady + Google Sheets: Auto-Log Every Call to a Spreadsheet,https://www.ring-ready.com/blog/integrate-ringready-with-google-sheets
+ringready,revolutionehr,RevolutionEHR,zapier,"Common integrations: RevolutionEHR, Crystal PM, OfficeMate, Compulink",https://www.ring-ready.com/industries/optometry
+ringready,crystal-pm,Crystal PM,zapier,"Common integrations: RevolutionEHR, Crystal PM, OfficeMate, Compulink",https://www.ring-ready.com/industries/optometry
+ringready,officemate,OfficeMate,zapier,"Common integrations: RevolutionEHR, Crystal PM, OfficeMate, Compulink",https://www.ring-ready.com/industries/optometry
+ringready,compulink,Compulink,zapier,"Common integrations: RevolutionEHR, Crystal PM, OfficeMate, Compulink",https://www.ring-ready.com/industries/optometry
 ringzy-ai,google-calendar,Google Calendar,native,Google Calendar integration included on Pro and Enterprise plans.,https://ringzy.ai/pricing
 ringzy-ai,zapier,Zapier,zapier,Zapier and Outbound Webhooks included on Pro and Enterprise plans.,https://ringzy.ai/pricing
 rondah,,ABELDent,native,"Our integrations directory lists ABELDent, athenahealth, CareStack, Cloud 9, Curve, Denticon, Dentitek, Dentrix, Dentrix Ascend, Dentrix Enterprise, Dolphin, Eaglesoft, Open Dental, Sensei, SoftDent, TDO, Tracker and WinOMS.",https://www.rondah.ai/pricing

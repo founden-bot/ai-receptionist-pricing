@@ -131,7 +131,7 @@ With an AI receptionist, 100 calls of about 3 minutes cost from $20 a month (Cad
 | [Kate by Markate](https://aireceptionists.cc/receptionists/markate-kate) (for home service businesses) | $150 | $350 | $550 | $1,050 |
 | [CallPad](https://aireceptionists.cc/receptionists/callpad) | $150 | $150 | $150 | $150 |
 | [Maple](https://aireceptionists.cc/receptionists/maple) (for restaurants) | $150 | $150 | $150 | $150 |
-| [MedPhone](https://aireceptionists.cc/receptionists/medphone) (for medical practices) | $150 | $270 | $450 | $900 |
+| [MedPhone](https://aireceptionists.cc/receptionists/medphone) (for medical practices and optometrists) | $150 | $270 | $450 | $900 |
 | [Leadlock](https://aireceptionists.cc/receptionists/leadlock) | $151 | $259 | $367 | $637 |
 | [Captivite](https://aireceptionists.cc/receptionists/captivite) | $159 | $339 | $449 | $674 |
 | [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) | $159 | $239 | $499 | $999 |

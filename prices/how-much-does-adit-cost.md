@@ -18,7 +18,7 @@ What 300 calls a month cost at Adit cannot be worked out from its pages. The 5 t
 
 ### Does Adit have an AI receptionist?
 
-Yes: AI Front Desk. It answers after-hours and missed calls for dental, eye care and chiropractic offices and books the appointment. Price: quoted by its sales team. [The same answer for 114 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: AI Front Desk. It answers after-hours and missed calls for dental, eye care and chiropractic offices and books the appointment. Price: quoted by its sales team. [The same answer for 115 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### Can I cancel Adit?
 
@@ -46,11 +46,11 @@ Adit says it connects to AbelDent, Carestream Dental, ClearDent, Cloud 9, Crysta
 
 ### What kinds of business is Adit for?
 
-Adit names 2 trades on its own pages: dental offices and chiropractors.
+Adit names 3 trades on its own pages: dental offices, chiropractors and optometrists.
 
 ### What are the alternatives to Adit?
 
-200 other AI receptionists and answering services serve the same trades. Adit alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+203 other AI receptionists and answering services serve the same trades. Adit alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

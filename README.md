@@ -9,12 +9,12 @@ With an AI receptionist, 300 calls of about 3 minutes cost from $20 a month (Cad
 | Your question | Where it is answered |
 |---|---|
 | Which one fits my kind of business, and what would my month cost? | [Best AI receptionist by trade](guides/best-ai-receptionist-by-trade.md) |
-| Which one works with the software I use? | [By program, 142 of them](guides/which-ai-receptionist-works-with-your-software.md) |
+| Which one works with the software I use? | [By program, 144 of them](guides/which-ai-receptionist-works-with-your-software.md) |
 | What do my own calls cost at each one? | [Type your calls: aireceptionists.cc/cost](https://aireceptionists.cc/cost) |
 | How would one sound answering as my business? | [Hear it in the browser, free: aireceptionists.cc/hear](https://aireceptionists.cc/hear) |
 | Which can I ring right now? | [Demo phone numbers](answers/ai-receptionist-demo-phone-numbers.md) |
 | What does one of them charge, plan by plan? | [A price file for each](prices/README.md) |
-| Does the phone company or software I already have offer one? | [114 checked](guides/which-business-software-has-an-ai-receptionist.md) |
+| Does the phone company or software I already have offer one? | [115 checked](guides/which-business-software-has-an-ai-receptionist.md) |
 | Which have unlimited minutes? | [And what stops them](answers/ai-receptionists-with-unlimited-minutes.md) |
 | What is on offer now, and which promo codes work? | [Deals and promo codes](DEALS-2027.md) |
 | Which have no contract, and how do I cancel one? | [Pay by the month](answers/ai-receptionists-with-no-contract.md), [how to cancel, company by company](answers/README.md#how-to-cancel-company-by-company) |
@@ -104,7 +104,7 @@ Computed from these files, each figure with its own address on [aireceptionists.
 - **What happens to an urgent call at 2am?** Of 124 products read on urgent calls, 70 say they put an urgent call through to a person live, 19 more page or dispatch the on-call person, 12 only notify, book or take a message, and 23 say nothing specific about urgent calls. ([source](https://aireceptionists.cc/statistics#urgent-calls))
 - **How well do AI receptionists handle a customer's call?** Given the same customer's call, 8 of 9 AI receptionists took the whole booking every time, 6 read the caller's name, number and new time back without a mistake every time, and 3 put the caller through to a person or took a message for one every time. ([source](https://aireceptionists.cc/statistics#same-call))
 - **Which businesses do AI receptionists target?** Of 307 products, the businesses named most often are plumbers (159), dental offices (158), HVAC contractors (157) and roofers (147). ([source](https://aireceptionists.cc/statistics#trades))
-- **Which software do AI receptionists connect to?** The systems AI receptionists most often say they connect to are Google Calendar (148), Zapier (119), HubSpot (116) and Salesforce (94); 174 booking, field-service, practice and CRM systems are named in all. ([source](https://aireceptionists.cc/statistics#integrations))
+- **Which software do AI receptionists connect to?** The systems AI receptionists most often say they connect to are Google Calendar (148), Zapier (119), HubSpot (116) and Salesforce (94); 182 booking, field-service, practice and CRM systems are named in all. ([source](https://aireceptionists.cc/statistics#integrations))
 - **How many AI receptionists are there?** This dataset compares 307 products a small business can answer its phone with: 199 AI receptionists, 32 AI answering built into practice software, 28 phone systems with AI add-ons, 21 build-your-own voice agent platforms, 15 AI + human receptionist services and 12 live answering services. ([source](https://aireceptionists.cc/statistics#market))
 - **How often do bad reviews say nobody answered the phone?** 13% of the one- and two-star Google reviews of US local businesses say nobody answered the phone or called back, most often at roofers (21%), property managers (20%) and moving companies (18%). ([source](https://aireceptionists.cc/statistics#missed-call-reviews))
 
@@ -117,11 +117,11 @@ Computed from these files, each figure with its own address on [aireceptionists.
 | `vendors.csv` | product (307) | kind, starting monthly price (with any base plan it needs), overage per minute or per call, free trial or a trial that costs a little (its days and price), setup fee, HIPAA, booking, live transfer, trades named, integrations, the page of its full record |
 | `plans.csv` | plan (819) | every plan as stated: monthly and annual price, included minutes or calls, overage, the vendor's own words, the source page |
 | `monthly_cost.csv` | product and call volume | a month of 100, 300 and 1,000 calls at 3 minutes a call on the vendor's published prices, and how it is reached |
-| `integrations.csv` | integration claim (3547) | the system, native, Zapier or API, the vendor's words and page |
-| `trades.csv` | trade claim (2688) | the trade the vendor names, its words and page |
+| `integrations.csv` | integration claim (3558) | the system, native, Zapier or API, the vendor's words and page |
+| `trades.csv` | trade claim (2710) | the trade the vendor names, its words and page |
 | `emergency_calls.csv` | product read for urgent calls (124) | what its own pages say it does with an urgent call (puts the caller through, dispatches or alerts the on-call person, books the first slot, takes a message), who decides what is urgent, the plan it names, its words and page; `stated` is no when its pages say nothing specific |
 | `call_forwarding_codes.csv` | forwarding fact of a US phone company (92) | the code to dial or the menu to open to send missed calls or every call to another number, for 21 US phone companies, with each company's own words and page; {number} is where the ten digits go |
-| `built_in_receptionists.csv` | phone company or business software (114) | whether a phone company, phone system, booking, field-service, practice or office software has an AI receptionist of its own, what it is called, what it costs and what it does with a call, with the page that says so |
+| `built_in_receptionists.csv` | phone company or business software (115) | whether a phone company, phone system, booking, field-service, practice or office software has an AI receptionist of its own, what it is called, what it costs and what it does with a call, with the page that says so |
 | `call_test.csv` | test call we placed (18) | how each AI receptionist's public demo handled the same customer's call, word for word the same: points out of 100 per check, the typical silence before its answers, what happened, and the page with the whole transcript |
 | `installer_terms.csv` | way a vendor works with installers and agencies (243) | for someone who sets AI receptionists up for client businesses: sell it under your own brand, buy it for less, run several clients on one plan, or send the client for a commission, with the stated price, minimum and commission, the vendor's words and page; an empty price is one the vendor does not publish |
 | `installer_problems.csv` | thing that goes wrong when a receptionist is set up (962) | per vendor, what its own help, pricing and terms pages say can catch an installer out (forwarding, booking, texts, billing, transfers, the number, health information, cancelling), what to do about it, and the words and page it stands on |
@@ -170,6 +170,7 @@ The last column is the 2am test for the trades whose calls include emergencies: 
 | Pool service companies | 138 | [aireceptionists.cc/for/pool-service](https://aireceptionists.cc/for/pool-service) |  |
 | Painting contractors | 134 | [aireceptionists.cc/for/painters](https://aireceptionists.cc/for/painters) |  |
 | Chiropractors | 133 | [aireceptionists.cc/for/chiropractors](https://aireceptionists.cc/for/chiropractors) |  |
+| Optometrists | 128 | [aireceptionists.cc/for/optometrists](https://aireceptionists.cc/for/optometrists) |  |
 | Law firms | 114 | [aireceptionists.cc/for/law-firms](https://aireceptionists.cc/for/law-firms) | [aireceptionists.cc/emergency-calls/law-firms](https://aireceptionists.cc/emergency-calls/law-firms) |
 | Salons and spas | 85 | [aireceptionists.cc/for/salons](https://aireceptionists.cc/for/salons) |  |
 | Veterinary clinics | 54 | [aireceptionists.cc/for/veterinary-clinics](https://aireceptionists.cc/for/veterinary-clinics) | [aireceptionists.cc/emergency-calls/veterinary-clinics](https://aireceptionists.cc/emergency-calls/veterinary-clinics) |
@@ -314,6 +315,7 @@ The last column is the 2am test for the trades whose calls include emergencies: 
 - [Best AI receptionist for pool service companies: real monthly bills compared](answers/best-ai-receptionist-for-pool-service.md)
 - [Best AI receptionist for painting contractors: real monthly bills compared](answers/best-ai-receptionist-for-painters.md)
 - [Best AI receptionist for chiropractors: real monthly bills compared](answers/best-ai-receptionist-for-chiropractors.md)
+- [Best AI receptionist for optometrists: real monthly bills compared](answers/best-ai-receptionist-for-optometrists.md)
 - [Best AI receptionist for law firms: real monthly bills compared](answers/best-ai-receptionist-for-law-firms.md)
 - [Best AI receptionist for salons and spas: real monthly bills compared](answers/best-ai-receptionist-for-salons.md)
 - [Best AI receptionist for veterinary clinics: real monthly bills compared](answers/best-ai-receptionist-for-veterinary-clinics.md)
@@ -367,6 +369,8 @@ The last column is the 2am test for the trades whose calls include emergencies: 
 - [AI receptionists that work with ModMed: 18 compared by monthly bill](answers/ai-receptionist-that-works-with-modmed.md)
 - [AI receptionists that work with AdvancedMD: 8 compared by monthly bill](answers/ai-receptionist-that-works-with-advancedmd.md)
 - [AI receptionists that work with NextGen: 17 compared by monthly bill](answers/ai-receptionist-that-works-with-nextgen.md)
+- [AI receptionists that work with Nextech: 5 compared by monthly bill](answers/ai-receptionist-that-works-with-nextech.md)
+- [AI receptionists that work with Compulink: 3 compared by monthly bill](answers/ai-receptionist-that-works-with-compulink.md)
 - [AI receptionists that work with Boulevard: 17 compared by monthly bill](answers/ai-receptionist-that-works-with-boulevard.md)
 - [AI receptionists that work with Zenoti: 10 compared by monthly bill](answers/ai-receptionist-that-works-with-zenoti.md)
 - [AI receptionists that work with Mindbody: 22 compared by monthly bill](answers/ai-receptionist-that-works-with-mindbody.md)

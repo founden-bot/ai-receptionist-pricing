@@ -31,8 +31,8 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
 | [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) | $40 | None of the same |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | None of the same |
-| [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $69 | None of the same |
-| [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | None of the same |
+| [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | None of the same |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | None of the same |
 
 ## More about MedPhone
 
@@ -44,13 +44,13 @@ MedPhone's lowest published plan, Starter, is $150 a month, or $1,800 a year. Fo
 
 At 300 calls a month of about 3 minutes, the plan of MedPhone that costs least at that volume comes to $270 a month on its published prices. Of the 78 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 50 cost less (the lowest, Caddy, $19.99) and 28 cost more. Across every kind of product for the same trades, 75 of 123 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MedPhone](https://aireceptionists.cc/receptionists/medphone/alternatives).
 
-### Is MedPhone or AgentZap cheaper?
+### Is MedPhone or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, MedPhone costs less: $270 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs MedPhone, side by side](https://aireceptionists.cc/compare/agentzap-vs-medphone).
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $270 for MedPhone, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs MedPhone, side by side](https://aireceptionists.cc/compare/ask-benny-vs-medphone).
 
-### Is MedPhone or AI Phone 360 cheaper?
+### Is MedPhone or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266.24 a month against $270 for MedPhone, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AI Phone 360 vs MedPhone, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-medphone).
+At 300 calls a month of about 3 minutes, MedPhone costs less: $270 a month against $409 for Frontivo.io, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Frontivo.io vs MedPhone, side by side](https://aireceptionists.cc/compare/frontivo-vs-medphone).
 
 ### Does MedPhone have a free trial?
 
@@ -66,11 +66,11 @@ MedPhone says it connects to athenahealth, eClinicalWorks, ModMed, Dentrix, Next
 
 ### What kinds of business is MedPhone for?
 
-MedPhone names one trade on its own pages: medical practices.
+MedPhone names 2 trades on its own pages: medical practices and optometrists.
 
 ### What are the alternatives to MedPhone?
 
-200 other AI receptionists and answering services serve the same trades. MedPhone alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+201 other AI receptionists and answering services serve the same trades. MedPhone alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

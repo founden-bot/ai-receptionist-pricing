@@ -106,7 +106,7 @@ With an AI receptionist, 200 calls of about 3 minutes cost from $20 a month (Cad
 | [Aircall AI Receptionist](https://aireceptionists.cc/receptionists/aircall) | $99 | $250 | $435 | $805 |
 | [dolfyn](https://aireceptionists.cc/receptionists/dolfyn) | $179 | $179 | $179 | $179 |
 | [Alayic](https://aireceptionists.cc/receptionists/alayic) | $114 | $246 | $358 | $553 |
-| [MedPhone](https://aireceptionists.cc/receptionists/medphone) (for medical practices) | $150 | $270 | $450 | $900 |
+| [MedPhone](https://aireceptionists.cc/receptionists/medphone) (for medical practices and optometrists) | $150 | $270 | $450 | $900 |
 | [Reception](https://aireceptionists.cc/receptionists/reception-ai) | $87 | $199 | $309 | $639 |
 | [Consio](https://aireceptionists.cc/receptionists/consio) | $99 | $267 | $398 | $780 |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $114 | $264 | $414 | $789 |

@@ -34,7 +34,7 @@ Echo Booking says it connects to eClinicalWorks, athenahealth, PrognoCIS, Practi
 
 ### What kinds of business is Echo Booking for?
 
-Echo Booking names 4 trades on its own pages: dental offices, medical practices, therapists and counselors and physical therapy clinics.
+Echo Booking names 5 trades on its own pages: dental offices, medical practices, therapists and counselors, optometrists and physical therapy clinics.
 
 ### What are the alternatives to Echo Booking?
 

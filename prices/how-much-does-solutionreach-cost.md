@@ -19,10 +19,10 @@ What 300 calls a month cost at Solutionreach cannot be worked out from its pages
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
-| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | None of the same |
-| [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $69 | None of the same |
-| [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | None of the same |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | None of the same |
+| [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | None of the same |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | None of the same |
+| [Mitra](https://aireceptionists.cc/receptionists/mitra) | $300 | None of the same |
+| [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $409 | None of the same |
 
 ## More about Solutionreach
 
@@ -44,7 +44,7 @@ Solutionreach says it connects to Dentrix, Open Dental and Eaglesoft, according 
 
 ### What kinds of business is Solutionreach for?
 
-Solutionreach names 2 trades on its own pages: dental offices and medical practices.
+Solutionreach names 3 trades on its own pages: dental offices, medical practices and optometrists.
 
 ### What are the alternatives to Solutionreach?
 

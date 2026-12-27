@@ -38,7 +38,7 @@ Hello Patient says it connects to athenahealth, eClinicalWorks, ModMed, NextGen,
 
 ### What kinds of business is Hello Patient for?
 
-Hello Patient names 5 trades on its own pages: dental offices, medical practices, med spas, therapists and counselors and veterinary clinics.
+Hello Patient names 6 trades on its own pages: dental offices, medical practices, med spas, therapists and counselors, optometrists and veterinary clinics.
 
 ### What are the alternatives to Hello Patient?
 

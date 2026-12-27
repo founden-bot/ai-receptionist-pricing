@@ -37,7 +37,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does Zoom Phone have an AI receptionist?
 
-Yes: Zoom AI Receptionist. It greets callers, answers questions, books appointments and routes calls. The version for other phone systems is marked coming soon. Price: $0.30 a minute on top of a Zoom Phone plan. [The same answer for 114 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Zoom AI Receptionist. It greets callers, answers questions, books appointments and routes calls. The version for other phone systems is marked coming soon. Price: $0.30 a minute on top of a Zoom Phone plan. [The same answer for 115 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Zoom AI Receptionist cost a year?
 

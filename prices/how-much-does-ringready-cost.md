@@ -70,11 +70,11 @@ RingReady's own pages say it alerts your on-call person when a call is urgent: "
 
 ### What does RingReady integrate with?
 
-RingReady says it connects to Calendly, Housecall Pro, Zapier, ServiceTitan, Jobber, Clio, Google Calendar, HubSpot, Salesforce, Pipedrive, Slack, Google Sheets, according to its own pages (read Dec 25, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+RingReady says it connects to Calendly, Housecall Pro, Zapier, ServiceTitan, Jobber, Clio, Google Calendar, HubSpot, Salesforce, Pipedrive, Slack, Google Sheets and 4 more, according to its own pages (read Dec 25, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is RingReady for?
 
-RingReady names 39 trades on its own pages: dental offices, medical practices, med spas, HVAC contractors, plumbers, electricians, roofers, pest control companies, landscaping and lawn care companies, locksmiths, garage door companies, cleaning companies, water and fire restoration companies, junk removal companies, pressure washing companies, tree service companies, fence companies, therapists and counselors, contractors and remodelers, appliance repair companies, handyman services, moving companies, towing companies, pool service companies, painting contractors, chiropractors, law firms, salons and spas, veterinary clinics, auto repair shops, accounting firms, funeral homes, physical therapy clinics, mortgage brokers, pet groomers, real estate agents, property managers, IT companies and MSPs and insurance agencies. It also sells to any small business.
+RingReady names 40 trades on its own pages: dental offices, medical practices, med spas, HVAC contractors, plumbers, electricians, roofers, pest control companies, landscaping and lawn care companies, locksmiths, garage door companies, cleaning companies, water and fire restoration companies, junk removal companies, pressure washing companies, tree service companies, fence companies, therapists and counselors, contractors and remodelers, appliance repair companies, handyman services, moving companies, towing companies, pool service companies, painting contractors, chiropractors, optometrists, law firms, salons and spas, veterinary clinics, auto repair shops, accounting firms, funeral homes, physical therapy clinics, mortgage brokers, pet groomers, real estate agents, property managers, IT companies and MSPs and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to RingReady?
 

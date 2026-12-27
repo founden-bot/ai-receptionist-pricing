@@ -72,7 +72,7 @@ Convocore says it connects to Google Calendar, Microsoft Outlook, Calendly, HubS
 
 ### What kinds of business is Convocore for?
 
-Convocore names 16 trades on its own pages: dental offices, medical practices, med spas, HVAC contractors, plumbers, chiropractors, law firms, salons and spas, veterinary clinics, auto repair shops, accounting firms, gyms and fitness studios, hotels and inns, real estate agents, restaurants and insurance agencies. It also sells to any small business.
+Convocore names 17 trades on its own pages: dental offices, medical practices, med spas, HVAC contractors, plumbers, chiropractors, optometrists, law firms, salons and spas, veterinary clinics, auto repair shops, accounting firms, gyms and fitness studios, hotels and inns, real estate agents, restaurants and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to Convocore?
 

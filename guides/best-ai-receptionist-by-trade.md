@@ -1,4 +1,4 @@
-# The best AI receptionist for your trade: 53 trades compared by monthly bill
+# The best AI receptionist for your trade: 54 trades compared by monthly bill
 
 There is no single best one: it depends on your trade, your number of calls and the software you book into. For each trade below: how many receptionists say they serve it, and which cost least for the same month, 300 calls of 3 minutes a month. A bill includes the plan and the extra minutes it would charge. Prices are read from each company's own pages, the oldest on 2026-11-30 and the newest on 2026-12-27. Nobody pays for a place in this list: it is ordered by the bill.
 
@@ -119,6 +119,10 @@ Put in your own number of calls: [aireceptionists.cc/cost](https://aireceptionis
 ### What is the best AI receptionist for chiropractors?
 
 133 AI receptionists and answering services say on their own pages that they serve chiropractors. For 300 calls of 3 minutes a month, the lowest bills on a plan with a signed HIPAA agreement (BAA) are [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($140), [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) ($144), [OrangeChat](https://aireceptionists.cc/receptionists/orangechat) ($149) and [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150). On our identical test call, ElevenLabs Agents scored 98, OrangeChat scored 95 and VoiceFleet scored 95 of 100. The full comparison: [aireceptionists.cc/for/chiropractors](https://aireceptionists.cc/for/chiropractors).
+
+### What is the best AI receptionist for optometrists?
+
+128 AI receptionists and answering services say on their own pages that they serve optometrists. For 300 calls of 3 minutes a month, the lowest bills on a plan with a signed HIPAA agreement (BAA) are [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($140), [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) ($144), [OrangeChat](https://aireceptionists.cc/receptionists/orangechat) ($149) and [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($154). On our identical test call, ElevenLabs Agents scored 98, OrangeChat scored 95 and VoiceFleet scored 95 of 100. The full comparison: [aireceptionists.cc/for/optometrists](https://aireceptionists.cc/for/optometrists).
 
 ### What is the best AI receptionist for law firms?
 

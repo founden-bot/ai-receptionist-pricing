@@ -51,13 +51,13 @@ PolyAI's lowest published plan, Essentials, is $49 a month, or $588 a year. For 
 
 At 300 calls a month of about 3 minutes, the plan of PolyAI that costs least at that volume comes to $199 a month on its published prices. Of the 15 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 13 cost less (the lowest, Retell AI, $63) and 2 cost more. Across every kind of product for the same trades, 52 of 130 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than PolyAI](https://aireceptionists.cc/receptionists/polyai/alternatives).
 
-### Is PolyAI or Aira cheaper?
-
-At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $199 for PolyAI, on their published prices (read Dec 27, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs PolyAI, side by side](https://aireceptionists.cc/compare/aira-vs-polyai).
-
 ### Is PolyAI or Ask Benny cheaper?
 
 At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $199 for PolyAI, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs PolyAI, side by side](https://aireceptionists.cc/compare/ask-benny-vs-polyai).
+
+### Is PolyAI or Frontivo.io cheaper?
+
+At 300 calls a month of about 3 minutes, PolyAI costs less: $199 a month against $409 for Frontivo.io, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Frontivo.io vs PolyAI, side by side](https://aireceptionists.cc/compare/frontivo-vs-polyai).
 
 ### Does PolyAI have a free trial?
 
@@ -77,11 +77,11 @@ PolyAI says it connects to Google Calendar, Calendly, Gmail, Google Drive, Slack
 
 ### What kinds of business is PolyAI for?
 
-PolyAI names 4 trades on its own pages: medical practices, therapists and counselors, hotels and inns and restaurants. It also sells to any small business.
+PolyAI names 5 trades on its own pages: medical practices, therapists and counselors, optometrists, hotels and inns and restaurants. It also sells to any small business.
 
 ### What are the alternatives to PolyAI?
 
-222 other AI receptionists and answering services serve the same trades or any small business. PolyAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+223 other AI receptionists and answering services serve the same trades or any small business. PolyAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

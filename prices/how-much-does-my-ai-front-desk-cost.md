@@ -54,9 +54,9 @@ At 300 calls a month of about 3 minutes, the plan of My AI Front Desk that costs
 
 At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $264 a month against $409 for Frontivo.io, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Frontivo.io vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/frontivo-vs-my-ai-front-desk).
 
-### Is My AI Front Desk or Upfirst cheaper?
+### Is My AI Front Desk or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Upfirst costs less: $159.95 a month against $264 for My AI Front Desk, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [My AI Front Desk vs Upfirst, side by side](https://aireceptionists.cc/compare/my-ai-front-desk-vs-upfirst).
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $264 for My AI Front Desk, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/ask-benny-vs-my-ai-front-desk).
 
 ### Does My AI Front Desk have a free trial?
 
@@ -76,7 +76,7 @@ My AI Front Desk says it connects to HubSpot, GoHighLevel, Google Calendar, Micr
 
 ### What kinds of business is My AI Front Desk for?
 
-My AI Front Desk names 42 trades on its own pages: dental offices, medical practices, med spas, HVAC contractors, plumbers, electricians, roofers, home service businesses, pest control companies, landscaping and lawn care companies, cleaning companies, junk removal companies, pressure washing companies, tree service companies, fence companies, therapists and counselors, contractors and remodelers, handyman services, moving companies, towing companies, pool service companies, painting contractors, chiropractors, law firms, salons and spas, veterinary clinics, auto repair shops, accounting firms, gyms and fitness studios, hotels and inns, funeral homes, churches, mortgage brokers, financial advisors, massage therapists, barbershops, nail salons, pet groomers, real estate agents, property managers, restaurants and insurance agencies. It also sells to any small business.
+My AI Front Desk names 43 trades on its own pages: dental offices, medical practices, med spas, HVAC contractors, plumbers, electricians, roofers, home service businesses, pest control companies, landscaping and lawn care companies, cleaning companies, junk removal companies, pressure washing companies, tree service companies, fence companies, therapists and counselors, contractors and remodelers, handyman services, moving companies, towing companies, pool service companies, painting contractors, chiropractors, optometrists, law firms, salons and spas, veterinary clinics, auto repair shops, accounting firms, gyms and fitness studios, hotels and inns, funeral homes, churches, mortgage brokers, financial advisors, massage therapists, barbershops, nail salons, pet groomers, real estate agents, property managers, restaurants and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to My AI Front Desk?
 

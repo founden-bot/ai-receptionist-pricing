@@ -9,9 +9,9 @@ What 300 calls a month cost at Assort Health cannot be worked out from its pages
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
-| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | None of the same |
-| [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | athenahealth |
-| [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | athenahealth |
+| [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | None of the same |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | None of the same |
+| [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $409 | None of the same |
 | [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $679 | athenahealth |
 
 ## More about Assort Health
@@ -34,11 +34,11 @@ Assort Health says it connects to athenahealth, medent, ModMed, NextGen, Veradig
 
 ### What kinds of business is Assort Health for?
 
-Assort Health names 2 trades on its own pages: medical practices and therapists and counselors.
+Assort Health names 3 trades on its own pages: medical practices, therapists and counselors and optometrists.
 
 ### What are the alternatives to Assort Health?
 
-201 other AI receptionists and answering services serve the same trades. Assort Health alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+202 other AI receptionists and answering services serve the same trades. Assort Health alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

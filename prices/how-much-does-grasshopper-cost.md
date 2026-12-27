@@ -16,7 +16,7 @@ Prices read on [its own page](https://grasshopper.com/pricing/), 2026-12-08.
 
 ### Does Grasshopper have an AI receptionist?
 
-Through a partner, Smith.ai. Grasshopper has none of its own. It offers its customers Smith.ai's, answered by AI or by people, which you pay for apart from your phone plan. [The same answer for 114 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Through a partner, Smith.ai. Grasshopper has none of its own. It offers its customers Smith.ai's, answered by AI or by people, which you pay for apart from your phone plan. [The same answer for 115 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Grasshopper cost a year?
 

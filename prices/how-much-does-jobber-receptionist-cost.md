@@ -38,7 +38,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does Jobber have an AI receptionist?
 
-Yes: Jobber Receptionist. It answers calls and texts around the clock, books visits in your Jobber schedule and alerts you to urgent calls. Price: $99 a month with 100 conversations, then $0.79 each, on top of a Jobber plan from $49. The Plus plan includes it without a limit. [The same answer for 114 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Jobber Receptionist. It answers calls and texts around the clock, books visits in your Jobber schedule and alerts you to urgent calls. Price: $99 a month with 100 conversations, then $0.79 each, on top of a Jobber plan from $49. The Plus plan includes it without a limit. [The same answer for 115 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Jobber Receptionist cost a year?
 

@@ -49,7 +49,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does Quo (OpenPhone) have an AI receptionist?
 
-Yes: Sona. Sona answers calls and texts back leads at any hour, inside the Quo app you already use. Price: every plan includes enough free credits for 10 calls. More start at $25 a month for 40 calls. [The same answer for 114 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Sona. Sona answers calls and texts back leads at any hour, inside the Quo app you already use. Price: every plan includes enough free credits for 10 calls. More start at $25 a month for 40 calls. [The same answer for 115 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Quo Sona cost a year?
 

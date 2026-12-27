@@ -49,13 +49,13 @@ No. Its lowest price is $49 a month (plus $1.37 a minute), as on 2 dated copies 
 
 At 300 calls a month of about 3 minutes, the plan of MAP Communications that costs least at that volume comes to $1,161 a month on its published prices. Of the 4 other live answering services that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Signius Communications, $1,123.75) and 3 cost more. Across every kind of product for the same trades, 153 of 158 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MAP Communications](https://aireceptionists.cc/receptionists/map-communications/alternatives).
 
-### Is MAP Communications or Upfirst cheaper?
-
-At 300 calls a month of about 3 minutes, Upfirst costs less: $159.95 a month against $1,161 for MAP Communications, on their published prices (read Dec 8, 2026 and Dec 27, 2026). At another volume the order can change. [MAP Communications vs Upfirst, side by side](https://aireceptionists.cc/compare/map-communications-vs-upfirst).
-
 ### Is MAP Communications or Frontivo.io cheaper?
 
 At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $1,161 for MAP Communications, on their published prices (read Dec 8, 2026 and Dec 27, 2026). At another volume the order can change. [Frontivo.io vs MAP Communications, side by side](https://aireceptionists.cc/compare/frontivo-vs-map-communications).
+
+### Is MAP Communications or Upfirst cheaper?
+
+At 300 calls a month of about 3 minutes, Upfirst costs less: $159.95 a month against $1,161 for MAP Communications, on their published prices (read Dec 8, 2026 and Dec 27, 2026). At another volume the order can change. [MAP Communications vs Upfirst, side by side](https://aireceptionists.cc/compare/map-communications-vs-upfirst).
 
 ### Does MAP Communications have a free trial?
 
@@ -75,7 +75,7 @@ MAP Communications says it connects to Calendly, Google Calendar, Clio, Rocket M
 
 ### What kinds of business is MAP Communications for?
 
-MAP Communications names 31 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, electricians, roofers, home service businesses, pest control companies, landscaping and lawn care companies, locksmiths, solar installers, tree service companies, therapists and counselors, contractors and remodelers, moving companies, towing companies, law firms, salons and spas, veterinary clinics, auto repair shops, car dealerships, gyms and fitness studios, hotels and inns, funeral homes, churches, mortgage brokers, real estate agents, property managers, restaurants, nonprofits and schools. It also sells to any small business.
+MAP Communications names 32 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, electricians, roofers, home service businesses, pest control companies, landscaping and lawn care companies, locksmiths, solar installers, tree service companies, therapists and counselors, contractors and remodelers, moving companies, towing companies, optometrists, law firms, salons and spas, veterinary clinics, auto repair shops, car dealerships, gyms and fitness studios, hotels and inns, funeral homes, churches, mortgage brokers, real estate agents, property managers, restaurants, nonprofits and schools. It also sells to any small business.
 
 ### What are the alternatives to MAP Communications?
 

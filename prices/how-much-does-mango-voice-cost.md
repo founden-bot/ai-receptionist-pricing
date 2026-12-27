@@ -16,9 +16,9 @@ What 300 calls a month cost at Mango Voice cannot be worked out from its pages. 
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Dentrix, Curve Dental |
-| [Dentina](https://aireceptionists.cc/receptionists/dentina) | $299 | Dentrix, Dentrix Ascend, Eaglesoft, Curve Dental |
-| [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) | $350 | Dentrix Ascend, Eaglesoft, Dentrix, Curve Dental |
+| [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | None of the same |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Dentrix, Dentrix Ascend, Eaglesoft, Curve Dental |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Dentrix, Eaglesoft, Curve Dental, Jane |
 
@@ -54,7 +54,7 @@ Mango Voice says it connects to Dentrix, Curve Dental, Dentally, Jane, Eaglesoft
 
 ### What kinds of business is Mango Voice for?
 
-Mango Voice names 4 trades on its own pages: dental offices, medical practices, chiropractors and veterinary clinics.
+Mango Voice names 5 trades on its own pages: dental offices, medical practices, chiropractors, optometrists and veterinary clinics.
 
 ### What are the alternatives to Mango Voice?
 

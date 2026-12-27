@@ -42,7 +42,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does CallRail have an AI receptionist?
 
-Yes: Voice Assist. Voice Assist answers calls and texts, books appointments and takes down leads beside CallRail's call tracking. Price: from $95 a month, plus Lead Tracking from $55. After 50 calls, $1 a call. [The same answer for 114 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Voice Assist. Voice Assist answers calls and texts, books appointments and takes down leads beside CallRail's call tracking. Price: from $95 a month, plus Lead Tracking from $55. After 50 calls, $1 a call. [The same answer for 115 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does CallRail Voice Assist cost a year?
 

@@ -34,11 +34,11 @@ KickCall's own pages say it puts the caller through and books the first slot whe
 
 ### What does KickCall integrate with?
 
-KickCall says it connects to Open Dental, Dentrix Ascend, Curve Dental, Oscar Pro, AdvancedMD, Lawmatics, Clio, Zendesk, Dentrix, Eaglesoft, Denticon, Dolphin Management and 19 more, according to its own pages (read Dec 8, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+KickCall says it connects to Open Dental, Dentrix Ascend, Curve Dental, Oscar Pro, AdvancedMD, Lawmatics, Clio, Zendesk, Dentrix, Eaglesoft, Denticon, Dolphin Management and 21 more, according to its own pages (read Dec 8, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is KickCall for?
 
-KickCall names 5 trades on its own pages: dental offices, medical practices, med spas, law firms and salons and spas.
+KickCall names 6 trades on its own pages: dental offices, medical practices, med spas, optometrists, law firms and salons and spas.
 
 ### What are the alternatives to KickCall?
 

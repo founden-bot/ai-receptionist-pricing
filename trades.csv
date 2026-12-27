@@ -21,6 +21,7 @@ abby-connect,home_services,Answering Service for Contractors & Home Services,htt
 adit,dental,Industry Dental Optometry Chiropractic Orthodontics,https://adit.com/ai-front-desk
 adit,chiropractic,Industry Dental Optometry Chiropractic Orthodontics,https://adit.com/ai-front-desk
 adit,chiropractic,AI-Powered Chiropractic Patient Communication Software,https://adit.com/chiropractic
+adit,optometry,Adit helps optometry practices streamline operations and create better patient experiences.,https://adit.com/optometry
 aeva,physical_therapy,"Allied health clinics on Cliniko, Splose, PracSuite or Nookal that want calls booked straight into the calendar",https://www.aevaai.com/
 aeva,chiropractic,The Standard for AI Phone Answering in Allied Health.,https://www.aevaai.com/
 agentzap,salon_spa,AI Receptionist for Hair Salons.,https://agentzap.ai/industries/salon
@@ -283,8 +284,10 @@ ask-benny,fitness,Gyms & Fitness Studios,https://askbenny.ca/industries
 ask-benny,hotels,,https://askbenny.ca/industries
 ask-benny,car_dealerships,Car Dealers,https://askbenny.ca/industries
 ask-benny,auto,Auto Repair Shops,https://askbenny.ca/industries
+ask-benny,optometry,See clearer practice growth with AI call handling for your optometry office.,https://askbenny.us/industries/optometrists
 assort-health,medical,specialty practices,https://www.assorthealth.com/about-us
 assort-health,mental_health,Behavioral Health,https://www.assorthealth.com
+assort-health,optometry,Patient Access AI That Thrives on the Volume and Subspecialty Depth of Ophthalmology,https://www.assorthealth.com/ophthalmology
 autocalls,plumbing,AI Receptionist for Plumbers & HVAC,https://autocalls.ai/industries/home-services-and-hvac
 autocalls,hvac,"The best AI answering service for plumbers, HVAC companies, electricians, and contractors that want every service call answered and every job booked.",https://autocalls.ai/industries/home-services-and-hvac
 autocalls,electrical,"Handles power outage calls, panel upgrade inquiries, outlet and wiring issues, and EV charger installations.",https://autocalls.ai/industries/home-services-and-hvac
@@ -635,6 +638,7 @@ convocore,chiropractic,AI receptionist for chiropractic offices.,https://convoco
 convocore,hotels,"AI receptionist for hotels answers reservation, guest and concierge questions 24/7",https://convocore.app/ai-receptionist
 convocore,fitness,"Convocore answers calls, WhatsApp and Instagram DMs for yoga, pilates and fitness studios and books trial classes.",https://convocore.app/ai-receptionist
 convocore,accounting,AI receptionist for CPAs and accounting firms.,https://convocore.app/ai-receptionist
+convocore,optometry,AI Receptionists for Optometry Practices,https://convocore.app/ai-for/optometry
 dapta,home_services,Home Services,https://dapta.ai/
 dapta,plumbing,"Whether it’s plumbing, HVAC, or landscaping",https://dapta.ai/ai-text-agent-for-ai-sms/
 dapta,hvac,"Whether it’s plumbing, HVAC, or landscaping",https://dapta.ai/ai-text-agent-for-ai-sms/
@@ -734,6 +738,7 @@ echo-booking,medical,medical and radiology practices,https://www.echobooking.com
 echo-booking,dental,,https://www.echobooking.com/solutions
 echo-booking,physical_therapy,Orthopedics and Physical Therapy,https://www.echobooking.com/solutions
 echo-booking,mental_health,Behavioral Health,https://www.echobooking.com/solutions
+echo-booking,optometry,An AI receptionist built for optometry & ophthalmology practices,https://www.echobooking.com/specialties/optometry-ophthalmology
 echocall,medical,"KI-Telefonassistent für Arztpraxen ab 0,18 €/Minute",https://echocall.de/use-case/healthcare
 echocall,real_estate,"KI-Telefonassistent für Immobilienmakler ab 0,18 €/Minute",https://echocall.de/use-case/real-estate
 echocall,property_management,"KI-Telefonassistent für Hausverwaltungen ab 0,18 €/Minute",https://echocall.de/use-case/property-management
@@ -852,6 +857,7 @@ frontivo,pressure_washing,Pressure Washing Answering Service & AI Agent,https://
 frontivo,mental_health,AI Receptionist for Therapists & Counselors,https://frontivo.io/ai-receptionist-for-therapists
 frontivo,towing,"Towing Dispatch Answering Service, AI 24/7",https://frontivo.io/ai-receptionist-for-towing-companies
 frontivo,tree_service,Tree Service Answering Service & AI Agent,https://frontivo.io/ai-receptionist-for-tree-services
+frontivo,optometry,Optometrist & Eye Doctor Answering Service and AI Receptionist,https://frontivo.io/ai-receptionist-for-optometrists
 funeralwiseai,funeral_homes,AI ANSWERING FOR FUNERAL HOMES,https://funeralwiseai.com/
 futuro,restaurants,,https://www.futurocorp.com/
 futuro,salon_spa,Beauty & Salons,https://www.futurocorp.com/
@@ -972,6 +978,7 @@ hello-patient,medical,Helping busy urgent care practices make every minute count
 hello-patient,medical,"AI agents for primary care that answer every call, bring patients back, and handle billing, around the clock.",https://www.hellopatient.com/specialties/primary-health-care
 hello-patient,med_spa,AI Scheduling & Communication for MedSpas,https://www.hellopatient.com/specialties/medspa
 hello-patient,mental_health,Mental Health,https://www.hellopatient.com/specialties/mental-health
+hello-patient,optometry,Helping busy optometry practices get more patients in the door,https://www.hellopatient.com/specialties/optometry
 hellocounsel,legal,Personal Injury,https://www.hellocounsel.ai/practice-area/social-security-disability
 hellosetter,roofing,Roofing answering service and appointment setter for storm weeks,https://www.hellosetter.com/industries/roofing
 hellosetter,hvac,"HVAC answering service that books the visit, day or night",https://www.hellosetter.com/industries/hvac
@@ -1144,6 +1151,7 @@ kickcall,medical,AI Receptionist for USA Healthcare Practices,https://www.kickca
 kickcall,med_spa,Built for How Med Spas Actually Run.,https://www.kickcall.ai/beauty-wellness/ai-receptionist-for-med-spa-clinics
 kickcall,salon_spa,"Kickcall is an AI receptionist for hair salons that answers calls, helps clients choose",https://www.kickcall.ai/beauty-wellness/ai-receptionist-for-hair-salons
 kickcall,legal,"Kickcall integrates seamlessly with Lawmatics, helping law firms automate client communication, intake, and follow-ups.",https://www.kickcall.ai/integrations/lawmatics
+kickcall,optometry,AI Receptionist for USA Eye Care Clinics,https://www.kickcall.ai/healthcare/usa/ai-receptionist-for-eye-care-clinics
 krispcall,real_estate,"KrispCall AI Voice Agent takes care of the calls your team cannot get to, handling FAQs, qualifying leads, and routing hot prospects instantly to the right rep.",https://krispcall.com/ai-voice-agent/
 krispcall,home_services,"Never miss a call, lead, or customer again. It works 24/7, delivering natural, human-like conversations across inbound and outbound calls.",https://krispcall.com/ai-voice-agent/
 krispcall,nonprofits,Business Phone Service for Nonprofits,https://krispcall.com/industry/non-profit/
@@ -1296,6 +1304,7 @@ mango-voice,dental,Dental Service Organizations (DSO),https://mangovoice.com/pri
 mango-voice,medical,The AI voice platform built for healthcare,https://mangovoice.com/mango-ai
 mango-voice,chiropractic,Mango Voice integrates with ChiroCat to bring caller context and call logging to chiropractic practices.,https://mangovoice.com/partners
 mango-voice,veterinary,"Dental is where we proved it. Chiropractic, optometry, and veterinary are where we are deploying it.",https://mangovoice.com/about-us
+mango-voice,optometry,The AI voice platform built for optometry.,https://mangovoice.com/optometry
 mangomint,salon_spa,Built for high-performing hair salons,https://www.mangomint.com/solutions/hair-salon-software/
 mangomint,med_spa,#1 software for high-performing med spas,https://www.mangomint.com/solutions/medical-spa-software/
 mangomint,massage,"Best Massage Studio Software for Booking, Scheduling & Payments | Mangomint",https://www.mangomint.com/solutions/massage-studio-software/
@@ -1332,6 +1341,7 @@ map-communications,construction,Live Contractor Answering Service,https://www.ma
 map-communications,landscaping,Landscaping Answering Service - Free Trial,https://www.mapcommunications.com/industries/contractors/landscaper-answering-service/
 map-communications,pest_control,Pest Control Answering Service - Free 1 Week Trial,https://www.mapcommunications.com/industries/contractors/pest-control-answering-service/
 map-communications,mortgage,Mortgage Brokers Answering Service,https://www.mapcommunications.com/industries/financial/mortgage-brokers-answering-services/
+map-communications,optometry,"Map Communications eye doctor answering service is specially designed to fit the unique requirements of Ophthalmologists, Optometrists, and Opticians.",https://www.mapcommunications.com/industries/medical-profession/eye-doctor-answering-service/
 maple,restaurants,Maple is the 24/7 AI voice agent for restaurants.,https://maple.inc/
 maplevoice,restaurants,"Restaurants Take orders, answer menu questions, suggest add-ons, and keep rush-hour calls from slipping away.",https://www.maplevoice.ai/industries
 maplevoice,medical,"Healthcare Help with appointment requests, reminders, common questions, and front desk overflow.",https://www.maplevoice.ai/industries
@@ -1401,12 +1411,14 @@ marlie-ai,pet_grooming,AI Receptionist for Pet Services & Veterinarians,https://
 masalavoice,restaurants,24/7 AI Phone Answering for Restaurants With Complex Orders,https://www.masalavoice.com/
 matador-ai,car_dealerships,Automotive AI for car dealerships,https://matador.ai/ai-for-automotive
 medphone,medical,medical practices,https://medphone.ai/
+medphone,optometry,AI receptionist for optometry practices.,https://medphone.ai/ai-receptionist-optometry/
 medreception-ai,medical,"a Compliancy Group verified, HIPAA compliant AI medical receptionist designed for clinics, private practices, and healthcare organizations",https://www.medreception.ai/
 medreception-ai,med_spa,"AI Receptionist for Med Spas: Booking and Calls, 24/7",https://www.medreception.ai/ai-for-med-spas
 medreception-ai,mental_health,Behavioral Health Phone Support,https://www.medreception.ai/ecw/behavioral-health
 medreception-ai,chiropractic,AI Receptionist for Chiropractic Clinics,https://www.medreception.ai/ai-receptionist-chiropractic
 medreception-ai,dental,The AI receptionist for dental practices,https://www.medreception.ai/ai-receptionist-dental
 medreception-ai,physical_therapy,AI Receptionist for Physical Therapy Clinics,https://www.medreception.ai/ai-receptionist-physical-therapy
+medreception-ai,optometry,"Phone workflows mapped to how an eye care practice actually runs, with exams booked during the call and urgent eye complaints routed by your rules",https://www.medreception.ai/optometry
 merrows,auto,"An AI-powered rep that answers your phone: Merrows books appointments, answers status calls, and reschedules no-shows over phone, chat, and SMS, wired into your shop management calendar.",https://www.merrows.ai/en/automotive
 merrows,restaurants,"Merrows picks up with the menu, modifiers, hours, and store-specific upsells already loaded. It hands the order straight into Square so the kitchen ticket prints in real time.",https://www.merrows.ai/en/restaurants
 missional-agents,churches,PURPOSE-BUILT AI FOR CHURCHES,https://www.missionalagents.com/
@@ -1428,6 +1440,7 @@ mitra,fitness,Gyms and Fitness Studios,https://www.getmitra.com/ai-receptionist/
 mitra,hotels,Hotels and Inns,https://www.getmitra.com/ai-receptionist/hotels
 mitra,moving,Moving Companies,https://www.getmitra.com/ai-receptionist/movers
 mitra,home_services,Home Security Installers,https://www.getmitra.com/ai-receptionist/home-security-installers
+mitra,optometry,"Mitra answers your optometry practice's calls on your own number, books eye exams, tells patients when glasses and contacts are ready, and handles recall calls.",https://www.getmitra.com/ai-receptionist/optometrists
 moneypenny,home_services,Running a home services business means every opportunity counts.,https://www.moneypenny.com/us/home-services-answering-services
 moneypenny,hvac,"At Moneypenny, we provide answering services to a range of HVAC businesses",https://www.moneypenny.com/us/home-services-answering-services
 moneypenny,roofing,Roofing contractors are often in a position where they’re unable to answer calls,https://www.moneypenny.com/us/home-services-answering-services
@@ -1504,6 +1517,7 @@ my-ai-front-desk,pet_grooming,AI Receptionist for Pet Services,https://www.myaif
 my-ai-front-desk,funeral_homes,AI Receptionist for Funeral Home,https://www.myaifrontdesk.com/other-industries/funeral-home
 my-ai-front-desk,moving,AI Receptionist for Moving,https://www.myaifrontdesk.com/other-industries/moving
 my-ai-front-desk,pool_service,AI Receptionist for Pool Maintenance,https://www.myaifrontdesk.com/other-industries/pool-maintenance
+my-ai-front-desk,optometry,My AI Front Desk gives optometry practices a 24/7 front desk that answers every incoming call,https://www.myaifrontdesk.com/industries-we-serve/optometry
 netic,hvac,"Cybernetic Labs, Inc. (dba as “Netic”) provides an agentic AI communication platform to essential services businesses, such as HVAC, plumbing, and electrical contractors.",https://www.netic.ai/terms-of-service
 netic,plumbing,"Cybernetic Labs, Inc. (dba as “Netic”) provides an agentic AI communication platform to essential services businesses, such as HVAC, plumbing, and electrical contractors.",https://www.netic.ai/terms-of-service
 netic,electrical,"Cybernetic Labs, Inc. (dba as “Netic”) provides an agentic AI communication platform to essential services businesses, such as HVAC, plumbing, and electrical contractors.",https://www.netic.ai/terms-of-service
@@ -1650,6 +1664,7 @@ open-cx,medical,"Hospitals, clinics, and telehealth",https://www.open.cx/industr
 opencall-ai,dental,"OpenCall connects natively to Dentrix, Athena, Eaglesoft, eClinicalWorks, and more.",https://opencall.ai
 opencall-ai,medical,"OpenCall replaces your high-churn call center roles with AI agents that answer calls and texts, follow your workflows, and connect directly to your system.",https://opencall.ai
 opencall-ai,mental_health,A calm first call into behavioral health care.,https://opencall.ai/industries/behavioral-health
+opencall-ai,optometry,"We check vision plans like VSP and EyeMed on the call, and send contact lens reorders to your team.",https://opencall.ai/industries/eye-care
 openvbx,medical,Healthcare Phone System with Patient Texting and an AI Receptionist,https://openvbx.app/clinics-healthcare/
 openvbx,real_estate,Real estate Call new buyer leads within a minute and book viewings.,https://openvbx.app/ai-voice-agent/
 openvbx,hvac,"HVAC Phone System (2026): Dispatch, Text-Back & AI Booking",https://openvbx.app/industries/hvac-phone-system/
@@ -1731,6 +1746,7 @@ polyai,medical,"Answer with care in the moments your team can't, across voice, c
 polyai,hotels,"Take room reservations, initiate housekeeping requests, resolve billing inquiries, and scale across hundreds of sites with conversational AI agents.",https://poly.ai/industries/hotels
 polyai,mental_health,Behavioral Health Answering Service and Intake,https://poly.ai/industries/healthcare/behavioral-health
 polyai,hotels,Dialog Agents for Hotels & Resorts,https://poly.ai/industries/hotels
+polyai,optometry,Ophthalmology practices keep up by handing the calls that follow clear rules to a voice agent,https://poly.ai/industries/healthcare/ophthalmology
 popmenu,restaurants,"Popmenu's AI phone answering is a 24/7 virtual host that answers your restaurant's phone calls, sends links for orders and reservations, and answers common questions like hours, location, and parking - in your restaurant's voice.",https://get.popmenu.com/solutions/ai-phone-answering
 posh,legal,Live Receptionist Services for Law Firms,https://posh.com/industry/attorney-answering-service/
 posh,home_services,Home Services Answering Service - 24/7 Support | Posh,https://posh.com/industry/home-services-answering-service/
@@ -1753,6 +1769,7 @@ posh,construction,Contractor Answering Service,https://posh.com/industry/contrac
 property-answer-ai,property_management,Property Management Companies,https://propertyanswerai.com/
 property-answer-ai,real_estate,AI Receptionist for Real Estate Brokers,https://propertyanswerai.com/solutions/real-estate-brokers
 prosper-ai,medical,so medical practices can grow profitably,https://www.getprosper.ai/company
+prosper-ai,optometry,Prosper AI is an AI workforce for ophthalmology patient access and revenue cycle management.,https://www.getprosper.ai/outpatient-groups/ophthalmology
 puppilot,veterinary,The AI front office and phone system for vet clinics.,https://puppilot.co/
 quickvoc,plumbing,Plumbing answering service,https://www.quickvoc.com/industries
 quickvoc,hvac,HVAC software,https://www.quickvoc.com/industries
@@ -1932,6 +1949,7 @@ ringready,it_services,AI Receptionist for IT Services & MSPs,https://www.ring-re
 ringready,pet_grooming,AI Receptionist for Pet Grooming Businesses,https://www.ring-ready.com/industries/pet-grooming
 ringready,funeral_homes,AI Receptionist for Funeral Homes & Mortuaries,https://www.ring-ready.com/industries/funeral-homes
 ringready,mortgage,AI Receptionist for Mortgage Brokers & Loan Officers,https://www.ring-ready.com/industries/mortgage-brokers
+ringready,optometry,AI Receptionist for Optometry Practices,https://www.ring-ready.com/industries/optometry
 ringzy-ai,home_services,24+ industry AI personas for small businesses,https://ringzy.ai/
 ringzy-ai,plumbing,24/7 AI phone answering with on-call schedule and rotation,https://ringzy.ai/
 ringzy-ai,hvac,24/7 AI phone answering with call transfers and backups,https://ringzy.ai/
@@ -2145,6 +2163,7 @@ smrtphone,home_services,Home Services Answering Service With AI Agents,https://w
 smrtphone,solar,smrtPhone for Solar Sales & Service Teams,https://www.smrtphone.io/solar-services/
 solutionreach,dental,AI RECEPTIONIST FOR DENTAL PRACTICES,https://www.solutionreach.com/ai-receptionist
 solutionreach,medical,Hospitals/Medical Groups,https://www.solutionreach.com/pricing
+solutionreach,optometry,"Solutionreach helps eye care practices create a consistent, streamlined workflow and patient experience for one location or many.",https://www.solutionreach.com/solutions/for-practice/eye-care
 solvea,home_services,Collect lead details while technicians are on-site.,https://solvea.cx/features/ai-phone-answering-system
 solvea,hvac,HVAC: After-hours and emergency call handling.,https://solvea.cx/features/ai-phone-answering-system
 solvea,dental,Dental: AI receptionist for dental practices.,https://solvea.cx/features/ai-phone-answering-system
@@ -2550,6 +2569,7 @@ voxhealth,medical,"Built for family medicine, internal medicine, and NP-led clin
 voxhealth,veterinary,"For veterinary clinics juggling sick visits, wellness, boarding, and after-hours emergencies",https://voxhealth.ai/solutions
 voxhealth,chiropractic,"For podiatry, chiropractic, and plastic surgery practices",https://voxhealth.ai/solutions
 voxhealth,mental_health,For therapy and counseling practices,https://voxhealth.ai/solutions
+voxhealth,optometry,AI receptionist for optometry & ophthalmology,https://voxhealth.ai/solution/eye-care
 voxyhealth,medical,"Clinics, physician groups, and health systems",https://www.voxyhealth.ai/
 voxyhealth,insurance,"Medicare Advantage plans, regional health plans, and payer organizations",https://www.voxyhealth.ai/
 weave,dental,"Answer calls and texts, book appointments and more to care for patients and keep your practice running 24/7.",https://www.getweave.com/industry/dentistry/
@@ -2558,12 +2578,14 @@ weave,med_spa,Select Industry Dental Optometry Ophthalmology Veterinary Medical 
 weave,veterinary,"Work in a veterinary office? AI Receptionist will be available for you, soon! Join the waitlist",https://www.getweave.com/ai-receptionist/
 weave,physical_therapy,Physical Therapy Software by Weave: client Communication Platform | Weave,https://www.getweave.com/industry/physical-therapy/
 weave,mental_health,Mental Health Software by Weave: Patient Communication Platform,https://www.getweave.com/industry/mental-health/
+weave,optometry,Weave works for growing eyecare practices.,https://www.getweave.com/industry/optometry/
 wellreceived,medical,"Connecting your patients to a real person, 24/7.",https://www.wellreceived.com/
 wellreceived,dental,Why do I need an answering service for a dental office?,https://www.wellreceived.com/specialties/dental-answering-service
 wellreceived,physical_therapy,Support clients from the first call with a physical therapy answering service.,https://www.wellreceived.com/
 wellreceived,chiropractic,Patient interactions aligned with your high standards.,https://www.wellreceived.com/
 wellreceived,mental_health,Enhance client experience with 24/7 support.,https://www.wellreceived.com/
 wellreceived,med_spa,Provide exceptional client service and fill your schedule with consultations.,https://www.wellreceived.com/
+wellreceived,optometry,24/7 medical answering for optometrists,https://www.wellreceived.com/specialties/optometrists
 welovejoe,home_services,"Saturday morning, nobody in the office. Joe answers on the first ring, prices the job and books it before the caller tries the next number.",https://welovejoe.com/channels/phone
 while-you-work,plumbing,Plumbers and heating engineers,https://whileyouwork.ai/en-gb/integrations/
 while-you-work,hvac,Air conditioning and refrigeration engineers,https://whileyouwork.ai/en-gb/integrations/
