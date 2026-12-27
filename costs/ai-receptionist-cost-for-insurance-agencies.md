@@ -103,7 +103,7 @@ Most vendors bill the extra minutes or calls at a rate they print, and that is i
 
 **Is an AI receptionist cheaper than an answering service?**
 
-Usually. Where people answer, 300 calls of 3 minutes start at $1,124 (Signius Communications) a month on the prices 5 services publish, against $227 for the middle AI receptionist here. A person is still the better choice where callers are upset or no two conversations are alike.
+Usually. Where people answer, 300 calls of 3 minutes start at $1,175 (Go Answer) a month across 9 services that do the whole job, against $227 for the middle AI receptionist here. A person is still the better choice where callers are upset or no two conversations are alike.
 
 ---
 

@@ -1,6 +1,6 @@
 # What do 1,000 calls a month cost with an AI receptionist? (December 2026)
 
-With an AI receptionist, 1,000 calls of about 3 minutes cost from $39 a month (RingReady), and the middle of 124 published bills is $572. That lowest plan prints no number of calls it stops at. On one that says how much use is included it starts at $49 (Jodie). With booking, urgent calls put through and texts on one plan it starts at $70 (Clara), and with a signed HIPAA agreement at $140 (Allo AI Receptionist). Where people answer, the same calls start at $3,524 (Specialty Answering Service).
+With an AI receptionist, 1,000 calls of about 3 minutes cost from $39 a month (RingReady), and the middle of 124 published bills is $572. That lowest plan prints no number of calls it stops at. On one that says how much use is included it starts at $49 (Jodie). With booking, urgent calls put through and texts on one plan it starts at $70 (Clara), and with a signed HIPAA agreement at $140 (Allo AI Receptionist). Where people answer, the same calls start at $4,000 (Go Answer).
 
 ## What the plan has to do, and what that costs
 

@@ -1,6 +1,6 @@
 # What do 300 calls a month cost with an AI receptionist? (December 2026)
 
-With an AI receptionist, 300 calls of about 3 minutes cost from $20 a month (Caddy), and the middle of 139 published bills is $256. With booking, urgent calls put through and texts on one plan it starts at $50 (SkipCalls), and with a signed HIPAA agreement at $79 (Balaay). Where people answer, the same calls start at $1,124 (Signius Communications).
+With an AI receptionist, 300 calls of about 3 minutes cost from $20 a month (Caddy), and the middle of 139 published bills is $256. With booking, urgent calls put through and texts on one plan it starts at $50 (SkipCalls), and with a signed HIPAA agreement at $79 (Balaay). Where people answer, the same calls start at $1,175 (Go Answer).
 
 ## What the plan has to do, and what that costs
 

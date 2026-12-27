@@ -1,6 +1,6 @@
 # What do 100 calls a month cost with an AI receptionist? (December 2026)
 
-With an AI receptionist, 100 calls of about 3 minutes cost from $20 a month (Caddy), and the middle of 146 published bills is $149. With booking, urgent calls put through and texts on one plan it starts at $30 (SkipCalls), and with a signed HIPAA agreement at $37 (Balaay). Where people answer, the same calls start at $374 (Signius Communications).
+With an AI receptionist, 100 calls of about 3 minutes cost from $20 a month (Caddy), and the middle of 146 published bills is $149. With booking, urgent calls put through and texts on one plan it starts at $30 (SkipCalls), and with a signed HIPAA agreement at $37 (Balaay). Where people answer, the same calls start at $420 (Go Answer).
 
 ## What the plan has to do, and what that costs
 

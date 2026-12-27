@@ -1,6 +1,6 @@
 # What do 2,000 calls a month cost with an AI receptionist? (December 2026)
 
-With an AI receptionist, 2,000 calls of about 3 minutes cost from $39 a month (RingReady), and the middle of 121 published bills is $1,149. That lowest plan prints no number of calls it stops at. On one that says how much use is included it starts at $431 (CallFluent AI). With booking, urgent calls put through and texts on one plan it starts at $70 (Clara), and with a signed HIPAA agreement at $140 (Allo AI Receptionist). Where people answer, the same calls start at $6,839 (Specialty Answering Service).
+With an AI receptionist, 2,000 calls of about 3 minutes cost from $39 a month (RingReady), and the middle of 121 published bills is $1,149. That lowest plan prints no number of calls it stops at. On one that says how much use is included it starts at $431 (CallFluent AI). With booking, urgent calls put through and texts on one plan it starts at $70 (Clara), and with a signed HIPAA agreement at $140 (Allo AI Receptionist). Where people answer, the same calls start at $8,000 (Go Answer).
 
 ## What the plan has to do, and what that costs
 

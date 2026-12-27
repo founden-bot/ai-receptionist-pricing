@@ -1,6 +1,6 @@
 # What do 200 calls a month cost with an AI receptionist? (December 2026)
 
-With an AI receptionist, 200 calls of about 3 minutes cost from $20 a month (Caddy), and the middle of 142 published bills is $200. With booking, urgent calls put through and texts on one plan it starts at $30 (SkipCalls), and with a signed HIPAA agreement at $59 (AutomateNexus Voice). Where people answer, the same calls start at $749 (Signius Communications).
+With an AI receptionist, 200 calls of about 3 minutes cost from $20 a month (Caddy), and the middle of 142 published bills is $200. With booking, urgent calls put through and texts on one plan it starts at $30 (SkipCalls), and with a signed HIPAA agreement at $59 (AutomateNexus Voice). Where people answer, the same calls start at $825 (Go Answer).
 
 ## What the plan has to do, and what that costs
 
