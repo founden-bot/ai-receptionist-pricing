@@ -201,6 +201,7 @@ The last column is the 2am test for the trades whose calls include emergencies: 
 
 - [Which AI receptionists have unlimited minutes or calls at a flat price?](answers/ai-receptionists-with-unlimited-minutes.md)
 - [Which AI receptionists have a demo phone number you can call?](answers/ai-receptionist-demo-phone-numbers.md)
+- [What is the cheapest AI receptionist for a small business?](answers/cheapest-ai-receptionist-for-a-small-business.md)
 - [What is the cheapest AI receptionist that signs a HIPAA BAA?](answers/cheapest-hipaa-ai-receptionist-with-a-baa.md)
 - [Which AI receptionists put an emergency call through to the on-call person at 2am?](answers/ai-receptionists-that-transfer-emergency-calls-at-night.md)
 - [How much do agencies charge clients for an AI receptionist?](answers/how-much-do-agencies-charge-for-an-ai-receptionist.md)
