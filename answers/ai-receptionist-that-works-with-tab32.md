@@ -1,6 +1,6 @@
 # AI receptionists that work with tab32: 5 compared by monthly bill (December 2026)
 
-**Short answer.** 5 AI receptionists and answering services say on their own pages that they connect to tab32, 1 of them directly. For 300 calls a month, the lowest bills are [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) ($298), [GetHelpdesk.AI](https://aireceptionists.cc/receptionists/gethelpdesk-ai) ($399) and [Newo.ai](https://aireceptionists.cc/receptionists/newo-ai) ($449), each on a plan that includes the connection.
+**Short answer.** 5 AI receptionists and answering services say on their own pages that they connect to tab32, 1 of them directly. For 300 calls a month, the lowest bills are [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) ($298), [GetHelpdesk.AI](https://aireceptionists.cc/receptionists/gethelpdesk-ai) ($399) and [Newo.ai](https://aireceptionists.cc/receptionists/newo-ai) ($449), each on a plan that includes the connection. For a US clinic, on a plan that also comes with a signed HIPAA agreement (BAA), the bill is $633 a month ([AgentZap](https://aireceptionists.cc/receptionists/agentzap)).
 
 ## What each says about tab32
 

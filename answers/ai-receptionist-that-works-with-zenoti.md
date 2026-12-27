@@ -1,6 +1,6 @@
 # AI receptionists that work with Zenoti: 10 compared by monthly bill (December 2026)
 
-**Short answer.** 10 AI receptionists and answering services say on their own pages that they connect to Zenoti, 7 of them directly. For 300 calls a month, the lowest bills among the direct ones are [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150), [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633) and [BookingBee](https://aireceptionists.cc/receptionists/bookingbee) ($766), each on a plan that includes the connection. Zenoti sells an AI receptionist of its own, Zenoti AI Receptionist. Quoted by its sales team. It answers missed and after-hours calls, then books, moves and confirms appointments.
+**Short answer.** 10 AI receptionists and answering services say on their own pages that they connect to Zenoti, 7 of them directly. For 300 calls a month, the lowest bills among the direct ones are [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150), [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633) and [BookingBee](https://aireceptionists.cc/receptionists/bookingbee) ($766), each on a plan that includes the connection. For a US clinic, on a plan that also comes with a signed HIPAA agreement (BAA), they start at $150 a month ([CallPad](https://aireceptionists.cc/receptionists/callpad)). Zenoti sells an AI receptionist of its own, Zenoti AI Receptionist. Quoted by its sales team. It answers missed and after-hours calls, then books, moves and confirms appointments.
 
 ## What each says about Zenoti
 

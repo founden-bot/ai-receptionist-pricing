@@ -1,6 +1,6 @@
 # AI receptionists that work with Open Dental: 33 compared by monthly bill (December 2026)
 
-**Short answer.** 33 AI receptionists and answering services say on their own pages that they connect to Open Dental, 16 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Dentina](https://aireceptionists.cc/receptionists/dentina) ($299) and [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) ($350), each on a plan that includes the connection.
+**Short answer.** 33 AI receptionists and answering services say on their own pages that they connect to Open Dental, 16 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Dentina](https://aireceptionists.cc/receptionists/dentina) ($299) and [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) ($350), each on a plan that includes the connection. For a US clinic, on a plan that also comes with a signed HIPAA agreement (BAA), they start at $140 a month ([Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo)).
 
 ## What each says about Open Dental
 

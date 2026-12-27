@@ -1,6 +1,6 @@
 # AI receptionists that work with SimplePractice: 8 compared by monthly bill (December 2026)
 
-**Short answer.** 8 AI receptionists and answering services say on their own pages that they connect to SimplePractice, 2 of them directly. For 300 calls a month, the lowest bills among the direct ones are [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($184) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348), each on a plan that includes the connection.
+**Short answer.** 8 AI receptionists and answering services say on their own pages that they connect to SimplePractice, 2 of them directly. For 300 calls a month, the lowest bills among the direct ones are [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($184) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348), each on a plan that includes the connection. For a US clinic, on a plan that also comes with a signed HIPAA agreement (BAA), they start at $184 a month ([CallSphere](https://aireceptionists.cc/receptionists/callsphere)).
 
 ## What each says about SimplePractice
 

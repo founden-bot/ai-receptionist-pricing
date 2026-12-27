@@ -1,6 +1,6 @@
 # AI receptionists that work with Dentrix Ascend: 17 compared by monthly bill (December 2026)
 
-**Short answer.** 17 AI receptionists and answering services say on their own pages that they connect to Dentrix Ascend, 11 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Dentina](https://aireceptionists.cc/receptionists/dentina) ($299), [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) ($350) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), each on a plan that includes the connection.
+**Short answer.** 17 AI receptionists and answering services say on their own pages that they connect to Dentrix Ascend, 11 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Dentina](https://aireceptionists.cc/receptionists/dentina) ($299), [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) ($350) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), each on a plan that includes the connection. For a US clinic, on a plan that also comes with a signed HIPAA agreement (BAA), they start at $299 a month ([Dentina](https://aireceptionists.cc/receptionists/dentina)).
 
 ## What each says about Dentrix Ascend
 

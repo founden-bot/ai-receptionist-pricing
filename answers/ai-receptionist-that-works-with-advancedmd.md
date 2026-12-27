@@ -1,6 +1,6 @@
 # AI receptionists that work with AdvancedMD: 8 compared by monthly bill (December 2026)
 
-**Short answer.** 8 AI receptionists and answering services say on their own pages that they connect to AdvancedMD, 3 of them directly. For 300 calls a month, the lowest bills among the direct ones are [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389) and [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633), each on a plan that includes the connection. AdvancedMD offers a partner's AI receptionist, Acuity Health. AdvancedMD's marketplace offers other companies' receptionists. Acuity Health's answers calls, books in AdvancedMD's own schedule and checks insurance.
+**Short answer.** 8 AI receptionists and answering services say on their own pages that they connect to AdvancedMD, 3 of them directly. For 300 calls a month, the lowest bills among the direct ones are [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389) and [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633), each on a plan that includes the connection. For a US clinic, on a plan that also comes with a signed HIPAA agreement (BAA), they start at $389 a month ([BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely)). AdvancedMD offers a partner's AI receptionist, Acuity Health. AdvancedMD's marketplace offers other companies' receptionists. Acuity Health's answers calls, books in AdvancedMD's own schedule and checks insurance.
 
 ## What each says about AdvancedMD
 

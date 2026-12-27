@@ -1,6 +1,6 @@
 # AI receptionists that work with Mindbody: 22 compared by monthly bill (December 2026)
 
-**Short answer.** 22 AI receptionists and answering services say on their own pages that they connect to Mindbody, 14 of them directly. For 300 calls a month, the lowest bills among the direct ones are [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150), [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200) and [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), each on a plan that includes the connection.
+**Short answer.** 22 AI receptionists and answering services say on their own pages that they connect to Mindbody, 14 of them directly. For 300 calls a month, the lowest bills among the direct ones are [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150), [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200) and [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), each on a plan that includes the connection. For a US clinic, on a plan that also comes with a signed HIPAA agreement (BAA), they start at $150 a month ([CallPad](https://aireceptionists.cc/receptionists/callpad)).
 
 ## What each says about Mindbody
 

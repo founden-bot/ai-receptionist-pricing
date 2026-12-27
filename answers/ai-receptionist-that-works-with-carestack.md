@@ -1,6 +1,6 @@
 # AI receptionists that work with CareStack: 8 compared by monthly bill (December 2026)
 
-**Short answer.** 8 AI receptionists and answering services say on their own pages that they connect to CareStack, 3 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) ($350), each on a plan that includes the connection. CareStack sells an AI receptionist of its own, VoiceStack AI Receptionist. VoiceStack is CareStack's own phone system for dental offices. Its AI receptionist answers every call, gives information and books appointments.
+**Short answer.** 8 AI receptionists and answering services say on their own pages that they connect to CareStack, 3 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) ($350), each on a plan that includes the connection. For a US clinic, on a plan that also comes with a signed HIPAA agreement (BAA), the bill is $350 a month ([Viva AI](https://aireceptionists.cc/receptionists/viva-ai)). CareStack sells an AI receptionist of its own, VoiceStack AI Receptionist. VoiceStack is CareStack's own phone system for dental offices. Its AI receptionist answers every call, gives information and books appointments.
 
 ## What each says about CareStack
 

@@ -1,6 +1,6 @@
 # AI receptionists that work with Aesthetic Record: 3 compared by monthly bill (December 2026)
 
-**Short answer.** 3 AI receptionists and answering services say on their own pages that they connect to Aesthetic Record, 2 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450), each on a plan that includes the connection.
+**Short answer.** 3 AI receptionists and answering services say on their own pages that they connect to Aesthetic Record, 2 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450), each on a plan that includes the connection. For a US clinic, on a plan that also comes with a signed HIPAA agreement (BAA), the bill is $299 a month ([Hailey](https://aireceptionists.cc/receptionists/hailey)).
 
 ## What each says about Aesthetic Record
 
