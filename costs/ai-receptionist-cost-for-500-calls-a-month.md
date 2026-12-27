@@ -6,13 +6,13 @@ With an AI receptionist, 500 calls of about 3 minutes cost from $39 a month (Rin
 
 | The plan | Lowest at 500 calls | To choose from |
 | --- | --- | ---: |
-| Prints how much use is included | $49 (Jodie) | 90 |
-| Books the appointment | $40 (Clara) | 98 |
-| Puts urgent calls through to you | $40 (Answering Machine) | 94 |
-| Texts the caller | $39 (RingReady) | 88 |
-| Those three on one plan | $70 (Clara) | 74 |
+| Prints how much use is included | $49 (Jodie) | 91 |
+| Books the appointment | $40 (Clara) | 99 |
+| Puts urgent calls through to you | $40 (Answering Machine) | 95 |
+| Texts the caller | $39 (RingReady) | 89 |
+| Those three on one plan | $70 (Clara) | 75 |
 | Answers in Spanish | $39 (RingReady) | 67 |
-| Signs a HIPAA agreement (BAA) | $129 (Balaay) | 32 |
+| Signs a HIPAA agreement (BAA) | $129 (Balaay) | 33 |
 
 ## 500 calls a month, by business
 
@@ -139,7 +139,7 @@ With an AI receptionist, 500 calls of about 3 minutes cost from $39 a month (Rin
 | [Keepdesk](https://aireceptionists.cc/receptionists/keepdesk) | $149 | $299 | $449 | $824 |
 | [ServiceAgent](https://aireceptionists.cc/receptionists/serviceagent) | $119 | $349 | $449 | $1,349 |
 | [Aida](https://aireceptionists.cc/receptionists/aida) | $450 | $450 | $450 | $450 |
-| [MedPhone](https://aireceptionists.cc/receptionists/medphone) (for medical practices and optometrists) | $150 | $270 | $450 | $900 |
+| [MedPhone](https://aireceptionists.cc/receptionists/medphone) | $150 | $270 | $450 | $900 |
 | [Property Answer AI](https://aireceptionists.cc/receptionists/property-answer-ai) (for property managers and real estate agents) | $199 | $199 | $450 | $1,500 |
 | [Jobber Receptionist](https://aireceptionists.cc/receptionists/jobber-receptionist) (for home service businesses) | $148 | $306 | $464 | $499 |
 | [Zoom AI Receptionist](https://aireceptionists.cc/receptionists/zoom-ai-receptionist) | $108 | $288 | $468 | $918 |

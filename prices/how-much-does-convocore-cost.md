@@ -26,7 +26,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar, Microsoft Outlook |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, Calendly |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Microsoft Outlook, Calendly |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Calendly, Google Calendar, Microsoft Outlook |
@@ -72,7 +72,7 @@ Convocore says it connects to Google Calendar, Microsoft Outlook, Calendly, HubS
 
 ### What kinds of business is Convocore for?
 
-Convocore names 17 trades on its own pages: dental offices, medical practices, med spas, HVAC contractors, plumbers, chiropractors, optometrists, law firms, salons and spas, veterinary clinics, auto repair shops, accounting firms, gyms and fitness studios, hotels and inns, real estate agents, restaurants and insurance agencies. It also sells to any small business.
+Convocore names 18 trades on its own pages: dental offices, medical practices, med spas, HVAC contractors, plumbers, chiropractors, optometrists, home care agencies, law firms, salons and spas, veterinary clinics, auto repair shops, accounting firms, gyms and fitness studios, hotels and inns, real estate agents, restaurants and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to Convocore?
 

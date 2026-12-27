@@ -35,10 +35,10 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | ServiceTitan |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | HubSpot, Zoho CRM, Pipedrive, Google Calendar |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Calendly, Square, HubSpot |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Calendly, HubSpot, Salesforce |
-| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | Zoho CRM, HubSpot |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Calendly, HubSpot, Pipedrive |
 
 ## More about CallSphere
@@ -63,9 +63,9 @@ At 300 calls a month of about 3 minutes, the plan of CallSphere that costs least
 
 At 300 calls a month of about 3 minutes, CallSphere costs less: $154 a month against $409 for Frontivo.io, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [CallSphere vs Frontivo.io, side by side](https://aireceptionists.cc/compare/callsphere-vs-frontivo).
 
-### Is CallSphere or AgentZap cheaper?
+### Is CallSphere or Aira cheaper?
 
-At 300 calls a month of about 3 minutes, CallSphere costs less: $154 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs CallSphere, side by side](https://aireceptionists.cc/compare/agentzap-vs-callsphere).
+At 300 calls a month of about 3 minutes, CallSphere costs less: $154 a month against $159.95 for Aira, on their published prices (read Dec 27, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs CallSphere, side by side](https://aireceptionists.cc/compare/aira-vs-callsphere).
 
 ### Does CallSphere have a promo code or discount?
 
@@ -89,11 +89,11 @@ CallSphere's own pages say it dispatches the on-call tech when a call is urgent:
 
 ### What does CallSphere integrate with?
 
-CallSphere says it connects to SimplePractice, ServiceTitan, Square, Google Calendar, Calendly, HubSpot, Salesforce, Zoho CRM, Pipedrive, Zendesk, Follow Up Boss, Zapier and 2 more, according to its own pages (read Dec 23, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+CallSphere says it connects to SimplePractice, ServiceTitan, Square, Google Calendar, Calendly, HubSpot, Salesforce, Zoho CRM, Pipedrive, Zendesk, Follow Up Boss, Zapier and 5 more, according to its own pages (read Dec 23, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is CallSphere for?
 
-CallSphere names 13 trades on its own pages: dental offices, medical practices, HVAC contractors, home service businesses, therapists and counselors, law firms, salons and spas, hotels and inns, financial advisors, real estate agents, restaurants, IT companies and MSPs and insurance agencies. It also sells to any small business.
+CallSphere names 14 trades on its own pages: dental offices, medical practices, HVAC contractors, home service businesses, therapists and counselors, home care agencies, law firms, salons and spas, hotels and inns, financial advisors, real estate agents, restaurants, IT companies and MSPs and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to CallSphere?
 

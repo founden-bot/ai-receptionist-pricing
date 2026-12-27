@@ -34,7 +34,7 @@ WellReceived says it connects to Jane, Tebra, SimplePractice, Modento by Dental 
 
 ### What kinds of business is WellReceived for?
 
-WellReceived names 7 trades on its own pages: dental offices, medical practices, med spas, therapists and counselors, chiropractors, optometrists and physical therapy clinics.
+WellReceived names 8 trades on its own pages: dental offices, medical practices, med spas, therapists and counselors, chiropractors, optometrists, home care agencies and physical therapy clinics.
 
 ### What are the alternatives to WellReceived?
 

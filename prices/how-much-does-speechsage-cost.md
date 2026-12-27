@@ -78,7 +78,7 @@ SpeechSage says it connects to Google Calendar, Microsoft Outlook, Calendly, acc
 
 ### What kinds of business is SpeechSage for?
 
-SpeechSage names 9 trades on its own pages: dental offices, medical practices, plumbers, electricians, therapists and counselors, law firms, salons and spas, accounting firms and physical therapy clinics. It also sells to any small business.
+SpeechSage names 10 trades on its own pages: dental offices, medical practices, plumbers, electricians, therapists and counselors, home care agencies, law firms, salons and spas, accounting firms and physical therapy clinics. It also sells to any small business.
 
 ### What are the alternatives to SpeechSage?
 

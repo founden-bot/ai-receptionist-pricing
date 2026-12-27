@@ -1,4 +1,4 @@
-# Which AI receptionist works with your software? 159 programs checked
+# Which AI receptionist works with your software? 160 programs checked
 
 For each calendar, booking program, CRM and field service system: how many AI receptionists say on their own pages that they connect to it, how, and which cost least for the same month, 300 calls of 3 minutes a month. A direct connection still differs in what it does: some only log the call, some book. Ask to see a booking land in your own account before you pay. Prices are read from each company's own pages, the oldest on 2026-11-30 and the newest on 2026-12-27. Nobody pays for a place in this list: it is ordered by the bill.
 
@@ -603,6 +603,10 @@ As a table: [integrations.csv](../integrations.csv).
 ### Which AI receptionist works with Weave?
 
 5 AI receptionists and answering services say they connect to Weave, 1 of them directly. For 300 calls of 3 minutes a month, the one bill among the direct ones that can be worked out from a published price is [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) ($679). Every one of them, with what it can do there: [aireceptionists.cc/integrations/weave](https://aireceptionists.cc/integrations/weave).
+
+### Which AI receptionist works with WellSky?
+
+2 AI receptionists and answering services say they connect to WellSky, 1 of them directly. For 300 calls of 3 minutes a month, the one bill among the direct ones that can be worked out from a published price is [Hailey](https://aireceptionists.cc/receptionists/hailey) ($299). Every one of them, with what it can do there: [aireceptionists.cc/integrations/wellsky](https://aireceptionists.cc/integrations/wellsky).
 
 ### Which AI receptionist works with WhatConverts?
 

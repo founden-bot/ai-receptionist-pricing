@@ -21,7 +21,7 @@ What 300 calls a month cost at Zanus AI cannot be worked out from its pages. The
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [Aira](https://aireceptionists.cc/receptionists/aira) | $160 | None of the same |
-| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Microsoft Outlook |
+| [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | None of the same |
 | [Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute) | $256 | Google Calendar, Microsoft Outlook |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | Google Calendar, Microsoft Outlook |
 | [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $409 | Google Calendar, Microsoft Outlook |
@@ -54,7 +54,7 @@ Zanus AI says it connects to Google Calendar, Microsoft Outlook, Google Workspac
 
 ### What kinds of business is Zanus AI for?
 
-Zanus AI names 16 trades on its own pages: medical practices, home service businesses, contractors and remodelers, law firms, car dealerships, accounting firms, hotels and inns, churches, mortgage brokers, financial advisors, real estate agents, property managers, restaurants, nonprofits, schools and insurance agencies. It also sells to any small business.
+Zanus AI names 17 trades on its own pages: medical practices, home service businesses, contractors and remodelers, home care agencies, law firms, car dealerships, accounting firms, hotels and inns, churches, mortgage brokers, financial advisors, real estate agents, property managers, restaurants, nonprofits, schools and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to Zanus AI?
 

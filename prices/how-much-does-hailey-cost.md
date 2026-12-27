@@ -60,11 +60,11 @@ Hailey says on its own pages that it signs a business associate agreement (BAA).
 
 ### What does Hailey integrate with?
 
-Hailey says it connects to Google Calendar, Microsoft Outlook, Calendly, ServiceTitan, Housecall Pro, Jobber, FieldEdge, Sera Systems, Service Fusion, FieldRoutes, Dentrix, Eaglesoft and 32 more, according to its own pages (read Dec 24, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Hailey says it connects to Google Calendar, Microsoft Outlook, Calendly, ServiceTitan, Housecall Pro, Jobber, FieldEdge, Sera Systems, Service Fusion, FieldRoutes, Dentrix, Eaglesoft and 35 more, according to its own pages (read Dec 24, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Hailey for?
 
-Hailey names 28 trades on its own pages: dental offices, medical practices, med spas, HVAC contractors, plumbers, electricians, roofers, home service businesses, water and fire restoration companies, contractors and remodelers, chiropractors, law firms, salons and spas, veterinary clinics, car dealerships, accounting firms, gyms and fitness studios, hotels and inns, funeral homes, mortgage brokers, financial advisors, barbershops, nail salons, real estate agents, property managers, restaurants, IT companies and MSPs and insurance agencies. It also sells to any small business.
+Hailey names 29 trades on its own pages: dental offices, medical practices, med spas, HVAC contractors, plumbers, electricians, roofers, home service businesses, water and fire restoration companies, contractors and remodelers, chiropractors, home care agencies, law firms, salons and spas, veterinary clinics, car dealerships, accounting firms, gyms and fitness studios, hotels and inns, funeral homes, mortgage brokers, financial advisors, barbershops, nail salons, real estate agents, property managers, restaurants, IT companies and MSPs and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to Hailey?
 

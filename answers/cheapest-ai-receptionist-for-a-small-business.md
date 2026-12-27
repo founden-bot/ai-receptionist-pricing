@@ -17,13 +17,13 @@ A price marked * is of a plan that prints no number of calls it stops at; its te
 
 | The plan | Lowest at 300 calls a month | To choose from |
 | --- | --- | ---: |
-| Prints how much use is included | [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20) | 97 |
-| Books the appointment | [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20) | 105 |
-| Puts urgent calls through to you | [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40*) | 100 |
-| Texts the caller | [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39*) | 94 |
-| Those three on one plan | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50) | 80 |
+| Prints how much use is included | [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20) | 98 |
+| Books the appointment | [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20) | 106 |
+| Puts urgent calls through to you | [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40*) | 101 |
+| Texts the caller | [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39*) | 95 |
+| Those three on one plan | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50) | 81 |
 | Answers in Spanish | [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39*) | 72 |
-| Signs a HIPAA agreement (BAA) | [Balaay](https://aireceptionists.cc/receptionists/balaay) ($79) | 33 |
+| Signs a HIPAA agreement (BAA) | [Balaay](https://aireceptionists.cc/receptionists/balaay) ($79) | 34 |
 
 ## Why the starting price misleads
 

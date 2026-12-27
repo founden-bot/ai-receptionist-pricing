@@ -42,7 +42,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does CloudTalk have an AI receptionist?
 
-Yes: CloudTalk AI Receptionist. It answers at any hour, books appointments and hands callers to your team. Price: $99 a month with 200 minutes, after 50 free minutes. [The same answer for 115 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: CloudTalk AI Receptionist. It answers at any hour, books appointments and hands callers to your team. Price: $99 a month with 200 minutes, after 50 free minutes. [The same answer for 116 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does CloudTalk AI Receptionist cost a year?
 

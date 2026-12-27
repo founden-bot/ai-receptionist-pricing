@@ -6,13 +6,13 @@ With an AI receptionist, 100 calls of about 3 minutes cost from $20 a month (Cad
 
 | The plan | Lowest at 100 calls | To choose from |
 | --- | --- | ---: |
-| Prints how much use is included | $20 (Caddy) | 99 |
-| Books the appointment | $20 (Caddy) | 107 |
-| Puts urgent calls through to you | $30 (SkipCalls) | 102 |
-| Texts the caller | $30 (SkipCalls) | 95 |
-| Those three on one plan | $30 (SkipCalls) | 81 |
+| Prints how much use is included | $20 (Caddy) | 100 |
+| Books the appointment | $20 (Caddy) | 108 |
+| Puts urgent calls through to you | $30 (SkipCalls) | 103 |
+| Texts the caller | $30 (SkipCalls) | 96 |
+| Those three on one plan | $30 (SkipCalls) | 82 |
 | Answers in Spanish | $30 (SkipCalls) | 74 |
-| Signs a HIPAA agreement (BAA) | $37 (Balaay) | 33 |
+| Signs a HIPAA agreement (BAA) | $37 (Balaay) | 34 |
 
 ## 100 calls a month, by business
 
@@ -131,7 +131,7 @@ With an AI receptionist, 100 calls of about 3 minutes cost from $20 a month (Cad
 | [Kate by Markate](https://aireceptionists.cc/receptionists/markate-kate) (for home service businesses) | $150 | $350 | $550 | $1,050 |
 | [CallPad](https://aireceptionists.cc/receptionists/callpad) | $150 | $150 | $150 | $150 |
 | [Maple](https://aireceptionists.cc/receptionists/maple) (for restaurants) | $150 | $150 | $150 | $150 |
-| [MedPhone](https://aireceptionists.cc/receptionists/medphone) (for medical practices and optometrists) | $150 | $270 | $450 | $900 |
+| [MedPhone](https://aireceptionists.cc/receptionists/medphone) | $150 | $270 | $450 | $900 |
 | [Leadlock](https://aireceptionists.cc/receptionists/leadlock) | $151 | $259 | $367 | $637 |
 | [Captivite](https://aireceptionists.cc/receptionists/captivite) | $159 | $339 | $449 | $674 |
 | [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) | $159 | $239 | $499 | $999 |

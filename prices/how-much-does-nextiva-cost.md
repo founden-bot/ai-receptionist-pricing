@@ -41,7 +41,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does Nextiva have an AI receptionist?
 
-Yes: XBert. XBert answers calls, texts and chats, books appointments and hands off to your staff. Price: on a Nextiva phone plan, the first 10 conversations are free, then $1.50 each. Standalone XBert starts at $100 a month for 100 conversations on an annual plan, then $0.99 each up to 1,000. [The same answer for 115 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: XBert. XBert answers calls, texts and chats, books appointments and hands off to your staff. Price: on a Nextiva phone plan, the first 10 conversations are free, then $1.50 each. Standalone XBert starts at $100 a month for 100 conversations on an annual plan, then $0.99 each up to 1,000. [The same answer for 116 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Nextiva XBert cost a year?
 

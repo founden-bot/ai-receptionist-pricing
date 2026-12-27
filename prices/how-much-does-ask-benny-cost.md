@@ -52,9 +52,9 @@ At 300 calls a month of about 3 minutes, the plan of Ask Benny that costs least 
 
 At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $409 for Frontivo.io, on their published prices (read Dec 24, 2026 and Dec 27, 2026). At another volume the order can change. [Ask Benny vs Frontivo.io, side by side](https://aireceptionists.cc/compare/ask-benny-vs-frontivo).
 
-### Is Ask Benny or Dialzara cheaper?
+### Is Ask Benny or My AI Front Desk cheaper?
 
-At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $349 for Dialzara, on their published prices (read Dec 24, 2026 and Dec 27, 2026). At another volume the order can change. [Ask Benny vs Dialzara, side by side](https://aireceptionists.cc/compare/ask-benny-vs-dialzara).
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $264 for My AI Front Desk, on their published prices (read Dec 24, 2026 and Dec 27, 2026). At another volume the order can change. [Ask Benny vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/ask-benny-vs-my-ai-front-desk).
 
 ### Does Ask Benny have a free trial?
 
@@ -74,7 +74,7 @@ Ask Benny says it connects to Google Calendar, HubSpot, Gmail, QuickBooks, Slack
 
 ### What kinds of business is Ask Benny for?
 
-Ask Benny names 45 trades on its own pages: dental offices, medical practices, med spas, HVAC contractors, plumbers, electricians, roofers, pest control companies, landscaping and lawn care companies, locksmiths, garage door companies, cleaning companies, water and fire restoration companies, junk removal companies, flooring companies, fence companies, therapists and counselors, contractors and remodelers, appliance repair companies, handyman services, moving companies, pool service companies, painting contractors, chiropractors, optometrists, law firms, salons and spas, veterinary clinics, auto repair shops, car dealerships, accounting firms, gyms and fitness studios, hotels and inns, funeral homes, physical therapy clinics, mortgage brokers, financial advisors, massage therapists, nail salons, real estate agents, property managers, restaurants, nonprofits, IT companies and MSPs and insurance agencies. It also sells to any small business.
+Ask Benny names 46 trades on its own pages: dental offices, medical practices, med spas, HVAC contractors, plumbers, electricians, roofers, pest control companies, landscaping and lawn care companies, locksmiths, garage door companies, cleaning companies, water and fire restoration companies, junk removal companies, flooring companies, fence companies, therapists and counselors, contractors and remodelers, appliance repair companies, handyman services, moving companies, pool service companies, painting contractors, chiropractors, optometrists, home care agencies, law firms, salons and spas, veterinary clinics, auto repair shops, car dealerships, accounting firms, gyms and fitness studios, hotels and inns, funeral homes, physical therapy clinics, mortgage brokers, financial advisors, massage therapists, nail salons, real estate agents, property managers, restaurants, nonprofits, IT companies and MSPs and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to Ask Benny?
 

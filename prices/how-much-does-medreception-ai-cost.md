@@ -36,8 +36,8 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | athenahealth, eClinicalWorks, ModMed |
 | [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | None of the same |
+| [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $409 | None of the same |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | ModMed, eClinicalWorks, athenahealth |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | athenahealth, eClinicalWorks, Jane, ModMed |
 
@@ -85,7 +85,7 @@ MedReception AI says it connects to ModMed, eClinicalWorks, athenahealth, Elatio
 
 ### What kinds of business is MedReception AI for?
 
-MedReception AI names 7 trades on its own pages: dental offices, medical practices, med spas, therapists and counselors, chiropractors, optometrists and physical therapy clinics.
+MedReception AI names 8 trades on its own pages: dental offices, medical practices, med spas, therapists and counselors, chiropractors, optometrists, home care agencies and physical therapy clinics.
 
 ### What are the alternatives to MedReception AI?
 

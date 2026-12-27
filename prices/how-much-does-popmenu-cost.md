@@ -26,7 +26,7 @@ What 300 calls a month cost at Popmenu AI Answering cannot be worked out from it
 
 ### Does Popmenu have an AI receptionist?
 
-Yes: AI Answering. It answers a restaurant's calls, handles common questions and texts callers links to order or reserve. Price: from $149 a month. [The same answer for 115 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: AI Answering. It answers a restaurant's calls, handles common questions and texts callers links to order or reserve. Price: from $149 a month. [The same answer for 116 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Popmenu AI Answering cost a year?
 

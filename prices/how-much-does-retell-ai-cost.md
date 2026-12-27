@@ -47,9 +47,9 @@ At 300 calls a month of about 3 minutes, the plan of Retell AI that costs least 
 
 At 300 calls a month of about 3 minutes, Retell AI costs less: $63 a month against $159.95 for Aira, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs Retell AI, side by side](https://aireceptionists.cc/compare/aira-vs-retell-ai).
 
-### Is Retell AI or AgentZap cheaper?
+### Is Retell AI or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Retell AI costs less: $63 a month against $632.50 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Retell AI, side by side](https://aireceptionists.cc/compare/agentzap-vs-retell-ai).
+At 300 calls a month of about 3 minutes, Retell AI costs less: $63 a month against $160 for Ask Benny, on their published prices (read Dec 24, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Retell AI, side by side](https://aireceptionists.cc/compare/ask-benny-vs-retell-ai).
 
 ### Does Retell AI have a promo code or discount?
 
@@ -73,7 +73,7 @@ Retell AI says it connects to Cal.com, Google Calendar, HubSpot, Salesforce, GoH
 
 ### What kinds of business is Retell AI for?
 
-Retell AI names 8 trades on its own pages: dental offices, medical practices, home service businesses, law firms, hotels and inns, financial advisors, nonprofits and insurance agencies. It also sells to any small business.
+Retell AI names 9 trades on its own pages: dental offices, medical practices, home service businesses, home care agencies, law firms, hotels and inns, financial advisors, nonprofits and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to Retell AI?
 

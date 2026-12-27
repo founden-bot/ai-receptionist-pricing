@@ -136,6 +136,7 @@ aira,towing,Towing Answering Service,https://www.getaira.io/receptionist/industr
 aira,tree_service,Tree Service Answering Service,https://www.getaira.io/receptionist/industries/tree-care
 aira,accounting,Accounting Answering Service,https://www.getaira.io/receptionist/industries/accounting-answering-service
 aira,financial_advisors,Finance Answering Service,https://www.getaira.io/receptionist/industries/financial-services
+aira,home_care,"Aira helps home care agencies capture new client inquiries, caregiver applicants, schedule questions, and routine messages without pulling coordinators away from the people they serve.",https://www.getaira.io/receptionist/industries/home-care
 aircall,medical,Healthcare and life sciences organizations use Aircall's customer communication and intelligence platform to securely connect with patients and build trust through personalized conversations.,https://aircall.io/industry/healthcare/
 aircall,real_estate,Real estate call center software & phone system,https://aircall.io/industry/real-estate/
 aircall,hotels,Hospitality call center software for hotels and travel companies,https://aircall.io/industry/travel-hospitality/
@@ -285,6 +286,7 @@ ask-benny,hotels,,https://askbenny.ca/industries
 ask-benny,car_dealerships,Car Dealers,https://askbenny.ca/industries
 ask-benny,auto,Auto Repair Shops,https://askbenny.ca/industries
 ask-benny,optometry,See clearer practice growth with AI call handling for your optometry office.,https://askbenny.us/industries/optometrists
+ask-benny,home_care,"Benny answers calls for home care and seniors' care agencies with patience, takes care inquiries from families and gets schedule messages to your coordinators.",https://askbenny.us/industries/home-care-agencies
 assort-health,medical,specialty practices,https://www.assorthealth.com/about-us
 assort-health,mental_health,Behavioral Health,https://www.assorthealth.com
 assort-health,optometry,Patient Access AI That Thrives on the Volume and Subspecialty Depth of Ophthalmology,https://www.assorthealth.com/ophthalmology
@@ -560,6 +562,7 @@ callsphere,financial_advisors,AI Answering Service for Financial Firms,https://c
 callsphere,mental_health,Therapy & Mental Health AI Answering Service,https://callsphere.ai/industries/behavioral-health
 callsphere,hotels,AI Answering & Reservations for Hotels,https://callsphere.ai/industries/hotels
 callsphere,salon_spa,Salon Booking Agent,https://callsphere.ai/products/salon
+callsphere,home_care,"Home healthcare agencies use CallSphere AI voice agents for caregiver scheduling, family updates, and after-hours on-call triage.",https://callsphere.ai/blog/ai-voice-agent-home-healthcare-agencies
 canary,hotels,"20,000 Hotels",https://canarytechnologies.com/
 captivite,home_services,"Captivite answers, qualifies the job and puts it on your schedule.",https://captivite.com/solutions/home-services
 captivite,plumbing,The plumbing answering service that books the job,https://captivite.com/solutions/home-services
@@ -639,6 +642,7 @@ convocore,hotels,"AI receptionist for hotels answers reservation, guest and conc
 convocore,fitness,"Convocore answers calls, WhatsApp and Instagram DMs for yoga, pilates and fitness studios and books trial classes.",https://convocore.app/ai-receptionist
 convocore,accounting,AI receptionist for CPAs and accounting firms.,https://convocore.app/ai-receptionist
 convocore,optometry,AI Receptionists for Optometry Practices,https://convocore.app/ai-for/optometry
+convocore,home_care,AI Voice & Chat Agents for Home Health Agencies,https://convocore.app/ai-for/home-health
 dapta,home_services,Home Services,https://dapta.ai/
 dapta,plumbing,"Whether it’s plumbing, HVAC, or landscaping",https://dapta.ai/ai-text-agent-for-ai-sms/
 dapta,hvac,"Whether it’s plumbing, HVAC, or landscaping",https://dapta.ai/ai-text-agent-for-ai-sms/
@@ -858,6 +862,7 @@ frontivo,mental_health,AI Receptionist for Therapists & Counselors,https://front
 frontivo,towing,"Towing Dispatch Answering Service, AI 24/7",https://frontivo.io/ai-receptionist-for-towing-companies
 frontivo,tree_service,Tree Service Answering Service & AI Agent,https://frontivo.io/ai-receptionist-for-tree-services
 frontivo,optometry,Optometrist & Eye Doctor Answering Service and AI Receptionist,https://frontivo.io/ai-receptionist-for-optometrists
+frontivo,home_care,Frontivo.io is a 24/7 AI receptionist and answering service for home care agencies.,https://frontivo.io/ai-receptionist-for-home-care
 funeralwiseai,funeral_homes,AI ANSWERING FOR FUNERAL HOMES,https://funeralwiseai.com/
 futuro,restaurants,,https://www.futurocorp.com/
 futuro,salon_spa,Beauty & Salons,https://www.futurocorp.com/
@@ -960,6 +965,7 @@ hailey,salon_spa,Salons & Barbershops,https://www.usehailey.com
 hailey,barbershops,"Built for hair salons, barbershops, nail salons & multi-chair studios",https://www.usehailey.com/ai-receptionist/salons
 hailey,nail_salons,"Built for hair salons, barbershops, nail salons & multi-chair studios",https://www.usehailey.com/ai-receptionist/salons
 hailey,veterinary,Veterinary Clinics,https://www.usehailey.com
+hailey,home_care,Hailey is an AI receptionist for home care agencies that answers every call 24/7,https://www.usehailey.com/ai-receptionist/home-care
 hatch,hvac,Hatch Voice AI ... answers calls 24/7 ... can run a separate after-hours agent ... so a 10pm emergency call is handled the same way a Tuesday afternoon one is.,https://www.usehatchapp.com/product/voice-ai
 hatch,roofing,,https://www.usehatchapp.com/product/voice-ai
 hatch,home_services,"The AI communications platform for the trades. Hatch AI CSRs answer every call, text, and email, qualify the leads worth your time, and book them 24/7.",https://www.usehatchapp.com
@@ -1412,6 +1418,7 @@ masalavoice,restaurants,24/7 AI Phone Answering for Restaurants With Complex Ord
 matador-ai,car_dealerships,Automotive AI for car dealerships,https://matador.ai/ai-for-automotive
 medphone,medical,medical practices,https://medphone.ai/
 medphone,optometry,AI receptionist for optometry practices.,https://medphone.ai/ai-receptionist-optometry/
+medphone,home_care,"General AI receptionists can answer a home health line, take referral and caller details, and answer office questions at any hour.",https://medphone.ai/answers/is-there-an-ai-receptionist-for-home-health-agencies/
 medreception-ai,medical,"a Compliancy Group verified, HIPAA compliant AI medical receptionist designed for clinics, private practices, and healthcare organizations",https://www.medreception.ai/
 medreception-ai,med_spa,"AI Receptionist for Med Spas: Booking and Calls, 24/7",https://www.medreception.ai/ai-for-med-spas
 medreception-ai,mental_health,Behavioral Health Phone Support,https://www.medreception.ai/ecw/behavioral-health
@@ -1419,6 +1426,7 @@ medreception-ai,chiropractic,AI Receptionist for Chiropractic Clinics,https://ww
 medreception-ai,dental,The AI receptionist for dental practices,https://www.medreception.ai/ai-receptionist-dental
 medreception-ai,physical_therapy,AI Receptionist for Physical Therapy Clinics,https://www.medreception.ai/ai-receptionist-physical-therapy
 medreception-ai,optometry,"Phone workflows mapped to how an eye care practice actually runs, with exams booked during the call and urgent eye complaints routed by your rules",https://www.medreception.ai/optometry
+medreception-ai,home_care,"An AI receptionist built for home health: instant answering, referral intake, visit scheduling, and caregiver coordination",https://www.medreception.ai/ai-receptionist-for/ai-receptionist-for-home-health
 merrows,auto,"An AI-powered rep that answers your phone: Merrows books appointments, answers status calls, and reschedules no-shows over phone, chat, and SMS, wired into your shop management calendar.",https://www.merrows.ai/en/automotive
 merrows,restaurants,"Merrows picks up with the menu, modifiers, hours, and store-specific upsells already loaded. It hands the order straight into Square so the kitchen ticket prints in real time.",https://www.merrows.ai/en/restaurants
 missional-agents,churches,PURPOSE-BUILT AI FOR CHURCHES,https://www.missionalagents.com/
@@ -1441,6 +1449,7 @@ mitra,hotels,Hotels and Inns,https://www.getmitra.com/ai-receptionist/hotels
 mitra,moving,Moving Companies,https://www.getmitra.com/ai-receptionist/movers
 mitra,home_services,Home Security Installers,https://www.getmitra.com/ai-receptionist/home-security-installers
 mitra,optometry,"Mitra answers your optometry practice's calls on your own number, books eye exams, tells patients when glasses and contacts are ready, and handles recall calls.",https://www.getmitra.com/ai-receptionist/optometrists
+mitra,home_care,AI After-Hours Call Answering for Home Care Agencies,https://www.getmitra.com/ai-call-handling/after-hours-calls-for-home-care-agencies
 moneypenny,home_services,Running a home services business means every opportunity counts.,https://www.moneypenny.com/us/home-services-answering-services
 moneypenny,hvac,"At Moneypenny, we provide answering services to a range of HVAC businesses",https://www.moneypenny.com/us/home-services-answering-services
 moneypenny,roofing,Roofing contractors are often in a position where they’re unable to answer calls,https://www.moneypenny.com/us/home-services-answering-services
@@ -1518,6 +1527,7 @@ my-ai-front-desk,funeral_homes,AI Receptionist for Funeral Home,https://www.myai
 my-ai-front-desk,moving,AI Receptionist for Moving,https://www.myaifrontdesk.com/other-industries/moving
 my-ai-front-desk,pool_service,AI Receptionist for Pool Maintenance,https://www.myaifrontdesk.com/other-industries/pool-maintenance
 my-ai-front-desk,optometry,My AI Front Desk gives optometry practices a 24/7 front desk that answers every incoming call,https://www.myaifrontdesk.com/industries-we-serve/optometry
+my-ai-front-desk,home_care,"Home Healthcare Agencies AI receptionist for automated scheduling, 24/7 call handling, and customer communication.",https://www.myaifrontdesk.com/industries-we-serve/home-healthcare
 netic,hvac,"Cybernetic Labs, Inc. (dba as “Netic”) provides an agentic AI communication platform to essential services businesses, such as HVAC, plumbing, and electrical contractors.",https://www.netic.ai/terms-of-service
 netic,plumbing,"Cybernetic Labs, Inc. (dba as “Netic”) provides an agentic AI communication platform to essential services businesses, such as HVAC, plumbing, and electrical contractors.",https://www.netic.ai/terms-of-service
 netic,electrical,"Cybernetic Labs, Inc. (dba as “Netic”) provides an agentic AI communication platform to essential services businesses, such as HVAC, plumbing, and electrical contractors.",https://www.netic.ai/terms-of-service
@@ -1857,6 +1867,7 @@ retell-ai,hotels,Hotel Answering Service That Never Misses a Booking,https://www
 retell-ai,nonprofits,Nonprofit answering service that picks up on the first ring,https://www.retellai.com/use-cases/nonprofit-answering-service
 retell-ai,insurance,AI Insurance Agent for Automated Insurance Calls,https://www.retellai.com/ai-insurance-agent
 retell-ai,financial_advisors,#1 AI Phone Agent for Financial Services,https://www.retellai.com/industry/financial-services
+retell-ai,home_care,"Retell AI answers every call to your home health agency line, handles referral intake, and hands off to a person with the full transcript when it needs to.",https://www.retellai.com/use-cases/home-health-answering-service
 revin,hvac,,https://revin.ai/about
 revin,plumbing,,https://revin.ai/about
 revin,electrical,,https://revin.ai/about
@@ -1950,6 +1961,7 @@ ringready,pet_grooming,AI Receptionist for Pet Grooming Businesses,https://www.r
 ringready,funeral_homes,AI Receptionist for Funeral Homes & Mortuaries,https://www.ring-ready.com/industries/funeral-homes
 ringready,mortgage,AI Receptionist for Mortgage Brokers & Loan Officers,https://www.ring-ready.com/industries/mortgage-brokers
 ringready,optometry,AI Receptionist for Optometry Practices,https://www.ring-ready.com/industries/optometry
+ringready,home_care,AI Receptionist for Senior Care & Home Health Agencies,https://www.ring-ready.com/industries/senior-care
 ringzy-ai,home_services,24+ industry AI personas for small businesses,https://ringzy.ai/
 ringzy-ai,plumbing,24/7 AI phone answering with on-call schedule and rotation,https://ringzy.ai/
 ringzy-ai,hvac,24/7 AI phone answering with call transfers and backups,https://ringzy.ai/
@@ -2231,6 +2243,7 @@ specialty-answering-service,restoration,Restoration Answering Service,https://ww
 specialty-answering-service,pest_control,Pest Control Answering Service,https://www.specialtyansweringservice.net/industries/professional-services/pest-control/
 specialty-answering-service,mental_health,Mental Health Answering Service,https://www.specialtyansweringservice.net/industries/healthcare/mental-health/
 specialty-answering-service,landscaping,Landscapers Answering Service,https://www.specialtyansweringservice.net/industries/construction/landscapers/
+specialty-answering-service,home_care,Home Health Answering Service,https://www.specialtyansweringservice.net/industries/healthcare/home-health/
 speechsage,medical,AI medical receptionist for healthcare practices,https://speechsage.ai/
 speechsage,dental,A single-location practice usually fits the first plan.,https://speechsage.ai/ai-receptionist/dental/
 speechsage,physical_therapy,physical therapy and rehab,https://speechsage.ai/ai-receptionist/dental/
@@ -2240,6 +2253,7 @@ speechsage,electrical,"Built for plumbers, electricians, contractors and anyone 
 speechsage,salon_spa,Salons and studios,https://speechsage.ai/business/
 speechsage,legal,Law and accounting,https://speechsage.ai/business/
 speechsage,accounting,Law and accounting,https://speechsage.ai/business/
+speechsage,home_care,AI receptionist for home health and home care agencies,https://speechsage.ai/ai-receptionist/home-health/
 squaretalk,financial_advisors,Financial Services,https://squaretalk.com/pricing/
 squaretalk,real_estate,Real Estate,https://squaretalk.com/pricing/
 stable,mental_health,BUILT FOR BEHAVIORAL HEALTH,https://stablehealth.io/
@@ -2586,6 +2600,7 @@ wellreceived,chiropractic,Patient interactions aligned with your high standards.
 wellreceived,mental_health,Enhance client experience with 24/7 support.,https://www.wellreceived.com/
 wellreceived,med_spa,Provide exceptional client service and fill your schedule with consultations.,https://www.wellreceived.com/
 wellreceived,optometry,24/7 medical answering for optometrists,https://www.wellreceived.com/specialties/optometrists
+wellreceived,home_care,24/7 Homecare Answering Service,https://www.wellreceived.com/specialties/homecare-answering-service
 welovejoe,home_services,"Saturday morning, nobody in the office. Joe answers on the first ring, prices the job and books it before the caller tries the next number.",https://welovejoe.com/channels/phone
 while-you-work,plumbing,Plumbers and heating engineers,https://whileyouwork.ai/en-gb/integrations/
 while-you-work,hvac,Air conditioning and refrigeration engineers,https://whileyouwork.ai/en-gb/integrations/
@@ -2654,6 +2669,7 @@ zanus,medical,Healthcare Providers,https://zanusai.com/industry/index.html
 zanus,home_services,Residential & Commercial Services,https://zanusai.com/industry/index.html
 zanus,nonprofits,Nonprofits & NGOs,https://zanusai.com/industry/index.html
 zanus,construction,Engineering & Construction,https://zanusai.com/industry/index.html
+zanus,home_care,Zanus AI for Home & Senior Care. Every family answered. Every visit on the schedule.,https://zanusai.com/industry/home-health.html
 zeeg,legal,Zeeg answers client calls around the clock and books initial consultations straight into your calendar.,https://zeeg.me/en/ai-phone-agent/legal
 zeeg,dental,"Zeeg answers your dental practice's calls, books checkups and cleanings and puts patients in pain through.",https://zeeg.me/en/ai-phone-agent/dentists
 zeeg,medical,"Zeeg answers your practice's calls, books and moves appointments and takes prescription requests.",https://zeeg.me/en/ai-phone-agent/doctors
@@ -2687,6 +2703,7 @@ zenop,insurance,"Professional services (accountants, consultants, insurance agen
 zenop,restaurants,"Food and hospitality (restaurants, caterers, event venues)",https://thezenop.com/about
 zenop,moving,AI Receptionist for Moving Companies,https://thezenop.com/for-moving-companies
 zenop,pest_control,AI Receptionist for Pest Control,https://thezenop.com/for-pest-control
+zenop,home_care,"An AI receptionist for home care agencies, ready for the call a family makes once",https://thezenop.com/for-home-care-agencies
 zenoti-ai-receptionist,med_spa,"Zenoti AI Receptionist is an AI front desk for salons, spas and medspas that answers missed and after-hours calls 24/7, then books, reschedules and confirms appointments by voice or text.",https://www.zenoti.com/ai-receptionist
 zenoti-ai-receptionist,salon_spa,"AI front desk for salons, spas and medspas",https://www.zenoti.com/ai-receptionist
 zenoti-ai-receptionist,fitness,AI receptionist for gyms: answer every call,https://www.zenoti.com/thecheckin/ai-receptionist-for-gyms

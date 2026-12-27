@@ -38,7 +38,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does Torque360 have an AI receptionist?
 
-Yes: Torque360 AI Receptionist. It answers a shop's overflow calls and books and moves appointments in Torque360. Price: $49.99 a month with 350 minutes, on top of the shop software from $89.99. [The same answer for 115 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Torque360 AI Receptionist. It answers a shop's overflow calls and books and moves appointments in Torque360. Price: $49.99 a month with 350 minutes, on top of the shop software from $89.99. [The same answer for 116 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Torque360 AI Receptionist cost a year?
 

@@ -38,7 +38,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does Yelp for restaurants have an AI receptionist?
 
-Yes: Yelp Host. It takes reservations, waitlist spots and takeout orders by phone for restaurants with a claimed Yelp page. Price: from $249 a month with 500 calls. [The same answer for 115 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Yelp Host. It takes reservations, waitlist spots and takeout orders by phone for restaurants with a claimed Yelp page. Price: from $249 a month with 500 calls. [The same answer for 116 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Yelp Host cost a year?
 

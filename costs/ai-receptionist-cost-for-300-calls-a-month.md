@@ -6,13 +6,13 @@ With an AI receptionist, 300 calls of about 3 minutes cost from $20 a month (Cad
 
 | The plan | Lowest at 300 calls | To choose from |
 | --- | --- | ---: |
-| Prints how much use is included | $20 (Caddy) | 97 |
-| Books the appointment | $20 (Caddy) | 105 |
-| Puts urgent calls through to you | $40 (Answering Machine) | 100 |
-| Texts the caller | $39 (RingReady) | 94 |
-| Those three on one plan | $50 (SkipCalls) | 80 |
+| Prints how much use is included | $20 (Caddy) | 98 |
+| Books the appointment | $20 (Caddy) | 106 |
+| Puts urgent calls through to you | $40 (Answering Machine) | 101 |
+| Texts the caller | $39 (RingReady) | 95 |
+| Those three on one plan | $50 (SkipCalls) | 81 |
 | Answers in Spanish | $39 (RingReady) | 72 |
-| Signs a HIPAA agreement (BAA) | $79 (Balaay) | 33 |
+| Signs a HIPAA agreement (BAA) | $79 (Balaay) | 34 |
 
 ## 300 calls a month, by business
 
@@ -123,7 +123,7 @@ With an AI receptionist, 300 calls of about 3 minutes cost from $20 a month (Cad
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $114 | $264 | $414 | $789 |
 | [AI Phone 360](https://aireceptionists.cc/receptionists/ai-phone-360) | $116 | $266 | $416 | $686 |
 | [Consio](https://aireceptionists.cc/receptionists/consio) | $99 | $267 | $398 | $780 |
-| [MedPhone](https://aireceptionists.cc/receptionists/medphone) (for medical practices and optometrists) | $150 | $270 | $450 | $900 |
+| [MedPhone](https://aireceptionists.cc/receptionists/medphone) | $150 | $270 | $450 | $900 |
 | [Zoom AI Receptionist](https://aireceptionists.cc/receptionists/zoom-ai-receptionist) | $108 | $288 | $468 | $918 |
 | [HelloSetter](https://aireceptionists.cc/receptionists/hellosetter) | $297 | $297 | $297 | ask |
 | [Torque360 AI Receptionist](https://aireceptionists.cc/receptionists/torque360-ai-receptionist) (for auto repair shops) | $199 | $298 | $366 | $621 |

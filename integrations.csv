@@ -807,6 +807,9 @@ callsphere,follow-up-boss,Follow Up Boss,api,"we sync to the customer's CRM (Sal
 callsphere,zapier,Zapier,zapier,"Pipe them to Zapier, Make, or n8n.",https://callsphere.ai/blog/vw1a-voice-agent-crm-integration-2026-salesforce-hubspot
 callsphere,make,Make,zapier,"Pipe them to Zapier, Make, or n8n.",https://callsphere.ai/blog/vw1a-voice-agent-crm-integration-2026-salesforce-hubspot
 callsphere,n8n,n8n,zapier,"Pipe them to Zapier, Make, or n8n.",https://callsphere.ai/blog/vw1a-voice-agent-crm-integration-2026-salesforce-hubspot
+callsphere,axxess,Axxess,unclear,"Axxess, MatrixCare, WellSky",https://callsphere.ai/blog/ai-voice-agent-home-healthcare-agencies
+callsphere,matrixcare,MatrixCare,unclear,"Axxess, MatrixCare, WellSky",https://callsphere.ai/blog/ai-voice-agent-home-healthcare-agencies
+callsphere,wellsky,WellSky,unclear,"Axxess, MatrixCare, WellSky",https://callsphere.ai/blog/ai-voice-agent-home-healthcare-agencies
 canary,,Wyndham GEP,unclear,Integrates seamlessly with Wyndham GEP,https://canarytechnologies.com/partners/world-hotels
 canary,,Salto,unclear,"We partner with all major global lock manufacturers, including Salto, Assa Abloy, Dormakaba, Onity and more, to ensure our mobile key solution works with the locks you already have.",https://canarytechnologies.com/products/mobile-key
 canary,,Assa Abloy,unclear,"We partner with all major global lock manufacturers, including Salto, Assa Abloy, Dormakaba, Onity and more, to ensure our mobile key solution works with the locks you already have.",https://canarytechnologies.com/products/mobile-key
@@ -1356,6 +1359,9 @@ hailey,workiz,Workiz,unclear,"Hailey integrates with ServiceTitan, Housecall Pro
 hailey,hubspot,HubSpot,unclear,HubSpot,https://www.usehailey.com/ai-receptionist
 hailey,salesforce,Salesforce,unclear,Salesforce,https://www.usehailey.com/ai-receptionist
 hailey,,Twilio,unclear,Twilio,https://www.usehailey.com/ai-receptionist
+hailey,axiscare,AxisCare,native,"Schedules in-home or virtual assessments directly into AxisCare, ClearCare, AlayaCare, or your scheduling software.",https://www.usehailey.com/ai-receptionist/home-care
+hailey,wellsky,ClearCare,native,"Schedules in-home or virtual assessments directly into AxisCare, ClearCare, AlayaCare, or your scheduling software.",https://www.usehailey.com/ai-receptionist/home-care
+hailey,alayacare,AlayaCare,native,"Schedules in-home or virtual assessments directly into AxisCare, ClearCare, AlayaCare, or your scheduling software.",https://www.usehailey.com/ai-receptionist/home-care
 hatch,housecall-pro,Housecall Pro,unclear,Hatch books the appointment directly into your ServiceTitan or Housecall Pro schedule.,https://www.usehatchapp.com/blog/ai-hvac-companies
 hatch,servicetitan,ServiceTitan,native,"Hatch is a certified app in the ServiceTitan App Marketplace. The integration syncs customer and job records both ways ... Hatch also books appointments in ServiceTitan using capacity-aware availability, so the AI only offers times your team can cover.",https://www.usehatchapp.com/product/voice-ai
 hatch,jobber,Jobber,unclear,"Hatch integrates with ServiceTitan, LeadPerfection, improveit 360, AccuLynx, HubSpot, Jobber, Salesforce, and Microsoft Dynamics. The real-time connection runs two ways: Hatch reads your customer records, writes conversation outcomes back, and acts on record changes.",https://www.usehatchapp.com/integrations

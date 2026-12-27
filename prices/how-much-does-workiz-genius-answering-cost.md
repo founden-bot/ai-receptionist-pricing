@@ -18,7 +18,7 @@ What 300 calls a month cost at Workiz Genius Answering cannot be worked out from
 
 ### Does Workiz have an AI receptionist?
 
-Yes: Genius Answering. It answers calls, emails and texts and books, moves and dispatches jobs in Workiz. Price: quoted by its sales team, on top of a Workiz plan. [The same answer for 115 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Genius Answering. It answers calls, emails and texts and books, moves and dispatches jobs in Workiz. Price: quoted by its sales team, on top of a Workiz plan. [The same answer for 116 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### What do customers say about Workiz Genius Answering?
 

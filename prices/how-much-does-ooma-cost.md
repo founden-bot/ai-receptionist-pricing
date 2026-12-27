@@ -30,7 +30,7 @@ What 300 calls a month cost at Ooma AI Receptionist cannot be worked out from it
 
 ### Does Ooma Office have an AI receptionist?
 
-Yes: Ooma AI Receptionist. The AI Receptionist answers, routes and books calls. The AI Answering Service picks up the calls you miss. Both are added to an Ooma Office plan. Price: its simpler AI Answering Service starts at $14.99 a month with 40 minutes. The AI Receptionist is quoted by its sales team. [The same answer for 115 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Ooma AI Receptionist. The AI Receptionist answers, routes and books calls. The AI Answering Service picks up the calls you miss. Both are added to an Ooma Office plan. Price: its simpler AI Answering Service starts at $14.99 a month with 40 minutes. The AI Receptionist is quoted by its sales team. [The same answer for 116 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Ooma AI Receptionist cost a year?
 

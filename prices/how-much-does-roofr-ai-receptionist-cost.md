@@ -36,7 +36,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does Roofr have an AI receptionist?
 
-Yes: Roofr AI Receptionist. It answers around the clock, books home visits and logs every call as a lead. Price: $99 a month with 200 minutes. Roofr charges nothing for going over today. [The same answer for 115 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Roofr AI Receptionist. It answers around the clock, books home visits and logs every call as a lead. Price: $99 a month with 200 minutes. Roofr charges nothing for going over today. [The same answer for 116 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Roofr AI Receptionist cost a year?
 

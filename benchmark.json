@@ -4574,7 +4574,8 @@
         "towing",
         "tree_service",
         "accounting",
-        "financial_advisors"
+        "financial_advisors",
+        "home_care"
       ],
       "general_smb": true,
       "native_integrations": [],
@@ -5374,7 +5375,8 @@
         "hotels",
         "car_dealerships",
         "auto",
-        "optometry"
+        "optometry",
+        "home_care"
       ],
       "general_smb": true,
       "native_integrations": [
@@ -6711,7 +6713,8 @@
         "financial_advisors",
         "mental_health",
         "hotels",
-        "salon_spa"
+        "salon_spa",
+        "home_care"
       ],
       "general_smb": true,
       "native_integrations": [
@@ -7198,7 +7201,8 @@
         "hotels",
         "fitness",
         "accounting",
-        "optometry"
+        "optometry",
+        "home_care"
       ],
       "general_smb": true,
       "native_integrations": [
@@ -8183,7 +8187,8 @@
         "mental_health",
         "towing",
         "tree_service",
-        "optometry"
+        "optometry",
+        "home_care"
       ],
       "general_smb": true,
       "native_integrations": [
@@ -8713,10 +8718,15 @@
         "salon_spa",
         "barbershops",
         "nail_salons",
-        "veterinary"
+        "veterinary",
+        "home_care"
       ],
       "general_smb": true,
-      "native_integrations": [],
+      "native_integrations": [
+        "AxisCare",
+        "WellSky",
+        "AlayaCare"
+      ],
       "checked_date": "2026-12-27",
       "source_url": "https://www.usehailey.com",
       "canonical_url": "https://aireceptionists.cc/receptionists/hailey"
@@ -11319,7 +11329,8 @@
       "emergency_2am_actions": [],
       "trades": [
         "medical",
-        "optometry"
+        "optometry",
+        "home_care"
       ],
       "general_smb": false,
       "native_integrations": [],
@@ -11356,7 +11367,8 @@
         "chiropractic",
         "dental",
         "physical_therapy",
-        "optometry"
+        "optometry",
+        "home_care"
       ],
       "general_smb": false,
       "native_integrations": [
@@ -11510,7 +11522,8 @@
         "hotels",
         "moving",
         "home_services",
-        "optometry"
+        "optometry",
+        "home_care"
       ],
       "general_smb": true,
       "native_integrations": [
@@ -11720,7 +11733,8 @@
         "funeral_homes",
         "moving",
         "pool_service",
-        "optometry"
+        "optometry",
+        "home_care"
       ],
       "general_smb": true,
       "native_integrations": [
@@ -13521,7 +13535,8 @@
         "hotels",
         "nonprofits",
         "insurance",
-        "financial_advisors"
+        "financial_advisors",
+        "home_care"
       ],
       "general_smb": true,
       "native_integrations": [
@@ -13976,7 +13991,8 @@
         "pet_grooming",
         "funeral_homes",
         "mortgage",
-        "optometry"
+        "optometry",
+        "home_care"
       ],
       "general_smb": true,
       "native_integrations": [
@@ -15263,7 +15279,8 @@
         "restoration",
         "pest_control",
         "mental_health",
-        "landscaping"
+        "landscaping",
+        "home_care"
       ],
       "general_smb": true,
       "native_integrations": [],
@@ -15300,7 +15317,8 @@
         "electrical",
         "salon_spa",
         "legal",
-        "accounting"
+        "accounting",
+        "home_care"
       ],
       "general_smb": true,
       "native_integrations": [
@@ -17129,7 +17147,8 @@
         "chiropractic",
         "mental_health",
         "med_spa",
-        "optometry"
+        "optometry",
+        "home_care"
       ],
       "general_smb": false,
       "native_integrations": [],
@@ -17455,7 +17474,8 @@
         "medical",
         "home_services",
         "nonprofits",
-        "construction"
+        "construction",
+        "home_care"
       ],
       "general_smb": true,
       "native_integrations": [
@@ -17588,7 +17608,8 @@
         "dental",
         "real_estate",
         "insurance",
-        "restaurants"
+        "restaurants",
+        "home_care"
       ],
       "general_smb": true,
       "native_integrations": [

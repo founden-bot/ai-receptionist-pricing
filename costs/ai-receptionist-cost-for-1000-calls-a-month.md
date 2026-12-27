@@ -6,13 +6,13 @@ With an AI receptionist, 1,000 calls of about 3 minutes cost from $39 a month (R
 
 | The plan | Lowest at 1,000 calls | To choose from |
 | --- | --- | ---: |
-| Prints how much use is included | $49 (Jodie) | 83 |
-| Books the appointment | $40 (Clara) | 91 |
-| Puts urgent calls through to you | $40 (Answering Machine) | 88 |
-| Texts the caller | $39 (RingReady) | 83 |
-| Those three on one plan | $70 (Clara) | 69 |
+| Prints how much use is included | $49 (Jodie) | 84 |
+| Books the appointment | $40 (Clara) | 92 |
+| Puts urgent calls through to you | $40 (Answering Machine) | 89 |
+| Texts the caller | $39 (RingReady) | 84 |
+| Those three on one plan | $70 (Clara) | 70 |
 | Answers in Spanish | $39 (RingReady) | 64 |
-| Signs a HIPAA agreement (BAA) | $140 (Allo AI Receptionist) | 32 |
+| Signs a HIPAA agreement (BAA) | $140 (Allo AI Receptionist) | 33 |
 
 ## 1,000 calls a month, by business
 
@@ -137,7 +137,7 @@ With an AI receptionist, 1,000 calls of about 3 minutes cost from $39 a month (R
 | [Keepdesk](https://aireceptionists.cc/receptionists/keepdesk) | $149 | $299 | $449 | $824 |
 | [Callbook](https://aireceptionists.cc/receptionists/callbook) | $149 | $359 | $499 | $899 |
 | [YourAtlas (Atlas)](https://aireceptionists.cc/receptionists/youratlas) | $99 | $499 | $499 | $899 |
-| [MedPhone](https://aireceptionists.cc/receptionists/medphone) (for medical practices and optometrists) | $150 | $270 | $450 | $900 |
+| [MedPhone](https://aireceptionists.cc/receptionists/medphone) | $150 | $270 | $450 | $900 |
 | [Ringmere](https://aireceptionists.cc/receptionists/ringmere) | $111 | $303 | $495 | $916 |
 | [Johnni AI](https://aireceptionists.cc/receptionists/johnni-ai) | $170 | $365 | $527 | $917 |
 | [Zoom AI Receptionist](https://aireceptionists.cc/receptionists/zoom-ai-receptionist) | $108 | $288 | $468 | $918 |

@@ -49,7 +49,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does Talkroute have an AI receptionist?
 
-Yes: Talkroute AI Receptionist. It answers calls and chats around the clock, as an add-on to a Talkroute phone plan. Price: from $39 a month plus $0.40 a minute, on top of a phone plan. [The same answer for 115 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Talkroute AI Receptionist. It answers calls and chats around the clock, as an add-on to a Talkroute phone plan. Price: from $39 a month plus $0.40 a minute, on top of a phone plan. [The same answer for 116 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Talkroute AI Receptionist cost a year?
 

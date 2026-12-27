@@ -18,7 +18,7 @@ What 300 calls a month cost at Podium cannot be worked out from its pages. The 5
 
 ### Does Podium have an AI receptionist?
 
-Yes: AI Employee. It answers and books by phone, text and chat for local businesses. Price: quoted by its sales team, as an add-on to any plan. [The same answer for 115 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: AI Employee. It answers and books by phone, text and chat for local businesses. Price: quoted by its sales team, as an add-on to any plan. [The same answer for 116 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### What do customers say about Podium?
 

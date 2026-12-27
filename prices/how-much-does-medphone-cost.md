@@ -29,8 +29,8 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
-| [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) | $40 | None of the same |
-| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | None of the same |
+| [SpeechSage](https://aireceptionists.cc/receptionists/speechsage) | $111 | None of the same |
+| [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $154 | None of the same |
 | [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | None of the same |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | None of the same |
 
@@ -48,9 +48,9 @@ At 300 calls a month of about 3 minutes, the plan of MedPhone that costs least a
 
 At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $270 for MedPhone, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs MedPhone, side by side](https://aireceptionists.cc/compare/ask-benny-vs-medphone).
 
-### Is MedPhone or Frontivo.io cheaper?
+### Is MedPhone or Convocore cheaper?
 
-At 300 calls a month of about 3 minutes, MedPhone costs less: $270 a month against $409 for Frontivo.io, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Frontivo.io vs MedPhone, side by side](https://aireceptionists.cc/compare/frontivo-vs-medphone).
+At 300 calls a month of about 3 minutes, Convocore costs less: $182.04 a month against $270 for MedPhone, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Convocore vs MedPhone, side by side](https://aireceptionists.cc/compare/convocore-vs-medphone).
 
 ### Does MedPhone have a free trial?
 
@@ -66,7 +66,7 @@ MedPhone says it connects to athenahealth, eClinicalWorks, ModMed, Dentrix, Next
 
 ### What kinds of business is MedPhone for?
 
-MedPhone names 2 trades on its own pages: medical practices and optometrists.
+MedPhone names 3 trades on its own pages: medical practices, optometrists and home care agencies.
 
 ### What are the alternatives to MedPhone?
 

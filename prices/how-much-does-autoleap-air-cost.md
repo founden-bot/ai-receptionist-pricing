@@ -41,7 +41,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does AutoLeap have an AI receptionist?
 
-Yes: AutoLeap AIR. It answers the phone for auto repair, tire and body shops. Price: $99 a month with 200 calls, then $0.75 a call. [The same answer for 115 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: AutoLeap AIR. It answers the phone for auto repair, tire and body shops. Price: $99 a month with 200 calls, then $0.75 a call. [The same answer for 116 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does AutoLeap AIR cost a year?
 

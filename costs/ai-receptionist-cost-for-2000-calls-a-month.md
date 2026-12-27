@@ -6,13 +6,13 @@ With an AI receptionist, 2,000 calls of about 3 minutes cost from $39 a month (R
 
 | The plan | Lowest at 2,000 calls | To choose from |
 | --- | --- | ---: |
-| Prints how much use is included | $431 (CallFluent AI) | 81 |
-| Books the appointment | $40 (Clara) | 89 |
-| Puts urgent calls through to you | $40 (Answering Machine) | 86 |
-| Texts the caller | $39 (RingReady) | 82 |
-| Those three on one plan | $70 (Clara) | 68 |
+| Prints how much use is included | $431 (CallFluent AI) | 82 |
+| Books the appointment | $40 (Clara) | 90 |
+| Puts urgent calls through to you | $40 (Answering Machine) | 87 |
+| Texts the caller | $39 (RingReady) | 83 |
+| Those three on one plan | $70 (Clara) | 69 |
 | Answers in Spanish | $39 (RingReady) | 62 |
-| Signs a HIPAA agreement (BAA) | $140 (Allo AI Receptionist) | 31 |
+| Signs a HIPAA agreement (BAA) | $140 (Allo AI Receptionist) | 32 |
 
 ## 2,000 calls a month, by business
 
@@ -123,7 +123,7 @@ With an AI receptionist, 2,000 calls of about 3 minutes cost from $39 a month (R
 | [AutoLeap AIR](https://aireceptionists.cc/receptionists/autoleap-air) (for auto repair shops) | $99 | $174 | $199 | $574 |
 | [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $74 | $149 | $344 | $494 |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $67 | $199 | $349 | $649 |
-| [MedPhone](https://aireceptionists.cc/receptionists/medphone) (for medical practices and optometrists) | $150 | $270 | $450 | $900 |
+| [MedPhone](https://aireceptionists.cc/receptionists/medphone) | $150 | $270 | $450 | $900 |
 | [AI-Receptionist.com](https://aireceptionists.cc/receptionists/ai-receptionist-com) | $64 | $199 | $324 | $699 |
 | [Vera by Business Intelligence DNA](https://aireceptionists.cc/receptionists/vera) | $199 | $199 | $324 | $699 |
 | [OutboundCalls.ai](https://aireceptionists.cc/receptionists/outboundcalls-ai) | $84 | $234 | $384 | $729 |

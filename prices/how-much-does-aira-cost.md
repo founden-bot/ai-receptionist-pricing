@@ -53,9 +53,9 @@ At 300 calls a month of about 3 minutes, the plan of Aira that costs least at th
 
 At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $160 for Ask Benny, on their published prices (read Dec 23, 2026 and Dec 24, 2026). At another volume the order can change. [Aira vs Ask Benny, side by side](https://aireceptionists.cc/compare/aira-vs-ask-benny).
 
-### Is Aira or Dialzara cheaper?
+### Is Aira or My AI Front Desk cheaper?
 
-At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $349 for Dialzara, on their published prices (read Dec 23, 2026 and Dec 27, 2026). At another volume the order can change. [Aira vs Dialzara, side by side](https://aireceptionists.cc/compare/aira-vs-dialzara).
+At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $264 for My AI Front Desk, on their published prices (read Dec 23, 2026 and Dec 27, 2026). At another volume the order can change. [Aira vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/aira-vs-my-ai-front-desk).
 
 ### Does Aira have a free trial?
 
@@ -79,7 +79,7 @@ Aira says it connects to ServiceTitan, Housecall Pro, Jobber, AccuLynx, FieldEdg
 
 ### What kinds of business is Aira for?
 
-Aira names 38 trades on its own pages: dental offices, medical practices, HVAC contractors, electricians, roofers, home service businesses, pest control companies, landscaping and lawn care companies, locksmiths, garage door companies, cleaning companies, junk removal companies, flooring companies, tree service companies, therapists and counselors, contractors and remodelers, handyman services, moving companies, towing companies, painting contractors, chiropractors, law firms, salons and spas, veterinary clinics, accounting firms, hotels and inns, funeral homes, churches, mortgage brokers, financial advisors, massage therapists, nail salons, real estate agents, property managers, restaurants, nonprofits, schools and insurance agencies. It also sells to any small business.
+Aira names 39 trades on its own pages: dental offices, medical practices, HVAC contractors, electricians, roofers, home service businesses, pest control companies, landscaping and lawn care companies, locksmiths, garage door companies, cleaning companies, junk removal companies, flooring companies, tree service companies, therapists and counselors, contractors and remodelers, handyman services, moving companies, towing companies, painting contractors, chiropractors, home care agencies, law firms, salons and spas, veterinary clinics, accounting firms, hotels and inns, funeral homes, churches, mortgage brokers, financial advisors, massage therapists, nail salons, real estate agents, property managers, restaurants, nonprofits, schools and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to Aira?
 

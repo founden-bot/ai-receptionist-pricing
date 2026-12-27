@@ -27,8 +27,8 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | Zapier, Slack |
-| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | HubSpot, Pipedrive, GoHighLevel, Google Calendar |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Google Calendar, Microsoft Outlook, Zapier |
+| [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | None of the same |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, HubSpot, Zapier, Microsoft Outlook |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, EZLynx, Buildium, Pipedrive |
 
@@ -76,7 +76,7 @@ My AI Front Desk says it connects to HubSpot, GoHighLevel, Google Calendar, Micr
 
 ### What kinds of business is My AI Front Desk for?
 
-My AI Front Desk names 43 trades on its own pages: dental offices, medical practices, med spas, HVAC contractors, plumbers, electricians, roofers, home service businesses, pest control companies, landscaping and lawn care companies, cleaning companies, junk removal companies, pressure washing companies, tree service companies, fence companies, therapists and counselors, contractors and remodelers, handyman services, moving companies, towing companies, pool service companies, painting contractors, chiropractors, optometrists, law firms, salons and spas, veterinary clinics, auto repair shops, accounting firms, gyms and fitness studios, hotels and inns, funeral homes, churches, mortgage brokers, financial advisors, massage therapists, barbershops, nail salons, pet groomers, real estate agents, property managers, restaurants and insurance agencies. It also sells to any small business.
+My AI Front Desk names 44 trades on its own pages: dental offices, medical practices, med spas, HVAC contractors, plumbers, electricians, roofers, home service businesses, pest control companies, landscaping and lawn care companies, cleaning companies, junk removal companies, pressure washing companies, tree service companies, fence companies, therapists and counselors, contractors and remodelers, handyman services, moving companies, towing companies, pool service companies, painting contractors, chiropractors, optometrists, home care agencies, law firms, salons and spas, veterinary clinics, auto repair shops, accounting firms, gyms and fitness studios, hotels and inns, funeral homes, churches, mortgage brokers, financial advisors, massage therapists, barbershops, nail salons, pet groomers, real estate agents, property managers, restaurants and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to My AI Front Desk?
 

@@ -57,9 +57,9 @@ At 300 calls a month of about 3 minutes, the plan of Specialty Answering Service
 
 At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $1,185 for Specialty Answering Service, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Specialty Answering Service, side by side](https://aireceptionists.cc/compare/ask-benny-vs-specialty-answering-service).
 
-### Is Specialty Answering Service or Bland AI cheaper?
+### Is Specialty Answering Service or Aira cheaper?
 
-At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $1,185 for Specialty Answering Service, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Bland AI vs Specialty Answering Service, side by side](https://aireceptionists.cc/compare/bland-ai-vs-specialty-answering-service).
+At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $1,185 for Specialty Answering Service, on their published prices (read Dec 27, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs Specialty Answering Service, side by side](https://aireceptionists.cc/compare/aira-vs-specialty-answering-service).
 
 ### Does Specialty Answering Service have a free trial?
 
@@ -75,7 +75,7 @@ Specialty Answering Service's own pages say it dispatches the on-call tech and a
 
 ### What kinds of business is Specialty Answering Service for?
 
-Specialty Answering Service names 26 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, electricians, roofers, pest control companies, landscaping and lawn care companies, locksmiths, cleaning companies, water and fire restoration companies, therapists and counselors, contractors and remodelers, law firms, salons and spas, veterinary clinics, auto repair shops, car dealerships, accounting firms, hotels and inns, funeral homes, churches, real estate agents, property managers, nonprofits and schools. It also sells to any small business.
+Specialty Answering Service names 27 trades on its own pages: dental offices, medical practices, HVAC contractors, plumbers, electricians, roofers, pest control companies, landscaping and lawn care companies, locksmiths, cleaning companies, water and fire restoration companies, therapists and counselors, contractors and remodelers, home care agencies, law firms, salons and spas, veterinary clinics, auto repair shops, car dealerships, accounting firms, hotels and inns, funeral homes, churches, real estate agents, property managers, nonprofits and schools. It also sells to any small business.
 
 ### What are the alternatives to Specialty Answering Service?
 

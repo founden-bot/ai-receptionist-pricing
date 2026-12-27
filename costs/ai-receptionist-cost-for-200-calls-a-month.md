@@ -6,13 +6,13 @@ With an AI receptionist, 200 calls of about 3 minutes cost from $20 a month (Cad
 
 | The plan | Lowest at 200 calls | To choose from |
 | --- | --- | ---: |
-| Prints how much use is included | $20 (Caddy) | 98 |
-| Books the appointment | $20 (Caddy) | 106 |
-| Puts urgent calls through to you | $30 (SkipCalls) | 101 |
-| Texts the caller | $30 (SkipCalls) | 95 |
-| Those three on one plan | $30 (SkipCalls) | 81 |
+| Prints how much use is included | $20 (Caddy) | 99 |
+| Books the appointment | $20 (Caddy) | 107 |
+| Puts urgent calls through to you | $30 (SkipCalls) | 102 |
+| Texts the caller | $30 (SkipCalls) | 96 |
+| Those three on one plan | $30 (SkipCalls) | 82 |
 | Answers in Spanish | $30 (SkipCalls) | 73 |
-| Signs a HIPAA agreement (BAA) | $59 (AutomateNexus Voice) | 33 |
+| Signs a HIPAA agreement (BAA) | $59 (AutomateNexus Voice) | 34 |
 
 ## 200 calls a month, by business
 
@@ -106,7 +106,7 @@ With an AI receptionist, 200 calls of about 3 minutes cost from $20 a month (Cad
 | [Aircall AI Receptionist](https://aireceptionists.cc/receptionists/aircall) | $99 | $250 | $435 | $805 |
 | [dolfyn](https://aireceptionists.cc/receptionists/dolfyn) | $179 | $179 | $179 | $179 |
 | [Alayic](https://aireceptionists.cc/receptionists/alayic) | $114 | $246 | $358 | $553 |
-| [MedPhone](https://aireceptionists.cc/receptionists/medphone) (for medical practices and optometrists) | $150 | $270 | $450 | $900 |
+| [MedPhone](https://aireceptionists.cc/receptionists/medphone) | $150 | $270 | $450 | $900 |
 | [Reception](https://aireceptionists.cc/receptionists/reception-ai) | $87 | $199 | $309 | $639 |
 | [Consio](https://aireceptionists.cc/receptionists/consio) | $99 | $267 | $398 | $780 |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $114 | $264 | $414 | $789 |

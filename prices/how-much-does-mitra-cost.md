@@ -57,7 +57,7 @@ Mitra says it connects to Zoom, Jira, Gmail, according to its own pages (read De
 
 ### What kinds of business is Mitra for?
 
-Mitra names 19 trades on its own pages: dental offices, medical practices, med spas, HVAC contractors, plumbers, electricians, roofers, home service businesses, contractors and remodelers, moving companies, optometrists, law firms, salons and spas, auto repair shops, gyms and fitness studios, hotels and inns, barbershops, real estate agents and property managers. It also sells to any small business.
+Mitra names 20 trades on its own pages: dental offices, medical practices, med spas, HVAC contractors, plumbers, electricians, roofers, home service businesses, contractors and remodelers, moving companies, optometrists, home care agencies, law firms, salons and spas, auto repair shops, gyms and fitness studios, hotels and inns, barbershops, real estate agents and property managers. It also sells to any small business.
 
 ### What are the alternatives to Mitra?
 
