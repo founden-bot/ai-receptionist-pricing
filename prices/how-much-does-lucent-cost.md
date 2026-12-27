@@ -1,6 +1,6 @@
 # How much does Lucent cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Lucent is an AI receptionist. It does not publish its prices. Read on lucent.beauty, Dec 8, 2026.
+**Short answer.** Lucent is an AI receptionist. Ask the vendor for a quote at your call volume. Read on lucent.beauty, Dec 8, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -38,7 +38,7 @@ Lucent names 2 trades on its own pages: medical practices and med spas.
 
 ### What are the alternatives to Lucent?
 
-176 other AI receptionists and answering services serve the same trades. Lucent alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+207 other AI receptionists and answering services serve the same trades. Lucent alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

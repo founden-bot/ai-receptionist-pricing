@@ -1,6 +1,6 @@
 # How much does AnswerForce cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** AnswerForce is a live answering service. It does not publish its prices. Read on answerforce.com, Dec 8, 2026.
+**Short answer.** AnswerForce is a live answering service. Ask the vendor for a quote at your call volume. Read on answerforce.com, Dec 8, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -8,13 +8,17 @@ What 300 calls a month cost at AnswerForce cannot be worked out from its pages. 
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | Jobber, Clio, Zapier, Thryv |
-| [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) | $530 | Clio, Zoho CRM, Pipedrive, Keap |
+| [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | Jobber, Zapier, Thryv, Setmore |
 | [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) | $1,161 | None of the same |
 | [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) | $1,185 | None of the same |
-| [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Clio, ServiceTitan, Jobber, Housecall Pro |
+| [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | ServiceTitan, Jobber, Housecall Pro, Workiz |
+| [PATLive](https://aireceptionists.cc/receptionists/patlive) | $1,475 | Google Calendar, Setmore, Jobber |
 
 ## More about AnswerForce
+
+### What do customers say about AnswerForce?
+
+Its app has 4.6 of 5 from 659 ratings on Apple's App Store.
 
 ### Does AnswerForce have a free trial?
 
@@ -38,7 +42,7 @@ AnswerForce names 22 trades on its own pages: dental offices, medical practices,
 
 ### What are the alternatives to AnswerForce?
 
-219 other AI receptionists and answering services serve the same trades or any small business. AnswerForce alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+252 other AI receptionists and answering services serve the same trades or any small business. AnswerForce alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

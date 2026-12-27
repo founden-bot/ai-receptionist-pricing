@@ -32,7 +32,7 @@ What 300 calls a month cost at WeLoveJoe (Joe) cannot be worked out from its pag
 
 ### How much does WeLoveJoe (Joe) cost a year?
 
-WeLoveJoe (Joe)'s lowest published plan, Starter, is $69 a month, $828 a year. These are its published prices carried over twelve months (welovejoe.com, read Dec 8, 2026); a plan change, an overage or a renewal price can change them.
+WeLoveJoe (Joe)'s lowest published plan, Starter, is $69 a month, or $828 a year. Prices from welovejoe.com, read Dec 8, 2026. Renewal prices can change.
 
 ### Does WeLoveJoe (Joe) have a free trial?
 
@@ -56,7 +56,7 @@ WeLoveJoe (Joe) names one trade on its own pages: home service businesses. It al
 
 ### What are the alternatives to WeLoveJoe (Joe)?
 
-169 other AI receptionists and answering services serve the same trades or any small business. WeLoveJoe (Joe) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+195 other AI receptionists and answering services serve the same trades or any small business. WeLoveJoe (Joe) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

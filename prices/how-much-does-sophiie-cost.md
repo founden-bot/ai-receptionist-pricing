@@ -1,6 +1,6 @@
 # How much does Sophiie cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Sophiie is an AI receptionist. It does not publish its prices. Read on sophiie.ai, Dec 1, 2026.
+**Short answer.** Sophiie is an AI receptionist. Ask the vendor for a quote at your call volume. Read on sophiie.ai, Dec 1, 2026.
 
 ## Every plan
 
@@ -24,6 +24,10 @@ What 300 calls a month cost at Sophiie cannot be worked out from its pages. The 
 
 ## More about Sophiie
 
+### Can I cancel Sophiie?
+
+You can end it at any time with 30 days' written notice. What you paid is not refunded, also when you stop halfway through a period.
+
 ### Does Sophiie have a free trial?
 
 Yes: Sophiie states a 14-day free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
@@ -46,7 +50,7 @@ Sophiie names 23 trades on its own pages: medical practices, HVAC contractors, p
 
 ### What are the alternatives to Sophiie?
 
-211 other AI receptionists and answering services serve the same trades or any small business. Sophiie alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+242 other AI receptionists and answering services serve the same trades or any small business. Sophiie alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

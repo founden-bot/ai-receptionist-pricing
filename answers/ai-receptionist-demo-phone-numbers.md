@@ -1,6 +1,6 @@
 # Which AI receptionists have a demo phone number you can call? (December 2026)
 
-**Short answer.** 21 publish a number anyone may ring to hear their AI answer, 40 numbers in all. Call one as if you were your own customer: ask for a price, ask for a time, then ask for a person.
+**Short answer.** 28 publish a number anyone may ring to hear their AI answer, 47 numbers in all. Call one as if you were your own customer: ask for a price, ask for a time, then ask for a person.
 
 ## AI-Receptionist.com
 
@@ -15,6 +15,12 @@ Three sample businesses, each with a receptionist trained on it. ([source](https
 - **888-298-ALLO**
 
 Allo's own main line. Its AI picks up and puts you through to sales or support. ([source](https://www.withallo.com/pricing), read December 25, 2026). 300 calls a month cost $90: [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo).
+
+## Answering Machine
+
+- **(857) 340-4262**
+
+Jen, the company's own AI receptionist. Ask her anything about Answering Machine. ([source](https://tryansweringmachine.com/), read December 27, 2026). 300 calls a month cost $40: [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai).
 
 ## BarkReply
 
@@ -31,6 +37,12 @@ Ava, answering for a sample dog grooming studio. Ask what a full groom costs, or
 - **(833) 721-8254** (Debt relief)
 
 Bigly's own AI, or one of the four agents it built: home services, health insurance, staffing and debt relief. ([source](https://biglysales.com), read December 25, 2026). 300 calls a month cost $179: [Bigly Sales](https://aireceptionists.cc/receptionists/bigly-sales).
+
+## CallFluent AI
+
+- **(659) 277-3505**
+
+The company's own AI. Ask it what you would ask a receptionist. ([source](https://callfluent.com/), read December 27, 2026). 300 calls a month cost $121: [CallFluent AI](https://aireceptionists.cc/receptionists/callfluent-ai).
 
 ## CallRail Voice Assist
 
@@ -71,11 +83,23 @@ IONOS's AI receptionist, on a free call. ([source](https://www.ionos.com/momentu
 
 Jobber's AI, answering as a home service business. Have an address ready and book a visit, then call again: it should know who you are. ([source](https://www.getjobber.com/features/ai-receptionist/), read December 25, 2026). 300 calls a month cost $306: [Jobber Receptionist](https://aireceptionists.cc/receptionists/jobber-receptionist).
 
+## Johnni AI
+
+- **+61 7 4519 7035**
+
+Johnni, answering for its own company in an Australian voice. It's a Queensland number, so a call from the US is international. ([source](https://johnni.ai/), read December 27, 2026). 300 calls a month cost $365: [Johnni AI](https://aireceptionists.cc/receptionists/johnni-ai).
+
 ## LeadTruffle
 
 - **(737) 307-4278**
 
 LeadTruffle's demo line, for an AI that takes contractors' missed calls and helps book the job. ([source](https://www.leadtruffle.co/), read December 25, 2026). Its plans: [LeadTruffle](https://aireceptionists.cc/receptionists/leadtruffle).
+
+## Mango Voice
+
+- **(435) 216-0321**
+
+Margo, the AI receptionist that Mango Voice sells to dental, eye care and other health practices. ([source](https://mangovoice.com/margo), read December 27, 2026). Its plans: [Mango Voice](https://aireceptionists.cc/receptionists/mango-voice).
 
 ## Marblism
 
@@ -117,6 +141,18 @@ Emily, who answers for contractors. On OnCrew's website she can also answer as y
 
 Rainier Restoration, a fictional company on OrangeChat's public demo line: try a panicked 2am call about a burst pipe. ([source](https://orangechat.ai/after-hours-answering-service), read December 25, 2026). 300 calls a month cost $149: [OrangeChat](https://aireceptionists.cc/receptionists/orangechat).
 
+## Prosper AI
+
+- **(856) 348-5830**
+
+The AI agent that answers patients for medical groups. ([source](https://www.getprosper.ai/), read December 27, 2026). Its plans: [Prosper AI](https://aireceptionists.cc/receptionists/prosper-ai).
+
+## Sadie AI
+
+- **(888) 447-2343**
+
+Sadie, answering for a restaurant. Talk to her the way a guest would: book a table or ask about the menu. ([source](https://www.heysadie.ai/book-a-demo), read December 27, 2026). Its plans: [Sadie AI](https://aireceptionists.cc/receptionists/sadie-ai).
+
 ## SkipCalls
 
 - **(888) 884-9511**
@@ -134,6 +170,12 @@ Five demo agents, picked by pressing 1 to 5. Press 2 to order a machine from a m
 - **(844) 384-3224**
 
 One of Vida's AI agents. ([source](https://vida.io/try/call-or-text), read December 25, 2026). 300 calls a month cost $385: [Vida](https://aireceptionists.cc/receptionists/vida).
+
+## Yobi
+
+- **(609) 507-2178**
+
+Kate, answering for Yobi Smiles, a sample dental practice. Ask her what a new patient would. ([source](https://yobi.com/demo/), read December 27, 2026). Its plans: [Yobi](https://aireceptionists.cc/receptionists/yobi).
 
 ## YourAtlas (Atlas)
 

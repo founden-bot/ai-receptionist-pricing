@@ -1,6 +1,6 @@
 # How much does AutoRev cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** AutoRev is an AI receptionist. It does not publish its prices. Read on autorev.ai, Dec 24, 2026.
+**Short answer.** AutoRev is an AI receptionist. Ask the vendor for a quote at your call volume. Read on autorev.ai, Dec 24, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -38,7 +38,7 @@ AutoRev names 22 trades on its own pages: dental offices, med spas, HVAC contrac
 
 ### What are the alternatives to AutoRev?
 
-221 other AI receptionists and answering services serve the same trades. AutoRev alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+253 other AI receptionists and answering services serve the same trades. AutoRev alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

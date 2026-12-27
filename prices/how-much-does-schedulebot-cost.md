@@ -1,6 +1,6 @@
 # How much does ScheduleBot cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** ScheduleBot is an AI receptionist backed by human receptionists. It does not publish its prices. Read on getschedulebot.com, Dec 24, 2026.
+**Short answer.** ScheduleBot is an AI receptionist backed by human receptionists. Ask the vendor for a quote at your call volume. Read on getschedulebot.com, Dec 24, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -38,7 +38,7 @@ ScheduleBot names 11 trades on its own pages: HVAC contractors, plumbers, electr
 
 ### What are the alternatives to ScheduleBot?
 
-177 other AI receptionists and answering services serve the same trades. ScheduleBot alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+203 other AI receptionists and answering services serve the same trades. ScheduleBot alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

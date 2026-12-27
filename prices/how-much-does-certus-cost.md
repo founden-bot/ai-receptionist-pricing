@@ -1,6 +1,6 @@
 # How much does Certus AI cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Certus AI is an AI receptionist. It does not publish its prices. Read on certus-ai.com, Dec 24, 2026.
+**Short answer.** Certus AI is an AI receptionist. It publishes no price. Certus charges no setup fee. Read on certus-ai.com, Dec 24, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -12,9 +12,17 @@ What 300 calls a month cost at Certus AI cannot be worked out from its pages. Th
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Square, Clover |
 | [RingFoods](https://aireceptionists.cc/receptionists/ringfoods) | $300 | Square, Clover, Toast |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Toast, Clover |
-| [Merrows](https://aireceptionists.cc/receptionists/merrows) | $441 | Square, Toast |
+| [Rexpt](https://aireceptionists.cc/receptionists/rexpt) | $435 | Clover, Square |
 
 ## More about Certus AI
+
+### What do Certus AI reviews say?
+
+Certus shows 4.5 out of 5 on Trustpilot, without the number of reviews behind it.
+
+### How long does Certus AI take to set up?
+
+Setup takes under 15 minutes: you forward your phone line to a Certus number and keep your own number. A restaurant that fits can go live the same day, after a 15-minute look at how it takes calls.
 
 ### Does Certus AI have a free trial?
 
@@ -38,7 +46,7 @@ Certus AI names one trade on its own pages: restaurants.
 
 ### What are the alternatives to Certus AI?
 
-161 other AI receptionists and answering services serve the same trades. Certus AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+188 other AI receptionists and answering services serve the same trades. Certus AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

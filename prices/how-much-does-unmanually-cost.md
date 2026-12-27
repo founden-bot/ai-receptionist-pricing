@@ -27,7 +27,15 @@ What 300 calls a month cost at Unmanually cannot be worked out from its pages. T
 
 ### How much does Unmanually cost a year?
 
-Unmanually's lowest published plan, Growth, is $99 a month, $1,188 a year; billed annually it is $79 a month, $948 a year. These are its published prices carried over twelve months (unmanually.com, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
+Unmanually's lowest published plan, Growth, is $99 a month, or $1,188 a year. With annual billing it is $79 a month, or $948 a year. Prices from unmanually.com, read Dec 24, 2026. Renewal prices can change.
+
+### Can I cancel Unmanually?
+
+You cancel at any time in the billing portal linked from your account.
+
+### How long does Unmanually take to set up?
+
+Every paid plan comes with a setup call of about 30 minutes, in which its team connects your email, calendar, invoices and phone line.
 
 ### Does Unmanually have a free trial?
 
@@ -51,7 +59,7 @@ Unmanually names 32 trades on its own pages: dental offices, medical practices, 
 
 ### What are the alternatives to Unmanually?
 
-247 other AI receptionists and answering services serve the same trades or any small business. Unmanually alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+283 other AI receptionists and answering services serve the same trades or any small business. Unmanually alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

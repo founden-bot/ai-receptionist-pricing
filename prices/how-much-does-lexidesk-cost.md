@@ -1,6 +1,6 @@
 # How much does Lexidesk cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Lexidesk is an AI receptionist. It does not publish its prices. Read on lexidesk.ai, Dec 8, 2026.
+**Short answer.** Lexidesk is an AI receptionist. Ask the vendor for a quote at your call volume. Read on lexidesk.ai, Dec 8, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -9,7 +9,7 @@ What 300 calls a month cost at Lexidesk cannot be worked out from its pages. The
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Clio, HubSpot, MyCase, Lawmatics |
-| [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Clio, MyCase, Filevine, PracticePanther |
+| [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | MyCase, Filevine, PracticePanther, Smokeball |
 | [LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai) | $400 | Filevine, PracticePanther, Smokeball, HubSpot |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | HubSpot, GoHighLevel, Clio, Smokeball |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | MyCase, Lawmatics, Filevine, PracticePanther |
@@ -42,7 +42,7 @@ Lexidesk names one trade on its own pages: law firms.
 
 ### What are the alternatives to Lexidesk?
 
-161 other AI receptionists and answering services serve the same trades. Lexidesk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+187 other AI receptionists and answering services serve the same trades. Lexidesk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

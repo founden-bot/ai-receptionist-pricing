@@ -1,6 +1,6 @@
 # How much does EverAnswer cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** EverAnswer is an AI receptionist. Its lowest published plan is $25 a month with 100 minutes, and an extra minute on it costs $0.20. 300 calls a month of about 3 minutes come to $99 a month on its published prices. Read on everanswer.io, Dec 24, 2026.
+**Short answer.** EverAnswer is an AI receptionist. Its lowest published plan is $24.95 a month with 100 minutes. An extra minute costs $0.20. 300 calls a month of about 3 minutes each come to $99 a month on Professional. Read on everanswer.io, Dec 24, 2026.
 
 ## Every plan
 
@@ -33,29 +33,29 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | None of the same |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | None of the same |
-| [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $69 | None of the same |
+| [Balaay](https://aireceptionists.cc/receptionists/balaay) | $79 | None of the same |
 
 ## More about EverAnswer
 
 ### How much does EverAnswer cost a year?
 
-EverAnswer's lowest published plan, Lite, is $25 a month, $299 a year. At 300 calls a month of about 3 minutes it comes to $99 a month, $1,188 a year. These are its published prices carried over twelve months (everanswer.io, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
+EverAnswer's lowest published plan, Lite, is $24.95 a month, or $299.40 a year. For 300 calls a month of 3 minutes each, Professional costs $99 a month, or $1,188 for twelve months at the same usage. Prices from everanswer.io, read Dec 24, 2026. Renewal prices can change.
 
 ### Is EverAnswer cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of EverAnswer that costs least at that volume comes to $99 a month on its published prices. Of the 84 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 6 cost less (the lowest, RingReady, $39) 2 the same, and 76 cost more. Across every kind of product for the same trades, 10 of 132 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than EverAnswer](https://aireceptionists.cc/receptionists/everanswer/alternatives).
+At 300 calls a month of about 3 minutes, the plan of EverAnswer that costs least at that volume comes to $99 a month on its published prices. Of the 91 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 9 cost less (the lowest, Caddy, $19.99) 2 the same, and 80 cost more. Across every kind of product for the same trades, 13 of 143 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than EverAnswer](https://aireceptionists.cc/receptionists/everanswer/alternatives).
 
 ### Is EverAnswer or Upfirst cheaper?
 
-At 300 calls a month of about 3 minutes, EverAnswer costs less: $99 a month against $160 for Upfirst, on their published prices (read Dec 24, 2026 and Nov 30, 2026). At another volume the order can change. [EverAnswer vs Upfirst, side by side](https://aireceptionists.cc/compare/everanswer-vs-upfirst).
+At 300 calls a month of about 3 minutes, EverAnswer costs less: $99 a month against $159.95 for Upfirst, on their published prices (read Dec 24, 2026 and Nov 30, 2026). At another volume the order can change. [EverAnswer vs Upfirst, side by side](https://aireceptionists.cc/compare/everanswer-vs-upfirst).
 
 ### Is EverAnswer or Marlie AI cheaper?
 
-At 300 calls a month of about 3 minutes, EverAnswer costs less: $99 a month against $199 for Marlie AI, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [EverAnswer vs Marlie AI, side by side](https://aireceptionists.cc/compare/everanswer-vs-marlie-ai).
+At 300 calls a month of about 3 minutes, EverAnswer costs less: $99 a month against $199 for Marlie AI, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [EverAnswer vs Marlie AI, side by side](https://aireceptionists.cc/compare/everanswer-vs-marlie-ai).
 
 ### Does EverAnswer have a free trial?
 
-Yes: EverAnswer states a 7-day free trial, and its plans then start at $25 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Yes: EverAnswer states a 7-day free trial, and its plans then start at $24.95 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
 ### Can I hear EverAnswer before I buy?
 
@@ -75,7 +75,7 @@ EverAnswer names 27 trades on its own pages: HVAC contractors, plumbers, electri
 
 ### What are the alternatives to EverAnswer?
 
-197 other AI receptionists and answering services serve the same trades. EverAnswer alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+223 other AI receptionists and answering services serve the same trades. EverAnswer alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

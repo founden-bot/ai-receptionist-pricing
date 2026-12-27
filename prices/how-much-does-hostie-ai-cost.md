@@ -33,7 +33,7 @@ What 300 calls a month cost at Hostie AI cannot be worked out from its pages. Th
 
 ### How much does Hostie AI cost a year?
 
-Hostie AI's lowest published plan, Essential, is $199 a month, $2,388 a year. These are its published prices carried over twelve months (hostie.ai, read Dec 8, 2026); a plan change, an overage or a renewal price can change them.
+Hostie AI's lowest published plan, Essential, is $199 a month, or $2,388 a year. Prices from hostie.ai, read Dec 8, 2026. Renewal prices can change.
 
 ### Does Hostie AI have a free trial?
 
@@ -57,7 +57,7 @@ Hostie AI names one trade on its own pages: restaurants.
 
 ### What are the alternatives to Hostie AI?
 
-161 other AI receptionists and answering services serve the same trades. Hostie AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+188 other AI receptionists and answering services serve the same trades. Hostie AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

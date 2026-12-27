@@ -1,6 +1,6 @@
 # How much does Vida cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Vida is a platform for building your own AI voice agent. Its lowest published plan is $250 a month, and an extra minute on it costs $0.15. 300 calls a month of about 3 minutes come to $385 a month on its published prices. Read on vida.io, Dec 1, 2026.
+**Short answer.** Vida is a platform for building your own AI voice agent. Its lowest published plan is $250 a month. An extra minute costs $0.15. 300 calls a month of about 3 minutes each come to $385 a month on Starter (1 agent, usage billed). Read on vida.io, Dec 23, 2026.
 
 ## Every plan
 
@@ -11,7 +11,7 @@
 | Business 1k | $1,150 | Included agents 1 agent / Included usage $1,000/month | $0.15 a minute |
 | Business 2k | $2,050 | Included agents 1 agent / Included usage $2,000/month | $0.15 a minute |
 
-Prices read on [its own page](https://vida.io/pricing), 2026-12-01.
+Prices read on [its own page](https://vida.io/pricing), 2026-12-23.
 
 ## What a real month comes to
 
@@ -44,23 +44,27 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Vida cost a year?
 
-Vida's lowest published plan, Starter (1 agent, usage billed), is $250 a month, $3,000 a year. At 300 calls a month of about 3 minutes it comes to $385 a month, $4,620 a year. These are its published prices carried over twelve months (vida.io, read Dec 1, 2026); a plan change, an overage or a renewal price can change them.
+Vida's lowest published plan, Starter (1 agent, usage billed), is $250 a month, or $3,000 a year. For 300 calls a month of 3 minutes each, Starter (1 agent, usage billed) costs $385 a month, or $4,620 for twelve months at the same usage. Prices from vida.io, read Dec 23, 2026. Renewal prices can change.
+
+### Can I cancel Vida?
+
+You can cancel at any time, on its site or by email. Cancelling takes at least 72 hours, and nothing is refunded.
 
 ### Has Vida raised its prices?
 
-Its plans changed. Until the spring it sold a $500 plan with 2,500 minutes, in April a $20 one with 50 minutes, and now $250 a month with calls at $0.15 a minute on top. Its lowest price was $500 a month (2,500 minutes) on Nov 18, 2025 and is $250 a month (plus $0.15 a minute) today. A page that says Vida starts at $500 or $20 gives an earlier price: $500 was last seen on its own page on Mar 5, 2026, $20 was last seen on its own page on Apr 21, 2026. From dated copies of vida.io/pricing in the Common Crawl web archive and its prices as we read them on Dec 1, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+Its plans changed. Until the spring it sold a $500 plan with 2,500 minutes, in April a $20 one with 50 minutes, and now $250 a month with calls at $0.15 a minute on top. Its lowest price was $500 a month (2,500 minutes) on Nov 18, 2025 and is $250 a month (plus $0.15 a minute) today. A page that says Vida starts at $500 or $20 gives an earlier price: $500 was last seen on its own page on Mar 5, 2026, $20 was last seen on its own page on Apr 21, 2026. From dated copies of vida.io/pricing in the Common Crawl web archive and its prices as we read them on Dec 23, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is Vida cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Vida that costs least at that volume comes to $385 a month on its published prices. Of the 12 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 12 cost less (the lowest, Retell AI, $63) and 0 cost more. Across every kind of product for the same trades, 94 of 132 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Vida](https://aireceptionists.cc/receptionists/vida/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Vida that costs least at that volume comes to $385 a month on its published prices. Of the 15 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 14 cost less (the lowest, Retell AI, $63) and 1 cost more. Across every kind of product for the same trades, 105 of 143 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Vida](https://aireceptionists.cc/receptionists/vida/alternatives).
 
 ### Is Vida or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Vida costs less: $385 a month against $409 for Frontivo.io, on their published prices (read Dec 1, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs Vida, side by side](https://aireceptionists.cc/compare/frontivo-vs-vida).
+At 300 calls a month of about 3 minutes, Vida costs less: $385 a month against $409 for Frontivo.io, on their published prices (read Dec 23, 2026 and Dec 23, 2026). At another volume the order can change. [Frontivo.io vs Vida, side by side](https://aireceptionists.cc/compare/frontivo-vs-vida).
 
 ### Is Vida or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Vida costs less: $385 a month against $633 for AgentZap, on their published prices (read Dec 1, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Vida, side by side](https://aireceptionists.cc/compare/agentzap-vs-vida).
+At 300 calls a month of about 3 minutes, Vida costs less: $385 a month against $632.50 for AgentZap, on their published prices (read Dec 23, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Vida, side by side](https://aireceptionists.cc/compare/agentzap-vs-vida).
 
 ### Does Vida have a free trial?
 
@@ -68,7 +72,7 @@ The pages of Vida we read do not mention a free trial. [Every AI receptionist's 
 
 ### Can I call Vida's AI receptionist before I buy?
 
-Yes: Vida publishes a number you can call to hear its receptionist answer, +1 844-384-3224 (vida.io/try/call-or-text, read Dec 1, 2026). What picks up: One of Vida's AI agents. Start your trial or signup through our link above after you call. [Every demo line you can call](https://aireceptionists.cc/demo).
+Yes: Vida publishes a number you can call to hear its receptionist answer, +1 844-384-3224 (vida.io/try/call-or-text, read Dec 23, 2026). What picks up: One of Vida's AI agents. Start your trial or signup through our link above after you call. [Every demo line you can call](https://aireceptionists.cc/demo).
 
 ### Is Vida HIPAA compliant?
 
@@ -80,7 +84,7 @@ Vida's own pages say it puts the caller through when a call is urgent: "Connect 
 
 ### What does Vida integrate with?
 
-Vida says it connects to CRM, other systems, Webhooks and API, Computer use (agent works inside your own software), athenahealth, Google Calendar, Zapier, according to its own pages (read Dec 1, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Vida says it connects to CRM, other systems, Webhooks and API, Computer use (agent works inside your own software), athenahealth, Google Calendar, Zapier, according to its own pages (read Dec 23, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Vida for?
 
@@ -88,7 +92,7 @@ Vida names 14 trades on its own pages: medical practices, HVAC contractors, plum
 
 ### What are the alternatives to Vida?
 
-222 other AI receptionists and answering services serve the same trades or any small business. Vida alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+258 other AI receptionists and answering services serve the same trades or any small business. Vida alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -36,7 +36,7 @@ What 300 calls a month cost at FenceWorks cannot be worked out from its pages. T
 
 ### How much does FenceWorks cost a year?
 
-FenceWorks' lowest published plan, Pro, is $149 a month, $1,788 a year. These are its published prices carried over twelve months (fenceworks.ai, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
+FenceWorks' lowest published plan, Pro, is $149 a month, or $1,788 a year. Prices from fenceworks.ai, read Dec 24, 2026. Renewal prices can change.
 
 ### Does FenceWorks have a free trial?
 
@@ -60,7 +60,7 @@ FenceWorks names one trade on its own pages: fence companies.
 
 ### What are the alternatives to FenceWorks?
 
-151 other AI receptionists and answering services serve the same trades. FenceWorks alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+177 other AI receptionists and answering services serve the same trades. FenceWorks alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

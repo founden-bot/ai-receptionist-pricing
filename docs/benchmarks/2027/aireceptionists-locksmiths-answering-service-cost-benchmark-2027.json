@@ -15,31 +15,31 @@
     ]
   },
   "phrase": "locksmith answering service",
-  "generatedOn": "2026-12-26",
+  "generatedOn": "2026-12-27",
   "readSpan": {
     "first": "2026-11-30",
-    "last": "2026-12-25"
+    "last": "2026-12-27"
   },
   "minutesPerCall": 3,
   "clinic": false,
   "baaCount": null,
-  "servingCount": 156,
-  "namedCount": 39,
+  "servingCount": 178,
+  "namedCount": 41,
   "groups": [
     {
       "key": "ai",
       "label": "AI receptionists",
       "short": "AI receptionist",
       "basis": "named",
-      "count": 31,
-      "servingCount": 100,
-      "namedCount": 31,
+      "count": 33,
+      "servingCount": 119,
+      "namedCount": 33,
       "at": [
         {
           "calls": 100,
-          "priced": 28,
-          "median": 142,
-          "perCall": 1.42,
+          "priced": 29,
+          "median": 135,
+          "perCall": 1.35,
           "lowest": [
             {
               "slug": "skipcalls",
@@ -48,24 +48,24 @@
               "plan": "Starter"
             },
             {
+              "slug": "balaay",
+              "name": "Balaay",
+              "usd": 36.5,
+              "plan": "Starter"
+            },
+            {
               "slug": "ringready",
               "name": "RingReady",
               "usd": 39,
               "plan": "Professional"
-            },
-            {
-              "slug": "clara",
-              "name": "Clara",
-              "usd": 39.99,
-              "plan": "Clara"
             }
           ]
         },
         {
           "calls": 300,
-          "priced": 27,
-          "median": 297,
-          "perCall": 0.99,
+          "priced": 28,
+          "median": 248,
+          "perCall": 0.83,
           "lowest": [
             {
               "slug": "ringready",
@@ -89,7 +89,7 @@
         },
         {
           "calls": 1000,
-          "priced": 22,
+          "priced": 23,
           "median": 579,
           "perCall": 0.58,
           "lowest": [
@@ -298,16 +298,22 @@
       "label": "AI add-ons to phone systems and practice software",
       "short": "Add-on",
       "basis": "serving",
-      "count": 35,
-      "servingCount": 35,
+      "count": 38,
+      "servingCount": 38,
       "namedCount": 2,
       "at": [
         {
           "calls": 100,
-          "priced": 18,
-          "median": 126,
-          "perCall": 1.26,
+          "priced": 19,
+          "median": 119,
+          "perCall": 1.19,
           "lowest": [
+            {
+              "slug": "squaretalk",
+              "name": "Squaretalk",
+              "usd": 42,
+              "plan": "Pay per minute"
+            },
             {
               "slug": "quo",
               "name": "Quo Sona",
@@ -319,20 +325,14 @@
               "name": "Crevio",
               "usd": 75,
               "plan": "Starter"
-            },
-            {
-              "slug": "allo",
-              "name": "Allo AI Receptionist",
-              "usd": 90,
-              "plan": "AI Receptionist (add-on, per agent)"
             }
           ]
         },
         {
           "calls": 300,
-          "priced": 18,
-          "median": 252.75,
-          "perCall": 0.84,
+          "priced": 19,
+          "median": 250,
+          "perCall": 0.83,
           "lowest": [
             {
               "slug": "allo",
@@ -356,9 +356,9 @@
         },
         {
           "calls": 1000,
-          "priced": 18,
-          "median": 765.25,
-          "perCall": 0.77,
+          "priced": 19,
+          "median": 750,
+          "perCall": 0.75,
           "lowest": [
             {
               "slug": "allo",
@@ -383,42 +383,42 @@
       ]
     }
   ],
-  "ratio300": 3.99,
+  "ratio300": 4.78,
   "features": [
     {
       "label": "State they book appointments",
-      "n": 29,
-      "of": 31,
-      "pct": 94
+      "n": 30,
+      "of": 33,
+      "pct": 91
     },
     {
       "label": "State they transfer a caller to a person live",
-      "n": 28,
-      "of": 31,
-      "pct": 90
+      "n": 29,
+      "of": 33,
+      "pct": 88
     },
     {
       "label": "State they text the caller",
-      "n": 29,
-      "of": 31,
+      "n": 31,
+      "of": 33,
       "pct": 94
     },
     {
       "label": "Let you keep your current number",
-      "n": 31,
-      "of": 31,
+      "n": 33,
+      "of": 33,
       "pct": 100
     },
     {
       "label": "Offer a free trial",
-      "n": 24,
-      "of": 31,
-      "pct": 77
+      "n": 26,
+      "of": 33,
+      "pct": 79
     },
     {
       "label": "State no setup fee",
-      "n": 17,
-      "of": 31,
+      "n": 18,
+      "of": 33,
       "pct": 55
     }
   ],
@@ -426,12 +426,12 @@
     {
       "slug": "jobber",
       "name": "Jobber",
-      "vendors": 57
+      "vendors": 60
     },
     {
       "slug": "servicetitan",
       "name": "ServiceTitan",
-      "vendors": 56
+      "vendors": 57
     },
     {
       "slug": "housecall-pro",
@@ -551,7 +551,23 @@
       "trial": "7 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-16"
+      "checked": "2026-12-23"
+    },
+    {
+      "slug": "balaay",
+      "name": "Balaay",
+      "kind": "AI receptionist",
+      "namesTrade": true,
+      "cost": {
+        "100": 36.5,
+        "300": 79,
+        "1000": 229
+      },
+      "plan300": "Growth",
+      "trial": "30 days free",
+      "books": true,
+      "liveTransfer": true,
+      "checked": "2026-12-27"
     },
     {
       "slug": "everanswer",
@@ -615,7 +631,7 @@
       "trial": null,
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-08"
+      "checked": "2026-12-23"
     },
     {
       "slug": "upfirst",
@@ -664,22 +680,6 @@
       "books": true,
       "liveTransfer": true,
       "checked": "2026-12-24"
-    },
-    {
-      "slug": "lobbystack",
-      "name": "LobbyStack",
-      "kind": "AI receptionist",
-      "namesTrade": true,
-      "cost": {
-        "100": 60,
-        "300": 172,
-        "1000": 550
-      },
-      "plan300": "Pro",
-      "trial": "14 days free",
-      "books": true,
-      "liveTransfer": true,
-      "checked": "2026-12-22"
     }
   ],
   "live": [
@@ -942,7 +942,7 @@
     "avgTicketUsd": 225,
     "bookedPerMonth": 21.5,
     "atRiskUsd": 4838,
-    "aiCoversIn": 1.32,
+    "aiCoversIn": 1.1,
     "liveCoversIn": 5.27,
     "whyCallsMiss": "Locked-out drivers and homeowners almost never leave a voicemail; if the phone rings out while you are cutting keys, the caller dials the next listing.",
     "calculator": "/missed-call-calculator/locksmiths"
@@ -950,12 +950,12 @@
   "doi": "10.5281/zenodo.24715553",
   "page": "/for/locksmiths",
   "findings": [
-    "At 300 calls a month (about 900 minutes), the median AI receptionist that names locksmiths on its own pages costs $297 ($0.99 a call); the median live answering service that serves locksmiths costs $1,185 ($3.95 a call), 4.0 times as much.",
+    "At 300 calls a month (about 900 minutes), the median AI receptionist that names locksmiths on its own pages costs $248 ($0.83 a call); the median live answering service that serves locksmiths costs $1,185 ($3.95 a call), 4.8 times as much.",
     "AI receptionists backed by human receptionists sit between the two: a median of $530 at 300 calls (7 priced).",
     "The lowest AI receptionist prices at 300 calls among those naming locksmiths: RingReady $39, Clara $40, Jodie $49.",
-    "94% of the 31 AI receptionists naming locksmiths state they book appointments, and 90% state they can put a caller through to a person live.",
-    "The systems the trade books into that the most services state they connect to: Jobber (57), ServiceTitan (56), Housecall Pro (52).",
+    "91% of the 33 AI receptionists naming locksmiths state they book appointments, and 88% state they can put a caller through to a person live.",
+    "The systems the trade books into that the most services state they connect to: Jobber (60), ServiceTitan (57), Housecall Pro (52).",
     "For a lockout at midnight, 55 of the 96 services whose pages we read on urgent calls say they put the caller through to a person; 14 say nothing specific about urgent calls.",
-    "With the calculator's starting assumptions (a $225 lockout or rekey job, 10 missed calls a week), missed calls carry about $4,838 a month; the median AI receptionist at 300 calls costs the price of 1.3 lockout or rekey jobs a month."
+    "With the calculator's starting assumptions (a $225 lockout or rekey job, 10 missed calls a week), missed calls carry about $4,838 a month; the median AI receptionist at 300 calls costs the price of 1.1 lockout or rekey jobs a month."
   ]
 }

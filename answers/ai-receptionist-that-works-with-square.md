@@ -1,6 +1,6 @@
-# AI receptionists that work with Square: 50 compared by monthly bill (December 2026)
+# AI receptionists that work with Square: 52 compared by monthly bill (December 2026)
 
-**Short answer.** 50 AI receptionists and answering services say on their own pages that they connect to Square, 35 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [BarkReply](https://aireceptionists.cc/receptionists/barkreply) ($99) and [Zolie](https://aireceptionists.cc/receptionists/zolie) ($149), each on a plan that includes the connection. Square sells an AI receptionist of its own, AI voice ordering, for food orders. It answers a restaurant's phone, takes the order and sends it to the kitchen. For Square Appointments there is no AI of Square's own that books by phone.
+**Short answer.** 52 AI receptionists and answering services say on their own pages that they connect to Square, 36 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [BarkReply](https://aireceptionists.cc/receptionists/barkreply) ($99) and [Zolie](https://aireceptionists.cc/receptionists/zolie) ($149), each on a plan that includes the connection. Square sells an AI receptionist of its own, AI voice ordering, for food orders. It answers a restaurant's phone, takes the order and sends it to the kitchen. For Square Appointments there is no AI of Square's own that books by phone.
 
 ## What each says about Square
 
@@ -22,6 +22,7 @@
 | [Maple](https://aireceptionists.cc/receptionists/maple) | $350 | Direct | "Maple Pro takes phone orders into Chowbus, Clover, Genius, Lightspeed, Linga, NCR Aloha, NCR Voyix, Oracle Simphony, OrderCounter, Quantic, Shift4 Dine, Smile, SpotOn, Sq" ([source](https://maple.inc/product)) |
 | [Callbook](https://aireceptionists.cc/receptionists/callbook) | $359 | Direct | "Customers pay invoices through the Square account you already use." ([source](https://getcallbook.com/integrations)) |
 | [LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai) | $400 | Direct | "Square Integration / LegalClerk.ai" ([source](https://legalclerk.ai/integrations/square-ai-legal-answering-workflow-integration)) |
+| [Rexpt](https://aireceptionists.cc/receptionists/rexpt) | $435 | Direct | "Integrations with Clover and Square POS allow order handling and stock checks." ([source](https://www.rxpt.ai/pricing)) |
 | [Merrows](https://aireceptionists.cc/receptionists/merrows) | $441 | Direct | "The order arrives in Square as an order, with the customer's name and phone number and the pickup time they were given, and the kitchen ticket prints in real time." ([source](https://www.merrows.ai/en/integrations/square)) |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Direct | "Connect Square locations, team members, and catalog so the agent works with your real business data." ([source](https://www.lippy.ai/integrations)) |
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | Direct | "Square Appointments + Smith.ai / Fill Your Calendar" ([source](https://smith.ai/integrates-with/square-appointments)) |
@@ -30,9 +31,8 @@
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "Square Integration: Every Caller Answered & Noted" ([source](https://www.abby.com/integration/square/)) |
 | [Certus AI](https://aireceptionists.cc/receptionists/certus) | Quote only | Direct | "Native Square Sync" ([source](https://www.certus-ai.com/integrations/square)) |
 | [echowin](https://aireceptionists.cc/receptionists/echowin) | $144 | Direct | "Can the agent book into Outlook, Square or Wix instead? Yes. Each has its own booking tool" ([source](https://echo.win/docs/guides/ai-phone-agent-google-calendar)) |
-| [Hey Truffle](https://aireceptionists.cc/receptionists/hey-truffle) | Quote only | Direct | "Square POS / Compatible Every call answered, without adding a screen to your Square counter." ([source](https://heytruffle.ai/integrations/)) |
 
-Also: Hostie AI, Kea, LEX Reception, Lindy, Loman AI, LumiTalk, MasalaVoice, PupPilot, Revmo, SoundHound Smart Answering, HuemanAI (API), MapleVoice (API), AI-Receptionist.com (Zapier), Aira (Zapier), Beside (Zapier), Ask Benny, Autocalls, BarberReceptionist, Newo.ai, OnceHub, Open.cx, ServiceAgent, SignpostAI, Sully and Talopet.
+Also: Hey Truffle, Hostie AI, Kea, LEX Reception, Lindy, Loman AI, LumiTalk, MasalaVoice, PupPilot, Revmo, SoundHound Smart Answering, HuemanAI (API), MapleVoice (API), AI-Receptionist.com (Zapier), Aira (Zapier), Beside (Zapier), Ask Benny, Autocalls, BarberReceptionist, Newo.ai, OnceHub, Open.cx, PickMyCall (Alex), ServiceAgent, SignpostAI, Sully and Talopet.
 
 ## Before you pay
 
@@ -42,7 +42,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/square](https
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-25. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-27. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

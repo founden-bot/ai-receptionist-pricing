@@ -1,6 +1,6 @@
 # How much does ZenOp cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** ZenOp is an AI receptionist. Its lowest published plan is $150 a month with 100 minutes. 300 calls a month of about 3 minutes come to $550 a month on its published prices. Read on thezenop.com, Dec 21, 2026.
+**Short answer.** ZenOp is an AI receptionist. Its lowest published plan is $150 a month with 100 minutes. 300 calls a month of about 3 minutes each come to $550 a month on Business. Read on thezenop.com, Dec 21, 2026.
 
 ## Every plan
 
@@ -38,7 +38,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does ZenOp cost a year?
 
-ZenOp's lowest published plan, Starter, is $150 a month, $1,800 a year. At 300 calls a month of about 3 minutes it comes to $550 a month, $6,600 a year. These are its published prices carried over twelve months (thezenop.com, read Dec 21, 2026); a plan change, an overage or a renewal price can change them.
+ZenOp's lowest published plan, Starter, is $150 a month, or $1,800 a year. For 300 calls a month of 3 minutes each, Business costs $550 a month, or $6,600 for twelve months at the same usage. Prices from thezenop.com, read Dec 21, 2026. Renewal prices can change.
 
 ### Has ZenOp raised its prices?
 
@@ -46,7 +46,7 @@ Yes. Its lowest price was $97 a month (50 minutes) on Jun 9, 2026 and is $150 a 
 
 ### Is ZenOp cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of ZenOp that costs least at that volume comes to $550 a month on its published prices. Of the 96 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 85 cost less (the lowest, RingReady, $39) and 11 cost more. Across every kind of product for the same trades, 122 of 141 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than ZenOp](https://aireceptionists.cc/receptionists/zenop/alternatives).
+At 300 calls a month of about 3 minutes, the plan of ZenOp that costs least at that volume comes to $550 a month on its published prices. Of the 103 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 93 cost less (the lowest, Caddy, $19.99) and 10 cost more. Across every kind of product for the same trades, 134 of 152 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than ZenOp](https://aireceptionists.cc/receptionists/zenop/alternatives).
 
 ### Is ZenOp or Ask Benny cheaper?
 
@@ -54,7 +54,7 @@ At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month agai
 
 ### Is ZenOp or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $550 for ZenOp, on their published prices (read Dec 21, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs ZenOp, side by side](https://aireceptionists.cc/compare/frontivo-vs-zenop).
+At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $550 for ZenOp, on their published prices (read Dec 21, 2026 and Dec 23, 2026). At another volume the order can change. [Frontivo.io vs ZenOp, side by side](https://aireceptionists.cc/compare/frontivo-vs-zenop).
 
 ### Does ZenOp have a free trial?
 
@@ -78,7 +78,7 @@ ZenOp names 14 trades on its own pages: dental offices, med spas, HVAC contracto
 
 ### What are the alternatives to ZenOp?
 
-233 other AI receptionists and answering services serve the same trades or any small business. ZenOp alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+266 other AI receptionists and answering services serve the same trades or any small business. ZenOp alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -1,6 +1,6 @@
 # How much does GuardianVets cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** GuardianVets is an AI receptionist backed by human receptionists. It does not publish its prices. Read on guardianvets.com, Dec 24, 2026.
+**Short answer.** GuardianVets is an AI receptionist backed by human receptionists. Ask the vendor for a quote at your call volume. Read on guardianvets.com, Dec 24, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -33,7 +33,7 @@ GuardianVets names one trade on its own pages: veterinary clinics.
 
 ### What are the alternatives to GuardianVets?
 
-154 other AI receptionists and answering services serve the same trades. GuardianVets alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+184 other AI receptionists and answering services serve the same trades. GuardianVets alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -1,6 +1,6 @@
 # How much does Ask Benny cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Ask Benny is an AI receptionist. Its lowest published plan is $69 a month with 300 minutes, and an extra minute on it costs $0.31. 300 calls a month of about 3 minutes come to $160 a month on its published prices. Billed on top: Billed in Canadian dollars (C$99, C$149 and C$399 a month). The US dollar figures use the Bank of Canada rate of December 23, 2026. Read on askbenny.ca, Dec 24, 2026.
+**Short answer.** Ask Benny is an AI receptionist. Its lowest published plan is $69 a month with 300 minutes. An extra minute costs $0.31. 300 calls a month of about 3 minutes each come to $160 a month on Business PRO (C$149) before extras. Billed on top: Billed in Canadian dollars (C$99, C$149 and C$399 a month). The US dollar figures use the Bank of Canada rate of December 23, 2026. Read on askbenny.ca, Dec 24, 2026.
 
 ## Every plan
 
@@ -35,22 +35,22 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | None of the same |
-| [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | None of the same |
+| [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Clio |
 | [Aira](https://aireceptionists.cc/receptionists/aira) | $160 | None of the same |
 
 ## More about Ask Benny
 
 ### How much does Ask Benny cost a year?
 
-Ask Benny's lowest published plan, Starter (C$99), is $69 a month, $828 a year; billed annually it is $52 a month, $624 a year. At 300 calls a month of about 3 minutes it comes to $160 a month, $1,920 a year. These are its published prices carried over twelve months (askbenny.ca, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
+Ask Benny's lowest published plan, Starter (C$99), is $69 a month, or $828 a year. With annual billing it is $52 a month, or $624 a year. For 300 calls a month of 3 minutes each, Business PRO (C$149) costs $160 a month, or $1,920 for twelve months at the same usage before extras. Prices from askbenny.ca, read Dec 24, 2026. Renewal prices can change.
 
 ### Is Ask Benny cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Ask Benny that costs least at that volume comes to $160 a month on its published prices. Of the 103 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 21 cost less (the lowest, RingReady, $39) and 82 cost more. Across every kind of product for the same trades, 34 of 148 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Ask Benny](https://aireceptionists.cc/receptionists/ask-benny/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Ask Benny that costs least at that volume comes to $160 a month on its published prices. Of the 111 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 27 cost less (the lowest, Caddy, $19.99) and 84 cost more. Across every kind of product for the same trades, 42 of 160 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Ask Benny](https://aireceptionists.cc/receptionists/ask-benny/alternatives).
 
 ### Is Ask Benny or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $409 for Frontivo.io, on their published prices (read Dec 24, 2026 and Dec 13, 2026). At another volume the order can change. [Ask Benny vs Frontivo.io, side by side](https://aireceptionists.cc/compare/ask-benny-vs-frontivo).
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $409 for Frontivo.io, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [Ask Benny vs Frontivo.io, side by side](https://aireceptionists.cc/compare/ask-benny-vs-frontivo).
 
 ### Is Ask Benny or Dialzara cheaper?
 
@@ -78,7 +78,7 @@ Ask Benny names 44 trades on its own pages: dental offices, medical practices, m
 
 ### What are the alternatives to Ask Benny?
 
-258 other AI receptionists and answering services serve the same trades or any small business. Ask Benny alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+297 other AI receptionists and answering services serve the same trades or any small business. Ask Benny alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

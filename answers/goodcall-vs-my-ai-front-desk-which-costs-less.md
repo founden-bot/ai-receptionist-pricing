@@ -1,0 +1,29 @@
+# Goodcall vs My AI Front Desk: which costs less at your number of calls? (December 2026)
+
+**Short answer.** At 300 calls a month Goodcall costs less: $129 against $264 at My AI Front Desk.
+
+| Calls a month | Goodcall | My AI Front Desk |
+| ---: | ---: | ---: |
+| 100 | $79 | $114 |
+| 300 | $129 | $264 |
+| 600 | $155 | $489 |
+| 1,000 | $259 | $789 |
+
+How the month of 300 calls comes about:
+
+- **Goodcall:** Growth: $129 a month (500 calls included).
+- **My AI Front Desk:** Business-in-a-Box: $99 a month with 200 minutes included, plus 700 extra minutes at $0.25, less the $10 of extra use it includes.
+
+Calls of 3 minutes, on the cheapest plan for the month, without tax and setup fees. Goodcall's pages were read December 23, 2026, My AI Front Desk's November 30, 2026.
+
+## What else differs
+
+| | Goodcall | My AI Front Desk |
+| --- | --- | --- |
+| Who answers | Build-your-own voice agent | AI receptionist |
+| To leave | No notice needed | No contracts, no hidden fees. Cancel anytime. |
+| Signs a HIPAA agreement (BAA) | Yes | Yes |
+
+Every plan and what each one's customers say: [Goodcall](https://aireceptionists.cc/receptionists/goodcall) and [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk). Your own number of calls at both: [aireceptionists.cc/cost](https://aireceptionists.cc/cost).
+
+License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

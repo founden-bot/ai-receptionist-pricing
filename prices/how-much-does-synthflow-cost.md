@@ -1,6 +1,6 @@
 # How much does Synthflow cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Synthflow is a platform for building your own AI voice agent. It does not publish its prices. Read on synthflow.ai, Nov 30, 2026.
+**Short answer.** Synthflow is a platform for building your own AI voice agent. It publishes no price. You get one yearly quote, by your number of calls, phone system, connections and security needs. Read on synthflow.ai, Nov 30, 2026.
 
 ## Every plan
 
@@ -46,7 +46,7 @@ Synthflow names 13 trades on its own pages: dental offices, medical practices, H
 
 ### What are the alternatives to Synthflow?
 
-235 other AI receptionists and answering services serve the same trades or any small business. Synthflow alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+273 other AI receptionists and answering services serve the same trades or any small business. Synthflow alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

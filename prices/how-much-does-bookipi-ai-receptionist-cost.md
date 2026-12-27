@@ -1,6 +1,6 @@
 # How much does Bookipi AI Receptionist cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Bookipi AI Receptionist is an AI receptionist. Its lowest published plan is $200 a month with 500 calls. 300 calls a month of about 3 minutes come to $200 a month on its published prices. Read on bookipi.com, Dec 21, 2026.
+**Short answer.** Bookipi AI Receptionist is an AI receptionist. Its lowest published plan is $199.99 a month with 500 calls. 300 calls a month of about 3 minutes each come to $199.99 a month on AI Receptionist. Read on bookipi.com, Dec 21, 2026.
 
 ## Every plan
 
@@ -35,7 +35,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Bookipi AI Receptionist cost a year?
 
-Bookipi AI Receptionist's lowest published plan, AI Receptionist, is $200 a month, $2,400 a year. At 300 calls a month of about 3 minutes it comes to $200 a month, $2,400 a year. These are its published prices carried over twelve months (bookipi.com, read Dec 21, 2026); a plan change, an overage or a renewal price can change them.
+Bookipi AI Receptionist's lowest published plan, AI Receptionist, is $199.99 a month, or $2,399.88 a year. For 300 calls a month of 3 minutes each, AI Receptionist costs $199.99 a month, or $2,399.88 for twelve months at the same usage. Prices from bookipi.com, read Dec 21, 2026. Renewal prices can change.
 
 ### Has Bookipi AI Receptionist raised its prices?
 
@@ -43,15 +43,15 @@ No. Its lowest price is $199.99 a month, as on 3 dated copies of its pricing pag
 
 ### Is Bookipi AI Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Bookipi AI Receptionist that costs least at that volume comes to $200 a month on its published prices. Of the 70 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 31 cost less (the lowest, RingReady, $39) and 39 cost more. Across every kind of product for the same trades, 48 of 110 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Bookipi AI Receptionist](https://aireceptionists.cc/receptionists/bookipi-ai-receptionist/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Bookipi AI Receptionist that costs least at that volume comes to $199.99 a month on its published prices. Of the 78 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 39 cost less (the lowest, Caddy, $19.99) and 39 cost more. Across every kind of product for the same trades, 59 of 122 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Bookipi AI Receptionist](https://aireceptionists.cc/receptionists/bookipi-ai-receptionist/alternatives).
 
 ### Is Bookipi AI Receptionist or AI Phone 360 cheaper?
 
-At 300 calls a month of about 3 minutes, Bookipi AI Receptionist costs less: $200 a month against $266 for AI Phone 360, on their published prices (read Dec 21, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs Bookipi AI Receptionist, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-bookipi-ai-receptionist).
+At 300 calls a month of about 3 minutes, Bookipi AI Receptionist costs less: $199.99 a month against $266.24 for AI Phone 360, on their published prices (read Dec 21, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs Bookipi AI Receptionist, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-bookipi-ai-receptionist).
 
 ### Is Bookipi AI Receptionist or AI Recepts cheaper?
 
-At 300 calls a month of about 3 minutes, Bookipi AI Receptionist costs less: $200 a month against $219 for AI Recepts, on their published prices (read Dec 21, 2026 and Dec 21, 2026). At another volume the order can change. [AI Recepts vs Bookipi AI Receptionist, side by side](https://aireceptionists.cc/compare/ai-recepts-vs-bookipi-ai-receptionist).
+At 300 calls a month of about 3 minutes, Bookipi AI Receptionist costs less: $199.99 a month against $219 for AI Recepts, on their published prices (read Dec 21, 2026 and Dec 21, 2026). At another volume the order can change. [AI Recepts vs Bookipi AI Receptionist, side by side](https://aireceptionists.cc/compare/ai-recepts-vs-bookipi-ai-receptionist).
 
 ### Does Bookipi AI Receptionist have a free trial?
 
@@ -71,7 +71,7 @@ Bookipi AI Receptionist names one trade on its own pages: restaurants. It also s
 
 ### What are the alternatives to Bookipi AI Receptionist?
 
-161 other AI receptionists and answering services serve the same trades or any small business. Bookipi AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+188 other AI receptionists and answering services serve the same trades or any small business. Bookipi AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

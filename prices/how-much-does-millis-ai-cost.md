@@ -1,6 +1,6 @@
 # How much does Millis AI cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Millis AI is a platform for building your own AI voice agent. It prints no plan with a monthly price. Its pages say: "Platform base charge $0.02 per minute; speech-to-text $0.0043 per minute; LLM and voice (TTS) costs added by provider chosen; your own LLM: no charge." Read on docs.millis.ai, Dec 23, 2026.
+**Short answer.** Millis AI is a platform for building your own AI voice agent. Its pages say “Platform base charge $0.02 per minute; speech-to-text $0.0043 per minute; LLM and voice (TTS) costs added by provider chosen; your own LLM: no charge.” Read on docs.millis.ai, Dec 23, 2026.
 
 ## Every plan
 
@@ -24,6 +24,10 @@ What 300 calls a month cost at Millis AI cannot be worked out from its pages. Th
 
 ## More about Millis AI
 
+### How long does Millis AI take to set up?
+
+Millis AI says you can build a voice agent in 5 minutes, by writing down what it should do or with a few lines of code.
+
 ### Does Millis AI have a free trial?
 
 The pages of Millis AI we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
@@ -46,7 +50,7 @@ Millis AI sells to any small business and names no trade in particular.
 
 ### What are the alternatives to Millis AI?
 
-145 other AI receptionists and answering services serve the same trades or any small business. Millis AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+171 other AI receptionists and answering services serve the same trades or any small business. Millis AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -1,6 +1,6 @@
 # How much does AutoLeap AIR cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** AutoLeap AIR is AI phone answering built into practice or business software. Its lowest published plan is $99 a month with 200 calls, and an extra call on it costs $0.75. 300 calls a month of about 3 minutes come to $174 a month on its published prices. Read on autoleap.com, Dec 20, 2026.
+**Short answer.** AutoLeap AIR is AI phone answering built into practice or business software. Its lowest published plan is $99 a month with 200 calls. An extra call costs $0.75. 300 calls a month of about 3 minutes each come to $174 a month on Starter. Read on autoleap.com, Dec 20, 2026.
 
 ## Every plan
 
@@ -41,11 +41,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does AutoLeap have an AI receptionist?
 
-Yes: AutoLeap AIR. It answers the phone for auto repair, tire and body shops. Price: $99 a month with 200 calls, then $0.75 a call. [The same answer for 103 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: AutoLeap AIR. It answers the phone for auto repair, tire and body shops. Price: $99 a month with 200 calls, then $0.75 a call. [The same answer for 110 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does AutoLeap AIR cost a year?
 
-AutoLeap AIR's lowest published plan, Starter, is $99 a month, $1,188 a year. At 300 calls a month of about 3 minutes it comes to $174 a month, $2,088 a year. These are its published prices carried over twelve months (autoleap.com, read Dec 20, 2026); a plan change, an overage or a renewal price can change them.
+AutoLeap AIR's lowest published plan, Starter, is $99 a month, or $1,188 a year. For 300 calls a month of 3 minutes each, Starter costs $174 a month, or $2,088 for twelve months at the same usage. Prices from autoleap.com, read Dec 20, 2026. Renewal prices can change.
 
 ### Has AutoLeap AIR raised its prices?
 
@@ -53,15 +53,15 @@ No. Its lowest price is $99 a month (200 calls), as on 2 dated copies of its pri
 
 ### Is AutoLeap AIR cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of AutoLeap AIR that costs least at that volume comes to $174 a month on its published prices. Of the 2 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 0 cost less and 2 cost more. Across every kind of product for the same trades, 34 of 111 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AutoLeap AIR](https://aireceptionists.cc/receptionists/autoleap-air/alternatives).
+At 300 calls a month of about 3 minutes, the plan of AutoLeap AIR that costs least at that volume comes to $174 a month on its published prices. Of the 2 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 0 cost less and 2 cost more. Across every kind of product for the same trades, 43 of 123 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AutoLeap AIR](https://aireceptionists.cc/receptionists/autoleap-air/alternatives).
 
 ### Is AutoLeap AIR or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, AutoLeap AIR costs less: $174 a month against $633 for AgentZap, on their published prices (read Dec 20, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs AutoLeap AIR, side by side](https://aireceptionists.cc/compare/agentzap-vs-autoleap-air).
+At 300 calls a month of about 3 minutes, AutoLeap AIR costs less: $174 a month against $632.50 for AgentZap, on their published prices (read Dec 20, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs AutoLeap AIR, side by side](https://aireceptionists.cc/compare/agentzap-vs-autoleap-air).
 
 ### Is AutoLeap AIR or AI Phone 360 cheaper?
 
-At 300 calls a month of about 3 minutes, AutoLeap AIR costs less: $174 a month against $266 for AI Phone 360, on their published prices (read Dec 20, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs AutoLeap AIR, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-autoleap-air).
+At 300 calls a month of about 3 minutes, AutoLeap AIR costs less: $174 a month against $266.24 for AI Phone 360, on their published prices (read Dec 20, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs AutoLeap AIR, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-autoleap-air).
 
 ### Does AutoLeap AIR have a free trial?
 
@@ -85,7 +85,7 @@ AutoLeap AIR names one trade on its own pages: auto repair shops.
 
 ### What are the alternatives to AutoLeap AIR?
 
-152 other AI receptionists and answering services serve the same trades. AutoLeap AIR alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+179 other AI receptionists and answering services serve the same trades. AutoLeap AIR alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

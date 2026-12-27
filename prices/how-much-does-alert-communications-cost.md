@@ -18,17 +18,17 @@ What 300 calls a month cost at Alert Communications cannot be worked out from it
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | $299 | Clio, Filevine |
-| [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | Clio, Zapier, MyCase, Lawmatics |
-| [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) | $530 | Clio, Microsoft Outlook |
-| [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Clio, Lawmatics, MyCase, PracticePanther |
+| [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | $299 | Filevine |
+| [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | Zapier, MyCase, Lawmatics, Filevine |
+| [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) | $530 | Microsoft Outlook |
+| [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Lawmatics, MyCase, PracticePanther, Filevine |
 | [PATLive](https://aireceptionists.cc/receptionists/patlive) | $1,475 | Google Calendar |
 
 ## More about Alert Communications
 
 ### How much does Alert Communications cost a year?
 
-Alert Communications' lowest published plan, Basic, is $240 a month, $2,880 a year. These are its published prices carried over twelve months (alertcommunications.com, read Dec 8, 2026); a plan change, an overage or a renewal price can change them.
+Alert Communications' lowest published plan, Basic, is $240 a month, or $2,880 a year. Prices from alertcommunications.com, read Dec 8, 2026. Renewal prices can change.
 
 ### Has Alert Communications raised its prices?
 
@@ -60,7 +60,7 @@ Alert Communications names one trade on its own pages: law firms.
 
 ### What are the alternatives to Alert Communications?
 
-161 other AI receptionists and answering services serve the same trades. Alert Communications alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+187 other AI receptionists and answering services serve the same trades. Alert Communications alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

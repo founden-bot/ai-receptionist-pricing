@@ -1,6 +1,6 @@
-# AI receptionists that work with Vagaro: 17 compared by monthly bill (December 2026)
+# AI receptionists that work with Vagaro: 18 compared by monthly bill (December 2026)
 
-**Short answer.** 17 AI receptionists and answering services say on their own pages that they connect to Vagaro, 10 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Zolie](https://aireceptionists.cc/receptionists/zolie) ($149), [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150) and [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200), each on a plan that includes the connection.
+**Short answer.** 18 AI receptionists and answering services say on their own pages that they connect to Vagaro, 10 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Zolie](https://aireceptionists.cc/receptionists/zolie) ($149), [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150) and [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200), each on a plan that includes the connection.
 
 ## What each says about Vagaro
 
@@ -17,7 +17,7 @@
 | [Lucent](https://aireceptionists.cc/receptionists/lucent) | Quote only | Direct | "Routine consultations book straight into Boulevard, Vagaro, Zenoti, Mangomint, Jane, Pabau, Aesthetic Record or any booking platform you already use" ([source](https://lucent.beauty/instagram-dm-assistant)) |
 | [VoiceValet](https://aireceptionists.cc/receptionists/voicevalet) | Quote only | Direct | "Vagaro Beauty & wellness" ([source](https://voicevalet.ai/integrations)) |
 
-Also: Upfirst (Zapier), AgentZap, AutoRev, BuzzWisely, Frontivo.io, Hailey and NeverClosed.AI.
+Also: Upfirst (Zapier), AgentZap, AutoRev, BuzzWisely, Frontivo.io, Hailey, NeverClosed.AI and PickMyCall (Alex).
 
 ## Before you pay
 
@@ -27,7 +27,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/vagaro](https
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-25. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-27. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

@@ -1,6 +1,6 @@
 # How much does Newo.ai cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Newo.ai is an AI receptionist. It has a free plan with 0 calls, and an extra call on it costs $1.75. 300 calls a month of about 3 minutes come to $449 a month on its published prices. Read on newo.ai, Dec 24, 2026.
+**Short answer.** Newo.ai is an AI receptionist. It charges from $1.75 per call. 300 calls a month of about 3 minutes each come to $449 a month on AI Receptionist. Read on newo.ai, Dec 24, 2026.
 
 ## Every plan
 
@@ -35,17 +35,21 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ## More about Newo.ai
 
+### Can I cancel Newo.ai?
+
+Your plan renews for the same length again, unless you say no in your account at least 30 days before it ends. Cancelling stops the next charge. What you paid is not refunded, and what is left of your commitment is still billed. You can end your first order within 30 days for any reason and get back what you paid.
+
 ### Has Newo.ai raised its prices?
 
 Its plans changed. Below about 170 calls a month its plan without a monthly fee, $1.75 a call, now costs less than the $299 one. Its lowest price was $99 a month (60 calls) on Jan 17, 2026 and is $299 a month (200 calls) today. A page that says Newo.ai starts at $99 gives an earlier price, last seen on its own page on Apr 12, 2026. From dated copies of newo.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 24, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is Newo.ai cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Newo.ai that costs least at that volume comes to $449 a month on its published prices. Of the 87 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 73 cost less (the lowest, RingReady, $39) and 14 cost more. Across every kind of product for the same trades, 103 of 130 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Newo.ai](https://aireceptionists.cc/receptionists/newo-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Newo.ai that costs least at that volume comes to $449 a month on its published prices. Of the 94 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 80 cost less (the lowest, Caddy, $19.99) and 14 cost more. Across every kind of product for the same trades, 113 of 141 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Newo.ai](https://aireceptionists.cc/receptionists/newo-ai/alternatives).
 
 ### Is Newo.ai or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $449 for Newo.ai, on their published prices (read Dec 24, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs Newo.ai, side by side](https://aireceptionists.cc/compare/frontivo-vs-newo-ai).
+At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $449 for Newo.ai, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [Frontivo.io vs Newo.ai, side by side](https://aireceptionists.cc/compare/frontivo-vs-newo-ai).
 
 ### Is Newo.ai or Hailey cheaper?
 
@@ -53,7 +57,7 @@ At 300 calls a month of about 3 minutes, Hailey costs less: $299 a month against
 
 ### Does Newo.ai have a free trial?
 
-Newo.ai has a plan that costs nothing a month or starts you with free credits, capped at what its pricing page states. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Newo.ai's pages state no free trial of a set length. What they say about trying it: "50 free units, once per new account". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
 ### Can I call Newo.ai's AI receptionist before I buy?
 
@@ -77,7 +81,7 @@ Newo.ai names 7 trades on its own pages: dental offices, medical practices, home
 
 ### What are the alternatives to Newo.ai?
 
-220 other AI receptionists and answering services serve the same trades or any small business. Newo.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+255 other AI receptionists and answering services serve the same trades or any small business. Newo.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

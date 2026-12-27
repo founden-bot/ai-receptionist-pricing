@@ -1,29 +1,23 @@
-# 2027 SMB AI Receptionist Pricing & Integration Benchmark (268 Vendors)
+# 2027 SMB AI Receptionist Pricing & Integration Benchmark (307 Vendors)
 
-What 268 AI receptionists and answering services charge, which trades they serve and which software they connect to. Every figure is read from the company's own pages and kept with the page and its words. Pages read 2026-11-30 to 2026-12-25.
+What 307 AI receptionists and answering services charge, which trades they serve and which software they connect to. Every figure is read from the company's own pages and kept with the page and its words. Pages read 2026-11-30 to 2026-12-27.
 
-With an AI receptionist, 300 calls of about 3 minutes cost from $39 a month (RingReady), and the middle of 130 published bills is $269.
-
-## Start here: Live 2027 buyer tools (updated Dec 26, 2026)
-
-- **Instant 3-vendor 2027 quote by trade & call volume:** [aireceptionists.cc/quote](https://aireceptionists.cc/quote?utm_source=github&utm_medium=repo&utm_campaign=deals-2027)
-- **16 verified New Year 2027 sales & reader discounts:** [aireceptionists.cc/deals](https://aireceptionists.cc/deals?utm_source=github&utm_medium=repo&utm_campaign=deals-2027) (also in [DEALS-2027.md](DEALS-2027.md) and [deals-2027.csv](deals-2027.csv))
-- **Interactive Deals & Trials Finder (Hugging Face Space):** [aireceptionists/2027-ai-receptionist-deals-and-trials](https://huggingface.co/spaces/aireceptionists/2027-ai-receptionist-deals-and-trials)
-- **27 verified free trials & live demo numbers:** [aireceptionists.cc/free-trial](https://aireceptionists.cc/free-trial?utm_source=github&utm_medium=repo&utm_campaign=deals-2027)
-- **Live vertical boards:** [HVAC](https://aireceptionists.cc/for/hvac?utm_source=github&utm_medium=repo&utm_campaign=deals-2027) | [Plumbers](https://aireceptionists.cc/for/plumbers?utm_source=github&utm_medium=repo&utm_campaign=deals-2027) | [Dental HIPAA](https://aireceptionists.cc/for/dental-offices?utm_source=github&utm_medium=repo&utm_campaign=deals-2027) | [Law Firms](https://aireceptionists.cc/for/law-firms?utm_source=github&utm_medium=repo&utm_campaign=deals-2027) | [Med Spas](https://aireceptionists.cc/for/med-spas?utm_source=github&utm_medium=repo&utm_campaign=deals-2027) | [Restaurants](https://aireceptionists.cc/for/restaurants?utm_source=github&utm_medium=repo&utm_campaign=deals-2027)
+With an AI receptionist, 300 calls of about 3 minutes cost from $20 a month (Caddy), and the middle of 139 published bills is $256.
 
 ## Find yours
 
 | Your question | Where it is answered |
 |---|---|
 | Which one fits my kind of business, and what would my month cost? | [Best AI receptionist by trade](guides/best-ai-receptionist-by-trade.md) |
-| Which one works with the software I use? | [By program, 140 of them](guides/which-ai-receptionist-works-with-your-software.md) |
+| Which one works with the software I use? | [By program, 142 of them](guides/which-ai-receptionist-works-with-your-software.md) |
 | What do my own calls cost at each one? | [Type your calls: aireceptionists.cc/cost](https://aireceptionists.cc/cost) |
 | How would one sound answering as my business? | [Hear it in the browser, free: aireceptionists.cc/hear](https://aireceptionists.cc/hear) |
 | Which can I ring right now? | [Demo phone numbers](answers/ai-receptionist-demo-phone-numbers.md) |
 | What does one of them charge, plan by plan? | [A price file for each](prices/README.md) |
-| Does the phone company or software I already have offer one? | [103 checked](guides/which-business-software-has-an-ai-receptionist.md) |
+| Does the phone company or software I already have offer one? | [110 checked](guides/which-business-software-has-an-ai-receptionist.md) |
 | Which have unlimited minutes? | [And what stops them](answers/ai-receptionists-with-unlimited-minutes.md) |
+| What is on offer now, and which promo codes work? | [Deals and promo codes](DEALS-2027.md) |
+| Which have no contract, and how do I cancel one? | [Pay by the month](answers/ai-receptionists-with-no-contract.md), [how to cancel, company by company](answers/README.md#how-to-cancel-company-by-company) |
 | Which sign a HIPAA agreement, and which is cheapest? | [With a signed BAA](answers/cheapest-hipaa-ai-receptionist-with-a-baa.md), [company by company](answers/README.md#is-it-hipaa-compliant-and-does-it-sign-a-baa) |
 | Which put an urgent call through at 2am? | [In their own words](answers/ai-receptionists-that-transfer-emergency-calls-at-night.md) |
 | What do my missed calls cost me? | [Missed-call calculator](https://aireceptionists.cc/calculators/missed-call-roi) |
@@ -39,31 +33,31 @@ US dollars a month. Each cell is the lowest published bill and whose it is, then
 
 | Business | 100 calls | 300 calls | 500 calls | 1,000 calls |
 |---|---|---|---|---|
-| [Dental offices](https://aireceptionists.cc/cost/dental-offices) | $49 (AutomateNexus Voice), middle $197 | $89 (AutomateNexus Voice), middle $299 | $140 (Allo AI Receptionist), middle $399 | $140 (Allo AI Receptionist), middle $649 |
-| [Medical practices](https://aireceptionists.cc/cost/medical-practices) | $49 (AutomateNexus Voice), middle $175 | $89 (AutomateNexus Voice), middle $296 | $140 (Allo AI Receptionist), middle $430 | $140 (Allo AI Receptionist), middle $805 |
-| [Med spas](https://aireceptionists.cc/cost/med-spas) | $64 (CallSphere), middle $200 | $140 (Allo AI Receptionist), middle $297 | $140 (Allo AI Receptionist), middle $414 | $140 (Allo AI Receptionist), middle $500 |
-| [Law firms](https://aireceptionists.cc/cost/law-firms) | $30 (SkipCalls), middle $107 | $39 (RingReady), middle $215 | $39 (RingReady), middle $300 | $39 (RingReady), middle $531 |
-| [HVAC contractors](https://aireceptionists.cc/cost/hvac) | $30 (SkipCalls), middle $129 | $39 (RingReady), middle $257 | $39 (RingReady), middle $342 | $39 (RingReady), middle $590 |
-| [Plumbers](https://aireceptionists.cc/cost/plumbers) | $30 (SkipCalls), middle $122 | $39 (RingReady), middle $259 | $39 (RingReady), middle $339 | $39 (RingReady), middle $600 |
-| [Electricians](https://aireceptionists.cc/cost/electricians) | $30 (SkipCalls), middle $124 | $39 (RingReady), middle $262 | $39 (RingReady), middle $344 | $39 (RingReady), middle $579 |
-| [Roofers](https://aireceptionists.cc/cost/roofers) | $30 (SkipCalls), middle $120 | $39 (RingReady), middle $256 | $39 (RingReady), middle $305 | $39 (RingReady), middle $566 |
-| [Contractors and remodelers](https://aireceptionists.cc/cost/contractors) | $30 (SkipCalls), middle $120 | $39 (RingReady), middle $221 | $39 (RingReady), middle $305 | $39 (RingReady), middle $566 |
-| [Real estate agents](https://aireceptionists.cc/cost/real-estate) | $30 (SkipCalls), middle $115 | $39 (RingReady), middle $215 | $39 (RingReady), middle $300 | $39 (RingReady), middle $579 |
-| [Property managers](https://aireceptionists.cc/cost/property-management) | $30 (SkipCalls), middle $114 | $39 (RingReady), middle $199 | $39 (RingReady), middle $300 | $39 (RingReady), middle $566 |
-| [Veterinary clinics](https://aireceptionists.cc/cost/veterinary-clinics) | $30 (SkipCalls), middle $120 | $39 (RingReady), middle $265 | $39 (RingReady), middle $309 | $39 (RingReady), middle $609 |
-| [Salons and spas](https://aireceptionists.cc/cost/salons) | $30 (SkipCalls), middle $118 | $39 (RingReady), middle $211 | $39 (RingReady), middle $300 | $39 (RingReady), middle $550 |
-| [Auto repair shops](https://aireceptionists.cc/cost/auto-repair-shops) | $30 (SkipCalls), middle $120 | $39 (RingReady), middle $253 | $39 (RingReady), middle $309 | $39 (RingReady), middle $630 |
-| [Restaurants](https://aireceptionists.cc/cost/restaurants) | $30 (SkipCalls), middle $134 | $50 (SkipCalls), middle $249 | $90 (Allo AI Receptionist), middle $319 | $90 (Allo AI Receptionist), middle $579 |
+| [Dental offices](https://aireceptionists.cc/cost/dental-offices) | $37 (Balaay), middle $187 | $79 (Balaay), middle $296 | $129 (Balaay), middle $414 | $140 (Allo AI Receptionist), middle $649 |
+| [Medical practices](https://aireceptionists.cc/cost/medical-practices) | $49 (AutomateNexus Voice), middle $174 | $89 (AutomateNexus Voice), middle $278 | $140 (Allo AI Receptionist), middle $449 | $140 (Allo AI Receptionist), middle $821 |
+| [Med spas](https://aireceptionists.cc/cost/med-spas) | $37 (Balaay), middle $199 | $79 (Balaay), middle $287 | $129 (Balaay), middle $430 | $140 (Allo AI Receptionist), middle $485 |
+| [Law firms](https://aireceptionists.cc/cost/law-firms) | $30 (SkipCalls), middle $107 | $39 (RingReady), middle $199 | $39 (RingReady), middle $299 | $39 (RingReady), middle $509 |
+| [HVAC contractors](https://aireceptionists.cc/cost/hvac) | $20 (Caddy), middle $122 | $20 (Caddy), middle $229 | $39 (RingReady), middle $324 | $39 (RingReady), middle $579 |
+| [Plumbers](https://aireceptionists.cc/cost/plumbers) | $20 (Caddy), middle $119 | $20 (Caddy), middle $209 | $39 (RingReady), middle $324 | $39 (RingReady), middle $579 |
+| [Electricians](https://aireceptionists.cc/cost/electricians) | $20 (Caddy), middle $120 | $20 (Caddy), middle $200 | $39 (RingReady), middle $317 | $39 (RingReady), middle $579 |
+| [Roofers](https://aireceptionists.cc/cost/roofers) | $20 (Caddy), middle $119 | $20 (Caddy), middle $199 | $39 (RingReady), middle $305 | $39 (RingReady), middle $553 |
+| [Contractors and remodelers](https://aireceptionists.cc/cost/contractors) | $20 (Caddy), middle $119 | $20 (Caddy), middle $199 | $39 (RingReady), middle $300 | $39 (RingReady), middle $552 |
+| [Real estate agents](https://aireceptionists.cc/cost/real-estate) | $20 (Caddy), middle $114 | $20 (Caddy), middle $200 | $39 (RingReady), middle $300 | $39 (RingReady), middle $579 |
+| [Property managers](https://aireceptionists.cc/cost/property-management) | $30 (SkipCalls), middle $115 | $39 (RingReady), middle $199 | $39 (RingReady), middle $300 | $39 (RingReady), middle $566 |
+| [Veterinary clinics](https://aireceptionists.cc/cost/veterinary-clinics) | $30 (SkipCalls), middle $118 | $39 (RingReady), middle $264 | $39 (RingReady), middle $304 | $39 (RingReady), middle $579 |
+| [Salons and spas](https://aireceptionists.cc/cost/salons) | $30 (SkipCalls), middle $116 | $39 (RingReady), middle $199 | $39 (RingReady), middle $299 | $39 (RingReady), middle $505 |
+| [Auto repair shops](https://aireceptionists.cc/cost/auto-repair-shops) | $30 (SkipCalls), middle $124 | $39 (RingReady), middle $253 | $39 (RingReady), middle $349 | $39 (RingReady), middle $639 |
+| [Restaurants](https://aireceptionists.cc/cost/restaurants) | $30 (SkipCalls), middle $134 | $50 (SkipCalls), middle $249 | $90 (Allo AI Receptionist), middle $339 | $90 (Allo AI Receptionist), middle $579 |
 | [Insurance agencies](https://aireceptionists.cc/cost/insurance-agencies) | $30 (SkipCalls), middle $117 | $39 (RingReady), middle $227 | $39 (RingReady), middle $299 | $39 (RingReady), middle $531 |
 
 For any business:
 
-- [100 calls a month](https://aireceptionists.cc/cost/100-calls-a-month): With an AI receptionist, 100 calls of about 3 minutes cost from $30 a month (SkipCalls), and the middle of 134 published bills is $149. With booking, urgent calls put through and texts on one plan it starts at $30 (SkipCalls), and with a signed HIPAA agreement at $49 (AutomateNexus Voice). Where people answer, the same calls start at $374 (Signius Communications).
-- [200 calls a month](https://aireceptionists.cc/cost/200-calls-a-month): With an AI receptionist, 200 calls of about 3 minutes cost from $30 a month (SkipCalls), and the middle of 132 published bills is $221. With booking, urgent calls put through and texts on one plan it starts at $30 (SkipCalls), and with a signed HIPAA agreement at $59 (AutomateNexus Voice). Where people answer, the same calls start at $749 (Signius Communications).
-- [300 calls a month](https://aireceptionists.cc/cost/300-calls-a-month): With an AI receptionist, 300 calls of about 3 minutes cost from $39 a month (RingReady), and the middle of 130 published bills is $269. That lowest plan prints no number of calls it stops at. On one that says how much use is included it starts at $49 (Jodie). With booking, urgent calls put through and texts on one plan it starts at $50 (SkipCalls), and with a signed HIPAA agreement at $89 (AutomateNexus Voice). Where people answer, the same calls start at $1,124 (Signius Communications).
-- [500 calls a month](https://aireceptionists.cc/cost/500-calls-a-month): With an AI receptionist, 500 calls of about 3 minutes cost from $39 a month (RingReady), and the middle of 122 published bills is $354. That lowest plan prints no number of calls it stops at. On one that says how much use is included it starts at $49 (Jodie). With booking, urgent calls put through and texts on one plan it starts at $70 (Clara), and with a signed HIPAA agreement at $140 (Allo AI Receptionist). Where people answer, the same calls start at $1,844 (Specialty Answering Service).
-- [1,000 calls a month](https://aireceptionists.cc/cost/1000-calls-a-month): With an AI receptionist, 1,000 calls of about 3 minutes cost from $39 a month (RingReady), and the middle of 113 published bills is $579. That lowest plan prints no number of calls it stops at. On one that says how much use is included it starts at $49 (Jodie). With booking, urgent calls put through and texts on one plan it starts at $70 (Clara), and with a signed HIPAA agreement at $140 (Allo AI Receptionist). Where people answer, the same calls start at $3,524 (Specialty Answering Service).
-- [2,000 calls a month](https://aireceptionists.cc/cost/2000-calls-a-month): With an AI receptionist, 2,000 calls of about 3 minutes cost from $39 a month (RingReady), and the middle of 110 published bills is $1,189. That lowest plan prints no number of calls it stops at. On one that says how much use is included it starts at $450 (NeverClosed.AI). With booking, urgent calls put through and texts on one plan it starts at $70 (Clara), and with a signed HIPAA agreement at $140 (Allo AI Receptionist). Where people answer, the same calls start at $6,839 (Specialty Answering Service).
+- [100 calls a month](https://aireceptionists.cc/cost/100-calls-a-month): With an AI receptionist, 100 calls of about 3 minutes cost from $20 a month (Caddy), and the middle of 146 published bills is $149. With booking, urgent calls put through and texts on one plan it starts at $30 (SkipCalls), and with a signed HIPAA agreement at $37 (Balaay). Where people answer, the same calls start at $374 (Signius Communications).
+- [200 calls a month](https://aireceptionists.cc/cost/200-calls-a-month): With an AI receptionist, 200 calls of about 3 minutes cost from $20 a month (Caddy), and the middle of 142 published bills is $200. With booking, urgent calls put through and texts on one plan it starts at $30 (SkipCalls), and with a signed HIPAA agreement at $59 (AutomateNexus Voice). Where people answer, the same calls start at $749 (Signius Communications).
+- [300 calls a month](https://aireceptionists.cc/cost/300-calls-a-month): With an AI receptionist, 300 calls of about 3 minutes cost from $20 a month (Caddy), and the middle of 139 published bills is $256. With booking, urgent calls put through and texts on one plan it starts at $50 (SkipCalls), and with a signed HIPAA agreement at $79 (Balaay). Where people answer, the same calls start at $1,124 (Signius Communications).
+- [500 calls a month](https://aireceptionists.cc/cost/500-calls-a-month): With an AI receptionist, 500 calls of about 3 minutes cost from $39 a month (RingReady), and the middle of 132 published bills is $350. That lowest plan prints no number of calls it stops at. On one that says how much use is included it starts at $49 (Jodie). With booking, urgent calls put through and texts on one plan it starts at $70 (Clara), and with a signed HIPAA agreement at $129 (Balaay). Where people answer, the same calls start at $1,844 (Specialty Answering Service).
+- [1,000 calls a month](https://aireceptionists.cc/cost/1000-calls-a-month): With an AI receptionist, 1,000 calls of about 3 minutes cost from $39 a month (RingReady), and the middle of 124 published bills is $572. That lowest plan prints no number of calls it stops at. On one that says how much use is included it starts at $49 (Jodie). With booking, urgent calls put through and texts on one plan it starts at $70 (Clara), and with a signed HIPAA agreement at $140 (Allo AI Receptionist). Where people answer, the same calls start at $3,524 (Specialty Answering Service).
+- [2,000 calls a month](https://aireceptionists.cc/cost/2000-calls-a-month): With an AI receptionist, 2,000 calls of about 3 minutes cost from $39 a month (RingReady), and the middle of 121 published bills is $1,149. That lowest plan prints no number of calls it stops at. On one that says how much use is included it starts at $431 (CallFluent AI). With booking, urgent calls put through and texts on one plan it starts at $70 (Clara), and with a signed HIPAA agreement at $140 (Allo AI Receptionist). Where people answer, the same calls start at $6,839 (Specialty Answering Service).
 
 One file per question:
 
@@ -92,50 +86,50 @@ One file per question:
 
 ## Key statistics
 
-Computed from these files, each figure with its own address on [aireceptionists.cc/statistics](https://aireceptionists.cc/statistics) (vendor pages read 2026-11-30 to 2026-12-25):
+Computed from these files, each figure with its own address on [aireceptionists.cc/statistics](https://aireceptionists.cc/statistics) (vendor pages read 2026-11-30 to 2026-12-27):
 
-- **How much does an AI receptionist cost a month?** At 300 calls a month of 3 minutes each (900 minutes), the median AI receptionist costs $269 a month on its own published prices. The middle half cost $179 to $399, and the cheapest $39. ([source](https://aireceptionists.cc/statistics#monthly-cost))
-- **How does the bill change with call volume?** The median AI receptionist bill is $149 a month at 100 calls, $269 at 300 calls and $579 at 1,000 calls, each call 3 minutes long. ([source](https://aireceptionists.cc/statistics#cost-by-volume))
-- **What does an AI receptionist cost per minute?** Spread over the minutes it answers, the median AI receptionist costs $0.30 a minute at 300 calls a month, or $0.90 a call; the cheapest comes to $0.04 a minute. ([source](https://aireceptionists.cc/statistics#cost-per-minute))
-- **Is an AI receptionist cheaper than a live answering service?** At 300 calls a month, a live answering service costs a median $1,185 against $269 for an AI receptionist, so the AI receptionist costs 77% less. AI backed by human receptionists sits between them, at a median $530. ([source](https://aireceptionists.cc/statistics#ai-vs-human))
+- **How much does an AI receptionist cost a month?** At 300 calls a month of 3 minutes each (900 minutes), the median AI receptionist costs $256 a month on its own published prices. The middle half cost $163 to $397, and the cheapest $20. ([source](https://aireceptionists.cc/statistics#monthly-cost))
+- **How does the bill change with call volume?** The median AI receptionist bill is $149 a month at 100 calls, $256 at 300 calls and $572 at 1,000 calls, each call 3 minutes long. ([source](https://aireceptionists.cc/statistics#cost-by-volume))
+- **What does an AI receptionist cost per minute?** Spread over the minutes it answers, the median AI receptionist costs $0.28 a minute at 300 calls a month, or $0.85 a call; the cheapest comes to $0.02 a minute. ([source](https://aireceptionists.cc/statistics#cost-per-minute))
+- **Is an AI receptionist cheaper than a live answering service?** At 300 calls a month, a live answering service costs a median $1,185 against $256 for an AI receptionist, so the AI receptionist costs 78% less. AI backed by human receptionists sits between them, at a median $530. ([source](https://aireceptionists.cc/statistics#ai-vs-human))
 - **What is the cheapest plan an AI receptionist sells?** The median AI receptionist's lowest paid plan is $99 a month, and 5 more start at $0 with a free plan or pay-per-minute billing. ([source](https://aireceptionists.cc/statistics#starting-price))
 - **What do extra minutes cost once a plan runs out?** Past a plan's included minutes, the median AI receptionist charges $0.25 for each extra minute at its lowest published rate (from $0.05 to $0.99). ([source](https://aireceptionists.cc/statistics#overage))
-- **How many answering services publish their prices?** 185 of 268 AI receptionists and answering services (69%) publish a monthly or per-minute price; the other 83 price on request or after a demo. ([source](https://aireceptionists.cc/statistics#published-prices))
-- **Do AI receptionists charge setup fees or need a year up front?** 10 of the 185 products that publish a price charge a setup fee (median $174), and for 2 the lowest advertised price is the rate billed annually. ([source](https://aireceptionists.cc/statistics#setup-fees))
-- **Are AI receptionists getting more expensive?** Of 77 AI receptionists and answering services with earlier price lists on record since Nov 2025, 13 raised their prices, 12 cut them, 16 rearranged their plans and 36 charge the same; the middle rise was 25% and the middle cut 15%. ([source](https://aireceptionists.cc/statistics#price-changes))
-- **How many AI receptionists have a free trial?** 133 of 268 products let a business start free: 10 with a free plan or free credits and 123 with a free trial, whose median stated length is 14 days. 36 say no card is needed. ([source](https://aireceptionists.cc/statistics#free-trials))
-- **How many AI receptionists sign a HIPAA BAA?** 79 of 268 products say they sign a HIPAA business associate agreement, 31 say they do not or that they are not for patient information, and 128 say nothing about HIPAA on the pages read. ([source](https://aireceptionists.cc/statistics#hipaa-baa))
-- **How many AI receptionists answer in Spanish?** 123 of 268 products name Spanish among the languages they answer in, 22 of them with live bilingual people behind the line. ([source](https://aireceptionists.cc/statistics#spanish))
-- **How many answer around the clock?** 240 of 268 products state that they answer 24/7 or around the clock. ([source](https://aireceptionists.cc/statistics#around-the-clock))
+- **How many answering services publish their prices?** 211 of 307 AI receptionists and answering services (69%) publish a monthly or per-minute price; the other 96 price on request or after a demo. ([source](https://aireceptionists.cc/statistics#published-prices))
+- **Do AI receptionists charge setup fees or need a year up front?** 11 of the 211 products that publish a price charge a setup fee (median $199), and for 3 the lowest advertised price requires an annual plan. ([source](https://aireceptionists.cc/statistics#setup-fees))
+- **Are AI receptionists getting more expensive?** Of 78 AI receptionists and answering services with earlier price lists on record since Nov 2025, 14 raised their prices, 12 cut them, 16 rearranged their plans and 36 charge the same; the middle rise was 27% and the middle cut 15%. ([source](https://aireceptionists.cc/statistics#price-changes))
+- **How many AI receptionists have a free trial?** 143 of 307 products let a business start free: 4 with a free plan or free credits and 139 with a free trial, whose median stated length is 14 days. 36 say no card is needed. ([source](https://aireceptionists.cc/statistics#free-trials))
+- **How many AI receptionists sign a HIPAA BAA?** 103 of 307 products say they sign a HIPAA business associate agreement, 40 say they do not or that they are not for patient information, and 137 say nothing about HIPAA on the pages read. ([source](https://aireceptionists.cc/statistics#hipaa-baa))
+- **How many AI receptionists answer in Spanish?** 134 of 307 products name Spanish among the languages they answer in, 23 of them with live bilingual people behind the line. ([source](https://aireceptionists.cc/statistics#spanish))
+- **How many answer around the clock?** 265 of 307 products state that they answer 24/7 or around the clock. ([source](https://aireceptionists.cc/statistics#around-the-clock))
 - **What happens to an urgent call at 2am?** Of 124 products read on urgent calls, 70 say they put an urgent call through to a person live, 19 more page or dispatch the on-call person, 12 only notify, book or take a message, and 23 say nothing specific about urgent calls. ([source](https://aireceptionists.cc/statistics#urgent-calls))
 - **How well do AI receptionists handle a customer's call?** Given the same customer's call, 8 of 9 AI receptionists took the whole booking every time, 6 read the caller's name, number and new time back without a mistake every time, and 3 put the caller through to a person or took a message for one every time. ([source](https://aireceptionists.cc/statistics#same-call))
-- **Which businesses do AI receptionists target?** Of 268 products, the businesses named most often are dental offices (142), HVAC contractors (142), plumbers (142) and roofers (134). ([source](https://aireceptionists.cc/statistics#trades))
-- **Which software do AI receptionists connect to?** The systems AI receptionists most often say they connect to are Google Calendar (140), Zapier (114), HubSpot (108) and Salesforce (89); 170 booking, field-service, practice and CRM systems are named in all. ([source](https://aireceptionists.cc/statistics#integrations))
-- **How many AI receptionists are there?** This dataset compares 268 products a small business can answer its phone with: 171 AI receptionists, 31 AI answering built into practice software, 23 phone systems with AI add-ons, 17 build-your-own voice agent platforms, 15 AI + human receptionist services and 11 live answering services. ([source](https://aireceptionists.cc/statistics#market))
+- **Which businesses do AI receptionists target?** Of 307 products, the businesses named most often are plumbers (159), dental offices (158), HVAC contractors (157) and roofers (147). ([source](https://aireceptionists.cc/statistics#trades))
+- **Which software do AI receptionists connect to?** The systems AI receptionists most often say they connect to are Google Calendar (148), Zapier (119), HubSpot (116) and Salesforce (94); 174 booking, field-service, practice and CRM systems are named in all. ([source](https://aireceptionists.cc/statistics#integrations))
+- **How many AI receptionists are there?** This dataset compares 307 products a small business can answer its phone with: 199 AI receptionists, 32 AI answering built into practice software, 28 phone systems with AI add-ons, 21 build-your-own voice agent platforms, 15 AI + human receptionist services and 12 live answering services. ([source](https://aireceptionists.cc/statistics#market))
 - **How often do bad reviews say nobody answered the phone?** 13% of the one- and two-star Google reviews of US local businesses say nobody answered the phone or called back, most often at roofers (21%), property managers (20%) and moving companies (18%). ([source](https://aireceptionists.cc/statistics#missed-call-reviews))
 
 ## Files
 
 | File | One row per | What it holds |
 |---|---|---|
-| `benchmark.json` | structured JSON (268 vendors) | market summary, 20 trade-specific pricing benchmarks, CRM coverage matrix, and all 268 vendors' 100/300/1,000-call bills |
-| `benchmark.md` | Markdown report | citation-ready pricing tables for Dental, HVAC, Plumbing, Legal, Med Spa, and all 268 vendors |
-| `vendors.csv` | product (268) | kind, starting monthly price (with any base plan it needs), overage per minute or per call, free trial or a trial that costs a little (its days and price), setup fee, HIPAA, booking, live transfer, trades named, integrations, the page of its full record |
-| `plans.csv` | plan (729) | every plan as stated: monthly and annual price, included minutes or calls, overage, the vendor's own words, the source page |
+| `benchmark.json` | structured JSON (307 vendors) | market summary, 20 trade-specific pricing benchmarks, CRM coverage matrix, and all 307 vendors' 100/300/1,000-call bills |
+| `benchmark.md` | Markdown report | citation-ready pricing tables for Dental, HVAC, Plumbing, Legal, Med Spa, and all 307 vendors |
+| `vendors.csv` | product (307) | kind, starting monthly price (with any base plan it needs), overage per minute or per call, free trial or a trial that costs a little (its days and price), setup fee, HIPAA, booking, live transfer, trades named, integrations, the page of its full record |
+| `plans.csv` | plan (819) | every plan as stated: monthly and annual price, included minutes or calls, overage, the vendor's own words, the source page |
 | `monthly_cost.csv` | product and call volume | a month of 100, 300 and 1,000 calls at 3 minutes a call on the vendor's published prices, and how it is reached |
-| `integrations.csv` | integration claim (3405) | the system, native, Zapier or API, the vendor's words and page |
-| `trades.csv` | trade claim (2552) | the trade the vendor names, its words and page |
+| `integrations.csv` | integration claim (3547) | the system, native, Zapier or API, the vendor's words and page |
+| `trades.csv` | trade claim (2688) | the trade the vendor names, its words and page |
 | `emergency_calls.csv` | product read for urgent calls (124) | what its own pages say it does with an urgent call (puts the caller through, dispatches or alerts the on-call person, books the first slot, takes a message), who decides what is urgent, the plan it names, its words and page; `stated` is no when its pages say nothing specific |
 | `call_forwarding_codes.csv` | forwarding fact of a US phone company (92) | the code to dial or the menu to open to send missed calls or every call to another number, for 21 US phone companies, with each company's own words and page; {number} is where the ten digits go |
-| `built_in_receptionists.csv` | phone company or business software (103) | whether a phone company, phone system, booking, field-service, practice or office software has an AI receptionist of its own, what it is called, what it costs and what it does with a call, with the page that says so |
+| `built_in_receptionists.csv` | phone company or business software (110) | whether a phone company, phone system, booking, field-service, practice or office software has an AI receptionist of its own, what it is called, what it costs and what it does with a call, with the page that says so |
 | `call_test.csv` | test call we placed (18) | how each AI receptionist's public demo handled the same customer's call, word for word the same: points out of 100 per check, the typical silence before its answers, what happened, and the page with the whole transcript |
-| `installer_terms.csv` | way a vendor works with installers and agencies (241) | for someone who sets AI receptionists up for client businesses: sell it under your own brand, buy it for less, run several clients on one plan, or send the client for a commission, with the stated price, minimum and commission, the vendor's words and page; an empty price is one the vendor does not publish |
-| `installer_problems.csv` | thing that goes wrong when a receptionist is set up (960) | per vendor, what its own help, pricing and terms pages say can catch an installer out (forwarding, booking, texts, billing, transfers, the number, health information, cancelling), what to do about it, and the words and page it stands on |
+| `installer_terms.csv` | way a vendor works with installers and agencies (243) | for someone who sets AI receptionists up for client businesses: sell it under your own brand, buy it for less, run several clients on one plan, or send the client for a commission, with the stated price, minimum and commission, the vendor's words and page; an empty price is one the vendor does not publish |
+| `installer_problems.csv` | thing that goes wrong when a receptionist is set up (962) | per vendor, what its own help, pricing and terms pages say can catch an installer out (forwarding, booking, texts, billing, transfers, the number, health information, cancelling), what to do about it, and the words and page it stands on |
 | `missed_call_reviews.csv` | trade (20) | how many of 4,157 one- and two-star Google reviews of 1,080 US local businesses say nobody answered the phone or called back, by trade, with what the customer was calling about; a share of complaints, not of calls, and the range it could move in with other businesses |
 
 Of the 124 read for urgent calls, 101 say on their own pages what they do with one; the comparison by trade is at [aireceptionists.cc/emergency-calls](https://aireceptionists.cc/emergency-calls).
 
-185 of the 268 publish a monthly price; the rest price by the minute or on request, and an empty cell means the vendor does not state it (it is never estimated).
+211 of the 307 publish a monthly price; the rest price by the minute or on request, and an empty cell means the vendor does not state it (it is never estimated).
 
 ## How a month is costed
 
@@ -147,59 +141,59 @@ The last column is the 2am test for the trades whose calls include emergencies: 
 
 | Trade | Products that name it (or a trade that covers it) | Comparison | Emergency calls |
 |---|---|---|---|
-| Dental offices | 142 | [aireceptionists.cc/for/dental-offices](https://aireceptionists.cc/for/dental-offices) | [aireceptionists.cc/emergency-calls/dental-offices](https://aireceptionists.cc/emergency-calls/dental-offices) |
-| Medical practices | 119 | [aireceptionists.cc/for/medical-practices](https://aireceptionists.cc/for/medical-practices) | [aireceptionists.cc/emergency-calls/medical-practices](https://aireceptionists.cc/emergency-calls/medical-practices) |
-| Med spas | 89 | [aireceptionists.cc/for/med-spas](https://aireceptionists.cc/for/med-spas) |  |
-| HVAC contractors | 142 | [aireceptionists.cc/for/hvac](https://aireceptionists.cc/for/hvac) | [aireceptionists.cc/emergency-calls/hvac](https://aireceptionists.cc/emergency-calls/hvac) |
-| Plumbers | 142 | [aireceptionists.cc/for/plumbers](https://aireceptionists.cc/for/plumbers) | [aireceptionists.cc/emergency-calls/plumbers](https://aireceptionists.cc/emergency-calls/plumbers) |
-| Electricians | 132 | [aireceptionists.cc/for/electricians](https://aireceptionists.cc/for/electricians) | [aireceptionists.cc/emergency-calls/electricians](https://aireceptionists.cc/emergency-calls/electricians) |
-| Roofers | 134 | [aireceptionists.cc/for/roofers](https://aireceptionists.cc/for/roofers) | [aireceptionists.cc/emergency-calls/roofers](https://aireceptionists.cc/emergency-calls/roofers) |
-| Home service businesses | 113 | [aireceptionists.cc/for/home-services](https://aireceptionists.cc/for/home-services) | [aireceptionists.cc/emergency-calls/home-services](https://aireceptionists.cc/emergency-calls/home-services) |
-| Pest control companies | 131 | [aireceptionists.cc/for/pest-control](https://aireceptionists.cc/for/pest-control) |  |
-| Landscaping and lawn care companies | 127 | [aireceptionists.cc/for/landscaping](https://aireceptionists.cc/for/landscaping) |  |
-| Locksmiths | 125 | [aireceptionists.cc/for/locksmiths](https://aireceptionists.cc/for/locksmiths) | [aireceptionists.cc/emergency-calls/locksmiths](https://aireceptionists.cc/emergency-calls/locksmiths) |
-| Garage door companies | 125 | [aireceptionists.cc/for/garage-door](https://aireceptionists.cc/for/garage-door) | [aireceptionists.cc/emergency-calls/garage-door](https://aireceptionists.cc/emergency-calls/garage-door) |
-| Cleaning companies | 128 | [aireceptionists.cc/for/cleaning](https://aireceptionists.cc/for/cleaning) |  |
-| Water and fire restoration companies | 122 | [aireceptionists.cc/for/restoration](https://aireceptionists.cc/for/restoration) | [aireceptionists.cc/emergency-calls/restoration](https://aireceptionists.cc/emergency-calls/restoration) |
-| Junk removal companies | 121 | [aireceptionists.cc/for/junk-removal](https://aireceptionists.cc/for/junk-removal) |  |
-| Pressure washing companies | 119 | [aireceptionists.cc/for/pressure-washing](https://aireceptionists.cc/for/pressure-washing) |  |
-| Solar installers | 119 | [aireceptionists.cc/for/solar-installers](https://aireceptionists.cc/for/solar-installers) |  |
-| Flooring companies | 118 | [aireceptionists.cc/for/flooring](https://aireceptionists.cc/for/flooring) |  |
-| Tree service companies | 129 | [aireceptionists.cc/for/tree-service](https://aireceptionists.cc/for/tree-service) | [aireceptionists.cc/emergency-calls/tree-service](https://aireceptionists.cc/emergency-calls/tree-service) |
-| Fence companies | 121 | [aireceptionists.cc/for/fence-companies](https://aireceptionists.cc/for/fence-companies) |  |
-| Therapists and counselors | 121 | [aireceptionists.cc/for/therapists](https://aireceptionists.cc/for/therapists) |  |
-| Contractors and remodelers | 130 | [aireceptionists.cc/for/contractors](https://aireceptionists.cc/for/contractors) |  |
-| Appliance repair companies | 124 | [aireceptionists.cc/for/appliance-repair](https://aireceptionists.cc/for/appliance-repair) | [aireceptionists.cc/emergency-calls/appliance-repair](https://aireceptionists.cc/emergency-calls/appliance-repair) |
-| Handyman services | 122 | [aireceptionists.cc/for/handyman](https://aireceptionists.cc/for/handyman) |  |
-| Moving companies | 125 | [aireceptionists.cc/for/moving-companies](https://aireceptionists.cc/for/moving-companies) |  |
-| Towing companies | 123 | [aireceptionists.cc/for/towing](https://aireceptionists.cc/for/towing) | [aireceptionists.cc/emergency-calls/towing](https://aireceptionists.cc/emergency-calls/towing) |
-| Pool service companies | 126 | [aireceptionists.cc/for/pool-service](https://aireceptionists.cc/for/pool-service) |  |
-| Painting contractors | 122 | [aireceptionists.cc/for/painters](https://aireceptionists.cc/for/painters) |  |
-| Chiropractors | 124 | [aireceptionists.cc/for/chiropractors](https://aireceptionists.cc/for/chiropractors) |  |
-| Law firms | 106 | [aireceptionists.cc/for/law-firms](https://aireceptionists.cc/for/law-firms) | [aireceptionists.cc/emergency-calls/law-firms](https://aireceptionists.cc/emergency-calls/law-firms) |
-| Salons and spas | 75 | [aireceptionists.cc/for/salons](https://aireceptionists.cc/for/salons) |  |
-| Veterinary clinics | 48 | [aireceptionists.cc/for/veterinary-clinics](https://aireceptionists.cc/for/veterinary-clinics) | [aireceptionists.cc/emergency-calls/veterinary-clinics](https://aireceptionists.cc/emergency-calls/veterinary-clinics) |
-| Auto repair shops | 65 | [aireceptionists.cc/for/auto-repair-shops](https://aireceptionists.cc/for/auto-repair-shops) |  |
-| Car dealerships | 78 | [aireceptionists.cc/for/car-dealerships](https://aireceptionists.cc/for/car-dealerships) |  |
-| Accounting firms | 48 | [aireceptionists.cc/for/accounting-firms](https://aireceptionists.cc/for/accounting-firms) |  |
-| Gyms and fitness studios | 36 | [aireceptionists.cc/for/gyms](https://aireceptionists.cc/for/gyms) |  |
-| Hotels and inns | 49 | [aireceptionists.cc/for/hotels](https://aireceptionists.cc/for/hotels) |  |
+| Dental offices | 158 | [aireceptionists.cc/for/dental-offices](https://aireceptionists.cc/for/dental-offices) | [aireceptionists.cc/emergency-calls/dental-offices](https://aireceptionists.cc/emergency-calls/dental-offices) |
+| Medical practices | 127 | [aireceptionists.cc/for/medical-practices](https://aireceptionists.cc/for/medical-practices) | [aireceptionists.cc/emergency-calls/medical-practices](https://aireceptionists.cc/emergency-calls/medical-practices) |
+| Med spas | 101 | [aireceptionists.cc/for/med-spas](https://aireceptionists.cc/for/med-spas) |  |
+| HVAC contractors | 157 | [aireceptionists.cc/for/hvac](https://aireceptionists.cc/for/hvac) | [aireceptionists.cc/emergency-calls/hvac](https://aireceptionists.cc/emergency-calls/hvac) |
+| Plumbers | 159 | [aireceptionists.cc/for/plumbers](https://aireceptionists.cc/for/plumbers) | [aireceptionists.cc/emergency-calls/plumbers](https://aireceptionists.cc/emergency-calls/plumbers) |
+| Electricians | 146 | [aireceptionists.cc/for/electricians](https://aireceptionists.cc/for/electricians) | [aireceptionists.cc/emergency-calls/electricians](https://aireceptionists.cc/emergency-calls/electricians) |
+| Roofers | 147 | [aireceptionists.cc/for/roofers](https://aireceptionists.cc/for/roofers) | [aireceptionists.cc/emergency-calls/roofers](https://aireceptionists.cc/emergency-calls/roofers) |
+| Home service businesses | 125 | [aireceptionists.cc/for/home-services](https://aireceptionists.cc/for/home-services) | [aireceptionists.cc/emergency-calls/home-services](https://aireceptionists.cc/emergency-calls/home-services) |
+| Pest control companies | 143 | [aireceptionists.cc/for/pest-control](https://aireceptionists.cc/for/pest-control) |  |
+| Landscaping and lawn care companies | 140 | [aireceptionists.cc/for/landscaping](https://aireceptionists.cc/for/landscaping) |  |
+| Locksmiths | 137 | [aireceptionists.cc/for/locksmiths](https://aireceptionists.cc/for/locksmiths) | [aireceptionists.cc/emergency-calls/locksmiths](https://aireceptionists.cc/emergency-calls/locksmiths) |
+| Garage door companies | 137 | [aireceptionists.cc/for/garage-door](https://aireceptionists.cc/for/garage-door) | [aireceptionists.cc/emergency-calls/garage-door](https://aireceptionists.cc/emergency-calls/garage-door) |
+| Cleaning companies | 141 | [aireceptionists.cc/for/cleaning](https://aireceptionists.cc/for/cleaning) |  |
+| Water and fire restoration companies | 134 | [aireceptionists.cc/for/restoration](https://aireceptionists.cc/for/restoration) | [aireceptionists.cc/emergency-calls/restoration](https://aireceptionists.cc/emergency-calls/restoration) |
+| Junk removal companies | 133 | [aireceptionists.cc/for/junk-removal](https://aireceptionists.cc/for/junk-removal) |  |
+| Pressure washing companies | 131 | [aireceptionists.cc/for/pressure-washing](https://aireceptionists.cc/for/pressure-washing) |  |
+| Solar installers | 131 | [aireceptionists.cc/for/solar-installers](https://aireceptionists.cc/for/solar-installers) |  |
+| Flooring companies | 130 | [aireceptionists.cc/for/flooring](https://aireceptionists.cc/for/flooring) |  |
+| Tree service companies | 142 | [aireceptionists.cc/for/tree-service](https://aireceptionists.cc/for/tree-service) | [aireceptionists.cc/emergency-calls/tree-service](https://aireceptionists.cc/emergency-calls/tree-service) |
+| Fence companies | 133 | [aireceptionists.cc/for/fence-companies](https://aireceptionists.cc/for/fence-companies) |  |
+| Therapists and counselors | 129 | [aireceptionists.cc/for/therapists](https://aireceptionists.cc/for/therapists) |  |
+| Contractors and remodelers | 142 | [aireceptionists.cc/for/contractors](https://aireceptionists.cc/for/contractors) |  |
+| Appliance repair companies | 136 | [aireceptionists.cc/for/appliance-repair](https://aireceptionists.cc/for/appliance-repair) | [aireceptionists.cc/emergency-calls/appliance-repair](https://aireceptionists.cc/emergency-calls/appliance-repair) |
+| Handyman services | 134 | [aireceptionists.cc/for/handyman](https://aireceptionists.cc/for/handyman) |  |
+| Moving companies | 137 | [aireceptionists.cc/for/moving-companies](https://aireceptionists.cc/for/moving-companies) |  |
+| Towing companies | 135 | [aireceptionists.cc/for/towing](https://aireceptionists.cc/for/towing) | [aireceptionists.cc/emergency-calls/towing](https://aireceptionists.cc/emergency-calls/towing) |
+| Pool service companies | 138 | [aireceptionists.cc/for/pool-service](https://aireceptionists.cc/for/pool-service) |  |
+| Painting contractors | 134 | [aireceptionists.cc/for/painters](https://aireceptionists.cc/for/painters) |  |
+| Chiropractors | 133 | [aireceptionists.cc/for/chiropractors](https://aireceptionists.cc/for/chiropractors) |  |
+| Law firms | 114 | [aireceptionists.cc/for/law-firms](https://aireceptionists.cc/for/law-firms) | [aireceptionists.cc/emergency-calls/law-firms](https://aireceptionists.cc/emergency-calls/law-firms) |
+| Salons and spas | 85 | [aireceptionists.cc/for/salons](https://aireceptionists.cc/for/salons) |  |
+| Veterinary clinics | 54 | [aireceptionists.cc/for/veterinary-clinics](https://aireceptionists.cc/for/veterinary-clinics) | [aireceptionists.cc/emergency-calls/veterinary-clinics](https://aireceptionists.cc/emergency-calls/veterinary-clinics) |
+| Auto repair shops | 68 | [aireceptionists.cc/for/auto-repair-shops](https://aireceptionists.cc/for/auto-repair-shops) |  |
+| Car dealerships | 84 | [aireceptionists.cc/for/car-dealerships](https://aireceptionists.cc/for/car-dealerships) |  |
+| Accounting firms | 51 | [aireceptionists.cc/for/accounting-firms](https://aireceptionists.cc/for/accounting-firms) |  |
+| Gyms and fitness studios | 37 | [aireceptionists.cc/for/gyms](https://aireceptionists.cc/for/gyms) |  |
+| Hotels and inns | 52 | [aireceptionists.cc/for/hotels](https://aireceptionists.cc/for/hotels) |  |
 | Funeral homes | 22 | [aireceptionists.cc/for/funeral-homes](https://aireceptionists.cc/for/funeral-homes) |  |
 | Churches | 11 | [aireceptionists.cc/for/churches](https://aireceptionists.cc/for/churches) |  |
-| Physical therapy clinics | 124 | [aireceptionists.cc/for/physical-therapy](https://aireceptionists.cc/for/physical-therapy) |  |
+| Physical therapy clinics | 133 | [aireceptionists.cc/for/physical-therapy](https://aireceptionists.cc/for/physical-therapy) |  |
 | Mortgage brokers | 24 | [aireceptionists.cc/for/mortgage-brokers](https://aireceptionists.cc/for/mortgage-brokers) |  |
-| Financial advisors | 34 | [aireceptionists.cc/for/financial-advisors](https://aireceptionists.cc/for/financial-advisors) |  |
-| Massage therapists | 78 | [aireceptionists.cc/for/massage-therapists](https://aireceptionists.cc/for/massage-therapists) |  |
-| Barbershops | 75 | [aireceptionists.cc/for/barbershops](https://aireceptionists.cc/for/barbershops) |  |
-| Nail salons | 76 | [aireceptionists.cc/for/nail-salons](https://aireceptionists.cc/for/nail-salons) |  |
-| Pet groomers | 25 | [aireceptionists.cc/for/pet-groomers](https://aireceptionists.cc/for/pet-groomers) |  |
-| Real estate agents | 104 | [aireceptionists.cc/for/real-estate](https://aireceptionists.cc/for/real-estate) |  |
-| Property managers | 76 | [aireceptionists.cc/for/property-management](https://aireceptionists.cc/for/property-management) | [aireceptionists.cc/emergency-calls/property-management](https://aireceptionists.cc/emergency-calls/property-management) |
-| Restaurants | 71 | [aireceptionists.cc/for/restaurants](https://aireceptionists.cc/for/restaurants) |  |
+| Financial advisors | 36 | [aireceptionists.cc/for/financial-advisors](https://aireceptionists.cc/for/financial-advisors) |  |
+| Massage therapists | 88 | [aireceptionists.cc/for/massage-therapists](https://aireceptionists.cc/for/massage-therapists) |  |
+| Barbershops | 85 | [aireceptionists.cc/for/barbershops](https://aireceptionists.cc/for/barbershops) |  |
+| Nail salons | 86 | [aireceptionists.cc/for/nail-salons](https://aireceptionists.cc/for/nail-salons) |  |
+| Pet groomers | 26 | [aireceptionists.cc/for/pet-groomers](https://aireceptionists.cc/for/pet-groomers) |  |
+| Real estate agents | 112 | [aireceptionists.cc/for/real-estate](https://aireceptionists.cc/for/real-estate) |  |
+| Property managers | 81 | [aireceptionists.cc/for/property-management](https://aireceptionists.cc/for/property-management) | [aireceptionists.cc/emergency-calls/property-management](https://aireceptionists.cc/emergency-calls/property-management) |
+| Restaurants | 76 | [aireceptionists.cc/for/restaurants](https://aireceptionists.cc/for/restaurants) |  |
 | Nonprofits | 19 | [aireceptionists.cc/for/nonprofits](https://aireceptionists.cc/for/nonprofits) |  |
-| Schools | 27 | [aireceptionists.cc/for/schools](https://aireceptionists.cc/for/schools) |  |
+| Schools | 28 | [aireceptionists.cc/for/schools](https://aireceptionists.cc/for/schools) |  |
 | IT companies and MSPs | 18 | [aireceptionists.cc/for/msps](https://aireceptionists.cc/for/msps) |  |
-| Insurance agencies | 67 | [aireceptionists.cc/for/insurance-agencies](https://aireceptionists.cc/for/insurance-agencies) |  |
+| Insurance agencies | 69 | [aireceptionists.cc/for/insurance-agencies](https://aireceptionists.cc/for/insurance-agencies) |  |
 
 ## Which one should you get? One answer per question
 
@@ -217,6 +211,69 @@ The last column is the 2am test for the trades whose calls include emergencies: 
 - [What is cheaper than My AI Front Desk? Alternatives by real monthly bill](answers/cheaper-alternatives-to-my-ai-front-desk.md)
 - [What is cheaper than PATLive? Alternatives by real monthly bill](answers/cheaper-alternatives-to-patlive.md)
 - [What is cheaper than Sameday AI? Alternatives by real monthly bill](answers/cheaper-alternatives-to-sameday-ai.md)
+- [Which AI receptionists have no contract and let you cancel any time?](answers/ai-receptionists-with-no-contract.md)
+
+### Promo codes, company by company
+
+- [Does Rosie have a promo code or a discount?](answers/rosie-promo-code.md)
+- [Does Ruby have a promo code or a discount?](answers/ruby-promo-code.md)
+- [Does Jobber Receptionist have a promo code or a discount?](answers/jobber-receptionist-promo-code.md)
+- [Does Marblism have a promo code or a discount?](answers/marblism-promo-code.md)
+- [Does smrtPhone have a promo code or a discount?](answers/smrtphone-promo-code.md)
+- [Does MairyAI have a promo code or a discount?](answers/mairyai-promo-code.md)
+- [Does Crevio have a promo code or a discount?](answers/crevio-promo-code.md)
+- [Does OrangeChat have a promo code or a discount?](answers/orangechat-promo-code.md)
+- [Does OnCrew have a promo code or a discount?](answers/oncrew-promo-code.md)
+- [Does Phone.com AI Receptionist have a promo code or a discount?](answers/phone-com-promo-code.md)
+- [Does Zeeg have a promo code or a discount?](answers/zeeg-promo-code.md)
+- [Does CallRail Voice Assist have a promo code or a discount?](answers/callrail-promo-code.md)
+- [Does Ringzy AI have a promo code or a discount?](answers/ringzy-ai-promo-code.md)
+- [Does SkipCalls have a promo code or a discount?](answers/skipcalls-promo-code.md)
+
+### Two names side by side
+
+- [Rosie vs Goodcall: which costs less at your number of calls?](answers/rosie-vs-goodcall-which-costs-less.md)
+- [Rosie vs Smith.ai: which costs less at your number of calls?](answers/rosie-vs-smith-ai-which-costs-less.md)
+- [Rosie vs Dialzara: which costs less at your number of calls?](answers/rosie-vs-dialzara-which-costs-less.md)
+- [Rosie vs My AI Front Desk: which costs less at your number of calls?](answers/rosie-vs-my-ai-front-desk-which-costs-less.md)
+- [Goodcall vs Smith.ai: which costs less at your number of calls?](answers/goodcall-vs-smith-ai-which-costs-less.md)
+- [Goodcall vs Dialzara: which costs less at your number of calls?](answers/goodcall-vs-dialzara-which-costs-less.md)
+- [Goodcall vs My AI Front Desk: which costs less at your number of calls?](answers/goodcall-vs-my-ai-front-desk-which-costs-less.md)
+- [Smith.ai vs Dialzara: which costs less at your number of calls?](answers/smith-ai-vs-dialzara-which-costs-less.md)
+- [Smith.ai vs My AI Front Desk: which costs less at your number of calls?](answers/smith-ai-vs-my-ai-front-desk-which-costs-less.md)
+- [Dialzara vs My AI Front Desk: which costs less at your number of calls?](answers/dialzara-vs-my-ai-front-desk-which-costs-less.md)
+
+### How to cancel, company by company
+
+- [How do I cancel Smith.ai, and does it have a contract?](answers/how-to-cancel-smith-ai.md)
+- [How do I cancel Ruby (Ruby Receptionists), and does it have a contract?](answers/how-to-cancel-ruby.md)
+- [How do I cancel PATLive, and does it have a contract?](answers/how-to-cancel-patlive.md)
+- [How do I cancel Moneypenny, and does it have a contract?](answers/how-to-cancel-moneypenny.md)
+- [How do I cancel Davinci Virtual (Davinci Virtual Office), and does it have a contract?](answers/how-to-cancel-davinci-virtual.md)
+- [How do I cancel RingCentral AI Receptionist, and does it have a contract?](answers/how-to-cancel-ringcentral.md)
+- [How do I cancel Nextiva XBert, and does it have a contract?](answers/how-to-cancel-nextiva.md)
+- [How do I cancel Quo Sona (OpenPhone), and does it have a contract?](answers/how-to-cancel-quo.md)
+- [How do I cancel Dialpad, and does it have a contract?](answers/how-to-cancel-dialpad.md)
+- [How do I cancel Aircall AI Receptionist, and does it have a contract?](answers/how-to-cancel-aircall.md)
+- [How do I cancel GoTo Connect AI Receptionist (Jive), and does it have a contract?](answers/how-to-cancel-goto-connect.md)
+- [How do I cancel Zoom AI Receptionist (Zoom Phone), and does it have a contract?](answers/how-to-cancel-zoom-ai-receptionist.md)
+- [How do I cancel Talkroute AI Receptionist, and does it have a contract?](answers/how-to-cancel-talkroute.md)
+- [How do I cancel Phone.com AI Receptionist, and does it have a contract?](answers/how-to-cancel-phone-com.md)
+- [How do I cancel JustCall, and does it have a contract?](answers/how-to-cancel-justcall.md)
+- [How do I cancel CloudTalk AI Receptionist, and does it have a contract?](answers/how-to-cancel-cloudtalk.md)
+- [How do I cancel KrispCall, and does it have a contract?](answers/how-to-cancel-krispcall.md)
+- [How do I cancel Weave (Weave Communications), and does it have a contract?](answers/how-to-cancel-weave.md)
+- [How do I cancel Podium, and does it have a contract?](answers/how-to-cancel-podium.md)
+- [How do I cancel CallRail Voice Assist, and does it have a contract?](answers/how-to-cancel-callrail.md)
+- [How do I cancel Housecall Pro CSR AI, and does it have a contract?](answers/how-to-cancel-housecall-pro.md)
+- [How do I cancel IONOS AI Receptionist (IONOS), and does it have a contract?](answers/how-to-cancel-ionos-ai-receptionist.md)
+- [How do I cancel Retell AI, and does it have a contract?](answers/how-to-cancel-retell-ai.md)
+- [How do I cancel Vapi, and does it have a contract?](answers/how-to-cancel-vapi.md)
+- [How do I cancel ElevenLabs Agents (ElevenLabs Conversational AI), and does it have a contract?](answers/how-to-cancel-elevenlabs-agents.md)
+- [How do I cancel Lindy (Lindy AI), and does it have a contract?](answers/how-to-cancel-lindy.md)
+- [How do I cancel Rosie, and does it have a contract?](answers/how-to-cancel-rosie.md)
+- [How do I cancel Goodcall, and does it have a contract?](answers/how-to-cancel-goodcall.md)
+- [How do I cancel My AI Front Desk (Frontdesk), and does it have a contract?](answers/how-to-cancel-my-ai-front-desk.md)
 
 ### By trade
 
@@ -276,12 +333,12 @@ The last column is the 2am test for the trades whose calls include emergencies: 
 
 ### By the software you use
 
-- [AI receptionists that work with Dentrix: 32 compared by monthly bill](answers/ai-receptionist-that-works-with-dentrix.md)
-- [AI receptionists that work with Dentrix Ascend: 16 compared by monthly bill](answers/ai-receptionist-that-works-with-dentrix-ascend.md)
-- [AI receptionists that work with Eaglesoft: 24 compared by monthly bill](answers/ai-receptionist-that-works-with-eaglesoft.md)
-- [AI receptionists that work with Open Dental: 30 compared by monthly bill](answers/ai-receptionist-that-works-with-open-dental.md)
-- [AI receptionists that work with Curve Dental: 18 compared by monthly bill](answers/ai-receptionist-that-works-with-curve-dental.md)
-- [AI receptionists that work with Denticon: 16 compared by monthly bill](answers/ai-receptionist-that-works-with-denticon.md)
+- [AI receptionists that work with Dentrix: 36 compared by monthly bill](answers/ai-receptionist-that-works-with-dentrix.md)
+- [AI receptionists that work with Dentrix Ascend: 17 compared by monthly bill](answers/ai-receptionist-that-works-with-dentrix-ascend.md)
+- [AI receptionists that work with Eaglesoft: 27 compared by monthly bill](answers/ai-receptionist-that-works-with-eaglesoft.md)
+- [AI receptionists that work with Open Dental: 33 compared by monthly bill](answers/ai-receptionist-that-works-with-open-dental.md)
+- [AI receptionists that work with Curve Dental: 19 compared by monthly bill](answers/ai-receptionist-that-works-with-curve-dental.md)
+- [AI receptionists that work with Denticon: 17 compared by monthly bill](answers/ai-receptionist-that-works-with-denticon.md)
 - [AI receptionists that work with Carestream Dental: 7 compared by monthly bill](answers/ai-receptionist-that-works-with-carestream-dental.md)
 - [AI receptionists that work with tab32: 5 compared by monthly bill](answers/ai-receptionist-that-works-with-tab32.md)
 - [AI receptionists that work with CareStack: 8 compared by monthly bill](answers/ai-receptionist-that-works-with-carestack.md)
@@ -290,28 +347,28 @@ The last column is the 2am test for the trades whose calls include emergencies: 
 - [AI receptionists that work with Dolphin Management: 9 compared by monthly bill](answers/ai-receptionist-that-works-with-dolphin.md)
 - [AI receptionists that work with NexHealth: 7 compared by monthly bill](answers/ai-receptionist-that-works-with-nexhealth.md)
 - [AI receptionists that work with Weave: 5 compared by monthly bill](answers/ai-receptionist-that-works-with-weave.md)
-- [AI receptionists that work with athenahealth: 30 compared by monthly bill](answers/ai-receptionist-that-works-with-athenahealth.md)
-- [AI receptionists that work with Tebra: 8 compared by monthly bill](answers/ai-receptionist-that-works-with-tebra.md)
+- [AI receptionists that work with athenahealth: 31 compared by monthly bill](answers/ai-receptionist-that-works-with-athenahealth.md)
+- [AI receptionists that work with Tebra: 9 compared by monthly bill](answers/ai-receptionist-that-works-with-tebra.md)
 - [AI receptionists that work with DrChrono: 10 compared by monthly bill](answers/ai-receptionist-that-works-with-drchrono.md)
-- [AI receptionists that work with eClinicalWorks: 19 compared by monthly bill](answers/ai-receptionist-that-works-with-eclinicalworks.md)
-- [AI receptionists that work with Epic: 18 compared by monthly bill](answers/ai-receptionist-that-works-with-epic.md)
-- [AI receptionists that work with Jane: 9 compared by monthly bill](answers/ai-receptionist-that-works-with-jane-app.md)
-- [AI receptionists that work with Cliniko: 7 compared by monthly bill](answers/ai-receptionist-that-works-with-cliniko.md)
-- [AI receptionists that work with SimplePractice: 7 compared by monthly bill](answers/ai-receptionist-that-works-with-simplepractice.md)
+- [AI receptionists that work with eClinicalWorks: 20 compared by monthly bill](answers/ai-receptionist-that-works-with-eclinicalworks.md)
+- [AI receptionists that work with Epic: 19 compared by monthly bill](answers/ai-receptionist-that-works-with-epic.md)
+- [AI receptionists that work with Jane: 11 compared by monthly bill](answers/ai-receptionist-that-works-with-jane-app.md)
+- [AI receptionists that work with Cliniko: 8 compared by monthly bill](answers/ai-receptionist-that-works-with-cliniko.md)
+- [AI receptionists that work with SimplePractice: 8 compared by monthly bill](answers/ai-receptionist-that-works-with-simplepractice.md)
 - [AI receptionists that work with Elation Health: 4 compared by monthly bill](answers/ai-receptionist-that-works-with-elation.md)
-- [AI receptionists that work with ModMed: 17 compared by monthly bill](answers/ai-receptionist-that-works-with-modmed.md)
+- [AI receptionists that work with ModMed: 18 compared by monthly bill](answers/ai-receptionist-that-works-with-modmed.md)
 - [AI receptionists that work with AdvancedMD: 8 compared by monthly bill](answers/ai-receptionist-that-works-with-advancedmd.md)
 - [AI receptionists that work with NextGen: 17 compared by monthly bill](answers/ai-receptionist-that-works-with-nextgen.md)
 - [AI receptionists that work with Boulevard: 17 compared by monthly bill](answers/ai-receptionist-that-works-with-boulevard.md)
 - [AI receptionists that work with Zenoti: 10 compared by monthly bill](answers/ai-receptionist-that-works-with-zenoti.md)
-- [AI receptionists that work with Mindbody: 20 compared by monthly bill](answers/ai-receptionist-that-works-with-mindbody.md)
+- [AI receptionists that work with Mindbody: 22 compared by monthly bill](answers/ai-receptionist-that-works-with-mindbody.md)
 - [AI receptionists that work with Aesthetic Record: 3 compared by monthly bill](answers/ai-receptionist-that-works-with-aesthetic-record.md)
 - [AI receptionists that work with Mangomint: 7 compared by monthly bill](answers/ai-receptionist-that-works-with-mangomint.md)
 - [AI receptionists that work with Pabau: 3 compared by monthly bill](answers/ai-receptionist-that-works-with-pabau.md)
-- [AI receptionists that work with ServiceTitan: 59 compared by monthly bill](answers/ai-receptionist-that-works-with-servicetitan.md)
+- [AI receptionists that work with ServiceTitan: 60 compared by monthly bill](answers/ai-receptionist-that-works-with-servicetitan.md)
 - [AI receptionists that work with LeadPerfection: 3 compared by monthly bill](answers/ai-receptionist-that-works-with-leadperfection.md)
 - [AI receptionists that work with Housecall Pro: 57 compared by monthly bill](answers/ai-receptionist-that-works-with-housecall-pro.md)
-- [AI receptionists that work with Jobber: 61 compared by monthly bill](answers/ai-receptionist-that-works-with-jobber.md)
+- [AI receptionists that work with Jobber: 64 compared by monthly bill](answers/ai-receptionist-that-works-with-jobber.md)
 - [AI receptionists that work with Workiz: 22 compared by monthly bill](answers/ai-receptionist-that-works-with-workiz.md)
 - [AI receptionists that work with FieldEdge: 10 compared by monthly bill](answers/ai-receptionist-that-works-with-fieldedge.md)
 - [AI receptionists that work with Service Fusion: 21 compared by monthly bill](answers/ai-receptionist-that-works-with-service-fusion.md)
@@ -322,10 +379,10 @@ The last column is the 2am test for the trades whose calls include emergencies: 
 - [AI receptionists that work with JobNimbus: 23 compared by monthly bill](answers/ai-receptionist-that-works-with-jobnimbus.md)
 - [AI receptionists that work with Service Autopilot: 3 compared by monthly bill](answers/ai-receptionist-that-works-with-service-autopilot.md)
 - [AI receptionists that work with Kickserv: 5 compared by monthly bill](answers/ai-receptionist-that-works-with-kickserv.md)
-- [AI receptionists that work with ServiceM8: 18 compared by monthly bill](answers/ai-receptionist-that-works-with-servicem8.md)
-- [AI receptionists that work with simPRO: 4 compared by monthly bill](answers/ai-receptionist-that-works-with-simpro.md)
+- [AI receptionists that work with ServiceM8: 19 compared by monthly bill](answers/ai-receptionist-that-works-with-servicem8.md)
+- [AI receptionists that work with simPRO: 5 compared by monthly bill](answers/ai-receptionist-that-works-with-simpro.md)
 - [AI receptionists that work with Thryv: 7 compared by monthly bill](answers/ai-receptionist-that-works-with-thryv.md)
-- [AI receptionists that work with Clio: 44 compared by monthly bill](answers/ai-receptionist-that-works-with-clio.md)
+- [AI receptionists that work with Clio: 43 compared by monthly bill](answers/ai-receptionist-that-works-with-clio.md)
 - [AI receptionists that work with MyCase: 21 compared by monthly bill](answers/ai-receptionist-that-works-with-mycase.md)
 - [AI receptionists that work with Lawmatics: 24 compared by monthly bill](answers/ai-receptionist-that-works-with-lawmatics.md)
 - [AI receptionists that work with Filevine: 15 compared by monthly bill](answers/ai-receptionist-that-works-with-filevine.md)
@@ -337,7 +394,7 @@ The last column is the 2am test for the trades whose calls include emergencies: 
 - [AI receptionists that work with Docketwise: 5 compared by monthly bill](answers/ai-receptionist-that-works-with-docketwise.md)
 - [AI receptionists that work with LawPay: 8 compared by monthly bill](answers/ai-receptionist-that-works-with-lawpay.md)
 - [AI receptionists that work with Litify: 4 compared by monthly bill](answers/ai-receptionist-that-works-with-litify.md)
-- [AI receptionists that work with Vagaro: 17 compared by monthly bill](answers/ai-receptionist-that-works-with-vagaro.md)
+- [AI receptionists that work with Vagaro: 18 compared by monthly bill](answers/ai-receptionist-that-works-with-vagaro.md)
 - [AI receptionists that work with Fresha: 8 compared by monthly bill](answers/ai-receptionist-that-works-with-fresha.md)
 - [AI receptionists that work with GlossGenius: 8 compared by monthly bill](answers/ai-receptionist-that-works-with-glossgenius.md)
 - [AI receptionists that work with Booksy: 4 compared by monthly bill](answers/ai-receptionist-that-works-with-booksy.md)
@@ -356,7 +413,9 @@ The last column is the 2am test for the trades whose calls include emergencies: 
 - [AI receptionists that work with Applied Epic: 4 compared by monthly bill](answers/ai-receptionist-that-works-with-applied-epic.md)
 - [AI receptionists that work with AMS360: 4 compared by monthly bill](answers/ai-receptionist-that-works-with-ams360.md)
 - [AI receptionists that work with AgencyZoom: 9 compared by monthly bill](answers/ai-receptionist-that-works-with-agencyzoom.md)
-- [AI receptionists that work with CDK Global: 4 compared by monthly bill](answers/ai-receptionist-that-works-with-cdk-global.md)
+- [AI receptionists that work with CDK Global: 5 compared by monthly bill](answers/ai-receptionist-that-works-with-cdk-global.md)
+- [AI receptionists that work with Tekion: 3 compared by monthly bill](answers/ai-receptionist-that-works-with-tekion.md)
+- [AI receptionists that work with Dealertrack: 3 compared by monthly bill](answers/ai-receptionist-that-works-with-dealertrack.md)
 - [AI receptionists that work with AppFolio: 9 compared by monthly bill](answers/ai-receptionist-that-works-with-appfolio.md)
 - [AI receptionists that work with Buildium: 11 compared by monthly bill](answers/ai-receptionist-that-works-with-buildium.md)
 - [AI receptionists that work with Yardi: 7 compared by monthly bill](answers/ai-receptionist-that-works-with-yardi.md)
@@ -364,20 +423,20 @@ The last column is the 2am test for the trades whose calls include emergencies: 
 - [AI receptionists that work with Rentvine: 3 compared by monthly bill](answers/ai-receptionist-that-works-with-rentvine.md)
 - [AI receptionists that work with Follow Up Boss: 24 compared by monthly bill](answers/ai-receptionist-that-works-with-follow-up-boss.md)
 - [AI receptionists that work with kvCORE: 7 compared by monthly bill](answers/ai-receptionist-that-works-with-kvcore.md)
-- [AI receptionists that work with OpenTable: 20 compared by monthly bill](answers/ai-receptionist-that-works-with-opentable.md)
+- [AI receptionists that work with OpenTable: 21 compared by monthly bill](answers/ai-receptionist-that-works-with-opentable.md)
 - [AI receptionists that work with Resy: 10 compared by monthly bill](answers/ai-receptionist-that-works-with-resy.md)
 - [AI receptionists that work with Toast: 19 compared by monthly bill](answers/ai-receptionist-that-works-with-toast.md)
-- [AI receptionists that work with Square: 50 compared by monthly bill](answers/ai-receptionist-that-works-with-square.md)
-- [AI receptionists that work with SevenRooms: 12 compared by monthly bill](answers/ai-receptionist-that-works-with-sevenrooms.md)
-- [AI receptionists that work with Clover: 16 compared by monthly bill](answers/ai-receptionist-that-works-with-clover.md)
+- [AI receptionists that work with Square: 52 compared by monthly bill](answers/ai-receptionist-that-works-with-square.md)
+- [AI receptionists that work with SevenRooms: 13 compared by monthly bill](answers/ai-receptionist-that-works-with-sevenrooms.md)
+- [AI receptionists that work with Clover: 17 compared by monthly bill](answers/ai-receptionist-that-works-with-clover.md)
 - [AI receptionists that work with SpotOn: 5 compared by monthly bill](answers/ai-receptionist-that-works-with-spoton.md)
 - [AI receptionists that work with Aloha (NCR Voyix): 7 compared by monthly bill](answers/ai-receptionist-that-works-with-aloha.md)
 - [AI receptionists that work with Tock: 4 compared by monthly bill](answers/ai-receptionist-that-works-with-tock.md)
-- [AI receptionists that work with Google Calendar: 140 compared by monthly bill](answers/ai-receptionist-that-works-with-google-calendar.md)
-- [AI receptionists that work with Microsoft Outlook: 79 compared by monthly bill](answers/ai-receptionist-that-works-with-outlook.md)
-- [AI receptionists that work with Calendly: 80 compared by monthly bill](answers/ai-receptionist-that-works-with-calendly.md)
-- [AI receptionists that work with Cal.com: 38 compared by monthly bill](answers/ai-receptionist-that-works-with-cal-com.md)
-- [AI receptionists that work with Acuity Scheduling: 28 compared by monthly bill](answers/ai-receptionist-that-works-with-acuity-scheduling.md)
+- [AI receptionists that work with Google Calendar: 148 compared by monthly bill](answers/ai-receptionist-that-works-with-google-calendar.md)
+- [AI receptionists that work with Microsoft Outlook: 84 compared by monthly bill](answers/ai-receptionist-that-works-with-outlook.md)
+- [AI receptionists that work with Calendly: 84 compared by monthly bill](answers/ai-receptionist-that-works-with-calendly.md)
+- [AI receptionists that work with Cal.com: 44 compared by monthly bill](answers/ai-receptionist-that-works-with-cal-com.md)
+- [AI receptionists that work with Acuity Scheduling: 29 compared by monthly bill](answers/ai-receptionist-that-works-with-acuity-scheduling.md)
 - [AI receptionists that work with YouCanBookMe: 3 compared by monthly bill](answers/ai-receptionist-that-works-with-youcanbookme.md)
 - [AI receptionists that work with SimplyBook.me: 5 compared by monthly bill](answers/ai-receptionist-that-works-with-simplybook-me.md)
 - [AI receptionists that work with Setmore: 16 compared by monthly bill](answers/ai-receptionist-that-works-with-setmore.md)
@@ -387,7 +446,7 @@ The last column is the 2am test for the trades whose calls include emergencies: 
 - [AI receptionists that work with QuickBooks: 19 compared by monthly bill](answers/ai-receptionist-that-works-with-quickbooks.md)
 - [AI receptionists that work with Timely: 3 compared by monthly bill](answers/ai-receptionist-that-works-with-timely.md)
 - [AI receptionists that work with LiveChat: 3 compared by monthly bill](answers/ai-receptionist-that-works-with-livechat.md)
-- [AI receptionists that work with Tripleseat: 6 compared by monthly bill](answers/ai-receptionist-that-works-with-tripleseat.md)
+- [AI receptionists that work with Tripleseat: 7 compared by monthly bill](answers/ai-receptionist-that-works-with-tripleseat.md)
 - [AI receptionists that work with CompanyCam: 9 compared by monthly bill](answers/ai-receptionist-that-works-with-companycam.md)
 - [AI receptionists that work with JobTread: 3 compared by monthly bill](answers/ai-receptionist-that-works-with-jobtread.md)
 - [AI receptionists that work with WhatConverts: 4 compared by monthly bill](answers/ai-receptionist-that-works-with-whatconverts.md)
@@ -395,25 +454,25 @@ The last column is the 2am test for the trades whose calls include emergencies: 
 - [AI receptionists that work with Roofr: 4 compared by monthly bill](answers/ai-receptionist-that-works-with-roofr.md)
 - [AI receptionists that work with TouchBistro: 3 compared by monthly bill](answers/ai-receptionist-that-works-with-touchbistro.md)
 - [AI receptionists that work with SkyTab: 3 compared by monthly bill](answers/ai-receptionist-that-works-with-skytab.md)
-- [AI receptionists that work with Cloudbeds: 7 compared by monthly bill](answers/ai-receptionist-that-works-with-cloudbeds.md)
+- [AI receptionists that work with Cloudbeds: 8 compared by monthly bill](answers/ai-receptionist-that-works-with-cloudbeds.md)
 - [AI receptionists that work with Mews: 5 compared by monthly bill](answers/ai-receptionist-that-works-with-mews.md)
 - [AI receptionists that work with Oracle OPERA: 5 compared by monthly bill](answers/ai-receptionist-that-works-with-opera.md)
-- [AI receptionists that work with Guesty: 3 compared by monthly bill](answers/ai-receptionist-that-works-with-guesty.md)
+- [AI receptionists that work with Guesty: 4 compared by monthly bill](answers/ai-receptionist-that-works-with-guesty.md)
 - [AI receptionists that work with ClickUp: 14 compared by monthly bill](answers/ai-receptionist-that-works-with-clickup.md)
 - [AI receptionists that work with monday.com: 11 compared by monthly bill](answers/ai-receptionist-that-works-with-monday-com.md)
-- [AI receptionists that work with Shopify: 15 compared by monthly bill](answers/ai-receptionist-that-works-with-shopify.md)
-- [AI receptionists that work with HubSpot: 108 compared by monthly bill](answers/ai-receptionist-that-works-with-hubspot.md)
-- [AI receptionists that work with Salesforce: 89 compared by monthly bill](answers/ai-receptionist-that-works-with-salesforce.md)
-- [AI receptionists that work with GoHighLevel: 62 compared by monthly bill](answers/ai-receptionist-that-works-with-gohighlevel.md)
-- [AI receptionists that work with Zoho CRM: 56 compared by monthly bill](answers/ai-receptionist-that-works-with-zoho-crm.md)
-- [AI receptionists that work with Pipedrive: 60 compared by monthly bill](answers/ai-receptionist-that-works-with-pipedrive.md)
+- [AI receptionists that work with Shopify: 17 compared by monthly bill](answers/ai-receptionist-that-works-with-shopify.md)
+- [AI receptionists that work with HubSpot: 116 compared by monthly bill](answers/ai-receptionist-that-works-with-hubspot.md)
+- [AI receptionists that work with Salesforce: 94 compared by monthly bill](answers/ai-receptionist-that-works-with-salesforce.md)
+- [AI receptionists that work with GoHighLevel: 66 compared by monthly bill](answers/ai-receptionist-that-works-with-gohighlevel.md)
+- [AI receptionists that work with Zoho CRM: 62 compared by monthly bill](answers/ai-receptionist-that-works-with-zoho-crm.md)
+- [AI receptionists that work with Pipedrive: 64 compared by monthly bill](answers/ai-receptionist-that-works-with-pipedrive.md)
 - [AI receptionists that work with Close: 18 compared by monthly bill](answers/ai-receptionist-that-works-with-close.md)
 - [AI receptionists that work with Copper: 18 compared by monthly bill](answers/ai-receptionist-that-works-with-copper.md)
-- [AI receptionists that work with Keap: 22 compared by monthly bill](answers/ai-receptionist-that-works-with-keap.md)
-- [AI receptionists that work with Zendesk: 46 compared by monthly bill](answers/ai-receptionist-that-works-with-zendesk.md)
-- [AI receptionists that work with Slack: 75 compared by monthly bill](answers/ai-receptionist-that-works-with-slack.md)
-- [AI receptionists that work with Zapier: 114 compared by monthly bill](answers/ai-receptionist-that-works-with-zapier.md)
-- [AI receptionists that work with Make: 45 compared by monthly bill](answers/ai-receptionist-that-works-with-make.md)
+- [AI receptionists that work with Keap: 23 compared by monthly bill](answers/ai-receptionist-that-works-with-keap.md)
+- [AI receptionists that work with Zendesk: 47 compared by monthly bill](answers/ai-receptionist-that-works-with-zendesk.md)
+- [AI receptionists that work with Slack: 76 compared by monthly bill](answers/ai-receptionist-that-works-with-slack.md)
+- [AI receptionists that work with Zapier: 119 compared by monthly bill](answers/ai-receptionist-that-works-with-zapier.md)
+- [AI receptionists that work with Make: 46 compared by monthly bill](answers/ai-receptionist-that-works-with-make.md)
 - [AI receptionists that work with n8n: 26 compared by monthly bill](answers/ai-receptionist-that-works-with-n8n.md)
 - [AI receptionists that work with Google Sheets: 54 compared by monthly bill](answers/ai-receptionist-that-works-with-google-sheets.md)
 
@@ -430,8 +489,8 @@ What to check and what each option costs for one trade, written on these files (
 - [Best After-Hours and 2am Emergency AI Receptionists for Plumbers, HVAC and Roofers: Live Transfers and Real Monthly Costs](https://aireceptionists.cc/blog/best-after-hours-and-2am-ai-receptionist-2026)
 - [Best AI Receptionist and Answering Service for HVAC Companies (2027): Real Bills, 2am No-Heat Calls, ServiceTitan Booking](https://aireceptionists.cc/blog/best-ai-receptionist-for-hvac)
 - [Best AI Receptionist and Answering Service for Plumbers (2027): Burst-Pipe Calls, Dispatch Fees, Real Bills](https://aireceptionists.cc/blog/best-ai-receptionist-for-plumbers)
-- [Best AI Receptionist for Dental Offices and Med Spas (2027): HIPAA, Booking Software and Real Prices](https://aireceptionists.cc/blog/best-ai-receptionist-for-dental-and-med-spas-2026)
 - [Best AI Receptionist for Dental Offices (2027): HIPAA BAAs, Dentrix and Open Dental Booking, Real Monthly Bills](https://aireceptionists.cc/blog/best-ai-receptionist-for-dental-offices)
+- [Best AI Receptionist for Dental Offices and Med Spas (2027): HIPAA, Booking Software and Real Prices](https://aireceptionists.cc/blog/best-ai-receptionist-for-dental-and-med-spas-2026)
 - [Best AI Receptionist for HVAC, Plumbing and Roofing Contractors (2027): 2am Emergencies, ServiceTitan and Real Prices](https://aireceptionists.cc/blog/best-ai-receptionist-for-hvac-plumbing-roofing-2026)
 - [Best AI Receptionist for Law Firms: Intake Into Clio, Conflict Screening, Long Intake Calls and Real Monthly Bills](https://aireceptionists.cc/blog/best-ai-receptionist-for-law-firms-2026)
 - [Best AI Receptionist for Med Spas (2027): Consults Booked Into Boulevard, Zenoti or Vagaro, BAAs and Real Prices](https://aireceptionists.cc/blog/best-ai-receptionist-for-med-spas)
@@ -449,23 +508,25 @@ Each product's plans, what a month costs at your call volume, the trades and sys
 | [9th Island AI (Nova)](https://aireceptionists.cc/receptionists/9th-island-ai) | AI receptionist | [$500/month](prices/how-much-does-9th-island-ai-cost.md) | 2026-12-24 |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | AI + human receptionists | [$164/month](prices/how-much-does-abby-connect-cost.md) | 2026-12-22 |
 | [Adit](https://aireceptionists.cc/receptionists/adit) | Built into practice software | [on request](prices/how-much-does-adit-cost.md) | 2026-11-30 |
+| [Aeva AI](https://aireceptionists.cc/receptionists/aeva) | AI receptionist | [$97/month](prices/how-much-does-aeva-cost.md) | 2026-12-27 |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | AI receptionist | [$109/month](prices/how-much-does-agentzap-cost.md) | 2026-12-01 |
 | [AI Phone 360](https://aireceptionists.cc/receptionists/ai-phone-360) | AI receptionist | [$19.99/month](prices/how-much-does-ai-phone-360-cost.md) | 2026-12-21 |
 | [AI Recepts](https://aireceptionists.cc/receptionists/ai-recepts) | AI receptionist | [$69/month](prices/how-much-does-ai-recepts-cost.md) | 2026-12-21 |
 | [AI-Receptionist.com](https://aireceptionists.cc/receptionists/ai-receptionist-com) | AI receptionist | [$14/month](prices/how-much-does-ai-receptionist-com-cost.md) | 2026-12-23 |
-| [Aida](https://aireceptionists.cc/receptionists/aida) | AI receptionist | [$350/month](prices/how-much-does-aida-cost.md) | 2026-12-24 |
-| [Aira](https://aireceptionists.cc/receptionists/aira) | AI receptionist | [$24.95/month](prices/how-much-does-aira-cost.md) | 2026-12-08 |
+| [Aida](https://aireceptionists.cc/receptionists/aida) | AI receptionist | [$450/month](prices/how-much-does-aida-cost.md) | 2026-12-27 |
+| [Aira](https://aireceptionists.cc/receptionists/aira) | AI receptionist | [$24.95/month](prices/how-much-does-aira-cost.md) | 2026-12-23 |
 | [Aircall AI Receptionist](https://aireceptionists.cc/receptionists/aircall) | Phone system with AI add-on | [$99/month](prices/how-much-does-aircall-cost.md) | 2026-12-22 |
 | [Alayic](https://aireceptionists.cc/receptionists/alayic) | AI receptionist | [$3/month](prices/how-much-does-alayic-cost.md) | 2026-12-12 |
 | [Alert Communications](https://aireceptionists.cc/receptionists/alert-communications) | AI + human receptionists | [$240/month](prices/how-much-does-alert-communications-cost.md) | 2026-12-08 |
 | [Alivo](https://aireceptionists.cc/receptionists/alivo) | AI receptionist | [on request](prices/how-much-does-alivo-cost.md) | 2026-12-20 |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | Phone system with AI add-on | [$90/month](prices/how-much-does-allo-cost.md) | 2026-12-22 |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | Phone system with AI add-on | [$90/month](prices/how-much-does-allo-cost.md) | 2026-12-23 |
 | [Aloware](https://aireceptionists.cc/receptionists/aloware) | Phone system with AI add-on | [$449/month](prices/how-much-does-aloware-cost.md) | 2026-12-24 |
 | [AnswerConnect](https://aireceptionists.cc/receptionists/answerconnect) | Live answering service | [on request](prices/how-much-does-answerconnect-cost.md) | 2026-11-30 |
 | [AnswerFirst](https://aireceptionists.cc/receptionists/answerfirst) | Live answering service | [$30/month](prices/how-much-does-answerfirst-cost.md) | 2026-12-08 |
 | [AnswerForce](https://aireceptionists.cc/receptionists/answerforce) | Live answering service | [on request](prices/how-much-does-answerforce-cost.md) | 2026-12-08 |
 | [Answering Agent](https://aireceptionists.cc/receptionists/answering-agent) | AI receptionist | [$249/month](prices/how-much-does-answering-agent-cost.md) | 2026-12-24 |
 | [Answering Legal](https://aireceptionists.cc/receptionists/answering-legal) | Live answering service | [on request](prices/how-much-does-answering-legal-cost.md) | 2026-12-24 |
+| [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) | AI receptionist | [$39.99/month](prices/how-much-does-answering-machine-ai-cost.md) | 2026-12-27 |
 | [Answering Service Care](https://aireceptionists.cc/receptionists/answering-service-care) | AI + human receptionists | [$25/month](prices/how-much-does-answering-service-care-cost.md) | 2026-12-24 |
 | [AnswerNet](https://aireceptionists.cc/receptionists/answernet) | AI + human receptionists | [on request](prices/how-much-does-answernet-cost.md) | 2026-12-08 |
 | [Answrr](https://aireceptionists.cc/receptionists/answrr) | AI receptionist | [$49/month](prices/how-much-does-answrr-cost.md) | 2026-12-01 |
@@ -477,8 +538,9 @@ Each product's plans, what a month costs at your call volume, the trades and sys
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | AI receptionist | [$49/month](prices/how-much-does-automatenexus-voice-cost.md) | 2026-12-23 |
 | [AutoRev](https://aireceptionists.cc/receptionists/autorev) | AI receptionist | [on request](prices/how-much-does-autorev-cost.md) | 2026-12-24 |
 | [Avoca](https://aireceptionists.cc/receptionists/avoca) | AI + human receptionists | [on request](prices/how-much-does-avoca-cost.md) | 2026-11-30 |
+| [Balaay](https://aireceptionists.cc/receptionists/balaay) | AI receptionist | [$29/month](prices/how-much-does-balaay-cost.md) | 2026-12-27 |
 | [BarberReceptionist](https://aireceptionists.cc/receptionists/barberreceptionist) | AI receptionist | [$39/month](prices/how-much-does-barberreceptionist-cost.md) | 2026-12-24 |
-| [BarkReply](https://aireceptionists.cc/receptionists/barkreply) | AI receptionist | [$99/month](prices/how-much-does-barkreply-cost.md) | 2026-12-22 |
+| [BarkReply](https://aireceptionists.cc/receptionists/barkreply) | AI receptionist | [$99/month](prices/how-much-does-barkreply-cost.md) | 2026-12-23 |
 | [Beside](https://aireceptionists.cc/receptionists/beside) | Phone system with AI add-on | [$199/month](prices/how-much-does-beside-cost.md) | 2026-12-24 |
 | [Bigly Sales](https://aireceptionists.cc/receptionists/bigly-sales) | AI receptionist | [$99/month](prices/how-much-does-bigly-sales-cost.md) | 2026-12-23 |
 | [Bland AI](https://aireceptionists.cc/receptionists/bland-ai) | Build-your-own voice agent | [no monthly fee, billed per use](prices/how-much-does-bland-ai-cost.md) | 2026-12-24 |
@@ -488,20 +550,26 @@ Each product's plans, what a month costs at your call volume, the trades and sys
 | [Boulevard AI Receptionist](https://aireceptionists.cc/receptionists/boulevard) | Built into practice software | [$149/month on top of its base plan](prices/how-much-does-boulevard-cost.md) | 2026-12-01 |
 | [Broccoli AI](https://aireceptionists.cc/receptionists/broccoli-ai) | AI + human receptionists | [on request](prices/how-much-does-broccoli-ai-cost.md) | 2026-12-24 |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | AI receptionist | [$289/month](prices/how-much-does-buzzwisely-cost.md) | 2026-12-11 |
+| [Caddy](https://aireceptionists.cc/receptionists/caddy) | AI receptionist | [$19.99/month](prices/how-much-does-caddy-cost.md) | 2026-12-27 |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | AI receptionist | [$45/month](prices/how-much-does-callagentai-cost.md) | 2026-12-08 |
 | [Call Crew](https://aireceptionists.cc/receptionists/call-crew) | AI receptionist | [$497/month](prices/how-much-does-call-crew-cost.md) | 2026-12-24 |
 | [Callbook](https://aireceptionists.cc/receptionists/callbook) | AI receptionist | [$149/month](prices/how-much-does-callbook-cost.md) | 2026-12-23 |
+| [Callers AI](https://aireceptionists.cc/receptionists/callers-ai) | Build-your-own voice agent | [$0.16/minute](prices/how-much-does-callers-ai-cost.md) | 2026-12-27 |
+| [CallFluent AI](https://aireceptionists.cc/receptionists/callfluent-ai) | AI receptionist | [$37/month](prices/how-much-does-callfluent-ai-cost.md) | 2026-12-27 |
 | [CallPad](https://aireceptionists.cc/receptionists/callpad) | AI receptionist | [$150/month](prices/how-much-does-callpad-cost.md) | 2026-12-24 |
 | [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | AI receptionist | [$95/month](prices/how-much-does-callrail-cost.md) | 2026-12-25 |
+| [CallSara](https://aireceptionists.cc/receptionists/callsara) | AI receptionist | [on request](prices/how-much-does-callsara-cost.md) | 2026-12-27 |
 | [CallSetter AI](https://aireceptionists.cc/receptionists/callsetter-ai) | AI receptionist | [$497/month](prices/how-much-does-callsetter-ai-cost.md) | 2026-12-23 |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | AI receptionist | [$19/month](prices/how-much-does-callsphere-cost.md) | 2026-12-23 |
 | [Canary Technologies](https://aireceptionists.cc/receptionists/canary) | Built into practice software | [on request](prices/how-much-does-canary-cost.md) | 2026-12-24 |
+| [Captivite](https://aireceptionists.cc/receptionists/captivite) | AI receptionist | [$159/month](prices/how-much-does-captivite-cost.md) | 2026-12-27 |
 | [Carly](https://aireceptionists.cc/receptionists/carly) | Phone system with AI add-on | [$35/month](prices/how-much-does-carly-cost.md) | 2026-12-24 |
 | [CaseGen.ai](https://aireceptionists.cc/receptionists/casegen-ai) | AI receptionist | [on request](prices/how-much-does-casegen-ai-cost.md) | 2026-12-20 |
 | [Certus AI](https://aireceptionists.cc/receptionists/certus) | AI receptionist | [on request](prices/how-much-does-certus-cost.md) | 2026-12-24 |
 | [Clara](https://aireceptionists.cc/receptionists/clara) | AI receptionist | [$39.99/month](prices/how-much-does-clara-cost.md) | 2026-12-22 |
 | [Clerx](https://aireceptionists.cc/receptionists/clerx) | AI receptionist | [on request](prices/how-much-does-clerx-cost.md) | 2026-11-30 |
 | [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) | Phone system with AI add-on | [$99/month](prices/how-much-does-cloudtalk-cost.md) | 2026-12-24 |
+| [Conduit AI](https://aireceptionists.cc/receptionists/conduit-ai) | AI receptionist | [on request](prices/how-much-does-conduit-ai-cost.md) | 2026-12-27 |
 | [Consio](https://aireceptionists.cc/receptionists/consio) | AI receptionist | [$30/month](prices/how-much-does-consio-cost.md) | 2026-12-22 |
 | [ConverseNow](https://aireceptionists.cc/receptionists/conversenow) | AI receptionist | [on request](prices/how-much-does-conversenow-cost.md) | 2026-12-08 |
 | [Convocore](https://aireceptionists.cc/receptionists/convocore) | Build-your-own voice agent | [$99/month](prices/how-much-does-convocore-cost.md) | 2026-12-24 |
@@ -526,7 +594,7 @@ Each product's plans, what a month costs at your call volume, the trades and sys
 | [FieldCamp](https://aireceptionists.cc/receptionists/fieldcamp) | Built into practice software | [on request](prices/how-much-does-fieldcamp-cost.md) | 2026-12-20 |
 | [FixCall AI](https://aireceptionists.cc/receptionists/fixcall-ai) | AI receptionist | [$279/month](prices/how-much-does-fixcall-ai-cost.md) | 2026-12-24 |
 | [FlowHealth](https://aireceptionists.cc/receptionists/flowhealth) | AI receptionist | [on request](prices/how-much-does-flowhealth-cost.md) | 2026-12-24 |
-| [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | AI receptionist | [$99/month](prices/how-much-does-frontivo-cost.md) | 2026-12-13 |
+| [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | AI receptionist | [$99/month](prices/how-much-does-frontivo-cost.md) | 2026-12-23 |
 | [FuneralWiseAI](https://aireceptionists.cc/receptionists/funeralwiseai) | AI receptionist | [$195/month](prices/how-much-does-funeralwiseai-cost.md) | 2026-12-24 |
 | [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | AI receptionist | [$200/month](prices/how-much-does-futuro-cost.md) | 2026-12-24 |
 | [Gail](https://aireceptionists.cc/receptionists/gail) | AI receptionist | [$425/month](prices/how-much-does-gail-cost.md) | 2026-12-24 |
@@ -534,7 +602,7 @@ Each product's plans, what a month costs at your call volume, the trades and sys
 | [GlobCall](https://aireceptionists.cc/receptionists/globcall) | Phone system with AI add-on | [$99/month](prices/how-much-does-globcall-cost.md) | 2026-12-24 |
 | [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | AI + human receptionists | [no monthly fee, billed per use](prices/how-much-does-go-answer-cost.md) | 2026-12-08 |
 | [Goodcall](https://aireceptionists.cc/receptionists/goodcall) | Build-your-own voice agent | [$79/month](prices/how-much-does-goodcall-cost.md) | 2026-12-23 |
-| [GoTo Connect AI Receptionist](https://aireceptionists.cc/receptionists/goto-connect) | Phone system with AI add-on | [on request](prices/how-much-does-goto-connect-cost.md) | 2026-12-01 |
+| [GoTo Connect AI Receptionist](https://aireceptionists.cc/receptionists/goto-connect) | Phone system with AI add-on | [on request](prices/how-much-does-goto-connect-cost.md) | 2026-12-24 |
 | [Grasshopper](https://aireceptionists.cc/receptionists/grasshopper) | Phone system with AI add-on | [$18/month](prices/how-much-does-grasshopper-cost.md) | 2026-12-08 |
 | [Groomify](https://aireceptionists.cc/receptionists/groomify) | Built into practice software | [$148/month](prices/how-much-does-groomify-cost.md) | 2026-12-24 |
 | [GuardianVets](https://aireceptionists.cc/receptionists/guardianvets) | AI + human receptionists | [on request](prices/how-much-does-guardianvets-cost.md) | 2026-12-24 |
@@ -542,24 +610,28 @@ Each product's plans, what a month costs at your call volume, the trades and sys
 | [Hatch](https://aireceptionists.cc/receptionists/hatch) | AI receptionist | [on request](prices/how-much-does-hatch-cost.md) | 2026-12-23 |
 | [Haven](https://aireceptionists.cc/receptionists/haven) | AI receptionist | [on request](prices/how-much-does-haven-cost.md) | 2026-12-24 |
 | [Hazel](https://aireceptionists.cc/receptionists/hazel) | AI receptionist | [$49/month](prices/how-much-does-hazel-cost.md) | 2026-12-24 |
+| [Hello Gubby](https://aireceptionists.cc/receptionists/hello-gubby) | AI receptionist | [$99/month](prices/how-much-does-hello-gubby-cost.md) | 2026-12-27 |
 | [Hello Patient](https://aireceptionists.cc/receptionists/hello-patient) | AI receptionist | [on request](prices/how-much-does-hello-patient-cost.md) | 2026-12-08 |
 | [HelloCounsel](https://aireceptionists.cc/receptionists/hellocounsel) | AI receptionist | [on request](prices/how-much-does-hellocounsel-cost.md) | 2026-12-24 |
 | [HelloSetter](https://aireceptionists.cc/receptionists/hellosetter) | AI receptionist | [$297/month](prices/how-much-does-hellosetter-cost.md) | 2026-12-24 |
 | [Hey Truffle](https://aireceptionists.cc/receptionists/hey-truffle) | AI receptionist | [$199/month](prices/how-much-does-hey-truffle-cost.md) | 2026-12-24 |
 | [Heyhotel AI](https://aireceptionists.cc/receptionists/heyhotel) | AI receptionist | [on request](prices/how-much-does-heyhotel-cost.md) | 2026-12-24 |
 | [Heyy](https://aireceptionists.cc/receptionists/heyy) | AI receptionist | [$299/month](prices/how-much-does-heyy-cost.md) | 2026-12-05 |
+| [HiFi by Hiya](https://aireceptionists.cc/receptionists/hiya-hifi) | AI receptionist | [$20/month](prices/how-much-does-hiya-hifi-cost.md) | 2026-12-27 |
 | [Hostie AI](https://aireceptionists.cc/receptionists/hostie-ai) | AI receptionist | [$199/month](prices/how-much-does-hostie-ai-cost.md) | 2026-12-08 |
 | [Housecall Pro CSR AI](https://aireceptionists.cc/receptionists/housecall-pro) | Built into practice software | [on request](prices/how-much-does-housecall-pro-cost.md) | 2026-11-30 |
 | [HuemanAI](https://aireceptionists.cc/receptionists/huemanai) | Built into practice software | [on request](prices/how-much-does-huemanai-cost.md) | 2026-12-24 |
 | [InstantResponse.AI](https://aireceptionists.cc/receptionists/instantresponse-ai) | AI receptionist | [$99/month](prices/how-much-does-instantresponse-ai-cost.md) | 2026-12-21 |
 | [Intercom Fin Voice](https://aireceptionists.cc/receptionists/intercom) | AI receptionist | [$39/month](prices/how-much-does-intercom-cost.md) | 2026-12-22 |
+| [Intermedia Unite](https://aireceptionists.cc/receptionists/intermedia-unite) | Phone system with AI add-on | [$27.99/month](prices/how-much-does-intermedia-unite-cost.md) | 2026-12-27 |
 | [Introva AI](https://aireceptionists.cc/receptionists/introva) | AI receptionist | [on request](prices/how-much-does-introva-cost.md) | 2026-12-24 |
-| [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) | AI receptionist | [$39/month](prices/how-much-does-ionos-ai-receptionist-cost.md) | 2026-12-01 |
+| [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) | AI receptionist | [$39/month](prices/how-much-does-ionos-ai-receptionist-cost.md) | 2026-12-23 |
 | [iZee AI](https://aireceptionists.cc/receptionists/izee-ai) | AI receptionist | [$49/month](prices/how-much-does-izee-ai-cost.md) | 2026-12-21 |
 | [Jobber Receptionist](https://aireceptionists.cc/receptionists/jobber-receptionist) | Built into practice software | [$148/month](prices/how-much-does-jobber-receptionist-cost.md) | 2026-12-23 |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | AI receptionist | [$49/month](prices/how-much-does-jodie-cost.md) | 2026-12-25 |
+| [Johnni AI](https://aireceptionists.cc/receptionists/johnni-ai) | AI receptionist | [$91/month](prices/how-much-does-johnni-ai-cost.md) | 2026-12-27 |
 | [Juryo](https://aireceptionists.cc/receptionists/juryo) | AI receptionist | [on request](prices/how-much-does-juryo-cost.md) | 2026-12-24 |
-| [JustCall](https://aireceptionists.cc/receptionists/justcall) | Phone system with AI add-on | [$0.99/minute](prices/how-much-does-justcall-cost.md) | 2026-11-30 |
+| [JustCall](https://aireceptionists.cc/receptionists/justcall) | Phone system with AI add-on | [on request](prices/how-much-does-justcall-cost.md) | 2026-11-30 |
 | [Kate by Markate](https://aireceptionists.cc/receptionists/markate-kate) | Built into practice software | [$49.95/month](prices/how-much-does-markate-kate-cost.md) | 2026-12-08 |
 | [Kea](https://aireceptionists.cc/receptionists/kea) | AI receptionist | [on request](prices/how-much-does-kea-cost.md) | 2026-12-08 |
 | [Keepdesk](https://aireceptionists.cc/receptionists/keepdesk) | AI receptionist | [$149/month](prices/how-much-does-keepdesk-cost.md) | 2026-12-24 |
@@ -574,21 +646,23 @@ Each product's plans, what a month costs at your call volume, the trades and sys
 | [Lexidesk](https://aireceptionists.cc/receptionists/lexidesk) | AI receptionist | [on request](prices/how-much-does-lexidesk-cost.md) | 2026-12-08 |
 | [Lindy](https://aireceptionists.cc/receptionists/lindy) | AI receptionist | [$49.99/month](prices/how-much-does-lindy-cost.md) | 2026-12-08 |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | AI receptionist | [$185/month](prices/how-much-does-lippy-cost.md) | 2026-12-20 |
-| [LobbyStack](https://aireceptionists.cc/receptionists/lobbystack) | AI receptionist | [$30/month](prices/how-much-does-lobbystack-cost.md) | 2026-12-22 |
+| [LobbyStack](https://aireceptionists.cc/receptionists/lobbystack) | AI receptionist | [$30/month](prices/how-much-does-lobbystack-cost.md) | 2026-12-23 |
 | [Local Call AI](https://aireceptionists.cc/receptionists/local-call-ai) | AI receptionist | [$297/month](prices/how-much-does-local-call-ai-cost.md) | 2026-11-30 |
-| [Loman AI](https://aireceptionists.cc/receptionists/loman-ai) | AI receptionist | [on request](prices/how-much-does-loman-ai-cost.md) | 2026-12-01 |
+| [Loman AI](https://aireceptionists.cc/receptionists/loman-ai) | AI receptionist | [on request](prices/how-much-does-loman-ai-cost.md) | 2026-12-23 |
 | [Lucent](https://aireceptionists.cc/receptionists/lucent) | AI receptionist | [on request](prices/how-much-does-lucent-cost.md) | 2026-12-08 |
 | [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) | AI receptionist | [$139/month](prices/how-much-does-lucrovox-cost.md) | 2026-12-11 |
 | [Luma Health](https://aireceptionists.cc/receptionists/luma-health) | Built into practice software | [on request](prices/how-much-does-luma-health-cost.md) | 2026-12-24 |
 | [LumiTalk](https://aireceptionists.cc/receptionists/lumitalk) | AI receptionist | [on request](prices/how-much-does-lumitalk-cost.md) | 2026-12-20 |
 | [MairyAI](https://aireceptionists.cc/receptionists/mairyai) | AI receptionist | [$199/month](prices/how-much-does-mairyai-cost.md) | 2026-12-23 |
+| [Mango Voice](https://aireceptionists.cc/receptionists/mango-voice) | Phone system with AI add-on | [$419/month](prices/how-much-does-mango-voice-cost.md) | 2026-12-27 |
 | [Mangomint Mira](https://aireceptionists.cc/receptionists/mangomint) | Built into practice software | [$500/month](prices/how-much-does-mangomint-cost.md) | 2026-12-01 |
 | [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) | Live answering service | [$49/month](prices/how-much-does-map-communications-cost.md) | 2026-12-08 |
 | [Maple](https://aireceptionists.cc/receptionists/maple) | AI receptionist | [$150/month](prices/how-much-does-maple-cost.md) | 2026-12-11 |
 | [MapleVoice](https://aireceptionists.cc/receptionists/maplevoice) | AI receptionist | [$199/month](prices/how-much-does-maplevoice-cost.md) | 2026-12-24 |
-| [Marblism](https://aireceptionists.cc/receptionists/marblism) | AI receptionist | [$44/month](prices/how-much-does-marblism-cost.md) | 2026-12-22 |
-| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | AI receptionist | [$49/month](prices/how-much-does-marlie-ai-cost.md) | 2026-12-01 |
+| [Marblism](https://aireceptionists.cc/receptionists/marblism) | AI receptionist | [$44/month](prices/how-much-does-marblism-cost.md) | 2026-12-23 |
+| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | AI receptionist | [$49/month](prices/how-much-does-marlie-ai-cost.md) | 2026-12-23 |
 | [MasalaVoice](https://aireceptionists.cc/receptionists/masalavoice) | AI receptionist | [$99/month](prices/how-much-does-masalavoice-cost.md) | 2026-12-24 |
+| [Matador AI](https://aireceptionists.cc/receptionists/matador-ai) | AI receptionist | [on request](prices/how-much-does-matador-ai-cost.md) | 2026-12-27 |
 | [MedPhone](https://aireceptionists.cc/receptionists/medphone) | AI receptionist | [$150/month](prices/how-much-does-medphone-cost.md) | 2026-12-24 |
 | [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | AI receptionist | [$299/month](prices/how-much-does-medreception-ai-cost.md) | 2026-12-24 |
 | [Merrows](https://aireceptionists.cc/receptionists/merrows) | AI receptionist | [$148/month](prices/how-much-does-merrows-cost.md) | 2026-12-07 |
@@ -596,16 +670,18 @@ Each product's plans, what a month costs at your call volume, the trades and sys
 | [Missional Agents](https://aireceptionists.cc/receptionists/missional-agents) | AI receptionist | [$249/month](prices/how-much-does-missional-agents-cost.md) | 2026-12-24 |
 | [Mitra](https://aireceptionists.cc/receptionists/mitra) | AI receptionist | [$30/month](prices/how-much-does-mitra-cost.md) | 2026-12-24 |
 | [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) | AI + human receptionists | [$99/month](prices/how-much-does-moneypenny-cost.md) | 2026-12-08 |
-| [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | AI receptionist | [$5/month](prices/how-much-does-moosecrm-cost.md) | 2026-12-22 |
+| [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | AI receptionist | [$5/month](prices/how-much-does-moosecrm-cost.md) | 2026-12-23 |
 | [motel4](https://aireceptionists.cc/receptionists/motel4) | AI receptionist | [$149/month](prices/how-much-does-motel4-cost.md) | 2026-12-24 |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | AI receptionist | [$99/month](prices/how-much-does-my-ai-front-desk-cost.md) | 2026-11-30 |
 | [Netic](https://aireceptionists.cc/receptionists/netic) | AI receptionist | [on request](prices/how-much-does-netic-cost.md) | 2026-12-08 |
 | [NeverClosed.AI](https://aireceptionists.cc/receptionists/neverclosed-ai) | AI receptionist | [$250/month](prices/how-much-does-neverclosed-ai-cost.md) | 2026-12-21 |
 | [Newo.ai](https://aireceptionists.cc/receptionists/newo-ai) | AI receptionist | [no monthly fee, billed per use](prices/how-much-does-newo-ai-cost.md) | 2026-12-24 |
 | [Nexa Receptionists](https://aireceptionists.cc/receptionists/nexa) | AI + human receptionists | [on request](prices/how-much-does-nexa-cost.md) | 2026-12-08 |
-| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | Phone system with AI add-on | [no monthly fee, billed per use](prices/how-much-does-nextiva-cost.md) | 2026-12-24 |
-| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | AI receptionist | [$199/month](prices/how-much-does-nextphone-cost.md) | 2026-12-08 |
+| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | Phone system with AI add-on | [$100/month](prices/how-much-does-nextiva-cost.md) | 2026-12-24 |
+| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | AI receptionist | [$199/month](prices/how-much-does-nextphone-cost.md) | 2026-12-23 |
+| [NLPearl](https://aireceptionists.cc/receptionists/nlpearl) | Build-your-own voice agent | [$50/month](prices/how-much-does-nlpearl-cost.md) | 2026-12-27 |
 | [Numa](https://aireceptionists.cc/receptionists/numa) | AI receptionist | [on request](prices/how-much-does-numa-cost.md) | 2026-12-08 |
+| [NuPhone](https://aireceptionists.cc/receptionists/nuphone) | AI receptionist | [$29.99/month](prices/how-much-does-nuphone-cost.md) | 2026-12-27 |
 | [NuTalk](https://aireceptionists.cc/receptionists/nutalk) | AI receptionist | [no monthly fee, billed per use](prices/how-much-does-nutalk-cost.md) | 2026-12-08 |
 | [OnceHub](https://aireceptionists.cc/receptionists/oncehub) | Built into practice software | [$10/month](prices/how-much-does-oncehub-cost.md) | 2026-12-24 |
 | [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | AI receptionist | [$49/month](prices/how-much-does-oncrew-cost.md) | 2026-12-24 |
@@ -616,15 +692,20 @@ Each product's plans, what a month costs at your call volume, the trades and sys
 | [OralAI](https://aireceptionists.cc/receptionists/oralai) | AI receptionist | [on request](prices/how-much-does-oralai-cost.md) | 2026-12-24 |
 | [OrangeChat](https://aireceptionists.cc/receptionists/orangechat) | AI receptionist | [$49/month](prices/how-much-does-orangechat-cost.md) | 2026-12-24 |
 | [OutboundCalls.ai](https://aireceptionists.cc/receptionists/outboundcalls-ai) | AI receptionist | [$59/month](prices/how-much-does-outboundcalls-ai-cost.md) | 2026-12-24 |
+| [Pam AI](https://aireceptionists.cc/receptionists/pam-ai) | AI receptionist | [on request](prices/how-much-does-pam-ai-cost.md) | 2026-12-27 |
 | [PATLive](https://aireceptionists.cc/receptionists/patlive) | Live answering service | [$49/month](prices/how-much-does-patlive-cost.md) | 2026-12-01 |
+| [Peerlogic](https://aireceptionists.cc/receptionists/peerlogic) | Phone system with AI add-on | [$699/month](prices/how-much-does-peerlogic-cost.md) | 2026-12-27 |
 | [Phone.com AI Receptionist](https://aireceptionists.cc/receptionists/phone-com) | Phone system with AI add-on | [$67.99000000000001/month](prices/how-much-does-phone-com-cost.md) | 2026-12-23 |
 | [Phonely](https://aireceptionists.cc/receptionists/phonely) | Build-your-own voice agent | [$50/month](prices/how-much-does-phonely-cost.md) | 2026-11-30 |
+| [PickedUp](https://aireceptionists.cc/receptionists/pickedup) | AI receptionist | [$38/month](prices/how-much-does-pickedup-cost.md) | 2026-12-27 |
+| [PickMyCall (Alex)](https://aireceptionists.cc/receptionists/pickmycall) | AI receptionist | [$19.99/month](prices/how-much-does-pickmycall-cost.md) | 2026-12-27 |
 | [PLMBR](https://aireceptionists.cc/receptionists/plmbr) | AI receptionist | [on request](prices/how-much-does-plmbr-cost.md) | 2026-12-20 |
 | [Podium](https://aireceptionists.cc/receptionists/podium) | Built into practice software | [on request](prices/how-much-does-podium-cost.md) | 2026-11-30 |
 | [PolyAI](https://aireceptionists.cc/receptionists/polyai) | Build-your-own voice agent | [$49/month](prices/how-much-does-polyai-cost.md) | 2026-12-08 |
 | [Popmenu AI Answering](https://aireceptionists.cc/receptionists/popmenu) | Built into practice software | [$149/month](prices/how-much-does-popmenu-cost.md) | 2026-12-01 |
 | [Posh Virtual Receptionists](https://aireceptionists.cc/receptionists/posh) | AI + human receptionists | [$65/month](prices/how-much-does-posh-cost.md) | 2026-12-08 |
 | [Property Answer AI](https://aireceptionists.cc/receptionists/property-answer-ai) | AI receptionist | [$29/month](prices/how-much-does-property-answer-ai-cost.md) | 2026-12-24 |
+| [Prosper AI](https://aireceptionists.cc/receptionists/prosper-ai) | AI receptionist | [on request](prices/how-much-does-prosper-ai-cost.md) | 2026-12-27 |
 | [PupPilot](https://aireceptionists.cc/receptionists/puppilot) | Built into practice software | [on request](prices/how-much-does-puppilot-cost.md) | 2026-12-20 |
 | [QuickVOC](https://aireceptionists.cc/receptionists/quickvoc) | AI receptionist | [$149/month](prices/how-much-does-quickvoc-cost.md) | 2026-12-21 |
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | Phone system with AI add-on | [$19/month](prices/how-much-does-quo-cost.md) | 2026-11-30 |
@@ -634,6 +715,8 @@ Each product's plans, what a month costs at your call volume, the trades and sys
 | [Retell AI](https://aireceptionists.cc/receptionists/retell-ai) | Build-your-own voice agent | [no monthly fee, billed per use](prices/how-much-does-retell-ai-cost.md) | 2026-12-24 |
 | [Revin](https://aireceptionists.cc/receptionists/revin) | AI receptionist | [on request](prices/how-much-does-revin-cost.md) | 2026-12-24 |
 | [Revmo](https://aireceptionists.cc/receptionists/revmo) | AI receptionist | [on request](prices/how-much-does-revmo-cost.md) | 2026-12-08 |
+| [Rexpt](https://aireceptionists.cc/receptionists/rexpt) | AI receptionist | [$10/month](prices/how-much-does-rexpt-cost.md) | 2026-12-27 |
+| [Ring Jenny](https://aireceptionists.cc/receptionists/ring-jenny) | AI receptionist | [no monthly fee, billed per use](prices/how-much-does-ring-jenny-cost.md) | 2026-12-27 |
 | [RingCentral AI Receptionist](https://aireceptionists.cc/receptionists/ringcentral) | Phone system with AI add-on | [$49/month](prices/how-much-does-ringcentral-cost.md) | 2026-11-30 |
 | [RingFoods](https://aireceptionists.cc/receptionists/ringfoods) | AI receptionist | [$100/month](prices/how-much-does-ringfoods-cost.md) | 2026-12-21 |
 | [Ringly](https://aireceptionists.cc/receptionists/ringly) | AI receptionist | [$99/month](prices/how-much-does-ringly-cost.md) | 2026-12-08 |
@@ -642,11 +725,13 @@ Each product's plans, what a month costs at your call volume, the trades and sys
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | AI receptionist | [$39/month](prices/how-much-does-ringready-cost.md) | 2026-12-25 |
 | [Ringzy AI](https://aireceptionists.cc/receptionists/ringzy-ai) | AI receptionist | [$39/month](prices/how-much-does-ringzy-ai-cost.md) | 2026-12-23 |
 | [Rondah](https://aireceptionists.cc/receptionists/rondah) | AI receptionist | [$600/month](prices/how-much-does-rondah-cost.md) | 2026-12-20 |
-| [Roof AI Lead Recovery](https://aireceptionists.cc/receptionists/roof-ai-lead-recovery) | AI receptionist | [$199/month](prices/how-much-does-roof-ai-lead-recovery-cost.md) | 2026-12-17 |
+| [Roof AI Lead Recovery](https://aireceptionists.cc/receptionists/roof-ai-lead-recovery) | AI receptionist | [$199/month](prices/how-much-does-roof-ai-lead-recovery-cost.md) | 2026-12-23 |
 | [Roofr AI Receptionist](https://aireceptionists.cc/receptionists/roofr-ai-receptionist) | Built into practice software | [$99/month](prices/how-much-does-roofr-ai-receptionist-cost.md) | 2026-12-20 |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | AI receptionist | [$49/month](prices/how-much-does-rosie-cost.md) | 2026-12-24 |
 | [Ruby](https://aireceptionists.cc/receptionists/ruby) | Live answering service | [$255/month](prices/how-much-does-ruby-cost.md) | 2026-12-24 |
+| [Sadie AI](https://aireceptionists.cc/receptionists/sadie-ai) | AI receptionist | [$149/month](prices/how-much-does-sadie-ai-cost.md) | 2026-12-27 |
 | [Sameday AI](https://aireceptionists.cc/receptionists/sameday-ai) | AI receptionist | [$449/month](prices/how-much-does-sameday-ai-cost.md) | 2026-11-30 |
+| [Savvy Agents](https://aireceptionists.cc/receptionists/savvy-agents) | AI receptionist | [on request](prices/how-much-does-savvy-agents-cost.md) | 2026-12-27 |
 | [ScheduleBot](https://aireceptionists.cc/receptionists/schedulebot) | AI + human receptionists | [on request](prices/how-much-does-schedulebot-cost.md) | 2026-12-24 |
 | [SEEB AI](https://aireceptionists.cc/receptionists/seeb-ai) | AI receptionist | [$195/month](prices/how-much-does-seeb-ai-cost.md) | 2026-12-24 |
 | [ServiceAgent](https://aireceptionists.cc/receptionists/serviceagent) | Built into practice software | [$49/month](prices/how-much-does-serviceagent-cost.md) | 2026-12-24 |
@@ -655,17 +740,22 @@ Each product's plans, what a month costs at your call volume, the trades and sys
 | [Signius Communications](https://aireceptionists.cc/receptionists/signius) | Live answering service | [$45/month](prices/how-much-does-signius-cost.md) | 2026-12-08 |
 | [SignpostAI](https://aireceptionists.cc/receptionists/signpost) | AI + human receptionists | [on request](prices/how-much-does-signpost-cost.md) | 2026-12-20 |
 | [Simple Phones](https://aireceptionists.cc/receptionists/simple-phones) | AI receptionist | [$97/month](prices/how-much-does-simple-phones-cost.md) | 2026-12-08 |
-| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | AI receptionist | [$29.99/month](prices/how-much-does-skipcalls-cost.md) | 2026-12-16 |
-| [Slang AI](https://aireceptionists.cc/receptionists/slang-ai) | AI receptionist | [on request](prices/how-much-does-slang-ai-cost.md) | 2026-12-01 |
+| [SimplyWise](https://aireceptionists.cc/receptionists/simplywise) | AI receptionist | [$29.99/month](prices/how-much-does-simplywise-cost.md) | 2026-12-27 |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | AI receptionist | [$29.99/month](prices/how-much-does-skipcalls-cost.md) | 2026-12-23 |
+| [Slang AI](https://aireceptionists.cc/receptionists/slang-ai) | AI receptionist | [$399/month](prices/how-much-does-slang-ai-cost.md) | 2026-12-27 |
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | AI + human receptionists | [$50/month](prices/how-much-does-smith-ai-cost.md) | 2026-12-21 |
 | [smrtPhone](https://aireceptionists.cc/receptionists/smrtphone) | AI receptionist | [$156/month](prices/how-much-does-smrtphone-cost.md) | 2026-12-24 |
+| [Solutionreach](https://aireceptionists.cc/receptionists/solutionreach) | Built into practice software | [on request](prices/how-much-does-solutionreach-cost.md) | 2026-12-27 |
 | [Solvea](https://aireceptionists.cc/receptionists/solvea) | Phone system with AI add-on | [on request](prices/how-much-does-solvea-cost.md) | 2026-12-20 |
 | [Sonant AI](https://aireceptionists.cc/receptionists/sonant-ai) | AI receptionist | [on request](prices/how-much-does-sonant-ai-cost.md) | 2026-12-08 |
 | [Sophiie](https://aireceptionists.cc/receptionists/sophiie) | AI receptionist | [on request](prices/how-much-does-sophiie-cost.md) | 2026-12-01 |
 | [SoundHound Smart Answering](https://aireceptionists.cc/receptionists/soundhound) | AI receptionist | [on request](prices/how-much-does-soundhound-cost.md) | 2026-12-08 |
 | [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) | Live answering service | [$44/month](prices/how-much-does-specialty-answering-service-cost.md) | 2026-12-08 |
+| [SpeechSage](https://aireceptionists.cc/receptionists/speechsage) | AI receptionist | [$3/month](prices/how-much-does-speechsage-cost.md) | 2026-12-27 |
+| [Squaretalk](https://aireceptionists.cc/receptionists/squaretalk) | Phone system with AI add-on | [$0.14/minute](prices/how-much-does-squaretalk-cost.md) | 2026-12-27 |
 | [Stable](https://aireceptionists.cc/receptionists/stable) | AI receptionist | [$99/month](prices/how-much-does-stable-cost.md) | 2026-12-24 |
 | [Stammer.ai](https://aireceptionists.cc/receptionists/stammer-ai) | Build-your-own voice agent | [$49/month](prices/how-much-does-stammer-ai-cost.md) | 2026-12-24 |
+| [STELLA Automotive AI](https://aireceptionists.cc/receptionists/stella-automotive) | AI receptionist | [on request](prices/how-much-does-stella-automotive-cost.md) | 2026-12-27 |
 | [Sully](https://aireceptionists.cc/receptionists/sully) | Built into practice software | [on request](prices/how-much-does-sully-cost.md) | 2026-12-24 |
 | [Super](https://aireceptionists.cc/receptionists/super) | AI receptionist | [$250/month](prices/how-much-does-super-cost.md) | 2026-12-24 |
 | [SUPERAGENT AI](https://aireceptionists.cc/receptionists/superagent-ai) | AI receptionist | [$299/month](prices/how-much-does-superagent-ai-cost.md) | 2026-12-24 |
@@ -674,19 +764,23 @@ Each product's plans, what a month costs at your call volume, the trades and sys
 | [Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute) | Phone system with AI add-on | [$58/month](prices/how-much-does-talkroute-cost.md) | 2026-12-01 |
 | [Talopet](https://aireceptionists.cc/receptionists/talopet) | Built into practice software | [$199/month](prices/how-much-does-talopet-cost.md) | 2026-12-24 |
 | [TeleWizard](https://aireceptionists.cc/receptionists/telewizard) | AI receptionist | [on request](prices/how-much-does-telewizard-cost.md) | 2026-12-24 |
+| [Teli AI](https://aireceptionists.cc/receptionists/teli-ai) | Build-your-own voice agent | [$299/month](prices/how-much-does-teli-ai-cost.md) | 2026-12-27 |
 | [TensorLinks AI](https://aireceptionists.cc/receptionists/tensorlinks-ai) | AI receptionist | [$399/month](prices/how-much-does-tensorlinks-ai-cost.md) | 2026-12-24 |
+| [Thoughtly](https://aireceptionists.cc/receptionists/thoughtly) | Build-your-own voice agent | [on request](prices/how-much-does-thoughtly-cost.md) | 2026-12-27 |
 | [Thread](https://aireceptionists.cc/receptionists/thread) | Built into practice software | [on request](prices/how-much-does-thread-cost.md) | 2026-12-24 |
 | [Tinylawn](https://aireceptionists.cc/receptionists/tinylawn) | AI receptionist | [$49/month](prices/how-much-does-tinylawn-cost.md) | 2026-12-24 |
 | [Torque360 AI Receptionist](https://aireceptionists.cc/receptionists/torque360-ai-receptionist) | Built into practice software | [$198.99/month](prices/how-much-does-torque360-ai-receptionist-cost.md) | 2026-12-24 |
 | [Trillet Juney](https://aireceptionists.cc/receptionists/trillet) | AI receptionist | [$49/month](prices/how-much-does-trillet-cost.md) | 2026-12-01 |
+| [TTYL](https://aireceptionists.cc/receptionists/ttyl) | AI receptionist | [$14.99/month](prices/how-much-does-ttyl-cost.md) | 2026-12-27 |
 | [Twine](https://aireceptionists.cc/receptionists/twine) | AI receptionist | [on request](prices/how-much-does-twine-cost.md) | 2026-12-08 |
 | [Unmanually](https://aireceptionists.cc/receptionists/unmanually) | AI receptionist | [$99/month](prices/how-much-does-unmanually-cost.md) | 2026-12-24 |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | AI receptionist | [$24.95/month](prices/how-much-does-upfirst-cost.md) | 2026-11-30 |
 | [VantaWeb](https://aireceptionists.cc/receptionists/vantaweb) | AI receptionist | [$45/month](prices/how-much-does-vantaweb-cost.md) | 2026-12-11 |
 | [Vapi](https://aireceptionists.cc/receptionists/vapi) | Build-your-own voice agent | [no monthly fee, billed per use](prices/how-much-does-vapi-cost.md) | 2026-11-30 |
 | [Vendasta AI Receptionist](https://aireceptionists.cc/receptionists/vendasta-ai-receptionist) | AI receptionist | [on request](prices/how-much-does-vendasta-ai-receptionist-cost.md) | 2026-12-08 |
+| [Vera by Business Intelligence DNA](https://aireceptionists.cc/receptionists/vera) | AI receptionist | [$199/month](prices/how-much-does-vera-cost.md) | 2026-12-27 |
 | [VetRec](https://aireceptionists.cc/receptionists/vetrec) | AI receptionist | [$299/month](prices/how-much-does-vetrec-cost.md) | 2026-11-30 |
-| [Vida](https://aireceptionists.cc/receptionists/vida) | Build-your-own voice agent | [$250/month](prices/how-much-does-vida-cost.md) | 2026-12-01 |
+| [Vida](https://aireceptionists.cc/receptionists/vida) | Build-your-own voice agent | [$250/month](prices/how-much-does-vida-cost.md) | 2026-12-23 |
 | [Virtual Reception](https://aireceptionists.cc/receptionists/virtual-reception-ai) | AI receptionist | [$49/month](prices/how-much-does-virtual-reception-ai-cost.md) | 2026-12-08 |
 | [VirtualPBX](https://aireceptionists.cc/receptionists/virtualpbx) | Phone system with AI add-on | [$99/month](prices/how-much-does-virtualpbx-cost.md) | 2026-12-21 |
 | [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) | AI receptionist | [$349/month](prices/how-much-does-viva-ai-cost.md) | 2026-12-08 |
@@ -696,21 +790,25 @@ Each product's plans, what a month costs at your call volume, the trades and sys
 | [VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet) | AI receptionist | [$99/month](prices/how-much-does-voicefleet-cost.md) | 2026-12-23 |
 | [VoiceValet](https://aireceptionists.cc/receptionists/voicevalet) | AI receptionist | [on request](prices/how-much-does-voicevalet-cost.md) | 2026-12-24 |
 | [Voka AI](https://aireceptionists.cc/receptionists/voka-ai) | AI receptionist | [$19/month](prices/how-much-does-voka-ai-cost.md) | 2026-12-24 |
+| [Vonage Business](https://aireceptionists.cc/receptionists/vonage) | Phone system with AI add-on | [on request](prices/how-much-does-vonage-cost.md) | 2026-12-27 |
 | [VoxHealth](https://aireceptionists.cc/receptionists/voxhealth) | AI receptionist | [on request](prices/how-much-does-voxhealth-cost.md) | 2026-12-24 |
 | [VoxyHealth](https://aireceptionists.cc/receptionists/voxyhealth) | AI receptionist | [on request](prices/how-much-does-voxyhealth-cost.md) | 2026-12-24 |
 | [Weave](https://aireceptionists.cc/receptionists/weave) | Built into practice software | [on request](prices/how-much-does-weave-cost.md) | 2026-12-23 |
 | [Webex AI Receptionist (Cisco)](https://aireceptionists.cc/receptionists/webex-ai-receptionist) | Phone system with AI add-on | [on request](prices/how-much-does-webex-ai-receptionist-cost.md) | 2026-12-08 |
+| [WellReceived](https://aireceptionists.cc/receptionists/wellreceived) | Live answering service | [on request](prices/how-much-does-wellreceived-cost.md) | 2026-12-27 |
 | [WeLoveJoe (Joe)](https://aireceptionists.cc/receptionists/welovejoe) | AI receptionist | [$69/month](prices/how-much-does-welovejoe-cost.md) | 2026-12-08 |
 | [While You Work](https://aireceptionists.cc/receptionists/while-you-work) | AI receptionist | [$50/month](prices/how-much-does-while-you-work-cost.md) | 2026-12-24 |
 | [Winston Ops](https://aireceptionists.cc/receptionists/winston-ops) | AI receptionist | [$200/month](prices/how-much-does-winston-ops-cost.md) | 2026-12-24 |
 | [Workiz Genius Answering](https://aireceptionists.cc/receptionists/workiz-genius-answering) | Built into practice software | [on request](prices/how-much-does-workiz-genius-answering-cost.md) | 2026-11-30 |
 | [Yelp Host](https://aireceptionists.cc/receptionists/yelp-host) | AI receptionist | [$249/month](prices/how-much-does-yelp-host-cost.md) | 2026-12-08 |
+| [Yobi](https://aireceptionists.cc/receptionists/yobi) | AI receptionist | [on request](prices/how-much-does-yobi-cost.md) | 2026-12-27 |
 | [YourAtlas (Atlas)](https://aireceptionists.cc/receptionists/youratlas) | AI receptionist | [$99/month](prices/how-much-does-youratlas-cost.md) | 2026-12-24 |
 | [Zanus AI](https://aireceptionists.cc/receptionists/zanus) | AI receptionist | [$99/month](prices/how-much-does-zanus-cost.md) | 2026-12-24 |
 | [Zeeg](https://aireceptionists.cc/receptionists/zeeg) | AI receptionist | [$59/month](prices/how-much-does-zeeg-cost.md) | 2026-12-24 |
 | [Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai) | AI receptionist | [$89/month](prices/how-much-does-booking-pro-ai-cost.md) | 2026-12-23 |
 | [ZenOp](https://aireceptionists.cc/receptionists/zenop) | AI receptionist | [$150/month](prices/how-much-does-zenop-cost.md) | 2026-12-21 |
 | [Zenoti AI Receptionist](https://aireceptionists.cc/receptionists/zenoti-ai-receptionist) | Built into practice software | [on request](prices/how-much-does-zenoti-ai-receptionist-cost.md) | 2026-11-30 |
+| [Zinng](https://aireceptionists.cc/receptionists/zinng) | AI receptionist | [$49/month](prices/how-much-does-zinng-cost.md) | 2026-12-27 |
 | [Zolie](https://aireceptionists.cc/receptionists/zolie) | AI receptionist | [$49/month](prices/how-much-does-zolie-cost.md) | 2026-12-24 |
 | [Zoom AI Receptionist](https://aireceptionists.cc/receptionists/zoom-ai-receptionist) | Phone system with AI add-on | [$18/month](prices/how-much-does-zoom-ai-receptionist-cost.md) | 2026-12-21 |
 | [ZyraTalk](https://aireceptionists.cc/receptionists/zyratalk) | AI receptionist | [on request](prices/how-much-does-zyratalk-cost.md) | 2026-12-24 |

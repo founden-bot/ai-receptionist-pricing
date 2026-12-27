@@ -1,6 +1,6 @@
 # How much does PATLive cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** PATLive is a live answering service. Its lowest published plan is $49 a month with 0 minutes, and an extra minute on it costs $2.99. 300 calls a month of about 3 minutes come to $1,475 a month on its published prices. Read on patlive.com, Dec 1, 2026.
+**Short answer.** PATLive is a live answering service. Its lowest published plan is $49 a month. An extra minute costs $2.99. 300 calls a month of about 3 minutes each come to $1,475 a month on Live Call Answering: 500 minutes. Read on patlive.com, Dec 1, 2026.
 
 ## Every plan
 
@@ -46,7 +46,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does PATLive cost a year?
 
-PATLive's lowest published plan, Live Call Answering: Pay as you go, is $49 a month, $588 a year. At 300 calls a month of about 3 minutes it comes to $1,475 a month, $17,700 a year. These are its published prices carried over twelve months (patlive.com, read Dec 1, 2026); a plan change, an overage or a renewal price can change them.
+PATLive's lowest published plan, Live Call Answering: Pay as you go, is $49 a month, or $588 a year. For 300 calls a month of 3 minutes each, Live Call Answering: 500 minutes costs $1,475 a month, or $17,700 for twelve months at the same usage. Prices from patlive.com, read Dec 1, 2026. Renewal prices can change.
+
+### Can I cancel PATLive?
+
+You can change or cancel your plan at any time: PATLive does not use contracts. Plans renew by the month until you cancel.
 
 ### Has PATLive raised its prices?
 
@@ -54,15 +58,15 @@ No, it got cheaper. Its lowest price was $235 a month (75 minutes) on Nov 17, 20
 
 ### Is PATLive cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of PATLive that costs least at that volume comes to $1,475 a month on its published prices. Of the 4 other live answering services that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, Signius Communications, $1,124) and 1 cost more. Across every kind of product for the same trades, 126 of 128 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than PATLive](https://aireceptionists.cc/receptionists/patlive/alternatives).
+At 300 calls a month of about 3 minutes, the plan of PATLive that costs least at that volume comes to $1,475 a month on its published prices. Of the 4 other live answering services that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, Signius Communications, $1,123.75) and 1 cost more. Across every kind of product for the same trades, 138 of 140 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than PATLive](https://aireceptionists.cc/receptionists/patlive/alternatives).
 
 ### Is PATLive or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, AgentZap costs less: $633 a month against $1,475 for PATLive, on their published prices (read Dec 1, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs PATLive, side by side](https://aireceptionists.cc/compare/agentzap-vs-patlive).
+At 300 calls a month of about 3 minutes, AgentZap costs less: $632.50 a month against $1,475 for PATLive, on their published prices (read Dec 1, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs PATLive, side by side](https://aireceptionists.cc/compare/agentzap-vs-patlive).
 
 ### Is PATLive or Aira cheaper?
 
-At 300 calls a month of about 3 minutes, Aira costs less: $160 a month against $1,475 for PATLive, on their published prices (read Dec 1, 2026 and Dec 8, 2026). At another volume the order can change. [Aira vs PATLive, side by side](https://aireceptionists.cc/compare/aira-vs-patlive).
+At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $1,475 for PATLive, on their published prices (read Dec 1, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs PATLive, side by side](https://aireceptionists.cc/compare/aira-vs-patlive).
 
 ### Does PATLive have a free trial?
 
@@ -86,7 +90,7 @@ PATLive names 14 trades on its own pages: medical practices, HVAC contractors, p
 
 ### What are the alternatives to PATLive?
 
-213 other AI receptionists and answering services serve the same trades or any small business. PATLive alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+246 other AI receptionists and answering services serve the same trades or any small business. PATLive alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

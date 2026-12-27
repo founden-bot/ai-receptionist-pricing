@@ -1,6 +1,6 @@
 # How much does AgentZap cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** AgentZap is an AI receptionist. Its lowest published plan is $109 a month with 150 minutes, and an extra minute on it costs $0.85. 300 calls a month of about 3 minutes come to $633 a month on its published prices. Read on agentzap.ai, Dec 1, 2026.
+**Short answer.** AgentZap is an AI receptionist. Its lowest published plan is $109 a month with 150 minutes. An extra minute costs $0.85. 300 calls a month of about 3 minutes each come to $632.50 a month on Professional. Read on agentzap.ai, Dec 1, 2026.
 
 ## Every plan
 
@@ -26,6 +26,7 @@ Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fe
 ## What costs more
 
 - Setup: $499 once.
+- Connecting to Towbook: on a plan or add-on without a published price ("Some integrations are quoted separately and refunded if the sync cannot be built.", [source](https://agentzap.ai/integrations/towbook)).
 
 ## Closest ones that cost less for the same month
 
@@ -43,7 +44,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does AgentZap cost a year?
 
-AgentZap's lowest published plan, Starter, is $109 a month, $1,308 a year. At 300 calls a month of about 3 minutes it comes to $633 a month, $7,590 a year. These are its published prices carried over twelve months (agentzap.ai, read Dec 1, 2026); a plan change, an overage or a renewal price can change them.
+AgentZap's lowest published plan, Starter, is $109 a month, or $1,308 a year. For 300 calls a month of 3 minutes each, Professional costs $632.50 a month, or $7,590 for twelve months at the same usage. Prices from agentzap.ai, read Dec 1, 2026. Renewal prices can change.
+
+### Can I cancel AgentZap?
+
+There is no contract, and you can cancel at any time.
 
 ### Has AgentZap raised its prices?
 
@@ -51,15 +56,15 @@ Yes. Its lowest price was $79 a month (50 calls) on Feb 14, 2026 and is $109 a m
 
 ### Is AgentZap cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of AgentZap that costs least at that volume comes to $633 a month on its published prices. Of the 99 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 92 cost less (the lowest, RingReady, $39) and 7 cost more. Across every kind of product for the same trades, 132 of 147 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AgentZap](https://aireceptionists.cc/receptionists/agentzap/alternatives).
+At 300 calls a month of about 3 minutes, the plan of AgentZap that costs least at that volume comes to $632.50 a month on its published prices. Of the 107 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 101 cost less (the lowest, Caddy, $19.99) and 6 cost more. Across every kind of product for the same trades, 145 of 159 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AgentZap](https://aireceptionists.cc/receptionists/agentzap/alternatives).
 
 ### Is AgentZap or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $633 for AgentZap, on their published prices (read Dec 1, 2026 and Dec 13, 2026). At another volume the order can change. [AgentZap vs Frontivo.io, side by side](https://aireceptionists.cc/compare/agentzap-vs-frontivo).
+At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $632.50 for AgentZap, on their published prices (read Dec 1, 2026 and Dec 23, 2026). At another volume the order can change. [AgentZap vs Frontivo.io, side by side](https://aireceptionists.cc/compare/agentzap-vs-frontivo).
 
 ### Is AgentZap or My AI Front Desk cheaper?
 
-At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $264 a month against $633 for AgentZap, on their published prices (read Dec 1, 2026 and Nov 30, 2026). At another volume the order can change. [AgentZap vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/agentzap-vs-my-ai-front-desk).
+At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $264 a month against $632.50 for AgentZap, on their published prices (read Dec 1, 2026 and Nov 30, 2026). At another volume the order can change. [AgentZap vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/agentzap-vs-my-ai-front-desk).
 
 ### Does AgentZap have a free trial?
 
@@ -79,7 +84,7 @@ AgentZap's own pages say it puts the caller through and alerts your on-call pers
 
 ### What does AgentZap integrate with?
 
-AgentZap says it connects to Google Calendar, Microsoft Outlook, Calendly, Vagaro, Boulevard, SimplePractice, ServiceTitan, Clio, Zapier-connected apps (7,000+), HawkSoft, EZLynx, Applied Epic and 68 more, according to its own pages (read Dec 1, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+AgentZap says it connects to Google Calendar, Microsoft Outlook, Calendly, Vagaro, Boulevard, SimplePractice, ServiceTitan, Clio, Zapier-connected apps (7,000+), HawkSoft, EZLynx, Applied Epic and 69 more, according to its own pages (read Dec 1, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is AgentZap for?
 
@@ -87,7 +92,7 @@ AgentZap names 38 trades on its own pages: dental offices, medical practices, me
 
 ### What are the alternatives to AgentZap?
 
-248 other AI receptionists and answering services serve the same trades or any small business. AgentZap alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+284 other AI receptionists and answering services serve the same trades or any small business. AgentZap alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

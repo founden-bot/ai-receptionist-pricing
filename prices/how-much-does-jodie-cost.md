@@ -1,6 +1,6 @@
 # How much does Jodie cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Jodie is an AI receptionist. Its lowest published plan is $49 a month. 300 calls a month of about 3 minutes come to $49 a month on its published prices. Read on heyjodie.com, Dec 25, 2026.
+**Short answer.** Jodie is an AI receptionist. Its lowest published plan is $49 a month. 300 calls a month of about 3 minutes each come to $49 a month on Basic. Read on heyjodie.com, Dec 25, 2026.
 
 ## Every plan
 
@@ -33,18 +33,28 @@ Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fe
 
 ## Closest ones that cost less for the same month
 
-The 2 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+The 4 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
+| [Caddy](https://aireceptionists.cc/receptionists/caddy) | $20 | Google Calendar, Microsoft Outlook |
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | Zapier |
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
+| [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) | $40 | None of the same |
 
 ## More about Jodie
 
 ### How much does Jodie cost a year?
 
-Jodie's lowest published plan, Basic, is $49 a month, $588 a year. At 300 calls a month of about 3 minutes it comes to $49 a month, $588 a year. These are its published prices carried over twelve months (heyjodie.com, read Dec 25, 2026); a plan change, an overage or a renewal price can change them.
+Jodie's lowest published plan, Basic, is $49 a month, or $588 a year. For 300 calls a month of 3 minutes each, Basic costs $49 a month, or $588 for twelve months at the same usage. Prices from heyjodie.com, read Dec 25, 2026. Renewal prices can change.
+
+### Can I cancel Jodie?
+
+Your plan renews every 30 days until you cancel. You can stop at any time. To have your account deleted, you email Jodie's team. Refunds are up to Jodie, within UK consumer law.
+
+### How long does Jodie take to set up?
+
+Jodie says most businesses are running in under 10 minutes.
 
 ### Has Jodie raised its prices?
 
@@ -52,15 +62,15 @@ No. Its lowest price is $49 a month, as on 2 dated copies of its pricing page fr
 
 ### Is Jodie cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Jodie that costs least at that volume comes to $49 a month on its published prices. Of the 99 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 2 cost less (the lowest, RingReady, $39) and 97 cost more. Across every kind of product for the same trades, 2 of 147 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Jodie](https://aireceptionists.cc/receptionists/jodie/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Jodie that costs least at that volume comes to $49 a month on its published prices. Of the 107 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 4 cost less (the lowest, Caddy, $19.99) and 103 cost more. Across every kind of product for the same trades, 4 of 159 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Jodie](https://aireceptionists.cc/receptionists/jodie/alternatives).
 
 ### Is Jodie or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $409 for Frontivo.io, on their published prices (read Dec 25, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs Jodie, side by side](https://aireceptionists.cc/compare/frontivo-vs-jodie).
+At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $409 for Frontivo.io, on their published prices (read Dec 25, 2026 and Dec 23, 2026). At another volume the order can change. [Frontivo.io vs Jodie, side by side](https://aireceptionists.cc/compare/frontivo-vs-jodie).
 
 ### Is Jodie or Upfirst cheaper?
 
-At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $160 for Upfirst, on their published prices (read Dec 25, 2026 and Nov 30, 2026). At another volume the order can change. [Jodie vs Upfirst, side by side](https://aireceptionists.cc/compare/jodie-vs-upfirst).
+At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $159.95 for Upfirst, on their published prices (read Dec 25, 2026 and Nov 30, 2026). At another volume the order can change. [Jodie vs Upfirst, side by side](https://aireceptionists.cc/compare/jodie-vs-upfirst).
 
 ### Does Jodie have a promo code or discount?
 
@@ -88,7 +98,7 @@ Jodie names 35 trades on its own pages: dental offices, medical practices, HVAC 
 
 ### What are the alternatives to Jodie?
 
-245 other AI receptionists and answering services serve the same trades or any small business. Jodie alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+280 other AI receptionists and answering services serve the same trades or any small business. Jodie alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

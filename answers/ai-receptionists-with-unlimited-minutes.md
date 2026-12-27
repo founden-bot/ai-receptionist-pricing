@@ -1,6 +1,12 @@
 # Which AI receptionists have unlimited minutes or calls at a flat price? (December 2026)
 
-**Short answer.** 11 sell a plan they call unlimited or flat. The lowest priced are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($29.99 a month), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39 a month) and [Clara](https://aireceptionists.cc/receptionists/clara) ($39.99 a month). Most "unlimited" plans still have a fair-use limit in their terms, so read the line on what stops it before you buy.
+**Short answer.** 13 sell a plan they call unlimited or flat. The lowest priced are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($19.99 a month), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($29.99 a month) and [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39 a month). Most "unlimited" plans still have a fair-use limit in their terms, so read the line on what stops it before you buy.
+
+## Caddy: $19.99 a month
+
+**What is unlimited:** AI answering "with no caps on minutes".
+
+**What stops it:** Its price page says there are no caps on minutes. Terms Section 8.5 says "Plan limits are stated, not unlimited" and counts 1,000 minutes per seat per month, one call at a time. Over that in two billing cycles in a row, Caddy can require a bigger plan, or end the service on 14 days' notice; it says it will not bill more without your agreement. ([source](https://www.caddy.com/terms), read December 27, 2026). Its plans: [Caddy](https://aireceptionists.cc/receptionists/caddy).
 
 ## SkipCalls: $29.99 a month
 
@@ -19,6 +25,12 @@
 **What is unlimited:** Unlimited calls answered.
 
 **What stops it:** Pricing advertises unlimited answered calls and unlimited outbound calling with no per-call or per-minute charges, starting at $39.99/mo monthly ($33.25/mo billed $399/yr) for Clara and $69.99/mo ($58.25/mo billed $699/yr) for Clara Pro (+$29/mo per extra user seat). Its Fair Usage Policy lets Clara restrict or suspend abnormal usage and reserves the right to add numeric caps on minutes, concurrency, or transcription volume. ([source](https://heyitsclara.com/us/pricing/), read December 24, 2026). Its plans: [Clara](https://aireceptionists.cc/receptionists/clara).
+
+## Answering Machine: $39.99 a month
+
+**What is unlimited:** Unlimited answered minutes.
+
+**What stops it:** One plan with no overage fees. Its terms end each call at 15 minutes and answer up to three calls at once; a fourth is not answered. Past 1,000 minutes in a month the company may get in touch, and it says that figure is not a cap. ([source](https://tryansweringmachine.com/terms), read December 27, 2026). Its plans: [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai).
 
 ## Allo AI Receptionist: $45 a month
 

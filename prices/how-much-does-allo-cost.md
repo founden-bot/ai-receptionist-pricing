@@ -1,6 +1,6 @@
 # How much does Allo AI Receptionist cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Allo AI Receptionist is a business phone system with an AI receptionist add-on. Its lowest published plan is $90 a month. 300 calls a month of about 3 minutes come to $90 a month on its published prices. Read on withallo.com, Dec 22, 2026.
+**Short answer.** Allo AI Receptionist is a business phone system with an AI receptionist add-on. Its lowest published plan is $90 a month. 300 calls a month of about 3 minutes each come to $90 a month on AI Receptionist (add-on, per agent). Read on withallo.com, Dec 23, 2026.
 
 ## Every plan
 
@@ -9,7 +9,7 @@
 | Business (per seat) (the phone or software plan it needs) | $45 | Unlimited national calls | Not stated |
 | AI Receptionist (add-on, per agent) | $45 | No limit | None |
 
-Prices read on [its own page](https://www.withallo.com/pricing), 2026-12-22.
+Prices read on [its own page](https://www.withallo.com/pricing), 2026-12-23.
 
 ## What a real month comes to
 
@@ -31,7 +31,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | ServiceTitan, Jobber, Clio |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | ServiceTitan, Jobber |
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | ServiceM8, HubSpot, Zoho CRM, Pipedrive |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, Calendly, Cal.com |
@@ -41,23 +41,35 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Allo AI Receptionist cost a year?
 
-Allo AI Receptionist's lowest published plan, AI Receptionist (add-on, per agent), is $90 a month, $1,080 a year; billed annually it is $32 a month, $384 a year. At 300 calls a month of about 3 minutes it comes to $90 a month, $1,080 a year. These are its published prices carried over twelve months (withallo.com, read Dec 22, 2026); a plan change, an overage or a renewal price can change them.
+Allo AI Receptionist's lowest published plan, AI Receptionist (add-on, per agent), is $90 a month, or $1,080 a year. For 300 calls a month of 3 minutes each, AI Receptionist (add-on, per agent) costs $90 a month, or $1,080 for twelve months at the same usage. Prices from withallo.com, read Dec 23, 2026. Renewal prices can change.
+
+### What do customers say about Allo AI Receptionist?
+
+Its app has 4.3 of 5 from 136 ratings on Apple's App Store and 3.7 of 5 from 183 ratings on Google Play. Of the 23 written App Store reviews we read (Mar 2025 to Oct 2026), the praise that comes back: setup and daily use are easy (3); aI receptionist answers calls and is useful (2); price compares well with other phone tools (2). The complaints that come back: support is slow or hard to reach (10); app features fail or behave unreliably (4); price feels too high for what works (2). The reviews are of the whole app, not of its AI receptionist alone.
+
+### Can I cancel Allo AI Receptionist?
+
+When you cancel, the account runs to the end of the period you paid for. Cancel before the plan renews, or it runs again for as long as the first time.
+
+### How long does Allo AI Receptionist take to set up?
+
+Allo says most teams take their first calls on it the same day.
 
 ### Is Allo AI Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Allo AI Receptionist that costs least at that volume comes to $90 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 0 cost less and 13 cost more. Across every kind of product for the same trades, 9 of 144 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Allo AI Receptionist that costs least at that volume comes to $90 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 0 cost less and 14 cost more. Across every kind of product for the same trades, 12 of 156 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo/alternatives).
 
 ### Is Allo AI Receptionist or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Allo AI Receptionist costs less: $90 a month against $409 for Frontivo.io, on their published prices (read Dec 22, 2026 and Dec 13, 2026). At another volume the order can change. [Allo AI Receptionist vs Frontivo.io, side by side](https://aireceptionists.cc/compare/allo-vs-frontivo).
+At 300 calls a month of about 3 minutes, Allo AI Receptionist costs less: $90 a month against $409 for Frontivo.io, on their published prices (read Dec 23, 2026 and Dec 23, 2026). At another volume the order can change. [Allo AI Receptionist vs Frontivo.io, side by side](https://aireceptionists.cc/compare/allo-vs-frontivo).
 
 ### Is Allo AI Receptionist or My AI Front Desk cheaper?
 
-At 300 calls a month of about 3 minutes, Allo AI Receptionist costs less: $90 a month against $264 for My AI Front Desk, on their published prices (read Dec 22, 2026 and Nov 30, 2026). At another volume the order can change. [Allo AI Receptionist vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/allo-vs-my-ai-front-desk).
+At 300 calls a month of about 3 minutes, Allo AI Receptionist costs less: $90 a month against $264 for My AI Front Desk, on their published prices (read Dec 23, 2026 and Nov 30, 2026). At another volume the order can change. [Allo AI Receptionist vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/allo-vs-my-ai-front-desk).
 
 ### Does Allo AI Receptionist have a promo code or discount?
 
-Allo AI Receptionist publishes no promo code, and we never guess one. What every new customer gets is a 3-day free trial, in its pricing page's words: "includes a 3-day free trial" (withallo.com, read Dec 22, 2026). [Allo AI Receptionist promo code and 3-day free trial](https://aireceptionists.cc/receptionists/allo/promo-code).
+Allo AI Receptionist publishes no promo code, and we never guess one. What every new customer gets is a 3-day free trial, in its pricing page's words: "includes a 3-day free trial" (withallo.com, read Dec 23, 2026). [Allo AI Receptionist promo code and 3-day free trial](https://aireceptionists.cc/receptionists/allo/promo-code).
 
 ### Does Allo AI Receptionist have a free trial?
 
@@ -65,7 +77,7 @@ Yes: Allo AI Receptionist states a 3-day free trial, and its plans then start at
 
 ### Can I call Allo AI Receptionist's AI receptionist before I buy?
 
-Yes: Allo AI Receptionist publishes a number you can call to hear its receptionist answer, 888-298-ALLO (withallo.com/pricing, read Dec 22, 2026). What picks up: Allo's own main line. Its AI picks up and puts you through to sales or support. Start your trial or signup through our link above after you call. [Every demo line you can call](https://aireceptionists.cc/demo).
+Yes: Allo AI Receptionist publishes a number you can call to hear its receptionist answer, 888-298-ALLO (withallo.com/pricing, read Dec 23, 2026). What picks up: Allo's own main line. Its AI picks up and puts you through to sales or support. Start your trial or signup through our link above after you call. [Every demo line you can call](https://aireceptionists.cc/demo).
 
 ### Is Allo AI Receptionist HIPAA compliant?
 
@@ -77,7 +89,7 @@ Allo AI Receptionist's own pages say it puts the caller through when a call is u
 
 ### What does Allo AI Receptionist integrate with?
 
-Allo AI Receptionist says it connects to Clio, JobNimbus, Zapier, AgencyZoom, Dentrix, Open Dental, Curve Dental, athenahealth, eClinicalWorks, ModMed, Jobber, Follow Up Boss and 23 more, according to its own pages (read Dec 22, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Allo AI Receptionist says it connects to Clio, JobNimbus, Zapier, AgencyZoom, Dentrix, Open Dental, Curve Dental, athenahealth, eClinicalWorks, ModMed, Jobber, Follow Up Boss and 23 more, according to its own pages (read Dec 23, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Allo AI Receptionist for?
 
@@ -85,7 +97,7 @@ Allo AI Receptionist names 18 trades on its own pages: dental offices, medical p
 
 ### What are the alternatives to Allo AI Receptionist?
 
-248 other AI receptionists and answering services serve the same trades or any small business. Allo AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+284 other AI receptionists and answering services serve the same trades or any small business. Allo AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

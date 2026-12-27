@@ -35,7 +35,7 @@ What 300 calls a month cost at Missional Agents cannot be worked out from its pa
 
 ### How much does Missional Agents cost a year?
 
-Missional Agents' lowest published plan, Starter, is $249 a month, $2,988 a year. These are its published prices carried over twelve months (missionalagents.com, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
+Missional Agents' lowest published plan, Starter, is $249 a month, or $2,988 a year. Prices from missionalagents.com, read Dec 24, 2026. Renewal prices can change.
 
 ### Does Missional Agents have a free trial?
 
@@ -55,7 +55,7 @@ Missional Agents names one trade on its own pages: churches.
 
 ### What are the alternatives to Missional Agents?
 
-146 other AI receptionists and answering services serve the same trades. Missional Agents alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+172 other AI receptionists and answering services serve the same trades. Missional Agents alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

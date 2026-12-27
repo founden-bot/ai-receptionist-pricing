@@ -22,7 +22,7 @@ Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fe
 
 ### How much does Simple Phones cost a year?
 
-Simple Phones' lowest published plan, 100 calls, is $97 a month, $1,164 a year. These are its published prices carried over twelve months (simplephones.ai, read Dec 8, 2026); a plan change, an overage or a renewal price can change them.
+Simple Phones' lowest published plan, 100 calls, is $97 a month, or $1,164 a year. Prices from simplephones.ai, read Dec 8, 2026. Renewal prices can change.
 
 ### Does Simple Phones have a free trial?
 
@@ -46,7 +46,7 @@ Simple Phones sells to any small business and names no trade in particular.
 
 ### What are the alternatives to Simple Phones?
 
-145 other AI receptionists and answering services serve the same trades or any small business. Simple Phones alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+171 other AI receptionists and answering services serve the same trades or any small business. Simple Phones alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

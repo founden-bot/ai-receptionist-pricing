@@ -1,6 +1,6 @@
-# AI receptionists that work with Keap: 22 compared by monthly bill (December 2026)
+# AI receptionists that work with Keap: 23 compared by monthly bill (December 2026)
 
-**Short answer.** 22 AI receptionists and answering services say on their own pages that they connect to Keap, 17 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Bigly Sales](https://aireceptionists.cc/receptionists/bigly-sales) ($179) and [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199), each on a plan that includes the connection.
+**Short answer.** 23 AI receptionists and answering services say on their own pages that they connect to Keap, 18 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Bigly Sales](https://aireceptionists.cc/receptionists/bigly-sales) ($179) and [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199), each on a plan that includes the connection.
 
 ## What each says about Keap
 
@@ -21,6 +21,7 @@
 | [KrispCall](https://aireceptionists.cc/receptionists/krispcall) | Quote only | Direct | "Keap Track calls and update contacts automatically, so your follow-ups are always based on the latest information." ([source](https://krispcall.com/integration/)) |
 | [LEX Reception](https://aireceptionists.cc/receptionists/lex-reception) | Quote only | Direct | "Automatically sync client data to Keap." ([source](https://www.lexreception.com/integrations)) |
 | [Lindy](https://aireceptionists.cc/receptionists/lindy) | Quote only | Direct | "Keap Infusionsoft Integration - AI Employee for Keap Infusionsoft" ([source](https://www.lindy.ai/integrations/keap-infusionsoft)) |
+| [NLPearl](https://aireceptionists.cc/receptionists/nlpearl) | $187 | Direct | "Connect Keap to NLPearl AI Phone Agents" ([source](https://nlpearl.ai/integrations)) |
 | [PupPilot](https://aireceptionists.cc/receptionists/puppilot) | Quote only | Direct | "Keap See how it works" ([source](https://www.puppilot.co/integrations/data-export)) |
 | [Ruby](https://aireceptionists.cc/receptionists/ruby) | Quote only | Direct | "Bring callers’ and website chatters’ information along with communication details from Ruby into your CRM." ([source](https://www.ruby.com/solutions/integrations/)) |
 
@@ -34,7 +35,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/keap](https:/
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-25. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-27. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

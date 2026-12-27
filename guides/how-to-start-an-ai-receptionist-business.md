@@ -1,6 +1,6 @@
 # How to start an AI receptionist business: what the software costs, what agencies charge, who pays commission
 
-For someone with no client yet. Every price is a vendor's or an agency's own, read on its page up to 2026-12-24. The page with the free tools for each step: [aireceptionists.cc/start-an-ai-receptionist-business](https://aireceptionists.cc/start-an-ai-receptionist-business).
+For someone with no client yet. Every price is a vendor's or an agency's own, read on its page up to 2026-12-27. The page with the free tools for each step: [aireceptionists.cc/start-an-ai-receptionist-business](https://aireceptionists.cc/start-an-ai-receptionist-business).
 
 ## How much can you make with an AI receptionist business?
 
@@ -12,7 +12,7 @@ Of 20 agencies that print a price in US dollars, the middle one asks $373 a mont
 
 ## What does a white label AI receptionist cost?
 
-38 of the 185 vendors we read let you sell under your own brand. What each charges you a month in all, at 100 calls of three minutes a client:
+39 of the 186 vendors we read let you sell under your own brand. What each charges you a month in all, at 100 calls of three minutes a client:
 
 | Vendor | 1 client | 3 clients | 10 clients |
 | --- | --- | --- | --- |
@@ -37,7 +37,7 @@ For your own number of clients and calls, up to 50: [aireceptionists.cc/white-la
 
 ## Which AI receptionists pay a commission for a business you send?
 
-77 publish what they pay. The business buys from the vendor, and you earn without running anything:
+78 publish what they pay. The business buys from the vendor, and you earn without running anything:
 
 - [AgentZap](https://aireceptionists.cc/receptionists/agentzap): Up to 20%
 - [AI Phone 360](https://aireceptionists.cc/receptionists/ai-phone-360): 20%
@@ -59,6 +59,7 @@ For your own number of clients and calls, up to 50: [aireceptionists.cc/white-la
 - [Callbook](https://aireceptionists.cc/receptionists/callbook): 25% for 12 months
 - [CallSetter AI](https://aireceptionists.cc/receptionists/callsetter-ai): 20%
 - [CallSphere](https://aireceptionists.cc/receptionists/callsphere): 22% for 12 months
+- [Captivite](https://aireceptionists.cc/receptionists/captivite): 20% for 12 months
 - [Clara](https://aireceptionists.cc/receptionists/clara): 50% for 12 months
 - [Clerx](https://aireceptionists.cc/receptionists/clerx): Up to 30%
 - [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk): Up to 30% for as long as they stay

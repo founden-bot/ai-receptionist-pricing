@@ -1,6 +1,6 @@
 # How much does Arini cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Arini is an AI receptionist. It does not publish its prices. Read on arini.ai, Nov 30, 2026.
+**Short answer.** Arini is an AI receptionist. Ask the vendor for a quote at your call volume. Read on arini.ai, Nov 30, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -15,6 +15,10 @@ What 300 calls a month cost at Arini cannot be worked out from its pages. The 5 
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Dentrix Ascend |
 
 ## More about Arini
+
+### How long does Arini take to set up?
+
+Arini says it can be running in days, connected to the systems you have.
 
 ### Does Arini have a free trial?
 
@@ -38,7 +42,7 @@ Arini names one trade on its own pages: dental offices.
 
 ### What are the alternatives to Arini?
 
-166 other AI receptionists and answering services serve the same trades. Arini alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+198 other AI receptionists and answering services serve the same trades. Arini alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

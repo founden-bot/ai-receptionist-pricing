@@ -1,6 +1,6 @@
 # How much does Stable cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Stable is an AI receptionist. Its lowest published plan is $99 a month with 100 calls. 300 calls a month of about 3 minutes come to $299 a month on its published prices. Read on stablehealth.io, Dec 24, 2026.
+**Short answer.** Stable is an AI receptionist. Its lowest published plan is $99 a month with 100 calls. 300 calls a month of about 3 minutes each come to $299 a month on Group practices. Read on stablehealth.io, Dec 24, 2026.
 
 ## Every plan
 
@@ -28,27 +28,27 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | --- | ---: | --- |
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | None of the same |
+| [SpeechSage](https://aireceptionists.cc/receptionists/speechsage) | $111 | None of the same |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $154 | None of the same |
 | [Aira](https://aireceptionists.cc/receptionists/aira) | $160 | None of the same |
-| [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | None of the same |
 
 ## More about Stable
 
 ### How much does Stable cost a year?
 
-Stable's lowest published plan, Small practices, is $99 a month, $1,188 a year. At 300 calls a month of about 3 minutes it comes to $299 a month, $3,588 a year. These are its published prices carried over twelve months (stablehealth.io, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
+Stable's lowest published plan, Small practices, is $99 a month, or $1,188 a year. For 300 calls a month of 3 minutes each, Group practices costs $299 a month, or $3,588 for twelve months at the same usage. Prices from stablehealth.io, read Dec 24, 2026. Renewal prices can change.
 
 ### Is Stable cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Stable that costs least at that volume comes to $299 a month on its published prices. Of the 67 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 42 cost less (the lowest, RingReady, $39) 3 the same, and 22 cost more. Across every kind of product for the same trades, 67 of 107 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Stable](https://aireceptionists.cc/receptionists/stable/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Stable that costs least at that volume comes to $299 a month on its published prices. Of the 75 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 50 cost less (the lowest, Caddy, $19.99) 3 the same, and 22 cost more. Across every kind of product for the same trades, 78 of 119 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Stable](https://aireceptionists.cc/receptionists/stable/alternatives).
 
 ### Is Stable or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Stable costs less: $299 a month against $633 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Stable, side by side](https://aireceptionists.cc/compare/agentzap-vs-stable).
+At 300 calls a month of about 3 minutes, Stable costs less: $299 a month against $632.50 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Stable, side by side](https://aireceptionists.cc/compare/agentzap-vs-stable).
 
 ### Is Stable or Aira cheaper?
 
-At 300 calls a month of about 3 minutes, Aira costs less: $160 a month against $299 for Stable, on their published prices (read Dec 24, 2026 and Dec 8, 2026). At another volume the order can change. [Aira vs Stable, side by side](https://aireceptionists.cc/compare/aira-vs-stable).
+At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $299 for Stable, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs Stable, side by side](https://aireceptionists.cc/compare/aira-vs-stable).
 
 ### Does Stable have a free trial?
 
@@ -68,7 +68,7 @@ Stable names one trade on its own pages: therapists and counselors.
 
 ### What are the alternatives to Stable?
 
-155 other AI receptionists and answering services serve the same trades. Stable alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+183 other AI receptionists and answering services serve the same trades. Stable alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

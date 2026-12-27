@@ -6,12 +6,12 @@ An AI receptionist costs a restaurant from $50 a month (SkipCalls) for 300 calls
 
 | Calls a month | Lowest bill | At | Middle bill | Bills published |
 | ---: | ---: | --- | ---: | ---: |
-| 100 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $134 | 43 |
-| 200 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $200 | 43 |
+| 100 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $134 | 45 |
+| 200 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $204 | 44 |
 | 300 | $50 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $249 | 43 |
-| 500 | $90* | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $319 | 40 |
-| 1,000 | $90* | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $579 | 36 |
-| 2,000 | $90* | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $1,226 | 35 |
+| 500 | $90* | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $339 | 41 |
+| 1,000 | $90* | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $579 | 37 |
+| 2,000 | $90* | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $1,175 | 36 |
 
 A plan marked * prints no number of calls it stops at; its terms may still limit unusual use.
 
@@ -19,12 +19,12 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 
 | The plan | Lowest at 300 calls | Lowest at 1,000 calls | To choose from |
 | --- | --- | --- | ---: |
-| Books the appointment | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 43 |
-| Puts urgent calls through to you | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 39 |
-| Texts the caller | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 38 |
-| All three on one plan | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 35 |
-| Answers in Spanish | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 31 |
-| Prints how much use is included | $50 (SkipCalls) | $250 (NeverClosed.AI) | 36 |
+| Books the appointment | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 45 |
+| Puts urgent calls through to you | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 41 |
+| Texts the caller | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 39 |
+| All three on one plan | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 36 |
+| Answers in Spanish | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 33 |
+| Prints how much use is included | $50 (SkipCalls) | $250 (NeverClosed.AI) | 38 |
 
 ## The software restaurants use
 
@@ -33,9 +33,9 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | OpenTable | $200 (Futuro AI) | $200 (Futuro AI) | 5 |
 | Resy | $200 (Futuro AI) | $200 (Futuro AI) | 3 |
 | Toast | $299 (NextPhone) | $299 (NextPhone) | 5 |
-| Square | $50 (SkipCalls) | $250 (NeverClosed.AI) | 9 |
+| Square | $50 (SkipCalls) | $250 (NeverClosed.AI) | 10 |
 | SevenRooms | $200 (Futuro AI) | $200 (Futuro AI) | 3 |
-| Clover | $298 (Nextiva XBert) | $350 (Maple) | 4 |
+| Clover | $298 (Nextiva XBert) | $350 (Maple) | 5 |
 
 ## Every published bill, lowest first
 
@@ -72,12 +72,14 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet) | $99 | $299 | $599 | ask |
 | [RingFoods](https://aireceptionists.cc/receptionists/ringfoods) | $135 | $300 | $425 | $800 |
 | [Ringmere](https://aireceptionists.cc/receptionists/ringmere) | $111 | $303 | $495 | $916 |
+| [Captivite](https://aireceptionists.cc/receptionists/captivite) | $159 | $339 | $449 | $674 |
 | [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $135 | $349 | $524 | $1,049 |
 | [VoiceController](https://aireceptionists.cc/receptionists/voicecontroller) | $134 | $359 | $659 | $1,409 |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $289 | at most $389 | ask | ask |
 | [SEEB AI](https://aireceptionists.cc/receptionists/seeb-ai) | $195 | $395 | $595 | $995 |
 | [Evoriqa](https://aireceptionists.cc/receptionists/evoriqa) | $99 | $399 | $399 | ask |
 | [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $162 | $409 | ask | ask |
+| [Rexpt](https://aireceptionists.cc/receptionists/rexpt) | $119 | at most $435 | at most $599 | at most $1,485 |
 | [Merrows](https://aireceptionists.cc/receptionists/merrows) | $171 | $441 | $562 | $1,048 |
 | [Aloware](https://aireceptionists.cc/receptionists/aloware) | $449 | $449 | $449 | $499 |
 | [Newo.ai](https://aireceptionists.cc/receptionists/newo-ai) | $175 | $449 | $749 | $1,499 |
@@ -93,7 +95,7 @@ For 100 calls a month $30 (SkipCalls), for 300 calls a month $50 (SkipCalls), fo
 
 **Which AI receptionists connect to OpenTable, Resy or Toast?**
 
-OpenTable: 5 with a published bill, from $200 (Futuro AI) for 300 calls. Resy: 3 with a published bill, from $200 (Futuro AI) for 300 calls. Toast: 5 with a published bill, from $299 (NextPhone) for 300 calls. Square: 9 with a published bill, from $50 (SkipCalls) for 300 calls. SevenRooms: 3 with a published bill, from $200 (Futuro AI) for 300 calls. Clover: 4 with a published bill, from $298 (Nextiva XBert) for 300 calls. Each price is for the plan that has the connection.
+OpenTable: 5 with a published bill, from $200 (Futuro AI) for 300 calls. Resy: 3 with a published bill, from $200 (Futuro AI) for 300 calls. Toast: 5 with a published bill, from $299 (NextPhone) for 300 calls. Square: 10 with a published bill, from $50 (SkipCalls) for 300 calls. SevenRooms: 3 with a published bill, from $200 (Futuro AI) for 300 calls. Clover: 5 with a published bill, from $298 (Nextiva XBert) for 300 calls. Each price is for the plan that has the connection.
 
 **Do I pay for every call or only for the missed ones?**
 
@@ -101,7 +103,7 @@ For the calls you forward. Set your phone to forward only when nobody answers an
 
 **What happens when a month is busier than the plan?**
 
-Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. 7 of the 43 priced here have no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
+Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. 8 of the 45 priced here have no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
 
 **Is an AI receptionist cheaper than an answering service?**
 

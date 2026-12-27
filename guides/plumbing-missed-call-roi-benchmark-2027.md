@@ -1,11 +1,11 @@
 # 2027 Plumbing Missed-Call ROI & AI Receptionist Comparison: Burst-Pipe Dispatch & 300-Call Bills
 
 > Canonical live guide, with calculators and current offers: https://aireceptionists.cc/blog/plumbing-missed-call-roi-benchmark-2027
-> Updated: 2026-12-19 | Dataset: 268 AI receptionists and answering services (CC BY 4.0)
+> Updated: 2026-12-19 | Dataset: 307 AI receptionists and answering services (CC BY 4.0)
 
-**Direct answer (updated December 2026 for Q1 2027 plumbing budgets):** In a worked starting scenario of **10 missed calls per week, a $450 average plumbing ticket, and a 35% booked-job rate**, a residential plumbing shop leaves **$6,820/month ($81,837/year)** on the table, while a single missed water-heater replacement ($1,800 to $3,500) or main sewer-line repair ($3,000+) covers an entire year of AI phone answering. Across 112 AI receptionists and answering services that explicitly name plumbers on their own pages, published 300-call monthly bills start from [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39/mo) (and from [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50/mo) among providers stating live 2am emergency transfer or on-call dispatch), compared with **$1,475/mo** at [PATLive](https://aireceptionists.cc/receptionists/patlive) or **$500/mo** at [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai).
+**Direct answer (updated December 2026 for Q1 2027 plumbing budgets):** In a worked starting scenario of **10 missed calls per week, a $450 average plumbing ticket, and a 35% booked-job rate**, a residential plumbing shop leaves **$6,820/month ($81,837/year)** on the table, while a single missed water-heater replacement ($1,800 to $3,500) or main sewer-line repair ($3,000+) covers an entire year of AI phone answering. Across 122 AI receptionists and answering services that explicitly name plumbers on their own pages, published 300-call monthly bills start from [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39/mo) (and from [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50/mo) among providers stating live 2am emergency transfer or on-call dispatch), compared with **$1,475/mo** at [PATLive](https://aireceptionists.cc/receptionists/patlive) or **$500/mo** at [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai).
 
-Every price, 2am emergency routing statement, free trial, and field-service integration below is pulled live from our 268-vendor open dataset on [/data](https://aireceptionists.cc/data), read directly from each vendor's published pages.
+Every price, 2am emergency routing statement, free trial, and field-service integration below is pulled live from our 307-vendor open dataset on [/data](https://aireceptionists.cc/data), read directly from each vendor's published pages.
 
 ## Why plumbing shops lose high-ticket calls (and the 2027 missed-call math)
 
@@ -25,7 +25,7 @@ Even if an AI receptionist catches only **one emergency drain clearing or water-
 
 For plumbing contractors, the single biggest separator between a cheap generic voicemail bot and a real dispatch receptionist is the **2am burst-pipe test**: does the vendor's published documentation confirm it transfers active water leaks live to your on-call plumber or dispatches the technician immediately, or does it only take a message?
 
-Here are 112-trade-aligned providers compared at **300 calls per month (3 minutes/call, 900 minutes total)**, showing published starting price, 300-call bill with overages, free trial, and stated 2am emergency action:
+Here are 122-trade-aligned providers compared at **300 calls per month (3 minutes/call, 900 minutes total)**, showing published starting price, 300-call bill with overages, free trial, and stated 2am emergency action:
 
 | Receptionist | Starts at | 300 calls a month | Trial | Urgent call at 2am |
 |---|---|---|---|---|
@@ -33,26 +33,26 @@ Here are 112-trade-aligned providers compared at **300 calls per month (3 minute
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $29.99/mo | **$50/mo** | 7-day free trial | Puts the caller through |
 | [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $5/mo | **$69/mo** | no trial stated | Puts the caller through |
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $69.99/mo on Clara Pro | **$70/mo** | 7-day free trial | Puts the caller through |
-| [ElevenLabs Agents](https://aireceptionists.cc/receptionists/elevenlabs-agents) | $0/mo | **$72/mo** | Free trial | Not on its pages |
+| [ElevenLabs Agents](https://aireceptionists.cc/receptionists/elevenlabs-agents) | $0/mo | **$72/mo** | Free to start | Not on its pages |
+| [Balaay](https://aireceptionists.cc/receptionists/balaay) | $29/mo | **$79/mo** | 30-day free trial | Not checked yet |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $49/mo | **$89/mo** | no trial stated | Alerts your on-call |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90/mo | **$90/mo** | 3-day free trial | Puts the caller through |
 | [EverAnswer](https://aireceptionists.cc/receptionists/everanswer) | $24.95/mo | **$99/mo** | 7-day free trial | Not checked yet |
 | [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99/mo | **$99/mo** | no trial stated | Not checked yet |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $99/mo on Professional | **$99/mo** | 7-day free trial | Puts the caller through |
+| [SpeechSage](https://aireceptionists.cc/receptionists/speechsage) | $3/mo | **$111/mo** | Free to start | Not checked yet |
+| [Zinng](https://aireceptionists.cc/receptionists/zinng) | $49/mo | **$133/mo** | 7-day free trial | Not checked yet |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $45/mo | **$144/mo** | 7-day free trial | Puts the caller through |
 | [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $49/mo | **$149/mo** | 14-day free trial | Puts the caller through |
 | [OrangeChat](https://aireceptionists.cc/receptionists/orangechat) | $49/mo | **$149/mo** | 14-day free trial | Puts the caller through |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149/mo on Scale | **$149/mo** | 7-day free trial | Puts the caller through |
 | [Virtual Reception](https://aireceptionists.cc/receptionists/virtual-reception-ai) | $149/mo on Business | **$149/mo** | 7-day free trial | Puts the caller through |
 | [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $69/mo | **$160/mo** | 7-day free trial | Not checked yet |
-| [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $33/mo on Sona credits Tier 1 with the $14 add-on | **$160/mo** | 7-day free trial | Puts the caller through |
+| [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $33/mo | **$160/mo** | 7-day free trial | Puts the caller through |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $24.95/mo | **$160/mo** | 14-day free trial | Puts the caller through |
 | [Autocalls](https://aireceptionists.cc/receptionists/autocalls) | $34/mo | **$161/mo** | no trial stated | Not checked yet |
 | [While You Work](https://aireceptionists.cc/receptionists/while-you-work) | $50/mo | **$165/mo** | 7-day free trial | Not checked yet |
-| [LobbyStack](https://aireceptionists.cc/receptionists/lobbystack) | $30/mo | **$172/mo** | 14-day free trial | Puts the caller through |
-| [dolfyn](https://aireceptionists.cc/receptionists/dolfyn) | $179/mo | **$179/mo** | 14-day free trial | Not checked yet |
-| [Ringzy AI](https://aireceptionists.cc/receptionists/ringzy-ai) | $39/mo | **$179/mo** | 7-day free trial | Puts the caller through |
-| [RingOperator](https://aireceptionists.cc/receptionists/ringoperator) | $25/mo | **$180/mo** | 30-day free trial | Alerts your on-call |
+| [Ring Jenny](https://aireceptionists.cc/receptionists/ring-jenny) | $0/mo | **$171/mo** | 7-day free trial | Not checked yet |
 
 _Each month is the vendor's own published plans and overage at 300 calls of 3 minutes (900 minutes), the cheapest way its prices allow, on a plan that has what the last column says. Every figure links to the vendor's page here, with the plan, the quote and the page it was read on._
 
@@ -72,7 +72,7 @@ Many plumbing owners compare flat-rate contractor platforms alongside VoIP phone
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $299/mo on Growth | **$299/mo** | 7-day free trial | ServiceTitan, Housecall Pro +3 |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $49/mo | **$199/mo** | 14-day free trial | Housecall Pro, Jobber |
 | [VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet) | $99/mo | **$299/mo** | 7-day trial for $19 | None stated |
-| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $0/mo | **$298/mo** | 14-day free trial | Housecall Pro, Jobber |
+| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $100/mo | **$298/mo** | Free trial | Housecall Pro, Jobber |
 | [Vida](https://aireceptionists.cc/receptionists/vida) | $250/mo | **$385/mo** | no trial stated | None stated |
 | [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $95/mo | **$345/mo** | 14-day free trial | Jobber |
 | [Call Crew](https://aireceptionists.cc/receptionists/call-crew) | $497/mo | **$497/mo** | no trial stated | ServiceTitan, Housecall Pro +3 |
@@ -113,7 +113,7 @@ When temperatures plunge below 20 degrees F and frozen pipes burst across your s
 | [AI-Receptionist.com](https://aireceptionists.cc/receptionists/ai-receptionist-com) | $14/mo | **$699/mo** | 7-day free trial | Puts the caller through |
 | [Vida](https://aireceptionists.cc/receptionists/vida) | $250/mo | **$700/mo** | no trial stated | Puts the caller through |
 | [YourAtlas (Atlas)](https://aireceptionists.cc/receptionists/youratlas) | $99/mo | **$899/mo** | no trial stated | Not on its pages |
-| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $0/mo | **$991/mo** | 14-day free trial | Puts the caller through |
+| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $100/mo | **$991/mo** | Free trial | Puts the caller through |
 | [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $95/mo | **$550/mo** | 14-day free trial | Puts the caller through |
 | [CallSetter AI](https://aireceptionists.cc/receptionists/callsetter-ai) | $497/mo | **$1,217/mo** | no trial stated | Not on its pages |
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $50/mo | **$2,019/mo** | no trial stated | Puts the caller through |

@@ -1,6 +1,6 @@
-# AI receptionists that work with ModMed: 17 compared by monthly bill (December 2026)
+# AI receptionists that work with ModMed: 18 compared by monthly bill (December 2026)
 
-**Short answer.** 17 AI receptionists and answering services say on their own pages that they connect to ModMed, 10 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) ($298) and [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450), each on a plan that includes the connection.
+**Short answer.** 18 AI receptionists and answering services say on their own pages that they connect to ModMed, 11 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) ($298) and [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450), each on a plan that includes the connection.
 
 ## What each says about ModMed
 
@@ -16,6 +16,7 @@
 | [KickCall](https://aireceptionists.cc/receptionists/kickcall) | Quote only | Direct | "Modmed EHR AI Voice Receptionist for ModMed EHR Users Healthcare Software Live" ([source](https://www.kickcall.ai/integrations)) |
 | [OpenCall.ai](https://aireceptionists.cc/receptionists/opencall-ai) | Quote only | Direct | "eClinicalWorks NextGen ModMed Nextech MedEvolve Dentrix" ([source](https://opencall.ai/)) |
 | [PolyAI](https://aireceptionists.cc/receptionists/polyai) | $199 | Direct | "PolyAI integrates directly with ModMed to automatically handle inbound call volume" ([source](https://poly.ai/blog/modmed-polyai-voice-ai-integration)) |
+| [Prosper AI](https://aireceptionists.cc/receptionists/prosper-ai) | Quote only | Direct | "integrates natively with athenahealth, ModMed, eClinicalWorks, Veradigm, Epic, and 80+ EHRs" ([source](https://www.getprosper.ai/integrations)) |
 
 Also: Assort Health (API), VoxHealth (API), Aida, EliseAI, GetHelpdesk.AI, Hello Patient and MedPhone.
 
@@ -27,7 +28,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/modmed](https
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-25. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-27. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

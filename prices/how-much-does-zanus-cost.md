@@ -30,7 +30,15 @@ What 300 calls a month cost at Zanus AI cannot be worked out from its pages. The
 
 ### How much does Zanus AI cost a year?
 
-Zanus AI's lowest published plan, AI Phone (single function), is $99 a month, $1,188 a year. These are its published prices carried over twelve months (zanusai.com, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
+Zanus AI's lowest published plan, AI Phone (single function), is $99 a month, or $1,188 a year. Prices from zanusai.com, read Dec 24, 2026. Renewal prices can change.
+
+### Can I cancel Zanus AI?
+
+Fees are not refunded, and that includes the rest of a year paid up front. You cancel on the billing page, and it keeps working to the end of the term you paid for.
+
+### How long does Zanus AI take to set up?
+
+Zanus says it is running within days: you add a line to your site, forward your phone and give it your documents.
 
 ### Does Zanus AI have a free trial?
 
@@ -50,7 +58,7 @@ Zanus AI names 16 trades on its own pages: medical practices, home service busin
 
 ### What are the alternatives to Zanus AI?
 
-228 other AI receptionists and answering services serve the same trades or any small business. Zanus AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+264 other AI receptionists and answering services serve the same trades or any small business. Zanus AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

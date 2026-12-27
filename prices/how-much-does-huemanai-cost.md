@@ -1,6 +1,6 @@
 # How much does HuemanAI cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** HuemanAI is AI phone answering built into practice or business software. It does not publish its prices. Read on huemanai.co.uk, Dec 24, 2026.
+**Short answer.** HuemanAI is AI phone answering built into practice or business software. Ask the vendor for a quote at your call volume. Read on huemanai.co.uk, Dec 24, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -38,7 +38,7 @@ HuemanAI names 3 trades on its own pages: salons and spas, hotels and inns and r
 
 ### What are the alternatives to HuemanAI?
 
-177 other AI receptionists and answering services serve the same trades. HuemanAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+205 other AI receptionists and answering services serve the same trades. HuemanAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

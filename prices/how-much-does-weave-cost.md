@@ -1,6 +1,6 @@
 # How much does Weave cost? Every published plan (December 2026)
 
-**Short answer.** Weave is AI phone answering built into practice or business software. The price of its AI receptionist is a quote; only the plans it is added to have a published price. Read on getweave.com, Dec 23, 2026.
+**Short answer.** Weave is AI phone answering built into practice or business software. The AI receptionist requires a separate quote on top of the base plan. Read on getweave.com, Dec 23, 2026.
 
 ## Every plan
 
@@ -27,7 +27,15 @@ What 300 calls a month cost at Weave cannot be worked out from its pages. The 5 
 
 ### Does Weave have an AI receptionist?
 
-Yes: Weave AI Receptionist. It answers calls and texts and books appointments for dental, medical and optometry offices. Weave calls it early access, and veterinary offices join a waitlist. Price: quoted by its sales team, on top of a Weave plan. [The same answer for 103 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Weave AI Receptionist. It answers calls and texts and books appointments for dental, medical and optometry offices. Weave calls it early access, and veterinary offices join a waitlist. Price: quoted by its sales team, on top of a Weave plan. [The same answer for 110 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+
+### What do customers say about Weave?
+
+Its app has 4.4 of 5 from 1,251 ratings on Apple's App Store. Of the 47 written App Store reviews we read (Dec 2024 to Nov 2026), the praise that comes back: the app is easy to use (9); staff can text and communicate with patients through it (8); users can stay connected while away from the office (7). The complaints that come back: the app crashes, freezes or needs restarting (8); calls drop, fail or have sound problems (4); notifications or alert badges do not always show (2). The reviews are of the whole app, not of its AI receptionist alone.
+
+### Can I cancel Weave?
+
+Nothing is refunded when you cancel. Without a fixed term, cancel at least 30 days before the next billing period, or it renews. With a fixed term, leaving early means paying the rest of it.
 
 ### Does Weave have a free trial?
 
@@ -35,7 +43,7 @@ Weave says it offers no free trial: "Weave does not offer a free trial for our f
 
 ### Is Weave HIPAA compliant?
 
-Weave calls itself HIPAA compliant, but the pages we read do not say it signs a business associate agreement (BAA). As we read it: "Like everything Weave builds, AI Receptionist has been designed to meet and exceed the standards of HIPAA". Ask for the BAA in writing, and which plan it comes with, before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Weave says on its own pages that it signs a business associate agreement (BAA). As we read it: "We also sign business associate agreements with our customers". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does Weave handle emergency calls?
 
@@ -51,7 +59,7 @@ Weave names 6 trades on its own pages: dental offices, medical practices, med sp
 
 ### What are the alternatives to Weave?
 
-190 other AI receptionists and answering services serve the same trades. Weave alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+225 other AI receptionists and answering services serve the same trades. Weave alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

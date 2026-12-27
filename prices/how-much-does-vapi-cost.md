@@ -1,6 +1,6 @@
 # How much does Vapi cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Vapi is a platform for building your own AI voice agent. It has a free plan, and an extra minute on it costs $0.082. 300 calls a month of about 3 minutes come to $74 a month on its published prices. Billed on top: All-in rate from Vapi's own 1,000-minute estimate ($82 to $129); the model and voice you pick move it within that range. Read on vapi.ai, Nov 30, 2026.
+**Short answer.** Vapi is a platform for building your own AI voice agent. It charges from $0.082 per minute. 300 calls a month of about 3 minutes each come to $73.80 a month on Pay as you go before extras. Billed on top: All-in rate from Vapi's own 1,000-minute estimate ($82 to $129); the model and voice you pick move it within that range. Read on vapi.ai, Nov 30, 2026.
 
 ## Every plan
 
@@ -17,9 +17,9 @@ Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fe
 
 | Calls a month | The bill | How |
 | ---: | ---: | --- |
-| 100 | $25 | Pay as you go: no monthly fee plus 300 minutes at $0.08 |
-| 300 | $74 | Pay as you go: no monthly fee plus 900 minutes at $0.08 |
-| 600 | $148 | Pay as you go: no monthly fee plus 1,800 minutes at $0.08 |
+| 100 | $25 | Pay as you go: no monthly fee plus 300 minutes at $0.082 |
+| 300 | $74 | Pay as you go: no monthly fee plus 900 minutes at $0.082 |
+| 600 | $148 | Pay as you go: no monthly fee plus 1,800 minutes at $0.082 |
 
 ## What costs more
 
@@ -41,19 +41,19 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Is Vapi cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Vapi that costs least at that volume comes to $74 a month on its published prices. Of the 12 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 2 cost less (the lowest, Retell AI, $63) and 10 cost more. Across every kind of product for the same trades, 7 of 118 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Vapi](https://aireceptionists.cc/receptionists/vapi/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Vapi that costs least at that volume comes to $73.80 a month on its published prices. Of the 15 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 2 cost less (the lowest, Retell AI, $63) and 13 cost more. Across every kind of product for the same trades, 9 of 130 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Vapi](https://aireceptionists.cc/receptionists/vapi/alternatives).
 
 ### Is Vapi or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Vapi costs less: $74 a month against $633 for AgentZap, on their published prices (read Nov 30, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Vapi, side by side](https://aireceptionists.cc/compare/agentzap-vs-vapi).
+At 300 calls a month of about 3 minutes, Vapi costs less: $73.80 a month against $632.50 for AgentZap, on their published prices (read Nov 30, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Vapi, side by side](https://aireceptionists.cc/compare/agentzap-vs-vapi).
 
 ### Is Vapi or Aira cheaper?
 
-At 300 calls a month of about 3 minutes, Vapi costs less: $74 a month against $160 for Aira, on their published prices (read Nov 30, 2026 and Dec 8, 2026). At another volume the order can change. [Aira vs Vapi, side by side](https://aireceptionists.cc/compare/aira-vs-vapi).
+At 300 calls a month of about 3 minutes, Vapi costs less: $73.80 a month against $159.95 for Aira, on their published prices (read Nov 30, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs Vapi, side by side](https://aireceptionists.cc/compare/aira-vs-vapi).
 
 ### Does Vapi have a free trial?
 
-Vapi has a plan that costs nothing a month or starts you with free credits, capped at what its pricing page states. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Vapi's pages state no free trial of a set length. What they say about trying it: "$5 free credits to get you started". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
 ### Can I call Vapi's AI receptionist before I buy?
 
@@ -73,7 +73,7 @@ Vapi names 4 trades on its own pages: dental offices, medical practices, therapi
 
 ### What are the alternatives to Vapi?
 
-183 other AI receptionists and answering services serve the same trades or any small business. Vapi alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+216 other AI receptionists and answering services serve the same trades or any small business. Vapi alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

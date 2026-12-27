@@ -28,7 +28,7 @@ What 300 calls a month cost at Sharrk cannot be worked out from its pages. The 5
 
 ### How much does Sharrk cost a year?
 
-Sharrk's lowest published plan, Core, is $99 a month, $1,188 a year; billed annually it is $83 a month, $990 a year. These are its published prices carried over twelve months (sharrk.io, read Dec 21, 2026); a plan change, an overage or a renewal price can change them.
+Sharrk's lowest published plan, Core, is $99 a month, or $1,188 a year. With annual billing it is $82.50 a month, or $990 a year. Prices from sharrk.io, read Dec 21, 2026. Renewal prices can change.
 
 ### Does Sharrk have a free trial?
 
@@ -48,7 +48,7 @@ Sharrk names 15 trades on its own pages: med spas, HVAC contractors, plumbers, e
 
 ### What are the alternatives to Sharrk?
 
-207 other AI receptionists and answering services serve the same trades or any small business. Sharrk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+235 other AI receptionists and answering services serve the same trades or any small business. Sharrk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -1,6 +1,6 @@
 # How much does Netic cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Netic is an AI receptionist. It does not publish its prices. Read on netic.ai, Dec 8, 2026.
+**Short answer.** Netic is an AI receptionist. Ask the vendor for a quote at your call volume. Read on netic.ai, Dec 8, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -8,13 +8,17 @@ What 300 calls a month cost at Netic cannot be worked out from its pages. The 5 
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | ServiceTitan |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Zoho CRM |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Zoho CRM, ServiceTitan |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | Zoho CRM |
-| [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $146 | Zoho CRM |
-| [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | ServiceTitan, Zoho CRM |
+| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Zoho CRM |
+| [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Zoho CRM |
 
 ## More about Netic
+
+### How long does Netic take to set up?
+
+Netic says it can go live within minutes. It names no setup fee, so ask whether there is one.
 
 ### Does Netic have a free trial?
 
@@ -30,15 +34,15 @@ Netic's pages say nothing specific about urgent or emergency calls. Ask in the d
 
 ### What does Netic integrate with?
 
-Netic says it connects to ServiceTitan, PestPac, FieldRoutes, Aspire, Pool Brain, Salesforce, Microsoft Dynamics 365, LeadPerfection, Zoho CRM, according to its own pages (read Dec 8, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Netic says it connects to ServiceTitan, PestPac, FieldRoutes, Aspire, Pool Brain, Salesforce, Microsoft Dynamics 365, LeadPerfection, Zoho CRM, Cargas, according to its own pages (read Dec 8, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Netic for?
 
-Netic names 4 trades on its own pages: HVAC contractors, plumbers, electricians and home service businesses.
+Netic names 8 trades on its own pages: HVAC contractors, plumbers, electricians, roofers, home service businesses, pest control companies, veterinary clinics and auto repair shops.
 
 ### What are the alternatives to Netic?
 
-173 other AI receptionists and answering services serve the same trades. Netic alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+217 other AI receptionists and answering services serve the same trades. Netic alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -1,6 +1,6 @@
-# Which phone systems and business software have an AI receptionist of their own? (103 checked)
+# Which phone systems and business software have an AI receptionist of their own? (110 checked)
 
-Of 103 phone companies and programs small businesses use, 62 have an AI that answers the business's calls and talks with the caller, 11 offer a partner's, 8 have announced one and 22 have none. A phone menu, voicemail transcripts or a website chatbot does not count. Read on each company's own pages by 2026-12-24.
+Of 110 phone companies and programs small businesses use, 65 have an AI that answers the business's calls and talks with the caller, 11 offer a partner's, 8 have announced one and 26 have none. A phone menu, voicemail transcripts or a website chatbot does not count. Read on each company's own pages by 2026-12-27.
 
 Type the one you use, and see which receptionists connect to it: [aireceptionists.cc/does-it-have-an-ai-receptionist](https://aireceptionists.cc/does-it-have-an-ai-receptionist). The same facts as a table: [built_in_receptionists.csv](../built_in_receptionists.csv).
 
@@ -12,7 +12,7 @@ Yes, AI Receptionist (AIR). From $39 a month on top of a RingEX phone plan, or $
 
 ### [Does Nextiva have an AI receptionist?](../answers/does-nextiva-have-an-ai-receptionist.md)
 
-Yes, XBert. $1.50 per conversation, or $100 a month for 100 of them, on top of a phone plan. XBert answers calls, texts and chats, books appointments and hands off to your staff. ([source](https://www.nextiva.com/pricing/))
+Yes, XBert. On a Nextiva phone plan, the first 10 conversations are free, then $1.50 each. Standalone XBert starts at $100 a month for 100 conversations on an annual plan, then $0.99 each up to 1,000. XBert answers calls, texts and chats, books appointments and hands off to your staff. ([source](https://xbert.ai/pricing))
 
 ### [Does Zoom Phone have an AI receptionist?](../answers/does-zoom-phone-have-an-ai-receptionist.md)
 
@@ -86,6 +86,18 @@ Yes, RingCentral AI Receptionist. $39 a month for each 100 minutes. When they ru
 
 Yes, Teams Phone Agent. Billed by use in Microsoft's Copilot Credits, on top of a Teams Phone license. Open to every customer since 30 September 2026. It screens calls, answers questions, books appointments and routes callers without a phone menu. An administrator sets it up. ([source](https://learn.microsoft.com/en-us/microsoftteams/aa-cq-plan-overview))
 
+### [Does 3CX have an AI receptionist?](../answers/does-3cx-have-an-ai-receptionist.md)
+
+Yes, 3CX AI Receptionist. Needs the AI edition, from $575 a year. OpenAI or xAI bills the talk time to your own account. It answers questions from files you give it, screens spam and transfers callers by topic or by name. You set it up yourself in the 3CX admin console. ([source](https://www.3cx.com/docs/ai-agent-configuration/))
+
+### [Does Yeastar have an AI receptionist?](../answers/does-yeastar-have-an-ai-receptionist.md)
+
+Yes, Yeastar AI Receptionist. Sold in minutes by Yeastar's resellers. The plan comes with 60 free minutes, once. It answers up to 10 calls at once on a P-Series phone system, answers questions from your own information and transfers callers. ([source](https://help.yeastar.com/en/p-series-cloud-edition/ai-guide/ai-receptionist-overview.html))
+
+### [Does BT have an AI receptionist?](../answers/does-bt-have-an-ai-receptionist.md)
+
+Yes, BT AI Receptionist, made by RingCentral. Sold in bundles from 100 to 14,000 minutes a month. BT publishes no price for them. It answers day and night, books meetings and passes callers to your people. When the minutes run out it stops, unless you allow extra use. ([source](https://business.bt.com/calling-messaging-tools/contact-centres/ai-receptionist/))
+
 ### [Does Verizon Business have an AI receptionist?](../answers/does-verizon-business-have-an-ai-receptionist.md)
 
 No. Verizon's One Talk has an automated receptionist, which greets callers and helps them reach the right department. It is a menu, not an AI that talks with them. ([source](https://www.verizon.com/business/products/voice-collaboration/one-talk/))
@@ -93,6 +105,22 @@ No. Verizon's One Talk has an automated receptionist, which greets callers and h
 ### [Does Comcast Business have an AI receptionist?](../answers/does-comcast-business-have-an-ai-receptionist.md)
 
 No. Comcast's VoiceEdge phone system has an automated attendant that lets callers choose an extension or department. ([source](https://business.comcast.com/enterprise/products-services/unified-communications/comcast-business-voiceedge))
+
+### [Does MightyCall have an AI receptionist?](../answers/does-mightycall-have-an-ai-receptionist.md)
+
+No. It has a phone menu, call queues and summaries written by AI after a call. No AI talks with the caller. ([source](https://www.mightycall.com/features/))
+
+### [Does iPlum have an AI receptionist?](../answers/does-iplum-have-an-ai-receptionist.md)
+
+No. A second business number on your own phone, with a menu callers press through. No AI answers them. ([source](https://www.iplum.com/business-phone-system))
+
+### [Does Community Phone have an AI receptionist?](../answers/does-community-phone-have-an-ai-receptionist.md)
+
+No. A landline that runs on the mobile network, with a phone menu on its business plans. Its pages name no AI that answers. ([source](https://www.communityphone.org/business))
+
+### [Does eReceptionist have an AI receptionist?](../answers/does-ereceptionist-have-an-ai-receptionist.md)
+
+No. Despite the name, no receptionist answers. It is a UK number that forwards calls to your mobile, with recorded greetings and voicemail sent by email. ([source](https://www.ereceptionist.co.uk/))
 
 ### [Does Google Voice have an AI receptionist?](../answers/does-google-voice-have-an-ai-receptionist.md)
 
@@ -252,7 +280,7 @@ Yes, Torque360 AI Receptionist. $49.99 a month with 350 minutes, on top of the s
 
 ### [Does ServiceM8 have an AI receptionist?](../answers/does-servicem8-have-an-ai-receptionist.md)
 
-Yes, ServiceM8 Phone Agent. Included in ServiceM8 Phone from $32 a month with 500 call minutes (Connect Plus), then 3 cents a minute. It answers calls during the day, after hours or in place of voicemail, handles common questions and passes urgent ones to your team. ([source](https://support.servicem8.com/help-center/servicem8-add-ons/servicem8-phone-agent/introducing-the-servicem8-phone-agent))
+Yes, ServiceM8 Phone Agent. In the US, ServiceM8 Phone Connect Plus adds US$32 a month to your subscription for 500 call minutes, then 3 cents a minute. It answers calls during the day, after hours or in place of voicemail, handles common questions and passes urgent ones to your team. ([source](https://support.servicem8.com/help-center/servicem8-add-ons/servicem8-phone-agent/introducing-the-servicem8-phone-agent))
 
 ### [Does FieldPulse have an AI receptionist?](../answers/does-fieldpulse-have-an-ai-receptionist.md)
 

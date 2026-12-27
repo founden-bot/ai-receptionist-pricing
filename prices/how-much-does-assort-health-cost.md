@@ -1,6 +1,6 @@
 # How much does Assort Health cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Assort Health is an AI receptionist. It does not publish its prices. Read on assorthealth.com, Dec 24, 2026.
+**Short answer.** Assort Health is an AI receptionist. Ask the vendor for a quote at your call volume. Read on assorthealth.com, Dec 24, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -26,7 +26,7 @@ Yes: Assort Health publishes a demo phone number on its site (assorthealth.com, 
 
 ### Is Assort Health HIPAA compliant?
 
-The pages of Assort Health we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Assort Health says on its own pages that it signs a business associate agreement (BAA). As we read it: "Assort Health executes a BAA with the practice and maintains business associate contracts with every subprocessor behind the AI voice agent". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### What does Assort Health integrate with?
 
@@ -38,7 +38,7 @@ Assort Health names 2 trades on its own pages: medical practices and therapists 
 
 ### What are the alternatives to Assort Health?
 
-170 other AI receptionists and answering services serve the same trades. Assort Health alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+201 other AI receptionists and answering services serve the same trades. Assort Health alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

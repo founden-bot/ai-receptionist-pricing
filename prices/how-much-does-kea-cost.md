@@ -1,6 +1,6 @@
 # How much does Kea cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Kea is an AI receptionist. It does not publish its prices. Read on kea.ai, Dec 8, 2026.
+**Short answer.** Kea is an AI receptionist. Ask the vendor for a quote at your call volume. Read on kea.ai, Dec 8, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -12,7 +12,7 @@ What 300 calls a month cost at Kea cannot be worked out from its pages. The 5 th
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Square, Clover |
 | [RingFoods](https://aireceptionists.cc/receptionists/ringfoods) | $300 | Square, Clover, Toast |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Toast, Clover |
-| [Merrows](https://aireceptionists.cc/receptionists/merrows) | $441 | Square, Toast |
+| [Rexpt](https://aireceptionists.cc/receptionists/rexpt) | $435 | Clover, Square |
 
 ## More about Kea
 
@@ -38,7 +38,7 @@ Kea names one trade on its own pages: restaurants.
 
 ### What are the alternatives to Kea?
 
-161 other AI receptionists and answering services serve the same trades. Kea alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+188 other AI receptionists and answering services serve the same trades. Kea alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

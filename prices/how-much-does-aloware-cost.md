@@ -1,6 +1,6 @@
 # How much does Aloware cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Aloware is a business phone system with an AI receptionist add-on. Its lowest published plan is $449 a month with 2500 minutes, and an extra minute on it costs $0.10. 300 calls a month of about 3 minutes come to $449 a month on its published prices. Read on aloware.com, Dec 24, 2026.
+**Short answer.** Aloware is a business phone system with an AI receptionist add-on. Its lowest published plan is $449 a month with 2,500 minutes. An extra minute costs $0.10. 300 calls a month of about 3 minutes each come to $449 a month on AloAi Voice Agent (add-on to a seat plan). Read on aloware.com, Dec 24, 2026.
 
 ## Every plan
 
@@ -30,26 +30,34 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Calendly, Cal.com, HubSpot, Salesforce |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Clio, Calendly, Cal.com, HubSpot |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Clio, HubSpot, Zapier, Calendly |
+| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Calendly, Clio, Zoho CRM, Pipedrive |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | HubSpot, GoHighLevel, Cal.com, Slack |
-| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Calendly, Cal.com, Zoho CRM, Zapier |
 
 ## More about Aloware
 
 ### How much does Aloware cost a year?
 
-Aloware's lowest published plan, AloAi Voice Agent (add-on to a seat plan), is $449 a month, $5,388 a year. At 300 calls a month of about 3 minutes it comes to $449 a month, $5,388 a year. These are its published prices carried over twelve months (aloware.com, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
+Aloware's lowest published plan, AloAi Voice Agent (add-on to a seat plan), is $449 a month, or $5,388 a year. For 300 calls a month of 3 minutes each, AloAi Voice Agent (add-on to a seat plan) costs $449 a month, or $5,388 for twelve months at the same usage. Prices from aloware.com, read Dec 24, 2026. Renewal prices can change.
+
+### What do customers say about Aloware?
+
+Its app has 3.4 of 5 from 27 ratings on Apple's App Store. The reviews are of the whole app, not of its AI receptionist alone.
+
+### How long does Aloware take to set up?
+
+A small team can sign up, choose a plan and start calling on its own.
 
 ### Is Aloware cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Aloware that costs least at that volume comes to $449 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 11 cost less (the lowest, Allo AI Receptionist, $90) 1 the same, and 1 cost more. Across every kind of product for the same trades, 100 of 127 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Aloware](https://aireceptionists.cc/receptionists/aloware/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Aloware that costs least at that volume comes to $449 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 12 cost less (the lowest, Allo AI Receptionist, $90) 1 the same, and 1 cost more. Across every kind of product for the same trades, 111 of 138 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Aloware](https://aireceptionists.cc/receptionists/aloware/alternatives).
 
 ### Is Aloware or Talkroute AI Receptionist cheaper?
 
-At 300 calls a month of about 3 minutes, Talkroute AI Receptionist costs less: $256 a month against $449 for Aloware, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [Aloware vs Talkroute AI Receptionist, side by side](https://aireceptionists.cc/compare/aloware-vs-talkroute).
+At 300 calls a month of about 3 minutes, Talkroute AI Receptionist costs less: $255.50 a month against $449 for Aloware, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [Aloware vs Talkroute AI Receptionist, side by side](https://aireceptionists.cc/compare/aloware-vs-talkroute).
 
 ### Is Aloware or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Aloware costs less: $449 a month against $633 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Aloware, side by side](https://aireceptionists.cc/compare/agentzap-vs-aloware).
+At 300 calls a month of about 3 minutes, Aloware costs less: $449 a month against $632.50 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Aloware, side by side](https://aireceptionists.cc/compare/agentzap-vs-aloware).
 
 ### Does Aloware have a promo code or discount?
 
@@ -65,7 +73,7 @@ Aloware's site has a demo you can listen to or talk to (aloware.com/ai-voice-age
 
 ### Is Aloware HIPAA compliant?
 
-The pages of Aloware we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Aloware's own words say it is not for patient information as it is sold: "Aloware is A2P 10DLC registered, but not HIPAA compliant". A dental, medical or med spa practice whose calls carry patient information needs a receptionist that signs a business associate agreement (BAA). [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### What does Aloware integrate with?
 
@@ -77,7 +85,7 @@ Aloware names 11 trades on its own pages: home service businesses, solar install
 
 ### What are the alternatives to Aloware?
 
-210 other AI receptionists and answering services serve the same trades or any small business. Aloware alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+241 other AI receptionists and answering services serve the same trades or any small business. Aloware alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

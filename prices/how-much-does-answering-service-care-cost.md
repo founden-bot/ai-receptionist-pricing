@@ -1,6 +1,6 @@
 # How much does Answering Service Care cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Answering Service Care is an AI receptionist backed by human receptionists. Its lowest published plan is $25 a month with 0 minutes, and an extra minute on it costs $0.80. 300 calls a month of about 3 minutes come to $585 a month on its published prices. Read on answeringservicecare.com, Dec 24, 2026.
+**Short answer.** Answering Service Care is an AI receptionist backed by human receptionists. Its lowest published plan is $25 a month. An extra minute costs $0.80. 300 calls a month of about 3 minutes each come to $585 a month on AI Enterprise. Read on answeringservicecare.com, Dec 24, 2026.
 
 ## Every plan
 
@@ -42,11 +42,19 @@ The 2 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Answering Service Care cost a year?
 
-Answering Service Care's lowest published plan, AI Starter, is $25 a month, $300 a year. At 300 calls a month of about 3 minutes it comes to $585 a month, $7,020 a year. These are its published prices carried over twelve months (answeringservicecare.com, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
+Answering Service Care's lowest published plan, AI Starter, is $25 a month, or $300 a year. For 300 calls a month of 3 minutes each, AI Enterprise costs $585 a month, or $7,020 for twelve months at the same usage. Prices from answeringservicecare.com, read Dec 24, 2026. Renewal prices can change.
+
+### What do Answering Service Care reviews say?
+
+Trustpilot shows 4.2 out of 5 from 132 reviews (27 Dec 2026).
+
+### Can I cancel Answering Service Care?
+
+To cancel, write to them at least one full month before you want to stop. Fees paid ahead are not refunded, used or not.
 
 ### Is Answering Service Care cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Answering Service Care that costs least at that volume comes to $585 a month on its published prices. Of the 6 other AI + human receptionist services that serve any small business whose prices can be worked out at that volume, 4 cost less (the lowest, ReceptionHQ, $270) and 2 cost more. Across every kind of product for the same trades, 93 of 105 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Answering Service Care](https://aireceptionists.cc/receptionists/answering-service-care/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Answering Service Care that costs least at that volume comes to $585 a month on its published prices. Of the 6 other AI + human receptionist services that serve any small business whose prices can be worked out at that volume, 4 cost less (the lowest, ReceptionHQ, $270) and 2 cost more. Across every kind of product for the same trades, 105 of 117 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Answering Service Care](https://aireceptionists.cc/receptionists/answering-service-care/alternatives).
 
 ### Is Answering Service Care or Abby Connect cheaper?
 
@@ -66,7 +74,7 @@ Answering Service Care's site has a demo you can listen to or talk to (answering
 
 ### Is Answering Service Care HIPAA compliant?
 
-The pages of Answering Service Care we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Answering Service Care says on its own pages that it signs a business associate agreement (BAA). As we read it: "If you have signed a Business Associate Agreement with ASC, it controls with respect to protected health information". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does Answering Service Care handle emergency calls?
 
@@ -82,7 +90,7 @@ Answering Service Care sells to any small business and names no trade in particu
 
 ### What are the alternatives to Answering Service Care?
 
-145 other AI receptionists and answering services serve the same trades or any small business. Answering Service Care alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+171 other AI receptionists and answering services serve the same trades or any small business. Answering Service Care alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

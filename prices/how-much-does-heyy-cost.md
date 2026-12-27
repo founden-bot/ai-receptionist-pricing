@@ -27,7 +27,7 @@ What 300 calls a month cost at Heyy cannot be worked out from its pages. The 5 t
 
 ### How much does Heyy cost a year?
 
-Heyy's lowest published plan, Pro (AI Voice Employee), is $299 a month, $3,588 a year. These are its published prices carried over twelve months (heyy.io, read Dec 5, 2026); a plan change, an overage or a renewal price can change them.
+Heyy's lowest published plan, Pro (AI Voice Employee), is $299 a month, or $3,588 a year. Prices from heyy.io, read Dec 5, 2026. Renewal prices can change.
 
 ### Does Heyy have a promo code or discount?
 
@@ -55,7 +55,7 @@ Heyy names 3 trades on its own pages: medical practices, real estate agents and 
 
 ### What are the alternatives to Heyy?
 
-176 other AI receptionists and answering services serve the same trades or any small business. Heyy alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+207 other AI receptionists and answering services serve the same trades or any small business. Heyy alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

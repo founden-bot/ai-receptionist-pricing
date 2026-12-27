@@ -15,31 +15,31 @@
     ]
   },
   "phrase": "auto repair shop answering service",
-  "generatedOn": "2026-12-26",
+  "generatedOn": "2026-12-27",
   "readSpan": {
     "first": "2026-11-30",
-    "last": "2026-12-25"
+    "last": "2026-12-27"
   },
   "minutesPerCall": 3,
   "clinic": false,
   "baaCount": null,
-  "servingCount": 137,
-  "namedCount": 65,
+  "servingCount": 160,
+  "namedCount": 68,
   "groups": [
     {
       "key": "ai",
       "label": "AI receptionists",
       "short": "AI receptionist",
       "basis": "named",
-      "count": 45,
-      "servingCount": 88,
-      "namedCount": 45,
+      "count": 48,
+      "servingCount": 108,
+      "namedCount": 48,
       "at": [
         {
           "calls": 100,
-          "priced": 38,
-          "median": 122,
-          "perCall": 1.22,
+          "priced": 39,
+          "median": 124,
+          "perCall": 1.24,
           "lowest": [
             {
               "slug": "skipcalls",
@@ -63,8 +63,8 @@
         },
         {
           "calls": 300,
-          "priced": 37,
-          "median": 264,
+          "priced": 38,
+          "median": 265.12,
           "perCall": 0.88,
           "lowest": [
             {
@@ -89,8 +89,8 @@
         },
         {
           "calls": 1000,
-          "priced": 31,
-          "median": 639,
+          "priced": 32,
+          "median": 644,
           "perCall": 0.64,
           "lowest": [
             {
@@ -299,7 +299,7 @@
       "short": "Add-on",
       "basis": "named",
       "count": 10,
-      "servingCount": 30,
+      "servingCount": 33,
       "namedCount": 10,
       "at": [
         {
@@ -383,42 +383,42 @@
       ]
     }
   ],
-  "ratio300": 4.49,
+  "ratio300": 4.47,
   "features": [
     {
       "label": "State they book appointments",
-      "n": 44,
-      "of": 45,
+      "n": 47,
+      "of": 48,
       "pct": 98
     },
     {
       "label": "State they transfer a caller to a person live",
-      "n": 42,
-      "of": 45,
-      "pct": 93
+      "n": 44,
+      "of": 48,
+      "pct": 92
     },
     {
       "label": "State they text the caller",
-      "n": 41,
-      "of": 45,
-      "pct": 91
+      "n": 44,
+      "of": 48,
+      "pct": 92
     },
     {
       "label": "Let you keep your current number",
-      "n": 40,
-      "of": 45,
-      "pct": 89
+      "n": 42,
+      "of": 48,
+      "pct": 88
     },
     {
       "label": "Offer a free trial",
-      "n": 34,
-      "of": 45,
-      "pct": 76
+      "n": 35,
+      "of": 48,
+      "pct": 73
     },
     {
       "label": "State no setup fee",
-      "n": 19,
-      "of": 45,
+      "n": 20,
+      "of": 48,
       "pct": 42
     }
   ],
@@ -503,7 +503,7 @@
       "trial": "7 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-16"
+      "checked": "2026-12-23"
     },
     {
       "slug": "allo",
@@ -519,7 +519,7 @@
       "trial": "3 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "slug": "everanswer",
@@ -892,10 +892,10 @@
   "doi": "10.5281/zenodo.24715553",
   "page": "/for/auto-repair-shops",
   "findings": [
-    "At 300 calls a month (about 900 minutes), the median AI receptionist that names auto repair shops on its own pages costs $264 ($0.88 a call); the median live answering service that serves auto repair shops costs $1,185 ($3.95 a call), 4.5 times as much.",
+    "At 300 calls a month (about 900 minutes), the median AI receptionist that names auto repair shops on its own pages costs $265 ($0.88 a call); the median live answering service that serves auto repair shops costs $1,185 ($3.95 a call), 4.5 times as much.",
     "AI receptionists backed by human receptionists sit between the two: a median of $530 at 300 calls (7 priced).",
     "The lowest AI receptionist prices at 300 calls among those naming auto repair shops: RingReady $39, Clara $40, Jodie $49.",
-    "98% of the 45 AI receptionists naming auto repair shops state they book appointments, and 93% state they can put a caller through to a person live.",
+    "98% of the 48 AI receptionists naming auto repair shops state they book appointments, and 92% state they can put a caller through to a person live.",
     "The systems the trade books into that the most services state they connect to: Tekmetric (7), Shopmonkey (7), Mitchell 1 (2).",
     "With the calculator's starting assumptions (a $550 repair ticket, 12 missed calls a week), missed calls carry about $11,440 a month; the median AI receptionist at 300 calls costs less than one repair ticket a month."
   ]

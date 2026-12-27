@@ -1,6 +1,6 @@
 # How much does OutboundCalls.ai cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** OutboundCalls.ai is an AI receptionist. Its lowest published plan is $59 a month with 200 minutes, and an extra minute on it costs $0.25. 300 calls a month of about 3 minutes come to $234 a month on its published prices. Read on outboundcalls.ai, Dec 24, 2026.
+**Short answer.** OutboundCalls.ai is an AI receptionist. Its lowest published plan is $59 a month with 200 minutes. An extra minute costs $0.25. 300 calls a month of about 3 minutes each come to $234 a month on Solo. Read on outboundcalls.ai, Dec 24, 2026.
 
 ## Every plan
 
@@ -43,7 +43,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does OutboundCalls.ai cost a year?
 
-OutboundCalls.ai's lowest published plan, Solo, is $59 a month, $708 a year. At 300 calls a month of about 3 minutes it comes to $234 a month, $2,808 a year. These are its published prices carried over twelve months (outboundcalls.ai, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
+OutboundCalls.ai's lowest published plan, Solo, is $59 a month, or $708 a year. For 300 calls a month of 3 minutes each, Solo costs $234 a month, or $2,808 for twelve months at the same usage. Prices from outboundcalls.ai, read Dec 24, 2026. Renewal prices can change.
+
+### Can I cancel OutboundCalls.ai?
+
+Its terms ask for 30 days notice in writing. Its pricing page says you can cancel anytime.
 
 ### Has OutboundCalls.ai raised its prices?
 
@@ -51,15 +55,15 @@ Yes. Its lowest price was $54 a month (200 minutes) on Dec 12, 2026 and is $59 a
 
 ### Is OutboundCalls.ai cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of OutboundCalls.ai that costs least at that volume comes to $234 a month on its published prices. Of the 70 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 35 cost less (the lowest, RingReady, $39) and 35 cost more. Across every kind of product for the same trades, 53 of 111 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than OutboundCalls.ai](https://aireceptionists.cc/receptionists/outboundcalls-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of OutboundCalls.ai that costs least at that volume comes to $234 a month on its published prices. Of the 78 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 43 cost less (the lowest, Caddy, $19.99) and 35 cost more. Across every kind of product for the same trades, 64 of 123 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than OutboundCalls.ai](https://aireceptionists.cc/receptionists/outboundcalls-ai/alternatives).
 
 ### Is OutboundCalls.ai or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, OutboundCalls.ai costs less: $234 a month against $633 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs OutboundCalls.ai, side by side](https://aireceptionists.cc/compare/agentzap-vs-outboundcalls-ai).
+At 300 calls a month of about 3 minutes, OutboundCalls.ai costs less: $234 a month against $632.50 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs OutboundCalls.ai, side by side](https://aireceptionists.cc/compare/agentzap-vs-outboundcalls-ai).
 
 ### Is OutboundCalls.ai or AI Phone 360 cheaper?
 
-At 300 calls a month of about 3 minutes, OutboundCalls.ai costs less: $234 a month against $266 for AI Phone 360, on their published prices (read Dec 24, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs OutboundCalls.ai, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-outboundcalls-ai).
+At 300 calls a month of about 3 minutes, OutboundCalls.ai costs less: $234 a month against $266.24 for AI Phone 360, on their published prices (read Dec 24, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs OutboundCalls.ai, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-outboundcalls-ai).
 
 ### Does OutboundCalls.ai have a free trial?
 
@@ -79,7 +83,7 @@ OutboundCalls.ai names one trade on its own pages: medical practices. It also se
 
 ### What are the alternatives to OutboundCalls.ai?
 
-169 other AI receptionists and answering services serve the same trades or any small business. OutboundCalls.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+200 other AI receptionists and answering services serve the same trades or any small business. OutboundCalls.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

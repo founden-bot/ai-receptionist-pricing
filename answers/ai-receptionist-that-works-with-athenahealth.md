@@ -1,6 +1,6 @@
-# AI receptionists that work with athenahealth: 30 compared by monthly bill (December 2026)
+# AI receptionists that work with athenahealth: 31 compared by monthly bill (December 2026)
 
-**Short answer.** 30 AI receptionists and answering services say on their own pages that they connect to athenahealth, 21 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) ($298) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), each on a plan that includes the connection. athenahealth has announced an AI receptionist of its own, not out yet. athenahealth announced a virtual front desk assistant for incoming calls in February 2026, for the second half of the year. We found no page of its own that says it has started.
+**Short answer.** 31 AI receptionists and answering services say on their own pages that they connect to athenahealth, 22 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) ($298) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), each on a plan that includes the connection. athenahealth has announced an AI receptionist of its own, not out yet. athenahealth announced a virtual front desk assistant for incoming calls in February 2026, for the second half of the year. We found no page of its own that says it has started.
 
 ## What each says about athenahealth
 
@@ -22,6 +22,7 @@
 | [Luma Health](https://aireceptionists.cc/receptionists/luma-health) | Quote only | Direct | "Explore Luma’s athenahealth integration, supported capabilities, workflows, and patient engagement." ([source](https://www.lumahealth.io/platform/partners)) |
 | [OpenCall.ai](https://aireceptionists.cc/receptionists/opencall-ai) | Quote only | Direct | "Books appointments, verifies insurance eligibility, and processes prior authorizations directly in the EHR." ([source](https://opencall.ai)) |
 | [Podium](https://aireceptionists.cc/receptionists/podium) | Quote only | Direct | "Athenahealth Integration - Podium AI Employee" ([source](https://www.podium.com/guides/athenahealth)) |
+| [Prosper AI](https://aireceptionists.cc/receptionists/prosper-ai) | Quote only | Direct | "integrates natively with athenahealth, ModMed, eClinicalWorks, Veradigm, Epic, and 80+ EHRs" ([source](https://www.getprosper.ai/integrations)) |
 | [Rondah](https://aireceptionists.cc/receptionists/rondah) | Quote only | Direct | "Our integrations directory lists ABELDent, athenahealth, CareStack, Cloud 9, Curve, Denticon, Dentitek, Dentrix, Dentrix Ascend, Dentrix Enterprise, Dolphin, Eaglesoft, O" ([source](https://www.rondah.ai/pricing)) |
 | [Synthflow](https://aireceptionists.cc/receptionists/synthflow) | Quote only | Direct | "AthenaOne Healthcare CRM for clinical and operational efficiency." ([source](https://synthflow.ai/integrations)) |
 | [Vida](https://aireceptionists.cc/receptionists/vida) | $385 | Direct | "Use athenahealth in supported patient scheduling workflows" ([source](https://vida.io/docs/integrations/athena)) |
@@ -38,7 +39,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/athenahealth]
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-25. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-27. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

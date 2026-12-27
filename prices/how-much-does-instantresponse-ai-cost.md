@@ -1,6 +1,6 @@
 # How much does InstantResponse.AI cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** InstantResponse.AI is an AI receptionist. Its lowest published plan is $99 a month with 0 minutes, and an extra minute on it costs $0.99. 300 calls a month of about 3 minutes come to $990 a month on its published prices. Read on instantresponse.ai, Dec 21, 2026.
+**Short answer.** InstantResponse.AI is an AI receptionist. Its lowest published plan is $99 a month. An extra minute costs $0.99. 300 calls a month of about 3 minutes each come to $990 a month on Starter. Read on instantresponse.ai, Dec 21, 2026.
 
 ## Every plan
 
@@ -43,7 +43,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does InstantResponse.AI cost a year?
 
-InstantResponse.AI's lowest published plan, Starter, is $99 a month, $1,188 a year; billed annually it is $74 a month, $891 a year. At 300 calls a month of about 3 minutes it comes to $990 a month, $11,880 a year. These are its published prices carried over twelve months (instantresponse.ai, read Dec 21, 2026); a plan change, an overage or a renewal price can change them.
+InstantResponse.AI's lowest published plan, Starter, is $99 a month, or $1,188 a year. With annual billing it is $74.25 a month, or $891 a year. For 300 calls a month of 3 minutes each, Starter costs $990 a month, or $11,880 for twelve months at the same usage. Prices from instantresponse.ai, read Dec 21, 2026. Renewal prices can change.
 
 ### Has InstantResponse.AI raised its prices?
 
@@ -51,7 +51,7 @@ No. Its lowest price is $99 a month, as on a copy of its pricing page from Aug 1
 
 ### Is InstantResponse.AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of InstantResponse.AI that costs least at that volume comes to $990 a month on its published prices. Of the 89 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 89 cost less (the lowest, RingReady, $39) and 0 cost more. Across every kind of product for the same trades, 127 of 134 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than InstantResponse.AI](https://aireceptionists.cc/receptionists/instantresponse-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of InstantResponse.AI that costs least at that volume comes to $990 a month on its published prices. Of the 96 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 96 cost less (the lowest, Caddy, $19.99) and 0 cost more. Across every kind of product for the same trades, 138 of 145 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than InstantResponse.AI](https://aireceptionists.cc/receptionists/instantresponse-ai/alternatives).
 
 ### Is InstantResponse.AI or Bland AI cheaper?
 
@@ -79,7 +79,7 @@ InstantResponse.AI names 16 trades on its own pages: dental offices, HVAC contra
 
 ### What are the alternatives to InstantResponse.AI?
 
-219 other AI receptionists and answering services serve the same trades or any small business. InstantResponse.AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+251 other AI receptionists and answering services serve the same trades or any small business. InstantResponse.AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

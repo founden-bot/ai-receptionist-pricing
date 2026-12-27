@@ -1,6 +1,6 @@
 # How much does Nexa Receptionists cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Nexa Receptionists is an AI receptionist backed by human receptionists. It does not publish its prices. Read on nexa.com, Dec 8, 2026.
+**Short answer.** Nexa Receptionists is an AI receptionist backed by human receptionists. Ask the vendor for a quote at your call volume. Read on nexa.com, Dec 8, 2026.
 
 ## Every plan
 
@@ -48,7 +48,7 @@ Nexa Receptionists names 20 trades on its own pages: dental offices, medical pra
 
 ### What are the alternatives to Nexa Receptionists?
 
-248 other AI receptionists and answering services serve the same trades or any small business. Nexa Receptionists alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+283 other AI receptionists and answering services serve the same trades or any small business. Nexa Receptionists alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

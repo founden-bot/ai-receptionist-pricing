@@ -1,6 +1,6 @@
 # How much does MapleVoice cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** MapleVoice is an AI receptionist. Its lowest published plan is $199 a month, and an extra minute on it costs $0.59. 300 calls a month of about 3 minutes come to $730 a month on its published prices. Read on maplevoice.ai, Dec 24, 2026.
+**Short answer.** MapleVoice is an AI receptionist. Its lowest published plan is $199 a month. An extra minute costs $0.59. 300 calls a month of about 3 minutes each come to $730 a month on Essential. Read on maplevoice.ai, Dec 24, 2026.
 
 ## Every plan
 
@@ -38,7 +38,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does MapleVoice cost a year?
 
-MapleVoice's lowest published plan, Essential, is $199 a month, $2,388 a year. At 300 calls a month of about 3 minutes it comes to $730 a month, $8,760 a year. These are its published prices carried over twelve months (maplevoice.ai, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
+MapleVoice's lowest published plan, Essential, is $199 a month, or $2,388 a year. For 300 calls a month of 3 minutes each, Essential costs $730 a month, or $8,760 for twelve months at the same usage. Prices from maplevoice.ai, read Dec 24, 2026. Renewal prices can change.
 
 ### Has MapleVoice raised its prices?
 
@@ -46,15 +46,15 @@ No. Its lowest price is $199 a month, as on 2 dated copies of its pricing page f
 
 ### Is MapleVoice cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of MapleVoice that costs least at that volume comes to $730 a month on its published prices. Of the 100 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 95 cost less (the lowest, RingReady, $39) and 5 cost more. Across every kind of product for the same trades, 135 of 147 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MapleVoice](https://aireceptionists.cc/receptionists/maplevoice/alternatives).
+At 300 calls a month of about 3 minutes, the plan of MapleVoice that costs least at that volume comes to $730 a month on its published prices. Of the 107 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 103 cost less (the lowest, Caddy, $19.99) and 4 cost more. Across every kind of product for the same trades, 147 of 158 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MapleVoice](https://aireceptionists.cc/receptionists/maplevoice/alternatives).
 
 ### Is MapleVoice or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $730 for MapleVoice, on their published prices (read Dec 24, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs MapleVoice, side by side](https://aireceptionists.cc/compare/frontivo-vs-maplevoice).
+At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $730 for MapleVoice, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [Frontivo.io vs MapleVoice, side by side](https://aireceptionists.cc/compare/frontivo-vs-maplevoice).
 
 ### Is MapleVoice or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, AgentZap costs less: $633 a month against $730 for MapleVoice, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs MapleVoice, side by side](https://aireceptionists.cc/compare/agentzap-vs-maplevoice).
+At 300 calls a month of about 3 minutes, AgentZap costs less: $632.50 a month against $730 for MapleVoice, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs MapleVoice, side by side](https://aireceptionists.cc/compare/agentzap-vs-maplevoice).
 
 ### Does MapleVoice have a free trial?
 
@@ -78,7 +78,7 @@ MapleVoice names 24 trades on its own pages: dental offices, medical practices, 
 
 ### What are the alternatives to MapleVoice?
 
-257 other AI receptionists and answering services serve the same trades or any small business. MapleVoice alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+295 other AI receptionists and answering services serve the same trades or any small business. MapleVoice alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

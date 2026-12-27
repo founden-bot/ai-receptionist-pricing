@@ -1,6 +1,6 @@
 # How much does Loman AI cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Loman AI is an AI receptionist. It does not publish its prices. Read on loman.ai, Dec 1, 2026.
+**Short answer.** Loman AI is an AI receptionist. It publishes no price. Loman quotes one flat monthly rate for your restaurant and never charges by the minute. Read on loman.ai, Dec 23, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Premium | On request | Not stated | Not stated |
 | Enterprise (contact sales) | On request | Not stated | Not stated |
 
-Prices read on [its own page](https://loman.ai/pricing), 2026-12-01.
+Prices read on [its own page](https://loman.ai/pricing), 2026-12-23.
 
 ## Closest ones with a price you can work out
 
@@ -26,13 +26,17 @@ What 300 calls a month cost at Loman AI cannot be worked out from its pages. The
 
 ## More about Loman AI
 
+### How long does Loman AI take to set up?
+
+Loman says setup takes 24 to 48 hours.
+
 ### Does Loman AI have a free trial?
 
 The pages of Loman AI we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
 ### Can I hear Loman AI before I buy?
 
-Loman AI's site has a demo you can listen to or talk to (loman.ai, read Dec 1, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
+Loman AI's site has a demo you can listen to or talk to (loman.ai, read Dec 23, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
 
 ### Is Loman AI HIPAA compliant?
 
@@ -40,7 +44,7 @@ The pages of Loman AI we read say nothing about HIPAA or a business associate ag
 
 ### What does Loman AI integrate with?
 
-Loman AI says it connects to Toast, Square, Clover, SpotOn, Aloha (NCR Voyix), Shift4 Dine POS, Stream (Streamorders.com), Olo, ezCater, OpenTable, Resy, SevenRooms and 1 more, according to its own pages (read Dec 1, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Loman AI says it connects to Toast, Square, Clover, SpotOn, Aloha (NCR Voyix), Shift4 Dine POS, Stream (Streamorders.com), Olo, ezCater, OpenTable, Resy, SevenRooms and 1 more, according to its own pages (read Dec 23, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Loman AI for?
 
@@ -48,7 +52,7 @@ Loman AI names one trade on its own pages: restaurants.
 
 ### What are the alternatives to Loman AI?
 
-161 other AI receptionists and answering services serve the same trades. Loman AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+188 other AI receptionists and answering services serve the same trades. Loman AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

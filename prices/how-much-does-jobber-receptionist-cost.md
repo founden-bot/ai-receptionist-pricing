@@ -1,6 +1,6 @@
 # How much does Jobber Receptionist cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Jobber Receptionist is AI phone answering built into practice or business software. Its lowest published plan is $148 a month with 100 calls, and an extra call on it costs $0.79. 300 calls a month of about 3 minutes come to $306 a month on its published prices. Read on getjobber.com, Dec 23, 2026.
+**Short answer.** Jobber Receptionist is AI phone answering built into practice or business software. Its lowest published plan is $148 a month with 100 calls. An extra call costs $0.79. 300 calls a month of about 3 minutes each come to $306 a month on AI Receptionist add-on (for Core, Connect, Grow). Read on getjobber.com, Dec 23, 2026.
 
 ## Every plan
 
@@ -38,11 +38,23 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does Jobber have an AI receptionist?
 
-Yes: Jobber Receptionist. It answers calls and texts around the clock, books visits in your Jobber schedule and alerts you to urgent calls. Price: $99 a month with 100 conversations, then $0.79 each, on top of a Jobber plan from $49. The Plus plan includes it without a limit. [The same answer for 103 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Jobber Receptionist. It answers calls and texts around the clock, books visits in your Jobber schedule and alerts you to urgent calls. Price: $99 a month with 100 conversations, then $0.79 each, on top of a Jobber plan from $49. The Plus plan includes it without a limit. [The same answer for 110 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Jobber Receptionist cost a year?
 
-Jobber Receptionist's lowest published plan, AI Receptionist add-on (for Core, Connect, Grow), is $148 a month, $1,776 a year. At 300 calls a month of about 3 minutes it comes to $306 a month, $3,672 a year. These are its published prices carried over twelve months (getjobber.com, read Dec 23, 2026); a plan change, an overage or a renewal price can change them.
+Jobber Receptionist's lowest published plan, AI Receptionist add-on (for Core, Connect, Grow), is $148 a month, or $1,776 a year. For 300 calls a month of 3 minutes each, AI Receptionist add-on (for Core, Connect, Grow) costs $306 a month, or $3,672 for twelve months at the same usage. Prices from getjobber.com, read Dec 23, 2026. Renewal prices can change.
+
+### What do customers say about Jobber Receptionist?
+
+Its app has 4.8 of 5 from 22,061 ratings on Apple's App Store and 4.5 of 5 from 7,127 ratings on Google Play. Of the 200 written App Store reviews we read (Aug 2025 to Dec 2026), the praise that comes back: scheduling, quotes and invoices are easier to manage (24); the price feels worth it or affordable (13); customer service is helpful when users need it (11). The complaints that come back: support often leaves problems unsolved (13); customer payments are held or paid out slowly (10). The reviews are of the whole app, not of its AI receptionist alone.
+
+### Can I cancel Jobber Receptionist?
+
+Fees are paid ahead and not refunded.
+
+### How long does Jobber Receptionist take to set up?
+
+Jobber says it needs no script and no setup call, since it works from what your Jobber account already holds.
 
 ### Has Jobber Receptionist raised its prices?
 
@@ -50,11 +62,11 @@ No. The lowest price of its AI Receptionist is $99 a month, as on 3 dated copies
 
 ### Is Jobber Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Jobber Receptionist that costs least at that volume comes to $306 a month on its published prices. Of the 3 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Crevio, $225) and 2 cost more. Across every kind of product for the same trades, 75 of 115 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Jobber Receptionist](https://aireceptionists.cc/receptionists/jobber-receptionist/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Jobber Receptionist that costs least at that volume comes to $306 a month on its published prices. Of the 3 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Crevio, $225) and 2 cost more. Across every kind of product for the same trades, 85 of 126 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Jobber Receptionist](https://aireceptionists.cc/receptionists/jobber-receptionist/alternatives).
 
 ### Is Jobber Receptionist or Kate by Markate cheaper?
 
-At 300 calls a month of about 3 minutes, Jobber Receptionist costs less: $306 a month against $350 for Kate by Markate, on their published prices (read Dec 23, 2026 and Dec 8, 2026). At another volume the order can change. [Jobber Receptionist vs Kate by Markate, side by side](https://aireceptionists.cc/compare/jobber-receptionist-vs-markate-kate).
+At 300 calls a month of about 3 minutes, Jobber Receptionist costs less: $306 a month against $349.95 for Kate by Markate, on their published prices (read Dec 23, 2026 and Dec 8, 2026). At another volume the order can change. [Jobber Receptionist vs Kate by Markate, side by side](https://aireceptionists.cc/compare/jobber-receptionist-vs-markate-kate).
 
 ### Is Jobber Receptionist or Rosie cheaper?
 
@@ -90,7 +102,7 @@ Jobber Receptionist names one trade on its own pages: home service businesses.
 
 ### What are the alternatives to Jobber Receptionist?
 
-169 other AI receptionists and answering services serve the same trades. Jobber Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+195 other AI receptionists and answering services serve the same trades. Jobber Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

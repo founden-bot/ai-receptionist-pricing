@@ -1,6 +1,6 @@
 # How much does Call Agent AI cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Call Agent AI is an AI receptionist. Its lowest published plan is $45 a month with 90 minutes, and an extra minute on it costs $0.45. 300 calls a month of about 3 minutes come to $144 a month on its published prices. Read on callagentai.com, Dec 8, 2026. On our identical test call it scored 66 of 100.
+**Short answer.** Call Agent AI is an AI receptionist. Its lowest published plan is $45 a month with 90 minutes. An extra minute costs $0.45. 300 calls a month of about 3 minutes each come to $144 a month on Phone Growth. Read on callagentai.com, Dec 8, 2026. On our identical test call it scored 66 of 100.
 
 ## Every plan
 
@@ -45,7 +45,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Call Agent AI cost a year?
 
-Call Agent AI's lowest published plan, Phone Starter, is $45 a month, $540 a year. At 300 calls a month of about 3 minutes it comes to $144 a month, $1,728 a year. These are its published prices carried over twelve months (callagentai.com, read Dec 8, 2026); a plan change, an overage or a renewal price can change them.
+Call Agent AI's lowest published plan, Phone Starter, is $45 a month, or $540 a year. For 300 calls a month of 3 minutes each, Phone Growth costs $144 a month, or $1,728 for twelve months at the same usage. Prices from callagentai.com, read Dec 8, 2026. Renewal prices can change.
 
 ### Has Call Agent AI raised its prices?
 
@@ -53,11 +53,11 @@ Yes. The lowest price of its phone plans is still $45 a month (90 minutes). A mo
 
 ### Is Call Agent AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Call Agent AI that costs least at that volume comes to $144 a month on its published prices. Of the 99 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 9 cost less (the lowest, RingReady, $39) and 90 cost more. Across every kind of product for the same trades, 20 of 146 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Call Agent AI](https://aireceptionists.cc/receptionists/callagentai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Call Agent AI that costs least at that volume comes to $144 a month on its published prices. Of the 106 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 15 cost less (the lowest, Caddy, $19.99) and 91 cost more. Across every kind of product for the same trades, 27 of 157 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Call Agent AI](https://aireceptionists.cc/receptionists/callagentai/alternatives).
 
 ### Is Call Agent AI or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $409 for Frontivo.io, on their published prices (read Dec 8, 2026 and Dec 13, 2026). At another volume the order can change. [Call Agent AI vs Frontivo.io, side by side](https://aireceptionists.cc/compare/callagentai-vs-frontivo).
+At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $409 for Frontivo.io, on their published prices (read Dec 8, 2026 and Dec 23, 2026). At another volume the order can change. [Call Agent AI vs Frontivo.io, side by side](https://aireceptionists.cc/compare/callagentai-vs-frontivo).
 
 ### Is Call Agent AI or My AI Front Desk cheaper?
 
@@ -89,7 +89,7 @@ Call Agent AI names 18 trades on its own pages: dental offices, medical practice
 
 ### What are the alternatives to Call Agent AI?
 
-252 other AI receptionists and answering services serve the same trades or any small business. Call Agent AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+287 other AI receptionists and answering services serve the same trades or any small business. Call Agent AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

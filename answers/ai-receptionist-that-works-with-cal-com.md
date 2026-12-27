@@ -1,6 +1,6 @@
-# AI receptionists that work with Cal.com: 38 compared by monthly bill (December 2026)
+# AI receptionists that work with Cal.com: 44 compared by monthly bill (December 2026)
 
-**Short answer.** 38 AI receptionists and answering services say on their own pages that they connect to Cal.com, 33 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) ($99), each on a plan that includes the connection.
+**Short answer.** 44 AI receptionists and answering services say on their own pages that they connect to Cal.com, 38 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) ($99), each on a plan that includes the connection.
 
 ## What each says about Cal.com
 
@@ -9,6 +9,8 @@
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Direct | "Integrations: Calendars 8. Cal.com" ([source](https://skipcalls.com/)) |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Direct | "Let your AI receptionist book callers straight into one of your Cal.com event types" ([source](https://www.withallo.com/integrations)) |
 | [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) | $99 | Direct | "Compatible with Google Calendar, Outlook, Cal.com, and Calendly." ([source](https://www.ionos.com/momentum/ai-receptionist)) |
+| [Squaretalk](https://aireceptionists.cc/receptionists/squaretalk) | $126 | Direct | "Off-the-Shelf Integrations (Cal.com, Zoho Desk, Zoho CRM)" ([source](https://squaretalk.com/pricing/)) |
+| [Zinng](https://aireceptionists.cc/receptionists/zinng) | $133 | Direct | "Today we support checking availability and scheduling appointments through Cal.com and Calendly" ([source](https://zinng.ai/)) |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | Direct | "AI books appointments during the call and syncs them to your calendar instantly." ([source](https://callagentai.com/integrations/calcom)) |
 | [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $149 | Direct | "Works with Google Calendar, Cal.com, Universal .ics, Housecall Pro, Jobber, ServiceTitan" ([source](https://oncrew.ai/)) |
 | [LobbyStack](https://aireceptionists.cc/receptionists/lobbystack) | $172 | Direct | "Connect Google Calendar, Cal.com or Calendly and your receptionist books real openings." ([source](https://lobbystack.com/features/integrations/)) |
@@ -23,16 +25,14 @@
 | [VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet) | $299 | Direct | "Book calls into Cal.com while keeping your scheduling infrastructure flexible." ([source](https://voicefleet.ai/integrations/cal-com)) |
 | [Evoriqa](https://aireceptionists.cc/receptionists/evoriqa) | $399 | Direct | "Let the agent book straight into your Cal.com availability, inside the conversation." ([source](https://www.evoriqa.com/integrations)) |
 | [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $409 | Direct | "Cal.com Your AI books here, using its real open times Direct connection Every plan" ([source](https://frontivo.io/integrations)) |
+| [Rexpt](https://aireceptionists.cc/receptionists/rexpt) | $435 | Direct | "We have native integrations for Google Calendar and Cal.com (which can connect to many calendars)." ([source](https://www.rxpt.ai/pricing)) |
 | [Aloware](https://aireceptionists.cc/receptionists/aloware) | $449 | Direct | "Native Cal.com integration for appointment booking." ([source](https://aloware.com/integrations)) |
 | [Local Call AI](https://aireceptionists.cc/receptionists/local-call-ai) | $525 | Direct | "Books appointments on your calendar (Google Calendar or Cal.com)" ([source](https://getlocalcall.com/)) |
 | [Intercom Fin Voice](https://aireceptionists.cc/receptionists/intercom) | $598 | Direct | "Fin uses prebuilt Cal.com templates to help customers with their bookings." ([source](https://www.intercom.com/integrations)) |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "Cal.com Integration / Open Source Scheduling" ([source](https://agentzap.ai/integrations/cal-com)) |
 | [SUPERAGENT AI](https://aireceptionists.cc/receptionists/superagent-ai) | $999 | Direct | "Google Calendar, Outlook, Cal.com and Calendly" ([source](https://getsuperagent.com/integrations)) |
-| [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "Cal.com Calendar & Scheduling" ([source](https://www.abby.com/integrations)) |
-| [Autocalls](https://aireceptionists.cc/receptionists/autocalls) | $161 | Direct | "AI connects to your calendar (Google Calendar, Outlook, Cal.com, Calendly, GoHighLevel) in real-time." ([source](https://autocalls.ai/ai-appointment-booking)) |
-| [Bland AI](https://aireceptionists.cc/receptionists/bland-ai) | Quote only | Direct | "Salesforce, HubSpot, Cal.com, Calendly, Notion, and Slack connect from Bland's dashboard." ([source](https://www.bland.ai/solutions/ai-receptionist)) |
 
-Also: Botpress Voice, Clerx, ElevenLabs Agents, KickCall, Lindy, Retell AI, Synthflow, Trillet Juney, MapleVoice (API), Ask Benny, dolfyn, Sharrk and Voicecon.
+Also: Abby Connect, Autocalls, Bland AI, Botpress Voice, Clerx, Conduit AI, ElevenLabs Agents, KickCall, Lindy, Retell AI, Synthflow, Thoughtly, Trillet Juney, MapleVoice (API), Ask Benny, dolfyn, PickMyCall (Alex), Sharrk and Voicecon.
 
 ## Before you pay
 
@@ -42,7 +42,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/cal-com](http
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-25. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-27. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

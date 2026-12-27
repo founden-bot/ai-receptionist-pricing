@@ -15,31 +15,31 @@
     ]
   },
   "phrase": "roofer answering service",
-  "generatedOn": "2026-12-26",
+  "generatedOn": "2026-12-27",
   "readSpan": {
     "first": "2026-11-30",
-    "last": "2026-12-25"
+    "last": "2026-12-27"
   },
   "minutesPerCall": 3,
   "clinic": false,
   "baaCount": null,
-  "servingCount": 159,
-  "namedCount": 88,
+  "servingCount": 181,
+  "namedCount": 92,
   "groups": [
     {
       "key": "ai",
       "label": "AI receptionists",
       "short": "AI receptionist",
       "basis": "named",
-      "count": 59,
-      "servingCount": 101,
-      "namedCount": 59,
+      "count": 63,
+      "servingCount": 120,
+      "namedCount": 63,
       "at": [
         {
           "calls": 100,
-          "priced": 45,
-          "median": 135,
-          "perCall": 1.35,
+          "priced": 48,
+          "median": 137,
+          "perCall": 1.37,
           "lowest": [
             {
               "slug": "skipcalls",
@@ -48,24 +48,24 @@
               "plan": "Starter"
             },
             {
+              "slug": "balaay",
+              "name": "Balaay",
+              "usd": 36.5,
+              "plan": "Starter"
+            },
+            {
               "slug": "ringready",
               "name": "RingReady",
               "usd": 39,
               "plan": "Professional"
-            },
-            {
-              "slug": "clara",
-              "name": "Clara",
-              "usd": 39.99,
-              "plan": "Clara"
             }
           ]
         },
         {
           "calls": 300,
-          "priced": 44,
-          "median": 261.5,
-          "perCall": 0.87,
+          "priced": 47,
+          "median": 259,
+          "perCall": 0.86,
           "lowest": [
             {
               "slug": "ringready",
@@ -89,8 +89,8 @@
         },
         {
           "calls": 1000,
-          "priced": 36,
-          "median": 638,
+          "priced": 39,
+          "median": 639,
           "perCall": 0.64,
           "lowest": [
             {
@@ -299,7 +299,7 @@
       "short": "Add-on",
       "basis": "named",
       "count": 10,
-      "servingCount": 36,
+      "servingCount": 39,
       "namedCount": 10,
       "at": [
         {
@@ -383,55 +383,55 @@
       ]
     }
   ],
-  "ratio300": 4.53,
+  "ratio300": 4.58,
   "features": [
     {
       "label": "State they book appointments",
-      "n": 57,
-      "of": 59,
+      "n": 61,
+      "of": 63,
       "pct": 97
     },
     {
       "label": "State they transfer a caller to a person live",
-      "n": 52,
-      "of": 59,
-      "pct": 88
+      "n": 55,
+      "of": 63,
+      "pct": 87
     },
     {
       "label": "State they text the caller",
-      "n": 55,
-      "of": 59,
-      "pct": 93
+      "n": 59,
+      "of": 63,
+      "pct": 94
     },
     {
       "label": "Let you keep your current number",
-      "n": 53,
-      "of": 59,
-      "pct": 90
+      "n": 56,
+      "of": 63,
+      "pct": 89
     },
     {
       "label": "Offer a free trial",
-      "n": 40,
-      "of": 59,
+      "n": 43,
+      "of": 63,
       "pct": 68
     },
     {
       "label": "State no setup fee",
-      "n": 27,
-      "of": 59,
-      "pct": 46
+      "n": 28,
+      "of": 63,
+      "pct": 44
     }
   ],
   "systems": [
     {
       "slug": "jobber",
       "name": "Jobber",
-      "vendors": 59
+      "vendors": 62
     },
     {
       "slug": "servicetitan",
       "name": "ServiceTitan",
-      "vendors": 58
+      "vendors": 59
     },
     {
       "slug": "housecall-pro",
@@ -546,7 +546,23 @@
       "trial": "7 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-16"
+      "checked": "2026-12-23"
+    },
+    {
+      "slug": "balaay",
+      "name": "Balaay",
+      "kind": "AI receptionist",
+      "namesTrade": true,
+      "cost": {
+        "100": 36.5,
+        "300": 79,
+        "1000": 229
+      },
+      "plan300": "Growth",
+      "trial": "30 days free",
+      "books": true,
+      "liveTransfer": true,
+      "checked": "2026-12-27"
     },
     {
       "slug": "everanswer",
@@ -659,22 +675,6 @@
       "books": true,
       "liveTransfer": true,
       "checked": "2026-12-24"
-    },
-    {
-      "slug": "virtual-reception-ai",
-      "name": "Virtual Reception",
-      "kind": "AI receptionist",
-      "namesTrade": true,
-      "cost": {
-        "100": 149,
-        "300": 149,
-        "1000": null
-      },
-      "plan300": "Business",
-      "trial": "7 days free",
-      "books": true,
-      "liveTransfer": true,
-      "checked": "2026-12-08"
     }
   ],
   "live": [
@@ -950,11 +950,11 @@
   "doi": "10.5281/zenodo.24715553",
   "page": "/for/roofers",
   "findings": [
-    "At 300 calls a month (about 900 minutes), the median AI receptionist that names roofers on its own pages costs $262 ($0.87 a call); the median live answering service that names roofers on its own pages costs $1,185 ($3.95 a call), 4.5 times as much.",
+    "At 300 calls a month (about 900 minutes), the median AI receptionist that names roofers on its own pages costs $259 ($0.86 a call); the median live answering service that names roofers on its own pages costs $1,185 ($3.95 a call), 4.6 times as much.",
     "AI receptionists backed by human receptionists sit between the two: a median of $515 at 300 calls (4 priced).",
     "The lowest AI receptionist prices at 300 calls among those naming roofers: RingReady $39, Clara $40, Jodie $49.",
-    "97% of the 59 AI receptionists naming roofers state they book appointments, and 88% state they can put a caller through to a person live.",
-    "The systems the trade books into that the most services state they connect to: Jobber (59), ServiceTitan (58), Housecall Pro (54).",
+    "97% of the 63 AI receptionists naming roofers state they book appointments, and 87% state they can put a caller through to a person live.",
+    "The systems the trade books into that the most services state they connect to: Jobber (62), ServiceTitan (59), Housecall Pro (54).",
     "For a roof leaking in a storm at night, 55 of the 98 services whose pages we read on urgent calls say they put the caller through to a person; 14 say nothing specific about urgent calls.",
     "With the calculator's starting assumptions (a $1,500 roofing job, 8 missed calls a week), missed calls carry about $13,125 a month; the median AI receptionist at 300 calls costs less than one roofing job a month."
   ]

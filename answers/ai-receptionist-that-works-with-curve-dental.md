@@ -1,6 +1,6 @@
-# AI receptionists that work with Curve Dental: 18 compared by monthly bill (December 2026)
+# AI receptionists that work with Curve Dental: 19 compared by monthly bill (December 2026)
 
-**Short answer.** 18 AI receptionists and answering services say on their own pages that they connect to Curve Dental, 8 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Dentina](https://aireceptionists.cc/receptionists/dentina) ($299) and [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) ($350), each on a plan that includes the connection. Curve Dental has announced an AI receptionist of its own, not out yet. Curve is testing its own phone system, Curve Voice, and plans to open it to customers in February 2027. The AI receptionist follows shortly after.
+**Short answer.** 19 AI receptionists and answering services say on their own pages that they connect to Curve Dental, 9 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Dentina](https://aireceptionists.cc/receptionists/dentina) ($299) and [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) ($350), each on a plan that includes the connection. Curve Dental has announced an AI receptionist of its own, not out yet. Curve is testing its own phone system, Curve Voice, and plans to open it to customers in February 2027. The AI receptionist follows shortly after.
 
 ## What each says about Curve Dental
 
@@ -13,6 +13,7 @@
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "Curve Dental AI receptionist for Curve Dental cloud practices." ([source](https://agentzap.ai/integrations)) |
 | [Adit](https://aireceptionists.cc/receptionists/adit) | Quote only | Direct | "Adit has developed custom, direct integrations with each of the below EHRs/PMS" ([source](https://adit.com/integrations)) |
 | [Elva AI](https://aireceptionists.cc/receptionists/elva-ai) | Quote only | Direct | "Elva connects to cloud-based Curve Dental and syncs both ways in real time." ([source](https://www.elva.ai/integrations/)) |
+| [Mango Voice](https://aireceptionists.cc/receptionists/mango-voice) | Quote only | Direct | "Mango Voice integrates with Curve Dental to provide real-time patient data sync and automatic call logging." ([source](https://mangovoice.com/partners)) |
 | [Rondah](https://aireceptionists.cc/receptionists/rondah) | Quote only | Direct | "Our integrations directory lists ABELDent, athenahealth, CareStack, Cloud 9, Curve, Denticon, Dentitek, Dentrix, Dentrix Ascend, Dentrix Enterprise, Dolphin, Eaglesoft, O" ([source](https://www.rondah.ai/pricing)) |
 
 Also: Aida, Arini, AutoRev, GetHelpdesk.AI, Hailey, KickCall, Lippy, LumiTalk, OralAI and TensorLinks AI.
@@ -25,7 +26,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/curve-dental]
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-25. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-27. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

@@ -1,6 +1,6 @@
 # How much does Mangomint Mira cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Mangomint Mira is AI phone answering built into practice or business software. Its lowest published plan is $500 a month. 300 calls a month of about 3 minutes come to $500 a month on its published prices. Read on mangomint.com, Dec 1, 2026.
+**Short answer.** Mangomint Mira is AI phone answering built into practice or business software. Its lowest published plan is $500 a month. 300 calls a month of about 3 minutes each come to $500 a month on Mira AI Receptionist, single location. Read on mangomint.com, Dec 1, 2026.
 
 ## Every plan
 
@@ -42,15 +42,19 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does Mangomint have an AI receptionist?
 
-Yes: Mira. Mira answers calls and texts and books, moves and cancels appointments in your Mangomint calendar. Price: $300 a month for one location with no cap on calls, on top of Mangomint itself ($120 a location plus $10 a user) and its phone line ($70). [The same answer for 103 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Mira. Mira answers calls and texts and books, moves and cancels appointments in your Mangomint calendar. Price: $300 a month for one location with no cap on calls, on top of Mangomint itself ($120 a location plus $10 a user) and its phone line ($70). [The same answer for 110 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Mangomint Mira cost a year?
 
-Mangomint Mira's lowest published plan, Mira AI Receptionist, single location, is $500 a month, $6,000 a year. At 300 calls a month of about 3 minutes it comes to $500 a month, $6,000 a year. These are its published prices carried over twelve months (mangomint.com, read Dec 1, 2026); a plan change, an overage or a renewal price can change them.
+Mangomint Mira's lowest published plan, Mira AI Receptionist, single location, is $500 a month, or $6,000 a year. For 300 calls a month of 3 minutes each, Mira AI Receptionist, single location costs $500 a month, or $6,000 for twelve months at the same usage. Prices from mangomint.com, read Dec 1, 2026. Renewal prices can change.
+
+### What do customers say about Mangomint Mira?
+
+Its app has 4.5 of 5 from 60 ratings on Apple's App Store. The reviews are of the whole app, not of its AI receptionist alone.
 
 ### Is Mangomint Mira cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Mangomint Mira that costs least at that volume comes to $500 a month on its published prices. Of the 1 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Crevio, $225) and 0 cost more. Across every kind of product for the same trades, 96 of 114 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Mangomint Mira](https://aireceptionists.cc/receptionists/mangomint/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Mangomint Mira that costs least at that volume comes to $500 a month on its published prices. Of the 1 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Crevio, $225) and 0 cost more. Across every kind of product for the same trades, 108 of 126 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Mangomint Mira](https://aireceptionists.cc/receptionists/mangomint/alternatives).
 
 ### Is Mangomint Mira or Zendiva cheaper?
 
@@ -78,7 +82,7 @@ Mangomint Mira names 5 trades on its own pages: med spas, salons and spas, massa
 
 ### What are the alternatives to Mangomint Mira?
 
-168 other AI receptionists and answering services serve the same trades. Mangomint Mira alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+196 other AI receptionists and answering services serve the same trades. Mangomint Mira alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

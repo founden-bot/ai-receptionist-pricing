@@ -1,6 +1,6 @@
 # How much does LumiTalk cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** LumiTalk is an AI receptionist. It does not publish its prices. Read on lumitalk.ai, Dec 20, 2026.
+**Short answer.** LumiTalk is an AI receptionist. Ask the vendor for a quote at your call volume. Read on lumitalk.ai, Dec 20, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -38,7 +38,7 @@ LumiTalk names 18 trades on its own pages: dental offices, HVAC contractors, plu
 
 ### What are the alternatives to LumiTalk?
 
-216 other AI receptionists and answering services serve the same trades or any small business. LumiTalk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+252 other AI receptionists and answering services serve the same trades or any small business. LumiTalk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

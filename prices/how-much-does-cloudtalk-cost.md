@@ -1,6 +1,6 @@
 # How much does CloudTalk AI Receptionist cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** CloudTalk AI Receptionist is a business phone system with an AI receptionist add-on. Its lowest published plan is $99 a month with 200 minutes. 300 calls a month of about 3 minutes come to $239 a month on its published prices. Billed on top: US and Canada add an 11% cost recovery fee on top of the listed price (Canada from 2 December 2026), plus tax. Read on cloudtalk.io, Dec 24, 2026.
+**Short answer.** CloudTalk AI Receptionist is a business phone system with an AI receptionist add-on. Its lowest published plan is $99 a month with 200 minutes. 300 calls a month of about 3 minutes each come to $239 a month on AI Receptionist: 1,000 minutes before extras. Billed on top: US and Canada add an 11% cost recovery fee on top of the listed price (Canada from 2 December 2026), plus tax. Read on cloudtalk.io, Dec 24, 2026.
 
 ## Every plan
 
@@ -22,9 +22,9 @@ Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fe
 
 | Calls a month | The bill | How |
 | ---: | ---: | --- |
-| 100 | $159 | AI Receptionist: 500 minutes: $159 a month (500 minutes included) |
-| 300 | $239 | AI Receptionist: 1,000 minutes: $239 a month (1,000 minutes included) |
-| 600 | $559 | AI Receptionist: 2,500 minutes: $559 a month (2,500 minutes included) |
+| 100 | $159 | AI Receptionist: 500 minutes: $159 a month (500 minutes included) (billed annually) |
+| 300 | $239 | AI Receptionist: 1,000 minutes: $239 a month (1,000 minutes included) (billed annually) |
+| 600 | $559 | AI Receptionist: 2,500 minutes: $559 a month (2,500 minutes included) (billed annually) |
 
 ## Closest ones that cost less for the same month
 
@@ -42,11 +42,15 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does CloudTalk have an AI receptionist?
 
-Yes: CloudTalk AI Receptionist. It answers at any hour, books appointments and hands callers to your team. Price: $99 a month with 200 minutes, after 50 free minutes. [The same answer for 103 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: CloudTalk AI Receptionist. It answers at any hour, books appointments and hands callers to your team. Price: $99 a month with 200 minutes, after 50 free minutes. [The same answer for 110 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does CloudTalk AI Receptionist cost a year?
 
-CloudTalk AI Receptionist's lowest published plan, AI Receptionist: 200 minutes, is $99 a month, $1,188 a year; billed annually it is $79 a month, $948 a year. At 300 calls a month of about 3 minutes it comes to $239 a month, $2,868 a year. These are its published prices carried over twelve months (cloudtalk.io, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
+CloudTalk AI Receptionist's lowest published plan, AI Receptionist: 200 minutes, is $99 a month, or $1,188 a year. With annual billing it is $79 a month, or $948 a year. For 300 calls a month of 3 minutes each, AI Receptionist: 1,000 minutes costs $239 a month, or $2,868 for twelve months at the same usage before extras. Prices from cloudtalk.io, read Dec 24, 2026. Renewal prices can change.
+
+### What do customers say about CloudTalk AI Receptionist?
+
+Its app has 2.4 of 5 from 36 ratings on Apple's App Store. Of the 12 written App Store reviews we read (Feb 2025 to Sep 2026), the praise that comes back: users can handle calls away from their computer (2); hubSpot integration works (2). The complaints that come back: app is unreliable and full of bugs (6); basic features are missing from the mobile app (4); calls drop, get missed or cannot be answered (3). The reviews are of the whole app, not of its AI receptionist alone.
 
 ### Has CloudTalk AI Receptionist raised its prices?
 
@@ -54,7 +58,7 @@ Its plans changed. Its AI Receptionist has not moved. Its AI Specialist, for wor
 
 ### Is CloudTalk AI Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of CloudTalk AI Receptionist that costs least at that volume comes to $239 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 5 cost less (the lowest, Allo AI Receptionist, $90) and 8 cost more. Across every kind of product for the same trades, 59 of 135 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk/alternatives).
+At 300 calls a month of about 3 minutes, the plan of CloudTalk AI Receptionist that costs least at that volume comes to $239 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 6 cost less (the lowest, Allo AI Receptionist, $90) and 8 cost more. Across every kind of product for the same trades, 70 of 146 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk/alternatives).
 
 ### Is CloudTalk AI Receptionist or MapleVoice cheaper?
 
@@ -74,7 +78,7 @@ CloudTalk AI Receptionist's site has a demo you can listen to or talk to (cloudt
 
 ### Is CloudTalk AI Receptionist HIPAA compliant?
 
-CloudTalk AI Receptionist calls itself HIPAA compliant, but the pages we read do not say it signs a business associate agreement (BAA). As we read it: "handles patient calls with HIPAA-compliant AI". Ask for the BAA in writing, and which plan it comes with, before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+CloudTalk AI Receptionist says on its own pages that it signs a business associate agreement (BAA), with calls set up by its team on a voice provider the BAA covers. As we read it: "We sign our standard BAA with healthcare customers, and it has no expiry date. | For patient calls, our team sets it up on a voice provider covered by our BAA". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does CloudTalk AI Receptionist handle emergency calls?
 
@@ -90,7 +94,7 @@ CloudTalk AI Receptionist names 12 trades on its own pages: dental offices, medi
 
 ### What are the alternatives to CloudTalk AI Receptionist?
 
-236 other AI receptionists and answering services serve the same trades or any small business. CloudTalk AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+274 other AI receptionists and answering services serve the same trades or any small business. CloudTalk AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

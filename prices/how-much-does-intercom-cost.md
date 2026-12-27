@@ -1,6 +1,6 @@
 # How much does Intercom Fin Voice cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Intercom Fin Voice is an AI receptionist. Its lowest published plan is $39 a month, and an extra call on it costs $1.99. 300 calls a month of about 3 minutes come to $598 a month on its published prices. Billed on top: Intercom Phone numbers and call minutes are billed at list price on top of the $1.99 per resolved voice outcome. With a helpdesk other than Intercom's there is a $49 a month minimum, which we read as covering 24 voice outcomes. Read on intercom.com, Dec 22, 2026.
+**Short answer.** Intercom Fin Voice is an AI receptionist. Its lowest published plan is $39 a month. An extra call costs $1.99. 300 calls a month of about 3 minutes each come to $598.24 a month on Standalone (existing helpdesk) before extras. Billed on top: Intercom Phone numbers and call minutes are billed at list price on top of the $1.99 per resolved voice outcome. With a helpdesk other than Intercom's there is a $49 a month minimum, which we read as covering 24 voice outcomes. Read on intercom.com, Dec 22, 2026.
 
 ## Every plan
 
@@ -43,19 +43,23 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Intercom Fin Voice cost a year?
 
-Intercom Fin Voice's lowest published plan, Essential + Fin Voice, is $39 a month, $468 a year; billed annually it is $29 a month, $348 a year. At 300 calls a month of about 3 minutes it comes to $598 a month, $7,179 a year. These are its published prices carried over twelve months (intercom.com, read Dec 22, 2026); a plan change, an overage or a renewal price can change them.
+Intercom Fin Voice's lowest published plan, Essential + Fin Voice, is $39 a month, or $468 a year. With annual billing it is $29 a month, or $348 a year. For 300 calls a month of 3 minutes each, Standalone (existing helpdesk) costs $598.24 a month, or $7,178.88 for twelve months at the same usage before extras. Prices from intercom.com, read Dec 22, 2026. Renewal prices can change.
+
+### Can I cancel Intercom Fin Voice?
+
+A monthly plan you cancel yourself in the settings. It then runs to the end of that month.
 
 ### Is Intercom Fin Voice cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Intercom Fin Voice that costs least at that volume comes to $598 a month on its published prices. Of the 65 other AI receptionists that serve any small business whose prices can be worked out at that volume, 62 cost less (the lowest, RingReady, $39) and 3 cost more. Across every kind of product for the same trades, 95 of 105 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Intercom Fin Voice](https://aireceptionists.cc/receptionists/intercom/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Intercom Fin Voice that costs least at that volume comes to $598.24 a month on its published prices. Of the 73 other AI receptionists that serve any small business whose prices can be worked out at that volume, 70 cost less (the lowest, Caddy, $19.99) and 3 cost more. Across every kind of product for the same trades, 107 of 117 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Intercom Fin Voice](https://aireceptionists.cc/receptionists/intercom/alternatives).
+
+### Is Intercom Fin Voice or Aeva AI cheaper?
+
+At 300 calls a month of about 3 minutes, Aeva AI costs less: $384 a month against $598.24 for Intercom Fin Voice, on their published prices (read Dec 22, 2026 and Dec 27, 2026). At another volume the order can change. [Aeva AI vs Intercom Fin Voice, side by side](https://aireceptionists.cc/compare/aeva-vs-intercom).
 
 ### Is Intercom Fin Voice or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Intercom Fin Voice costs less: $598 a month against $633 for AgentZap, on their published prices (read Dec 22, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Intercom Fin Voice, side by side](https://aireceptionists.cc/compare/agentzap-vs-intercom).
-
-### Is Intercom Fin Voice or AI Phone 360 cheaper?
-
-At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266 a month against $598 for Intercom Fin Voice, on their published prices (read Dec 22, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs Intercom Fin Voice, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-intercom).
+At 300 calls a month of about 3 minutes, Intercom Fin Voice costs less: $598.24 a month against $632.50 for AgentZap, on their published prices (read Dec 22, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Intercom Fin Voice, side by side](https://aireceptionists.cc/compare/agentzap-vs-intercom).
 
 ### Does Intercom Fin Voice have a free trial?
 
@@ -79,7 +83,7 @@ Intercom Fin Voice sells to any small business and names no trade in particular.
 
 ### What are the alternatives to Intercom Fin Voice?
 
-145 other AI receptionists and answering services serve the same trades or any small business. Intercom Fin Voice alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+171 other AI receptionists and answering services serve the same trades or any small business. Intercom Fin Voice alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -1,6 +1,6 @@
 # How much does Vendasta AI Receptionist cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Vendasta AI Receptionist is an AI receptionist. It does not publish its prices. Read on vendasta.com, Dec 8, 2026.
+**Short answer.** Vendasta AI Receptionist is an AI receptionist. Ask the vendor for a quote at your call volume. Read on vendasta.com, Dec 8, 2026.
 
 ## Every plan
 
@@ -17,8 +17,8 @@ What 300 calls a month cost at Vendasta AI Receptionist cannot be worked out fro
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Microsoft Outlook, Jobber, Housecall Pro, HubSpot |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Clio, JobNimbus, Dentrix, Jobber |
-| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Clio, HubSpot, Zapier, Jobber |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | JobNimbus, Dentrix, Jobber, Microsoft Outlook |
+| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | HubSpot, Zapier, Jobber, ServiceTitan |
 | [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | Mindbody, Microsoft Outlook, ServiceTitan, Housecall Pro |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Microsoft Outlook, Dentrix, Mindbody, Housecall Pro |
 
@@ -38,7 +38,7 @@ Vendasta AI Receptionist's own words say it is not for patient information as it
 
 ### What does Vendasta AI Receptionist integrate with?
 
-Vendasta AI Receptionist says it connects to Microsoft Outlook, CRM (not named in the vendor copy), ServiceTitan, Clio, Kixie, HubSpot, Salesforce, Dentrix, Mindbody, Housecall Pro, Jobber, FieldEdge and 6 more, according to its own pages (read Dec 8, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Vendasta AI Receptionist says it connects to Microsoft Outlook, CRM (not named in the vendor copy), ServiceTitan, Kixie, HubSpot, Salesforce, Dentrix, Mindbody, Housecall Pro, Jobber, FieldEdge, Service Fusion and 5 more, according to its own pages (read Dec 8, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Vendasta AI Receptionist for?
 
@@ -46,7 +46,7 @@ Vendasta AI Receptionist sells to any small business and names no trade in parti
 
 ### What are the alternatives to Vendasta AI Receptionist?
 
-145 other AI receptionists and answering services serve the same trades or any small business. Vendasta AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+171 other AI receptionists and answering services serve the same trades or any small business. Vendasta AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

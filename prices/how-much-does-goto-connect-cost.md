@@ -1,6 +1,6 @@
 # How much does GoTo Connect AI Receptionist cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** GoTo Connect AI Receptionist is a business phone system with an AI receptionist add-on. It does not publish its prices. Read on goto.com, Dec 1, 2026.
+**Short answer.** GoTo Connect AI Receptionist is a business phone system with an AI receptionist add-on. It publishes no price. GoTo sells the AI receptionist by the minute, or as a fixed plan of 3,000 minutes with more billed on top. Read on goto.com, Dec 24, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | AI Receptionist, fixed price, 3,000 minutes | On request | 3,000 minutes | Not stated |
 | Base plan required: GoTo Connect Phone System (the phone or software plan it needs) | On request | 1,000 shared | Not stated |
 
-Prices read on [its own page](https://www.goto.com/pricing/connect), 2026-12-01.
+Prices read on [its own page](https://www.goto.com/pricing/connect), 2026-12-24.
 
 ## Closest ones with a price you can work out
 
@@ -28,7 +28,11 @@ What 300 calls a month cost at GoTo Connect AI Receptionist cannot be worked out
 
 ### Does GoTo Connect have an AI receptionist?
 
-Yes: GoTo Connect AI Receptionist. It answers calls, books appointments, takes down leads and transfers to your staff. Price: quoted by its sales team, on top of a phone plan. [The same answer for 103 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: GoTo Connect AI Receptionist. It answers calls, books appointments, takes down leads and transfers to your staff. Price: quoted by its sales team, on top of a phone plan. [The same answer for 110 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+
+### What do customers say about GoTo Connect AI Receptionist?
+
+Its app has 4.8 of 5 from 144,699 ratings on Apple's App Store. Of the 200 written App Store reviews we read (Mar 2025 to Dec 2026), the praise that comes back: the app is easy to use (13); staff can handle work calls away from the office (4). The complaints that come back: calls drop or fail to connect (8); text or picture messages sometimes fail (6); ringtone is harsh or cannot be changed (4). The reviews are of the whole app, not of its AI receptionist alone.
 
 ### Does GoTo Connect AI Receptionist have a free trial?
 
@@ -36,7 +40,7 @@ The pages of GoTo Connect AI Receptionist we read do not mention a free trial; i
 
 ### Can I hear GoTo Connect AI Receptionist before I buy?
 
-GoTo Connect AI Receptionist's site has a demo you can listen to or talk to (goto.com/connect/ai-virtual-receptionist, read Dec 1, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
+GoTo Connect AI Receptionist's site has a demo you can listen to or talk to (goto.com/connect/ai-virtual-receptionist, read Dec 24, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
 
 ### Is GoTo Connect AI Receptionist HIPAA compliant?
 
@@ -48,7 +52,7 @@ GoTo Connect AI Receptionist's own pages say it puts the caller through when a c
 
 ### What does GoTo Connect AI Receptionist integrate with?
 
-GoTo Connect AI Receptionist says it connects to athenahealth, CDK Global, Tekion, Salesforce, according to its own pages (read Dec 1, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+GoTo Connect AI Receptionist says it connects to athenahealth, CDK Global, Tekion, Salesforce, according to its own pages (read Dec 24, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is GoTo Connect AI Receptionist for?
 
@@ -56,7 +60,7 @@ GoTo Connect AI Receptionist sells to any small business and names no trade in p
 
 ### What are the alternatives to GoTo Connect AI Receptionist?
 
-145 other AI receptionists and answering services serve the same trades or any small business. GoTo Connect AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+171 other AI receptionists and answering services serve the same trades or any small business. GoTo Connect AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

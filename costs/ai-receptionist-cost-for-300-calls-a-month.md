@@ -1,36 +1,36 @@
 # What do 300 calls a month cost with an AI receptionist? (December 2026)
 
-With an AI receptionist, 300 calls of about 3 minutes cost from $39 a month (RingReady), and the middle of 130 published bills is $269. That lowest plan prints no number of calls it stops at. On one that says how much use is included it starts at $49 (Jodie). With booking, urgent calls put through and texts on one plan it starts at $50 (SkipCalls), and with a signed HIPAA agreement at $89 (AutomateNexus Voice). Where people answer, the same calls start at $1,124 (Signius Communications).
+With an AI receptionist, 300 calls of about 3 minutes cost from $20 a month (Caddy), and the middle of 139 published bills is $256. With booking, urgent calls put through and texts on one plan it starts at $50 (SkipCalls), and with a signed HIPAA agreement at $79 (Balaay). Where people answer, the same calls start at $1,124 (Signius Communications).
 
 ## What the plan has to do, and what that costs
 
 | The plan | Lowest at 300 calls | To choose from |
 | --- | --- | ---: |
-| Prints how much use is included | $49 (Jodie) | 86 |
-| Books the appointment | $40 (Clara) | 94 |
-| Puts urgent calls through to you | $50 (SkipCalls) | 90 |
-| Texts the caller | $39 (RingReady) | 87 |
-| Those three on one plan | $50 (SkipCalls) | 73 |
-| Answers in Spanish | $39 (RingReady) | 65 |
-| Signs a HIPAA agreement (BAA) | $89 (AutomateNexus Voice) | 25 |
+| Prints how much use is included | $20 (Caddy) | 97 |
+| Books the appointment | $20 (Caddy) | 105 |
+| Puts urgent calls through to you | $40 (Answering Machine) | 100 |
+| Texts the caller | $39 (RingReady) | 94 |
+| Those three on one plan | $50 (SkipCalls) | 80 |
+| Answers in Spanish | $39 (RingReady) | 72 |
+| Signs a HIPAA agreement (BAA) | $79 (Balaay) | 33 |
 
 ## 300 calls a month, by business
 
 | Business | Lowest bill | At | Middle bill |
 | --- | ---: | --- | ---: |
-| Dental offices (BAA signed) | $89 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $299 |
-| Medical practices (BAA signed) | $89 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $296 |
-| Med spas (BAA signed) | $140 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $297 |
-| Law firms | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $215 |
-| HVAC contractors | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $257 |
-| Plumbers | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $259 |
-| Electricians | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $262 |
-| Roofers | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $256 |
-| Contractors and remodelers | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $221 |
-| Real estate agents | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $215 |
+| Dental offices (BAA signed) | $79 | [Balaay](https://aireceptionists.cc/receptionists/balaay) | $296 |
+| Medical practices (BAA signed) | $89 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $278 |
+| Med spas (BAA signed) | $79 | [Balaay](https://aireceptionists.cc/receptionists/balaay) | $287 |
+| Law firms | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $199 |
+| HVAC contractors | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $229 |
+| Plumbers | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $209 |
+| Electricians | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $200 |
+| Roofers | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $199 |
+| Contractors and remodelers | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $199 |
+| Real estate agents | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $200 |
 | Property managers | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $199 |
-| Veterinary clinics | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $265 |
-| Salons and spas | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $211 |
+| Veterinary clinics | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $264 |
+| Salons and spas | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $199 |
 | Auto repair shops | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $253 |
 | Restaurants | $50 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $249 |
 | Insurance agencies | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $227 |
@@ -39,21 +39,24 @@ With an AI receptionist, 300 calls of about 3 minutes cost from $39 a month (Rin
 
 | Minutes a call | Lowest bill | At | Middle bill |
 | ---: | ---: | --- | ---: |
-| 1 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $160 |
-| 2 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $224 |
-| 3 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $269 |
-| 5 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $349 |
-| 8 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $442 |
+| 1 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $151 |
+| 2 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $206 |
+| 3 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $256 |
+| 5 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $345 |
+| 8 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $435 |
 
 ## Every published bill, lowest first
 
 | Receptionist | 100 calls | 300 calls | 500 calls | 1,000 calls |
 | --- | ---: | ---: | ---: | ---: |
+| [Caddy](https://aireceptionists.cc/receptionists/caddy) | $20 | $20 | ask | ask |
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | $39 | $39 | $39 |
+| [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) | $40 | $40 | $40 | $40 |
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | $40 | $40 | $40 |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | $49 | $49 | $49 |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $30 | $50 | $224 | $509 |
 | [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $69 | $69 | ask | ask |
+| [Balaay](https://aireceptionists.cc/receptionists/balaay) | $37 | $79 | $129 | $229 |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $49 | $89 | $149 | $297 |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | $90 | $90 | $90 |
 | [BarkReply](https://aireceptionists.cc/receptionists/barkreply) (for pet groomers) | $99 | $99 | $99 | $99 |
@@ -62,6 +65,10 @@ With an AI receptionist, 300 calls of about 3 minutes cost from $39 a month (Rin
 | [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) | $69 | $99 | $99 | $99 |
 | [Roofr AI Receptionist](https://aireceptionists.cc/receptionists/roofr-ai-receptionist) (for roofers) | $99 | $99 | $99 | $99 |
 | [VirtualPBX](https://aireceptionists.cc/receptionists/virtualpbx) | $99 | $99 | $99 | $99 |
+| [SpeechSage](https://aireceptionists.cc/receptionists/speechsage) | $39 | $111 | $183 | $363 |
+| [CallFluent AI](https://aireceptionists.cc/receptionists/callfluent-ai) | $67 | $121 | $127 | $224 |
+| [Squaretalk](https://aireceptionists.cc/receptionists/squaretalk) | $42 | $126 | $210 | $420 |
+| [Zinng](https://aireceptionists.cc/receptionists/zinng) | $49 | $133 | $234 | $419 |
 | [Answrr](https://aireceptionists.cc/receptionists/answrr) | $62 | $139 | $199 | $409 |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $120 | $144 | $225 | $390 |
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $68 | $146 | $218 | $398 |
@@ -78,6 +85,7 @@ With an AI receptionist, 300 calls of about 3 minutes cost from $39 a month (Rin
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $70 | $160 | $299 | $579 |
 | [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $69 | $160 | $278 | $398 |
 | [While You Work](https://aireceptionists.cc/receptionists/while-you-work) | $88 | $165 | $216 | $471 |
+| [Ring Jenny](https://aireceptionists.cc/receptionists/ring-jenny) | $75 | $171 | $253 | $445 |
 | [LobbyStack](https://aireceptionists.cc/receptionists/lobbystack) | $60 | $172 | $280 | $550 |
 | [AutoLeap AIR](https://aireceptionists.cc/receptionists/autoleap-air) (for auto repair shops) | $99 | $174 | $199 | $574 |
 | [Bigly Sales](https://aireceptionists.cc/receptionists/bigly-sales) | $99 | $179 | $299 | $500 |
@@ -93,6 +101,7 @@ With an AI receptionist, 300 calls of about 3 minutes cost from $39 a month (Rin
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | $199 | $199 | $199 |
 | [Property Answer AI](https://aireceptionists.cc/receptionists/property-answer-ai) (for property managers and real estate agents) | $199 | $199 | $450 | $1,500 |
 | [Reception](https://aireceptionists.cc/receptionists/reception-ai) | $87 | $199 | $309 | $639 |
+| [Vera by Business Intelligence DNA](https://aireceptionists.cc/receptionists/vera) | $199 | $199 | $324 | $699 |
 | [Bookipi AI Receptionist](https://aireceptionists.cc/receptionists/bookipi-ai-receptionist) | $200 | $200 | $200 | ask |
 | [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | $200 | $200 | $200 |
 | [Winston Ops](https://aireceptionists.cc/receptionists/winston-ops) (for property managers) | $200 | $200 | $200 | $200 |
@@ -126,23 +135,23 @@ With an AI receptionist, 300 calls of about 3 minutes cost from $39 a month (Rin
 | [Stable](https://aireceptionists.cc/receptionists/stable) (for therapists and counselors) | $99 | $299 | $299 | ask |
 | [VetRec](https://aireceptionists.cc/receptionists/vetrec) (for veterinary clinics) | $299 | $299 | $299 | $499 |
 | [VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet) | $99 | $299 | $599 | ask |
-| [Mitra](https://aireceptionists.cc/receptionists/mitra) | at most $90 | at most $300 | at most $300 | ask |
 | [RingFoods](https://aireceptionists.cc/receptionists/ringfoods) (for restaurants) | $135 | $300 | $425 | $800 |
 | [Ringmere](https://aireceptionists.cc/receptionists/ringmere) | $111 | $303 | $495 | $916 |
 | [Jobber Receptionist](https://aireceptionists.cc/receptionists/jobber-receptionist) (for home service businesses) | $148 | $306 | $464 | $499 |
 | [Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai) | $164 | $314 | $429 | $429 |
 | [iZee AI](https://aireceptionists.cc/receptionists/izee-ai) | $124 | $324 | $549 | $1,149 |
+| [Captivite](https://aireceptionists.cc/receptionists/captivite) | $159 | $339 | $449 | $674 |
 | [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $145 | $345 | $545 | $550 |
 | [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $135 | $349 | $524 | $1,049 |
 | [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) | $139 | $349 | $349 | $999 |
 | [ServiceAgent](https://aireceptionists.cc/receptionists/serviceagent) | $119 | $349 | $449 | $1,349 |
 | [Kate by Markate](https://aireceptionists.cc/receptionists/markate-kate) (for home service businesses) | $150 | $350 | $550 | $1,050 |
-| [Aida](https://aireceptionists.cc/receptionists/aida) | $350 | $350 | $350 | $350 |
 | [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) (for dental offices) | $349 | $350 | $350 | $350 |
 | [Callbook](https://aireceptionists.cc/receptionists/callbook) | $149 | $359 | $499 | $899 |
 | [VoiceController](https://aireceptionists.cc/receptionists/voicecontroller) | $134 | $359 | $659 | $1,409 |
+| [Johnni AI](https://aireceptionists.cc/receptionists/johnni-ai) | $170 | $365 | $527 | $917 |
 | [MairyAI](https://aireceptionists.cc/receptionists/mairyai) | $199 | $379 | $499 | $1,099 |
-| [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $289 | at most $389 | ask | ask |
+| [Aeva AI](https://aireceptionists.cc/receptionists/aeva) (for physical therapy clinics and chiropractors) | $169 | $384 | $514 | $944 |
 | [SEEB AI](https://aireceptionists.cc/receptionists/seeb-ai) | $195 | $395 | $595 | $995 |
 | [Evoriqa](https://aireceptionists.cc/receptionists/evoriqa) | $99 | $399 | $399 | ask |
 | [GetHelpdesk.AI](https://aireceptionists.cc/receptionists/gethelpdesk-ai) (for dental offices) | $399 | $399 | $399 | $399 |
@@ -157,6 +166,7 @@ With an AI receptionist, 300 calls of about 3 minutes cost from $39 a month (Rin
 | [FixCall AI](https://aireceptionists.cc/receptionists/fixcall-ai) (for appliance repair companies) | $279 | $449 | $599 | ask |
 | [Newo.ai](https://aireceptionists.cc/receptionists/newo-ai) | $175 | $449 | $749 | $1,499 |
 | [RingCentral AI Receptionist](https://aireceptionists.cc/receptionists/ringcentral) | $149 | $449 | $749 | $1,499 |
+| [Aida](https://aireceptionists.cc/receptionists/aida) | $450 | $450 | $450 | $450 |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $185 | $450 | ask | ask |
 | [Phone.com AI Receptionist](https://aireceptionists.cc/receptionists/phone-com) | $168 | $468 | $768 | $1,518 |
 | [Tinylawn](https://aireceptionists.cc/receptionists/tinylawn) | $174 | $489 | $809 | $1,609 |
@@ -175,7 +185,6 @@ With an AI receptionist, 300 calls of about 3 minutes cost from $39 a month (Rin
 | [MapleVoice](https://aireceptionists.cc/receptionists/maplevoice) | $376 | $730 | $984 | $1,569 |
 | [BookingBee](https://aireceptionists.cc/receptionists/bookingbee) | $297 | $766 | $1,300 | $2,635 |
 | [Groomify](https://aireceptionists.cc/receptionists/groomify) (for pet groomers) | $276 | $786 | $938 | $2,571 |
-| [Sameday AI](https://aireceptionists.cc/receptionists/sameday-ai) | $449 | at most $789 | ask | ask |
 | [Lace AI](https://aireceptionists.cc/receptionists/lace-ai) | $297 | $891 | $1,485 | $2,970 |
 | [InstantResponse.AI](https://aireceptionists.cc/receptionists/instantresponse-ai) | $396 | $990 | $1,584 | $3,069 |
 | [SUPERAGENT AI](https://aireceptionists.cc/receptionists/superagent-ai) (for insurance agencies) | $499 | $999 | ask | ask |
@@ -188,15 +197,15 @@ It is about 14 calls on each of 22 working days, and 15 hours of talking at 3 mi
 
 **Does the length of a call change the price?**
 
-Yes, because most plans include minutes. For 300 calls the middle bill is $160 at 1 minute a call, $269 at 3 and $349 at 5.
+Yes, because most plans include minutes. For 300 calls the middle bill is $151 at 1 minute a call, $256 at 3 and $345 at 5.
 
 **What is the cheapest AI receptionist for 300 calls a month?**
 
-$39 (RingReady), then $40 (Clara), $49 (Jodie) and $50 (SkipCalls). RingReady prints no number of calls its plan stops at, so ask about yours first.
+$20 (Caddy), then $39 (RingReady), $40 (Answering Machine) and $40 (Clara).
 
 **Why are some receptionists missing at 300 calls?**
 
-4 vendors publish a bill for 100 calls and none for 300: the largest plan runs out and no price for extra use is given. We leave those out and do not guess.
+7 vendors publish a bill for 100 calls and none for 300: the largest plan runs out and no price for extra use is given. We leave those out and do not guess.
 
 ---
 

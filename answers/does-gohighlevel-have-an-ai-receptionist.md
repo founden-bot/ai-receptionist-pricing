@@ -8,21 +8,23 @@ This counts only an AI that answers the business's calls and talks with the call
 
 ## Others that connect to GoHighLevel
 
-62 others say on their own pages that they connect to GoHighLevel, 43 of them directly. The lowest bills on a plan that includes the connection:
+66 others say on their own pages that they connect to GoHighLevel, 47 of them directly. The lowest bills on a plan that includes the connection:
 
 | Receptionist | 100 calls | 300 calls | 600 calls |
 | --- | ---: | ---: | ---: |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | $50 | $281 |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | $90 | $90 |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $99 | $99 | $99 |
+| [CallFluent AI](https://aireceptionists.cc/receptionists/callfluent-ai) | $67 | $121 | $141 |
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $68 | $146 | $218 |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | $149 | $299 |
 | [Bigly Sales](https://aireceptionists.cc/receptionists/bigly-sales) | $99 | $179 | $359 |
 | [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | $200 | $200 |
-| [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) | $159 | $239 | $559 |
 
 A bill is the plan plus the extra minutes or calls it would charge, at 3 minutes a call, on the cheapest plan for that month. Taxes and setup fees are not in it. Nobody pays for a place: the order is the bill. All of them, in their own words: [AI receptionists that work with GoHighLevel](ai-receptionist-that-works-with-gohighlevel.md).
 
-Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). The same question for 103 phone companies and programs: [aireceptionists.cc/does-it-have-an-ai-receptionist](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Step by step: [aireceptionists.cc/does-it-have-an-ai-receptionist/gohighlevel](https://aireceptionists.cc/does-it-have-an-ai-receptionist/gohighlevel).
+
+Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). The same question for 110 phone companies and programs: [aireceptionists.cc/does-it-have-an-ai-receptionist](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

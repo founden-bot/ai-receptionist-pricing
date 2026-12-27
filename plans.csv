@@ -11,6 +11,12 @@ abby-connect,Essential (its AI answers),receptionist,no,no,329,,monthly,200,,1.6
 abby-connect,Professional (its AI answers),receptionist,no,no,599,,monthly,400,,1.5,,PROFESSIONAL | Growing teams that need full-time coverage | $599 | per month | 200 Abby Minutes | Most Popular,https://www.abby.com/pricing/
 abby-connect,Growth (its AI answers),receptionist,no,no,1380,,monthly,1000,,1.38,,"Growth | High-volume coverage with support and bulk savings | $1,380 | per month | 500 Abby Minutes",https://www.abby.com/pricing/
 abby-connect,Enterprise,receptionist,no,no,,,unknown,,,,,ENTERPRISE | Need more than the Growth Plan? We build custom plans fit for your business needs. | Contact Us,https://www.abby.com/pricing/
+aeva,50 calls (A$149),receptionist,no,no,97,,monthly,,50,,1.82,50 calls a month $149 /month,https://www.aevaai.com/pricing
+aeva,100 calls (A$259),receptionist,no,no,169,,monthly,,100,,1.82,100 calls a month $259 /month,https://www.aevaai.com/pricing
+aeva,200 calls (A$389),receptionist,no,no,253,,monthly,,200,,1.82,200 calls a month $389 /month,https://www.aevaai.com/pricing
+aeva,350 calls (A$589),receptionist,no,no,384,,monthly,,350,,1.82,350 calls a month $589 /month,https://www.aevaai.com/pricing
+aeva,500 calls (A$789),receptionist,no,no,514,,monthly,,500,,1.82,500 calls a month,https://www.aevaai.com/pricing
+aeva,"1,000 calls (A$1,449)",receptionist,no,no,944,,monthly,,1000,,1.82,1000 calls a month,https://www.aevaai.com/pricing
 agentzap,Starter,receptionist,no,no,109,,monthly,150,,0.85,,Starter | Perfect for small businesses | $ 109 /month | 150 minutes included | $ 0.85 /min overage | + $ 499 one-time training & setup fee,https://agentzap.ai/pricing
 agentzap,Professional,receptionist,no,no,295,,monthly,450,,0.75,,Professional | For growing businesses | $ 295 /month | 450 minutes included | $ 0.75 /min overage | + $ 499 one-time training & setup fee | 6-month term: setup fee waived,https://agentzap.ai/pricing
 agentzap,Business,receptionist,no,no,899,,monthly,1500,,0.7,,"Business | For high-volume businesses | $ 899 /month | 1,500 minutes included | $ 0.70 /min overage | + $ 499 one-time training & setup fee",https://agentzap.ai/pricing
@@ -27,7 +33,7 @@ ai-receptionist-com,Essential,receptionist,no,no,14,11.67,either,75,,0.25,,Essen
 ai-receptionist-com,Starter,receptionist,no,no,39,33.25,either,200,,0.25,,Starter | $39/month ($399/year) | 200 voice minutes / month | Extra minutes only $0.25/min | Up to 5 calls at once,https://ai-receptionist.com/pricing/
 ai-receptionist-com,Solopreneur,receptionist,no,no,99,83.25,either,350,,0.25,,Solopreneur | $99/month ($999/year) | 350 voice minutes / month | Extra minutes only $0.25/min | Up to 10 calls at once,https://ai-receptionist.com/pricing/
 ai-receptionist-com,Business,receptionist,no,no,199,166.58,either,1000,,0.25,,"Business | $199/month ($1,999/year) | 1,000 voice minutes / month | Extra minutes only $0.25/min | Up to 10 calls at once",https://ai-receptionist.com/pricing/
-aida,Aida,receptionist,no,yes,350,300,either,,,,,"US$350 a month, or US$300 per month, billed annually (US$3,600 per year), plus tax",https://www.attainmentlabs.com/aida/pricing-and-fit
+aida,Aida,receptionist,no,yes,450,400,either,,,,,"US$450 a month, or US$400 per month, billed annually (US$4,800 per year), plus tax",https://www.attainmentlabs.com/aida/pricing-and-fit
 aida,Aida Plus,receptionist,no,yes,630,550,either,,,,,"US$630 a month, or US$550 per month, billed annually (US$6,600 per year), plus tax",https://www.attainmentlabs.com/aida/pricing-and-fit
 aira,Starter,receptionist,no,no,24.95,19.96,either,,30,,1.5,$19.96 /mo $239.52 billed annually in USD,https://www.getaira.io/receptionist/pricing
 aira,Premium,receptionist,no,no,59.95,47.96,either,,90,,1,$47.96 /mo $575.52 billed annually in USD,https://www.getaira.io/receptionist/pricing
@@ -59,6 +65,7 @@ aloware,AloAi Voice Agent (add-on to a seat plan),receptionist,yes,no,250,,month
 answerfirst,Pay As You Go,receptionist,no,no,30,,monthly,0,,,,$30 Per Month Rates From $1.60 – $1.95 Per Minute (Based On Your Usage),https://answerfirst.com/pricing/
 answering-agent,One location,receptionist,no,yes,249,,monthly,,,,,One location $249 per month,https://answeringagent.com/pricing
 answering-agent,Several locations,other,no,no,,,monthly,,,,,"Several locations Custom Per location, with a lower rate for larger groups",https://answeringagent.com/pricing
+answering-machine-ai,Answering Machine,receptionist,no,yes,39.99,29.99,either,,,,,$39.99 /month,https://tryansweringmachine.com/
 answering-service-care,AI Starter,receptionist,no,no,25,,monthly,0,,0.8,,"AI Answering Service: Starter ""$25/ Monthly"" ""Pay as you go"" ""$0.80 Per AI Min"" ""$1.75 Per Live Min""",https://www.answeringservicecare.com/pricing/
 answering-service-care,AI Small Business,receptionist,no,no,75,,monthly,100,,0.75,,"AI Answering Service: Small Business ""$75/ Monthly"" ""100 Minutes"" ""$0.75 Per AI Min"" ""$1.70 Per Live Min""",https://www.answeringservicecare.com/pricing/
 answering-service-care,AI Pro,receptionist,no,no,175,157,either,250,,0.7,,"AI Answering Service: Pro ""$175/ Monthly"" (annual ""$157/ Monthly"") ""250 Minutes"" ""$0.70 Per AI Min"" ""$1.60 Per Live Min""",https://www.answeringservicecare.com/pricing/
@@ -85,6 +92,9 @@ automatenexus-voice,Call Catcher,receptionist,no,no,49,,monthly,500,,0.1,,Call C
 automatenexus-voice,Launchpad,receptionist,no,no,197,,monthly,2000,,0.1,,"Launchpad $197/month Billed monthly · cancel anytime; 5 AI Voice Agents; Up to 2,000 minutes/month",https://automatenexusvoice.com/pricing
 automatenexus-voice,Revenue Rescue,receptionist,no,no,497,,monthly,5000,,0.1,,"Revenue Rescue $497/month Billed monthly · cancel anytime; 15 AI Voice Agents (inbound + outbound); Up to 5,000 minutes/month",https://automatenexusvoice.com/pricing
 automatenexus-voice,Total Takeover,receptionist,no,no,997,,monthly,10000,,0.1,,"Total Takeover $997/month Billed monthly · cancel anytime; 60 AI Agents (Unlimited); Up to 10,000 minutes/month",https://automatenexusvoice.com/pricing
+balaay,Starter,receptionist,no,no,29,,monthly,250,,0.15,,Starter,https://balaay.com/pricing
+balaay,Growth,receptionist,no,no,79,,monthly,1000,,0.1,,Growth,https://balaay.com/pricing
+balaay,Scale,receptionist,no,no,149,,monthly,2000,,0.08,,Adds: Priority support.,https://balaay.com/pricing
 barberreceptionist,Starter,receptionist,no,no,39,,monthly,100,,,,$39/month,https://barberreceptionist.com/
 barberreceptionist,Pro,receptionist,no,no,89,74,either,250,,,,$89/month,https://barberreceptionist.com/
 barkreply,Starter,receptionist,no,yes,99,,monthly,,,0,0,"Starter: Your AI receptionist, built and run for you. $99 /month. No setup fee, per location.",https://barkreply.com/
@@ -125,6 +135,8 @@ boulevard,Enterprise,other,no,no,,,unknown,,,,,Enterprise | For large complex op
 buzzwisely,Nectar,receptionist,no,no,289,,either,775,,,,Nectar Growth Small Business $289 /month/ ... 775 minutes per month (~380 calls),https://buzzwisely.com/pricing/
 buzzwisely,Honey,receptionist,no,no,389,,either,1200,,,,Honey Unlimited Fair Use Clinics & High Volume $389 /month/,https://buzzwisely.com/pricing/
 buzzwisely,Enterprise,receptionist,no,no,,,either,,,,,Enterprise Custom plan Multi-Location & Franchise Volume pricing,https://buzzwisely.com/pricing/
+caddy,Unlimited,other,no,no,9.99,8.33,either,1000,,,,$9.99 per month,https://www.caddy.com/pricing
+caddy,Unlimited + AI,receptionist,no,no,19.99,16.67,either,1000,,,,"AI answering, with no caps on minutes",https://www.caddy.com/pricing
 callagentai,Phone Starter,receptionist,no,no,45,,monthly,90,36,0.45,,For a small business that wants every call answered.,https://callagentai.com/pricing
 callagentai,Phone Growth,receptionist,no,no,120,,monthly,750,300,0.16,,For busier lines and teams that also call customers back.,https://callagentai.com/pricing
 callagentai,Phone Pro,receptionist,no,no,225,,monthly,1730,692,0.13,,For businesses that live on the phone and use a CRM.,https://callagentai.com/pricing
@@ -140,6 +152,12 @@ callbook,Solo,receptionist,no,no,149,,monthly,300,,0.4,,Solo For 1–2 technicia
 callbook,Team,receptionist,no,no,299,,monthly,750,,0.4,,Team For 3–5 technicians. $299 /month 750 minutes included $0.40/min overage,https://getcallbook.com/pricing
 callbook,Pro,receptionist,no,no,499,,monthly,1500,,0.35,,"Pro For 6–10 technicians. $499 /month 1,500 minutes included $0.35/min overage",https://getcallbook.com/pricing
 callbook,Scale,receptionist,no,no,899,,monthly,3000,,0.3,,"Scale For several locations. from $899 /month 3,000 minutes included $0.30/min overage",https://getcallbook.com/pricing
+callers-ai,Free,other,no,no,0,,monthly,,,,,Explore Callers with your first AI agent.,https://www.callers.ai/pricing/
+callers-ai,Start,receptionist,no,no,,,monthly,,,0.16,,Top up and start today,https://www.callers.ai/pricing/
+callers-ai,Enterprise,receptionist,no,no,,,either,,,,,Build a custom AI operation at scale.,https://www.callers.ai/pricing/
+callfluent-ai,Starter,receptionist,no,no,37,29.58,either,100,,0.37,,Normal: $67/month - 45% Discount $37 /month Cancel anytime Normal: $804/month Save $449 $355 /year Cancel anytime,https://callfluent.com/
+callfluent-ai,Business,receptionist,no,no,67,39.17,either,360,,0.1,,"Normal: $97/month - 45% Discount $67 /month Cancel anytime Normal: $1,164/month Save $694 $470 /year Cancel anytime",https://callfluent.com/
+callfluent-ai,Agency,receptionist,no,no,127,83.08,either,1600,,0.07,,"Normal: $367/month - 65% Discount $127 /month Cancel anytime Normal: $4,404/month Save $3,407 $997 /year Cancel anytime",https://callfluent.com/
 callpad,Basic,receptionist,no,yes,150,,monthly,,,,,"Basic, starting at US$150 (US), £100 (UK), A$200 (AU), C$190 (CA), NZ$240 (NZ) or €125 (EU/Ireland) a month per location. Staff calendars 1. Minutes All included, no caps. Free month Yes, for new accounts.",https://www.callpad.ai/pricing
 callpad,Standard,receptionist,no,yes,,,monthly,,,,,Standard. Most Popular. Contact us. 10 calendars: integrate up to 10 staff calendars. Everything in Basic plus priority support.,https://www.callpad.ai/pricing
 callpad,Pro,receptionist,no,yes,,,monthly,,,,,Pro. Contact us. 20 calendars: integrate up to 20 staff calendars. Everything in Standard plus dedicated engineering support for your account: personalisation and custom features.,https://www.callpad.ai/pricing
@@ -153,6 +171,9 @@ callsetter-ai,Enterprise,receptionist,no,no,1997,,monthly,,,0.3,,"Enterprise For
 callsphere,Answer,receptionist,no,no,19,15,monthly,0,,0.15,,"Answer: $19/mo billed monthly plus at-cost usage (~$0.15/min inbound), 57+ languages, HIPAA BAA.",https://callsphere.ai/pricing
 callsphere,Act,receptionist,no,no,49,39,monthly,0,,0.15,,"Act: $49/mo billed monthly plus at-cost usage (~$0.15/min inbound), bookings, CRM updates, direct call transfers.",https://callsphere.ai/pricing
 callsphere,Orchestrate,receptionist,no,no,99,79,monthly,0,,0.15,,"Orchestrate: $99/mo billed monthly plus at-cost usage (~$0.15/min inbound), warm transfers, dispatch and on-call escalation.",https://callsphere.ai/pricing
+captivite,Starter,receptionist,no,no,159,132.5,monthly,300,,0.3,,$159 /month,https://captivite.com/pricing
+captivite,Growth,receptionist,no,no,349,290.83,monthly,1000,,0.2,,$349 /month,https://captivite.com/pricing
+captivite,Pro,receptionist,no,no,599,499.17,monthly,2500,,0.15,,$599 /month,https://captivite.com/pricing
 carly,Organization (per seat),receptionist,no,no,35,,monthly,,,,,$35 /seat/month,https://www.usecarly.com/pricing/
 clara,Clara,receptionist,no,yes,39.99,33.25,monthly,,,,,"$39.99 /month, or $399 billed yearly",https://heyitsclara.com/us/pricing/
 clara,Clara Pro,receptionist,no,yes,69.99,58.25,monthly,,,,,"$69.99 /month, or $699 billed yearly",https://heyitsclara.com/us/pricing/
@@ -166,6 +187,10 @@ cloudtalk,"AI Specialist: 2,500 minutes",receptionist,no,no,,599,annual,2500,,,,
 cloudtalk,"AI Specialist: 5,000 minutes",receptionist,no,no,,999,annual,5000,,,,"21 Dec 2026, US Dollars (cloudtalk.io/ai-voice-agent-pricing, ""Pay annually (20% off)""): AI Specialist ""5,000 min, $999"".",https://www.cloudtalk.io/ai-receptionist/
 cloudtalk,"AI Specialist: 1,500 minutes",other,no,no,,,monthly,1500,,,,"1,500 min, €499",https://www.cloudtalk.io/ai-receptionist/
 cloudtalk,Starter phone plan (not required),other,no,no,,,either,,,,,CloudTalk pricing starts at $25/user/month for its phone system,https://www.cloudtalk.io/ai-receptionist/
+conduit-ai,Messaging,receptionist,no,no,,,monthly,,,,,Automate guest conversations across every channel with one unified inbox.,https://www.conduit.ai/pricing
+conduit-ai,Guest,receptionist,no,no,,,monthly,,,,,"Add portals, waivers, upsells, and payments to every guest stay.",https://www.conduit.ai/pricing
+conduit-ai,Full Suite,receptionist,no,no,,,monthly,,,,,"Run guest experience, devices, and operations in one system.",https://www.conduit.ai/pricing
+conduit-ai,Overwatch,receptionist,no,no,,,either,,,,,"Our 24/7 team runs guest messages, calls, turnovers, maintenance and reviews.",https://www.conduit.ai/pricing
 consio,$30 Entry Plan,receptionist,no,no,30,,monthly,53,,0.28,,$30/mo plan: $15/month account fee (includes one phone number) plus $15 monthly usage balance at $0.28/min for AI voice calls ($0.08/min call rate + $0.20/min AI rate). Unlimited users.,https://www.consio.ai/pricing
 consio,$300 Volume Plan,receptionist,no,no,300,,monthly,1117,,0.26,,"Your plan $300/mo: Call minutes $0.075/min, AI voice agent +$0.180/min ($0.255/min combined), SMS $0.009/segment plus $0.0045 carrier fee, extra phone lines $6/mo. Unlimited users.",https://www.consio.ai/pricing
 convocore,Business,receptionist,no,no,99,66,either,208,,0.12,,Phone agents start on Business at $99 a month ($66 billed annually),https://convocore.app/pricing
@@ -282,11 +307,13 @@ hatch,Hatch Standard,receptionist,no,no,,,annual,,,,,For growing teams turning i
 hatch,Hatch Pro,receptionist,no,no,,,annual,,,,,"For teams scaling conversion across channels and workflows. All of the benefits of Hatch Standard, plus: More contacts, AI convos, and messaging included; Access to custom reporting and marketing blasts",https://www.usehatchapp.com/pricing
 hatch,Hatch Enterprise,receptionist,no,no,,,annual,,,,,"For complex, high-volume teams that need control and visibility. Designed for multiple locations, divisions, or service areas",https://www.usehatchapp.com/pricing
 hazel,Starting plan,receptionist,no,no,49,,monthly,,,,,PLANS START AT $49/mo,https://hazelhere.com/pricing
+hello-gubby,Starting price,receptionist,no,no,99,,monthly,,,,,AI Receptionist Pricing from $99/month USD,https://www.hellogubby.ai/ai-receptionist-pricing
 hellosetter,AI Receptionist,receptionist,no,no,297,,monthly,,500,,,"Flat price, up to 500 calls a month",https://www.hellosetter.com/pricing
 hey-truffle,Starting price,receptionist,no,no,199,,monthly,,,,,"Starts at $199per location, per month.",https://heytruffle.ai/pricing/
 heyy,Hobby,other,no,no,49,41,either,,,,,"Hobby | $49/month ($41/month billed yearly) | 1 user, 1,000 credits/month, 1 AI employee, 3 channels, 10 automations, Mini-CRM, Shared inbox, Full API access, 7-day free trial",https://www.heyy.io/pricing
 heyy,Pro (AI Voice Employee),receptionist,no,no,299,,either,,,,,"Pro with AI voice employee | $299/month (confirmed by Heyy sales; messaging-only Pro is $149/month or $125/month billed yearly) | 5 users, 6,000 credits/month, 2 AI employees, 5 channels, unlimited automations, scheduled campaigns, Journeys",https://www.heyy.io/pricing
 heyy,Ultra,receptionist,no,no,499,416,either,,,,,"Ultra | $499/month ($416/month billed yearly) | 10 users, 20,000 credits/month, 3 AI employees, 10 channels, sensitive chats, Remove Powered By, priority support",https://www.heyy.io/pricing
+hiya-hifi,HiFi Pro,receptionist,no,no,20,15,either,,,,,"HiFi Pro is $15 a month billed yearly, which is $180 a year, or $20 billed monthly.",https://www.hiya.com/products/apps/hifi
 hostie-ai,Essential,receptionist,no,no,199,,monthly,,,,,An Essential plan ($199p/m) covers basic call answering.,https://hostie.ai/articles/how-much-does-an-ai-answering-service-cost
 hostie-ai,Mid tier,receptionist,no,no,399,,monthly,,,,,A mid-tier plan ($399p/m) adds reservation platform integrations and multilingual support.,https://hostie.ai/articles/how-much-does-an-ai-answering-service-cost
 hostie-ai,Top tier,receptionist,no,no,599,,monthly,,,,,"A top tier ($599p/m) serves restaurant groups running events and cross-location bookings, often with custom pricing at scale.",https://hostie.ai/articles/how-much-does-an-ai-answering-service-cost
@@ -298,6 +325,8 @@ intercom,Standalone (existing helpdesk),receptionist,no,no,49,,monthly,,24,,1.99
 intercom,Essential + Fin Voice,receptionist,no,no,39,29,either,,,,1.99,"Essential: Customer support for individuals, startups, and small businesses. Intercom helpdesk $29 per seat/mo billed annually ($39/mo monthly) plus Fin Voice at $1.99 per voice outcome.",https://www.intercom.com/pricing
 intercom,Advanced + Fin Voice,receptionist,no,no,99,85,either,,,,1.99,Advanced: Powerful automation and assignment tools for growing support teams. $85 per seat/mo billed annually ($99/mo monthly) plus Fin Voice at $1.99 per voice outcome.,https://www.intercom.com/pricing
 intercom,Expert + Fin Voice,receptionist,no,no,139,132,either,,,,1.99,"Expert: Collaboration and security features for large support teams. $132 per seat/mo billed annually ($139/mo monthly), includes HIPAA support, plus Fin Voice at $1.99 per voice outcome.",https://www.intercom.com/pricing
+intermedia-unite,Unite Pro,receptionist,no,no,27.99,,either,,,,,AI Receptionist (learn more),https://www.intermedia.com/products/unite/pricing
+intermedia-unite,Unite Enterprise,receptionist,no,no,32.99,,either,,,,,"Designed for power-users, Enterprise has boosted meeting capacity and file storage, and additional 3rd-party integration capabilities.",https://www.intermedia.com/products/unite/pricing
 ionos-ai-receptionist,Flex,receptionist,no,no,39,,monthly,,30,,0.49,"Flex | $ 39 /month | 30 calls included | , then $0.49 per call",https://www.ionos.com/momentum/ai-receptionist
 ionos-ai-receptionist,Flex Pro,receptionist,no,no,69,,monthly,,100,,0.39,"Flex Pro | $ 69 /month | 100 calls included | , then $0.39 per call",https://www.ionos.com/momentum/ai-receptionist
 ionos-ai-receptionist,Unlimited,receptionist,no,yes,99,,monthly,,,,,"Unlimited | $ 99 /month | Unlimited calls | Just one monthly rate, no overage charges. Ever.",https://www.ionos.com/momentum/ai-receptionist
@@ -312,6 +341,10 @@ jodie,Basic,receptionist,no,no,49,,either,,,0,,"After that it's $49/month, which
 jodie,Professional,receptionist,no,no,99,,either,,,0,,$99 Unlimited Minutes,https://heyjodie.com/en-us/pricing/
 jodie,Premium,receptionist,no,no,199,,either,,,0,,$199 Unlimited Minutes,https://heyjodie.com/en-us/pricing/
 jodie,Enterprise,receptionist,no,no,500,,either,,,,,From $500/month.,https://heyjodie.com/en-us/pricing/
+johnni-ai,Starter (A$139),receptionist,no,no,91,81,either,60,,0.33,,"Just starting, or seasonal call volume.",https://johnni.ai/pricing/
+johnni-ai,Solo (A$249),receptionist,no,no,162,,monthly,200,,0.29,,One tradie who can’t answer on the tools.,https://johnni.ai/pricing/
+johnni-ai,Growth (A$449),receptionist,no,no,293,,monthly,600,,0.26,,Crews missing calls every day.,https://johnni.ai/pricing/
+johnni-ai,Enterprise,receptionist,no,no,,,either,,,,,Bigger crews taking more calls than Growth covers.,https://johnni.ai/pricing/
 justcall,Base phone plan: JustCall Team,base,no,no,39,29,either,,,,,"Team $29 $39 per user/month, billed annually",https://help.justcall.io/en/articles/10353843-ai-voice-agent-pricing-and-how-to-get-started
 justcall,AI Voice Agent add-on (negotiated minute bundle),receptionist,yes,no,,,monthly,,,0.99,,"Handles calls around the clock, with your team one transfer away. Volume discounts down to $0.15 /min. Use Cases AI Receptionist, Outbound Agent, Lead Qualifier, Support Agent. First 100 minutes on us",https://help.justcall.io/en/articles/10353843-ai-voice-agent-pricing-and-how-to-get-started
 markate-kate,Owner Operator,receptionist,no,no,49.95,45.95,either,,,,1,Owner Operator: $49.95 USD per month; $45.95 USD per month billed yearly one payment $551.40.,https://www.markate.com/pricing
@@ -348,6 +381,9 @@ lucrovox,Enterprise,receptionist,no,no,999,,monthly,10000,2000,,,"Enterprise: Mu
 mairyai,Starter,receptionist,no,no,199,,monthly,500,,0.45,,"Starter: $199 per month ($0.40 per minute), $0.45 per extra minute, 500 minutes included, 2 calls at a time.",https://mairyai.com/pricing
 mairyai,Premium,receptionist,no,no,499,,monthly,1500,,0.4,,"Premium: $499 per month ($0.34 per minute), $0.40 per extra minute, 1,500 minutes included, 5 calls at a time.",https://mairyai.com/pricing
 mairyai,Pro,receptionist,no,no,1499,,monthly,5000,,0.35,,"Pro: $1,499 per month ($0.30 per minute), $0.35 per extra minute, 5,000 minutes included, 15 calls at a time.",https://mairyai.com/pricing
+mango-voice,Phone Suite,other,no,no,119,,either,,,,,"Reliable, full-featured phone service for your practice.",https://mangovoice.com/pricing
+mango-voice,Premier Suite,other,no,no,219,,either,,,,,The complete communication platform for your practice.,https://mangovoice.com/pricing
+mango-voice,AI Suite,receptionist,no,no,419,,either,,,,,"Everything in Premier, plus AI receptionist.",https://mangovoice.com/pricing
 mangomint,"Mira AI Receptionist, single location",receptionist,yes,yes,300,,monthly,,,,,Single location | $300 /month | Unlimited calls | Unlimited text | Full features. No minute or usage caps. Never any unexpected charges.,https://www.mangomint.com/pricing
 mangomint,"Mira AI Receptionist, solo provider",other,no,no,,,monthly,,,,,Solo provider | Custom pricing,https://www.mangomint.com/pricing
 mangomint,"Mira AI Receptionist, multiple locations",other,no,no,,,monthly,,,,,Multi location | Multiple locations | Custom pricing,https://www.mangomint.com/pricing
@@ -415,14 +451,19 @@ newo-ai,Enterprise,other,no,no,,,unknown,,,,,"Enterprise | Custom | For multi-lo
 nexa,Nexa 100,receptionist,no,no,,,unknown,100,,,,Nexa 100 100 Voice Minutes 24/7 Call Answering Live Virtual Receptionist Local & Toll Free Number Custom Scripting Appointment Scheduling Lead Qualification Client Portal & Analytics 24/7 Customer Support,https://www.nexa.com/plans/
 nexa,Nexa 300,receptionist,no,no,,,unknown,300,,,,Nexa 300 300 Voice Minutes 24/7 answering service Live virtual receptionists Local & Toll Free Number Custom Scripting Scheduling appointments Lead Qualification Inbound and outbound sales Client and patient intake Client portal and analytics 24/7 customer Support,https://www.nexa.com/plans/
 nexa,Nexa 500,receptionist,no,no,,,unknown,500,,,,Nexa 500 500 Voice Minutes 24/7 Call Answering Live Virtual Receptionist Local & Toll Free Number Custom Scripting Appointment Scheduling Lead Qualification Client Portal & Analytics 24/7 Customer Support Lead Qualification Inbound & Outbound Sales Client & Patient Intake CRM Integration,https://www.nexa.com/plans/
-nextiva,Phone plan: Go,other,no,no,15,10,either,,,,,Go $10 /mo/user,https://www.nextiva.com/pricing/
-nextiva,Phone plan: Business,other,no,no,35,25,either,,,,,Business $25 /mo/user,https://www.nextiva.com/pricing/
-nextiva,"XBert Pay as you go (Receptionist, FAQ, After-Hours agents)",receptionist,no,no,0,,monthly,,10,,1.5,"Pay as you go $1.50 per interaction 10 free conversations to start Receptionist, FAQ and After-Hours agents Self-serve setup templates",https://www.nextiva.com/pricing/
-nextiva,XBert Premium,receptionist,no,no,100,,monthly,,100,,0.99,"Premium $100 per month 100 conversations included, then $0.99 Adds the Lead and Reservation Agent 3 onboarding hours included",https://www.nextiva.com/pricing/
-nextiva,XBert Premium+ / AI Front Office,receptionist,no,no,2500,,monthly,,1000,,0.99,"Premium+ $2,500 per month 1,000 conversations included.",https://www.nextiva.com/pricing/
+nextiva,Phone plan: Go,other,no,no,15,10,either,,,,,Go $10 /mo/user,https://xbert.ai/pricing
+nextiva,Phone plan: Business,other,no,no,35,25,either,,,,,Business $25 /mo/user,https://xbert.ai/pricing
+nextiva,"XBert Pay as you go (Receptionist, FAQ, After-Hours agents)",other,no,no,0,,monthly,,10,,1.5,"Pay as you go $1.50 per interaction 10 free conversations to start Receptionist, FAQ and After-Hours agents Self-serve setup templates",https://xbert.ai/pricing
+nextiva,XBert Premium,receptionist,no,no,100,,annual,,100,,0.99,"Premium | Up to 1,000 conversations a month | from $100 per month",https://xbert.ai/pricing
+nextiva,XBert Premium+,receptionist,no,no,2500,,annual,,1000,,0.99,"Premium+ | Over 1,000 conversations a month | from $2,500 per month",https://xbert.ai/pricing
 nextphone,Pro,receptionist,no,yes,199,166,either,,,,,Pro $199/mo,https://www.getnextphone.com/pricing
 nextphone,Growth,receptionist,no,yes,299,249,either,,,,,Growth $299/mo,https://www.getnextphone.com/pricing
 nextphone,Scale,receptionist,no,yes,599,499,either,,,,,Scale $599/mo,https://www.getnextphone.com/pricing
+nlpearl,Starter,receptionist,no,no,50,,monthly,138,,0.18,,$50 per month,https://nlpearl.ai/pricing
+nlpearl,Companion,receptionist,no,no,195,,monthly,937,,0.16,,$195 per month,https://nlpearl.ai/pricing
+nlpearl,Manager,receptionist,no,no,779,,monthly,5000,,0.13,,$779 per month,https://nlpearl.ai/pricing
+nlpearl,Enterprise,receptionist,no,no,,,either,,,,,Talk with sales,https://nlpearl.ai/pricing
+nuphone,Monthly,receptionist,no,no,29.99,20.83,either,,,,,Monthly $29.99/month,https://www.nuphone.ai/
 nutalk,Pay as you go,receptionist,no,no,0,,monthly,40,,0.25,,$0.25 USD per call minute · $0.05 USD per message,https://www.nutalk.ai/en/pricing
 nutalk,NuTalk SMB,receptionist,no,yes,299,,monthly,,,,,NuTalk SMB is $299 USD a month for unlimited AI calls on your own local phone line through the AiBox,https://www.nutalk.ai/en/pricing
 nutalk,NuTalk Call Center,receptionist,no,no,599,,monthly,,,,,From $599 / month · USD,https://www.nutalk.ai/en/pricing
@@ -460,11 +501,17 @@ patlive,"Live Call Answering: 2,000 minutes",receptionist,no,no,2899,,monthly,20
 patlive,"Live Call Answering: 3,000 minutes",receptionist,no,no,4299,,monthly,3000,1200,1.59,,"3,000 minutes | About 1,200 calls | Monthly $4,299 | Additional min $1.59",https://www.patlive.com/pricing
 patlive,"Live Call Answering: 4,000 minutes",receptionist,no,no,5599,,monthly,4000,1600,1.54,,"4,000 minutes | About 1,600 calls | Monthly $5,599 | Additional min $1.54",https://www.patlive.com/pricing
 patlive,"Live Call Answering: 5,000 minutes",receptionist,no,no,6899,,monthly,5000,2000,1.49,,"5,000 minutes | About 2,000 calls | Monthly $6,899 | Additional min $1.49",https://www.patlive.com/pricing
+peerlogic,Professional,other,no,no,399,,monthly,,,,,Professional $399 /month For practices ready to turn every conversation into insights.,https://www.peerlogic.com/pricing-page
+peerlogic,Premium,receptionist,no,no,699,,monthly,,,,,Premium $699 /month For practices that never want to miss another call.,https://www.peerlogic.com/pricing-page
+peerlogic,Enterprise,receptionist,no,no,,,either,,,,,Enterprise Contact us for custom pricing For DSOs and multi-location practices ready for scale.,https://www.peerlogic.com/pricing-page
 phone-com,Phone.com Basic phone plan (required),base,no,no,18,15,either,,,,,Business phone system pricing plans start at just $18 per month per user for the Basic plan. $15/mo Basic user - annual plan,https://www.phone.com/ai-receptionist/
 phone-com,100-minute add-on,receptionist,yes,no,49.99,,monthly,100,,0.5,,"It's $49.99/month with 100 minutes included, and for a limited time it's $24.99/month for your first year.",https://www.phone.com/ai-receptionist/
 phonely,Starter,receptionist,no,no,50,33,either,250,,0.25,,"Starter | $50 | Per month, billed monthly | For Small Teams | 200 mins ~100 calls | Premium voices | Transcript and AI Analytics | Spam filtering. Annual: $33 per month, billed annually",https://www.phonely.ai/pricing
 phonely,Pro,receptionist,no,no,150,100,either,750,,0.3,,"Professional | $150 | Per month, billed monthly | For Growing Teams | 650 mins ~300 calls | Conversational AI SMS | Advanced API Integrations | CRM integrations. Annual: $100 per month, billed annually",https://www.phonely.ai/pricing
 phonely,Enterprise,other,no,no,,,monthly,,,0.25,,Enterprise | as low as | 5¢/ | min | Billed monthly | For large organizations | Full Agent Buildout | Fine tuning & SIP trunking | Slack Channel Support | HIPAA BAA,https://www.phonely.ai/pricing
+pickedup,PickedUp (£29.99),receptionist,no,no,38,,monthly,,,,,£29.99 /month,https://pickedup.app/pricing
+pickmycall,Solo,receptionist,no,no,19.99,,monthly,,,,,PickMyCall Solo $19.99,https://apps.apple.com/us/app/pickmycall-ai-receptionist/id6778047368
+pickmycall,Pro,receptionist,no,no,49.99,,monthly,,,,,your subscription will automatically renew at the standard price of $49.99/month unless cancelled,https://apps.apple.com/us/app/pickmycall-ai-receptionist/id6778047368
 polyai,Essentials,receptionist,no,no,49,,monthly,250,,0.3,,"$49 / month ... 250 minutes included, then 30c / minute",https://poly.ai/pricing
 polyai,Plus,receptionist,no,no,199,,monthly,1000,,0.25,,"$199 / month ... 1,000 minutes included, then 25c / minute",https://poly.ai/pricing
 polyai,Scale,receptionist,no,no,299,,monthly,1500,,0.2,,"$299 / month / location ... 1,500 minutes / location included, then 20c / minute",https://poly.ai/pricing
@@ -519,6 +566,14 @@ receptionhq,MyAssistant,receptionist,no,no,50,,monthly,,,,,from $50 per month* I
 receptionhq,MyDiary,receptionist,no,no,50,,monthly,,,,,"from $50 per month* Calendar management, appointment bookings, cancellations and rescheduling.",https://www.receptionhq.com/service/hybrid-ai-phone-answering/
 retell-ai,Pay as you go,receptionist,no,no,0,,monthly,,,,,"Retell AI voice agents cost $0.07 to $0.44 per minute, depending on the models, voice, and add-ons you choose; $0.002+ / msg for AI Chat Agents",https://www.retellai.com/pricing
 retell-ai,Enterprise,receptionist,no,no,,,unknown,,,,,Custom Pricing for AI Voice Agents. Contact sales.,https://www.retellai.com/pricing
+rexpt,Trial Pack (pay as you go),receptionist,no,no,10,,monthly,50,,0.5,,Includes 20 calls free (50 mins*) + PAYG at $0.50/min,https://www.rxpt.ai/pricing
+rexpt,Starter,receptionist,no,no,119,,monthly,300,,,,120 calls handled +,https://www.rxpt.ai/pricing
+rexpt,Scaler,receptionist,no,no,299,,monthly,750,,,,300 calls handled +,https://www.rxpt.ai/pricing
+rexpt,Growth,receptionist,no,no,599,,monthly,1500,,,,600 calls handled +,https://www.rxpt.ai/pricing
+ring-jenny,Free,receptionist,no,no,0,,either,5,,,,A$ 0 / Month,https://ringjenny.com/pricing
+ring-jenny,Professional (A$79),receptionist,no,no,51,,either,150,,0.16,,A$ 79 / Month,https://ringjenny.com/pricing
+ring-jenny,Scale (A$149),receptionist,no,no,97,,either,300,,0.13,,A$ 149 / Month,https://ringjenny.com/pricing
+ring-jenny,Growth (A$299),receptionist,no,no,195,,either,500,,0.1,,A$ 299 / Month,https://ringjenny.com/pricing
 ringcentral,AI Receptionist standalone,receptionist,no,no,49,,monthly,100,,0.5,,Standalone Starts at $49 /month 100 minutes included. Works with any phone system | Keep your number or get a new local number,https://www.ringcentral.com/pricing/ai-receptionist
 ringcentral,AIR + RingEX Core (add-on bundle),receptionist,no,no,69,,monthly,100,,0.5,,Starts at $39 + $30 /month for AI Receptionist + /month for RingEX Core Plan 100 minutes included,https://www.ringcentral.com/pricing/ai-receptionist
 ringcentral,Base phone plan required for the add-on: RingEX Core,base,no,no,30,20,either,,,,,Core ... $20 Price when paid monthly: $30 /user/month * paid annually,https://www.ringcentral.com/pricing/ai-receptionist
@@ -554,6 +609,9 @@ ruby,Virtual receptionist 500 minutes,receptionist,no,no,1770,,monthly,500,,,,"5
 ruby,Live chat 10 chats (not phone),other,no,no,143,,monthly,,,,,10 chats per month Great for startups $143 /month,https://www.ruby.com/pricing/
 ruby,Live chat 30 chats,other,no,no,335,,monthly,,,,,30 chats per month Great for solo practices and one-person businesses $335 /month,https://www.ruby.com/pricing/
 ruby,Live chat 50 chats,other,no,no,520,,monthly,,,,,50 chats per month Great for organizations of all kinds $520 /month,https://www.ruby.com/pricing/
+sadie-ai,Answers,receptionist,no,no,149,,monthly,,,,,For businesses that need every call answered.,https://www.heysadie.ai/pricing-restaurants
+sadie-ai,Reserves,receptionist,no,no,349,,monthly,,,,,For venues that take reservations by phone.,https://www.heysadie.ai/pricing-restaurants
+sadie-ai,Orders,receptionist,no,no,349,,monthly,,,,,For high-volume ordering and POS workflows.,https://www.heysadie.ai/pricing-restaurants
 sameday-ai,Launch,receptionist,no,no,449,,monthly,500,,,,Launch. Answers after-hours and weekend calls so the schedule fills while you're off. Starts at $449 per month. Also included: Starts with 500 minutes; Add your whole team; 3 locations included; English and Spanish; Customize your AI; Pro scheduling (ServiceTitan etc),https://sameday.ai/pricing
 sameday-ai,Scale,receptionist,no,no,789,,monthly,1000,,,,"Scale. Most popular. Scale faster by answering calls 24/7, including after hours and during spikes. Starts at $789 per month. Everything in Launch plus: Starts with 1,000 minutes; Multiple locations; Voice cloning, with written consent from the voice owner; Pro scheduling (ServiceTitan etc)",https://sameday.ai/pricing
 sameday-ai,Enterprise,receptionist,no,no,,,monthly,,,,,Enterprise. For shops buying leads from LSA or ads and can't afford to lose one. Starts at Custom per month. Everything in Scale plus: Multilingual voices; Advanced data analytics; Hands on training/support; API access; Custom integrations,https://sameday.ai/pricing
@@ -576,11 +634,12 @@ signius,Starter,receptionist,no,no,45,,monthly,0,,1.35,,starter $45 Per month $1
 signius,Pro,receptionist,no,no,170,,monthly,125,,1.25,,pro $170 Per month $1.25 per additional minute Includes 125 Minutes,https://signius.com/pricing/
 signius,Premier,receptionist,no,no,280,,monthly,225,,1.25,,premier $280 Per month $1.25 per additional minute Includes 225 Minutes,https://signius.com/pricing/
 simple-phones,100 calls,receptionist,no,no,97,,monthly,,100,,,Simple Phones starts at $97/mo for 100 calls/mo.,https://www.simplephones.ai/pricing
+simplywise,SimplyWise subscription,receptionist,no,no,29.99,20,either,,,,,It costs $29.99 a month or $239.99 a year (about $20 a month on the annual plan).,https://www.simplywise.com/blog/ai-receptionist-for-contractors/
 skipcalls,Starter,receptionist,no,no,29.99,21,either,,200,,,Starter. For a solo owner or one location. $29.99 per month billed monthly. $21 per month billed yearly at $249.99.,https://skipcalls.com/pricing
 skipcalls,PRO,receptionist,no,no,49.99,42,either,,350,,,PRO. For a growing business with a team. $49.99 per month billed monthly. $42 per month billed yearly at $499.99.,https://skipcalls.com/pricing
 skipcalls,Business,receptionist,no,no,129,108,either,1000,,0.19,,"Business. For busy phones and several locations. $129 per month billed monthly. $108 per month billed yearly at $1,290.",https://skipcalls.com/pricing
-slang-ai,Core,receptionist,no,no,,,unknown,,,,,Core Get a quote Perfect for smaller teams or early growth ... reliable AI answering that turns calls into reservations.,https://www.slang.ai/pricing
-slang-ai,Premium,receptionist,no,no,,,unknown,,,,,"Premium Get a quote Scale with smarter routing, missed-call capture, and priority support.",https://www.slang.ai/pricing
+slang-ai,Core,receptionist,no,no,399,379,either,,,,,Core starts at $399; Annual billing lowers Core to $379,https://www.slang.ai/pricing
+slang-ai,Premium,receptionist,no,no,599,539,either,,,,,Premium with Superhost starts at $599; Annual billing lowers Core to $379 and Premium to $539 per location per month.,https://www.slang.ai/pricing
 slang-ai,Enterprise,receptionist,no,no,,,unknown,,,,,"Enterprise Get a quote Custom workflows, advanced reporting & dashboards, SLA-backed support ... tailored to multi-location operators. Custom Pricing",https://www.slang.ai/pricing
 smith-ai,Human-first Starter,receptionist,no,no,300,270,either,,30,,11.5,"Starter For solopreneurs or small teams, where every lead matters. 30 calls $300 / month",https://smith.ai/pricing
 smith-ai,Human-first Basic,receptionist,no,no,810,729,either,,90,,10.5,"Basic For growing teams, where advanced systems are needed. 90 calls $810 / month",https://smith.ai/pricing
@@ -592,6 +651,9 @@ smith-ai,AI-first Pro (300 calls),receptionist,no,no,500,,monthly,,300,,2.17,$/m
 smith-ai,AI-first Enterprise,other,no,no,500,,monthly,,300,,2.17,"Enterprise ... $500 $800 -4% $1,000+ Talk to sales",https://smith.ai/pricing
 smith-ai,Hybrid (New Client Priority preset),receptionist,no,no,,,monthly,,,,,Hybrid Starting at ~$2.50 /call ... New Client Priority From $2.50 /call; Highest Touch From $3.10 /call.,https://smith.ai/pricing
 smrtphone,Phone Receptionist + Standard seat,receptionist,no,no,156,151,either,0,,0.5,,Phone Receptionist Answers your business line in your name and puts each caller through to the right person. $127 /month + usage; Standard $29 /seat/month ($24 billed yearly),https://www.smrtphone.io/pricing/
+solutionreach,Patient Connect (starting package),receptionist,no,no,,,either,,,,,Pricing starts at $199,https://www.solutionreach.com/pricing
+solutionreach,Practice Efficiency,receptionist,no,no,,,either,,,,,Request a Quote,https://www.solutionreach.com/pricing
+solutionreach,Practice Growth,receptionist,no,no,,,either,,,,,Request a Quote,https://www.solutionreach.com/pricing
 solvea,Enterprise,receptionist,no,no,,,monthly,,,,,Contact us for pricing,https://solvea.cx/pricing
 sophiie,Free plan,receptionist,no,no,,,unknown,,,,,"Start on the free plan. No card, no countdown and no setup fee. You get the job management platform straight away, so you can look around properly before a single call is diverted.",https://www.sophiie.ai/
 specialty-answering-service,Economy,receptionist,no,no,44,,monthly,,,1.54,,Economy $44 per month + $1.54 per minute,https://www.specialtyansweringservice.net/pricing/
@@ -602,6 +664,15 @@ specialty-answering-service,"1,000 Minute",receptionist,no,no,1199,,monthly,1000
 specialty-answering-service,"2,500 Minute",receptionist,no,no,2929,,monthly,2500,,1.19,,"2,500 Minute $2,929 per month + $1.19 each additional minute",https://www.specialtyansweringservice.net/pricing/
 specialty-answering-service,"5,000 Minute",receptionist,no,no,5649,,monthly,5000,,1.19,,"5,000 Minute $5,649 per month + $1.19 each additional minute",https://www.specialtyansweringservice.net/pricing/
 specialty-answering-service,"10,000 Minute",receptionist,no,no,10599,,monthly,10000,,1.09,,"10,000 Minute $10,599 per month + $1.09 each additional minute",https://www.specialtyansweringservice.net/pricing/
+speechsage,Pay as you go,receptionist,no,no,3,,monthly,,,0.12,,Your own number for $3 a month,https://speechsage.ai/pricing/
+speechsage,Basic,receptionist,no,no,19.99,,monthly,125,,0.12,,$19.99 a month,https://speechsage.ai/pricing/
+speechsage,Pro,receptionist,no,no,79,,monthly,625,,0.12,,$79 a month,https://speechsage.ai/pricing/
+speechsage,Healthcare Essential,receptionist,no,no,199,,monthly,1330,,0.15,,$199 a month,https://speechsage.ai/pricing/
+speechsage,Healthcare Growth,receptionist,no,no,449,,monthly,3330,,0.15,,$449 a month,https://speechsage.ai/pricing/
+squaretalk,Core,other,no,no,25,15,either,,,,,min. 3 users,https://squaretalk.com/pricing/
+squaretalk,Connect,other,no,no,40,25,either,,,,,min. 5 users,https://squaretalk.com/pricing/
+squaretalk,Engage,other,no,no,45,30,either,,,,,min. 8 users,https://squaretalk.com/pricing/
+squaretalk,Maximize,other,no,no,,,either,,,,,for a custom quote,https://squaretalk.com/pricing/
 stable,Small practices,receptionist,no,no,99,,monthly,,100,,,$99 a month for 100 calls,https://stablehealth.io/pricing
 stable,Group practices,receptionist,no,no,299,,monthly,,500,,,$299 a month for 500 calls,https://stablehealth.io/pricing
 stammer-ai,Standard,receptionist,no,no,49,,either,120,,0.11,,Standard Chat + Voice basics $49/mo,https://stammer.ai/pricing
@@ -626,7 +697,13 @@ talkroute,Base plan required: Business Phone Basic,base,no,no,19,,monthly,,,,,"A
 talopet,Starter,other,no,no,99,,monthly,,,,,$99 /mo Starter tools and included usage for grooming.,https://talopet.com/pricing
 talopet,Growth,receptionist,no,no,199,,monthly,100,,,,$199 /mo Growth tools and included usage for grooming.,https://talopet.com/pricing
 talopet,Professional,receptionist,no,no,299,,monthly,200,,,,$299 /mo Professional tools and included usage for grooming.,https://talopet.com/pricing
+teli-ai,AI Growth,receptionist,no,no,299,,monthly,500,,,,Unlimited AI agents,https://home.teli.ai/
+teli-ai,AI Scale,receptionist,no,no,499,,monthly,1000,,,,Most Popular,https://home.teli.ai/
+teli-ai,AI Enterprise,receptionist,no,no,999,,monthly,2500,,,,/month minimum,https://home.teli.ai/
 tensorlinks-ai,AI Front Desk,receptionist,no,no,399,,monthly,1000,,0.29,,AI Front Desk starts at $399 per location per month plus $199 setup per location.,https://www.tensorlinks.com/pricing/
+thoughtly,Flex,receptionist,no,no,,,either,,,,,For teams getting inbound conversion off the ground.,https://thoughtly.com/pricing
+thoughtly,Scale,receptionist,no,no,,,either,,,,,For teams running production inbound across multiple channels.,https://thoughtly.com/pricing
+thoughtly,Enterprise,receptionist,no,no,,,either,,,,,For 1M+ minutes / month or regulated verticals.,https://thoughtly.com/pricing
 thread,AI Essentials,other,no,no,19,,monthly,,,,,$19 per managed customer/mo,https://www.getthread.com/thread-pricing
 thread,AI Pro,other,no,no,34,,monthly,,,,,$34 per managed customer/mo,https://www.getthread.com/thread-pricing
 tinylawn,Pro,receptionist,no,no,49,,either,,25,,2,$49 / month,https://gettinylawn.com/pricing
@@ -642,6 +719,8 @@ trillet,Juney Enterprise,other,no,no,,,unknown,,,,,Minutes sized to you | Ask ab
 trillet,Trillet Studio,other,no,no,99,,either,1000,,0.12,,"Trillet Studio | $99 /mo | Billed monthly, or $950 a year (save $238). | Included every month.",https://www.trillet.ai/pricing
 trillet,Trillet Agency,other,no,no,299,,either,3000,,0.12,,"Trillet Agency | $299 /mo | Billed monthly, or $2,870 a year (save $718). | Included every month.",https://www.trillet.ai/pricing
 trillet,Trillet Enterprise,other,no,no,,,unknown,,,,,"I need OEM, the Partner API or a managed build | Custom terms. Our architects design, deploy and run it with you.",https://www.trillet.ai/pricing
+ttyl,Monthly subscription (lowest price on the App Store),receptionist,no,no,14.99,9.17,either,,,,,ttyl - monthly subscription $14.99,https://apps.apple.com/us/app/ai-phone-receptionist-ttyl/id6739326986
+ttyl,Monthly subscription (highest price on the App Store),receptionist,no,no,49.99,12.5,either,,,,,TTYL - Monthly Subscription $49.99,https://apps.apple.com/us/app/ai-phone-receptionist-ttyl/id6739326986
 unmanually,Starter,other,no,no,49,35,either,,,,,Starter is $49/month,https://unmanually.com/pricing/
 unmanually,Growth,receptionist,no,no,99,79,either,250,,,,Growth $99/month,https://unmanually.com/pricing/
 unmanually,Scale,receptionist,no,no,399,299,either,,,,,Scale $399/month,https://unmanually.com/pricing/
@@ -656,6 +735,8 @@ vapi,Core,other,no,no,29,,monthly,,,,,"$29 / month. Pre-paid, auto-renew. Models
 vapi,Pro,other,no,no,999,,monthly,,,,,10% of Vapi hosting fee. $999/mo minimum,https://vapi.ai/pricing
 vapi,Premier,receptionist,no,no,,,unknown,,,,,Contact Sales,https://vapi.ai/pricing
 vendasta-ai-receptionist,"Conversations AI Premium (phone voice, sold per location)",receptionist,no,no,,,unknown,,,,,"Standard: Unlocks AI over web chat, Social, Email / Pro: Add AI SMS text, missed call textback / Premium: Add phone call voice capabilities",https://www.vendasta.com/pricing/
+vera,Stage 1 (Vera answers),receptionist,no,no,199,,monthly,1000,,0.25,,"Stage 1 Vera answers: $199 a month, 1,000 minutes included, over that $0.25 a minute (plus $1,000 setup, $500 until December 31, 2026).",https://businessinteldna.com/vera/
+vera,Stage 2 (Vera sells),receptionist,no,no,399,,monthly,1500,,0.25,,"Stage 2 Vera sells: $399 a month, 1,500 minutes included, over that $0.25 a minute (plus $2,500 total setup, $2,000 until December 31, 2026).",https://businessinteldna.com/vera/
 vetrec,Starter,receptionist,no,no,299,,monthly,,500,,0.65,Starter | $299/month | Good for smaller clinics or after-hours-only use.,https://vetrec.io/ai-receptionist
 vetrec,Plus,receptionist,no,no,499,,monthly,,1000,,0.65,Plus | $499/month | For clinics running the receptionist full-time.,https://vetrec.io/ai-receptionist
 vetrec,Online Booking only,other,no,no,99,,monthly,,,,,Online Booking | $99/month | Online booking only. AI phone answering is not included.,https://vetrec.io/ai-receptionist
@@ -693,6 +774,10 @@ voka-ai,Light,receptionist,no,no,49,,monthly,100,,0.35,,$49/mo,https://vokaai.co
 voka-ai,Flex,receptionist,no,no,89,,monthly,300,,0.25,,$89/mo,https://vokaai.com/pricing
 voka-ai,Value,receptionist,no,no,149,,monthly,600,,0.18,,$149/mo,https://vokaai.com/pricing
 voka-ai,Commit,receptionist,no,no,229,,monthly,1200,,0.18,,$229/mo,https://vokaai.com/pricing
+vonage,Mobile,base,no,no,19.99,13.99,either,,,,,Supports desktop and mobile apps,https://www.vonage.com/unified-communications/pricing/
+vonage,Premium,base,no,no,29.99,20.99,either,,,,,"and includes a multi-level auto attendant for $29.99 per line per month, plus taxes and fees.",https://www.vonage.com/unified-communications/pricing/
+vonage,Advanced,base,no,no,39.99,27.99,either,,,,,"Advanced: Call recording, group calling, and visual voicemail",https://www.vonage.com/unified-communications/pricing/
+vonage,AI Virtual Assistant,receptionist,yes,no,,,either,,,,,You can also take advantage of the AI-powered Virtual Assistant feature so that customers with simpler queries can resolve their own issues.,https://www.vonage.com/unified-communications/pricing/
 weave,"Base Plan (platform, required)",base,no,no,199,,either,,,,,Build your perfect Weave platform. Starting at just $199/mo.,https://www.getweave.com/plans/
 weave,Coordinate Bundle (optional),other,no,no,149,,either,,,,,Coordinate Bundle $149/mo,https://www.getweave.com/plans/
 weave,AI Receptionist add-on,receptionist,yes,no,,,either,,,,,Step 5 Spotlight Weave AI Receptionist Early access ... AI Receptionist (messaging) AI Receptionist (voice + messaging) Selections automatically added to your plan.,https://www.getweave.com/plans/
@@ -731,6 +816,11 @@ zenop,Starter,receptionist,no,no,150,,monthly,100,,,,Starter $150/mo 100 minutes
 zenop,Basic,receptionist,no,no,250,,monthly,200,,,,Basic $250/mo 200 minutes included All features included,https://thezenop.com/pricing
 zenop,Pro,receptionist,no,no,350,,monthly,400,,,,Pro $350/mo 400 minutes included All features included,https://thezenop.com/pricing
 zenop,Business,receptionist,no,no,550,,monthly,1000,,,,"Business $550/mo 1,000 minutes included All features included",https://thezenop.com/pricing
+zinng,Essentials,receptionist,no,no,49,,monthly,300,,0.17,,Essentials $49 / per month,https://zinng.ai/
+zinng,Pro,receptionist,no,no,99,,monthly,700,,0.17,,Pro $99 / per month,https://zinng.ai/
+zinng,Growth,receptionist,no,no,149,,monthly,1000,,0.17,,Growth $149 / per month,https://zinng.ai/
+zinng,Medical (HIPAA),receptionist,no,no,199,,monthly,,,,,$199 / per month 7-day free trial Purpose-built for medical practices and regulated businesses that need HIPAA compliance.,https://zinng.ai/
+zinng,Scale,receptionist,no,no,249,,monthly,2000,,0.17,,Scale $249 / per month,https://zinng.ai/
 zolie,Starter,receptionist,no,no,49,,monthly,,10,,2.5,$49 /mo · 10 real customer calls in total per month,https://getzolie.com/#pricing
 zolie,Essential,receptionist,no,yes,149,,monthly,,,,,"$149 /mo · flat monthly, no per-call fees",https://getzolie.com/#pricing
 zolie,Growth,receptionist,no,yes,199,,monthly,,,,,Essential plus the Outreach add-on would be $248/mo  -  Growth gets you both for $199.,https://getzolie.com/#pricing

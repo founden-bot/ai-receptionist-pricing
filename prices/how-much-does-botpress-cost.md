@@ -1,6 +1,6 @@
 # How much does Botpress Voice cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Botpress Voice is an AI receptionist. The price of its AI receptionist is a quote; only the plans it is added to have a published price. Read on botpress.com, Dec 24, 2026.
+**Short answer.** Botpress Voice is an AI receptionist. The AI receptionist requires a separate quote on top of the base plan. Read on botpress.com, Dec 24, 2026.
 
 ## Every plan
 
@@ -24,6 +24,10 @@ What 300 calls a month cost at Botpress Voice cannot be worked out from its page
 
 ## More about Botpress Voice
 
+### Can I cancel Botpress Voice?
+
+You cancel by deleting your account yourself, at any time.
+
 ### Does Botpress Voice have a free trial?
 
 Botpress Voice's pages state no free trial of a set length. What they say about trying it: "Start for free with no upfront commitment: Free plan ($0/mo) includes 100 conversations and voice mode in webchat". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
@@ -46,7 +50,7 @@ Botpress Voice sells to any small business and names no trade in particular.
 
 ### What are the alternatives to Botpress Voice?
 
-145 other AI receptionists and answering services serve the same trades or any small business. Botpress Voice alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+171 other AI receptionists and answering services serve the same trades or any small business. Botpress Voice alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

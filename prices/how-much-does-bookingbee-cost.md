@@ -1,6 +1,6 @@
 # How much does BookingBee cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** BookingBee is an AI receptionist. It has a free plan with 0 minutes, and an extra minute on it costs $0.99. 300 calls a month of about 3 minutes come to $766 a month on its published prices. Read on bookingbee.ai, Dec 21, 2026.
+**Short answer.** BookingBee is an AI receptionist. It charges from $0.99 per minute. 300 calls a month of about 3 minutes each come to $766 a month on Standard. Read on bookingbee.ai, Dec 21, 2026.
 
 ## Every plan
 
@@ -38,11 +38,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Is BookingBee cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of BookingBee that costs least at that volume comes to $766 a month on its published prices. Of the 73 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 72 cost less (the lowest, RingReady, $39) and 1 cost more. Across every kind of product for the same trades, 106 of 114 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than BookingBee](https://aireceptionists.cc/receptionists/bookingbee/alternatives).
+At 300 calls a month of about 3 minutes, the plan of BookingBee that costs least at that volume comes to $766 a month on its published prices. Of the 81 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 80 cost less (the lowest, Caddy, $19.99) and 1 cost more. Across every kind of product for the same trades, 118 of 126 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than BookingBee](https://aireceptionists.cc/receptionists/bookingbee/alternatives).
 
 ### Is BookingBee or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, AgentZap costs less: $633 a month against $766 for BookingBee, on their published prices (read Dec 21, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs BookingBee, side by side](https://aireceptionists.cc/compare/agentzap-vs-bookingbee).
+At 300 calls a month of about 3 minutes, AgentZap costs less: $632.50 a month against $766 for BookingBee, on their published prices (read Dec 21, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs BookingBee, side by side](https://aireceptionists.cc/compare/agentzap-vs-bookingbee).
 
 ### Is BookingBee or Zendiva cheaper?
 
@@ -58,7 +58,7 @@ Yes: BookingBee publishes a demo phone number on its site (bookingbee.ai/data-dr
 
 ### Is BookingBee HIPAA compliant?
 
-The pages of BookingBee we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+BookingBee's own words say it is not for patient information as it is sold: "Our Service does not handle protected health information (medical or patient data)". A dental, medical or med spa practice whose calls carry patient information needs a receptionist that signs a business associate agreement (BAA). [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### What does BookingBee integrate with?
 
@@ -70,7 +70,7 @@ BookingBee names 4 trades on its own pages: med spas, salons and spas, barbersho
 
 ### What are the alternatives to BookingBee?
 
-168 other AI receptionists and answering services serve the same trades. BookingBee alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+196 other AI receptionists and answering services serve the same trades. BookingBee alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

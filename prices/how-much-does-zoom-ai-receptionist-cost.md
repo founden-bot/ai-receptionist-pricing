@@ -1,6 +1,6 @@
 # How much does Zoom AI Receptionist cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Zoom AI Receptionist is a business phone system with an AI receptionist add-on. Its lowest published plan is $18 a month, and an extra minute on it costs $0.30. 300 calls a month of about 3 minutes come to $288 a month on its published prices. Read on zoom.us, Dec 21, 2026.
+**Short answer.** Zoom AI Receptionist is a business phone system with an AI receptionist add-on. Its lowest published plan is $18 a month. An extra minute costs $0.30. 300 calls a month of about 3 minutes each come to $288 a month on Receptionist for Zoom Phone (bundle add-on, per minute). Read on zoom.us, Dec 21, 2026.
 
 ## Every plan
 
@@ -37,23 +37,23 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does Zoom Phone have an AI receptionist?
 
-Yes: Zoom AI Receptionist. It greets callers, answers questions, books appointments and routes calls. The version for other phone systems is marked coming soon. Price: $0.30 a minute on top of a Zoom Phone plan. [The same answer for 103 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Zoom AI Receptionist. It greets callers, answers questions, books appointments and routes calls. The version for other phone systems is marked coming soon. Price: $0.30 a minute on top of a Zoom Phone plan. [The same answer for 110 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Zoom AI Receptionist cost a year?
 
-Zoom AI Receptionist's lowest published plan, Receptionist for Zoom Phone (bundle add-on, per minute), is $18 a month, $216 a year. At 300 calls a month of about 3 minutes it comes to $288 a month, $3,456 a year. These are its published prices carried over twelve months (zoom.us, read Dec 21, 2026); a plan change, an overage or a renewal price can change them.
+Zoom AI Receptionist's lowest published plan, Receptionist for Zoom Phone (bundle add-on, per minute), is $18 a month, or $216 a year. For 300 calls a month of 3 minutes each, Receptionist for Zoom Phone (bundle add-on, per minute) costs $288 a month, or $3,456 for twelve months at the same usage. Prices from zoom.us, read Dec 21, 2026. Renewal prices can change.
 
 ### Is Zoom AI Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Zoom AI Receptionist that costs least at that volume comes to $288 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 9 cost less (the lowest, Allo AI Receptionist, $90) and 4 cost more. Across every kind of product for the same trades, 66 of 107 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Zoom AI Receptionist](https://aireceptionists.cc/receptionists/zoom-ai-receptionist/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Zoom AI Receptionist that costs least at that volume comes to $288 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 10 cost less (the lowest, Allo AI Receptionist, $90) and 4 cost more. Across every kind of product for the same trades, 77 of 119 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Zoom AI Receptionist](https://aireceptionists.cc/receptionists/zoom-ai-receptionist/alternatives).
 
 ### Is Zoom AI Receptionist or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Zoom AI Receptionist costs less: $288 a month against $633 for AgentZap, on their published prices (read Dec 21, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Zoom AI Receptionist, side by side](https://aireceptionists.cc/compare/agentzap-vs-zoom-ai-receptionist).
+At 300 calls a month of about 3 minutes, Zoom AI Receptionist costs less: $288 a month against $632.50 for AgentZap, on their published prices (read Dec 21, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Zoom AI Receptionist, side by side](https://aireceptionists.cc/compare/agentzap-vs-zoom-ai-receptionist).
 
 ### Is Zoom AI Receptionist or Aira cheaper?
 
-At 300 calls a month of about 3 minutes, Aira costs less: $160 a month against $288 for Zoom AI Receptionist, on their published prices (read Dec 21, 2026 and Dec 8, 2026). At another volume the order can change. [Aira vs Zoom AI Receptionist, side by side](https://aireceptionists.cc/compare/aira-vs-zoom-ai-receptionist).
+At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $288 for Zoom AI Receptionist, on their published prices (read Dec 21, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs Zoom AI Receptionist, side by side](https://aireceptionists.cc/compare/aira-vs-zoom-ai-receptionist).
 
 ### Does Zoom AI Receptionist have a free trial?
 
@@ -81,7 +81,7 @@ Zoom AI Receptionist names 2 trades on its own pages: hotels and inns and financ
 
 ### What are the alternatives to Zoom AI Receptionist?
 
-152 other AI receptionists and answering services serve the same trades or any small business. Zoom AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+180 other AI receptionists and answering services serve the same trades or any small business. Zoom AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

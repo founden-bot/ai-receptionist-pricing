@@ -1,6 +1,6 @@
 # How much does Broccoli AI cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Broccoli AI is an AI receptionist backed by human receptionists. It does not publish its prices. Read on broccoli.com, Dec 24, 2026.
+**Short answer.** Broccoli AI is an AI receptionist backed by human receptionists. It publishes no price. Broccoli offers you $150 for taking a demo. Terms apply, so read them first. Read on broccoli.com, Dec 24, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -38,7 +38,7 @@ Broccoli AI names 8 trades on its own pages: HVAC contractors, plumbers, electri
 
 ### What are the alternatives to Broccoli AI?
 
-175 other AI receptionists and answering services serve the same trades. Broccoli AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+201 other AI receptionists and answering services serve the same trades. Broccoli AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

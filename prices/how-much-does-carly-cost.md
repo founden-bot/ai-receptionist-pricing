@@ -26,7 +26,7 @@ What 300 calls a month cost at Carly cannot be worked out from its pages. The 5 
 
 ### How much does Carly cost a year?
 
-Carly's lowest published plan, Organization (per seat), is $35 a month, $420 a year. These are its published prices carried over twelve months (usecarly.com, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
+Carly's lowest published plan, Organization (per seat), is $35 a month, or $420 a year. Prices from usecarly.com, read Dec 24, 2026. Renewal prices can change.
 
 ### Does Carly have a free trial?
 
@@ -50,7 +50,7 @@ Carly names 4 trades on its own pages: dental offices, medical practices, therap
 
 ### What are the alternatives to Carly?
 
-180 other AI receptionists and answering services serve the same trades or any small business. Carly alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+214 other AI receptionists and answering services serve the same trades or any small business. Carly alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

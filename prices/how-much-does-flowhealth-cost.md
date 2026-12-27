@@ -1,6 +1,6 @@
 # How much does FlowHealth cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** FlowHealth is an AI receptionist. It does not publish its prices. Read on flowhealth.ai, Dec 24, 2026.
+**Short answer.** FlowHealth is an AI receptionist. Ask the vendor for a quote at your call volume. Read on flowhealth.ai, Dec 24, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -34,7 +34,7 @@ FlowHealth names 3 trades on its own pages: medical practices, med spas and ther
 
 ### What are the alternatives to FlowHealth?
 
-177 other AI receptionists and answering services serve the same trades. FlowHealth alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+208 other AI receptionists and answering services serve the same trades. FlowHealth alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

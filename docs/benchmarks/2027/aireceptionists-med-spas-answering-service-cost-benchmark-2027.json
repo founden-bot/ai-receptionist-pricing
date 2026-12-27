@@ -15,31 +15,31 @@
     ]
   },
   "phrase": "med spa answering service",
-  "generatedOn": "2026-12-26",
+  "generatedOn": "2026-12-27",
   "readSpan": {
     "first": "2026-11-30",
-    "last": "2026-12-25"
+    "last": "2026-12-27"
   },
   "minutesPerCall": 3,
   "clinic": true,
-  "baaCount": 52,
-  "servingCount": 152,
-  "namedCount": 42,
+  "baaCount": 67,
+  "servingCount": 176,
+  "namedCount": 44,
   "groups": [
     {
       "key": "ai",
       "label": "AI receptionists",
       "short": "AI receptionist",
       "basis": "named",
-      "count": 14,
-      "servingCount": 31,
-      "namedCount": 14,
+      "count": 16,
+      "servingCount": 39,
+      "namedCount": 16,
       "at": [
         {
           "calls": 100,
-          "priced": 9,
-          "median": 199,
-          "perCall": 1.99,
+          "priced": 10,
+          "median": 217.75,
+          "perCall": 2.18,
           "lowest": [
             {
               "slug": "my-ai-front-desk",
@@ -63,9 +63,9 @@
         },
         {
           "calls": 300,
-          "priced": 9,
-          "median": 299,
-          "perCall": 1,
+          "priced": 10,
+          "median": 347,
+          "perCall": 1.16,
           "lowest": [
             {
               "slug": "callagentai",
@@ -89,9 +89,9 @@
         },
         {
           "calls": 1000,
-          "priced": 9,
-          "median": 789,
-          "perCall": 0.79,
+          "priced": 10,
+          "median": 806.5,
+          "perCall": 0.81,
           "lowest": [
             {
               "slug": "callpad",
@@ -100,16 +100,16 @@
               "plan": "Basic"
             },
             {
-              "slug": "aida",
-              "name": "Aida",
-              "usd": 350,
-              "plan": "Aida"
-            },
-            {
               "slug": "callagentai",
               "name": "Call Agent AI",
               "usd": 390.1,
               "plan": "Phone Pro"
+            },
+            {
+              "slug": "ask-benny",
+              "name": "Ask Benny",
+              "usd": 398,
+              "plan": "Enterprise (C$399)"
             }
           ]
         }
@@ -120,15 +120,15 @@
       "label": "AI + human receptionist services",
       "short": "AI + human",
       "basis": "serving",
-      "count": 4,
-      "servingCount": 4,
+      "count": 5,
+      "servingCount": 5,
       "namedCount": 1,
       "at": [
         {
           "calls": 100,
-          "priced": 3,
-          "median": 199,
-          "perCall": 1.99,
+          "priced": 4,
+          "median": 204.5,
+          "perCall": 2.05,
           "lowest": [
             {
               "slug": "go-answer",
@@ -143,18 +143,18 @@
               "plan": "AI Receptionist 100 calls"
             },
             {
-              "slug": "abby-connect",
-              "name": "Abby Connect",
-              "usd": 492,
-              "plan": "Starter (its AI answers)"
+              "slug": "answering-service-care",
+              "name": "Answering Service Care",
+              "usd": 210,
+              "plan": "AI Pro"
             }
           ]
         },
         {
           "calls": 300,
-          "priced": 3,
-          "median": 529.5,
-          "perCall": 1.77,
+          "priced": 4,
+          "median": 557.25,
+          "perCall": 1.86,
           "lowest": [
             {
               "slug": "go-answer",
@@ -169,18 +169,18 @@
               "plan": "AI Receptionist 250 calls"
             },
             {
-              "slug": "abby-connect",
-              "name": "Abby Connect",
-              "usd": 1348,
-              "plan": "Professional (its AI answers)"
+              "slug": "answering-service-care",
+              "name": "Answering Service Care",
+              "usd": 585,
+              "plan": "AI Enterprise"
             }
           ]
         },
         {
           "calls": 1000,
-          "priced": 3,
-          "median": 1620,
-          "perCall": 1.62,
+          "priced": 4,
+          "median": 1785,
+          "perCall": 1.79,
           "lowest": [
             {
               "slug": "go-answer",
@@ -195,10 +195,10 @@
               "plan": "AI Receptionist 500 calls"
             },
             {
-              "slug": "abby-connect",
-              "name": "Abby Connect",
-              "usd": 4140,
-              "plan": "Growth (its AI answers)"
+              "slug": "answering-service-care",
+              "name": "Answering Service Care",
+              "usd": 1950,
+              "plan": "AI Enterprise"
             }
           ]
         }
@@ -286,16 +286,22 @@
       "label": "AI add-ons to phone systems and practice software",
       "short": "Add-on",
       "basis": "serving",
-      "count": 13,
-      "servingCount": 13,
-      "namedCount": 5,
+      "count": 19,
+      "servingCount": 19,
+      "namedCount": 6,
       "at": [
         {
           "calls": 100,
-          "priced": 6,
-          "median": 154,
-          "perCall": 1.54,
+          "priced": 9,
+          "median": 149,
+          "perCall": 1.49,
           "lowest": [
+            {
+              "slug": "quo",
+              "name": "Quo Sona",
+              "usd": 82,
+              "plan": "Sona credits Tier 3"
+            },
             {
               "slug": "nextiva",
               "name": "Nextiva XBert",
@@ -307,19 +313,13 @@
               "name": "Zoom AI Receptionist",
               "usd": 108,
               "plan": "Receptionist for Zoom Phone (bundle add-on, per minute)"
-            },
-            {
-              "slug": "allo",
-              "name": "Allo AI Receptionist",
-              "usd": 140,
-              "plan": "AI Receptionist (add-on, per agent) with the $50 add-on"
             }
           ]
         },
         {
           "calls": 300,
-          "priced": 6,
-          "median": 296.75,
+          "priced": 9,
+          "median": 295.5,
           "perCall": 0.99,
           "lowest": [
             {
@@ -329,24 +329,24 @@
               "plan": "AI Receptionist (add-on, per agent) with the $50 add-on"
             },
             {
-              "slug": "zoom-ai-receptionist",
-              "name": "Zoom AI Receptionist",
-              "usd": 288,
-              "plan": "Receptionist for Zoom Phone (bundle add-on, per minute)"
+              "slug": "quo",
+              "name": "Quo Sona",
+              "usd": 159.5,
+              "plan": "Sona credits Tier 4"
             },
             {
-              "slug": "talkroute",
-              "name": "Talkroute AI Receptionist",
-              "usd": 295.5,
-              "plan": "AI Receptionist Scale with the $40 add-on"
+              "slug": "cloudtalk",
+              "name": "CloudTalk AI Receptionist",
+              "usd": 239,
+              "plan": "AI Receptionist: 1,000 minutes"
             }
           ]
         },
         {
           "calls": 1000,
-          "priced": 6,
-          "median": 869.25,
-          "perCall": 0.87,
+          "priced": 9,
+          "median": 918,
+          "perCall": 0.92,
           "lowest": [
             {
               "slug": "allo",
@@ -355,72 +355,72 @@
               "plan": "AI Receptionist (add-on, per agent) with the $50 add-on"
             },
             {
+              "slug": "quo",
+              "name": "Quo Sona",
+              "usd": 412,
+              "plan": "Sona credits Tier 5"
+            },
+            {
               "slug": "mangomint",
               "name": "Mangomint Mira",
               "usd": 500,
               "plan": "Mira AI Receptionist, single location"
-            },
-            {
-              "slug": "talkroute",
-              "name": "Talkroute AI Receptionist",
-              "usd": 820.5,
-              "plan": "AI Receptionist Scale with the $40 add-on"
             }
           ]
         }
       ]
     }
   ],
-  "ratio300": 4.45,
+  "ratio300": 3.83,
   "features": [
     {
       "label": "State they book appointments",
-      "n": 31,
-      "of": 32,
+      "n": 32,
+      "of": 33,
       "pct": 97
     },
     {
       "label": "State they transfer a caller to a person live",
       "n": 26,
-      "of": 32,
-      "pct": 81
+      "of": 33,
+      "pct": 79
     },
     {
       "label": "State they text the caller",
-      "n": 31,
-      "of": 32,
+      "n": 32,
+      "of": 33,
       "pct": 97
     },
     {
       "label": "Let you keep your current number",
-      "n": 24,
-      "of": 32,
-      "pct": 75
+      "n": 25,
+      "of": 33,
+      "pct": 76
     },
     {
       "label": "Offer a free trial",
       "n": 19,
-      "of": 32,
-      "pct": 59
+      "of": 33,
+      "pct": 58
     },
     {
       "label": "State no setup fee",
       "n": 11,
-      "of": 32,
-      "pct": 34
+      "of": 33,
+      "pct": 33
     },
     {
       "label": "Sign a HIPAA business associate agreement",
-      "n": 14,
-      "of": 32,
-      "pct": 44
+      "n": 16,
+      "of": 33,
+      "pct": 48
     }
   ],
   "systems": [
     {
       "slug": "mindbody",
       "name": "Mindbody",
-      "vendors": 19
+      "vendors": 21
     },
     {
       "slug": "boulevard",
@@ -430,7 +430,7 @@
     {
       "slug": "vagaro",
       "name": "Vagaro",
-      "vendors": 16
+      "vendors": 17
     },
     {
       "slug": "zenoti",
@@ -469,7 +469,7 @@
       "trial": "3 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "slug": "callagentai",
@@ -552,22 +552,6 @@
       "checked": "2026-12-24"
     },
     {
-      "slug": "aida",
-      "name": "Aida",
-      "kind": "AI receptionist",
-      "namesTrade": true,
-      "cost": {
-        "100": 350,
-        "300": 350,
-        "1000": 350
-      },
-      "plan300": "Aida",
-      "trial": "30 days free",
-      "books": true,
-      "liveTransfer": null,
-      "checked": "2026-12-24"
-    },
-    {
       "slug": "seeb-ai",
       "name": "SEEB AI",
       "kind": "AI receptionist",
@@ -584,6 +568,22 @@
       "checked": "2026-12-24"
     },
     {
+      "slug": "aida",
+      "name": "Aida",
+      "kind": "AI receptionist",
+      "namesTrade": true,
+      "cost": {
+        "100": 450,
+        "300": 450,
+        "1000": 450
+      },
+      "plan300": "Aida",
+      "trial": "30 days free",
+      "books": true,
+      "liveTransfer": null,
+      "checked": "2026-12-27"
+    },
+    {
       "slug": "mangomint",
       "name": "Mangomint Mira",
       "kind": "Built into practice software",
@@ -598,6 +598,22 @@
       "books": true,
       "liveTransfer": null,
       "checked": "2026-12-01"
+    },
+    {
+      "slug": "callsetter-ai",
+      "name": "CallSetter AI",
+      "kind": "AI receptionist",
+      "namesTrade": true,
+      "cost": {
+        "100": 497,
+        "300": 587,
+        "1000": 1217
+      },
+      "plan300": "Starter",
+      "trial": null,
+      "books": true,
+      "liveTransfer": null,
+      "checked": "2026-12-23"
     },
     {
       "slug": "agentzap",
@@ -630,22 +646,6 @@
       "books": true,
       "liveTransfer": true,
       "checked": "2026-12-24"
-    },
-    {
-      "slug": "abby-connect",
-      "name": "Abby Connect",
-      "kind": "AI + human receptionists",
-      "namesTrade": true,
-      "cost": {
-        "100": 492,
-        "300": 1348,
-        "1000": 4140
-      },
-      "plan300": "Professional (its AI answers)",
-      "trial": "14 days free",
-      "books": true,
-      "liveTransfer": true,
-      "checked": "2026-12-22"
     }
   ],
   "live": [
@@ -680,6 +680,22 @@
       "books": true,
       "liveTransfer": true,
       "checked": "2026-12-08"
+    },
+    {
+      "slug": "answering-service-care",
+      "name": "Answering Service Care",
+      "kind": "AI + human receptionists",
+      "namesTrade": false,
+      "cost": {
+        "100": 210,
+        "300": 585,
+        "1000": 1950
+      },
+      "plan300": "AI Enterprise",
+      "trial": "30 days free",
+      "books": true,
+      "liveTransfer": true,
+      "checked": "2026-12-24"
     },
     {
       "slug": "specialty-answering-service",
@@ -763,22 +779,22 @@
     "missedPerWeek": 10,
     "missedPerMonth": 43,
     "bookingRatePct": 40,
-    "avgTicketUsd": 450,
+    "avgTicketUsd": 225,
     "bookedPerMonth": 17.2,
-    "atRiskUsd": 7740,
-    "aiCoversIn": 0.66,
-    "liveCoversIn": 2.96,
+    "atRiskUsd": 3870,
+    "aiCoversIn": 1.54,
+    "liveCoversIn": 5.91,
     "whyCallsMiss": "Front-desk staff check clients in and out of treatment rooms during peak afternoon hours, leaving high-margin injectable and laser inquiries unanswered.",
     "calculator": "/missed-call-calculator/med-spas"
   },
   "doi": "10.5281/zenodo.24715553",
   "page": "/for/med-spas",
   "findings": [
-    "At 300 calls a month (about 900 minutes), the median AI receptionist that names med spas on its own pages and signs a HIPAA agreement (BAA) costs $299 ($1 a call); the median live answering service that serves med spas and signs a HIPAA agreement (BAA) costs $1,330 ($4.43 a call), 4.5 times as much.",
-    "AI receptionists backed by human receptionists sit between the two: a median of $530 at 300 calls (3 priced).",
+    "At 300 calls a month (about 900 minutes), the median AI receptionist that names med spas on its own pages and signs a HIPAA agreement (BAA) costs $347 ($1.16 a call); the median live answering service that serves med spas and signs a HIPAA agreement (BAA) costs $1,330 ($4.43 a call), 3.8 times as much.",
+    "AI receptionists backed by human receptionists sit between the two: a median of $557 at 300 calls (4 priced).",
     "The lowest AI receptionist prices at 300 calls, on a plan with a signed HIPAA agreement (BAA), which a clinic needs before a service may take a patient's call: Call Agent AI $144, CallPad $150, My AI Front Desk $264.",
-    "97% of the 32 AI receptionists naming med spas state they book appointments, and 81% state they can put a caller through to a person live. 44% state they sign a HIPAA business associate agreement.",
-    "The systems the trade books into that the most services state they connect to: Mindbody (19), Boulevard (17), Vagaro (16).",
-    "With the calculator's starting assumptions (a $450 treatment booking, 10 missed calls a week), missed calls carry about $7,740 a month; the median AI receptionist at 300 calls costs less than one treatment booking a month."
+    "97% of the 33 AI receptionists naming med spas state they book appointments, and 79% state they can put a caller through to a person live. 48% state they sign a HIPAA business associate agreement.",
+    "The systems the trade books into that the most services state they connect to: Mindbody (21), Boulevard (17), Vagaro (17).",
+    "With the calculator's starting assumptions (a $225 treatment booking, 10 missed calls a week), missed calls carry about $3,870 a month; the median AI receptionist at 300 calls costs the price of 1.5 treatment bookings a month."
   ]
 }

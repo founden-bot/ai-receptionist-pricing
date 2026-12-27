@@ -15,29 +15,29 @@
     ]
   },
   "phrase": "law firm answering service",
-  "generatedOn": "2026-12-26",
+  "generatedOn": "2026-12-27",
   "readSpan": {
     "first": "2026-11-30",
-    "last": "2026-12-25"
+    "last": "2026-12-27"
   },
   "minutesPerCall": 3,
   "clinic": false,
   "baaCount": null,
-  "servingCount": 146,
-  "namedCount": 106,
+  "servingCount": 168,
+  "namedCount": 114,
   "groups": [
     {
       "key": "ai",
       "label": "AI receptionists",
       "short": "AI receptionist",
       "basis": "named",
-      "count": 61,
-      "servingCount": 95,
-      "namedCount": 61,
+      "count": 69,
+      "servingCount": 114,
+      "namedCount": 69,
       "at": [
         {
           "calls": 100,
-          "priced": 45,
+          "priced": 52,
           "median": 99,
           "perCall": 0.99,
           "lowest": [
@@ -48,24 +48,24 @@
               "plan": "Starter"
             },
             {
+              "slug": "balaay",
+              "name": "Balaay",
+              "usd": 36.5,
+              "plan": "Starter"
+            },
+            {
               "slug": "ringready",
               "name": "RingReady",
               "usd": 39,
               "plan": "Professional"
-            },
-            {
-              "slug": "clara",
-              "name": "Clara",
-              "usd": 39.99,
-              "plan": "Clara"
             }
           ]
         },
         {
           "calls": 300,
-          "priced": 44,
-          "median": 201,
-          "perCall": 0.67,
+          "priced": 51,
+          "median": 199,
+          "perCall": 0.66,
           "lowest": [
             {
               "slug": "ringready",
@@ -74,24 +74,24 @@
               "plan": "Professional"
             },
             {
+              "slug": "answering-machine-ai",
+              "name": "Answering Machine",
+              "usd": 39.99,
+              "plan": "Answering Machine"
+            },
+            {
               "slug": "clara",
               "name": "Clara",
               "usd": 39.99,
               "plan": "Clara"
-            },
-            {
-              "slug": "jodie",
-              "name": "Jodie",
-              "usd": 49,
-              "plan": "Basic"
             }
           ]
         },
         {
           "calls": 1000,
-          "priced": 35,
-          "median": 553,
-          "perCall": 0.55,
+          "priced": 42,
+          "median": 531,
+          "perCall": 0.53,
           "lowest": [
             {
               "slug": "ringready",
@@ -100,16 +100,16 @@
               "plan": "Professional"
             },
             {
+              "slug": "answering-machine-ai",
+              "name": "Answering Machine",
+              "usd": 39.99,
+              "plan": "Answering Machine"
+            },
+            {
               "slug": "clara",
               "name": "Clara",
               "usd": 39.99,
               "plan": "Clara"
-            },
-            {
-              "slug": "jodie",
-              "name": "Jodie",
-              "usd": 49,
-              "plan": "Basic"
             }
           ]
         }
@@ -299,7 +299,7 @@
       "short": "Add-on",
       "basis": "named",
       "count": 15,
-      "servingCount": 29,
+      "servingCount": 32,
       "namedCount": 15,
       "at": [
         {
@@ -383,50 +383,50 @@
       ]
     }
   ],
-  "ratio300": 5.9,
+  "ratio300": 5.95,
   "features": [
     {
       "label": "State they book appointments",
-      "n": 57,
-      "of": 61,
+      "n": 64,
+      "of": 69,
       "pct": 93
     },
     {
       "label": "State they transfer a caller to a person live",
-      "n": 53,
-      "of": 61,
-      "pct": 87
+      "n": 61,
+      "of": 69,
+      "pct": 88
     },
     {
       "label": "State they text the caller",
-      "n": 56,
-      "of": 61,
-      "pct": 92
+      "n": 61,
+      "of": 69,
+      "pct": 88
     },
     {
       "label": "Let you keep your current number",
-      "n": 47,
-      "of": 61,
-      "pct": 77
+      "n": 54,
+      "of": 69,
+      "pct": 78
     },
     {
       "label": "Offer a free trial",
-      "n": 39,
-      "of": 61,
-      "pct": 64
+      "n": 45,
+      "of": 69,
+      "pct": 65
     },
     {
       "label": "State no setup fee",
-      "n": 30,
-      "of": 61,
-      "pct": 49
+      "n": 33,
+      "of": 69,
+      "pct": 48
     }
   ],
   "systems": [
     {
       "slug": "clio",
       "name": "Clio",
-      "vendors": 44
+      "vendors": 43
     },
     {
       "slug": "lawmatics",
@@ -516,6 +516,22 @@
       "checked": "2026-12-25"
     },
     {
+      "slug": "answering-machine-ai",
+      "name": "Answering Machine",
+      "kind": "AI receptionist",
+      "namesTrade": true,
+      "cost": {
+        "100": 39.99,
+        "300": 39.99,
+        "1000": 39.99
+      },
+      "plan300": "Answering Machine",
+      "trial": "7 days free",
+      "books": null,
+      "liveTransfer": true,
+      "checked": "2026-12-27"
+    },
+    {
       "slug": "clara",
       "name": "Clara",
       "kind": "AI receptionist",
@@ -561,7 +577,7 @@
       "trial": "7 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-16"
+      "checked": "2026-12-23"
     },
     {
       "slug": "moosecrm",
@@ -577,7 +593,23 @@
       "trial": null,
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
+    },
+    {
+      "slug": "balaay",
+      "name": "Balaay",
+      "kind": "AI receptionist",
+      "namesTrade": true,
+      "cost": {
+        "100": 36.5,
+        "300": 79,
+        "1000": 229
+      },
+      "plan300": "Growth",
+      "trial": "30 days free",
+      "books": true,
+      "liveTransfer": true,
+      "checked": "2026-12-27"
     },
     {
       "slug": "automatenexus-voice",
@@ -609,7 +641,7 @@
       "trial": "3 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "slug": "virtualpbx",
@@ -628,68 +660,36 @@
       "checked": "2026-12-21"
     },
     {
-      "slug": "answrr",
-      "name": "Answrr",
+      "slug": "speechsage",
+      "name": "SpeechSage",
       "kind": "AI receptionist",
       "namesTrade": true,
       "cost": {
-        "100": 61.5,
-        "300": 139,
-        "1000": 409
+        "100": 39,
+        "300": 111,
+        "1000": 363
       },
-      "plan300": "Growth",
-      "trial": "14 days free",
+      "plan300": "Pay as you go",
+      "trial": null,
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-01"
+      "checked": "2026-12-27"
     },
     {
-      "slug": "callagentai",
-      "name": "Call Agent AI",
+      "slug": "zinng",
+      "name": "Zinng",
       "kind": "AI receptionist",
       "namesTrade": true,
       "cost": {
-        "100": 120,
-        "300": 144,
-        "1000": 390.1
+        "100": 49,
+        "300": 133,
+        "1000": 419
       },
-      "plan300": "Phone Growth",
+      "plan300": "Pro",
       "trial": "7 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-08"
-    },
-    {
-      "slug": "quo",
-      "name": "Quo Sona",
-      "kind": "Phone system with AI add-on",
-      "namesTrade": true,
-      "cost": {
-        "100": 68,
-        "300": 145.5,
-        "1000": 398
-      },
-      "plan300": "Sona credits Tier 4",
-      "trial": "7 days free",
-      "books": null,
-      "liveTransfer": true,
-      "checked": "2026-11-30"
-    },
-    {
-      "slug": "rosie",
-      "name": "Rosie",
-      "kind": "AI receptionist",
-      "namesTrade": true,
-      "cost": {
-        "100": 149,
-        "300": 149,
-        "1000": null
-      },
-      "plan300": "Scale",
-      "trial": "7 days free",
-      "books": true,
-      "liveTransfer": true,
-      "checked": "2026-12-24"
+      "checked": "2026-12-27"
     }
   ],
   "live": [
@@ -965,11 +965,11 @@
   "doi": "10.5281/zenodo.24715553",
   "page": "/for/law-firms",
   "findings": [
-    "At 300 calls a month (about 900 minutes), the median AI receptionist that names law firms on its own pages costs $201 ($0.67 a call); the median live answering service that names law firms on its own pages costs $1,185 ($3.95 a call), 5.9 times as much.",
+    "At 300 calls a month (about 900 minutes), the median AI receptionist that names law firms on its own pages costs $199 ($0.66 a call); the median live answering service that names law firms on its own pages costs $1,185 ($3.95 a call), 6.0 times as much.",
     "AI receptionists backed by human receptionists sit between the two: a median of $515 at 300 calls (6 priced).",
-    "The lowest AI receptionist prices at 300 calls among those naming law firms: RingReady $39, Clara $40, Jodie $49.",
-    "93% of the 61 AI receptionists naming law firms state they book appointments, and 87% state they can put a caller through to a person live.",
-    "The systems the trade books into that the most services state they connect to: Clio (44), Lawmatics (24), MyCase (21).",
+    "The lowest AI receptionist prices at 300 calls among those naming law firms: RingReady $39, Answering Machine $40, Clara $40.",
+    "93% of the 69 AI receptionists naming law firms state they book appointments, and 88% state they can put a caller through to a person live.",
+    "The systems the trade books into that the most services state they connect to: Clio (43), Lawmatics (24), MyCase (21).",
     "For a family calling about an arrest at 2am, 51 of the 90 services whose pages we read on urgent calls say they put the caller through to a person; 14 say nothing specific about urgent calls.",
     "With the calculator's starting assumptions (a $2,500 retained legal matter, 8 missed calls a week), missed calls carry about $17,500 a month; the median AI receptionist at 300 calls costs less than one retained legal matter a month."
   ]

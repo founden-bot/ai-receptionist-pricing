@@ -1,6 +1,6 @@
-# AI receptionists that work with Tebra: 8 compared by monthly bill (December 2026)
+# AI receptionists that work with Tebra: 9 compared by monthly bill (December 2026)
 
-**Short answer.** 8 AI receptionists and answering services say on their own pages that they connect to Tebra, 5 of them directly. For 300 calls a month, the lowest bills among the direct ones are [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348), each on a plan that includes the connection. Tebra (Kareo) sells an AI receptionist of its own, AI Voice Assistant. Quoted by its sales team. It answers the calls you forward to it, books eligible appointments and takes refill requests into Tebra's records.
+**Short answer.** 9 AI receptionists and answering services say on their own pages that they connect to Tebra, 5 of them directly. For 300 calls a month, the lowest bills among the direct ones are [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348), each on a plan that includes the connection. Tebra (Kareo) sells an AI receptionist of its own, AI Voice Assistant. Quoted by its sales team. It answers the calls you forward to it, books eligible appointments and takes refill requests into Tebra's records.
 
 ## What each says about Tebra
 
@@ -12,7 +12,7 @@
 | [Keragon](https://aireceptionists.cc/receptionists/keragon) | Quote only | Direct | "Tebra (Kareo)" ([source](https://www.keragon.com/integrations)) |
 | [KickCall](https://aireceptionists.cc/receptionists/kickcall) | Quote only | Direct | "Tebra EHR AI Voice Receptionist for Tebra EHR Users Healthcare Software Live" ([source](https://www.kickcall.ai/integrations)) |
 
-Also: FlowHealth, MedReception AI and Stable.
+Also: FlowHealth, MedReception AI, Stable and WellReceived.
 
 ## Before you pay
 
@@ -22,7 +22,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/tebra](https:
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-25. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-27. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

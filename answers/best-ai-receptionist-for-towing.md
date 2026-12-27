@@ -1,6 +1,6 @@
 # Best AI receptionist for towing companies: real monthly bills compared (December 2026)
 
-**Short answer.** 123 AI receptionists and answering services say on their own pages that they serve towing companies. For 300 calls a month, the lowest bills are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Clara](https://aireceptionists.cc/receptionists/clara) ($40) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49). If your bookings live in Workiz, start with the ones that connect to it directly: [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149), [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149) and [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, QuickVOC scored 98, OrangeChat scored 95 and VoiceFleet scored 95 of 100.
+**Short answer.** 135 AI receptionists and answering services say on their own pages that they serve towing companies. For 300 calls a month, the lowest bills are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40). If your bookings live in Towbook, start with the ones that connect to it directly: [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, QuickVOC scored 98, OrangeChat scored 95 and VoiceFleet scored 95 of 100.
 
 Towing calls are breakdowns and accidents at any hour, from callers on the roadside who need a truck and an arrival time now, plus police, auto clubs and body shops. A call nobody answers is a tow for the next company.
 
@@ -8,32 +8,33 @@ Towing calls are breakdowns and accidents at any hour, from callers on the roads
 
 | Receptionist | 100 calls | 300 calls | 600 calls | Names towing companies? | Connects directly to |
 | --- | ---: | ---: | ---: | --- | --- |
+| [Caddy](https://aireceptionists.cc/receptionists/caddy) | $20 | $20 |  | A wider trade |  |
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | $39 | $39 | Yes | ServiceTitan, Jobber |
+| [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) | $40 | $40 | $40 | A wider trade |  |
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | $40 | $40 | A wider trade |  |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | $49 | $49 | Yes |  |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $30 | $50 | $281 | A wider trade | Housecall Pro, Jobber |
 | [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $69 | $69 |  | A wider trade |  |
+| [Balaay](https://aireceptionists.cc/receptionists/balaay) | $37 | $79 | $149 | A wider trade |  |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $49 | $89 | $179 | A wider trade |  |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | $90 | $90 | A wider trade | ServiceTitan, Jobber |
 | [EverAnswer](https://aireceptionists.cc/receptionists/everanswer) | $49 | $99 | $173 | A wider trade |  |
 | [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | $99 | $99 | A wider trade |  |
+| [CallFluent AI](https://aireceptionists.cc/receptionists/callfluent-ai) | $67 | $121 | $141 | A wider trade |  |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $120 | $144 | $234 | A wider trade | Jobber |
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $68 | $146 | $218 | A wider trade | Housecall Pro |
-| [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $74 | $149 | $349 | A wider trade | Workiz, Housecall Pro |
-| [OrangeChat](https://aireceptionists.cc/receptionists/orangechat) | $74 | $149 | $299 | A wider trade |  |
-| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | $149 | $299 | A wider trade | Workiz, Housecall Pro, Jobber |
-| [Virtual Reception](https://aireceptionists.cc/receptionists/virtual-reception-ai) | $149 | $149 | $299 | A wider trade |  |
 
-62 more have a published price. 46 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/towing](https://aireceptionists.cc/for/towing).
+69 more have a published price. 51 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/towing](https://aireceptionists.cc/for/towing).
 
 ## By the software you already use
 
 The bill for 300 calls a month on the cheapest plan with that connection, direct connections only.
 
+- **Towbook:** [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299).
 - **Workiz:** [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149), [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299) and [FixCall AI](https://aireceptionists.cc/receptionists/fixcall-ai) ($449), and 4 more.
 - **ServiceTitan:** [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($184) and [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200), and 7 more.
 - **Housecall Pro:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146), [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149) and [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), and 14 more.
-- **Jobber:** [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), and 21 more.
+- **Jobber:** [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), and 22 more.
 
 ## What to ask before you sign
 
@@ -44,7 +45,7 @@ The bill for 300 calls a month on the cheapest plan with that connection, direct
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-25. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-27. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

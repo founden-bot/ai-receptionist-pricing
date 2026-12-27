@@ -1,6 +1,6 @@
 # How much does Revin cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Revin is an AI receptionist. It does not publish its prices. Read on revin.ai, Dec 24, 2026.
+**Short answer.** Revin is an AI receptionist. Ask the vendor for a quote at your call volume. Read on revin.ai, Dec 24, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -34,7 +34,7 @@ Revin names 5 trades on its own pages: HVAC contractors, plumbers, electricians,
 
 ### What are the alternatives to Revin?
 
-176 other AI receptionists and answering services serve the same trades. Revin alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+202 other AI receptionists and answering services serve the same trades. Revin alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -1,6 +1,6 @@
 # How much does Leadlock cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Leadlock is an AI receptionist. Its lowest published plan is $97 a month with 0 minutes, and an extra minute on it costs $0.18. 300 calls a month of about 3 minutes come to $259 a month on its published prices. Read on leadlock.ai, Dec 12, 2026.
+**Short answer.** Leadlock is an AI receptionist. Its lowest published plan is $97 a month. An extra minute costs $0.18. 300 calls a month of about 3 minutes each come to $259 a month on Starter. Read on leadlock.ai, Dec 12, 2026.
 
 ## Every plan
 
@@ -35,22 +35,22 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | ServiceM8, Zoho CRM, Pipedrive, GoHighLevel |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Calendly, Cal.com, Jobber, Housecall Pro |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Calendly, Jobber, Housecall Pro, ServiceM8 |
-| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Clio, Jobber, Housecall Pro, ServiceM8 |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Calendly, Housecall Pro, Jobber, ServiceM8 |
+| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Jobber, Housecall Pro, ServiceM8, Square Appointments |
 
 ## More about Leadlock
 
 ### How much does Leadlock cost a year?
 
-Leadlock's lowest published plan, Starter, is $97 a month, $1,164 a year. At 300 calls a month of about 3 minutes it comes to $259 a month, $3,108 a year. These are its published prices carried over twelve months (leadlock.ai, read Dec 12, 2026); a plan change, an overage or a renewal price can change them.
+Leadlock's lowest published plan, Starter, is $97 a month, or $1,164 a year. For 300 calls a month of 3 minutes each, Starter costs $259 a month, or $3,108 for twelve months at the same usage. Prices from leadlock.ai, read Dec 12, 2026. Renewal prices can change.
 
 ### Is Leadlock cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Leadlock that costs least at that volume comes to $259 a month on its published prices. Of the 83 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 40 cost less (the lowest, RingReady, $39) and 43 cost more. Across every kind of product for the same trades, 63 of 127 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Leadlock](https://aireceptionists.cc/receptionists/leadlock/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Leadlock that costs least at that volume comes to $259 a month on its published prices. Of the 90 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 48 cost less (the lowest, Caddy, $19.99) and 42 cost more. Across every kind of product for the same trades, 74 of 138 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Leadlock](https://aireceptionists.cc/receptionists/leadlock/alternatives).
 
 ### Is Leadlock or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Leadlock costs less: $259 a month against $633 for AgentZap, on their published prices (read Dec 12, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Leadlock, side by side](https://aireceptionists.cc/compare/agentzap-vs-leadlock).
+At 300 calls a month of about 3 minutes, Leadlock costs less: $259 a month against $632.50 for AgentZap, on their published prices (read Dec 12, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Leadlock, side by side](https://aireceptionists.cc/compare/agentzap-vs-leadlock).
 
 ### Is Leadlock or CallSetter AI cheaper?
 
@@ -66,7 +66,7 @@ Leadlock's site has a demo you can listen to or talk to (leadlock.ai, read Dec 1
 
 ### Is Leadlock HIPAA compliant?
 
-The pages of Leadlock we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Leadlock says on its own pages that it does not sign a business associate agreement (BAA): "Leadlock is not HIPAA compliant and does not sign a Business Associate Agreement (BAA)". A dental, medical or med spa practice whose calls carry patient information needs a receptionist that signs one. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does Leadlock handle emergency calls?
 
@@ -82,7 +82,7 @@ Leadlock names 9 trades on its own pages: dental offices, HVAC contractors, plum
 
 ### What are the alternatives to Leadlock?
 
-206 other AI receptionists and answering services serve the same trades or any small business. Leadlock alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+238 other AI receptionists and answering services serve the same trades or any small business. Leadlock alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

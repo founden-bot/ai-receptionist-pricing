@@ -1,6 +1,6 @@
 # How much does Kate by Markate cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Kate by Markate is AI phone answering built into practice or business software. Its lowest published plan is $50 a month, and an extra call on it costs $1. 300 calls a month of about 3 minutes come to $350 a month on its published prices. Read on markate.com, Dec 8, 2026.
+**Short answer.** Kate by Markate is AI phone answering built into practice or business software. Its lowest published plan is $49.95 a month. An extra call costs $1.00. 300 calls a month of about 3 minutes each come to $349.95 a month on Owner Operator. Read on markate.com, Dec 8, 2026.
 
 ## Every plan
 
@@ -36,27 +36,31 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does Markate have an AI receptionist?
 
-Yes: Kate. Kate answers calls and texts and saves each lead in Markate. Price: $1 a call, on top of a Markate plan from $49.95 a month. [The same answer for 103 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Kate. Kate answers calls and texts and saves each lead in Markate. Price: $1 a call, on top of a Markate plan from $49.95 a month. [The same answer for 110 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Kate by Markate cost a year?
 
-Kate by Markate's lowest published plan, Owner Operator, is $50 a month, $599 a year; billed annually it is $46 a month, $551 a year. At 300 calls a month of about 3 minutes it comes to $350 a month, $4,199 a year. These are its published prices carried over twelve months (markate.com, read Dec 8, 2026); a plan change, an overage or a renewal price can change them.
+Kate by Markate's lowest published plan, Owner Operator, is $49.95 a month, or $599.40 a year. With annual billing it is $45.95 a month, or $551.40 a year. For 300 calls a month of 3 minutes each, Owner Operator costs $349.95 a month, or $4,199.40 for twelve months at the same usage. Prices from markate.com, read Dec 8, 2026. Renewal prices can change.
+
+### What do customers say about Kate by Markate?
+
+Its app has 4.1 of 5 from 166 ratings on Apple's App Store. Of the 21 written App Store reviews we read (Feb 2025 to Dec 2026), the praise that comes back: price is affordable for what it offers (5); one app handles scheduling, estimates and other business tasks (4); support staff have been helpful to some customers (2). The complaints that come back: support is hard to reach or slow to fix problems (6); app glitches, freezes or fails to save and upload (6); app is clunky and hard to use (5). The reviews are of the whole app, not of its AI receptionist alone.
 
 ### Is Kate by Markate cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Kate by Markate that costs least at that volume comes to $350 a month on its published prices. Of the 3 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, Crevio, $225) and 0 cost more. Across every kind of product for the same trades, 81 of 115 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Kate by Markate](https://aireceptionists.cc/receptionists/markate-kate/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Kate by Markate that costs least at that volume comes to $349.95 a month on its published prices. Of the 3 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, Crevio, $225) and 0 cost more. Across every kind of product for the same trades, 92 of 126 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Kate by Markate](https://aireceptionists.cc/receptionists/markate-kate/alternatives).
 
 ### Is Kate by Markate or Jobber Receptionist cheaper?
 
-At 300 calls a month of about 3 minutes, Jobber Receptionist costs less: $306 a month against $350 for Kate by Markate, on their published prices (read Dec 8, 2026 and Dec 23, 2026). At another volume the order can change. [Jobber Receptionist vs Kate by Markate, side by side](https://aireceptionists.cc/compare/jobber-receptionist-vs-markate-kate).
+At 300 calls a month of about 3 minutes, Jobber Receptionist costs less: $306 a month against $349.95 for Kate by Markate, on their published prices (read Dec 8, 2026 and Dec 23, 2026). At another volume the order can change. [Jobber Receptionist vs Kate by Markate, side by side](https://aireceptionists.cc/compare/jobber-receptionist-vs-markate-kate).
 
 ### Is Kate by Markate or ServiceAgent cheaper?
 
-At 300 calls a month of about 3 minutes, ServiceAgent costs less: $349 a month against $350 for Kate by Markate, on their published prices (read Dec 8, 2026 and Dec 24, 2026). At another volume the order can change. [Kate by Markate vs ServiceAgent, side by side](https://aireceptionists.cc/compare/markate-kate-vs-serviceagent).
+At 300 calls a month of about 3 minutes, ServiceAgent costs less: $349 a month against $349.95 for Kate by Markate, on their published prices (read Dec 8, 2026 and Dec 24, 2026). At another volume the order can change. [Kate by Markate vs ServiceAgent, side by side](https://aireceptionists.cc/compare/markate-kate-vs-serviceagent).
 
 ### Does Kate by Markate have a free trial?
 
-Yes: Kate by Markate states a 14-day free trial, and its plans then start at $50 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Yes: Kate by Markate states a 14-day free trial, and its plans then start at $49.95 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
 ### Is Kate by Markate HIPAA compliant?
 
@@ -76,7 +80,7 @@ Kate by Markate names one trade on its own pages: home service businesses.
 
 ### What are the alternatives to Kate by Markate?
 
-169 other AI receptionists and answering services serve the same trades. Kate by Markate alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+195 other AI receptionists and answering services serve the same trades. Kate by Markate alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

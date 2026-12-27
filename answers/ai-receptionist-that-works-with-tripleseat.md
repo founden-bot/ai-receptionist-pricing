@@ -1,6 +1,6 @@
-# AI receptionists that work with Tripleseat: 6 compared by monthly bill (December 2026)
+# AI receptionists that work with Tripleseat: 7 compared by monthly bill (December 2026)
 
-**Short answer.** 6 AI receptionists and answering services say on their own pages that they connect to Tripleseat, 5 of them directly.
+**Short answer.** 7 AI receptionists and answering services say on their own pages that they connect to Tripleseat, 5 of them directly.
 
 ## What each says about Tripleseat
 
@@ -12,7 +12,7 @@
 | [Revmo](https://aireceptionists.cc/receptionists/revmo) | Quote only | Direct | "Revmo integrates directly with Toast, Olo, Square, OpenTable, SevenRooms, Resy, TripleSeat, and major loyalty platforms." ([source](https://revmo.ai/industries/restaurants)) |
 | [Slang AI](https://aireceptionists.cc/receptionists/slang-ai) | Quote only | Direct | "Slang AI automatically captures the private dining lead and automatically sends it to Tripleseat in real-time." ([source](https://www.slang.ai/tripleseat)) |
 
-Also: LumiTalk.
+Also: LumiTalk and Sadie AI.
 
 ## Before you pay
 
@@ -22,7 +22,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/tripleseat](h
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-25. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-27. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

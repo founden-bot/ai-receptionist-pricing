@@ -15,16 +15,16 @@
     ]
   },
   "phrase": "insurance answering service",
-  "generatedOn": "2026-12-26",
+  "generatedOn": "2026-12-27",
   "readSpan": {
     "first": "2026-11-30",
-    "last": "2026-12-25"
+    "last": "2026-12-27"
   },
   "minutesPerCall": 3,
   "clinic": false,
   "baaCount": null,
-  "servingCount": 136,
-  "namedCount": 67,
+  "servingCount": 158,
+  "namedCount": 69,
   "groups": [
     {
       "key": "ai",
@@ -32,7 +32,7 @@
       "short": "AI receptionist",
       "basis": "named",
       "count": 39,
-      "servingCount": 88,
+      "servingCount": 107,
       "namedCount": 39,
       "at": [
         {
@@ -299,7 +299,7 @@
       "short": "Add-on",
       "basis": "named",
       "count": 12,
-      "servingCount": 29,
+      "servingCount": 32,
       "namedCount": 12,
       "at": [
         {
@@ -426,12 +426,12 @@
     {
       "slug": "hubspot",
       "name": "HubSpot",
-      "vendors": 86
+      "vendors": 94
     },
     {
       "slug": "salesforce",
       "name": "Salesforce",
-      "vendors": 71
+      "vendors": 76
     },
     {
       "slug": "agencyzoom",
@@ -523,7 +523,7 @@
       "trial": "7 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-16"
+      "checked": "2026-12-23"
     },
     {
       "slug": "moosecrm",
@@ -539,7 +539,7 @@
       "trial": null,
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "slug": "allo",
@@ -555,7 +555,7 @@
       "trial": "3 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "slug": "callagentai",
@@ -651,7 +651,7 @@
       "trial": null,
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-08"
+      "checked": "2026-12-23"
     }
   ],
   "live": [
@@ -916,7 +916,7 @@
     "AI receptionists backed by human receptionists sit between the two: a median of $500 at 300 calls (3 priced).",
     "The lowest AI receptionist prices at 300 calls among those naming insurance agencies: RingReady $39, Clara $40, Jodie $49.",
     "97% of the 39 AI receptionists naming insurance agencies state they book appointments, and 87% state they can put a caller through to a person live.",
-    "The systems the trade books into that the most services state they connect to: HubSpot (86), Salesforce (71), AgencyZoom (9).",
+    "The systems the trade books into that the most services state they connect to: HubSpot (94), Salesforce (76), AgencyZoom (9).",
     "With the calculator's starting assumptions (a $1,200 bound insurance policy, 10 missed calls a week), missed calls carry about $12,900 a month; the median AI receptionist at 300 calls costs less than one bound insurance policy a month."
   ]
 }

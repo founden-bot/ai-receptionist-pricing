@@ -1,6 +1,6 @@
 # How much does Merrows cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Merrows is an AI receptionist. Its lowest published plan is $148 a month with 83 calls, and an extra call on it costs $1.35. 300 calls a month of about 3 minutes come to $441 a month on its published prices. Read on merrows.ai, Dec 7, 2026.
+**Short answer.** Merrows is an AI receptionist. Its lowest published plan is $148 a month with 83 calls. An extra call costs $1.35. 300 calls a month of about 3 minutes each come to $440.95 a month on Starter with Voice add-on. Read on merrows.ai, Dec 7, 2026.
 
 ## Every plan
 
@@ -43,19 +43,23 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Merrows cost a year?
 
-Merrows' lowest published plan, Starter with Voice add-on, is $148 a month, $1,776 a year; billed annually it is $128 a month, $1,536 a year. At 300 calls a month of about 3 minutes it comes to $441 a month, $5,291 a year. These are its published prices carried over twelve months (merrows.ai, read Dec 7, 2026); a plan change, an overage or a renewal price can change them.
+Merrows' lowest published plan, Starter with Voice add-on, is $148 a month, or $1,776 a year. With annual billing it is $128 a month, or $1,536 a year. For 300 calls a month of 3 minutes each, Starter with Voice add-on costs $440.95 a month, or $5,291.40 for twelve months at the same usage. Prices from merrows.ai, read Dec 7, 2026. Renewal prices can change.
 
 ### Is Merrows cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Merrows that costs least at that volume comes to $441 a month on its published prices. Of the 72 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 63 cost less (the lowest, RingReady, $39) and 9 cost more. Across every kind of product for the same trades, 92 of 114 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Merrows](https://aireceptionists.cc/receptionists/merrows/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Merrows that costs least at that volume comes to $440.95 a month on its published prices. Of the 80 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 71 cost less (the lowest, Caddy, $19.99) and 9 cost more. Across every kind of product for the same trades, 103 of 126 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Merrows](https://aireceptionists.cc/receptionists/merrows/alternatives).
 
 ### Is Merrows or AI Phone 360 cheaper?
 
-At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266 a month against $441 for Merrows, on their published prices (read Dec 7, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs Merrows, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-merrows).
+At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266.24 a month against $440.95 for Merrows, on their published prices (read Dec 7, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs Merrows, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-merrows).
 
 ### Is Merrows or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $441 for Merrows, on their published prices (read Dec 7, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Merrows, side by side](https://aireceptionists.cc/compare/ask-benny-vs-merrows).
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $440.95 for Merrows, on their published prices (read Dec 7, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Merrows, side by side](https://aireceptionists.cc/compare/ask-benny-vs-merrows).
+
+### Does Merrows have a promo code or discount?
+
+Merrows publishes no promo code, and we never guess one. What every new customer gets is a 14-day free trial, in its pricing page's words: "Every paid plan starts with 14 days free." (merrows.ai, read Dec 7, 2026). [Merrows promo code and 14-day free trial](https://aireceptionists.cc/receptionists/merrows/promo-code).
 
 ### Does Merrows have a free trial?
 
@@ -79,7 +83,7 @@ Merrows names 2 trades on its own pages: auto repair shops and restaurants.
 
 ### What are the alternatives to Merrows?
 
-166 other AI receptionists and answering services serve the same trades. Merrows alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+194 other AI receptionists and answering services serve the same trades. Merrows alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -1,6 +1,6 @@
 # How much does JustCall cost? Every published plan (December 2026)
 
-**Short answer.** JustCall is a business phone system with an AI receptionist add-on. It charges by the minute, from $0.99 a minute. Billed on top: Plus a JustCall phone plan (Team from $29 a user a month billed annually); the AI Voice Agent's minutes are sold as a negotiated bundle. Read on help.justcall.io, Nov 30, 2026.
+**Short answer.** JustCall is a business phone system with an AI receptionist add-on. The AI receptionist requires a separate quote on top of the base plan. Only extra minutes cost $0.99 each. Billed on top: Plus a JustCall phone plan (Team from $29 a user a month billed annually); the AI Voice Agent's minutes are sold as a negotiated bundle. Read on help.justcall.io, Nov 30, 2026.
 
 ## Every plan
 
@@ -10,6 +10,10 @@
 | AI Voice Agent add-on (negotiated minute bundle) | On request | minutes per agreed offer; unused minutes do not carry over | $0.99 a minute |
 
 Prices read on [its own page](https://help.justcall.io/en/articles/10353843-ai-voice-agent-pricing-and-how-to-get-started), 2026-11-30.
+
+## What costs more
+
+- The HIPAA agreement: on a plan or add-on without a published price ("HIPAA compliance, with a BAA, is available on the Business plan.", [source](https://justcall.io/ai-instructions/)).
 
 ## Closest ones with a price you can work out
 
@@ -27,7 +31,11 @@ What 300 calls a month cost at JustCall cannot be worked out from its pages. The
 
 ### Does JustCall have an AI receptionist?
 
-Yes: JustCall AI Voice Agent. It answers calls at any hour and transfers to your team when a person is needed. Price: quoted by its sales team, on top of a phone plan. Minutes past the bundle cost $0.99. [The same answer for 103 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: JustCall AI Voice Agent. It answers calls at any hour and transfers to your team when a person is needed. Price: quoted by its sales team, on top of a phone plan. Minutes past the bundle cost $0.99. [The same answer for 110 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+
+### What do customers say about JustCall?
+
+Its app has 4.4 of 5 from 1,148 ratings on Apple's App Store. Of the 16 written App Store reviews we read (Mar 2025 to Nov 2026), the complaints that come back: the app is full of bugs (6); support is slow, weak or missing (5); calls sometimes fail to connect or get dropped (3). The reviews are of the whole app, not of its AI receptionist alone.
 
 ### Does JustCall have a free trial?
 
@@ -35,7 +43,7 @@ Yes: JustCall states a 14-day free trial. [Every AI receptionist's free trial](h
 
 ### Is JustCall HIPAA compliant?
 
-JustCall calls itself HIPAA compliant, but the pages we read do not say it signs a business associate agreement (BAA). As we read it: "JustCall's SOC 2 Type II certified platform, with HIPAA, GDPR, and PCI-DSS compliance available on top plans". Ask for the BAA in writing, and which plan it comes with, before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+JustCall says on its own pages that it signs a business associate agreement (BAA), on its Business plan only. As we read it: "HIPAA compliance, with a BAA, is available on the Business plan". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does JustCall handle emergency calls?
 
@@ -51,7 +59,7 @@ JustCall names 23 trades on its own pages: dental offices, medical practices, HV
 
 ### What are the alternatives to JustCall?
 
-243 other AI receptionists and answering services serve the same trades or any small business. JustCall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+278 other AI receptionists and answering services serve the same trades or any small business. JustCall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

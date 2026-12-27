@@ -1,6 +1,6 @@
 # How much does Torque360 AI Receptionist cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Torque360 AI Receptionist is AI phone answering built into practice or business software. Its lowest published plan is $199 a month with 350 minutes, and an extra minute on it costs $0.20. 300 calls a month of about 3 minutes come to $298 a month on its published prices. Read on torque360.co, Dec 24, 2026.
+**Short answer.** Torque360 AI Receptionist is AI phone answering built into practice or business software. Its lowest published plan is $198.99 a month with 350 minutes. An extra minute costs $0.20. 300 calls a month of about 3 minutes each come to $297.99 a month on Growth. Read on torque360.co, Dec 24, 2026.
 
 ## Every plan
 
@@ -38,23 +38,23 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does Torque360 have an AI receptionist?
 
-Yes: Torque360 AI Receptionist. It answers a shop's overflow calls and books and moves appointments in Torque360. Price: $49.99 a month with 350 minutes, on top of the shop software from $89.99. [The same answer for 103 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Torque360 AI Receptionist. It answers a shop's overflow calls and books and moves appointments in Torque360. Price: $49.99 a month with 350 minutes, on top of the shop software from $89.99. [The same answer for 110 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Torque360 AI Receptionist cost a year?
 
-Torque360 AI Receptionist's lowest published plan, Starter, is $199 a month, $2,388 a year. At 300 calls a month of about 3 minutes it comes to $298 a month, $3,576 a year. These are its published prices carried over twelve months (torque360.co, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
+Torque360 AI Receptionist's lowest published plan, Starter, is $198.99 a month, or $2,387.88 a year. For 300 calls a month of 3 minutes each, Growth costs $297.99 a month, or $3,575.88 for twelve months at the same usage. Prices from torque360.co, read Dec 24, 2026. Renewal prices can change.
 
 ### Is Torque360 AI Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Torque360 AI Receptionist that costs least at that volume comes to $298 a month on its published prices. Of the 2 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 2 cost less (the lowest, AutoLeap AIR, $174) and 0 cost more. Across every kind of product for the same trades, 68 of 111 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Torque360 AI Receptionist](https://aireceptionists.cc/receptionists/torque360-ai-receptionist/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Torque360 AI Receptionist that costs least at that volume comes to $297.99 a month on its published prices. Of the 2 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 2 cost less (the lowest, AutoLeap AIR, $174) and 0 cost more. Across every kind of product for the same trades, 79 of 123 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Torque360 AI Receptionist](https://aireceptionists.cc/receptionists/torque360-ai-receptionist/alternatives).
 
 ### Is Torque360 AI Receptionist or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Torque360 AI Receptionist costs less: $298 a month against $633 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Torque360 AI Receptionist, side by side](https://aireceptionists.cc/compare/agentzap-vs-torque360-ai-receptionist).
+At 300 calls a month of about 3 minutes, Torque360 AI Receptionist costs less: $297.99 a month against $632.50 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Torque360 AI Receptionist, side by side](https://aireceptionists.cc/compare/agentzap-vs-torque360-ai-receptionist).
 
 ### Is Torque360 AI Receptionist or AI Phone 360 cheaper?
 
-At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266 a month against $298 for Torque360 AI Receptionist, on their published prices (read Dec 24, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs Torque360 AI Receptionist, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-torque360-ai-receptionist).
+At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266.24 a month against $297.99 for Torque360 AI Receptionist, on their published prices (read Dec 24, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs Torque360 AI Receptionist, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-torque360-ai-receptionist).
 
 ### Does Torque360 AI Receptionist have a free trial?
 
@@ -74,7 +74,7 @@ Torque360 AI Receptionist names one trade on its own pages: auto repair shops.
 
 ### What are the alternatives to Torque360 AI Receptionist?
 
-152 other AI receptionists and answering services serve the same trades. Torque360 AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+179 other AI receptionists and answering services serve the same trades. Torque360 AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

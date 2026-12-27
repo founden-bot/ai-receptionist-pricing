@@ -1,6 +1,6 @@
 # How much does Alivo cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Alivo is an AI receptionist. It does not publish its prices. Read on alivo.ai, Dec 20, 2026.
+**Short answer.** Alivo is an AI receptionist. Ask the vendor for a quote at your call volume. Read on alivo.ai, Dec 20, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -34,7 +34,7 @@ Alivo names 2 trades on its own pages: roofers and fence companies.
 
 ### What are the alternatives to Alivo?
 
-168 other AI receptionists and answering services serve the same trades. Alivo alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+195 other AI receptionists and answering services serve the same trades. Alivo alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

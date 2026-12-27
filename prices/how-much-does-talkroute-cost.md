@@ -1,6 +1,6 @@
 # How much does Talkroute AI Receptionist cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Talkroute AI Receptionist is a business phone system with an AI receptionist add-on. Its lowest published plan is $58 a month, and an extra minute on it costs $0.40. 300 calls a month of about 3 minutes come to $256 a month on its published prices. Read on talkroute.com, Dec 1, 2026.
+**Short answer.** Talkroute AI Receptionist is a business phone system with an AI receptionist add-on. Its lowest published plan is $58 a month. An extra minute costs $0.40. 300 calls a month of about 3 minutes each come to $255.50 a month on AI Receptionist Scale. Read on talkroute.com, Dec 1, 2026.
 
 ## Every plan
 
@@ -49,23 +49,27 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does Talkroute have an AI receptionist?
 
-Yes: Talkroute AI Receptionist. It answers calls and chats around the clock, as an add-on to a Talkroute phone plan. Price: from $39 a month plus $0.40 a minute, on top of a phone plan. [The same answer for 103 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Talkroute AI Receptionist. It answers calls and chats around the clock, as an add-on to a Talkroute phone plan. Price: from $39 a month plus $0.40 a minute, on top of a phone plan. [The same answer for 110 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Talkroute AI Receptionist cost a year?
 
-Talkroute AI Receptionist's lowest published plan, AI Receptionist Pay as You Go, is $58 a month, $696 a year. At 300 calls a month of about 3 minutes it comes to $256 a month, $3,066 a year. These are its published prices carried over twelve months (talkroute.com, read Dec 1, 2026); a plan change, an overage or a renewal price can change them.
+Talkroute AI Receptionist's lowest published plan, AI Receptionist Pay as You Go, is $58 a month, or $696 a year. For 300 calls a month of 3 minutes each, AI Receptionist Scale costs $255.50 a month, or $3,066 for twelve months at the same usage. Prices from talkroute.com, read Dec 1, 2026. Renewal prices can change.
+
+### What do customers say about Talkroute AI Receptionist?
+
+Its app has 4.6 of 5 from 252 ratings on Apple's App Store and 3.7 of 5 from 408 ratings on Google Play. The reviews are of the whole app, not of its AI receptionist alone.
 
 ### Is Talkroute AI Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Talkroute AI Receptionist that costs least at that volume comes to $256 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 8 cost less (the lowest, Allo AI Receptionist, $90) and 5 cost more. Across every kind of product for the same trades, 70 of 142 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Talkroute AI Receptionist that costs least at that volume comes to $255.50 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 9 cost less (the lowest, Allo AI Receptionist, $90) and 5 cost more. Across every kind of product for the same trades, 81 of 153 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute/alternatives).
 
 ### Is Talkroute AI Receptionist or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Talkroute AI Receptionist costs less: $256 a month against $409 for Frontivo.io, on their published prices (read Dec 1, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs Talkroute AI Receptionist, side by side](https://aireceptionists.cc/compare/frontivo-vs-talkroute).
+At 300 calls a month of about 3 minutes, Talkroute AI Receptionist costs less: $255.50 a month against $409 for Frontivo.io, on their published prices (read Dec 1, 2026 and Dec 23, 2026). At another volume the order can change. [Frontivo.io vs Talkroute AI Receptionist, side by side](https://aireceptionists.cc/compare/frontivo-vs-talkroute).
 
 ### Is Talkroute AI Receptionist or MAP Communications cheaper?
 
-At 300 calls a month of about 3 minutes, Talkroute AI Receptionist costs less: $256 a month against $1,161 for MAP Communications, on their published prices (read Dec 1, 2026 and Dec 8, 2026). At another volume the order can change. [MAP Communications vs Talkroute AI Receptionist, side by side](https://aireceptionists.cc/compare/map-communications-vs-talkroute).
+At 300 calls a month of about 3 minutes, Talkroute AI Receptionist costs less: $255.50 a month against $1,161 for MAP Communications, on their published prices (read Dec 1, 2026 and Dec 8, 2026). At another volume the order can change. [MAP Communications vs Talkroute AI Receptionist, side by side](https://aireceptionists.cc/compare/map-communications-vs-talkroute).
 
 ### Does Talkroute AI Receptionist have a free trial?
 
@@ -89,7 +93,7 @@ Talkroute AI Receptionist names 26 trades on its own pages: medical practices, H
 
 ### What are the alternatives to Talkroute AI Receptionist?
 
-245 other AI receptionists and answering services serve the same trades or any small business. Talkroute AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+281 other AI receptionists and answering services serve the same trades or any small business. Talkroute AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

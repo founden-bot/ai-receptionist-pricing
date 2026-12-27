@@ -1,6 +1,6 @@
 # How much does Answering Legal cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Answering Legal is a live answering service. It does not publish its prices. Read on answeringlegal.com, Dec 24, 2026.
+**Short answer.** Answering Legal is a live answering service. Ask the vendor for a quote at your call volume. Read on answeringlegal.com, Dec 24, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -8,11 +8,11 @@ What 300 calls a month cost at Answering Legal cannot be worked out from its pag
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | $299 | Clio |
+| [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) | $270 | None of the same |
+| [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | $299 | None of the same |
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | Clio, Zapier, MyCase, Lawmatics |
-| [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) | $530 | Clio |
+| [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) | $530 | None of the same |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Clio, Lawmatics, MyCase, PracticePanther |
-| [Posh Virtual Receptionists](https://aireceptionists.cc/receptionists/posh) | $1,755 | Clio |
 
 ## More about Answering Legal
 
@@ -34,7 +34,7 @@ Answering Legal names one trade on its own pages: law firms.
 
 ### What are the alternatives to Answering Legal?
 
-161 other AI receptionists and answering services serve the same trades. Answering Legal alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+187 other AI receptionists and answering services serve the same trades. Answering Legal alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

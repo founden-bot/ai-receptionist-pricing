@@ -1,6 +1,6 @@
 # How much does Clerx cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Clerx is an AI receptionist. It does not publish its prices. Read on clerx.com, Nov 30, 2026.
+**Short answer.** Clerx is an AI receptionist. It publishes no price. Clerx sets its price per firm, by the intake questions, the number of calls, the languages and the setup. You hear it on a short call. Read on clerx.com, Nov 30, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -38,7 +38,7 @@ Clerx names one trade on its own pages: law firms.
 
 ### What are the alternatives to Clerx?
 
-161 other AI receptionists and answering services serve the same trades. Clerx alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+187 other AI receptionists and answering services serve the same trades. Clerx alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

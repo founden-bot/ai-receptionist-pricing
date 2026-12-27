@@ -1,6 +1,6 @@
 # How much does Crevio cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Crevio is AI phone answering built into practice or business software. Its lowest published plan is $50 a month with 200 minutes, and an extra minute on it costs $0.25. 300 calls a month of about 3 minutes come to $225 a month on its published prices. Billed on top: Calls are paid from the plan's credits, from 10 a minute, and so is everything else Crevio does for you. The phone number takes credits every month too; its price shows when you pick one. Read on crevio.co, Dec 25, 2026.
+**Short answer.** Crevio is AI phone answering built into practice or business software. Its lowest published plan is $50 a month with 200 minutes. An extra minute costs $0.25. 300 calls a month of about 3 minutes each come to $225 a month on Starter before extras. Billed on top: Calls are paid from the plan's credits, from 10 a minute, and so is everything else Crevio does for you. The phone number takes credits every month too; its price shows when you pick one. Read on crevio.co, Dec 25, 2026.
 
 ## Every plan
 
@@ -28,21 +28,25 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
+| [Caddy](https://aireceptionists.cc/receptionists/caddy) | $20 | Google Calendar, Microsoft Outlook |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar, Microsoft Outlook |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Microsoft Outlook |
 | [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) | $99 | Google Calendar, Microsoft Outlook |
-| [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $149 | Google Calendar, Microsoft Outlook |
 
 ## More about Crevio
 
 ### How much does Crevio cost a year?
 
-Crevio's lowest published plan, Starter, is $50 a month, $600 a year; billed annually it is $25 a month, $300 a year. At 300 calls a month of about 3 minutes it comes to $225 a month, $2,700 a year. These are its published prices carried over twelve months (crevio.co, read Dec 25, 2026); a plan change, an overage or a renewal price can change them.
+Crevio's lowest published plan, Starter, is $50 a month, or $600 a year. With annual billing it is $25 a month, or $300 a year. For 300 calls a month of 3 minutes each, Starter costs $225 a month, or $2,700 for twelve months at the same usage before extras. Prices from crevio.co, read Dec 25, 2026. Renewal prices can change.
+
+### How long does Crevio take to set up?
+
+Sign up, describe your business or share your website, and you can be live in minutes.
 
 ### Is Crevio cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Crevio that costs least at that volume comes to $225 a month on its published prices. None of the other AI answering built into practice software that serve any small business publishes enough to compare at that volume. Across every kind of product for the same trades, 52 of 105 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Crevio](https://aireceptionists.cc/receptionists/crevio/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Crevio that costs least at that volume comes to $225 a month on its published prices. None of the other AI answering built into practice software that serve any small business publishes enough to compare at that volume. Across every kind of product for the same trades, 63 of 117 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Crevio](https://aireceptionists.cc/receptionists/crevio/alternatives).
 
 ### Is Crevio or AutoLeap AIR cheaper?
 
@@ -50,7 +54,7 @@ At 300 calls a month of about 3 minutes, AutoLeap AIR costs less: $174 a month a
 
 ### Is Crevio or Groomify cheaper?
 
-At 300 calls a month of about 3 minutes, Crevio costs less: $225 a month against $786 for Groomify, on their published prices (read Dec 25, 2026 and Dec 24, 2026). At another volume the order can change. [Crevio vs Groomify, side by side](https://aireceptionists.cc/compare/crevio-vs-groomify).
+At 300 calls a month of about 3 minutes, Crevio costs less: $225 a month against $785.50 for Groomify, on their published prices (read Dec 25, 2026 and Dec 24, 2026). At another volume the order can change. [Crevio vs Groomify, side by side](https://aireceptionists.cc/compare/crevio-vs-groomify).
 
 ### Does Crevio have a promo code or discount?
 
@@ -74,7 +78,7 @@ Crevio sells to any small business and names no trade in particular.
 
 ### What are the alternatives to Crevio?
 
-145 other AI receptionists and answering services serve the same trades or any small business. Crevio alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+171 other AI receptionists and answering services serve the same trades or any small business. Crevio alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

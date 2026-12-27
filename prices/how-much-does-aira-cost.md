@@ -1,6 +1,6 @@
 # How much does Aira cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Aira is an AI receptionist. Its lowest published plan is $25 a month with 30 calls, and an extra call on it costs $1.50. 300 calls a month of about 3 minutes come to $160 a month on its published prices. Read on getaira.io, Dec 8, 2026.
+**Short answer.** Aira is an AI receptionist. Its lowest published plan is $24.95 a month with 30 calls. An extra call costs $1.50. 300 calls a month of about 3 minutes each come to $159.95 a month on Pro. Read on getaira.io, Dec 23, 2026.
 
 ## Every plan
 
@@ -11,7 +11,7 @@
 | Pro | $159.95 | 300 calls | $0.75 a call |
 | Scale | $299 | 600 calls | $0.70 a call |
 
-Prices read on [its own page](https://www.getaira.io/receptionist/pricing), 2026-12-08.
+Prices read on [its own page](https://www.getaira.io/receptionist/pricing), 2026-12-23.
 
 ## What a real month comes to
 
@@ -43,19 +43,19 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Aira cost a year?
 
-Aira's lowest published plan, Starter, is $25 a month, $299 a year; billed annually it is $20 a month, $240 a year. At 300 calls a month of about 3 minutes it comes to $160 a month, $1,919 a year. These are its published prices carried over twelve months (getaira.io, read Dec 8, 2026); a plan change, an overage or a renewal price can change them.
+Aira's lowest published plan, Starter, is $24.95 a month, or $299.40 a year. With annual billing it is $19.96 a month, or $239.52 a year. For 300 calls a month of 3 minutes each, Pro costs $159.95 a month, or $1,919.40 for twelve months at the same usage. Prices from getaira.io, read Dec 23, 2026. Renewal prices can change.
 
 ### Is Aira cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Aira that costs least at that volume comes to $160 a month on its published prices. Of the 102 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 19 cost less (the lowest, RingReady, $39) 1 the same, and 82 cost more. Across every kind of product for the same trades, 32 of 147 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Aira](https://aireceptionists.cc/receptionists/aira/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Aira that costs least at that volume comes to $159.95 a month on its published prices. Of the 110 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 25 cost less (the lowest, Caddy, $19.99) 1 the same, and 84 cost more. Across every kind of product for the same trades, 40 of 159 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Aira](https://aireceptionists.cc/receptionists/aira/alternatives).
 
 ### Is Aira or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, both come to $160 a month on their published prices (read Dec 8, 2026 and Dec 24, 2026). [Aira vs Ask Benny, side by side](https://aireceptionists.cc/compare/aira-vs-ask-benny).
+At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $160 for Ask Benny, on their published prices (read Dec 23, 2026 and Dec 24, 2026). At another volume the order can change. [Aira vs Ask Benny, side by side](https://aireceptionists.cc/compare/aira-vs-ask-benny).
 
 ### Is Aira or Dialzara cheaper?
 
-At 300 calls a month of about 3 minutes, Aira costs less: $160 a month against $349 for Dialzara, on their published prices (read Dec 8, 2026 and Nov 30, 2026). At another volume the order can change. [Aira vs Dialzara, side by side](https://aireceptionists.cc/compare/aira-vs-dialzara).
+At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $349 for Dialzara, on their published prices (read Dec 23, 2026 and Nov 30, 2026). At another volume the order can change. [Aira vs Dialzara, side by side](https://aireceptionists.cc/compare/aira-vs-dialzara).
 
 ### Does Aira have a free trial?
 
@@ -63,7 +63,7 @@ The pages of Aira we read do not mention a free trial. [Every AI receptionist's 
 
 ### Can I hear Aira before I buy?
 
-Aira's site has a demo you can listen to or talk to (getaira.io/receptionist/pricing, read Dec 8, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
+Aira's site has a demo you can listen to or talk to (getaira.io/receptionist/pricing, read Dec 23, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
 
 ### Is Aira HIPAA compliant?
 
@@ -75,7 +75,7 @@ Aira's own pages say it puts the caller through when a call is urgent: "Yes. Con
 
 ### What does Aira integrate with?
 
-Aira says it connects to ServiceTitan, Housecall Pro, Jobber, AccuLynx, FieldEdge, HubSpot, Salesforce, GoHighLevel, Google Calendar, Calendly, Clio, MyCase and 14 more, according to its own pages (read Dec 8, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Aira says it connects to ServiceTitan, Housecall Pro, Jobber, AccuLynx, FieldEdge, HubSpot, Salesforce, GoHighLevel, Google Calendar, Calendly, Clio, MyCase and 14 more, according to its own pages (read Dec 23, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Aira for?
 
@@ -83,7 +83,7 @@ Aira names 38 trades on its own pages: dental offices, medical practices, HVAC c
 
 ### What are the alternatives to Aira?
 
-256 other AI receptionists and answering services serve the same trades or any small business. Aira alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+292 other AI receptionists and answering services serve the same trades or any small business. Aira alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

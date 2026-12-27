@@ -1,17 +1,17 @@
 # What does an AI receptionist cost a veterinary clinic? (December 2026)
 
-An AI receptionist costs a veterinary clinic from $39 a month (RingReady) for 300 calls of about 3 minutes, and the middle of 32 published bills is $265. For 100 calls it starts at $30 (SkipCalls) and for 500 and 1,000 calls at $39 (RingReady). For 300 calls on a plan that connects directly to ezyVet it starts at $299 (VetRec), to Vetspire at $299 (VetRec) and to AVImark at $299 (VetRec). A plan that also books, puts urgent calls through and texts the caller starts at $50 (SkipCalls).
+An AI receptionist costs a veterinary clinic from $39 a month (RingReady) for 300 calls of about 3 minutes, and the middle of 33 published bills is $264. For 100 calls it starts at $30 (SkipCalls) and for 500 and 1,000 calls at $39 (RingReady). For 300 calls on a plan that connects directly to ezyVet it starts at $299 (VetRec), to Vetspire at $299 (VetRec) and to AVImark at $299 (VetRec). A plan that also books, puts urgent calls through and texts the caller starts at $50 (SkipCalls).
 
 ## By number of calls
 
 | Calls a month | Lowest bill | At | Middle bill | Bills published |
 | ---: | ---: | --- | ---: | ---: |
-| 100 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $120 | 33 |
-| 200 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $191 | 33 |
-| 300 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $265 | 32 |
-| 500 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $309 | 29 |
-| 1,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $609 | 26 |
-| 2,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $1,279 | 25 |
+| 100 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $118 | 34 |
+| 200 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $190 | 34 |
+| 300 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $264 | 33 |
+| 500 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $304 | 30 |
+| 1,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $579 | 27 |
+| 2,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $1,265 | 26 |
 
 A plan marked * prints no number of calls it stops at; its terms may still limit unusual use.
 
@@ -19,12 +19,12 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 
 | The plan | Lowest at 300 calls | Lowest at 1,000 calls | To choose from |
 | --- | --- | --- | ---: |
-| Books the appointment | $40 (Clara) | $40 (Clara) | 31 |
-| Puts urgent calls through to you | $50 (SkipCalls) | $70 (Clara) | 28 |
-| Texts the caller | $39 (RingReady) | $39 (RingReady) | 31 |
-| All three on one plan | $50 (SkipCalls) | $70 (Clara) | 27 |
+| Books the appointment | $40 (Clara) | $40 (Clara) | 32 |
+| Puts urgent calls through to you | $50 (SkipCalls) | $70 (Clara) | 29 |
+| Texts the caller | $39 (RingReady) | $39 (RingReady) | 32 |
+| All three on one plan | $50 (SkipCalls) | $70 (Clara) | 28 |
 | Answers in Spanish | $39 (RingReady) | $39 (RingReady) | 27 |
-| Prints how much use is included | $49 (Jodie) | $49 (Jodie) | 28 |
+| Prints how much use is included | $49 (Jodie) | $49 (Jodie) | 29 |
 
 ## The software veterinary clinics use
 
@@ -43,6 +43,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | $40 | $40 | $40 |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | $49 | $49 | $49 |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $30 | $50 | $224 | $509 |
+| [Balaay](https://aireceptionists.cc/receptionists/balaay) | $37 | $79 | $129 | $229 |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $49 | $89 | $149 | $297 |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | $90 | $90 | $90 |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $120 | $144 | $225 | $390 |
@@ -62,9 +63,9 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [Ringmere](https://aireceptionists.cc/receptionists/ringmere) | $111 | $303 | $495 | $916 |
 | [iZee AI](https://aireceptionists.cc/receptionists/izee-ai) | $124 | $324 | $549 | $1,149 |
 | [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $135 | $349 | $524 | $1,049 |
-| [Aida](https://aireceptionists.cc/receptionists/aida) | $350 | $350 | $350 | $350 |
 | [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $162 | $409 | ask | ask |
 | [VantaWeb](https://aireceptionists.cc/receptionists/vantaweb) | $168 | $414 | $660 | $1,275 |
+| [Aida](https://aireceptionists.cc/receptionists/aida) | $450 | $450 | $450 | $450 |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $185 | $450 | ask | ask |
 | [FetchDesk](https://aireceptionists.cc/receptionists/fetchdesk) | $500 | $500 | $500 | $1,000 |
 | [Local Call AI](https://aireceptionists.cc/receptionists/local-call-ai) | $315 | $525 | $735 | $1,260 |
@@ -89,11 +90,11 @@ For the calls you forward. Set your phone to forward only when nobody answers an
 
 **What happens when a month is busier than the plan?**
 
-Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. 7 of the 33 priced here have no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
+Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. 7 of the 34 priced here have no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
 
 **Is an AI receptionist cheaper than an answering service?**
 
-Usually. Where people answer, 300 calls of 3 minutes start at $1,124 (Signius Communications) a month on the prices 5 services publish, against $265 for the middle AI receptionist here. A person is still the better choice where callers are upset or no two conversations are alike.
+Usually. Where people answer, 300 calls of 3 minutes start at $1,124 (Signius Communications) a month on the prices 5 services publish, against $264 for the middle AI receptionist here. A person is still the better choice where callers are upset or no two conversations are alike.
 
 ---
 

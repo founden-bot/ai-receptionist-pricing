@@ -15,29 +15,29 @@
     ]
   },
   "phrase": "landscaping or lawn care company answering service",
-  "generatedOn": "2026-12-26",
+  "generatedOn": "2026-12-27",
   "readSpan": {
     "first": "2026-11-30",
-    "last": "2026-12-25"
+    "last": "2026-12-27"
   },
   "minutesPerCall": 3,
   "clinic": false,
   "baaCount": null,
-  "servingCount": 156,
-  "namedCount": 55,
+  "servingCount": 178,
+  "namedCount": 56,
   "groups": [
     {
       "key": "ai",
       "label": "AI receptionists",
       "short": "AI receptionist",
       "basis": "named",
-      "count": 39,
-      "servingCount": 100,
-      "namedCount": 39,
+      "count": 40,
+      "servingCount": 119,
+      "namedCount": 40,
       "at": [
         {
           "calls": 100,
-          "priced": 31,
+          "priced": 32,
           "median": 149,
           "perCall": 1.49,
           "lowest": [
@@ -63,9 +63,9 @@
         },
         {
           "calls": 300,
-          "priced": 30,
-          "median": 231,
-          "perCall": 0.77,
+          "priced": 31,
+          "median": 203,
+          "perCall": 0.68,
           "lowest": [
             {
               "slug": "ringready",
@@ -89,9 +89,9 @@
         },
         {
           "calls": 1000,
-          "priced": 25,
-          "median": 579,
-          "perCall": 0.58,
+          "priced": 26,
+          "median": 566,
+          "perCall": 0.57,
           "lowest": [
             {
               "slug": "ringready",
@@ -299,7 +299,7 @@
       "short": "Add-on",
       "basis": "named",
       "count": 6,
-      "servingCount": 35,
+      "servingCount": 38,
       "namedCount": 6,
       "at": [
         {
@@ -383,55 +383,55 @@
       ]
     }
   ],
-  "ratio300": 5.13,
+  "ratio300": 5.84,
   "features": [
     {
       "label": "State they book appointments",
-      "n": 37,
-      "of": 39,
+      "n": 38,
+      "of": 40,
       "pct": 95
     },
     {
       "label": "State they transfer a caller to a person live",
-      "n": 35,
-      "of": 39,
+      "n": 36,
+      "of": 40,
       "pct": 90
     },
     {
       "label": "State they text the caller",
-      "n": 37,
-      "of": 39,
+      "n": 38,
+      "of": 40,
       "pct": 95
     },
     {
       "label": "Let you keep your current number",
-      "n": 36,
-      "of": 39,
-      "pct": 92
+      "n": 37,
+      "of": 40,
+      "pct": 93
     },
     {
       "label": "Offer a free trial",
-      "n": 29,
-      "of": 39,
-      "pct": 74
+      "n": 30,
+      "of": 40,
+      "pct": 75
     },
     {
       "label": "State no setup fee",
-      "n": 19,
-      "of": 39,
-      "pct": 49
+      "n": 20,
+      "of": 40,
+      "pct": 50
     }
   ],
   "systems": [
     {
       "slug": "jobber",
       "name": "Jobber",
-      "vendors": 58
+      "vendors": 61
     },
     {
       "slug": "servicetitan",
       "name": "ServiceTitan",
-      "vendors": 57
+      "vendors": 58
     },
     {
       "slug": "housecall-pro",
@@ -521,6 +521,22 @@
       "checked": "2026-12-24"
     },
     {
+      "slug": "zinng",
+      "name": "Zinng",
+      "kind": "AI receptionist",
+      "namesTrade": true,
+      "cost": {
+        "100": 49,
+        "300": 133,
+        "1000": 419
+      },
+      "plan300": "Pro",
+      "trial": "7 days free",
+      "books": true,
+      "liveTransfer": true,
+      "checked": "2026-12-27"
+    },
+    {
       "slug": "callagentai",
       "name": "Call Agent AI",
       "kind": "AI receptionist",
@@ -598,7 +614,7 @@
       "trial": null,
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-08"
+      "checked": "2026-12-23"
     },
     {
       "slug": "upfirst",
@@ -627,22 +643,6 @@
         "1000": 398
       },
       "plan300": "Business PRO (C$149)",
-      "trial": "7 days free",
-      "books": true,
-      "liveTransfer": true,
-      "checked": "2026-12-24"
-    },
-    {
-      "slug": "while-you-work",
-      "name": "While You Work",
-      "kind": "AI receptionist",
-      "namesTrade": true,
-      "cost": {
-        "100": 88,
-        "300": 165,
-        "1000": 471
-      },
-      "plan300": "Business (£129 + VAT)",
       "trial": "7 days free",
       "books": true,
       "liveTransfer": true,
@@ -909,7 +909,7 @@
     "avgTicketUsd": 750,
     "bookedPerMonth": 12.9,
     "atRiskUsd": 9675,
-    "aiCoversIn": 0.31,
+    "aiCoversIn": 0.27,
     "liveCoversIn": 1.58,
     "whyCallsMiss": "Crews are behind mowers and equipment all day during spring and summer season when homeowners request quotes.",
     "calculator": "/missed-call-calculator/landscaping"
@@ -917,11 +917,11 @@
   "doi": "10.5281/zenodo.24715553",
   "page": "/for/landscaping",
   "findings": [
-    "At 300 calls a month (about 900 minutes), the median AI receptionist that names landscaping and lawn care companies on its own pages costs $231 ($0.77 a call); the median live answering service that names landscaping and lawn care companies on its own pages costs $1,185 ($3.95 a call), 5.1 times as much.",
+    "At 300 calls a month (about 900 minutes), the median AI receptionist that names landscaping and lawn care companies on its own pages costs $203 ($0.68 a call); the median live answering service that names landscaping and lawn care companies on its own pages costs $1,185 ($3.95 a call), 5.8 times as much.",
     "AI receptionists backed by human receptionists sit between the two: a median of $530 at 300 calls (7 priced).",
     "The lowest AI receptionist prices at 300 calls among those naming landscaping and lawn care companies: RingReady $39, Clara $40, Jodie $49.",
-    "95% of the 39 AI receptionists naming landscaping and lawn care companies state they book appointments, and 90% state they can put a caller through to a person live.",
-    "The systems the trade books into that the most services state they connect to: Jobber (58), ServiceTitan (57), Housecall Pro (53).",
+    "95% of the 40 AI receptionists naming landscaping and lawn care companies state they book appointments, and 90% state they can put a caller through to a person live.",
+    "The systems the trade books into that the most services state they connect to: Jobber (61), ServiceTitan (58), Housecall Pro (53).",
     "With the calculator's starting assumptions (a $750 landscaping project, 10 missed calls a week), missed calls carry about $9,675 a month; the median AI receptionist at 300 calls costs less than one landscaping project a month."
   ]
 }

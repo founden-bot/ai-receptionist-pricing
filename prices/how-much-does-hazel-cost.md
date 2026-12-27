@@ -26,7 +26,7 @@ What 300 calls a month cost at Hazel cannot be worked out from its pages. The 5 
 
 ### How much does Hazel cost a year?
 
-Hazel's lowest published plan, Starting plan, is $49 a month, $588 a year. These are its published prices carried over twelve months (hazelhere.com, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
+Hazel's lowest published plan, Starting plan, is $49 a month, or $588 a year. Prices from hazelhere.com, read Dec 24, 2026. Renewal prices can change.
 
 ### Does Hazel have a free trial?
 
@@ -50,7 +50,7 @@ Hazel names one trade on its own pages: schools.
 
 ### What are the alternatives to Hazel?
 
-147 other AI receptionists and answering services serve the same trades. Hazel alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+173 other AI receptionists and answering services serve the same trades. Hazel alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

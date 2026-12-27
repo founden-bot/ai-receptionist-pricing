@@ -1,6 +1,6 @@
 # How much does Voka AI cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Voka AI is an AI receptionist. Its lowest published plan is $19 a month, and an extra minute on it costs $0.45. 300 calls a month of about 3 minutes come to $203 a month on its published prices. Billed on top: Booking into Square Appointments or Acuity is a $19.99 a month add-on, Google Calendar or Calendly $9.99. Read on vokaai.com, Dec 24, 2026.
+**Short answer.** Voka AI is an AI receptionist. Its lowest published plan is $19 a month. An extra minute costs $0.45. 300 calls a month of about 3 minutes each come to $203 a month on Value before extras. Billed on top: Booking into Square Appointments or Acuity is a $19.99 a month add-on, Google Calendar or Calendly $9.99. Read on vokaai.com, Dec 24, 2026.
 
 ## Every plan
 
@@ -40,7 +40,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Voka AI cost a year?
 
-Voka AI's lowest published plan, PAYG, is $19 a month, $228 a year. At 300 calls a month of about 3 minutes it comes to $203 a month, $2,436 a year. These are its published prices carried over twelve months (vokaai.com, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
+Voka AI's lowest published plan, PAYG, is $19 a month, or $228 a year. For 300 calls a month of 3 minutes each, Value costs $203 a month, or $2,436 for twelve months at the same usage before extras. Prices from vokaai.com, read Dec 24, 2026. Renewal prices can change.
 
 ### Has Voka AI raised its prices?
 
@@ -48,7 +48,7 @@ No. Its lowest price is $19 a month (plus $0.45 a minute), as on a copy of its p
 
 ### Is Voka AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Voka AI that costs least at that volume comes to $203 a month on its published prices. Of the 95 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 40 cost less (the lowest, RingReady, $39) and 55 cost more. Across every kind of product for the same trades, 59 of 141 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Voka AI](https://aireceptionists.cc/receptionists/voka-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Voka AI that costs least at that volume comes to $203 a month on its published prices. Of the 102 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 48 cost less (the lowest, Caddy, $19.99) and 54 cost more. Across every kind of product for the same trades, 70 of 152 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Voka AI](https://aireceptionists.cc/receptionists/voka-ai/alternatives).
 
 ### Is Voka AI or My AI Front Desk cheaper?
 
@@ -80,7 +80,7 @@ Voka AI names 25 trades on its own pages: med spas, HVAC contractors, plumbers, 
 
 ### What are the alternatives to Voka AI?
 
-235 other AI receptionists and answering services serve the same trades or any small business. Voka AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+265 other AI receptionists and answering services serve the same trades or any small business. Voka AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

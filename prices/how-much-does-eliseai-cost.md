@@ -1,6 +1,6 @@
 # How much does EliseAI cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** EliseAI is an AI receptionist. It does not publish its prices. Read on eliseai.com, Dec 24, 2026.
+**Short answer.** EliseAI is an AI receptionist. Ask the vendor for a quote at your call volume. Read on eliseai.com, Dec 24, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -22,7 +22,7 @@ The pages of EliseAI we read do not mention a free trial; it sells through a dem
 
 ### Is EliseAI HIPAA compliant?
 
-EliseAI calls itself HIPAA compliant, but the pages we read do not say it signs a business associate agreement (BAA). As we read it: "HIPAA Compliant". Ask for the BAA in writing, and which plan it comes with, before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+EliseAI says on its own pages that it signs a business associate agreement (BAA). As we read it: "EliseAI is HIPAA compliant and handles PHI under business associate agreements with providers". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### What does EliseAI integrate with?
 
@@ -34,7 +34,7 @@ EliseAI names 2 trades on its own pages: medical practices and property managers
 
 ### What are the alternatives to EliseAI?
 
-176 other AI receptionists and answering services serve the same trades. EliseAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+208 other AI receptionists and answering services serve the same trades. EliseAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

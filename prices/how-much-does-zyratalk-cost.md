@@ -1,6 +1,6 @@
 # How much does ZyraTalk cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** ZyraTalk is an AI receptionist. It does not publish its prices. Read on zyratalk.com, Dec 24, 2026.
+**Short answer.** ZyraTalk is an AI receptionist. Ask the vendor for a quote at your call volume. Read on zyratalk.com, Dec 24, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -15,6 +15,10 @@ What 300 calls a month cost at ZyraTalk cannot be worked out from its pages. The
 | [Sameday AI](https://aireceptionists.cc/receptionists/sameday-ai) | $789 | ServiceTitan, Housecall Pro, Service Fusion |
 
 ## More about ZyraTalk
+
+### Can I cancel ZyraTalk?
+
+The first contract runs two months, then goes on month by month. To stop the monthly charge, write to ZyraTalk at least 15 days before the next billing date.
 
 ### Does ZyraTalk have a free trial?
 
@@ -34,7 +38,7 @@ ZyraTalk names 9 trades on its own pages: HVAC contractors, plumbers, electricia
 
 ### What are the alternatives to ZyraTalk?
 
-189 other AI receptionists and answering services serve the same trades. ZyraTalk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+215 other AI receptionists and answering services serve the same trades. ZyraTalk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

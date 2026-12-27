@@ -1,6 +1,6 @@
 # How much does Lindy cost? Every published plan (December 2026)
 
-**Short answer.** Lindy is an AI receptionist. Its lowest published plan is $50 a month. Read on lindy.ai, Dec 8, 2026.
+**Short answer.** Lindy is an AI receptionist. Its lowest published plan is $49.99 a month. Read on lindy.ai, Dec 8, 2026.
 
 ## Every plan
 
@@ -20,8 +20,8 @@ What 300 calls a month cost at Lindy cannot be worked out from its pages. The 5 
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Clio, JobNimbus, Jobber, Google Calendar |
-| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, Clio, HubSpot, Jobber |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | JobNimbus, Jobber, Google Calendar, Microsoft Outlook |
+| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, HubSpot, Jobber, Workiz |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Calendly, Google Calendar, Jobber, JobNimbus |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Google Calendar, Calendly, Cal.com, Zoho CRM |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Google Calendar, Microsoft Outlook, Calendly, Jobber |
@@ -30,11 +30,11 @@ What 300 calls a month cost at Lindy cannot be worked out from its pages. The 5 
 
 ### How much does Lindy cost a year?
 
-Lindy's lowest published plan, Team, is $50 a month, $600 a year. These are its published prices carried over twelve months (lindy.ai, read Dec 8, 2026); a plan change, an overage or a renewal price can change them.
+Lindy's lowest published plan, Team, is $49.99 a month, or $599.88 a year. Prices from lindy.ai, read Dec 8, 2026. Renewal prices can change.
 
 ### Does Lindy have a free trial?
 
-Yes: Lindy states a 7-day free trial, and its plans then start at $50 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Yes: Lindy states a 7-day free trial, and its plans then start at $49.99 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
 ### Is Lindy HIPAA compliant?
 
@@ -50,7 +50,7 @@ Lindy sells to any small business and names no trade in particular.
 
 ### What are the alternatives to Lindy?
 
-145 other AI receptionists and answering services serve the same trades or any small business. Lindy alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+171 other AI receptionists and answering services serve the same trades or any small business. Lindy alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

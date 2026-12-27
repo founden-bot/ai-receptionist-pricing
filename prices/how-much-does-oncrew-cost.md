@@ -1,6 +1,6 @@
 # How much does OnCrew cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** OnCrew is an AI receptionist. Its lowest published plan is $49 a month with 250 minutes, and an extra minute on it costs $0.49. 300 calls a month of about 3 minutes come to $149 a month on its published prices. Read on oncrew.ai, Dec 24, 2026.
+**Short answer.** OnCrew is an AI receptionist. Its lowest published plan is $49 a month with 250 minutes. An extra minute costs $0.49. 300 calls a month of about 3 minutes each come to $149 a month on Pro. Read on oncrew.ai, Dec 24, 2026.
 
 ## Every plan
 
@@ -38,7 +38,15 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does OnCrew cost a year?
 
-OnCrew's lowest published plan, Starter, is $49 a month, $588 a year; billed annually it is $41 a month, $492 a year. At 300 calls a month of about 3 minutes it comes to $149 a month, $1,788 a year. These are its published prices carried over twelve months (oncrew.ai, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
+OnCrew's lowest published plan, Starter, is $49 a month, or $588 a year. With annual billing it is $41 a month, or $492 a year. For 300 calls a month of 3 minutes each, Pro costs $149 a month, or $1,788 for twelve months at the same usage. Prices from oncrew.ai, read Dec 24, 2026. Renewal prices can change.
+
+### Can I cancel OnCrew?
+
+Plans run month to month, with no contract and no cancellation fee.
+
+### How long does OnCrew take to set up?
+
+OnCrew says setting up the line yourself takes about 2 minutes.
 
 ### Has OnCrew raised its prices?
 
@@ -46,7 +54,7 @@ Its plans changed. The prices have not moved, but it counted calls until the sum
 
 ### Is OnCrew cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of OnCrew that costs least at that volume comes to $149 a month on its published prices. Of the 80 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 10 cost less (the lowest, RingReady, $39) 3 the same, and 67 cost more. Across every kind of product for the same trades, 23 of 124 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than OnCrew](https://aireceptionists.cc/receptionists/oncrew/alternatives).
+At 300 calls a month of about 3 minutes, the plan of OnCrew that costs least at that volume comes to $149 a month on its published prices. Of the 87 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 16 cost less (the lowest, Caddy, $19.99) 3 the same, and 68 cost more. Across every kind of product for the same trades, 31 of 135 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than OnCrew](https://aireceptionists.cc/receptionists/oncrew/alternatives).
 
 ### Is OnCrew or CallSetter AI cheaper?
 
@@ -54,11 +62,11 @@ At 300 calls a month of about 3 minutes, OnCrew costs less: $149 a month against
 
 ### Is OnCrew or Marlie AI cheaper?
 
-At 300 calls a month of about 3 minutes, OnCrew costs less: $149 a month against $199 for Marlie AI, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [Marlie AI vs OnCrew, side by side](https://aireceptionists.cc/compare/marlie-ai-vs-oncrew).
+At 300 calls a month of about 3 minutes, OnCrew costs less: $149 a month against $199 for Marlie AI, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [Marlie AI vs OnCrew, side by side](https://aireceptionists.cc/compare/marlie-ai-vs-oncrew).
 
 ### Does OnCrew have a promo code or discount?
 
-OnCrew gives a new customer who signs up through our link 14-day free trial (no credit card required) + first overage month free, as its own terms state. No code is needed: the offer comes with the link. We do not test offers at checkout, so check that it shows before you pay. [OnCrew discount: the terms, and what you pay after it](https://aireceptionists.cc/receptionists/oncrew/promo-code).
+OnCrew gives a new customer who signs up through our link 50% off your first monthly bill ($24.50 Starter, $74.50 Pro, or $174.50 Business), 14-day no-card trial, and first overage month free (new OnCrew shops on monthly plans; annual plans already include 2 months free), as its own terms state. No code is needed: the offer comes with the link. We do not test offers at checkout, so check that it shows before you pay. [OnCrew discount: the terms, and what you pay after it](https://aireceptionists.cc/receptionists/oncrew/promo-code).
 
 ### Does OnCrew have a free trial?
 
@@ -86,7 +94,7 @@ OnCrew names 15 trades on its own pages: HVAC contractors, plumbers, electrician
 
 ### What are the alternatives to OnCrew?
 
-186 other AI receptionists and answering services serve the same trades or any small business. OnCrew alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+213 other AI receptionists and answering services serve the same trades or any small business. OnCrew alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

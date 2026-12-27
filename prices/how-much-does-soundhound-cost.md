@@ -1,6 +1,6 @@
 # How much does SoundHound Smart Answering cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** SoundHound Smart Answering is an AI receptionist. It does not publish its prices. Read on soundhound.com, Dec 8, 2026.
+**Short answer.** SoundHound Smart Answering is an AI receptionist. Ask the vendor for a quote at your call volume. Read on soundhound.com, Dec 8, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -34,7 +34,7 @@ SoundHound Smart Answering names 3 trades on its own pages: medical practices, r
 
 ### What are the alternatives to SoundHound Smart Answering?
 
-189 other AI receptionists and answering services serve the same trades or any small business. SoundHound Smart Answering alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+221 other AI receptionists and answering services serve the same trades or any small business. SoundHound Smart Answering alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

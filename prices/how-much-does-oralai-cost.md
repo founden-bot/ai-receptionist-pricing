@@ -1,6 +1,6 @@
 # How much does OralAI cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** OralAI is an AI receptionist. It does not publish its prices. Read on oralai.com, Dec 24, 2026.
+**Short answer.** OralAI is an AI receptionist. Ask the vendor for a quote at your call volume. Read on oralai.com, Dec 24, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -38,7 +38,7 @@ OralAI names one trade on its own pages: dental offices.
 
 ### What are the alternatives to OralAI?
 
-166 other AI receptionists and answering services serve the same trades. OralAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+198 other AI receptionists and answering services serve the same trades. OralAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

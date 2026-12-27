@@ -1,6 +1,6 @@
 # How much does Ringmere cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Ringmere is an AI receptionist. Its lowest published plan is $63 a month with 150 minutes, and an extra minute on it costs $0.32. 300 calls a month of about 3 minutes come to $303 a month on its published prices. Billed on top: Billed in pounds: £49, £99 and £249 a month, plus VAT. The dollar figures use the European Central Bank rate of December 23, 2026. Read on ringmere.com, Dec 24, 2026.
+**Short answer.** Ringmere is an AI receptionist. Its lowest published plan is $63 a month with 150 minutes. An extra minute costs $0.32. 300 calls a month of about 3 minutes each come to $303 a month on Starter (£49 + VAT) before extras. Billed on top: Billed in pounds: £49, £99 and £249 a month, plus VAT. The dollar figures use the European Central Bank rate of December 23, 2026. Read on ringmere.com, Dec 24, 2026.
 
 ## Every plan
 
@@ -38,15 +38,15 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Ringmere cost a year?
 
-Ringmere's lowest published plan, Starter (£49 + VAT), is $63 a month, $756 a year. At 300 calls a month of about 3 minutes it comes to $303 a month, $3,636 a year. These are its published prices carried over twelve months (ringmere.com, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
+Ringmere's lowest published plan, Starter (£49 + VAT), is $63 a month, or $756 a year. For 300 calls a month of 3 minutes each, Starter (£49 + VAT) costs $303 a month, or $3,636 for twelve months at the same usage before extras. Prices from ringmere.com, read Dec 24, 2026. Renewal prices can change.
 
 ### Is Ringmere cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Ringmere that costs least at that volume comes to $303 a month on its published prices. Of the 93 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 59 cost less (the lowest, RingReady, $39) and 34 cost more. Across every kind of product for the same trades, 87 of 138 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Ringmere](https://aireceptionists.cc/receptionists/ringmere/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Ringmere that costs least at that volume comes to $303 a month on its published prices. Of the 101 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 66 cost less (the lowest, Caddy, $19.99) and 35 cost more. Across every kind of product for the same trades, 97 of 150 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Ringmere](https://aireceptionists.cc/receptionists/ringmere/alternatives).
 
 ### Is Ringmere or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Ringmere costs less: $303 a month against $409 for Frontivo.io, on their published prices (read Dec 24, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs Ringmere, side by side](https://aireceptionists.cc/compare/frontivo-vs-ringmere).
+At 300 calls a month of about 3 minutes, Ringmere costs less: $303 a month against $409 for Frontivo.io, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [Frontivo.io vs Ringmere, side by side](https://aireceptionists.cc/compare/frontivo-vs-ringmere).
 
 ### Is Ringmere or My AI Front Desk cheaper?
 
@@ -74,7 +74,7 @@ Ringmere names 17 trades on its own pages: dental offices, medical practices, me
 
 ### What are the alternatives to Ringmere?
 
-234 other AI receptionists and answering services serve the same trades or any small business. Ringmere alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+270 other AI receptionists and answering services serve the same trades or any small business. Ringmere alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

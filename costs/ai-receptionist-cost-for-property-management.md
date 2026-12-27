@@ -1,17 +1,17 @@
 # What does an AI receptionist cost a property management company? (December 2026)
 
-An AI receptionist costs a property management company from $39 a month (RingReady) for 300 calls of about 3 minutes, and the middle of 47 published bills is $199. For 100 calls it starts at $30 (SkipCalls) and for 500 and 1,000 calls at $39 (RingReady). For 300 calls on a plan that connects directly to AppFolio it starts at $199 (Property Answer AI), to Buildium at $199 (Marlie AI) and to Yardi at $199 (Property Answer AI). A plan that also books, puts urgent calls through and texts the caller starts at $50 (SkipCalls).
+An AI receptionist costs a property management company from $39 a month (RingReady) for 300 calls of about 3 minutes, and the middle of 48 published bills is $199. For 100 calls it starts at $30 (SkipCalls) and for 500 and 1,000 calls at $39 (RingReady). For 300 calls on a plan that connects directly to AppFolio it starts at $199 (Property Answer AI), to Buildium at $199 (Marlie AI) and to Yardi at $199 (Property Answer AI). A plan that also books, puts urgent calls through and texts the caller starts at $50 (SkipCalls).
 
 ## By number of calls
 
 | Calls a month | Lowest bill | At | Middle bill | Bills published |
 | ---: | ---: | --- | ---: | ---: |
-| 100 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $114 | 47 |
-| 200 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $189 | 47 |
-| 300 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $199 | 47 |
-| 500 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $300 | 43 |
-| 1,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $566 | 38 |
-| 2,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $1,226 | 37 |
+| 100 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $115 | 48 |
+| 200 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $186 | 48 |
+| 300 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $199 | 48 |
+| 500 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $300 | 44 |
+| 1,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $566 | 40 |
+| 2,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $1,226 | 39 |
 
 A plan marked * prints no number of calls it stops at; its terms may still limit unusual use.
 
@@ -19,12 +19,12 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 
 | The plan | Lowest at 300 calls | Lowest at 1,000 calls | To choose from |
 | --- | --- | --- | ---: |
-| Books the appointment | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 45 |
-| Puts urgent calls through to you | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 43 |
-| Texts the caller | $39 (RingReady) | $39 (RingReady) | 45 |
-| All three on one plan | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 40 |
+| Books the appointment | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 47 |
+| Puts urgent calls through to you | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 45 |
+| Texts the caller | $39 (RingReady) | $39 (RingReady) | 47 |
+| All three on one plan | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 42 |
 | Answers in Spanish | $39 (RingReady) | $39 (RingReady) | 35 |
-| Prints how much use is included | $49 (Jodie) | $49 (Jodie) | 40 |
+| Prints how much use is included | $49 (Jodie) | $49 (Jodie) | 42 |
 
 ## The software property managers use
 
@@ -42,6 +42,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | $49 | $49 | $49 |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $30 | $50 | $224 | $509 |
 | [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $69 | $69 | ask | ask |
+| [Balaay](https://aireceptionists.cc/receptionists/balaay) | $37 | $79 | $129 | $229 |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $49 | $89 | $149 | $297 |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | $90 | $90 | $90 |
 | [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | $99 | $99 | $99 |
@@ -74,6 +75,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [Mitra](https://aireceptionists.cc/receptionists/mitra) | at most $90 | at most $300 | at most $300 | ask |
 | [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $145 | $345 | $545 | $550 |
 | [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $135 | $349 | $524 | $1,049 |
+| [Johnni AI](https://aireceptionists.cc/receptionists/johnni-ai) | $170 | $365 | $527 | $917 |
 | [MairyAI](https://aireceptionists.cc/receptionists/mairyai) | $199 | $379 | $499 | $1,099 |
 | [SEEB AI](https://aireceptionists.cc/receptionists/seeb-ai) | $195 | $395 | $595 | $995 |
 | [Evoriqa](https://aireceptionists.cc/receptionists/evoriqa) | $99 | $399 | $399 | ask |
@@ -102,7 +104,7 @@ For the calls you forward. Set your phone to forward only when nobody answers an
 
 **What happens when a month is busier than the plan?**
 
-Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. 9 of the 47 priced here have no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
+Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. 8 of the 48 priced here have no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
 
 **Is an AI receptionist cheaper than an answering service?**
 

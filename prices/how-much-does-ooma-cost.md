@@ -1,6 +1,6 @@
 # How much does Ooma AI Receptionist cost? Every published plan (December 2026)
 
-**Short answer.** Ooma AI Receptionist is a business phone system with an AI receptionist add-on. Its lowest published plan is $35 a month with 40 minutes. Read on ooma.com, Dec 1, 2026.
+**Short answer.** Ooma AI Receptionist is a business phone system with an AI receptionist add-on. Its lowest published plan is $34.94 a month with 40 minutes. Read on ooma.com, Dec 1, 2026.
 
 ## Every plan
 
@@ -30,11 +30,15 @@ What 300 calls a month cost at Ooma AI Receptionist cannot be worked out from it
 
 ### Does Ooma Office have an AI receptionist?
 
-Yes: Ooma AI Receptionist. The AI Receptionist answers, routes and books calls. The AI Answering Service picks up the calls you miss. Both are added to an Ooma Office plan. Price: its simpler AI Answering Service starts at $14.99 a month with 40 minutes. The AI Receptionist is quoted by its sales team. [The same answer for 103 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Ooma AI Receptionist. The AI Receptionist answers, routes and books calls. The AI Answering Service picks up the calls you miss. Both are added to an Ooma Office plan. Price: its simpler AI Answering Service starts at $14.99 a month with 40 minutes. The AI Receptionist is quoted by its sales team. [The same answer for 110 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Ooma AI Receptionist cost a year?
 
-Ooma AI Receptionist's lowest published plan, AI Answering Service (add-on, up to 40 minutes), is $35 a month, $419 a year. These are its published prices carried over twelve months (ooma.com, read Dec 1, 2026); a plan change, an overage or a renewal price can change them.
+Ooma AI Receptionist's lowest published plan, AI Answering Service (add-on, up to 40 minutes), is $34.94 a month, or $419.28 a year. Prices from ooma.com, read Dec 1, 2026. Renewal prices can change.
+
+### What do customers say about Ooma AI Receptionist?
+
+Its app has 4.9 of 5 from 9,962 ratings on Apple's App Store. Of the 57 written App Store reviews we read (Mar 2025 to Dec 2026), the praise that comes back: price is affordable or good value (10); support staff are helpful (8); service works reliably, some say for years (7). The complaints that come back: calls drop, sometimes often (11); app crashes, freezes or glitches (9); incoming calls are missed or cannot be answered (7). The reviews are of the whole app, not of its AI receptionist alone.
 
 ### Does Ooma AI Receptionist have a free trial?
 
@@ -58,7 +62,7 @@ Ooma AI Receptionist names 2 trades on its own pages: medical practices and prop
 
 ### What are the alternatives to Ooma AI Receptionist?
 
-176 other AI receptionists and answering services serve the same trades or any small business. Ooma AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+208 other AI receptionists and answering services serve the same trades or any small business. Ooma AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

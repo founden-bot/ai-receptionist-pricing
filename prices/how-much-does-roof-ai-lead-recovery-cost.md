@@ -1,6 +1,6 @@
 # How much does Roof AI Lead Recovery cost? Every published plan (December 2026)
 
-**Short answer.** Roof AI Lead Recovery is an AI receptionist. Its lowest published plan is $199 a month with 75 calls. Read on roofaileadrecovery.com, Dec 17, 2026.
+**Short answer.** Roof AI Lead Recovery is an AI receptionist. Its lowest published plan is $199 a month with 75 calls. Read on roofaileadrecovery.com, Dec 23, 2026.
 
 ## Every plan
 
@@ -9,7 +9,7 @@
 | Founding Rate (first 10 customers, locked 12 months) | $199 | 75 calls | Not stated |
 | Standard | $299 | 75 calls | Not stated |
 
-Prices read on [its own page](https://www.roofaileadrecovery.com/), 2026-12-17.
+Prices read on [its own page](https://www.roofaileadrecovery.com/), 2026-12-23.
 
 ## Closest ones with a price you can work out
 
@@ -21,17 +21,25 @@ What 300 calls a month cost at Roof AI Lead Recovery cannot be worked out from i
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | None of the same |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | None of the same |
-| [EverAnswer](https://aireceptionists.cc/receptionists/everanswer) | $99 | None of the same |
+| [Balaay](https://aireceptionists.cc/receptionists/balaay) | $79 | None of the same |
 
 ## More about Roof AI Lead Recovery
 
 ### How much does Roof AI Lead Recovery cost a year?
 
-Roof AI Lead Recovery's lowest published plan, Founding Rate (first 10 customers, locked 12 months), is $199 a month, $2,388 a year. These are its published prices carried over twelve months (roofaileadrecovery.com, read Dec 17, 2026); a plan change, an overage or a renewal price can change them.
+Roof AI Lead Recovery's lowest published plan, Founding Rate (first 10 customers, locked 12 months), is $199 a month, or $2,388 a year. Prices from roofaileadrecovery.com, read Dec 23, 2026. Renewal prices can change.
+
+### Can I cancel Roof AI Lead Recovery?
+
+If you do not cancel within the 14 days, monthly billing starts at the rate you authorized.
+
+### How long does Roof AI Lead Recovery take to set up?
+
+A specialist sets up your roofing workflow with you in about 15 minutes, then you run a live test call.
 
 ### Does Roof AI Lead Recovery have a promo code or discount?
 
-Roof AI Lead Recovery publishes no promo code, and we never guess one. What every new customer gets is a 14-day free trial, in its pricing page's words: "Free missed-call audit; free 14-day trial (up to 40 recovered calls). A card authorization reserves the pilot and nothing is due at reservation; unless you cancel before the 14 full days elapse, monthly billing begins at the rate you authorized. The 14 days begin after setup and a successful live test. A trial-end report is built from the trial's real recovered calls." (roofaileadrecovery.com, read Dec 17, 2026). [Roof AI Lead Recovery promo code and 14-day free trial](https://aireceptionists.cc/receptionists/roof-ai-lead-recovery/promo-code).
+Roof AI Lead Recovery publishes no promo code, and we never guess one. What every new customer gets is a 14-day free trial, in its pricing page's words: "Free missed-call audit; free 14-day trial (up to 40 recovered calls). A card authorization reserves the pilot and nothing is due at reservation; unless you cancel before the 14 full days elapse, monthly billing begins at the rate you authorized. The 14 days begin after setup and a successful live test. A trial-end report is built from the trial's real recovered calls." (roofaileadrecovery.com, read Dec 23, 2026). [Roof AI Lead Recovery promo code and 14-day free trial](https://aireceptionists.cc/receptionists/roof-ai-lead-recovery/promo-code).
 
 ### Does Roof AI Lead Recovery have a free trial?
 
@@ -51,7 +59,7 @@ Roof AI Lead Recovery names one trade on its own pages: roofers.
 
 ### What are the alternatives to Roof AI Lead Recovery?
 
-167 other AI receptionists and answering services serve the same trades. Roof AI Lead Recovery alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+194 other AI receptionists and answering services serve the same trades. Roof AI Lead Recovery alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

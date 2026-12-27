@@ -1,6 +1,6 @@
 # How much does VoiceController cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** VoiceController is an AI receptionist. Its lowest published plan is $89 a month billed annually with 100 minutes, and an extra minute on it costs $0.50. 300 calls a month of about 3 minutes come to $359 a month on its published prices. Read on voicecontroller.ai, Dec 24, 2026.
+**Short answer.** VoiceController is an AI receptionist. Its lowest published plan is $89 a month on an annual plan with 100 minutes. An extra minute costs $0.50. 300 calls a month of about 3 minutes each come to $359 a month on Grow. Read on voicecontroller.ai, Dec 24, 2026.
 
 ## Every plan
 
@@ -19,9 +19,13 @@ Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fe
 
 | Calls a month | The bill | How |
 | ---: | ---: | --- |
-| 100 | $134 | Book: $134 a month (300 minutes included) |
-| 300 | $359 | Grow: $359 a month (900 minutes included) |
-| 600 | $809 | Grow: $359 a month with 900 minutes included, plus 900 extra minutes at $0.50 |
+| 100 | $134 | Book: $134 a month (300 minutes included) (billed annually) |
+| 300 | $359 | Grow: $359 a month (900 minutes included) (billed annually) |
+| 600 | $809 | Grow: $359 a month with 900 minutes included, plus 900 extra minutes at $0.50 (billed annually) |
+
+## What costs more
+
+- Connecting to Autura: on a plan or add-on without a published price ("Shop Management integration Add-on", [source](https://voicecontroller.ai/pricing)).
 
 ## Closest ones that cost less for the same month
 
@@ -39,11 +43,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does VoiceController cost a year?
 
-VoiceController's lowest published plan, Starter, is $89 a month billed annually, $1,068 a year. At 300 calls a month of about 3 minutes it comes to $359 a month, $4,308 a year. These are its published prices carried over twelve months (voicecontroller.ai, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
+VoiceController's lowest published plan, Starter, is $89 a month on an annual plan, or $1,068 a year. For 300 calls a month of 3 minutes each, Grow costs $359 a month, or $4,308 for twelve months at the same usage. Prices from voicecontroller.ai, read Dec 24, 2026. Renewal prices can change.
 
 ### Is VoiceController cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of VoiceController that costs least at that volume comes to $359 a month on its published prices. Of the 79 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 57 cost less (the lowest, RingReady, $39) 1 the same, and 21 cost more. Across every kind of product for the same trades, 86 of 122 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VoiceController](https://aireceptionists.cc/receptionists/voicecontroller/alternatives).
+At 300 calls a month of about 3 minutes, the plan of VoiceController that costs least at that volume comes to $359 a month on its published prices. Of the 86 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 65 cost less (the lowest, Caddy, $19.99) 1 the same, and 20 cost more. Across every kind of product for the same trades, 97 of 133 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VoiceController](https://aireceptionists.cc/receptionists/voicecontroller/alternatives).
 
 ### Is VoiceController or Dialzara cheaper?
 
@@ -51,7 +55,7 @@ At 300 calls a month of about 3 minutes, Dialzara costs less: $349 a month again
 
 ### Is VoiceController or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, VoiceController costs less: $359 a month against $409 for Frontivo.io, on their published prices (read Dec 24, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs VoiceController, side by side](https://aireceptionists.cc/compare/frontivo-vs-voicecontroller).
+At 300 calls a month of about 3 minutes, VoiceController costs less: $359 a month against $409 for Frontivo.io, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [Frontivo.io vs VoiceController, side by side](https://aireceptionists.cc/compare/frontivo-vs-voicecontroller).
 
 ### Does VoiceController have a free trial?
 
@@ -67,7 +71,7 @@ The pages of VoiceController we read say nothing about HIPAA or a business assoc
 
 ### What does VoiceController integrate with?
 
-VoiceController says it connects to Tekmetric, Mitchell 1, Shopmonkey, ShopController, Autura, AutoOps, Cinch, Google Calendar, Microsoft Outlook, Zapier, AMP Memberships, ShopKey, according to its own pages (read Dec 24, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+VoiceController says it connects to Tekmetric, Mitchell 1, Shopmonkey, ShopController, AutoOps, Cinch, Google Calendar, Microsoft Outlook, Zapier, AMP Memberships, ShopKey, Autura, according to its own pages (read Dec 24, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is VoiceController for?
 
@@ -75,7 +79,7 @@ VoiceController names 6 trades on its own pages: HVAC contractors, plumbers, tow
 
 ### What are the alternatives to VoiceController?
 
-188 other AI receptionists and answering services serve the same trades. VoiceController alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+215 other AI receptionists and answering services serve the same trades. VoiceController alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

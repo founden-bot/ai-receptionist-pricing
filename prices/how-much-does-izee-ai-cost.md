@@ -1,6 +1,6 @@
 # How much does iZee AI cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** iZee AI is an AI receptionist. Its lowest published plan is $49 a month with 100 minutes. 300 calls a month of about 3 minutes come to $324 a month on its published prices. Read on izee.ai, Dec 21, 2026.
+**Short answer.** iZee AI is an AI receptionist. Its lowest published plan is $49 a month with 400 credits. 300 calls a month of about 3 minutes each come to $324 a month on Scale. Read on izee.ai, Dec 21, 2026.
 
 ## Every plan
 
@@ -39,19 +39,19 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does iZee AI cost a year?
 
-iZee AI's lowest published plan, Starter, is $49 a month, $588 a year; billed annually it is $41 a month, $490 a year. At 300 calls a month of about 3 minutes it comes to $324 a month, $3,888 a year. These are its published prices carried over twelve months (izee.ai, read Dec 21, 2026); a plan change, an overage or a renewal price can change them.
+iZee AI's lowest published plan, Starter, is $49 a month, or $588 a year. With annual billing it is $40.83 a month, or $489.96 a year. For 300 calls a month of 3 minutes each, Scale costs $324 a month, or $3,888 for twelve months at the same usage. Prices from izee.ai, read Dec 21, 2026. Renewal prices can change.
 
 ### Is iZee AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of iZee AI that costs least at that volume comes to $324 a month on its published prices. Of the 90 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 55 cost less (the lowest, RingReady, $39) and 35 cost more. Across every kind of product for the same trades, 85 of 137 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than iZee AI](https://aireceptionists.cc/receptionists/izee-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of iZee AI that costs least at that volume comes to $324 a month on its published prices. Of the 97 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 62 cost less (the lowest, Caddy, $19.99) and 35 cost more. Across every kind of product for the same trades, 95 of 148 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than iZee AI](https://aireceptionists.cc/receptionists/izee-ai/alternatives).
 
 ### Is iZee AI or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, iZee AI costs less: $324 a month against $633 for AgentZap, on their published prices (read Dec 21, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs iZee AI, side by side](https://aireceptionists.cc/compare/agentzap-vs-izee-ai).
+At 300 calls a month of about 3 minutes, iZee AI costs less: $324 a month against $632.50 for AgentZap, on their published prices (read Dec 21, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs iZee AI, side by side](https://aireceptionists.cc/compare/agentzap-vs-izee-ai).
 
 ### Is iZee AI or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, iZee AI costs less: $324 a month against $409 for Frontivo.io, on their published prices (read Dec 21, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs iZee AI, side by side](https://aireceptionists.cc/compare/frontivo-vs-izee-ai).
+At 300 calls a month of about 3 minutes, iZee AI costs less: $324 a month against $409 for Frontivo.io, on their published prices (read Dec 21, 2026 and Dec 23, 2026). At another volume the order can change. [Frontivo.io vs iZee AI, side by side](https://aireceptionists.cc/compare/frontivo-vs-izee-ai).
 
 ### Does iZee AI have a free trial?
 
@@ -75,7 +75,7 @@ iZee AI names 14 trades on its own pages: dental offices, med spas, HVAC contrac
 
 ### What are the alternatives to iZee AI?
 
-223 other AI receptionists and answering services serve the same trades or any small business. iZee AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+258 other AI receptionists and answering services serve the same trades or any small business. iZee AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -1,6 +1,6 @@
-# AI receptionists that work with Eaglesoft: 24 compared by monthly bill (December 2026)
+# AI receptionists that work with Eaglesoft: 27 compared by monthly bill (December 2026)
 
-**Short answer.** 24 AI receptionists and answering services say on their own pages that they connect to Eaglesoft, 10 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Dentina](https://aireceptionists.cc/receptionists/dentina) ($299), [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) ($350) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), each on a plan that includes the connection.
+**Short answer.** 27 AI receptionists and answering services say on their own pages that they connect to Eaglesoft, 13 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Dentina](https://aireceptionists.cc/receptionists/dentina) ($299), [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) ($350) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), each on a plan that includes the connection.
 
 ## What each says about Eaglesoft
 
@@ -13,9 +13,12 @@
 | [Adit](https://aireceptionists.cc/receptionists/adit) | Quote only | Direct | "Adit has developed custom, direct integrations with each of the below EHRs/PMS" ([source](https://adit.com/integrations)) |
 | [Elva AI](https://aireceptionists.cc/receptionists/elva-ai) | Quote only | Direct | "Elva connects to the Eaglesoft server in your office, and the Elva team handles that setup for you." ([source](https://www.elva.ai/integrations/)) |
 | [KickCall](https://aireceptionists.cc/receptionists/kickcall) | Quote only | Direct | "AI Receptionist for Eaglesoft PMS Users" ([source](https://www.kickcall.ai/integrations/eaglesoft)) |
+| [Mango Voice](https://aireceptionists.cc/receptionists/mango-voice) | Quote only | Direct | "Mango Voice integrates with Eaglesoft to provide caller context and automatic call logging in your Patterson practice management system." ([source](https://mangovoice.com/partners)) |
 | [Open.cx](https://aireceptionists.cc/receptionists/open-cx) | Quote only | Direct | "Native Eaglesoft integration" ([source](https://www.open.cx/integrations)) |
 | [OpenCall.ai](https://aireceptionists.cc/receptionists/opencall-ai) | Quote only | Direct | "Books procedures based on insurance availability, processes treatment plan presentations, and collects deposits." ([source](https://opencall.ai)) |
+| [Peerlogic](https://aireceptionists.cc/receptionists/peerlogic) | Quote only | Direct | "Native integrations with leading systems like Dentrix, Opendental, Denticon, Eaglesoft, Daysmart and more." ([source](https://www.peerlogic.com/integrations)) |
 | [Rondah](https://aireceptionists.cc/receptionists/rondah) | Quote only | Direct | "Our integrations directory lists ABELDent, athenahealth, CareStack, Cloud 9, Curve, Denticon, Dentitek, Dentrix, Dentrix Ascend, Dentrix Enterprise, Dolphin, Eaglesoft, O" ([source](https://www.rondah.ai/pricing)) |
+| [Yobi](https://aireceptionists.cc/receptionists/yobi) | Quote only | Direct | "Kate books directly into Eaglesoft, checking availability in real-time and placing appointments exactly where they belong." ([source](https://yobi.com/integrations/)) |
 
 Also: Arini (API), LumiTalk (API), 9th Island AI (Nova), AutoRev, GetHelpdesk.AI, Hailey, Jodie, Lippy, NeverClosed.AI, Newo.ai, OralAI, TensorLinks AI, VoxHealth and Weave.
 
@@ -27,7 +30,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/eaglesoft](ht
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-25. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-27. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

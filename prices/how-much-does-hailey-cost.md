@@ -1,6 +1,6 @@
 # How much does Hailey cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Hailey is an AI receptionist. Its lowest published plan is $199 a month with 500 minutes, and an extra minute on it costs $0.25. 300 calls a month of about 3 minutes come to $299 a month on its published prices. Read on usehailey.com, Dec 24, 2026.
+**Short answer.** Hailey is an AI receptionist. Its lowest published plan is $199 a month with 500 minutes. An extra minute costs $0.25. 300 calls a month of about 3 minutes each come to $299 a month on 500 inbound minutes. Read on usehailey.com, Dec 24, 2026.
 
 ## Every plan
 
@@ -36,11 +36,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Hailey cost a year?
 
-Hailey's lowest published plan, 500 inbound minutes, is $199 a month, $2,388 a year. At 300 calls a month of about 3 minutes it comes to $299 a month, $3,588 a year. These are its published prices carried over twelve months (usehailey.com, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
+Hailey's lowest published plan, 500 inbound minutes, is $199 a month, or $2,388 a year. For 300 calls a month of 3 minutes each, 500 inbound minutes costs $299 a month, or $3,588 for twelve months at the same usage. Prices from usehailey.com, read Dec 24, 2026. Renewal prices can change.
 
 ### Is Hailey cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Hailey that costs least at that volume comes to $299 a month on its published prices. Of the 100 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 53 cost less (the lowest, RingReady, $39) 5 the same, and 42 cost more. Across every kind of product for the same trades, 79 of 145 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Hailey](https://aireceptionists.cc/receptionists/hailey/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Hailey that costs least at that volume comes to $299 a month on its published prices. Of the 108 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 61 cost less (the lowest, Caddy, $19.99) 5 the same, and 42 cost more. Across every kind of product for the same trades, 90 of 157 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Hailey](https://aireceptionists.cc/receptionists/hailey/alternatives).
 
 ### Is Hailey or Ask Benny cheaper?
 
@@ -48,7 +48,7 @@ At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month agai
 
 ### Is Hailey or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Hailey costs less: $299 a month against $409 for Frontivo.io, on their published prices (read Dec 24, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs Hailey, side by side](https://aireceptionists.cc/compare/frontivo-vs-hailey).
+At 300 calls a month of about 3 minutes, Hailey costs less: $299 a month against $409 for Frontivo.io, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [Frontivo.io vs Hailey, side by side](https://aireceptionists.cc/compare/frontivo-vs-hailey).
 
 ### Does Hailey have a free trial?
 
@@ -68,7 +68,7 @@ Hailey names 28 trades on its own pages: dental offices, medical practices, med 
 
 ### What are the alternatives to Hailey?
 
-254 other AI receptionists and answering services serve the same trades or any small business. Hailey alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+293 other AI receptionists and answering services serve the same trades or any small business. Hailey alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

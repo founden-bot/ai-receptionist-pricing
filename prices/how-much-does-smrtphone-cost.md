@@ -1,6 +1,6 @@
 # How much does smrtPhone cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** smrtPhone is an AI receptionist. Its lowest published plan is $156 a month with 0 minutes, and an extra minute on it costs $0.50. 300 calls a month of about 3 minutes come to $606 a month on its published prices. Read on smrtphone.io, Dec 24, 2026.
+**Short answer.** smrtPhone is an AI receptionist. Its lowest published plan is $156 a month. An extra minute costs $0.50. 300 calls a month of about 3 minutes each come to $606 a month on Phone Receptionist + Standard seat. Read on smrtphone.io, Dec 24, 2026.
 
 ## Every plan
 
@@ -36,15 +36,19 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does smrtPhone cost a year?
 
-smrtPhone's lowest published plan, Phone Receptionist + Standard seat, is $156 a month, $1,872 a year; billed annually it is $151 a month, $1,812 a year. At 300 calls a month of about 3 minutes it comes to $606 a month, $7,272 a year. These are its published prices carried over twelve months (smrtphone.io, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
+smrtPhone's lowest published plan, Phone Receptionist + Standard seat, is $156 a month, or $1,872 a year. With annual billing it is $151 a month, or $1,812 a year. For 300 calls a month of 3 minutes each, Phone Receptionist + Standard seat costs $606 a month, or $7,272 for twelve months at the same usage. Prices from smrtphone.io, read Dec 24, 2026. Renewal prices can change.
+
+### What do customers say about smrtPhone?
+
+Its app has 4.6 of 5 from 1,400 ratings on Apple's App Store and 3.8 of 5 from 372 ratings on Google Play. The reviews are of the whole app, not of its AI receptionist alone.
 
 ### Is smrtPhone cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of smrtPhone that costs least at that volume comes to $606 a month on its published prices. Of the 76 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 71 cost less (the lowest, RingReady, $39) and 5 cost more. Across every kind of product for the same trades, 107 of 119 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than smrtPhone](https://aireceptionists.cc/receptionists/smrtphone/alternatives).
+At 300 calls a month of about 3 minutes, the plan of smrtPhone that costs least at that volume comes to $606 a month on its published prices. Of the 83 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 79 cost less (the lowest, Caddy, $19.99) and 4 cost more. Across every kind of product for the same trades, 119 of 130 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than smrtPhone](https://aireceptionists.cc/receptionists/smrtphone/alternatives).
 
 ### Is smrtPhone or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, smrtPhone costs less: $606 a month against $633 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs smrtPhone, side by side](https://aireceptionists.cc/compare/agentzap-vs-smrtphone).
+At 300 calls a month of about 3 minutes, smrtPhone costs less: $606 a month against $632.50 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs smrtPhone, side by side](https://aireceptionists.cc/compare/agentzap-vs-smrtphone).
 
 ### Is smrtPhone or CallSetter AI cheaper?
 
@@ -76,7 +80,7 @@ smrtPhone names 4 trades on its own pages: home service businesses, solar instal
 
 ### What are the alternatives to smrtPhone?
 
-178 other AI receptionists and answering services serve the same trades. smrtPhone alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+205 other AI receptionists and answering services serve the same trades. smrtPhone alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

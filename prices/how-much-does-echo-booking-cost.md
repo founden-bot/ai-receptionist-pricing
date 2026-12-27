@@ -1,6 +1,6 @@
 # How much does Echo Booking cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Echo Booking is an AI receptionist. It does not publish its prices. Read on echobooking.com, Dec 24, 2026.
+**Short answer.** Echo Booking is an AI receptionist. Ask the vendor for a quote at your call volume. Read on echobooking.com, Dec 24, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -38,7 +38,7 @@ Echo Booking names 4 trades on its own pages: dental offices, medical practices,
 
 ### What are the alternatives to Echo Booking?
 
-180 other AI receptionists and answering services serve the same trades. Echo Booking alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+214 other AI receptionists and answering services serve the same trades. Echo Booking alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

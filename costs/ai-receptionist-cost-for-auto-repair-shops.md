@@ -6,12 +6,12 @@ An AI receptionist costs an auto repair shop from $39 a month (RingReady) for 30
 
 | Calls a month | Lowest bill | At | Middle bill | Bills published |
 | ---: | ---: | --- | ---: | ---: |
-| 100 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $120 | 45 |
+| 100 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $124 | 45 |
 | 200 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $199 | 45 |
 | 300 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $253 | 44 |
-| 500 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $309 | 41 |
-| 1,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $630 | 38 |
-| 2,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $1,264 | 36 |
+| 500 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $349 | 41 |
+| 1,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $639 | 39 |
+| 2,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $1,249 | 37 |
 
 A plan marked * prints no number of calls it stops at; its terms may still limit unusual use.
 
@@ -19,12 +19,12 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 
 | The plan | Lowest at 300 calls | Lowest at 1,000 calls | To choose from |
 | --- | --- | --- | ---: |
-| Books the appointment | $40 (Clara) | $40 (Clara) | 43 |
-| Puts urgent calls through to you | $50 (SkipCalls) | $70 (Clara) | 41 |
-| Texts the caller | $39 (RingReady) | $39 (RingReady) | 39 |
-| All three on one plan | $50 (SkipCalls) | $70 (Clara) | 37 |
-| Answers in Spanish | $39 (RingReady) | $39 (RingReady) | 36 |
-| Prints how much use is included | $49 (Jodie) | $49 (Jodie) | 37 |
+| Books the appointment | $40 (Clara) | $40 (Clara) | 44 |
+| Puts urgent calls through to you | $50 (SkipCalls) | $70 (Clara) | 42 |
+| Texts the caller | $39 (RingReady) | $39 (RingReady) | 40 |
+| All three on one plan | $50 (SkipCalls) | $70 (Clara) | 38 |
+| Answers in Spanish | $39 (RingReady) | $39 (RingReady) | 37 |
+| Prints how much use is included | $49 (Jodie) | $49 (Jodie) | 38 |
 
 ## The software auto repair shops use
 
@@ -71,6 +71,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [Mitra](https://aireceptionists.cc/receptionists/mitra) | at most $90 | at most $300 | at most $300 | ask |
 | [Ringmere](https://aireceptionists.cc/receptionists/ringmere) | $111 | $303 | $495 | $916 |
 | [iZee AI](https://aireceptionists.cc/receptionists/izee-ai) | $124 | $324 | $549 | $1,149 |
+| [Captivite](https://aireceptionists.cc/receptionists/captivite) | $159 | $339 | $449 | $674 |
 | [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $135 | $349 | $524 | $1,049 |
 | [VoiceController](https://aireceptionists.cc/receptionists/voicecontroller) | $134 | $359 | $659 | $1,409 |
 | [MairyAI](https://aireceptionists.cc/receptionists/mairyai) | $199 | $379 | $499 | $1,099 |
@@ -100,7 +101,7 @@ For the calls you forward. Set your phone to forward only when nobody answers an
 
 **What happens when a month is busier than the plan?**
 
-Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. 7 of the 45 priced here have no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
+Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. 6 of the 45 priced here have no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
 
 **Is an AI receptionist cheaper than an answering service?**
 

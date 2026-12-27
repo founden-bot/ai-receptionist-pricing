@@ -1,6 +1,6 @@
 # What is cheaper than PATLive? Alternatives by real monthly bill (December 2026)
 
-**Short answer.** 300 calls a month cost $1,475 at PATLive. 9 services where people can take the call cost less for the same month, the lowest being [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). If an AI alone may answer, it starts at [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Clara](https://aireceptionists.cc/receptionists/clara) ($40) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49).
+**Short answer.** 300 calls a month cost $1,475 at PATLive. 9 services where people can take the call cost less for the same month, the lowest being [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). If an AI alone may answer, it starts at [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40).
 
 ## The closest ones that cost less
 

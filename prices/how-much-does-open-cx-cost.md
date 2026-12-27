@@ -1,6 +1,6 @@
 # How much does Open.cx cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Open.cx is AI phone answering built into practice or business software. It prints no plan with a monthly price. Its pages say: "Open charges $0.75–$0.90 for each conversation its AI agent fully resolves" Billed on top: It charges per conversation it resolves, $0.75 to $0.90 each, and nothing by the month. Read on open.cx, Dec 24, 2026.
+**Short answer.** Open.cx is AI phone answering built into practice or business software. Its pages say “Open charges $0.75–$0.90 for each conversation its AI agent fully resolves” Billed on top: It charges per conversation it resolves, $0.75 to $0.90 each, and nothing by the month. Read on open.cx, Dec 24, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -34,7 +34,7 @@ Open.cx names 9 trades on its own pages: dental offices, medical practices, HVAC
 
 ### What are the alternatives to Open.cx?
 
-223 other AI receptionists and answering services serve the same trades or any small business. Open.cx alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+256 other AI receptionists and answering services serve the same trades or any small business. Open.cx alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

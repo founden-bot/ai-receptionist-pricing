@@ -1,6 +1,6 @@
 # How much does RingCentral AI Receptionist cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** RingCentral AI Receptionist is a business phone system with an AI receptionist add-on. Its lowest published plan is $49 a month with 100 minutes, and an extra minute on it costs $0.50. 300 calls a month of about 3 minutes come to $449 a month on its published prices. Read on ringcentral.com, Nov 30, 2026.
+**Short answer.** RingCentral AI Receptionist is a business phone system with an AI receptionist add-on. Its lowest published plan is $49 a month with 100 minutes. An extra minute costs $0.50. 300 calls a month of about 3 minutes each come to $449 a month on AI Receptionist standalone. Read on ringcentral.com, Nov 30, 2026.
 
 ## Every plan
 
@@ -38,19 +38,23 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does RingCentral have an AI receptionist?
 
-Yes: AI Receptionist (AIR). It answers around the clock, books appointments and sends the caller to the right person. You can also buy it for a phone line that is not RingCentral's. Price: from $39 a month on top of a RingEX phone plan, or $49 on its own. Both include 100 minutes, then $0.50 a minute. [The same answer for 103 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: AI Receptionist (AIR). It answers around the clock, books appointments and sends the caller to the right person. You can also buy it for a phone line that is not RingCentral's. Price: from $39 a month on top of a RingEX phone plan, or $49 on its own. Both include 100 minutes, then $0.50 a minute. [The same answer for 110 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does RingCentral AI Receptionist cost a year?
 
-RingCentral AI Receptionist's lowest published plan, AI Receptionist standalone, is $49 a month, $588 a year. At 300 calls a month of about 3 minutes it comes to $449 a month, $5,388 a year. These are its published prices carried over twelve months (ringcentral.com, read Nov 30, 2026); a plan change, an overage or a renewal price can change them.
+RingCentral AI Receptionist's lowest published plan, AI Receptionist standalone, is $49 a month, or $588 a year. For 300 calls a month of 3 minutes each, AI Receptionist standalone costs $449 a month, or $5,388 for twelve months at the same usage. Prices from ringcentral.com, read Nov 30, 2026. Renewal prices can change.
+
+### What do customers say about RingCentral AI Receptionist?
+
+Its app has 4.8 of 5 from 79,764 ratings on Apple's App Store. Of the 200 written App Store reviews we read (Mar 2025 to Dec 2026), the praise that comes back: support staff are helpful and effective (7); the system is easy to use (5); work calls can be taken from anywhere (4). The complaints that come back: customer support often does not solve problems (20); contracts are hard to cancel and can lock you in (19); calls sometimes fail to ring, connect or stay connected (15). The reviews are of the whole app, not of its AI receptionist alone.
 
 ### Is RingCentral AI Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of RingCentral AI Receptionist that costs least at that volume comes to $449 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 11 cost less (the lowest, Allo AI Receptionist, $90) 1 the same, and 1 cost more. Across every kind of product for the same trades, 92 of 116 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than RingCentral AI Receptionist](https://aireceptionists.cc/receptionists/ringcentral/alternatives).
+At 300 calls a month of about 3 minutes, the plan of RingCentral AI Receptionist that costs least at that volume comes to $449 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 12 cost less (the lowest, Allo AI Receptionist, $90) 1 the same, and 1 cost more. Across every kind of product for the same trades, 102 of 128 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than RingCentral AI Receptionist](https://aireceptionists.cc/receptionists/ringcentral/alternatives).
 
 ### Is RingCentral AI Receptionist or Aira cheaper?
 
-At 300 calls a month of about 3 minutes, Aira costs less: $160 a month against $449 for RingCentral AI Receptionist, on their published prices (read Nov 30, 2026 and Dec 8, 2026). At another volume the order can change. [Aira vs RingCentral AI Receptionist, side by side](https://aireceptionists.cc/compare/aira-vs-ringcentral).
+At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $449 for RingCentral AI Receptionist, on their published prices (read Nov 30, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs RingCentral AI Receptionist, side by side](https://aireceptionists.cc/compare/aira-vs-ringcentral).
 
 ### Is RingCentral AI Receptionist or Dialzara cheaper?
 
@@ -66,7 +70,7 @@ Yes: RingCentral AI Receptionist publishes a demo phone number on its site (ring
 
 ### Is RingCentral AI Receptionist HIPAA compliant?
 
-RingCentral AI Receptionist calls itself HIPAA compliant, but the pages we read do not say it signs a business associate agreement (BAA). As we read it: "HIPAA & SOC2 compliant | RingCentral AI Receptionist is designed to support HIPAA compliance". Ask for the BAA in writing, and which plan it comes with, before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+RingCentral AI Receptionist says on its own pages that it signs a business associate agreement (BAA). As we read it: "RingCentral makes available a business associate agreement (BAA) for our paying Covered Entity customers in alignment with HIPAA requirements". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does RingCentral AI Receptionist handle emergency calls?
 
@@ -82,7 +86,7 @@ RingCentral AI Receptionist names 7 trades on its own pages: medical practices, 
 
 ### What are the alternatives to RingCentral AI Receptionist?
 
-186 other AI receptionists and answering services serve the same trades or any small business. RingCentral AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+217 other AI receptionists and answering services serve the same trades or any small business. RingCentral AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

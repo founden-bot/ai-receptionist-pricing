@@ -1,6 +1,6 @@
 # How much does Haven cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Haven is an AI receptionist. It does not publish its prices. Read on usehaven.ai, Dec 24, 2026.
+**Short answer.** Haven is an AI receptionist. Ask the vendor for a quote at your call volume. Read on usehaven.ai, Dec 24, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -38,7 +38,7 @@ Haven names one trade on its own pages: property managers.
 
 ### What are the alternatives to Haven?
 
-156 other AI receptionists and answering services serve the same trades. Haven alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+183 other AI receptionists and answering services serve the same trades. Haven alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

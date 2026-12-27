@@ -1,16 +1,16 @@
-# How much does Slang AI cost? What it publishes, and who shows a price (December 2026)
+# How much does Slang AI cost? Every published plan (December 2026)
 
-**Short answer.** Slang AI is an AI receptionist. It does not publish its prices. Read on slang.ai, Dec 1, 2026.
+**Short answer.** Slang AI is an AI receptionist. Its lowest published plan is $399 a month. Read on slang.ai, Dec 27, 2026.
 
 ## Every plan
 
 | Plan | A month | Included | Each extra |
 | --- | ---: | --- | --- |
-| Core | On request | Not stated | Not stated |
-| Premium | On request | Not stated | Not stated |
+| Core | $399 | Not stated | Not stated |
+| Premium | $599 | Not stated | Not stated |
 | Enterprise | On request | Not stated | Not stated |
 
-Prices read on [its own page](https://www.slang.ai/pricing), 2026-12-01.
+Prices read on [its own page](https://www.slang.ai/pricing), 2026-12-27.
 
 ## Closest ones with a price you can work out
 
@@ -26,6 +26,18 @@ What 300 calls a month cost at Slang AI cannot be worked out from its pages. The
 
 ## More about Slang AI
 
+### How much does Slang AI cost a year?
+
+Slang AI's lowest published plan, Core, is $399 a month, or $4,788 a year. With annual billing it is $379 a month, or $4,548 a year. Prices from slang.ai, read Dec 27, 2026. Renewal prices can change.
+
+### Can I cancel Slang AI?
+
+Your order renews for the same length again, unless you write at least 30 days before it ends. You can end it in writing within 30 days of the start.
+
+### How long does Slang AI take to set up?
+
+Slang says setup takes under 30 minutes of your time, and a restaurant can be live the same day.
+
 ### Does Slang AI have a free trial?
 
 Slang AI offers a free trial, but the pages we read do not state how long it runs. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
@@ -36,7 +48,7 @@ The pages of Slang AI we read say nothing about HIPAA or a business associate ag
 
 ### What does Slang AI integrate with?
 
-Slang AI says it connects to OpenTable, SevenRooms, Resy, Yelp Reservations, Tripleseat, Perfect Venue, Fishbowl (guest relationship management), Custom integrations (Enterprise plan only), according to its own pages (read Dec 1, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Slang AI says it connects to OpenTable, SevenRooms, Resy, Yelp Reservations, Tripleseat, Perfect Venue, Fishbowl (guest relationship management), Custom integrations (Enterprise plan only), according to its own pages (read Dec 27, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Slang AI for?
 
@@ -44,7 +56,7 @@ Slang AI names one trade on its own pages: restaurants.
 
 ### What are the alternatives to Slang AI?
 
-161 other AI receptionists and answering services serve the same trades. Slang AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+188 other AI receptionists and answering services serve the same trades. Slang AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

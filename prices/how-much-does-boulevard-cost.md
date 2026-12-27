@@ -1,6 +1,6 @@
 # How much does Boulevard AI Receptionist cost? Every published plan (December 2026)
 
-**Short answer.** Boulevard AI Receptionist is AI phone answering built into practice or business software. Its lowest published plan is $149 a month, the add-on alone (the plan it is added to is priced apart) with 100 minutes, and an extra minute on it costs $0.50. Read on joinblvd.com, Dec 1, 2026.
+**Short answer.** Boulevard AI Receptionist is AI phone answering built into practice or business software. Its lowest published plan is $149 a month plus the required base plan with 100 minutes. An extra minute costs $0.50. Read on joinblvd.com, Dec 1, 2026.
 
 ## Every plan
 
@@ -30,7 +30,15 @@ What 300 calls a month cost at Boulevard AI Receptionist cannot be worked out fr
 
 ### Does Boulevard have an AI receptionist?
 
-Yes: Beau. Beau answers the number your clients already call, books them over the phone and takes a message after hours. Price: $149 a month per location with 100 minutes, then $0.50 a minute. [The same answer for 103 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Beau. Beau answers the number your clients already call, books them over the phone and takes a message after hours. Price: $149 a month per location with 100 minutes, then $0.50 a minute. [The same answer for 110 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+
+### What do customers say about Boulevard AI Receptionist?
+
+Its app has 4.6 of 5 from 603 ratings on Apple's App Store. Of the 14 written App Store reviews we read (Jan 2025 to Nov 2026), the complaints that come back: app glitches, fails to load or locks users out (9); support is hard to reach or slow to respond (4); features such as reports or booking limits are missing (3). The reviews are of the whole app, not of its AI receptionist alone.
+
+### How long does Boulevard AI Receptionist take to set up?
+
+Boulevard says setup takes three to four weeks and about 15 hours of one person's time. That is for all of its software.
 
 ### Does Boulevard AI Receptionist have a free trial?
 
@@ -50,7 +58,7 @@ Boulevard AI Receptionist names 3 trades on its own pages: med spas, salons and 
 
 ### What are the alternatives to Boulevard AI Receptionist?
 
-168 other AI receptionists and answering services serve the same trades. Boulevard AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+196 other AI receptionists and answering services serve the same trades. Boulevard AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

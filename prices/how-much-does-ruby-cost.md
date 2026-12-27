@@ -31,13 +31,21 @@ What 300 calls a month cost at Ruby cannot be worked out from its pages. The 5 t
 | [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) | $1,161 | None of the same |
 | [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) | $1,185 | None of the same |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Clio, MyCase, Rocket Matter, Zapier |
-| [Posh Virtual Receptionists](https://aireceptionists.cc/receptionists/posh) | $1,755 | Clio |
+| [Posh Virtual Receptionists](https://aireceptionists.cc/receptionists/posh) | $1,755 | None of the same |
 
 ## More about Ruby
 
 ### How much does Ruby cost a year?
 
-Ruby's lowest published plan, Virtual receptionist 50 minutes, is $255 a month, $3,060 a year. These are its published prices carried over twelve months (ruby.com, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
+Ruby's lowest published plan, Virtual receptionist 50 minutes, is $255 a month, or $3,060 a year. Prices from ruby.com, read Dec 24, 2026. Renewal prices can change.
+
+### What do customers say about Ruby?
+
+Its app has 4.8 of 5 from 338 ratings on Apple's App Store and 4.0 of 5 from 12 ratings on Google Play.
+
+### Can I cancel Ruby?
+
+To stop, contact Ruby before the next invoice. The service then ends with the month you are in. You get everything back only if you cancel within 21 days of signing up, and before 500 minutes are used.
 
 ### Has Ruby raised its prices?
 
@@ -69,7 +77,7 @@ Ruby names 20 trades on its own pages: dental offices, medical practices, HVAC c
 
 ### What are the alternatives to Ruby?
 
-230 other AI receptionists and answering services serve the same trades or any small business. Ruby alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+265 other AI receptionists and answering services serve the same trades or any small business. Ruby alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

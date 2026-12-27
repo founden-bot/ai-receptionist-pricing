@@ -1,6 +1,6 @@
 # How much does SUPERAGENT AI cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** SUPERAGENT AI is an AI receptionist. Its lowest published plan is $299 a month. 300 calls a month of about 3 minutes come to $999 a month on its published prices. Read on getsuperagent.com, Dec 24, 2026.
+**Short answer.** SUPERAGENT AI is an AI receptionist. Its lowest published plan is $299 a month. 300 calls a month of about 3 minutes each come to $999 a month on Scale. Read on getsuperagent.com, Dec 24, 2026.
 
 ## Every plan
 
@@ -38,7 +38,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does SUPERAGENT AI cost a year?
 
-SUPERAGENT AI's lowest published plan, Starter, is $299 a month, $3,588 a year. At 300 calls a month of about 3 minutes it comes to $999 a month, $11,988 a year. These are its published prices carried over twelve months (getsuperagent.com, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
+SUPERAGENT AI's lowest published plan, Starter, is $299 a month, or $3,588 a year. For 300 calls a month of 3 minutes each, Scale costs $999 a month, or $11,988 for twelve months at the same usage. Prices from getsuperagent.com, read Dec 24, 2026. Renewal prices can change.
 
 ### Has SUPERAGENT AI raised its prices?
 
@@ -46,15 +46,15 @@ Yes. Its lowest price was $249 a month on Jan 21, 2026 and is $299 a month today
 
 ### Is SUPERAGENT AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of SUPERAGENT AI that costs least at that volume comes to $999 a month on its published prices. Of the 67 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 67 cost less (the lowest, RingReady, $39) and 0 cost more. Across every kind of product for the same trades, 101 of 108 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than SUPERAGENT AI](https://aireceptionists.cc/receptionists/superagent-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of SUPERAGENT AI that costs least at that volume comes to $999 a month on its published prices. Of the 75 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 75 cost less (the lowest, Caddy, $19.99) and 0 cost more. Across every kind of product for the same trades, 113 of 120 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than SUPERAGENT AI](https://aireceptionists.cc/receptionists/superagent-ai/alternatives).
 
 ### Is SUPERAGENT AI or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, AgentZap costs less: $633 a month against $999 for SUPERAGENT AI, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs SUPERAGENT AI, side by side](https://aireceptionists.cc/compare/agentzap-vs-superagent-ai).
+At 300 calls a month of about 3 minutes, AgentZap costs less: $632.50 a month against $999 for SUPERAGENT AI, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs SUPERAGENT AI, side by side](https://aireceptionists.cc/compare/agentzap-vs-superagent-ai).
 
 ### Is SUPERAGENT AI or Aira cheaper?
 
-At 300 calls a month of about 3 minutes, Aira costs less: $160 a month against $999 for SUPERAGENT AI, on their published prices (read Dec 24, 2026 and Dec 8, 2026). At another volume the order can change. [Aira vs SUPERAGENT AI, side by side](https://aireceptionists.cc/compare/aira-vs-superagent-ai).
+At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $999 for SUPERAGENT AI, on their published prices (read Dec 24, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs SUPERAGENT AI, side by side](https://aireceptionists.cc/compare/aira-vs-superagent-ai).
 
 ### Does SUPERAGENT AI have a free trial?
 
@@ -74,7 +74,7 @@ SUPERAGENT AI names one trade on its own pages: insurance agencies.
 
 ### What are the alternatives to SUPERAGENT AI?
 
-151 other AI receptionists and answering services serve the same trades. SUPERAGENT AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+177 other AI receptionists and answering services serve the same trades. SUPERAGENT AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

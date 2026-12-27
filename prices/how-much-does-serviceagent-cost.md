@@ -1,6 +1,6 @@
 # How much does ServiceAgent cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** ServiceAgent is AI phone answering built into practice or business software. Its lowest published plan is $49 a month. 300 calls a month of about 3 minutes come to $349 a month on its published prices. Read on serviceagent.ai, Dec 24, 2026.
+**Short answer.** ServiceAgent is AI phone answering built into practice or business software. Its lowest published plan is $49 a month with 2,000 credits. 300 calls a month of about 3 minutes each come to $349 a month on Franchise. Read on serviceagent.ai, Dec 24, 2026.
 
 ## Every plan
 
@@ -38,7 +38,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does ServiceAgent cost a year?
 
-ServiceAgent's lowest published plan, Core, is $49 a month, $588 a year; billed annually it is $39 a month, $468 a year. At 300 calls a month of about 3 minutes it comes to $349 a month, $4,188 a year. These are its published prices carried over twelve months (serviceagent.ai, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
+ServiceAgent's lowest published plan, Core, is $49 a month, or $588 a year. With annual billing it is $39 a month, or $468 a year. For 300 calls a month of 3 minutes each, Franchise costs $349 a month, or $4,188 for twelve months at the same usage. Prices from serviceagent.ai, read Dec 24, 2026. Renewal prices can change.
 
 ### Has ServiceAgent raised its prices?
 
@@ -46,11 +46,11 @@ No. Its lowest price is $49 a month, as on 3 dated copies of its pricing page fr
 
 ### Is ServiceAgent cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of ServiceAgent that costs least at that volume comes to $349 a month on its published prices. Of the 4 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, Roofr AI Receptionist, $99) and 1 cost more. Across every kind of product for the same trades, 82 of 128 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than ServiceAgent](https://aireceptionists.cc/receptionists/serviceagent/alternatives).
+At 300 calls a month of about 3 minutes, the plan of ServiceAgent that costs least at that volume comes to $349 a month on its published prices. Of the 4 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, Roofr AI Receptionist, $99) and 1 cost more. Across every kind of product for the same trades, 93 of 139 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than ServiceAgent](https://aireceptionists.cc/receptionists/serviceagent/alternatives).
 
 ### Is ServiceAgent or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, ServiceAgent costs less: $349 a month against $633 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs ServiceAgent, side by side](https://aireceptionists.cc/compare/agentzap-vs-serviceagent).
+At 300 calls a month of about 3 minutes, ServiceAgent costs less: $349 a month against $632.50 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs ServiceAgent, side by side](https://aireceptionists.cc/compare/agentzap-vs-serviceagent).
 
 ### Is ServiceAgent or Jodie cheaper?
 
@@ -74,7 +74,7 @@ ServiceAgent names 13 trades on its own pages: medical practices, HVAC contracto
 
 ### What are the alternatives to ServiceAgent?
 
-211 other AI receptionists and answering services serve the same trades. ServiceAgent alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+242 other AI receptionists and answering services serve the same trades. ServiceAgent alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

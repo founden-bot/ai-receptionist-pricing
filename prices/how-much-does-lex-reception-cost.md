@@ -1,6 +1,6 @@
 # How much does LEX Reception cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** LEX Reception is a live answering service. It does not publish its prices. Read on lexreception.com, Dec 24, 2026.
+**Short answer.** LEX Reception is a live answering service. It publishes no price. Lex sells minutes. Most lawyers on their own and small firms start with 300 a month, it says. Read on lexreception.com, Dec 24, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -8,13 +8,21 @@ What 300 calls a month cost at LEX Reception cannot be worked out from its pages
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | $299 | Clio, Filevine, HubSpot, Zoho CRM |
+| [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | $299 | Filevine, HubSpot, Zoho CRM, Pipedrive |
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | Clio, MyCase, Lawmatics, Filevine |
-| [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) | $530 | Clio, Zoho CRM, Pipedrive, Keap |
+| [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) | $530 | Zoho CRM, Pipedrive, Keap, Slack |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Clio, Lawmatics, MyCase, PracticePanther |
-| [Posh Virtual Receptionists](https://aireceptionists.cc/receptionists/posh) | $1,755 | Clio, HubSpot |
+| [Posh Virtual Receptionists](https://aireceptionists.cc/receptionists/posh) | $1,755 | HubSpot |
 
 ## More about LEX Reception
+
+### What do customers say about LEX Reception?
+
+Its app has 4.8 of 5 from 561 ratings on Apple's App Store.
+
+### Can I cancel LEX Reception?
+
+You can end the agreement at any time by writing to Lex. So can Lex.
 
 ### Does LEX Reception have a free trial?
 
@@ -38,7 +46,7 @@ LEX Reception names one trade on its own pages: law firms.
 
 ### What are the alternatives to LEX Reception?
 
-161 other AI receptionists and answering services serve the same trades. LEX Reception alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+187 other AI receptionists and answering services serve the same trades. LEX Reception alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -1,6 +1,6 @@
 # How much does Tinylawn cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Tinylawn is an AI receptionist. Its lowest published plan is $49 a month with 25 calls, and an extra call on it costs $2. 300 calls a month of about 3 minutes come to $489 a month on its published prices. Read on gettinylawn.com, Dec 24, 2026.
+**Short answer.** Tinylawn is an AI receptionist. Its lowest published plan is $49 a month with 25 calls. An extra call costs $2.00. 300 calls a month of about 3 minutes each come to $489 a month on Scale. Read on gettinylawn.com, Dec 24, 2026.
 
 ## Every plan
 
@@ -39,11 +39,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Tinylawn cost a year?
 
-Tinylawn's lowest published plan, Pro, is $49 a month, $588 a year. At 300 calls a month of about 3 minutes it comes to $489 a month, $5,868 a year. These are its published prices carried over twelve months (gettinylawn.com, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
+Tinylawn's lowest published plan, Pro, is $49 a month, or $588 a year. For 300 calls a month of 3 minutes each, Scale costs $489 a month, or $5,868 for twelve months at the same usage. Prices from gettinylawn.com, read Dec 24, 2026. Renewal prices can change.
 
 ### Is Tinylawn cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Tinylawn that costs least at that volume comes to $489 a month on its published prices. Of the 74 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 64 cost less (the lowest, RingReady, $39) and 10 cost more. Across every kind of product for the same trades, 95 of 115 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Tinylawn](https://aireceptionists.cc/receptionists/tinylawn/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Tinylawn that costs least at that volume comes to $489 a month on its published prices. Of the 81 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 72 cost less (the lowest, Caddy, $19.99) and 9 cost more. Across every kind of product for the same trades, 106 of 126 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Tinylawn](https://aireceptionists.cc/receptionists/tinylawn/alternatives).
 
 ### Is Tinylawn or CallSetter AI cheaper?
 
@@ -75,7 +75,7 @@ Tinylawn names 5 trades on its own pages: pest control companies, landscaping an
 
 ### What are the alternatives to Tinylawn?
 
-164 other AI receptionists and answering services serve the same trades. Tinylawn alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+191 other AI receptionists and answering services serve the same trades. Tinylawn alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

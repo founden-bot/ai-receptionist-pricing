@@ -1,6 +1,6 @@
 # How much does ConverseNow cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** ConverseNow is an AI receptionist. It does not publish its prices. Read on conversenow.ai, Dec 8, 2026.
+**Short answer.** ConverseNow is an AI receptionist. Ask the vendor for a quote at your call volume. Read on conversenow.ai, Dec 8, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -34,7 +34,7 @@ ConverseNow names one trade on its own pages: restaurants.
 
 ### What are the alternatives to ConverseNow?
 
-161 other AI receptionists and answering services serve the same trades. ConverseNow alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+188 other AI receptionists and answering services serve the same trades. ConverseNow alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

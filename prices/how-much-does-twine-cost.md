@@ -1,6 +1,6 @@
 # How much does Twine cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Twine is an AI receptionist. It does not publish its prices. Read on usetwine.com, Dec 8, 2026.
+**Short answer.** Twine is an AI receptionist. It publishes no price. Its Enterprise tier is the one with lower prices for several locations and unlimited conversations. Read on usetwine.com, Dec 8, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -22,7 +22,7 @@ Twine's pages state no free trial of a set length. What they say about trying it
 
 ### Is Twine HIPAA compliant?
 
-The pages of Twine we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Twine calls itself HIPAA compliant, but the pages we read do not say it signs a business associate agreement (BAA). As we read it: "HIPAA Certification". Ask for the BAA in writing, and which plan it comes with, before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does Twine handle emergency calls?
 
@@ -38,7 +38,7 @@ Twine names 4 trades on its own pages: home service businesses, law firms, salon
 
 ### What are the alternatives to Twine?
 
-192 other AI receptionists and answering services serve the same trades or any small business. Twine alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+218 other AI receptionists and answering services serve the same trades or any small business. Twine alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

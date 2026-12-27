@@ -1,6 +1,6 @@
 # How much does Adit cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Adit is AI phone answering built into practice or business software. It does not publish its prices. Read on adit.com, Nov 30, 2026.
+**Short answer.** Adit is AI phone answering built into practice or business software. It publishes no price. Adit offers its AI Front Desk free for life to a practice that signs up for its software. It prints no price for either. Read on adit.com, Nov 30, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -18,7 +18,15 @@ What 300 calls a month cost at Adit cannot be worked out from its pages. The 5 t
 
 ### Does Adit have an AI receptionist?
 
-Yes: AI Front Desk. It answers after-hours and missed calls for dental, eye care and chiropractic offices and books the appointment. Price: quoted by its sales team. [The same answer for 103 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: AI Front Desk. It answers after-hours and missed calls for dental, eye care and chiropractic offices and books the appointment. Price: quoted by its sales team. [The same answer for 110 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+
+### Can I cancel Adit?
+
+Adit says there is no binding contract and you can cancel at any time, but it ties that to a one-year marketing programme. Ask what holds without it.
+
+### How long does Adit take to set up?
+
+Adit's average customer is live within 21 days, it says.
 
 ### Does Adit have a free trial?
 
@@ -26,7 +34,7 @@ The pages of Adit we read do not mention a free trial; it sells through a demo o
 
 ### Is Adit HIPAA compliant?
 
-The pages of Adit we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Adit says on its own pages that it signs a business associate agreement (BAA). As we read it: "the Client and Adit agree to be bound by the terms of a Business Associate Agreement". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does Adit handle emergency calls?
 
@@ -42,7 +50,7 @@ Adit names 2 trades on its own pages: dental offices and chiropractors.
 
 ### What are the alternatives to Adit?
 
-167 other AI receptionists and answering services serve the same trades. Adit alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+200 other AI receptionists and answering services serve the same trades. Adit alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

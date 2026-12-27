@@ -15,32 +15,38 @@
     ]
   },
   "phrase": "real estate answering service",
-  "generatedOn": "2026-12-26",
+  "generatedOn": "2026-12-27",
   "readSpan": {
     "first": "2026-11-30",
-    "last": "2026-12-25"
+    "last": "2026-12-27"
   },
   "minutesPerCall": 3,
   "clinic": false,
   "baaCount": null,
-  "servingCount": 138,
-  "namedCount": 104,
+  "servingCount": 160,
+  "namedCount": 112,
   "groups": [
     {
       "key": "ai",
       "label": "AI receptionists",
       "short": "AI receptionist",
       "basis": "named",
-      "count": 61,
-      "servingCount": 90,
-      "namedCount": 61,
+      "count": 68,
+      "servingCount": 109,
+      "namedCount": 68,
       "at": [
         {
           "calls": 100,
-          "priced": 53,
-          "median": 114,
-          "perCall": 1.14,
+          "priced": 56,
+          "median": 106.5,
+          "perCall": 1.07,
           "lowest": [
+            {
+              "slug": "caddy",
+              "name": "Caddy",
+              "usd": 19.99,
+              "plan": "Unlimited + AI"
+            },
             {
               "slug": "skipcalls",
               "name": "SkipCalls",
@@ -52,21 +58,21 @@
               "name": "RingReady",
               "usd": 39,
               "plan": "Professional"
-            },
-            {
-              "slug": "clara",
-              "name": "Clara",
-              "usd": 39.99,
-              "plan": "Clara"
             }
           ]
         },
         {
           "calls": 300,
-          "priced": 52,
-          "median": 201.5,
+          "priced": 55,
+          "median": 200,
           "perCall": 0.67,
           "lowest": [
+            {
+              "slug": "caddy",
+              "name": "Caddy",
+              "usd": 19.99,
+              "plan": "Unlimited + AI"
+            },
             {
               "slug": "ringready",
               "name": "RingReady",
@@ -78,18 +84,12 @@
               "name": "Clara",
               "usd": 39.99,
               "plan": "Clara"
-            },
-            {
-              "slug": "jodie",
-              "name": "Jodie",
-              "usd": 49,
-              "plan": "Basic"
             }
           ]
         },
         {
           "calls": 1000,
-          "priced": 41,
+          "priced": 43,
           "median": 579,
           "perCall": 0.58,
           "lowest": [
@@ -298,16 +298,22 @@
       "label": "AI add-ons to phone systems and practice software",
       "short": "Add-on",
       "basis": "named",
-      "count": 17,
-      "servingCount": 29,
-      "namedCount": 17,
+      "count": 18,
+      "servingCount": 32,
+      "namedCount": 18,
       "at": [
         {
           "calls": 100,
-          "priced": 13,
-          "median": 119,
-          "perCall": 1.19,
+          "priced": 14,
+          "median": 109.5,
+          "perCall": 1.1,
           "lowest": [
+            {
+              "slug": "squaretalk",
+              "name": "Squaretalk",
+              "usd": 42,
+              "plan": "Pay per minute"
+            },
             {
               "slug": "quo",
               "name": "Quo Sona",
@@ -319,20 +325,14 @@
               "name": "Allo AI Receptionist",
               "usd": 90,
               "plan": "AI Receptionist (add-on, per agent)"
-            },
-            {
-              "slug": "aircall",
-              "name": "Aircall AI Receptionist",
-              "usd": 99,
-              "plan": "AI Voice Agents: standalone, from $99 per month"
             }
           ]
         },
         {
           "calls": 300,
-          "priced": 13,
-          "median": 249,
-          "perCall": 0.83,
+          "priced": 14,
+          "median": 244,
+          "perCall": 0.81,
           "lowest": [
             {
               "slug": "allo",
@@ -356,9 +356,9 @@
         },
         {
           "calls": 1000,
-          "priced": 13,
-          "median": 499,
-          "perCall": 0.5,
+          "priced": 14,
+          "median": 459.5,
+          "perCall": 0.46,
           "lowest": [
             {
               "slug": "allo",
@@ -383,60 +383,60 @@
       ]
     }
   ],
-  "ratio300": 5.88,
+  "ratio300": 5.93,
   "features": [
     {
       "label": "State they book appointments",
-      "n": 59,
-      "of": 61,
-      "pct": 97
+      "n": 64,
+      "of": 68,
+      "pct": 94
     },
     {
       "label": "State they transfer a caller to a person live",
-      "n": 55,
-      "of": 61,
-      "pct": 90
+      "n": 60,
+      "of": 68,
+      "pct": 88
     },
     {
       "label": "State they text the caller",
-      "n": 56,
-      "of": 61,
-      "pct": 92
+      "n": 60,
+      "of": 68,
+      "pct": 88
     },
     {
       "label": "Let you keep your current number",
-      "n": 52,
-      "of": 61,
-      "pct": 85
+      "n": 57,
+      "of": 68,
+      "pct": 84
     },
     {
       "label": "Offer a free trial",
-      "n": 44,
-      "of": 61,
-      "pct": 72
+      "n": 48,
+      "of": 68,
+      "pct": 71
     },
     {
       "label": "State no setup fee",
-      "n": 35,
-      "of": 61,
-      "pct": 57
+      "n": 36,
+      "of": 68,
+      "pct": 53
     }
   ],
   "systems": [
     {
       "slug": "google-calendar",
       "name": "Google Calendar",
-      "vendors": 108
+      "vendors": 116
     },
     {
       "slug": "hubspot",
       "name": "HubSpot",
-      "vendors": 89
+      "vendors": 97
     },
     {
       "slug": "salesforce",
       "name": "Salesforce",
-      "vendors": 71
+      "vendors": 76
     },
     {
       "slug": "follow-up-boss",
@@ -451,6 +451,22 @@
   ],
   "emergency": null,
   "cheapestNamed": [
+    {
+      "slug": "caddy",
+      "name": "Caddy",
+      "kind": "AI receptionist",
+      "namesTrade": true,
+      "cost": {
+        "100": 19.99,
+        "300": 19.99,
+        "1000": null
+      },
+      "plan300": "Unlimited + AI",
+      "trial": "7 days free",
+      "books": true,
+      "liveTransfer": null,
+      "checked": "2026-12-27"
+    },
     {
       "slug": "ringready",
       "name": "RingReady",
@@ -513,7 +529,7 @@
       "trial": "7 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-16"
+      "checked": "2026-12-23"
     },
     {
       "slug": "moosecrm",
@@ -529,7 +545,7 @@
       "trial": null,
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "slug": "automatenexus-voice",
@@ -561,7 +577,7 @@
       "trial": "3 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "slug": "globcall",
@@ -596,52 +612,36 @@
       "checked": "2026-12-21"
     },
     {
-      "slug": "callagentai",
-      "name": "Call Agent AI",
+      "slug": "callfluent-ai",
+      "name": "CallFluent AI",
       "kind": "AI receptionist",
       "namesTrade": true,
       "cost": {
-        "100": 120,
-        "300": 144,
-        "1000": 390.1
+        "100": 67,
+        "300": 121,
+        "1000": 223.6
       },
-      "plan300": "Phone Growth",
-      "trial": "7 days free",
+      "plan300": "Business",
+      "trial": null,
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-08"
+      "checked": "2026-12-27"
     },
     {
-      "slug": "quo",
-      "name": "Quo Sona",
+      "slug": "squaretalk",
+      "name": "Squaretalk",
       "kind": "Phone system with AI add-on",
       "namesTrade": true,
       "cost": {
-        "100": 68,
-        "300": 145.5,
-        "1000": 398
+        "100": 42,
+        "300": 126,
+        "1000": 420
       },
-      "plan300": "Sona credits Tier 4",
-      "trial": "7 days free",
-      "books": null,
-      "liveTransfer": true,
-      "checked": "2026-11-30"
-    },
-    {
-      "slug": "rosie",
-      "name": "Rosie",
-      "kind": "AI receptionist",
-      "namesTrade": true,
-      "cost": {
-        "100": 149,
-        "300": 149,
-        "1000": null
-      },
-      "plan300": "Scale",
-      "trial": "7 days free",
+      "plan300": "Pay per minute",
+      "trial": null,
       "books": true,
-      "liveTransfer": true,
-      "checked": "2026-12-24"
+      "liveTransfer": null,
+      "checked": "2026-12-27"
     }
   ],
   "live": [
@@ -902,11 +902,11 @@
   "doi": "10.5281/zenodo.24715553",
   "page": "/for/real-estate",
   "findings": [
-    "At 300 calls a month (about 900 minutes), the median AI receptionist that names real estate agents on its own pages costs $202 ($0.67 a call); the median live answering service that names real estate agents on its own pages costs $1,185 ($3.95 a call), 5.9 times as much.",
+    "At 300 calls a month (about 900 minutes), the median AI receptionist that names real estate agents on its own pages costs $200 ($0.67 a call); the median live answering service that names real estate agents on its own pages costs $1,185 ($3.95 a call), 5.9 times as much.",
     "AI receptionists backed by human receptionists sit between the two: a median of $515 at 300 calls (6 priced).",
-    "The lowest AI receptionist prices at 300 calls among those naming real estate agents: RingReady $39, Clara $40, Jodie $49.",
-    "97% of the 61 AI receptionists naming real estate agents state they book appointments, and 90% state they can put a caller through to a person live.",
-    "The systems the trade books into that the most services state they connect to: Google Calendar (108), HubSpot (89), Salesforce (71).",
+    "The lowest AI receptionist prices at 300 calls among those naming real estate agents: Caddy $19.99, RingReady $39, Clara $40.",
+    "94% of the 68 AI receptionists naming real estate agents state they book appointments, and 88% state they can put a caller through to a person live.",
+    "The systems the trade books into that the most services state they connect to: Google Calendar (116), HubSpot (97), Salesforce (76).",
     "With the calculator's starting assumptions (a $3,000 qualified buyer or seller lead, 8 missed calls a week), missed calls carry about $15,750 a month; the median AI receptionist at 300 calls costs less than one qualified buyer or seller lead a month."
   ]
 }

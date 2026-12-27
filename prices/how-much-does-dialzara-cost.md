@@ -1,6 +1,6 @@
 # How much does Dialzara cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Dialzara is an AI receptionist. Its lowest published plan is $29 a month with 60 minutes, and an extra minute on it costs $0.48. 300 calls a month of about 3 minutes come to $349 a month on its published prices. Read on dialzara.com, Nov 30, 2026.
+**Short answer.** Dialzara is an AI receptionist. Its lowest published plan is $29 a month with 60 minutes. An extra minute costs $0.48. 300 calls a month of about 3 minutes each come to $349 a month on Business Elite. Read on dialzara.com, Nov 30, 2026.
 
 ## Every plan
 
@@ -45,7 +45,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Dialzara cost a year?
 
-Dialzara's lowest published plan, Business Lite, is $29 a month, $348 a year. At 300 calls a month of about 3 minutes it comes to $349 a month, $4,188 a year. These are its published prices carried over twelve months (dialzara.com, read Nov 30, 2026); a plan change, an overage or a renewal price can change them.
+Dialzara's lowest published plan, Business Lite, is $29 a month, or $348 a year. For 300 calls a month of 3 minutes each, Business Elite costs $349 a month, or $4,188 for twelve months at the same usage. Prices from dialzara.com, read Nov 30, 2026. Renewal prices can change.
+
+### Can I cancel Dialzara?
+
+Dialzara's inbound plans have no contract and can be cancelled at any time.
 
 ### Has Dialzara raised its prices?
 
@@ -53,11 +57,11 @@ No, it got cheaper. Its lowest price is still $29 a month (60 minutes). A month 
 
 ### Is Dialzara cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Dialzara that costs least at that volume comes to $349 a month on its published prices. Of the 103 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 66 cost less (the lowest, RingReady, $39) 1 the same, and 36 cost more. Across every kind of product for the same trades, 95 of 149 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Dialzara](https://aireceptionists.cc/receptionists/dialzara/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Dialzara that costs least at that volume comes to $349 a month on its published prices. Of the 111 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 74 cost less (the lowest, Caddy, $19.99) 1 the same, and 36 cost more. Across every kind of product for the same trades, 106 of 161 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Dialzara](https://aireceptionists.cc/receptionists/dialzara/alternatives).
 
 ### Is Dialzara or Upfirst cheaper?
 
-At 300 calls a month of about 3 minutes, Upfirst costs less: $160 a month against $349 for Dialzara, on their published prices (read Nov 30, 2026 and Nov 30, 2026). At another volume the order can change. [Dialzara vs Upfirst, side by side](https://aireceptionists.cc/compare/dialzara-vs-upfirst).
+At 300 calls a month of about 3 minutes, Upfirst costs less: $159.95 a month against $349 for Dialzara, on their published prices (read Nov 30, 2026 and Nov 30, 2026). At another volume the order can change. [Dialzara vs Upfirst, side by side](https://aireceptionists.cc/compare/dialzara-vs-upfirst).
 
 ### Is Dialzara or Ask Benny cheaper?
 
@@ -73,7 +77,7 @@ Yes: Dialzara publishes a demo phone number on its site (dialzara.com, read Nov 
 
 ### Is Dialzara HIPAA compliant?
 
-Dialzara's own words leave HIPAA to the customer: "If your business has industry-specific compliance requirements - for example, a healthcare practice that handles patient health information ... please contact sales before going live...". A dental, medical or med spa practice should ask whether it signs a BAA before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Dialzara says on its own pages that it signs a business associate agreement (BAA), on request, arranged with its sales team before going live. As we read it: "Dialzara provides a BAA on request for practices that need one". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does Dialzara handle emergency calls?
 
@@ -89,7 +93,7 @@ Dialzara names 42 trades on its own pages: dental offices, medical practices, HV
 
 ### What are the alternatives to Dialzara?
 
-259 other AI receptionists and answering services serve the same trades or any small business. Dialzara alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+295 other AI receptionists and answering services serve the same trades or any small business. Dialzara alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

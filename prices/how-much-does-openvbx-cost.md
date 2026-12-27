@@ -1,6 +1,6 @@
 # How much does OpenVBX cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** OpenVBX is a business phone system with an AI receptionist add-on. Its lowest published plan is $249 a month. 300 calls a month of about 3 minutes come to $249 a month on its published prices. Billed on top: Plus the calls themselves, billed to your own Twilio, Plivo or Telnyx account at its rates. Read on openvbx.app, Dec 13, 2026.
+**Short answer.** OpenVBX is a business phone system with an AI receptionist add-on. Its lowest published plan is $249 a month. 300 calls a month of about 3 minutes each come to $249 a month on AI Ultimate before extras. Billed on top: Plus the calls themselves, billed to your own Twilio, Plivo or Telnyx account at its rates. Read on openvbx.app, Dec 13, 2026.
 
 ## Every plan
 
@@ -36,15 +36,15 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does OpenVBX cost a year?
 
-OpenVBX's lowest published plan, AI Ultimate, is $249 a month, $2,988 a year. At 300 calls a month of about 3 minutes it comes to $249 a month, $2,988 a year. These are its published prices carried over twelve months (openvbx.app, read Dec 13, 2026); a plan change, an overage or a renewal price can change them.
+OpenVBX's lowest published plan, AI Ultimate, is $249 a month, or $2,988 a year. For 300 calls a month of 3 minutes each, AI Ultimate costs $249 a month, or $2,988 for twelve months at the same usage before extras. Prices from openvbx.app, read Dec 13, 2026. Renewal prices can change.
 
 ### Is OpenVBX cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of OpenVBX that costs least at that volume comes to $249 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 6 cost less (the lowest, Allo AI Receptionist, $90) and 7 cost more. Across every kind of product for the same trades, 59 of 130 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than OpenVBX](https://aireceptionists.cc/receptionists/openvbx/alternatives).
+At 300 calls a month of about 3 minutes, the plan of OpenVBX that costs least at that volume comes to $249 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 7 cost less (the lowest, Allo AI Receptionist, $90) and 7 cost more. Across every kind of product for the same trades, 70 of 141 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than OpenVBX](https://aireceptionists.cc/receptionists/openvbx/alternatives).
 
 ### Is OpenVBX or Aira cheaper?
 
-At 300 calls a month of about 3 minutes, Aira costs less: $160 a month against $249 for OpenVBX, on their published prices (read Dec 13, 2026 and Dec 8, 2026). At another volume the order can change. [Aira vs OpenVBX, side by side](https://aireceptionists.cc/compare/aira-vs-openvbx).
+At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $249 for OpenVBX, on their published prices (read Dec 13, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs OpenVBX, side by side](https://aireceptionists.cc/compare/aira-vs-openvbx).
 
 ### Is OpenVBX or CloudTalk AI Receptionist cheaper?
 
@@ -72,7 +72,7 @@ OpenVBX names 7 trades on its own pages: dental offices, medical practices, HVAC
 
 ### What are the alternatives to OpenVBX?
 
-227 other AI receptionists and answering services serve the same trades or any small business. OpenVBX alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+261 other AI receptionists and answering services serve the same trades or any small business. OpenVBX alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

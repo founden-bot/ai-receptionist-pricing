@@ -1,6 +1,6 @@
 # How much does OrangeChat cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** OrangeChat is an AI receptionist. Its lowest published plan is $49 a month with 250 minutes, and an extra minute on it costs $0.50. 300 calls a month of about 3 minutes come to $149 a month on its published prices. Read on orangechat.ai, Dec 24, 2026. On our identical test call it scored 95 of 100.
+**Short answer.** OrangeChat is an AI receptionist. Its lowest published plan is $49 a month with 250 minutes. An extra minute costs $0.50. 300 calls a month of about 3 minutes each come to $149 a month on Growth. Read on orangechat.ai, Dec 24, 2026. On our identical test call it scored 95 of 100.
 
 ## Every plan
 
@@ -44,15 +44,19 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does OrangeChat cost a year?
 
-OrangeChat's lowest published plan, Starter, is $49 a month, $588 a year. At 300 calls a month of about 3 minutes it comes to $149 a month, $1,788 a year. These are its published prices carried over twelve months (orangechat.ai, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
+OrangeChat's lowest published plan, Starter, is $49 a month, or $588 a year. For 300 calls a month of 3 minutes each, Growth costs $149 a month, or $1,788 for twelve months at the same usage. Prices from orangechat.ai, read Dec 24, 2026. Renewal prices can change.
+
+### Can I cancel OrangeChat?
+
+You cancel in your account settings, and the service runs until the end of the billing period.
 
 ### Is OrangeChat cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of OrangeChat that costs least at that volume comes to $149 a month on its published prices. Of the 82 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 10 cost less (the lowest, RingReady, $39) 3 the same, and 69 cost more. Across every kind of product for the same trades, 23 of 126 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than OrangeChat](https://aireceptionists.cc/receptionists/orangechat/alternatives).
+At 300 calls a month of about 3 minutes, the plan of OrangeChat that costs least at that volume comes to $149 a month on its published prices. Of the 89 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 16 cost less (the lowest, Caddy, $19.99) 3 the same, and 70 cost more. Across every kind of product for the same trades, 31 of 137 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than OrangeChat](https://aireceptionists.cc/receptionists/orangechat/alternatives).
 
 ### Is OrangeChat or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, OrangeChat costs less: $149 a month against $633 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs OrangeChat, side by side](https://aireceptionists.cc/compare/agentzap-vs-orangechat).
+At 300 calls a month of about 3 minutes, OrangeChat costs less: $149 a month against $632.50 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs OrangeChat, side by side](https://aireceptionists.cc/compare/agentzap-vs-orangechat).
 
 ### Is OrangeChat or Call Agent AI cheaper?
 
@@ -88,7 +92,7 @@ OrangeChat names 6 trades on its own pages: dental offices, medical practices, H
 
 ### What are the alternatives to OrangeChat?
 
-205 other AI receptionists and answering services serve the same trades or any small business. OrangeChat alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+238 other AI receptionists and answering services serve the same trades or any small business. OrangeChat alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

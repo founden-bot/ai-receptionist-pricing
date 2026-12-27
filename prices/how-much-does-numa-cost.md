@@ -1,6 +1,6 @@
 # How much does Numa cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Numa is an AI receptionist. It does not publish its prices. Read on numa.com, Dec 8, 2026.
+**Short answer.** Numa is an AI receptionist. Ask the vendor for a quote at your call volume. Read on numa.com, Dec 8, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -15,6 +15,10 @@ What 300 calls a month cost at Numa cannot be worked out from its pages. The 5 t
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | None of the same |
 
 ## More about Numa
+
+### What do customers say about Numa?
+
+Its app has 4.0 of 5 from 21 ratings on Apple's App Store. The reviews are of the whole app, not of its AI receptionist alone.
 
 ### Does Numa have a free trial?
 
@@ -34,7 +38,7 @@ Numa names one trade on its own pages: car dealerships.
 
 ### What are the alternatives to Numa?
 
-148 other AI receptionists and answering services serve the same trades. Numa alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+177 other AI receptionists and answering services serve the same trades. Numa alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

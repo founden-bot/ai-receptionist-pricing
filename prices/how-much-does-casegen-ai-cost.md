@@ -1,6 +1,6 @@
 # How much does CaseGen.ai cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** CaseGen.ai is an AI receptionist. It does not publish its prices. Read on casegen.ai, Dec 20, 2026.
+**Short answer.** CaseGen.ai is an AI receptionist. Ask the vendor for a quote at your call volume. Read on casegen.ai, Dec 20, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -8,11 +8,11 @@ What 300 calls a month cost at CaseGen.ai cannot be worked out from its pages. T
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
-| [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
-| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | None of the same |
-| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | None of the same |
-| [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $69 | None of the same |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Clio |
+| [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $146 | Clio |
+| [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Clio |
+| [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | Clio |
+| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Clio |
 
 ## More about CaseGen.ai
 
@@ -38,7 +38,7 @@ CaseGen.ai names one trade on its own pages: law firms.
 
 ### What are the alternatives to CaseGen.ai?
 
-161 other AI receptionists and answering services serve the same trades. CaseGen.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+187 other AI receptionists and answering services serve the same trades. CaseGen.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

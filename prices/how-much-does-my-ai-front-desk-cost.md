@@ -1,6 +1,6 @@
 # How much does My AI Front Desk cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** My AI Front Desk is an AI receptionist. Its lowest published plan is $99 a month with 200 minutes, and an extra minute on it costs $0.25. 300 calls a month of about 3 minutes come to $264 a month on its published prices. Read on myaifrontdesk.com, Nov 30, 2026.
+**Short answer.** My AI Front Desk is an AI receptionist. Its lowest published plan is $99 a month with 200 minutes. An extra minute costs $0.25. Only extra minutes cost $0.07 each. 300 calls a month of about 3 minutes each come to $264 a month on Business-in-a-Box. Read on myaifrontdesk.com, Nov 30, 2026.
 
 ## Every plan
 
@@ -36,7 +36,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does My AI Front Desk cost a year?
 
-My AI Front Desk's lowest published plan, Business-in-a-Box, is $99 a month, $1,188 a year; billed annually it is $79 a month, $948 a year. At 300 calls a month of about 3 minutes it comes to $264 a month, $3,168 a year. These are its published prices carried over twelve months (myaifrontdesk.com, read Nov 30, 2026); a plan change, an overage or a renewal price can change them.
+My AI Front Desk's lowest published plan, Business-in-a-Box, is $99 a month, or $1,188 a year. With annual billing it is $79 a month, or $948 a year. For 300 calls a month of 3 minutes each, Business-in-a-Box costs $264 a month, or $3,168 for twelve months at the same usage. Prices from myaifrontdesk.com, read Nov 30, 2026. Renewal prices can change.
+
+### Can I cancel My AI Front Desk?
+
+You cancel at any time in your account settings, or through its customer service. Fees are generally not refunded. It may make an exception when you ask in writing.
 
 ### Has My AI Front Desk raised its prices?
 
@@ -44,15 +48,15 @@ Its plans changed. There were two plans, $99 and $149. The $99 one is the one th
 
 ### Is My AI Front Desk cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of My AI Front Desk that costs least at that volume comes to $264 a month on its published prices. Of the 103 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 50 cost less (the lowest, RingReady, $39) and 53 cost more. Across every kind of product for the same trades, 74 of 151 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk/alternatives).
+At 300 calls a month of about 3 minutes, the plan of My AI Front Desk that costs least at that volume comes to $264 a month on its published prices. Of the 111 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 58 cost less (the lowest, Caddy, $19.99) and 53 cost more. Across every kind of product for the same trades, 85 of 163 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk/alternatives).
 
 ### Is My AI Front Desk or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $264 a month against $409 for Frontivo.io, on their published prices (read Nov 30, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/frontivo-vs-my-ai-front-desk).
+At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $264 a month against $409 for Frontivo.io, on their published prices (read Nov 30, 2026 and Dec 23, 2026). At another volume the order can change. [Frontivo.io vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/frontivo-vs-my-ai-front-desk).
 
 ### Is My AI Front Desk or Upfirst cheaper?
 
-At 300 calls a month of about 3 minutes, Upfirst costs less: $160 a month against $264 for My AI Front Desk, on their published prices (read Nov 30, 2026 and Nov 30, 2026). At another volume the order can change. [My AI Front Desk vs Upfirst, side by side](https://aireceptionists.cc/compare/my-ai-front-desk-vs-upfirst).
+At 300 calls a month of about 3 minutes, Upfirst costs less: $159.95 a month against $264 for My AI Front Desk, on their published prices (read Nov 30, 2026 and Nov 30, 2026). At another volume the order can change. [My AI Front Desk vs Upfirst, side by side](https://aireceptionists.cc/compare/my-ai-front-desk-vs-upfirst).
 
 ### Does My AI Front Desk have a free trial?
 
@@ -76,7 +80,7 @@ My AI Front Desk names 42 trades on its own pages: dental offices, medical pract
 
 ### What are the alternatives to My AI Front Desk?
 
-261 other AI receptionists and answering services serve the same trades or any small business. My AI Front Desk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+297 other AI receptionists and answering services serve the same trades or any small business. My AI Front Desk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

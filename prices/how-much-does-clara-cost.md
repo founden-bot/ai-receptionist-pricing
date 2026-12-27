@@ -1,6 +1,6 @@
 # How much does Clara cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Clara is an AI receptionist. Its lowest published plan is $40 a month. 300 calls a month of about 3 minutes come to $40 a month on its published prices. Billed on top: Extra logins cost $29 a month each, on Clara Pro only. Read on heyitsclara.com, Dec 22, 2026.
+**Short answer.** Clara is an AI receptionist. Its lowest published plan is $39.99 a month. 300 calls a month of about 3 minutes each come to $39.99 a month on Clara before extras. Billed on top: Extra logins cost $29 a month each, on Clara Pro only. Read on heyitsclara.com, Dec 22, 2026.
 
 ## Every plan
 
@@ -28,33 +28,38 @@ Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fe
 
 ## Closest ones that cost less for the same month
 
-The one that serves the most of the same trades and connect to the most of the same software, at 300 calls a month.
+The 2 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
+| [Caddy](https://aireceptionists.cc/receptionists/caddy) | $20 | None of the same |
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
 
 ## More about Clara
 
 ### How much does Clara cost a year?
 
-Clara's lowest published plan, Clara, is $40 a month, $480 a year; billed annually it is $33 a month, $399 a year. At 300 calls a month of about 3 minutes it comes to $40 a month, $480 a year. These are its published prices carried over twelve months (heyitsclara.com, read Dec 22, 2026); a plan change, an overage or a renewal price can change them.
+Clara's lowest published plan, Clara, is $39.99 a month, or $479.88 a year. With annual billing it is $33.25 a month, or $399 a year. For 300 calls a month of 3 minutes each, Clara costs $39.99 a month, or $479.88 for twelve months at the same usage before extras. Prices from heyitsclara.com, read Dec 22, 2026. Renewal prices can change.
+
+### What do customers say about Clara?
+
+Its app has 4.6 of 5 from 1,276 ratings on Apple's App Store and 4.4 of 5 from 3,955 ratings on Google Play. Of the 65 written App Store reviews we read (Mar 2026 to Nov 2026), the praise that comes back: the app is easy to use (3). The complaints that come back: customers cannot reach support or a live person (6); cancelling is hard or charges continue afterward (5); phone stops receiving calls after using the app (4).
 
 ### Is Clara cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Clara that costs least at that volume comes to $40 a month on its published prices. Of the 95 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, RingReady, $39) and 94 cost more. Across every kind of product for the same trades, 1 of 143 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Clara](https://aireceptionists.cc/receptionists/clara/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Clara that costs least at that volume comes to $39.99 a month on its published prices. Of the 103 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 2 cost less (the lowest, Caddy, $19.99) 1 the same, and 100 cost more. Across every kind of product for the same trades, 2 of 155 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Clara](https://aireceptionists.cc/receptionists/clara/alternatives).
 
 ### Is Clara or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Clara costs less: $40 a month against $409 for Frontivo.io, on their published prices (read Dec 22, 2026 and Dec 13, 2026). At another volume the order can change. [Clara vs Frontivo.io, side by side](https://aireceptionists.cc/compare/clara-vs-frontivo).
+At 300 calls a month of about 3 minutes, Clara costs less: $39.99 a month against $409 for Frontivo.io, on their published prices (read Dec 22, 2026 and Dec 23, 2026). At another volume the order can change. [Clara vs Frontivo.io, side by side](https://aireceptionists.cc/compare/clara-vs-frontivo).
 
 ### Is Clara or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Clara costs less: $40 a month against $160 for Ask Benny, on their published prices (read Dec 22, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Clara, side by side](https://aireceptionists.cc/compare/ask-benny-vs-clara).
+At 300 calls a month of about 3 minutes, Clara costs less: $39.99 a month against $160 for Ask Benny, on their published prices (read Dec 22, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Clara, side by side](https://aireceptionists.cc/compare/ask-benny-vs-clara).
 
 ### Does Clara have a free trial?
 
-Yes: Clara states a 7-day free trial, and its plans then start at $40 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Yes: Clara states a 7-day free trial, and its plans then start at $39.99 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
 ### Can I call Clara's AI receptionist before I buy?
 
@@ -74,7 +79,7 @@ Clara names 27 trades on its own pages: dental offices, HVAC contractors, plumbe
 
 ### What are the alternatives to Clara?
 
-233 other AI receptionists and answering services serve the same trades or any small business. Clara alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+266 other AI receptionists and answering services serve the same trades or any small business. Clara alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

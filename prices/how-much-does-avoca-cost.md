@@ -1,6 +1,6 @@
 # How much does Avoca cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Avoca is an AI receptionist backed by human receptionists. It does not publish its prices. Read on avoca.ai, Nov 30, 2026.
+**Short answer.** Avoca is an AI receptionist backed by human receptionists. It publishes no price. Avoca shows its product in a 30-minute call with its team. Read on avoca.ai, Nov 30, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -38,7 +38,7 @@ Avoca names 10 trades on its own pages: HVAC contractors, plumbers, electricians
 
 ### What are the alternatives to Avoca?
 
-178 other AI receptionists and answering services serve the same trades. Avoca alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+207 other AI receptionists and answering services serve the same trades. Avoca alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

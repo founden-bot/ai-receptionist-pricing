@@ -1,6 +1,6 @@
-# AI receptionists that work with Jobber: 61 compared by monthly bill (December 2026)
+# AI receptionists that work with Jobber: 64 compared by monthly bill (December 2026)
 
-**Short answer.** 61 AI receptionists and answering services say on their own pages that they connect to Jobber, 42 of them directly. For 300 calls a month, the lowest bills among the direct ones are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), each on a plan that includes the connection. Jobber sells an AI receptionist of its own, Jobber Receptionist. $99 a month with 100 conversations, then $0.79 each, on top of a Jobber plan from $49. The Plus plan includes it without a limit. It answers calls and texts around the clock, books visits in your Jobber schedule and alerts you to urgent calls.
+**Short answer.** 64 AI receptionists and answering services say on their own pages that they connect to Jobber, 44 of them directly. For 300 calls a month, the lowest bills among the direct ones are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), each on a plan that includes the connection. Jobber sells an AI receptionist of its own, Jobber Receptionist. $99 a month with 100 conversations, then $0.79 each, on top of a Jobber plan from $49. The Plus plan includes it without a limit. It answers calls and texts around the clock, books visits in your Jobber schedule and alerts you to urgent calls.
 
 ## What each says about Jobber
 
@@ -22,6 +22,7 @@
 | [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) | $349 | Direct | "We integrate with Google Calendar, Calendly, HousecallPro, ServiceTitan, Jobber, and most popular CRMs." ([source](https://lucrovox.com/pricing)) |
 | [ServiceAgent](https://aireceptionists.cc/receptionists/serviceagent) | $349 | Direct | "Calls sync to Jobber automatically" ([source](https://serviceagent.ai/integrations/jobber-crm/)) |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Direct | "HP Housecall Pro J Jobber FUB Follow Up Boss" ([source](https://buzzwisely.com/integrations)) |
+| [Rexpt](https://aireceptionists.cc/receptionists/rexpt) | $435 | Direct | "Integrations with RazorSync and Jobber can schedule field service jobs directly." ([source](https://www.rxpt.ai/pricing)) |
 | [FixCall AI](https://aireceptionists.cc/receptionists/fixcall-ai) | $449 | Direct | "FixCall AI writes new jobs directly into the CRMs appliance repair companies actually use: ServiceWorks, Rossware Service Desk, Housecall Pro, Jobber, Workiz, Service Fus" ([source](https://www.fixcall.ai/best-ai-receptionist-for-appliance-repair)) |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Direct | "Job scheduling and customer sync for Jobber businesses." ([source](https://www.lippy.ai/integrations)) |
 | [Call Crew](https://aireceptionists.cc/receptionists/call-crew) | $497 | Direct | "AI Answering Service for Jobber Users / Call Crew" ([source](https://callcrewhq.com/integrations/jobber)) |
@@ -30,9 +31,8 @@
 | [Local Call AI](https://aireceptionists.cc/receptionists/local-call-ai) | $637 | Direct | "Requests and bookings reach Jobber as new client records or jobs, with scheduling visible across your calendar." ([source](https://getlocalcall.com/features/integrations)) |
 | [Sameday AI](https://aireceptionists.cc/receptionists/sameday-ai) | $789 | Direct | "On a booked call, Sameday writes the customer and the service schedule back so the job is waiting in Jobber when you hang up. What writes back: Customer details; Service " ([source](https://sameday.ai/integration/jobber)) |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "Jobber / CRM & Sales" ([source](https://www.abby.com/integrations/)) |
-| [PATLive](https://aireceptionists.cc/receptionists/patlive) | $1,475 | Direct | "PATLive & Jobber: The Ultimate Integration for Home Service Businesses" ([source](https://www.patlive.com/blog/jobber-integration-home-service-businesses/)) |
 
-Also: Alivo, AnswerForce, AnswerNet, AutoRev, Avoca, FieldCamp, JustCall, KrispCall, LeadTruffle, Lindy, Open.cx, PLMBR, ScheduleBot, SignpostAI, Synthflow, Vendasta AI Receptionist, VoiceValet, MapleVoice (API), AI-Receptionist.com (Zapier), Aira (Zapier), Frontivo.io (Zapier), InstantResponse.AI (Zapier), OnCrew (Zapier), Tinylawn (Zapier), AnswerFirst, Ask Benny, Autocalls, Broccoli AI, dolfyn, Hailey, Hatch, HelloSetter, LumiTalk, NeverClosed.AI, Quo Sona and Sharrk.
+Also: Alivo, AnswerForce, AnswerNet, AutoRev, Avoca, FieldCamp, Hello Gubby, JustCall, KrispCall, LeadTruffle, Lindy, Open.cx, PATLive, PLMBR, ScheduleBot, SignpostAI, Synthflow, Vendasta AI Receptionist, VoiceValet, MapleVoice (API), AI-Receptionist.com (Zapier), Aira (Zapier), Frontivo.io (Zapier), InstantResponse.AI (Zapier), OnCrew (Zapier), Tinylawn (Zapier), AnswerFirst, Ask Benny, Autocalls, Broccoli AI, dolfyn, Hailey, Hatch, HelloSetter, LumiTalk, NeverClosed.AI, PickMyCall (Alex), Quo Sona and Sharrk.
 
 ## Before you pay
 
@@ -42,7 +42,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/jobber](https
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-25. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-27. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

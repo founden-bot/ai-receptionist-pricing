@@ -1,6 +1,6 @@
 # How much does Viva AI cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Viva AI is an AI receptionist. Its lowest published plan is $349 a month with 400 minutes, and an extra minute on it costs $1. 300 calls a month of about 3 minutes come to $350 a month on its published prices. Read on getviva.ai, Dec 8, 2026.
+**Short answer.** Viva AI is an AI receptionist. Its lowest published plan is $349 a month with 400 minutes. An extra minute costs $1.00. 300 calls a month of about 3 minutes each come to $350 a month on Unlimited. Read on getviva.ai, Dec 8, 2026.
 
 ## Every plan
 
@@ -43,7 +43,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Viva AI cost a year?
 
-Viva AI's lowest published plan, Gold, is $349 a month, $4,188 a year. At 300 calls a month of about 3 minutes it comes to $350 a month, $4,200 a year. These are its published prices carried over twelve months (getviva.ai, read Dec 8, 2026); a plan change, an overage or a renewal price can change them.
+Viva AI's lowest published plan, Gold, is $349 a month, or $4,188 a year. For 300 calls a month of 3 minutes each, Unlimited costs $350 a month, or $4,200 for twelve months at the same usage. Prices from getviva.ai, read Dec 8, 2026. Renewal prices can change.
 
 ### Has Viva AI raised its prices?
 
@@ -51,15 +51,15 @@ No. Its lowest price is $349 a month, as on 7 dated copies of its pricing page f
 
 ### Is Viva AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Viva AI that costs least at that volume comes to $350 a month on its published prices. Of the 72 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 52 cost less (the lowest, RingReady, $39) 1 the same, and 19 cost more. Across every kind of product for the same trades, 78 of 112 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Viva AI](https://aireceptionists.cc/receptionists/viva-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Viva AI that costs least at that volume comes to $350 a month on its published prices. Of the 80 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 60 cost less (the lowest, Caddy, $19.99) and 20 cost more. Across every kind of product for the same trades, 89 of 124 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Viva AI](https://aireceptionists.cc/receptionists/viva-ai/alternatives).
 
 ### Is Viva AI or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Viva AI costs less: $350 a month against $633 for AgentZap, on their published prices (read Dec 8, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Viva AI, side by side](https://aireceptionists.cc/compare/agentzap-vs-viva-ai).
+At 300 calls a month of about 3 minutes, Viva AI costs less: $350 a month against $632.50 for AgentZap, on their published prices (read Dec 8, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Viva AI, side by side](https://aireceptionists.cc/compare/agentzap-vs-viva-ai).
 
 ### Is Viva AI or AI Phone 360 cheaper?
 
-At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266 a month against $350 for Viva AI, on their published prices (read Dec 8, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs Viva AI, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-viva-ai).
+At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266.24 a month against $350 for Viva AI, on their published prices (read Dec 8, 2026 and Dec 21, 2026). At another volume the order can change. [AI Phone 360 vs Viva AI, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-viva-ai).
 
 ### Does Viva AI have a free trial?
 
@@ -87,7 +87,7 @@ Viva AI names one trade on its own pages: dental offices.
 
 ### What are the alternatives to Viva AI?
 
-166 other AI receptionists and answering services serve the same trades. Viva AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+198 other AI receptionists and answering services serve the same trades. Viva AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

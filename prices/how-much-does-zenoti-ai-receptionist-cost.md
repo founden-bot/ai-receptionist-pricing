@@ -1,6 +1,6 @@
 # How much does Zenoti AI Receptionist cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Zenoti AI Receptionist is AI phone answering built into practice or business software. It does not publish its prices. Read on zenoti.com, Nov 30, 2026.
+**Short answer.** Zenoti AI Receptionist is AI phone answering built into practice or business software. It publishes no price. You need Zenoti's AI Plus package before you can use its AI. Read on zenoti.com, Nov 30, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -18,7 +18,15 @@ What 300 calls a month cost at Zenoti AI Receptionist cannot be worked out from 
 
 ### Does Zenoti have an AI receptionist?
 
-Yes: Zenoti AI Receptionist. It answers missed and after-hours calls, then books, moves and confirms appointments. Price: quoted by its sales team. [The same answer for 103 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Zenoti AI Receptionist. It answers missed and after-hours calls, then books, moves and confirms appointments. Price: quoted by its sales team. [The same answer for 110 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+
+### What do customers say about Zenoti AI Receptionist?
+
+Its app has 2.8 of 5 from 772 ratings on Apple's App Store. Of the 40 written App Store reviews we read (Jan 2025 to Dec 2026), the complaints that come back: users get logged out or cannot log in (16); the app crashes or freezes often (11); the app is slow or fails to load (9). The reviews are of the whole app, not of its AI receptionist alone.
+
+### How long does Zenoti AI Receptionist take to set up?
+
+Zenoti says most customers are running within days to weeks.
 
 ### Does Zenoti AI Receptionist have a free trial?
 
@@ -38,7 +46,7 @@ Zenoti AI Receptionist names 3 trades on its own pages: med spas, salons and spa
 
 ### What are the alternatives to Zenoti AI Receptionist?
 
-168 other AI receptionists and answering services serve the same trades. Zenoti AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+196 other AI receptionists and answering services serve the same trades. Zenoti AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

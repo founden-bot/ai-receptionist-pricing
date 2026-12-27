@@ -1,6 +1,6 @@
 # How much does PupPilot cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** PupPilot is AI phone answering built into practice or business software. It does not publish its prices. Read on puppilot.co, Dec 20, 2026. On our identical test call it scored 96 of 100.
+**Short answer.** PupPilot is AI phone answering built into practice or business software. Ask the vendor for a quote at your call volume. Read on puppilot.co, Dec 20, 2026. On our identical test call it scored 96 of 100.
 
 ## Closest ones with a price you can work out
 
@@ -22,7 +22,7 @@ Yes: PupPilot states a 7-day free trial. [Every AI receptionist's free trial](ht
 
 ### Is PupPilot HIPAA compliant?
 
-PupPilot calls itself HIPAA compliant, but the pages we read do not say it signs a business associate agreement (BAA). As we read it: "PupPilot is fully HIPAA compliant". Ask for the BAA in writing, and which plan it comes with, before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+PupPilot says on its own pages that it signs a business associate agreement (BAA). As we read it: "PupPilot is fully HIPAA compliant. We provide a signed Business Associate Agreement (BAA) to every clinic". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### What does PupPilot integrate with?
 
@@ -34,7 +34,7 @@ PupPilot names one trade on its own pages: veterinary clinics.
 
 ### What are the alternatives to PupPilot?
 
-154 other AI receptionists and answering services serve the same trades. PupPilot alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+184 other AI receptionists and answering services serve the same trades. PupPilot alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

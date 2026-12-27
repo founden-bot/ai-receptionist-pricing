@@ -1,6 +1,6 @@
 # Best AI receptionist for hotels and inns: real monthly bills compared (December 2026)
 
-**Short answer.** 49 AI receptionists and answering services say on their own pages that they serve hotels and inns. For 300 calls a month, the lowest bills are [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($154), [Aira](https://aireceptionists.cc/receptionists/aira) ($160) and [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160). If your bookings live in Google Calendar, start with the ones that connect to it directly: [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90). If a caller must be able to reach a person outside your team, look at [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) ($530), [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) ($1,161) and [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) ($1,185). On our identical test call, ElevenLabs Agents scored 98, VoiceFleet scored 95 and CallSphere scored 75 of 100.
+**Short answer.** 52 AI receptionists and answering services say on their own pages that they serve hotels and inns. For 300 calls a month, the lowest bills are [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($154), [Aira](https://aireceptionists.cc/receptionists/aira) ($160) and [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160). If your bookings live in Google Calendar, start with the ones that connect to it directly: [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50) and [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89). If a caller must be able to reach a person outside your team, look at [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) ($530), [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) ($1,161) and [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) ($1,185). On our identical test call, ElevenLabs Agents scored 98, VoiceFleet scored 95 and CallSphere scored 75 of 100.
 
 Hotel calls are guests asking about rates and availability, booking or changing a stay, and asking about parking, check-in times and the area, at every hour and often in other languages. A booking call that rings out at night goes to an online travel agency that takes a commission, or to the hotel next door.
 
@@ -24,14 +24,14 @@ Hotel calls are guests asking about rates and availability, booking or changing 
 | [Zoom AI Receptionist](https://aireceptionists.cc/receptionists/zoom-ai-receptionist) | $108 | $288 | $558 | Yes | Google Calendar |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $100 | $298 | $595 | Yes | Google Calendar, Zapier |
 
-16 more have a published price. 18 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/hotels](https://aireceptionists.cc/for/hotels).
+16 more have a published price. 21 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/hotels](https://aireceptionists.cc/for/hotels).
 
 ## By the software you already use
 
 The bill for 300 calls a month on the cheapest plan with that connection, direct connections only.
 
-- **Google Calendar:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99), and 63 more.
-- **HubSpot:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($99), and 31 more.
+- **Google Calendar:** [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), and 70 more.
+- **HubSpot:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($99), and 33 more.
 - **Zapier:** [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) ($69) and [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), and 25 more.
 
 ## What to ask before you sign
@@ -43,7 +43,7 @@ The bill for 300 calls a month on the cheapest plan with that connection, direct
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-25. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-27. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

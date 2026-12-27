@@ -1,6 +1,6 @@
 # How much does Canary Technologies cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Canary Technologies is AI phone answering built into practice or business software. It does not publish its prices. Read on canarytechnologies.com, Dec 24, 2026.
+**Short answer.** Canary Technologies is AI phone answering built into practice or business software. It publishes no price. Canary does not charge per person who uses it: users, data and support are part of every subscription. Read on canarytechnologies.com, Dec 24, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -15,6 +15,10 @@ What 300 calls a month cost at Canary Technologies cannot be worked out from its
 | [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | None of the same |
 
 ## More about Canary Technologies
+
+### Can I cancel Canary Technologies?
+
+The agreement renews by the year, unless you write at least 30 days before the first term ends.
 
 ### Does Canary Technologies have a free trial?
 
@@ -34,7 +38,7 @@ Canary Technologies names one trade on its own pages: hotels and inns.
 
 ### What are the alternatives to Canary Technologies?
 
-151 other AI receptionists and answering services serve the same trades. Canary Technologies alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+179 other AI receptionists and answering services serve the same trades. Canary Technologies alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

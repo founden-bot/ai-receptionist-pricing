@@ -16,11 +16,15 @@ Prices read on [its own page](https://grasshopper.com/pricing/), 2026-12-08.
 
 ### Does Grasshopper have an AI receptionist?
 
-No. Grasshopper has no AI receptionist of its own. It points its customers to Smith.ai, a separate service with its own price. [The same answer for 103 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+No. Grasshopper has no AI receptionist of its own. It points its customers to Smith.ai, a separate service with its own price. [The same answer for 110 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Grasshopper cost a year?
 
-Grasshopper's lowest published plan, True Solo (phone system only), is $18 a month, $216 a year; billed annually it is $14 a month, $168 a year. These are its published prices carried over twelve months (grasshopper.com, read Dec 8, 2026); a plan change, an overage or a renewal price can change them.
+Grasshopper's lowest published plan, True Solo (phone system only), is $18 a month, or $216 a year. With annual billing it is $14 a month, or $168 a year. Prices from grasshopper.com, read Dec 8, 2026. Renewal prices can change.
+
+### What do customers say about Grasshopper?
+
+Its app has 4.8 of 5 from 46,355 ratings on Apple's App Store. Of the 200 written App Store reviews we read (Jan 2025 to Dec 2026), the praise that comes back: the service is easy to use (10); business calls reach personal phones without sharing personal numbers (6); works reliably, including for several long-time users (6). The complaints that come back: cancelling is hard, and charges often are not refunded (31); getting approved to send texts is hard or fails (18); calls sometimes do not ring, connect or stay connected (12).
 
 ### Does Grasshopper have a free trial?
 
@@ -36,7 +40,7 @@ Grasshopper sells to any small business and names no trade in particular.
 
 ### What are the alternatives to Grasshopper?
 
-145 other AI receptionists and answering services serve the same trades or any small business. Grasshopper alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+171 other AI receptionists and answering services serve the same trades or any small business. Grasshopper alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

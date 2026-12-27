@@ -10,16 +10,16 @@ This counts only an AI that answers the business's calls and talks with the call
 
 | Calls a month | The bill | How |
 | ---: | ---: | --- |
-| 100 | $159 | AI Receptionist: 500 minutes: $159 a month (500 minutes included) |
-| 300 | $239 | AI Receptionist: 1,000 minutes: $239 a month (1,000 minutes included) |
-| 600 | $559 | AI Receptionist: 2,500 minutes: $559 a month (2,500 minutes included) |
+| 100 | $159 | AI Receptionist: 500 minutes: $159 a month (500 minutes included) (billed annually) |
+| 300 | $239 | AI Receptionist: 1,000 minutes: $239 a month (1,000 minutes included) (billed annually) |
+| 600 | $559 | AI Receptionist: 2,500 minutes: $559 a month (2,500 minutes included) (billed annually) |
 
 Every plan: [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk).
 
 ## Keep CloudTalk and let another one answer
 
-An AI receptionist from another company does not need you to leave CloudTalk: it gets a number of its own, and CloudTalk forwards the calls you miss, or all of them, to it. The lowest bills for 300 calls a month are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Clara](https://aireceptionists.cc/receptionists/clara) ($40) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49). A bill is the plan plus the extra minutes or calls it would charge, at 3 minutes a call, on the cheapest plan for that month. Taxes and setup fees are not in it. Nobody pays for a place: the order is the bill.
+An AI receptionist from another company does not need you to leave CloudTalk: it gets a number of its own, and CloudTalk forwards the calls you miss, or all of them, to it. The lowest bills for 300 calls a month are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40). A bill is the plan plus the extra minutes or calls it would charge, at 3 minutes a call, on the cheapest plan for that month. Taxes and setup fees are not in it. Nobody pays for a place: the order is the bill.
 
-Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). The same question for 103 phone companies and programs: [aireceptionists.cc/does-it-have-an-ai-receptionist](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). The same question for 110 phone companies and programs: [aireceptionists.cc/does-it-have-an-ai-receptionist](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

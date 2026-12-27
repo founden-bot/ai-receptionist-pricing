@@ -28,7 +28,7 @@ What 300 calls a month cost at OnceHub cannot be worked out from its pages. The 
 
 ### How much does OnceHub cost a year?
 
-OnceHub's lowest published plan, Schedule, is $10 a month, $120 a year. These are its published prices carried over twelve months (oncehub.com, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
+OnceHub's lowest published plan, Schedule, is $10 a month, or $120 a year. Prices from oncehub.com, read Dec 24, 2026. Renewal prices can change.
 
 ### Does OnceHub have a free trial?
 
@@ -52,7 +52,7 @@ OnceHub names 2 trades on its own pages: medical practices and financial advisor
 
 ### What are the alternatives to OnceHub?
 
-169 other AI receptionists and answering services serve the same trades or any small business. OnceHub alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+200 other AI receptionists and answering services serve the same trades or any small business. OnceHub alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

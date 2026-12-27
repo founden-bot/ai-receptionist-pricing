@@ -1,6 +1,6 @@
 # How much does MairyAI cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** MairyAI is an AI receptionist. Its lowest published plan is $199 a month with 500 minutes, and an extra minute on it costs $0.45. 300 calls a month of about 3 minutes come to $379 a month on its published prices. Read on mairyai.com, Dec 23, 2026.
+**Short answer.** MairyAI is an AI receptionist. Its lowest published plan is $199 a month with 500 minutes. An extra minute costs $0.45. 300 calls a month of about 3 minutes each come to $379 a month on Starter. Read on mairyai.com, Dec 23, 2026.
 
 ## Every plan
 
@@ -38,15 +38,23 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does MairyAI cost a year?
 
-MairyAI's lowest published plan, Starter, is $199 a month, $2,388 a year. At 300 calls a month of about 3 minutes it comes to $379 a month, $4,548 a year. These are its published prices carried over twelve months (mairyai.com, read Dec 23, 2026); a plan change, an overage or a renewal price can change them.
+MairyAI's lowest published plan, Starter, is $199 a month, or $2,388 a year. For 300 calls a month of 3 minutes each, Starter costs $379 a month, or $4,548 for twelve months at the same usage. Prices from mairyai.com, read Dec 23, 2026. Renewal prices can change.
+
+### Can I cancel MairyAI?
+
+You cancel from your dashboard at any time, with no minimum term and no setup fee.
+
+### How long does MairyAI take to set up?
+
+MairyAI says setup takes about 15 minutes: services, hours, calendar and a voice, then a test call.
 
 ### Is MairyAI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of MairyAI that costs least at that volume comes to $379 a month on its published prices. Of the 80 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 58 cost less (the lowest, RingReady, $39) and 22 cost more. Across every kind of product for the same trades, 90 of 126 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MairyAI](https://aireceptionists.cc/receptionists/mairyai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of MairyAI that costs least at that volume comes to $379 a month on its published prices. Of the 87 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 67 cost less (the lowest, Caddy, $19.99) and 20 cost more. Across every kind of product for the same trades, 102 of 137 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MairyAI](https://aireceptionists.cc/receptionists/mairyai/alternatives).
 
 ### Is MairyAI or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, MairyAI costs less: $379 a month against $633 for AgentZap, on their published prices (read Dec 23, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs MairyAI, side by side](https://aireceptionists.cc/compare/agentzap-vs-mairyai).
+At 300 calls a month of about 3 minutes, MairyAI costs less: $379 a month against $632.50 for AgentZap, on their published prices (read Dec 23, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs MairyAI, side by side](https://aireceptionists.cc/compare/agentzap-vs-mairyai).
 
 ### Is MairyAI or dolfyn cheaper?
 
@@ -78,7 +86,7 @@ MairyAI names 11 trades on its own pages: HVAC contractors, plumbers, electricia
 
 ### What are the alternatives to MairyAI?
 
-188 other AI receptionists and answering services serve the same trades or any small business. MairyAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+215 other AI receptionists and answering services serve the same trades or any small business. MairyAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

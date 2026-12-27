@@ -1,6 +1,6 @@
 # How much does Answrr cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Answrr is an AI receptionist. Its lowest published plan is $49 a month with 250 minutes, and an extra minute on it costs $0.25. 300 calls a month of about 3 minutes come to $139 a month on its published prices. Read on tryanswrr.com, Dec 1, 2026.
+**Short answer.** Answrr is an AI receptionist. Its lowest published plan is $49 a month with 250 minutes. An extra minute costs $0.25. 300 calls a month of about 3 minutes each come to $139 a month on Growth. Read on tryanswrr.com, Dec 1, 2026.
 
 ## Every plan
 
@@ -29,16 +29,20 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
+| [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) | $40 | None of the same |
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | None of the same |
-| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | None of the same |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | None of the same |
 
 ## More about Answrr
 
 ### How much does Answrr cost a year?
 
-Answrr's lowest published plan, Solo, is $49 a month, $588 a year. At 300 calls a month of about 3 minutes it comes to $139 a month, $1,668 a year. These are its published prices carried over twelve months (tryanswrr.com, read Dec 1, 2026); a plan change, an overage or a renewal price can change them.
+Answrr's lowest published plan, Solo, is $49 a month, or $588 a year. For 300 calls a month of 3 minutes each, Growth costs $139 a month, or $1,668 for twelve months at the same usage. Prices from tryanswrr.com, read Dec 1, 2026. Renewal prices can change.
+
+### How long does Answrr take to set up?
+
+Answrr says it sets you up on a free call, and that most businesses are live within 24 hours.
 
 ### Has Answrr raised its prices?
 
@@ -46,7 +50,7 @@ No, it got cheaper. Its lowest price was $99 a month (300 minutes) on Apr 15, 20
 
 ### Is Answrr cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Answrr that costs least at that volume comes to $139 a month on its published prices. Of the 71 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 8 cost less (the lowest, RingReady, $39) and 63 cost more. Across every kind of product for the same trades, 18 of 112 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Answrr](https://aireceptionists.cc/receptionists/answrr/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Answrr that costs least at that volume comes to $139 a month on its published prices. Of the 78 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 14 cost less (the lowest, Caddy, $19.99) and 64 cost more. Across every kind of product for the same trades, 25 of 123 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Answrr](https://aireceptionists.cc/receptionists/answrr/alternatives).
 
 ### Is Answrr or Ask Benny cheaper?
 
@@ -78,7 +82,7 @@ Answrr names 3 trades on its own pages: water and fire restoration companies, la
 
 ### What are the alternatives to Answrr?
 
-170 other AI receptionists and answering services serve the same trades or any small business. Answrr alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+199 other AI receptionists and answering services serve the same trades or any small business. Answrr alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

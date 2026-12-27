@@ -1,6 +1,6 @@
 # How much does NextPhone cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** NextPhone is an AI receptionist. Its lowest published plan is $199 a month. 300 calls a month of about 3 minutes come to $199 a month on its published prices. Read on getnextphone.com, Dec 8, 2026.
+**Short answer.** NextPhone is an AI receptionist. Its lowest published plan is $199 a month. 300 calls a month of about 3 minutes each come to $199 a month on Pro. Read on getnextphone.com, Dec 23, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Growth | $299 | No limit | None |
 | Scale | $599 | No limit | None |
 
-Prices read on [its own page](https://www.getnextphone.com/pricing), 2026-12-08.
+Prices read on [its own page](https://www.getnextphone.com/pricing), 2026-12-23.
 
 ## What a real month comes to
 
@@ -32,7 +32,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | Zapier, ServiceTitan, Jobber, Clio |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | Zapier, ServiceTitan, Jobber, Slack |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | ServiceM8, HubSpot, Zoho CRM, Pipedrive |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, Calendly, Cal.com |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Calendly, Acuity Scheduling, Zapier |
@@ -42,23 +42,31 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does NextPhone cost a year?
 
-NextPhone's lowest published plan, Pro, is $199 a month, $2,388 a year; billed annually it is $166 a month, $1,992 a year. At 300 calls a month of about 3 minutes it comes to $199 a month, $2,388 a year. These are its published prices carried over twelve months (getnextphone.com, read Dec 8, 2026); a plan change, an overage or a renewal price can change them.
+NextPhone's lowest published plan, Pro, is $199 a month, or $2,388 a year. With annual billing it is $166 a month, or $1,992 a year. For 300 calls a month of 3 minutes each, Pro costs $199 a month, or $2,388 for twelve months at the same usage. Prices from getnextphone.com, read Dec 23, 2026. Renewal prices can change.
+
+### Can I cancel NextPhone?
+
+You cancel before the renewal and keep it until the paid period ends. Nothing is refunded for part of a period.
+
+### How long does NextPhone take to set up?
+
+NextPhone says setup takes about five minutes on Pro: you enter your website and it drafts the receptionist.
 
 ### Has NextPhone raised its prices?
 
-No. Its lowest price is $199 a month, as on 3 dated copies of its pricing page from Mar 6 to Jul 17, 2026. Its plans cost the same today. From dated copies of getnextphone.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 8, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No. Its lowest price is $199 a month, as on 3 dated copies of its pricing page from Mar 6 to Jul 17, 2026. Its plans cost the same today. From dated copies of getnextphone.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 23, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is NextPhone cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of NextPhone that costs least at that volume comes to $199 a month on its published prices. Of the 95 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 32 cost less (the lowest, RingReady, $39) 4 the same, and 59 cost more. Across every kind of product for the same trades, 49 of 141 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than NextPhone](https://aireceptionists.cc/receptionists/nextphone/alternatives).
+At 300 calls a month of about 3 minutes, the plan of NextPhone that costs least at that volume comes to $199 a month on its published prices. Of the 102 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 39 cost less (the lowest, Caddy, $19.99) 5 the same, and 58 cost more. Across every kind of product for the same trades, 59 of 152 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than NextPhone](https://aireceptionists.cc/receptionists/nextphone/alternatives).
 
 ### Is NextPhone or Upfirst cheaper?
 
-At 300 calls a month of about 3 minutes, Upfirst costs less: $160 a month against $199 for NextPhone, on their published prices (read Dec 8, 2026 and Nov 30, 2026). At another volume the order can change. [NextPhone vs Upfirst, side by side](https://aireceptionists.cc/compare/nextphone-vs-upfirst).
+At 300 calls a month of about 3 minutes, Upfirst costs less: $159.95 a month against $199 for NextPhone, on their published prices (read Dec 23, 2026 and Nov 30, 2026). At another volume the order can change. [NextPhone vs Upfirst, side by side](https://aireceptionists.cc/compare/nextphone-vs-upfirst).
 
 ### Is NextPhone or Dialzara cheaper?
 
-At 300 calls a month of about 3 minutes, NextPhone costs less: $199 a month against $349 for Dialzara, on their published prices (read Dec 8, 2026 and Nov 30, 2026). At another volume the order can change. [Dialzara vs NextPhone, side by side](https://aireceptionists.cc/compare/dialzara-vs-nextphone).
+At 300 calls a month of about 3 minutes, NextPhone costs less: $199 a month against $349 for Dialzara, on their published prices (read Dec 23, 2026 and Nov 30, 2026). At another volume the order can change. [Dialzara vs NextPhone, side by side](https://aireceptionists.cc/compare/dialzara-vs-nextphone).
 
 ### Does NextPhone have a free trial?
 
@@ -74,7 +82,7 @@ NextPhone's own pages say it puts the caller through and alerts your on-call per
 
 ### What does NextPhone integrate with?
 
-NextPhone says it connects to Google Calendar, Clio, HubSpot, Zapier, Jobber, ServiceTitan, Housecall Pro, Boulevard, Mindbody, Workiz, Service Fusion, Service Autopilot and 38 more, according to its own pages (read Dec 8, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+NextPhone says it connects to Google Calendar, Clio, HubSpot, Zapier, Jobber, ServiceTitan, Housecall Pro, Boulevard, Mindbody, Workiz, Service Fusion, Service Autopilot and 39 more, according to its own pages (read Dec 23, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is NextPhone for?
 
@@ -82,7 +90,7 @@ NextPhone names 34 trades on its own pages: HVAC contractors, plumbers, electric
 
 ### What are the alternatives to NextPhone?
 
-233 other AI receptionists and answering services serve the same trades or any small business. NextPhone alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+261 other AI receptionists and answering services serve the same trades or any small business. NextPhone alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

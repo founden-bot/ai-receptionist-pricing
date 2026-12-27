@@ -1,6 +1,6 @@
 # How much does VirtualPBX cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** VirtualPBX is a business phone system with an AI receptionist add-on. Its lowest published plan is $99 a month. 300 calls a month of about 3 minutes come to $99 a month on its published prices. Read on virtualpbx.com, Dec 21, 2026.
+**Short answer.** VirtualPBX is a business phone system with an AI receptionist add-on. Its lowest published plan is $99 a month. 300 calls a month of about 3 minutes each come to $99 a month on Smarter Voice + AI. Read on virtualpbx.com, Dec 21, 2026.
 
 ## Every plan
 
@@ -42,19 +42,19 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does VirtualPBX have an AI receptionist?
 
-Yes: AI Employee. It answers after hours, screens calls and sends them to the right person. Price: $99 a month with the phone service for up to 5 people. [The same answer for 103 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: AI Employee. It answers after hours, screens calls and sends them to the right person. Price: $99 a month with the phone service for up to 5 people. [The same answer for 110 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does VirtualPBX cost a year?
 
-VirtualPBX's lowest published plan, Smarter Voice + AI, is $99 a month, $1,188 a year. At 300 calls a month of about 3 minutes it comes to $99 a month, $1,188 a year. These are its published prices carried over twelve months (virtualpbx.com, read Dec 21, 2026); a plan change, an overage or a renewal price can change them.
+VirtualPBX's lowest published plan, Smarter Voice + AI, is $99 a month, or $1,188 a year. For 300 calls a month of 3 minutes each, Smarter Voice + AI costs $99 a month, or $1,188 for twelve months at the same usage. Prices from virtualpbx.com, read Dec 21, 2026. Renewal prices can change.
 
 ### Is VirtualPBX cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of VirtualPBX that costs least at that volume comes to $99 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Allo AI Receptionist, $90) 1 the same, and 11 cost more. Across every kind of product for the same trades, 10 of 121 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VirtualPBX](https://aireceptionists.cc/receptionists/virtualpbx/alternatives).
+At 300 calls a month of about 3 minutes, the plan of VirtualPBX that costs least at that volume comes to $99 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Allo AI Receptionist, $90) 1 the same, and 12 cost more. Across every kind of product for the same trades, 13 of 133 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VirtualPBX](https://aireceptionists.cc/receptionists/virtualpbx/alternatives).
 
 ### Is VirtualPBX or Aira cheaper?
 
-At 300 calls a month of about 3 minutes, VirtualPBX costs less: $99 a month against $160 for Aira, on their published prices (read Dec 21, 2026 and Dec 8, 2026). At another volume the order can change. [Aira vs VirtualPBX, side by side](https://aireceptionists.cc/compare/aira-vs-virtualpbx).
+At 300 calls a month of about 3 minutes, VirtualPBX costs less: $99 a month against $159.95 for Aira, on their published prices (read Dec 21, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs VirtualPBX, side by side](https://aireceptionists.cc/compare/aira-vs-virtualpbx).
 
 ### Is VirtualPBX or Ask Benny cheaper?
 
@@ -82,7 +82,7 @@ VirtualPBX names 6 trades on its own pages: medical practices, contractors and r
 
 ### What are the alternatives to VirtualPBX?
 
-201 other AI receptionists and answering services serve the same trades or any small business. VirtualPBX alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+233 other AI receptionists and answering services serve the same trades or any small business. VirtualPBX alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

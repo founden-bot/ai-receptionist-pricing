@@ -1,6 +1,6 @@
 # How much does Housecall Pro CSR AI cost? Every published plan (December 2026)
 
-**Short answer.** Housecall Pro CSR AI is AI phone answering built into practice or business software. The price of its AI receptionist is a quote; only the plans it is added to have a published price. Read on housecallpro.com, Nov 30, 2026.
+**Short answer.** Housecall Pro CSR AI is AI phone answering built into practice or business software. The AI receptionist requires a separate quote on top of the base plan. Read on housecallpro.com, Nov 30, 2026.
 
 ## Every plan
 
@@ -26,7 +26,19 @@ What 300 calls a month cost at Housecall Pro CSR AI cannot be worked out from it
 
 ### Does Housecall Pro have an AI receptionist?
 
-Yes: CSR AI. CSR AI answers calls and chats day or night and books the job on your Housecall Pro schedule. Price: quoted by its sales team. [The same answer for 103 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: CSR AI. CSR AI answers calls and chats day or night and books the job on your Housecall Pro schedule. Price: quoted by its sales team. [The same answer for 110 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+
+### What do customers say about Housecall Pro CSR AI?
+
+Its app has 4.7 of 5 from 33,244 ratings on Apple's App Store. Of the 50 written App Store reviews we read (Nov 2026 to Dec 2026), the praise that comes back: estimates, invoices and payments are handled in the app (5); jobs and customer information stay organized (4); the app is easy to use (3). The complaints that come back: recent update made the app harder to use (9); price feels high (3); support often fails to fix reported problems (3). The reviews are of the whole app, not of its AI receptionist alone.
+
+### Can I cancel Housecall Pro CSR AI?
+
+You can cancel at any time, and try Housecall Pro free for 14 days without a card.
+
+### How long does Housecall Pro CSR AI take to set up?
+
+Housecall Pro says you are live in minutes: you forward your calls and use the settings you already have there.
 
 ### Does Housecall Pro CSR AI have a free trial?
 
@@ -50,7 +62,7 @@ Housecall Pro CSR AI names 4 trades on its own pages: HVAC contractors, plumbers
 
 ### What are the alternatives to Housecall Pro CSR AI?
 
-173 other AI receptionists and answering services serve the same trades. Housecall Pro CSR AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+199 other AI receptionists and answering services serve the same trades. Housecall Pro CSR AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -1,6 +1,6 @@
 # How much does Hatch cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Hatch is an AI receptionist. It does not publish its prices. Read on usehatchapp.com, Dec 23, 2026.
+**Short answer.** Hatch is an AI receptionist. It publishes no price. The quote depends on how many locations you run and how many calls you get. Read on usehatchapp.com, Dec 23, 2026.
 
 ## Every plan
 
@@ -25,6 +25,10 @@ What 300 calls a month cost at Hatch cannot be worked out from its pages. The 5 
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Google Calendar, Calendly, HubSpot, Salesforce |
 
 ## More about Hatch
+
+### Can I cancel Hatch?
+
+Fees are due when the invoice comes, and cannot be cancelled or refunded. You can end the agreement early only when Hatch seriously breaks it and does not put that right within 30 days.
 
 ### Does Hatch have a free trial?
 
@@ -52,7 +56,7 @@ Hatch names 8 trades on its own pages: HVAC contractors, roofers, home service b
 
 ### What are the alternatives to Hatch?
 
-177 other AI receptionists and answering services serve the same trades. Hatch alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+203 other AI receptionists and answering services serve the same trades. Hatch alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -1,6 +1,6 @@
 # How much does Keragon cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Keragon is a platform for building your own AI voice agent. The price of its AI receptionist is a quote; only the plans it is added to have a published price. Billed on top: The voice AI it answers with (Retell AI or Vapi) is a separate account of yours. Read on keragon.com, Dec 24, 2026.
+**Short answer.** Keragon is a platform for building your own AI voice agent. The AI receptionist requires a separate quote on top of the base plan. Billed on top: The voice AI it answers with (Retell AI or Vapi) is a separate account of yours. Read on keragon.com, Dec 24, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -22,7 +22,7 @@ Yes: Keragon states a 14-day free trial with no card needed. [Every AI reception
 
 ### Is Keragon HIPAA compliant?
 
-Keragon calls itself HIPAA compliant, but the pages we read do not say it signs a business associate agreement (BAA). As we read it: "Keragon is fully HIPAA-compliant". Ask for the BAA in writing, and which plan it comes with, before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Keragon says on its own pages that it signs a business associate agreement (BAA). As we read it: "BAA included on all plans". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### What does Keragon integrate with?
 
@@ -34,7 +34,7 @@ Keragon names 5 trades on its own pages: dental offices, medical practices, med 
 
 ### What are the alternatives to Keragon?
 
-186 other AI receptionists and answering services serve the same trades. Keragon alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+220 other AI receptionists and answering services serve the same trades. Keragon alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

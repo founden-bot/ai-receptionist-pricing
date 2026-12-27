@@ -1,6 +1,6 @@
 # How much does AnswerConnect cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** AnswerConnect is a live answering service. It does not publish its prices. Read on answerconnect.com, Nov 30, 2026.
+**Short answer.** AnswerConnect is a live answering service. It publishes no price. You pay by the whole minute, so part of a minute counts as one. Read on answerconnect.com, Nov 30, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -8,13 +8,21 @@ What 300 calls a month cost at AnswerConnect cannot be worked out from its pages
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | $299 | Clio, HubSpot, Zoho CRM, Pipedrive |
+| [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | $299 | HubSpot, Zoho CRM, Pipedrive, Zendesk |
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | Clio, Zapier, Thryv, PracticePanther |
-| [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) | $530 | Clio, Microsoft Outlook, Zoho CRM, Pipedrive |
+| [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) | $530 | Microsoft Outlook, Zoho CRM, Pipedrive, Keap |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Clio, PracticePanther, HubSpot, Salesforce |
-| [Posh Virtual Receptionists](https://aireceptionists.cc/receptionists/posh) | $1,755 | Clio, HubSpot |
+| [Davinci Virtual](https://aireceptionists.cc/receptionists/davinci-virtual) | $1,617 | None of the same |
 
 ## More about AnswerConnect
+
+### What do customers say about AnswerConnect?
+
+Its app has 4.7 of 5 from 1,083 ratings on Apple's App Store and 4.4 of 5 from 223 ratings on Google Play.
+
+### Can I cancel AnswerConnect?
+
+You sign for at least 90 days. After that you can end it at any time, in writing.
 
 ### Does AnswerConnect have a free trial?
 
@@ -42,7 +50,7 @@ AnswerConnect names 12 trades on its own pages: dental offices, medical practice
 
 ### What are the alternatives to AnswerConnect?
 
-222 other AI receptionists and answering services serve the same trades or any small business. AnswerConnect alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+257 other AI receptionists and answering services serve the same trades or any small business. AnswerConnect alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

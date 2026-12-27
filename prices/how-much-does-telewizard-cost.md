@@ -1,6 +1,6 @@
 # How much does TeleWizard cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** TeleWizard is an AI receptionist. It does not publish its prices. Read on telewizard.ai, Dec 24, 2026.
+**Short answer.** TeleWizard is an AI receptionist. It publishes no price. TeleWizard bills in credits. Its own example, a call of 2 minutes 10 seconds that books one appointment, uses 18 of them, and the page gives no price for a credit. Read on telewizard.ai, Dec 24, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -8,13 +8,17 @@ What 300 calls a month cost at TeleWizard cannot be worked out from its pages. T
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Clio |
+| [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $146 | Clio |
 | [Aira](https://aireceptionists.cc/receptionists/aira) | $160 | None of the same |
-| [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | None of the same |
-| [Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute) | $256 | None of the same |
-| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | None of the same |
-| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | None of the same |
+| [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | Clio |
+| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Clio |
 
 ## More about TeleWizard
+
+### What do TeleWizard reviews say?
+
+TeleWizard's site shows six reviews of five stars each. We found no outside review page to check them against.
 
 ### Does TeleWizard have a free trial?
 
@@ -38,7 +42,7 @@ TeleWizard names 5 trades on its own pages: medical practices, law firms, hotels
 
 ### What are the alternatives to TeleWizard?
 
-191 other AI receptionists and answering services serve the same trades. TeleWizard alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+224 other AI receptionists and answering services serve the same trades. TeleWizard alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -1,6 +1,6 @@
 # How much does KrispCall cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** KrispCall is a business phone system with an AI receptionist add-on. It does not publish its prices. Read on krispcall.com, Dec 17, 2026.
+**Short answer.** KrispCall is a business phone system with an AI receptionist add-on. It publishes no price. Recording calls costs extra on the Starter plan: $5 a month for 1,000 minutes. Read on krispcall.com, Dec 17, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -10,7 +10,7 @@ What 300 calls a month cost at KrispCall cannot be worked out from its pages. Th
 | --- | ---: | --- |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Clio, Jobber, Follow Up Boss, HubSpot |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Clio, HubSpot, Zapier, Jobber |
-| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Jobber, Follow Up Boss, Zoho CRM, Pipedrive |
+| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Jobber, Clio, Follow Up Boss, Zoho CRM |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Zoho CRM, Zapier, Jobber, Clio |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Jobber, Follow Up Boss, HubSpot, Salesforce |
 
@@ -18,7 +18,15 @@ What 300 calls a month cost at KrispCall cannot be worked out from its pages. Th
 
 ### Does KrispCall have an AI receptionist?
 
-Not yet. KrispCall marks its AI Voice Agent as coming soon and states no price for it. Its phone plans work with a receptionist you forward calls to. [The same answer for 103 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Not yet. KrispCall marks its AI Voice Agent as coming soon and states no price for it. Its phone plans work with a receptionist you forward calls to. [The same answer for 110 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+
+### What do customers say about KrispCall?
+
+Its app has 1.9 of 5 from 57 ratings on Apple's App Store. Of the 10 written App Store reviews we read (Mar 2025 to Dec 2026), the complaints that come back: purchase limits or requirements surface only after paying (3); money paid for unusable service is not returned (3); app is not intuitive or user friendly (2).
+
+### Can I cancel KrispCall?
+
+You cancel yourself in your account settings, under billing.
 
 ### Does KrispCall have a free trial?
 
@@ -26,7 +34,7 @@ KrispCall's pages state no free trial of a set length. What they say about tryin
 
 ### Is KrispCall HIPAA compliant?
 
-The pages of KrispCall we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+KrispCall calls itself HIPAA compliant, but the pages we read do not say it signs a business associate agreement (BAA). As we read it: "KrispCall is HIPAA compliant and follows all the practices to meet HIPAA criteria". Ask for the BAA in writing, and which plan it comes with, before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does KrispCall handle emergency calls?
 
@@ -42,7 +50,7 @@ KrispCall names 8 trades on its own pages: medical practices, home service busin
 
 ### What are the alternatives to KrispCall?
 
-212 other AI receptionists and answering services serve the same trades or any small business. KrispCall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+244 other AI receptionists and answering services serve the same trades or any small business. KrispCall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

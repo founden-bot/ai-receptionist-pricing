@@ -1,6 +1,6 @@
 # How much does Moneypenny cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Moneypenny is an AI receptionist backed by human receptionists. Its lowest published plan is $99 a month with 50 calls, and an extra call on it costs $2.39. 300 calls a month of about 3 minutes come to $530 a month on its published prices. Read on moneypenny.com, Dec 8, 2026.
+**Short answer.** Moneypenny is an AI receptionist backed by human receptionists. Its lowest published plan is $99 a month with 50 calls. An extra call costs $2.39. 300 calls a month of about 3 minutes each come to $529.50 a month on AI Receptionist 250 calls. Read on moneypenny.com, Dec 8, 2026.
 
 ## Every plan
 
@@ -34,26 +34,26 @@ The 3 that serve the most of the same trades and connect to the most of the same
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) | $270 | None of the same |
-| [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | $299 | Clio, Zoho CRM, Pipedrive |
-| [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | Clio, Pipedrive, Slack |
+| [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | $299 | Zoho CRM, Pipedrive |
+| [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | Pipedrive, Slack |
 
 ## More about Moneypenny
 
 ### How much does Moneypenny cost a year?
 
-Moneypenny's lowest published plan, AI Receptionist 50 calls, is $99 a month, $1,188 a year. At 300 calls a month of about 3 minutes it comes to $530 a month, $6,354 a year. These are its published prices carried over twelve months (moneypenny.com, read Dec 8, 2026); a plan change, an overage or a renewal price can change them.
+Moneypenny's lowest published plan, AI Receptionist 50 calls, is $99 a month, or $1,188 a year. For 300 calls a month of 3 minutes each, AI Receptionist 250 calls costs $529.50 a month, or $6,354 for twelve months at the same usage. Prices from moneypenny.com, read Dec 8, 2026. Renewal prices can change.
 
 ### Is Moneypenny cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Moneypenny that costs least at that volume comes to $530 a month on its published prices. Of the 6 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, ReceptionHQ, $270) and 3 cost more. Across every kind of product for the same trades, 118 of 136 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Moneypenny](https://aireceptionists.cc/receptionists/moneypenny/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Moneypenny that costs least at that volume comes to $529.50 a month on its published prices. Of the 6 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, ReceptionHQ, $270) and 3 cost more. Across every kind of product for the same trades, 130 of 147 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Moneypenny](https://aireceptionists.cc/receptionists/moneypenny/alternatives).
 
 ### Is Moneypenny or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $530 for Moneypenny, on their published prices (read Dec 8, 2026 and Dec 13, 2026). At another volume the order can change. [Frontivo.io vs Moneypenny, side by side](https://aireceptionists.cc/compare/frontivo-vs-moneypenny).
+At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $529.50 for Moneypenny, on their published prices (read Dec 8, 2026 and Dec 23, 2026). At another volume the order can change. [Frontivo.io vs Moneypenny, side by side](https://aireceptionists.cc/compare/frontivo-vs-moneypenny).
 
 ### Is Moneypenny or My AI Front Desk cheaper?
 
-At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $264 a month against $530 for Moneypenny, on their published prices (read Dec 8, 2026 and Nov 30, 2026). At another volume the order can change. [Moneypenny vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/moneypenny-vs-my-ai-front-desk).
+At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $264 a month against $529.50 for Moneypenny, on their published prices (read Dec 8, 2026 and Nov 30, 2026). At another volume the order can change. [Moneypenny vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/moneypenny-vs-my-ai-front-desk).
 
 ### Does Moneypenny have a free trial?
 
@@ -81,7 +81,7 @@ Moneypenny names 13 trades on its own pages: dental offices, medical practices, 
 
 ### What are the alternatives to Moneypenny?
 
-229 other AI receptionists and answering services serve the same trades or any small business. Moneypenny alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+264 other AI receptionists and answering services serve the same trades or any small business. Moneypenny alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

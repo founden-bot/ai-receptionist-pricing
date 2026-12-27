@@ -1,6 +1,6 @@
 # How much does Solvea cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Solvea is a business phone system with an AI receptionist add-on. It does not publish its prices. Read on solvea.cx, Dec 20, 2026.
+**Short answer.** Solvea is a business phone system with an AI receptionist add-on. Ask the vendor for a quote at your call volume. Read on solvea.cx, Dec 20, 2026.
 
 ## Every plan
 
@@ -46,7 +46,7 @@ Solvea names 7 trades on its own pages: dental offices, medical practices, HVAC 
 
 ### What are the alternatives to Solvea?
 
-219 other AI receptionists and answering services serve the same trades or any small business. Solvea alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+253 other AI receptionists and answering services serve the same trades or any small business. Solvea alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

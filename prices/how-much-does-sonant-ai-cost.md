@@ -1,6 +1,6 @@
 # How much does Sonant AI cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Sonant AI is an AI receptionist. It does not publish its prices. Read on sonant.ai, Dec 8, 2026.
+**Short answer.** Sonant AI is an AI receptionist. Ask the vendor for a quote at your call volume. Read on sonant.ai, Dec 8, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -38,7 +38,7 @@ Sonant AI names one trade on its own pages: insurance agencies.
 
 ### What are the alternatives to Sonant AI?
 
-151 other AI receptionists and answering services serve the same trades. Sonant AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+177 other AI receptionists and answering services serve the same trades. Sonant AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -27,7 +27,7 @@ What 300 calls a month cost at Talopet cannot be worked out from its pages. The 
 
 ### How much does Talopet cost a year?
 
-Talopet's lowest published plan, Growth, is $199 a month, $2,388 a year. These are its published prices carried over twelve months (talopet.com, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
+Talopet's lowest published plan, Growth, is $199 a month, or $2,388 a year. Prices from talopet.com, read Dec 24, 2026. Renewal prices can change.
 
 ### Has Talopet raised its prices?
 
@@ -51,7 +51,7 @@ Talopet names one trade on its own pages: pet groomers.
 
 ### What are the alternatives to Talopet?
 
-152 other AI receptionists and answering services serve the same trades. Talopet alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+178 other AI receptionists and answering services serve the same trades. Talopet alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

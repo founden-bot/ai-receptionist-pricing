@@ -1,6 +1,6 @@
 # How much does Lace AI cost? The real monthly bill (December 2026)
 
-**Short answer.** Lace AI is an AI receptionist. It charges by the minute, from $0.99 a minute. 300 calls a month of about 3 minutes come to $891 a month on its published prices. Read on help.lace.ai, Dec 20, 2026.
+**Short answer.** Lace AI is an AI receptionist. It charges from $0.99 per minute. 300 calls a month of about 3 minutes each come to $891 a month on Pay per minute. Read on help.lace.ai, Dec 20, 2026.
 
 ## Every plan
 
@@ -36,11 +36,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Is Lace AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Lace AI that costs least at that volume comes to $891 a month on its published prices. Of the 75 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 74 cost less (the lowest, RingReady, $39) and 1 cost more. Across every kind of product for the same trades, 110 of 118 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Lace AI](https://aireceptionists.cc/receptionists/lace-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Lace AI that costs least at that volume comes to $891 a month on its published prices. Of the 82 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 81 cost less (the lowest, Caddy, $19.99) and 1 cost more. Across every kind of product for the same trades, 121 of 129 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Lace AI](https://aireceptionists.cc/receptionists/lace-ai/alternatives).
 
 ### Is Lace AI or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, AgentZap costs less: $633 a month against $891 for Lace AI, on their published prices (read Dec 20, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Lace AI, side by side](https://aireceptionists.cc/compare/agentzap-vs-lace-ai).
+At 300 calls a month of about 3 minutes, AgentZap costs less: $632.50 a month against $891 for Lace AI, on their published prices (read Dec 20, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Lace AI, side by side](https://aireceptionists.cc/compare/agentzap-vs-lace-ai).
 
 ### Is Lace AI or AutomateNexus Voice cheaper?
 
@@ -64,7 +64,7 @@ Lace AI names 3 trades on its own pages: HVAC contractors, plumbers and home ser
 
 ### What are the alternatives to Lace AI?
 
-173 other AI receptionists and answering services serve the same trades. Lace AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+199 other AI receptionists and answering services serve the same trades. Lace AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

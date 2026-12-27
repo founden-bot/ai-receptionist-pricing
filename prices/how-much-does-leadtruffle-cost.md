@@ -1,6 +1,6 @@
 # How much does LeadTruffle cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** LeadTruffle is an AI receptionist. It does not publish its prices. Read on leadtruffle.co, Dec 12, 2026.
+**Short answer.** LeadTruffle is an AI receptionist. It publishes no price. The quote depends on the plan, how many leads you get, how much help you want at the start and whether its team runs it for you. Read on leadtruffle.co, Dec 12, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -15,6 +15,14 @@ What 300 calls a month cost at LeadTruffle cannot be worked out from its pages. 
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Google Calendar, Housecall Pro, Jobber, Workiz |
 
 ## More about LeadTruffle
+
+### Can I cancel LeadTruffle?
+
+Every plan is month to month, and only Enterprise may offer an annual agreement.
+
+### How long does LeadTruffle take to set up?
+
+LeadTruffle says most customers are live within 24 to 48 hours.
 
 ### Does LeadTruffle have a free trial?
 
@@ -42,7 +50,7 @@ LeadTruffle names 10 trades on its own pages: HVAC contractors, plumbers, electr
 
 ### What are the alternatives to LeadTruffle?
 
-177 other AI receptionists and answering services serve the same trades. LeadTruffle alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+203 other AI receptionists and answering services serve the same trades. LeadTruffle alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

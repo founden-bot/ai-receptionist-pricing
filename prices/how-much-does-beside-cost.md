@@ -1,6 +1,6 @@
 # How much does Beside cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Beside is a business phone system with an AI receptionist add-on. Its lowest published plan is $199 a month. 300 calls a month of about 3 minutes come to $199 a month on its published prices. Read on help.beside.com, Dec 24, 2026.
+**Short answer.** Beside is a business phone system with an AI receptionist add-on. Its lowest published plan is $199 a month. 300 calls a month of about 3 minutes each come to $199 a month on Beside Pro. Read on help.beside.com, Dec 24, 2026.
 
 ## Every plan
 
@@ -36,15 +36,19 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Beside cost a year?
 
-Beside's lowest published plan, Beside Pro, is $199 a month, $2,388 a year. At 300 calls a month of about 3 minutes it comes to $199 a month, $2,388 a year. These are its published prices carried over twelve months (help.beside.com, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
+Beside's lowest published plan, Beside Pro, is $199 a month, or $2,388 a year. For 300 calls a month of 3 minutes each, Beside Pro costs $199 a month, or $2,388 for twelve months at the same usage. Prices from help.beside.com, read Dec 24, 2026. Renewal prices can change.
+
+### What do customers say about Beside?
+
+Its app has 4.8 of 5 from 9,320 ratings on Apple's App Store and 3.1 of 5 from 53 ratings on Google Play. Of the 200 written App Store reviews we read (Nov 2025 to Dec 2026), the praise that comes back: aI takes calls when owners are busy (17); calls get recorded, transcribed or summarized for later (15); aI sounds natural, and some callers think it's human (8). The complaints that come back: calls often fail to ring, connect or stay connected (41); support is slow, hard to reach or unhelpful (24); call audio is often poor or cannot be heard (17).
 
 ### Is Beside cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Beside that costs least at that volume comes to $199 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 4 cost less (the lowest, Allo AI Receptionist, $90) and 9 cost more. Across every kind of product for the same trades, 45 of 129 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Beside](https://aireceptionists.cc/receptionists/beside/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Beside that costs least at that volume comes to $199 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 5 cost less (the lowest, Allo AI Receptionist, $90) and 9 cost more. Across every kind of product for the same trades, 55 of 140 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Beside](https://aireceptionists.cc/receptionists/beside/alternatives).
 
 ### Is Beside or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Beside costs less: $199 a month against $633 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Beside, side by side](https://aireceptionists.cc/compare/agentzap-vs-beside).
+At 300 calls a month of about 3 minutes, Beside costs less: $199 a month against $632.50 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Beside, side by side](https://aireceptionists.cc/compare/agentzap-vs-beside).
 
 ### Is Beside or Ask Benny cheaper?
 
@@ -60,7 +64,7 @@ Yes: Beside publishes a demo phone number on its site (beside.com/ai-receptionis
 
 ### Is Beside HIPAA compliant?
 
-The pages of Beside we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Beside says on its own pages that it does not sign a business associate agreement (BAA): "Beside is not HIPAA compliant and does not sign Business Associate Agreements (BAAs)". A dental, medical or med spa practice whose calls carry patient information needs a receptionist that signs one. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does Beside handle emergency calls?
 
@@ -76,7 +80,7 @@ Beside names 12 trades on its own pages: HVAC contractors, plumbers, electrician
 
 ### What are the alternatives to Beside?
 
-207 other AI receptionists and answering services serve the same trades or any small business. Beside alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+234 other AI receptionists and answering services serve the same trades or any small business. Beside alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

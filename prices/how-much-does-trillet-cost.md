@@ -39,7 +39,7 @@ What 300 calls a month cost at Trillet Juney cannot be worked out from its pages
 
 ### How much does Trillet Juney cost a year?
 
-Trillet Juney's lowest published plan, Juney Starter, is $49 a month, $588 a year. These are its published prices carried over twelve months (trillet.ai, read Dec 1, 2026); a plan change, an overage or a renewal price can change them.
+Trillet Juney's lowest published plan, Juney Starter, is $49 a month, or $588 a year. Prices from trillet.ai, read Dec 1, 2026. Renewal prices can change.
 
 ### Has Trillet Juney raised its prices?
 
@@ -67,7 +67,7 @@ Trillet Juney names 27 trades on its own pages: dental offices, medical practice
 
 ### What are the alternatives to Trillet Juney?
 
-228 other AI receptionists and answering services serve the same trades or any small business. Trillet Juney alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+262 other AI receptionists and answering services serve the same trades or any small business. Trillet Juney alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

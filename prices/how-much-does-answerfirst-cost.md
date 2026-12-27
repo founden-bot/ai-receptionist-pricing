@@ -1,6 +1,6 @@
 # How much does AnswerFirst cost? Every published plan (December 2026)
 
-**Short answer.** AnswerFirst is a live answering service. Its lowest published plan is $30 a month with 0 minutes. Read on answerfirst.com, Dec 8, 2026.
+**Short answer.** AnswerFirst is a live answering service. Its lowest published plan is $30 a month. Read on answerfirst.com, Dec 8, 2026.
 
 ## Every plan
 
@@ -26,7 +26,7 @@ What 300 calls a month cost at AnswerFirst cannot be worked out from its pages. 
 
 ### How much does AnswerFirst cost a year?
 
-AnswerFirst's lowest published plan, Pay As You Go, is $30 a month, $360 a year. These are its published prices carried over twelve months (answerfirst.com, read Dec 8, 2026); a plan change, an overage or a renewal price can change them.
+AnswerFirst's lowest published plan, Pay As You Go, is $30 a month, or $360 a year. Prices from answerfirst.com, read Dec 8, 2026. Renewal prices can change.
 
 ### Has AnswerFirst raised its prices?
 
@@ -54,7 +54,7 @@ AnswerFirst names 10 trades on its own pages: dental offices, medical practices,
 
 ### What are the alternatives to AnswerFirst?
 
-220 other AI receptionists and answering services serve the same trades or any small business. AnswerFirst alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+254 other AI receptionists and answering services serve the same trades or any small business. AnswerFirst alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

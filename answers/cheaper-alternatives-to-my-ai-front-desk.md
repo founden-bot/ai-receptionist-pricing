@@ -1,6 +1,6 @@
 # What is cheaper than My AI Front Desk? Alternatives by real monthly bill (December 2026)
 
-**Short answer.** 300 calls a month cost $264 at My AI Front Desk. 62 AI receptionists cost less for the same month, the lowest being [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Clara](https://aireceptionists.cc/receptionists/clara) ($40) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49).
+**Short answer.** 300 calls a month cost $264 at My AI Front Desk. 71 AI receptionists cost less for the same month, the lowest being [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40).
 
 ## The closest ones that cost less
 

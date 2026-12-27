@@ -1,6 +1,6 @@
 # How much does Phone.com AI Receptionist cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Phone.com AI Receptionist is a business phone system with an AI receptionist add-on. Its lowest published plan is $68 a month with 100 minutes, and an extra minute on it costs $0.50. 300 calls a month of about 3 minutes come to $468 a month on its published prices. Read on phone.com, Dec 23, 2026.
+**Short answer.** Phone.com AI Receptionist is a business phone system with an AI receptionist add-on. Its lowest published plan is $67.99 a month with 100 minutes. An extra minute costs $0.50. 300 calls a month of about 3 minutes each come to $467.99 a month on 100-minute add-on. Read on phone.com, Dec 23, 2026.
 
 ## Every plan
 
@@ -29,31 +29,39 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | --- | ---: | --- |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar, Microsoft Outlook |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Microsoft Outlook |
+| [SpeechSage](https://aireceptionists.cc/receptionists/speechsage) | $111 | Google Calendar, Microsoft Outlook |
 | [Zeeg](https://aireceptionists.cc/receptionists/zeeg) | $157 | Google Calendar, Microsoft Outlook |
 | [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | Google Calendar, Microsoft Outlook |
-| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Microsoft Outlook |
 
 ## More about Phone.com AI Receptionist
 
 ### Does Phone.com have an AI receptionist?
 
-Yes: Phone.com AI Receptionist. It answers without a busy signal, books in Google Calendar or Outlook and transfers calls to your team. Price: $49.99 a month with 100 minutes, on top of a phone plan. New customers pay $24.99 in their first year. [The same answer for 103 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Phone.com AI Receptionist. It answers without a busy signal, books in Google Calendar or Outlook and transfers calls to your team. Price: $49.99 a month with 100 minutes, on top of a phone plan. New customers pay $24.99 in their first year. [The same answer for 110 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Phone.com AI Receptionist cost a year?
 
-Phone.com AI Receptionist's lowest published plan, 100-minute add-on, is $68 a month, $816 a year. At 300 calls a month of about 3 minutes it comes to $468 a month, $5,616 a year. These are its published prices carried over twelve months (phone.com, read Dec 23, 2026); a plan change, an overage or a renewal price can change them.
+Phone.com AI Receptionist's lowest published plan, 100-minute add-on, is $67.99 a month, or $815.88 a year. For 300 calls a month of 3 minutes each, 100-minute add-on costs $467.99 a month, or $5,615.88 for twelve months at the same usage. Prices from phone.com, read Dec 23, 2026. Renewal prices can change.
+
+### What do customers say about Phone.com AI Receptionist?
+
+Its app has 4.4 of 5 from 233 ratings on Apple's App Store. Of the 20 written App Store reviews we read (Jan 2025 to Dec 2026), the praise that comes back: app works for handling business calls and messages (3); support helps customers resolve questions and problems (2). The complaints that come back: calls drop, fail to connect or cannot be answered (6); customer support is hard to deal with or unhelpful (6); app has bugs, glitches or repeated logouts (5). The reviews are of the whole app, not of its AI receptionist alone.
+
+### How long does Phone.com AI Receptionist take to set up?
+
+You enter your website and it drafts the greeting, hours and common questions. You check them before it goes live.
 
 ### Is Phone.com AI Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Phone.com AI Receptionist that costs least at that volume comes to $468 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 13 cost less (the lowest, Allo AI Receptionist, $90) and 0 cost more. Across every kind of product for the same trades, 92 of 111 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Phone.com AI Receptionist](https://aireceptionists.cc/receptionists/phone-com/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Phone.com AI Receptionist that costs least at that volume comes to $467.99 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 14 cost less (the lowest, Allo AI Receptionist, $90) and 0 cost more. Across every kind of product for the same trades, 103 of 123 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Phone.com AI Receptionist](https://aireceptionists.cc/receptionists/phone-com/alternatives).
 
 ### Is Phone.com AI Receptionist or Aircall AI Receptionist cheaper?
 
-At 300 calls a month of about 3 minutes, Aircall AI Receptionist costs less: $250 a month against $468 for Phone.com AI Receptionist, on their published prices (read Dec 23, 2026 and Dec 22, 2026). At another volume the order can change. [Aircall AI Receptionist vs Phone.com AI Receptionist, side by side](https://aireceptionists.cc/compare/aircall-vs-phone-com).
+At 300 calls a month of about 3 minutes, Aircall AI Receptionist costs less: $250 a month against $467.99 for Phone.com AI Receptionist, on their published prices (read Dec 23, 2026 and Dec 22, 2026). At another volume the order can change. [Aircall AI Receptionist vs Phone.com AI Receptionist, side by side](https://aireceptionists.cc/compare/aircall-vs-phone-com).
 
 ### Is Phone.com AI Receptionist or Allo AI Receptionist cheaper?
 
-At 300 calls a month of about 3 minutes, Allo AI Receptionist costs less: $90 a month against $468 for Phone.com AI Receptionist, on their published prices (read Dec 23, 2026 and Dec 22, 2026). At another volume the order can change. [Allo AI Receptionist vs Phone.com AI Receptionist, side by side](https://aireceptionists.cc/compare/allo-vs-phone-com).
+At 300 calls a month of about 3 minutes, Allo AI Receptionist costs less: $90 a month against $467.99 for Phone.com AI Receptionist, on their published prices (read Dec 23, 2026 and Dec 23, 2026). At another volume the order can change. [Allo AI Receptionist vs Phone.com AI Receptionist, side by side](https://aireceptionists.cc/compare/allo-vs-phone-com).
 
 ### Does Phone.com AI Receptionist have a promo code or discount?
 
@@ -77,7 +85,7 @@ Phone.com AI Receptionist names one trade on its own pages: medical practices. I
 
 ### What are the alternatives to Phone.com AI Receptionist?
 
-169 other AI receptionists and answering services serve the same trades or any small business. Phone.com AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+200 other AI receptionists and answering services serve the same trades or any small business. Phone.com AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

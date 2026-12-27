@@ -1,6 +1,6 @@
 # How much does SignpostAI cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** SignpostAI is an AI receptionist backed by human receptionists. It does not publish its prices. Read on signpost.com, Dec 20, 2026.
+**Short answer.** SignpostAI is an AI receptionist backed by human receptionists. Ask the vendor for a quote at your call volume. Read on signpost.com, Dec 20, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -38,7 +38,7 @@ SignpostAI names 7 trades on its own pages: HVAC contractors, plumbers, electric
 
 ### What are the alternatives to SignpostAI?
 
-177 other AI receptionists and answering services serve the same trades or any small business. SignpostAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+203 other AI receptionists and answering services serve the same trades or any small business. SignpostAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

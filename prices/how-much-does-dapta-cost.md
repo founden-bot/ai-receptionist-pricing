@@ -29,7 +29,15 @@ What 300 calls a month cost at Dapta cannot be worked out from its pages. The 5 
 
 ### How much does Dapta cost a year?
 
-Dapta's lowest published plan, Pro, is $99 a month, $1,188 a year. These are its published prices carried over twelve months (dapta.ai, read Dec 24, 2026); a plan change, an overage or a renewal price can change them.
+Dapta's lowest published plan, Pro, is $99 a month, or $1,188 a year. Prices from dapta.ai, read Dec 24, 2026. Renewal prices can change.
+
+### Can I cancel Dapta?
+
+The Pro plan can be tried free for seven days, and cancelled at any time.
+
+### How long does Dapta take to set up?
+
+Dapta says a first AI sales agent can be built in two minutes.
 
 ### Has Dapta raised its prices?
 
@@ -57,7 +65,7 @@ Dapta names 9 trades on its own pages: HVAC contractors, plumbers, home service 
 
 ### What are the alternatives to Dapta?
 
-194 other AI receptionists and answering services serve the same trades or any small business. Dapta alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+223 other AI receptionists and answering services serve the same trades or any small business. Dapta alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

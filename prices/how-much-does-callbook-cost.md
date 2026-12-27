@@ -1,6 +1,6 @@
 # How much does Callbook cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Callbook is an AI receptionist. Its lowest published plan is $149 a month with 300 minutes, and an extra minute on it costs $0.40. 300 calls a month of about 3 minutes come to $359 a month on its published prices. Read on getcallbook.com, Dec 23, 2026.
+**Short answer.** Callbook is an AI receptionist. Its lowest published plan is $149 a month with 300 minutes. An extra minute costs $0.40. 300 calls a month of about 3 minutes each come to $359 a month on Team. Read on getcallbook.com, Dec 23, 2026.
 
 ## Every plan
 
@@ -39,7 +39,15 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Callbook cost a year?
 
-Callbook's lowest published plan, Solo, is $149 a month, $1,788 a year. At 300 calls a month of about 3 minutes it comes to $359 a month, $4,308 a year. These are its published prices carried over twelve months (getcallbook.com, read Dec 23, 2026); a plan change, an overage or a renewal price can change them.
+Callbook's lowest published plan, Solo, is $149 a month, or $1,788 a year. For 300 calls a month of 3 minutes each, Team costs $359 a month, or $4,308 for twelve months at the same usage. Prices from getcallbook.com, read Dec 23, 2026. Renewal prices can change.
+
+### Can I cancel Callbook?
+
+Payments are not refunded, and that includes part of a month and the rest of a year paid up front. You cancel in Settings, and it keeps answering to the end of the period you paid for.
+
+### How long does Callbook take to set up?
+
+Callbook says most service businesses go live with its AI receptionist in under 10 minutes.
 
 ### Has Callbook raised its prices?
 
@@ -47,11 +55,11 @@ Yes. Its lowest price was $79 a month (250 minutes) on Sep 17, 2026 and is $149 
 
 ### Is Callbook cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Callbook that costs least at that volume comes to $359 a month on its published prices. Of the 86 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 60 cost less (the lowest, RingReady, $39) 1 the same, and 25 cost more. Across every kind of product for the same trades, 90 of 131 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Callbook](https://aireceptionists.cc/receptionists/callbook/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Callbook that costs least at that volume comes to $359 a month on its published prices. Of the 93 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 67 cost less (the lowest, Caddy, $19.99) 1 the same, and 25 cost more. Across every kind of product for the same trades, 100 of 142 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Callbook](https://aireceptionists.cc/receptionists/callbook/alternatives).
 
 ### Is Callbook or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Callbook costs less: $359 a month against $409 for Frontivo.io, on their published prices (read Dec 23, 2026 and Dec 13, 2026). At another volume the order can change. [Callbook vs Frontivo.io, side by side](https://aireceptionists.cc/compare/callbook-vs-frontivo).
+At 300 calls a month of about 3 minutes, Callbook costs less: $359 a month against $409 for Frontivo.io, on their published prices (read Dec 23, 2026 and Dec 23, 2026). At another volume the order can change. [Callbook vs Frontivo.io, side by side](https://aireceptionists.cc/compare/callbook-vs-frontivo).
 
 ### Is Callbook or Lippy cheaper?
 
@@ -83,7 +91,7 @@ Callbook names 22 trades on its own pages: medical practices, HVAC contractors, 
 
 ### What are the alternatives to Callbook?
 
-210 other AI receptionists and answering services serve the same trades. Callbook alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+241 other AI receptionists and answering services serve the same trades. Callbook alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

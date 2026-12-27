@@ -1,6 +1,6 @@
 # How much does Quo Sona cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Quo Sona is a business phone system with an AI receptionist add-on. Its lowest published plan is $19 a month with 10 calls, and an extra call on it costs $1. 300 calls a month of about 3 minutes come to $146 a month on its published prices. Read on quo.com, Nov 30, 2026.
+**Short answer.** Quo Sona is a business phone system with an AI receptionist add-on. Its lowest published plan is $19 a month with 10 calls. An extra call costs $1.00. 300 calls a month of about 3 minutes each come to $145.50 a month on Sona credits Tier 4. Read on quo.com, Nov 30, 2026.
 
 ## Every plan
 
@@ -28,8 +28,10 @@ Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fe
 
 ## What costs more
 
+- Connecting to Clio: from the Quo Business plan ("Sync contacts and log calls and texts to Clio. Call clients directly from your Clio workspace.", [source](https://www.quo.com/pricing)).
 - Calls put through: from the Quo Business plan ("Call transfers Also know as "warm" transfers, redirect callers to any team, group, or person in your workspace or externally, without leaving the call.", [source](https://www.quo.com/pricing)).
 - Connecting to HubSpot and Salesforce: from the Quo Business plan ("HubSpot and Salesforce integrations", [source](https://www.quo.com/pricing)).
+- The HIPAA agreement: from the Quo Business plan ("your organization must sign a Business Associate Agreement (BAA), which is available for Business and Scale plans", [source](https://support.quo.com/core-concepts/administration/hipaa-compliance)).
 
 ## Closest ones that cost less for the same month
 
@@ -37,7 +39,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | Zapier, Clio, Slack |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | Zapier, Slack |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | HubSpot, Zoho CRM, Pipedrive, GoHighLevel |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Housecall Pro, HubSpot, Salesforce, GoHighLevel |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Clio, HubSpot, Salesforce, GoHighLevel |
@@ -47,11 +49,19 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does Quo (OpenPhone) have an AI receptionist?
 
-Yes: Sona. Sona answers calls and texts back leads at any hour, inside the Quo app you already use. Price: every plan includes enough free credits for 10 calls. More start at $25 a month for 40 calls. [The same answer for 103 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Sona. Sona answers calls and texts back leads at any hour, inside the Quo app you already use. Price: every plan includes enough free credits for 10 calls. More start at $25 a month for 40 calls. [The same answer for 110 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Quo Sona cost a year?
 
-Quo Sona's lowest published plan, Sona credits Tier 1 (free, included in every Quo plan), is $19 a month, $228 a year. At 300 calls a month of about 3 minutes it comes to $146 a month, $1,746 a year. These are its published prices carried over twelve months (quo.com, read Nov 30, 2026); a plan change, an overage or a renewal price can change them.
+Quo Sona's lowest published plan, Sona credits Tier 1 (free, included in every Quo plan), is $19 a month, or $228 a year. For 300 calls a month of 3 minutes each, Sona credits Tier 4 costs $145.50 a month, or $1,746 for twelve months at the same usage. Prices from quo.com, read Nov 30, 2026. Renewal prices can change.
+
+### What do customers say about Quo Sona?
+
+Its app has 4.4 of 5 from 10,847 ratings on Apple's App Store and 4.7 of 5 from 10,608 ratings on Google Play. Of the 150 written App Store reviews we read (May 2026 to Dec 2026), the praise that comes back: call recordings and transcripts help them run the business (4); sona AI answers calls when owners cannot (3); calls sound good (3). The complaints that come back: support is hard to reach, slow or unhelpful (55); unexpected charges and trouble cancelling (24); calls drop, fail to connect or do not ring (23). The reviews are of the whole app, not of its AI receptionist alone.
+
+### Can I cancel Quo Sona?
+
+When you cancel, the plan runs to the end of the period you paid for.
 
 ### Has Quo Sona raised its prices?
 
@@ -59,15 +69,15 @@ No. The lowest price of its AI agent Sona is $25 a month (40 calls), as on 4 dat
 
 ### Is Quo Sona cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Quo Sona that costs least at that volume comes to $146 a month on its published prices. Of the 13 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, Allo AI Receptionist, $90) and 10 cost more. Across every kind of product for the same trades, 22 of 134 cost less, the lowest RingReady, an AI receptionist, at $39. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Quo Sona](https://aireceptionists.cc/receptionists/quo/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Quo Sona that costs least at that volume comes to $145.50 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 4 cost less (the lowest, Allo AI Receptionist, $90) and 10 cost more. Across every kind of product for the same trades, 30 of 146 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Quo Sona](https://aireceptionists.cc/receptionists/quo/alternatives).
 
 ### Is Quo Sona or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Quo Sona costs less: $146 a month against $633 for AgentZap, on their published prices (read Nov 30, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Quo Sona, side by side](https://aireceptionists.cc/compare/agentzap-vs-quo).
+At 300 calls a month of about 3 minutes, Quo Sona costs less: $145.50 a month against $632.50 for AgentZap, on their published prices (read Nov 30, 2026 and Dec 1, 2026). At another volume the order can change. [AgentZap vs Quo Sona, side by side](https://aireceptionists.cc/compare/agentzap-vs-quo).
 
 ### Is Quo Sona or Aira cheaper?
 
-At 300 calls a month of about 3 minutes, Quo Sona costs less: $146 a month against $160 for Aira, on their published prices (read Nov 30, 2026 and Dec 8, 2026). At another volume the order can change. [Aira vs Quo Sona, side by side](https://aireceptionists.cc/compare/aira-vs-quo).
+At 300 calls a month of about 3 minutes, Quo Sona costs less: $145.50 a month against $159.95 for Aira, on their published prices (read Nov 30, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs Quo Sona, side by side](https://aireceptionists.cc/compare/aira-vs-quo).
 
 ### Does Quo Sona have a free trial?
 
@@ -79,7 +89,7 @@ Yes: Quo Sona publishes a demo phone number on its site (quo.com/sona, read Nov 
 
 ### Is Quo Sona HIPAA compliant?
 
-The pages of Quo Sona we read say nothing about HIPAA or a business associate agreement (BAA). A dental, medical or med spa practice should ask before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+Quo Sona says on its own pages that it signs a business associate agreement (BAA), on its Business and Scale plans. As we read it: "your organization must sign a Business Associate Agreement (BAA), which is available for Business and Scale plans | You obtain authorization from the patient before communicating through an AI-assisted voice or...". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### Does Quo Sona handle emergency calls?
 
@@ -95,7 +105,7 @@ Quo Sona names 18 trades on its own pages: medical practices, HVAC contractors, 
 
 ### What are the alternatives to Quo Sona?
 
-225 other AI receptionists and answering services serve the same trades or any small business. Quo Sona alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+258 other AI receptionists and answering services serve the same trades or any small business. Quo Sona alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

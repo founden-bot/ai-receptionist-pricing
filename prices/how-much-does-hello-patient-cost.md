@@ -1,6 +1,6 @@
 # How much does Hello Patient cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Hello Patient is an AI receptionist. It does not publish its prices. Read on hellopatient.com, Dec 8, 2026.
+**Short answer.** Hello Patient is an AI receptionist. Ask the vendor for a quote at your call volume. Read on hellopatient.com, Dec 8, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -42,7 +42,7 @@ Hello Patient names 5 trades on its own pages: dental offices, medical practices
 
 ### What are the alternatives to Hello Patient?
 
-190 other AI receptionists and answering services serve the same trades. Hello Patient alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+224 other AI receptionists and answering services serve the same trades. Hello Patient alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -1,6 +1,6 @@
-# AI receptionists that work with Zapier: 114 compared by monthly bill (December 2026)
+# AI receptionists that work with Zapier: 119 compared by monthly bill (December 2026)
 
-**Short answer.** 114 AI receptionists and answering services say on their own pages that they connect to Zapier, 56 of them directly. For 300 calls a month, the lowest bills among the direct ones are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50) and [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) ($69), each on a plan that includes the connection.
+**Short answer.** 119 AI receptionists and answering services say on their own pages that they connect to Zapier, 56 of them directly. For 300 calls a month, the lowest bills among the direct ones are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50) and [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) ($69), each on a plan that includes the connection.
 
 ## What each says about Zapier
 
@@ -32,7 +32,7 @@
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | Direct | "Connect Smith.ai's Virtual Receptionists to Zapier" ([source](https://smith.ai/integrates-with/zapier)) |
 | [Answering Service Care](https://aireceptionists.cc/receptionists/answering-service-care) | $585 | Direct | "Zapier / API Reference / Answering Service Care" ([source](https://answeringservicecare.com/docs/api-reference/api-clients/zapier)) |
 
-Also: Abby Connect, AgentZap, Alert Communications, Alivo, AnswerConnect, AnswerForce, Answering Legal, AutoRev, Bland AI, Botpress Voice, Boulevard AI Receptionist, Clerx, Dialpad, Goodcall, Hatch, Housecall Pro CSR AI, Intercom Fin Voice, JustCall, KrispCall, Phonely, Retell AI, Ruby, SignpostAI, Stammer.ai, SUPERAGENT AI, Synthflow, Twine, Vendasta AI Receptionist, Vida, WeLoveJoe (Joe), Workiz Genius Answering, Convocore (API), Frontivo.io (API), HelloSetter (API), MapleVoice (API), AI-Receptionist.com (Zapier), Aira (Zapier), Allo AI Receptionist (Zapier), AnswerFirst (Zapier) and Beside (Zapier) and 49 more.
+Also: Abby Connect, AgentZap, Alert Communications, Alivo, AnswerConnect, AnswerForce, Answering Legal, AutoRev, Bland AI, Botpress Voice, Boulevard AI Receptionist, Clerx, Dialpad, Goodcall, Hatch, Housecall Pro CSR AI, Intercom Fin Voice, JustCall, KrispCall, Phonely, Retell AI, Ruby, SignpostAI, Stammer.ai, SUPERAGENT AI, Synthflow, Twine, Vendasta AI Receptionist, Vida, WeLoveJoe (Joe), Workiz Genius Answering, Captivite (API), Convocore (API), Frontivo.io (API), HelloSetter (API), MapleVoice (API), AI-Receptionist.com (Zapier), Aira (Zapier), Allo AI Receptionist (Zapier) and AnswerFirst (Zapier) and 54 more.
 
 ## Before you pay
 
@@ -42,7 +42,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/zapier](https
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-25. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-27. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 
