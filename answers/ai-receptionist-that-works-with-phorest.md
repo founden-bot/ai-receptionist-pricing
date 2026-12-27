@@ -17,7 +17,7 @@ Also: VoiceFleet (API).
 
 A connection can mean very different things: some receptionists book the visit in Phorest while the caller is on the line, others only save the caller or the call summary afterwards. Ask to see a booking from a test call land in your own Phorest account, and ask which plan that needs.
 
-Every one of them with its plans: [aireceptionists.cc/integrations/phorest](https://aireceptionists.cc/integrations/phorest). As a table: [integrations.csv](../integrations.csv).
+Every one of them with its plans: [aireceptionists.cc/integrations/phorest](https://aireceptionists.cc/integrations/phorest). Does Phorest sell one itself? [The answer](does-phorest-have-an-ai-receptionist.md). As a table: [integrations.csv](../integrations.csv).
 
 ## How the bills are worked out
 

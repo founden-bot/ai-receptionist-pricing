@@ -51,6 +51,10 @@ At 300 calls a month of about 3 minutes, Vapi costs less: $73.80 a month against
 
 At 300 calls a month of about 3 minutes, Vapi costs less: $73.80 a month against $159.95 for Aira, on their published prices (read Dec 27, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs Vapi, side by side](https://aireceptionists.cc/compare/aira-vs-vapi).
 
+### Does Vapi have a promo code or discount?
+
+We found no public promo code on Vapi's own pages. A new account starts with $5 in free credits. Its startup grant of 7,500 free minutes a month is on hold: Vapi's page says it takes no applications now. [Vapi promo code: who pays less](https://aireceptionists.cc/receptionists/vapi/promo-code).
+
 ### Does Vapi have a free trial?
 
 Vapi's pages state no free trial of a set length. What they say about trying it: "$5 free credits to get you started". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).

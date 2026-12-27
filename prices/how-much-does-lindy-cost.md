@@ -32,6 +32,10 @@ What 300 calls a month cost at Lindy cannot be worked out from its pages. The 5 
 
 Lindy's lowest published plan, Team, is $49.99 a month, or $599.88 a year. Prices from lindy.ai, read Dec 27, 2026. Renewal prices can change.
 
+### Does Lindy have a promo code or discount?
+
+We found no public promo code on Lindy's own pages. A new account gets $50 in free credits, which run out after 7 days. The paid plan with phone calls starts at $49.99 a month. [Lindy promo code: who pays less](https://aireceptionists.cc/receptionists/lindy/promo-code).
+
 ### Does Lindy have a free trial?
 
 Yes: Lindy states a 7-day free trial, and its plans then start at $49.99 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).

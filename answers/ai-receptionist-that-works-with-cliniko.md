@@ -19,7 +19,7 @@ Also: Ask Benny and Frontivo.io.
 
 A connection can mean very different things: some receptionists book the visit in Cliniko while the caller is on the line, others only save the caller or the call summary afterwards. Ask to see a booking from a test call land in your own Cliniko account, and ask which plan that needs.
 
-Every one of them with its plans: [aireceptionists.cc/integrations/cliniko](https://aireceptionists.cc/integrations/cliniko). As a table: [integrations.csv](../integrations.csv).
+Every one of them with its plans: [aireceptionists.cc/integrations/cliniko](https://aireceptionists.cc/integrations/cliniko). Does Cliniko sell one itself? [The answer](does-cliniko-have-an-ai-receptionist.md). As a table: [integrations.csv](../integrations.csv).
 
 ## How the bills are worked out
 

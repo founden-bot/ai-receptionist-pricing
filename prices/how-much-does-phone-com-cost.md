@@ -37,7 +37,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does Phone.com have an AI receptionist?
 
-Yes: Phone.com AI Receptionist. It answers without a busy signal, books in Google Calendar or Outlook and transfers calls to your team. Price: $49.99 a month with 100 minutes, on top of a phone plan. New customers pay $24.99 in their first year. [The same answer for 110 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Phone.com AI Receptionist. It answers without a busy signal, books in Google Calendar or Outlook and transfers calls to your team. Price: $49.99 a month with 100 minutes, on top of a phone plan. New customers pay $24.99 in their first year. [The same answer for 114 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Phone.com AI Receptionist cost a year?
 

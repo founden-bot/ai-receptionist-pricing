@@ -66,6 +66,10 @@ At 300 calls a month of about 3 minutes, Smith.ai costs less: $500 a month again
 
 At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $500 for Smith.ai, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Smith.ai, side by side](https://aireceptionists.cc/compare/ask-benny-vs-smith-ai).
 
+### Does Smith.ai have a promo code or discount?
+
+We found no Smith.ai code for everyone. The ones it publishes are for members of a state bar: MICHIGAN25 takes 25% off two months, and NHBAR100 and GABAR100 take $100 off the first month. Anyone else gets 10% off by subscribing for 12 months, and a 30-day money-back guarantee. [Smith.ai promo code: who pays less](https://aireceptionists.cc/receptionists/smith-ai/promo-code).
+
 ### Does Smith.ai have a free trial?
 
 Smith.ai has no free trial, but offers money back: "AI Receptionist Basic: 25 calls/month $2.00/call (~1 call/day) 30-day money-back guarantee $50 /mo | Human plans: All plans include a 30-day money-back guarantee". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).

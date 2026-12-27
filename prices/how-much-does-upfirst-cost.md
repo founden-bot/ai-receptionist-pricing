@@ -66,6 +66,10 @@ At 300 calls a month of about 3 minutes, Upfirst costs less: $159.95 a month aga
 
 At 300 calls a month of about 3 minutes, Upfirst costs less: $159.95 a month against $160 for Ask Benny, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Upfirst, side by side](https://aireceptionists.cc/compare/ask-benny-vs-upfirst).
 
+### Does Upfirst have a promo code or discount?
+
+We found no public promo code on Upfirst's own pages. Paying by the year takes 20% off, and the first 14 days are free without a card. [Upfirst promo code: who pays less](https://aireceptionists.cc/receptionists/upfirst/promo-code).
+
 ### Does Upfirst have a free trial?
 
 Yes: Upfirst states a 14-day free trial with no card needed, and its plans then start at $24.95 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).

@@ -42,7 +42,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does VirtualPBX have an AI receptionist?
 
-Yes: AI Employee. It answers after hours, screens calls and sends them to the right person. Price: $99 a month with the phone service for up to 5 people. [The same answer for 110 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: AI Employee. It answers after hours, screens calls and sends them to the right person. Price: $99 a month with the phone service for up to 5 people. [The same answer for 114 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does VirtualPBX cost a year?
 

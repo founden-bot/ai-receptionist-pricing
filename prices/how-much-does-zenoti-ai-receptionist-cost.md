@@ -18,7 +18,7 @@ What 300 calls a month cost at Zenoti AI Receptionist cannot be worked out from 
 
 ### Does Zenoti have an AI receptionist?
 
-Yes: Zenoti AI Receptionist. It answers missed and after-hours calls, then books, moves and confirms appointments. Price: quoted by its sales team. [The same answer for 110 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Zenoti AI Receptionist. It answers missed and after-hours calls, then books, moves and confirms appointments. Price: quoted by its sales team. [The same answer for 114 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### What do customers say about Zenoti AI Receptionist?
 

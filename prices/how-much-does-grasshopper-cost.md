@@ -16,7 +16,7 @@ Prices read on [its own page](https://grasshopper.com/pricing/), 2026-12-08.
 
 ### Does Grasshopper have an AI receptionist?
 
-No. Grasshopper has no AI receptionist of its own. It points its customers to Smith.ai, a separate service with its own price. [The same answer for 110 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Through a partner, Smith.ai. Grasshopper has none of its own. It offers its customers Smith.ai's, answered by AI or by people, which you pay for apart from your phone plan. [The same answer for 114 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Grasshopper cost a year?
 
@@ -25,6 +25,10 @@ Grasshopper's lowest published plan, True Solo (phone system only), is $18 a mon
 ### What do customers say about Grasshopper?
 
 Its app has 4.8 of 5 from 46,355 ratings on Apple's App Store. Of the 200 written App Store reviews we read (Jan 2025 to Dec 2026), the praise that comes back: the service is easy to use (10); business calls reach personal phones without sharing personal numbers (6); works reliably, including for several long-time users (6). The complaints that come back: cancelling is hard, and charges often are not refunded (31); getting approved to send texts is hard or fails (18); calls sometimes do not ring, connect or stay connected (12).
+
+### Does Grasshopper have a promo code or discount?
+
+No code is needed. Grasshopper's homepage offers up to $75 off select phone plans when you buy today, and more when you pay by the year. WooCommerce shops have a page of their own with up to 4 months free. Everybody can try it free for 7 days, without a card. [Grasshopper promo code: who pays less](https://aireceptionists.cc/receptionists/grasshopper/promo-code).
 
 ### Does Grasshopper have a free trial?
 

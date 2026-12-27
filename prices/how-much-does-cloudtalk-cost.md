@@ -42,7 +42,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does CloudTalk have an AI receptionist?
 
-Yes: CloudTalk AI Receptionist. It answers at any hour, books appointments and hands callers to your team. Price: $99 a month with 200 minutes, after 50 free minutes. [The same answer for 110 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: CloudTalk AI Receptionist. It answers at any hour, books appointments and hands callers to your team. Price: $99 a month with 200 minutes, after 50 free minutes. [The same answer for 114 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does CloudTalk AI Receptionist cost a year?
 
@@ -67,6 +67,10 @@ At 300 calls a month of about 3 minutes, CloudTalk AI Receptionist costs less: $
 ### Is CloudTalk AI Receptionist or Ask Benny cheaper?
 
 At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $239 for CloudTalk AI Receptionist, on their published prices (read Dec 24, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs CloudTalk AI Receptionist, side by side](https://aireceptionists.cc/compare/ask-benny-vs-cloudtalk).
+
+### Does CloudTalk have a promo code or discount?
+
+We found no public promo code on CloudTalk's own pages. Paying by the year takes up to 30% off and binds you for 12 months, paid up front. New customers can try its AI receptionist with 50 free minutes. [CloudTalk promo code: who pays less](https://aireceptionists.cc/receptionists/cloudtalk/promo-code).
 
 ### Does CloudTalk AI Receptionist have a free trial?
 

@@ -36,7 +36,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does Markate have an AI receptionist?
 
-Yes: Kate. Kate answers calls and texts and saves each lead in Markate. Price: $1 a call, on top of a Markate plan from $49.95 a month. [The same answer for 110 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Kate. Kate answers calls and texts and saves each lead in Markate. Price: $1 a call, on top of a Markate plan from $49.95 a month. [The same answer for 114 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Kate by Markate cost a year?
 

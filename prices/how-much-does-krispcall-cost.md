@@ -18,7 +18,7 @@ What 300 calls a month cost at KrispCall cannot be worked out from its pages. Th
 
 ### Does KrispCall have an AI receptionist?
 
-Not yet. KrispCall marks its AI Voice Agent as coming soon and states no price for it. Its phone plans work with a receptionist you forward calls to. [The same answer for 110 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Not yet. KrispCall marks its AI Voice Agent as coming soon and states no price for it. Its phone plans work with a receptionist you forward calls to. [The same answer for 114 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### What do customers say about KrispCall?
 

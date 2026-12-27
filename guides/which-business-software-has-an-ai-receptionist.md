@@ -1,6 +1,6 @@
-# Which phone systems and business software have an AI receptionist of their own? (110 checked)
+# Which phone systems and business software have an AI receptionist of their own? (114 checked)
 
-Of 110 phone companies and programs small businesses use, 65 have an AI that answers the business's calls and talks with the caller, 11 offer a partner's, 8 have announced one and 26 have none. A phone menu, voicemail transcripts or a website chatbot does not count. Read on each company's own pages by 2026-12-27.
+Of 114 phone companies and programs small businesses use, 66 have an AI that answers the business's calls and talks with the caller, 13 offer a partner's, 8 have announced one and 27 have none. A phone menu, voicemail transcripts or a website chatbot does not count. Read on each company's own pages by 2026-12-27.
 
 Type the one you use, and see which receptionists connect to it: [aireceptionists.cc/does-it-have-an-ai-receptionist](https://aireceptionists.cc/does-it-have-an-ai-receptionist). The same facts as a table: [built_in_receptionists.csv](../built_in_receptionists.csv).
 
@@ -38,6 +38,10 @@ Yes, GoTo Connect AI Receptionist. Quoted by its sales team, on top of a phone p
 
 Yes, Aircall AI Receptionist. From $99 a month, or $0.29 a minute as you go. It answers at any hour, books appointments and transfers callers to your team. It is also sold without an Aircall phone plan. ([source](https://aircall.io/pricing/))
 
+### [Does Avaya have an AI receptionist?](../answers/does-avaya-have-an-ai-receptionist.md)
+
+Not its own: through a partner, RingCentral AI Receptionist. From $39 a month on top of the phone plan, with 100 minutes, then $0.50 a minute. Avaya Cloud Office runs on RingCentral, which is taking its customers over and sells the AI receptionist. Avaya's page on IP Office, the system in your own building, describes none. ([source](https://cxfoundation.com/news/ringcentral-announces-nice-avaya-partnerships))
+
 ### [Does Webex Calling have an AI receptionist?](../answers/does-webex-calling-have-an-ai-receptionist.md)
 
 Yes, Webex AI Receptionist. $100 for a bundle of 250 minutes, on top of Webex Calling. It answers calls, replies to common questions from your own information and transfers callers to people. ([source](https://blog.webex.com/collaboration/ai-receptionist-for-webex-calling-is-now-generally-available/))
@@ -72,7 +76,7 @@ Not yet: one is announced. KrispCall marks its AI Voice Agent as coming soon and
 
 ### [Does Grasshopper have an AI receptionist?](../answers/does-grasshopper-have-an-ai-receptionist.md)
 
-No. Grasshopper has no AI receptionist of its own. It points its customers to Smith.ai, a separate service with its own price. ([source](https://grasshopper.com/pricing/))
+Not its own: through a partner, Smith.ai. Grasshopper has none of its own. It offers its customers Smith.ai's, answered by AI or by people, which you pay for apart from your phone plan. ([source](https://grasshopper.com/features/virtual-receptionist))
 
 ### [Does AT&T Business have an AI receptionist?](../answers/does-att-have-an-ai-receptionist.md)
 
@@ -239,6 +243,14 @@ Not yet: one is announced. Curve is testing its own phone system, Curve Voice, a
 ### [Does ezyVet have an AI receptionist?](../answers/does-ezyvet-have-an-ai-receptionist.md)
 
 Not its own: through a partner, Dodo. ezyVet lists Dodo, a separate service. It takes a vet clinic's calls and texts at any hour and reads and writes the records in ezyVet. ([source](https://www.ezyvet.com/integration/dodo))
+
+### [Does Phorest have an AI receptionist?](../answers/does-phorest-have-an-ai-receptionist.md)
+
+No. Phorest's Front Desk AI answers texts and WhatsApp messages from your existing clients. It does not answer the phone. ([source](https://www.phorest.com/features/ai-features/))
+
+### [Does Cliniko have an AI receptionist?](../answers/does-cliniko-have-an-ai-receptionist.md)
+
+No. Cliniko has none of its own. Its list of connected apps names several other companies' receptionists that answer the phone and book into it. ([source](https://www.cliniko.com/connected-apps/))
 
 ## Home service, auto and property software
 
@@ -451,5 +463,9 @@ No. QuickBooks' Customer Agent finds leads in your email. None of its AI agents 
 ### [Does Shopify have an AI receptionist?](../answers/does-shopify-have-an-ai-receptionist.md)
 
 No. Shopify's AI answers shoppers in the store's chat. For the phone, its app store sells other companies' apps. ([source](https://help.shopify.com/en/manual/inbox/ai))
+
+### [Does Wix have an AI receptionist?](../answers/does-wix-have-an-ai-receptionist.md)
+
+Yes, AI Phone Agent. It comes with a paid Wix plan and uses the plan's AI credits: about 75 calls a month on Light ($17) and 500 on Business Elite ($159). It answers calls to a Wix number for sites in the US, in English. It answers from your website, takes messages and texts the caller a booking link. When the credits run out, it stops. ([source](https://support.wix.com/en/article/ai-phone-agent-an-overview))
 
 License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

@@ -43,7 +43,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does Aircall have an AI receptionist?
 
-Yes: Aircall AI Receptionist. It answers at any hour, books appointments and transfers callers to your team. It is also sold without an Aircall phone plan. Price: from $99 a month, or $0.29 a minute as you go. [The same answer for 110 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Aircall AI Receptionist. It answers at any hour, books appointments and transfers callers to your team. It is also sold without an Aircall phone plan. Price: from $99 a month, or $0.29 a minute as you go. [The same answer for 114 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Aircall AI Receptionist cost a year?
 

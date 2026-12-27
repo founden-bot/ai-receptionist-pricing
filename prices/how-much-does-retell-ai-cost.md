@@ -51,6 +51,10 @@ At 300 calls a month of about 3 minutes, Retell AI costs less: $63 a month again
 
 At 300 calls a month of about 3 minutes, Retell AI costs less: $63 a month against $632.50 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Retell AI, side by side](https://aireceptionists.cc/compare/agentzap-vs-retell-ai).
 
+### Does Retell AI have a promo code or discount?
+
+We found no public promo code on Retell AI's own pages. Every new account gets $10 in free credits, and members of the Claude Startups Program get 20% off their usage for six months, with no limit on what they save. [Retell AI promo code: who pays less](https://aireceptionists.cc/receptionists/retell-ai/promo-code).
+
 ### Does Retell AI have a free trial?
 
 Retell AI's pages state no free trial of a set length. What they say about trying it: "Go live in minutes with $10 in free credits. Full platform access, no commitments". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).

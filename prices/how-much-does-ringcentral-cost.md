@@ -38,7 +38,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does RingCentral have an AI receptionist?
 
-Yes: AI Receptionist (AIR). It answers around the clock, books appointments and sends the caller to the right person. You can also buy it for a phone line that is not RingCentral's. Price: from $39 a month on top of a RingEX phone plan, or $49 on its own. Both include 100 minutes, then $0.50 a minute. [The same answer for 110 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: AI Receptionist (AIR). It answers around the clock, books appointments and sends the caller to the right person. You can also buy it for a phone line that is not RingCentral's. Price: from $39 a month on top of a RingEX phone plan, or $49 on its own. Both include 100 minutes, then $0.50 a minute. [The same answer for 114 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does RingCentral AI Receptionist cost a year?
 
@@ -59,6 +59,10 @@ At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month agains
 ### Is RingCentral AI Receptionist or Dialzara cheaper?
 
 At 300 calls a month of about 3 minutes, Dialzara costs less: $349 a month against $449 for RingCentral AI Receptionist, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Dialzara vs RingCentral AI Receptionist, side by side](https://aireceptionists.cc/compare/dialzara-vs-ringcentral).
+
+### Does RingCentral have a promo code or discount?
+
+No code is needed. RingCentral gives new customers 6 months free, and the small print asks for a subscription of at least 24 months. Without that term, its AI Receptionist has a 14-day free trial, and paying for the phone plan by the year costs up to 33% less. [RingCentral promo code: who pays less](https://aireceptionists.cc/receptionists/ringcentral/promo-code).
 
 ### Does RingCentral AI Receptionist have a free trial?
 

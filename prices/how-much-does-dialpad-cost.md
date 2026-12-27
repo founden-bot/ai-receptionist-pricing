@@ -32,11 +32,15 @@ What 300 calls a month cost at Dialpad cannot be worked out from its pages. The 
 
 ### Does Dialpad have an AI receptionist?
 
-Yes: Dialpad AI Agents. Its AI Agents answer, schedule and hand off calls. You buy a pool of credits, and a call counts when the AI finds an answer or does something. Price: quoted by its sales team, on top of a phone plan. [The same answer for 110 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Dialpad AI Agents. Its AI Agents answer, schedule and hand off calls. You buy a pool of credits, and a call counts when the AI finds an answer or does something. Price: quoted by its sales team, on top of a phone plan. [The same answer for 114 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### What do customers say about Dialpad?
 
 Its app has 4.6 of 5 from 4,578 ratings on Apple's App Store. Of the 80 written App Store reviews we read (Dec 2024 to Dec 2026), the praise that comes back: work calls and messages can be handled from mobile (3); service works reliably, without errors (3); it is easy to use (3). The complaints that come back: app glitches or lags, sometimes after updates (17); support is hard to reach or leaves problems unsolved (16); calls fail to connect or drop mid-conversation (9). The reviews are of the whole app, not of its AI receptionist alone.
+
+### Does Dialpad have a promo code or discount?
+
+We found no public promo code on Dialpad's own pages. It has two programs instead: up to 30% off a year for nonprofits in the US and Canada, and 10 free seats for life for startups that qualify. Anyone else pays less by the year and can try it free for 14 days. [Dialpad promo code: who pays less](https://aireceptionists.cc/receptionists/dialpad/promo-code).
 
 ### Does Dialpad have a free trial?
 

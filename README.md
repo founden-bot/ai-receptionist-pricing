@@ -14,7 +14,7 @@ With an AI receptionist, 300 calls of about 3 minutes cost from $20 a month (Cad
 | How would one sound answering as my business? | [Hear it in the browser, free: aireceptionists.cc/hear](https://aireceptionists.cc/hear) |
 | Which can I ring right now? | [Demo phone numbers](answers/ai-receptionist-demo-phone-numbers.md) |
 | What does one of them charge, plan by plan? | [A price file for each](prices/README.md) |
-| Does the phone company or software I already have offer one? | [110 checked](guides/which-business-software-has-an-ai-receptionist.md) |
+| Does the phone company or software I already have offer one? | [114 checked](guides/which-business-software-has-an-ai-receptionist.md) |
 | Which have unlimited minutes? | [And what stops them](answers/ai-receptionists-with-unlimited-minutes.md) |
 | What is on offer now, and which promo codes work? | [Deals and promo codes](DEALS-2027.md) |
 | Which have no contract, and how do I cancel one? | [Pay by the month](answers/ai-receptionists-with-no-contract.md), [how to cancel, company by company](answers/README.md#how-to-cancel-company-by-company) |
@@ -121,7 +121,7 @@ Computed from these files, each figure with its own address on [aireceptionists.
 | `trades.csv` | trade claim (2688) | the trade the vendor names, its words and page |
 | `emergency_calls.csv` | product read for urgent calls (124) | what its own pages say it does with an urgent call (puts the caller through, dispatches or alerts the on-call person, books the first slot, takes a message), who decides what is urgent, the plan it names, its words and page; `stated` is no when its pages say nothing specific |
 | `call_forwarding_codes.csv` | forwarding fact of a US phone company (92) | the code to dial or the menu to open to send missed calls or every call to another number, for 21 US phone companies, with each company's own words and page; {number} is where the ten digits go |
-| `built_in_receptionists.csv` | phone company or business software (110) | whether a phone company, phone system, booking, field-service, practice or office software has an AI receptionist of its own, what it is called, what it costs and what it does with a call, with the page that says so |
+| `built_in_receptionists.csv` | phone company or business software (114) | whether a phone company, phone system, booking, field-service, practice or office software has an AI receptionist of its own, what it is called, what it costs and what it does with a call, with the page that says so |
 | `call_test.csv` | test call we placed (18) | how each AI receptionist's public demo handled the same customer's call, word for word the same: points out of 100 per check, the typical silence before its answers, what happened, and the page with the whole transcript |
 | `installer_terms.csv` | way a vendor works with installers and agencies (243) | for someone who sets AI receptionists up for client businesses: sell it under your own brand, buy it for less, run several clients on one plan, or send the client for a commission, with the stated price, minimum and commission, the vendor's words and page; an empty price is one the vendor does not publish |
 | `installer_problems.csv` | thing that goes wrong when a receptionist is set up (962) | per vendor, what its own help, pricing and terms pages say can catch an installer out (forwarding, booking, texts, billing, transfers, the number, health information, cancelling), what to do about it, and the words and page it stands on |
@@ -213,6 +213,13 @@ The last column is the 2am test for the trades whose calls include emergencies: 
 - [What is cheaper than PATLive? Alternatives by real monthly bill](answers/cheaper-alternatives-to-patlive.md)
 - [What is cheaper than Sameday AI? Alternatives by real monthly bill](answers/cheaper-alternatives-to-sameday-ai.md)
 - [Which AI receptionists have no contract and let you cancel any time?](answers/ai-receptionists-with-no-contract.md)
+- [Can ChatGPT answer your phone calls?](answers/can-chatgpt-answer-phone-calls.md)
+- [Can Google Gemini answer your phone calls?](answers/can-gemini-answer-phone-calls.md)
+- [Can Claude answer your phone calls?](answers/can-claude-answer-phone-calls.md)
+- [Can Microsoft Copilot answer your phone calls?](answers/can-copilot-answer-phone-calls.md)
+- [Can Siri answer your phone calls for you?](answers/can-siri-answer-phone-calls.md)
+- [Can Alexa answer your phone calls?](answers/can-alexa-answer-phone-calls.md)
+- [Can AI answer my phone calls? ChatGPT, Gemini, Claude, Copilot, Siri and Alexa checked](answers/can-ai-answer-my-phone-calls.md)
 
 ### Promo codes, company by company
 

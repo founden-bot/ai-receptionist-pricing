@@ -49,7 +49,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does Quo (OpenPhone) have an AI receptionist?
 
-Yes: Sona. Sona answers calls and texts back leads at any hour, inside the Quo app you already use. Price: every plan includes enough free credits for 10 calls. More start at $25 a month for 40 calls. [The same answer for 110 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Sona. Sona answers calls and texts back leads at any hour, inside the Quo app you already use. Price: every plan includes enough free credits for 10 calls. More start at $25 a month for 40 calls. [The same answer for 114 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Quo Sona cost a year?
 
@@ -78,6 +78,10 @@ At 300 calls a month of about 3 minutes, Quo Sona costs less: $145.50 a month ag
 ### Is Quo Sona or Aira cheaper?
 
 At 300 calls a month of about 3 minutes, Quo Sona costs less: $145.50 a month against $159.95 for Aira, on their published prices (read Dec 27, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs Quo Sona, side by side](https://aireceptionists.cc/compare/aira-vs-quo).
+
+### Does Quo (OpenPhone) have a promo code or discount?
+
+We found no public promo code on Quo's own pages, and none under its old name, OpenPhone. What lowers the bill is paying by the year, a 20% perk for businesses that bank with Rho, and a $20 gift card when a customer refers you. [Quo (OpenPhone) promo code: who pays less](https://aireceptionists.cc/receptionists/quo/promo-code).
 
 ### Does Quo Sona have a free trial?
 

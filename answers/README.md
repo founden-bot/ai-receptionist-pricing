@@ -219,6 +219,13 @@ Each file answers one question from the same dated records: who serves the trade
 - [What is cheaper than PATLive? Alternatives by real monthly bill](cheaper-alternatives-to-patlive.md)
 - [What is cheaper than Sameday AI? Alternatives by real monthly bill](cheaper-alternatives-to-sameday-ai.md)
 - [Which AI receptionists have no contract and let you cancel any time?](ai-receptionists-with-no-contract.md)
+- [Can ChatGPT answer your phone calls?](can-chatgpt-answer-phone-calls.md)
+- [Can Google Gemini answer your phone calls?](can-gemini-answer-phone-calls.md)
+- [Can Claude answer your phone calls?](can-claude-answer-phone-calls.md)
+- [Can Microsoft Copilot answer your phone calls?](can-copilot-answer-phone-calls.md)
+- [Can Siri answer your phone calls for you?](can-siri-answer-phone-calls.md)
+- [Can Alexa answer your phone calls?](can-alexa-answer-phone-calls.md)
+- [Can AI answer my phone calls? ChatGPT, Gemini, Claude, Copilot, Siri and Alexa checked](can-ai-answer-my-phone-calls.md)
 
 ### Promo codes, company by company
 
@@ -292,6 +299,7 @@ Each file answers one question from the same dated records: who serves the trade
 - [Does Quo (OpenPhone) have an AI receptionist?](does-quo-have-an-ai-receptionist.md)
 - [Does GoTo Connect have an AI receptionist?](does-goto-connect-have-an-ai-receptionist.md)
 - [Does Aircall have an AI receptionist?](does-aircall-have-an-ai-receptionist.md)
+- [Does Avaya have an AI receptionist?](does-avaya-have-an-ai-receptionist.md)
 - [Does Webex Calling have an AI receptionist?](does-webex-calling-have-an-ai-receptionist.md)
 - [Does Phone.com have an AI receptionist?](does-phone-com-have-an-ai-receptionist.md)
 - [Does Talkroute have an AI receptionist?](does-talkroute-have-an-ai-receptionist.md)
@@ -342,6 +350,8 @@ Each file answers one question from the same dated records: who serves the trade
 - [Does Denticon have an AI receptionist?](does-denticon-have-an-ai-receptionist.md)
 - [Does Curve Dental have an AI receptionist?](does-curve-dental-have-an-ai-receptionist.md)
 - [Does ezyVet have an AI receptionist?](does-ezyvet-have-an-ai-receptionist.md)
+- [Does Phorest have an AI receptionist?](does-phorest-have-an-ai-receptionist.md)
+- [Does Cliniko have an AI receptionist?](does-cliniko-have-an-ai-receptionist.md)
 - [Does Jobber have an AI receptionist?](does-jobber-have-an-ai-receptionist.md)
 - [Does Housecall Pro have an AI receptionist?](does-housecall-pro-have-an-ai-receptionist.md)
 - [Does ServiceTitan have an AI receptionist?](does-servicetitan-have-an-ai-receptionist.md)
@@ -394,6 +404,7 @@ Each file answers one question from the same dated records: who serves the trade
 - [Does EZLynx have an AI receptionist?](does-ezlynx-have-an-ai-receptionist.md)
 - [Does QuickBooks have an AI receptionist?](does-quickbooks-have-an-ai-receptionist.md)
 - [Does Shopify have an AI receptionist?](does-shopify-have-an-ai-receptionist.md)
+- [Does Wix have an AI receptionist?](does-wix-have-an-ai-receptionist.md)
 
 ### Is it HIPAA compliant, and does it sign a BAA?
 

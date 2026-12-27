@@ -35,7 +35,7 @@ What 300 calls a month cost at QuoteIQ cannot be worked out from its pages. The 
 
 ### Does QuoteIQ have an AI receptionist?
 
-Yes: AI Virtual Call Team. It answers calls for home service contractors inside the software that runs their estimates and schedule. Price: included in every plan, from $29.99 a month. [The same answer for 110 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: AI Virtual Call Team. It answers calls for home service contractors inside the software that runs their estimates and schedule. Price: included in every plan, from $29.99 a month. [The same answer for 114 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does QuoteIQ cost a year?
 
