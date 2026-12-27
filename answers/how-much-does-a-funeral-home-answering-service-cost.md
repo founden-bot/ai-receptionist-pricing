@@ -1,6 +1,6 @@
 # How much does a funeral home answering service cost? (December 2026)
 
-**Short answer.** With people answering, $144 to $639 a month for 60 calls of 4 minutes. The lowest of those that name funeral homes is [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) (messages only), at $144; the lowest that also puts callers through is [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service), at $341. What an AI receptionist costs for the same work: [the ones for funeral homes](best-ai-receptionist-for-funeral-homes.md).
+**Short answer.** With people answering, $341 to $639 a month for 60 calls of 4 minutes. The lowest of those that name funeral homes is [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service), at $341. What an AI receptionist costs for the same work: [the ones for funeral homes](best-ai-receptionist-for-funeral-homes.md).
 
 ## Made for funeral homes alone
 

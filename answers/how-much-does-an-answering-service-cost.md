@@ -17,7 +17,7 @@ Each call is 3 minutes of talk, with half a minute of writing up counted where t
 | [Davinci Virtual](https://aireceptionists.cc/receptionists/davinci-virtual) (weekdays, $95 setup) | $199 | $567 | $1,617 |
 | [Answering Service Care](https://aireceptionists.cc/receptionists/answering-service-care) | $222 | $596 | $1,652 |
 | [AnswerFirst](https://aireceptionists.cc/receptionists/answerfirst) | $235 | $713 | $2,078 |
-| [Posh Virtual Receptionists](https://aireceptionists.cc/receptionists/posh) (may use ai too) | $264 | $828 | $2,345 |
+| [Posh Virtual Receptionists](https://aireceptionists.cc/receptionists/posh) (may use AI too) | $264 | $828 | $2,345 |
 | [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) | $298 | $854 | $2,291 |
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $300 | $915 | $2,100 |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) (people by day) | $336 | $1,024 | $2,829 |

@@ -9,7 +9,7 @@
 | [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) | 350 | $456 |
 | [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) | 400 | $531 |
 | [AnswerFirst](https://aireceptionists.cc/receptionists/answerfirst) | 350 | $713 |
-| [Posh Virtual Receptionists](https://aireceptionists.cc/receptionists/posh) (may use ai too) | 400 | $828 |
+| [Posh Virtual Receptionists](https://aireceptionists.cc/receptionists/posh) (may use AI too) | 400 | $828 |
 | [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) | 375 | $854 |
 
 ## Before you choose
