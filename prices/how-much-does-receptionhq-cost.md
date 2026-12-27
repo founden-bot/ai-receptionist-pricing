@@ -1,6 +1,6 @@
 # How much does ReceptionHQ cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** ReceptionHQ is an AI receptionist backed by human receptionists. Its lowest published plan is $10 a month with 10 calls. 300 calls a month of about 3 minutes each come to $270 a month on MyAI Receptionist 300. Read on receptionhq.com, Dec 10, 2026.
+**Short answer.** ReceptionHQ is an AI receptionist backed by human receptionists. Its lowest published plan is $10 a month with 10 calls. 300 calls a month of about 3 minutes each come to $270 a month on MyAI Receptionist 300. With a person answering, counted the way it bills, that month is $622. Billed per call answered, however long it lasts. Note: messages only. Read on receptionhq.com, Dec 10, 2026.
 
 ## Every plan
 

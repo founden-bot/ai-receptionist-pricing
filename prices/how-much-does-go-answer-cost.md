@@ -1,6 +1,6 @@
 # How much does Go Answer cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Go Answer is an AI receptionist backed by human receptionists. It has a free plan with 25 calls. An extra call costs $2.50. 300 calls a month of about 3 minutes each come to $299 a month on Scale (AI receptionist). Read on goanswer.io, Dec 8, 2026.
+**Short answer.** Go Answer is an AI receptionist backed by human receptionists. It has a free plan with 25 calls. An extra call costs $2.50. 300 calls a month of about 3 minutes each come to $299 a month on Scale (AI receptionist). With a person answering, counted the way it bills, that month is $1,175. Billed by the second, and the work after the call counts too. It says it does not charge for obvious spam. Read on goanswer.io, Dec 8, 2026.
 
 ## Every plan
 

@@ -1,6 +1,6 @@
 # How much does Answering Service Care cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Answering Service Care is an AI receptionist backed by human receptionists. Its lowest published plan is $25 a month. An extra minute costs $0.80. 300 calls a month of about 3 minutes each come to $585 a month on AI Enterprise. Read on answeringservicecare.com, Dec 24, 2026.
+**Short answer.** Answering Service Care is an AI receptionist backed by human receptionists. Its lowest published plan is $25 a month. An extra minute costs $0.80. 300 calls a month of about 3 minutes each come to $585 a month on AI Enterprise. With a person answering, counted the way it bills, that month is $1,652. The whole call counts, from the first ring to the finished message, rounded up to the next minute. Read on answeringservicecare.com, Dec 24, 2026.
 
 ## Every plan
 

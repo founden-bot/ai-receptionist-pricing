@@ -1,6 +1,6 @@
 # How much does Signius Communications cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Signius Communications is a live answering service. Its lowest published plan is $45 a month. An extra minute costs $1.35. 300 calls a month of about 3 minutes each come to $1,123.75 a month on Premier. Read on signius.com, Dec 27, 2026.
+**Short answer.** Signius Communications is a live answering service. Its lowest published plan is $45 a month. An extra minute costs $1.35. 300 calls a month of about 3 minutes each come to $1,123.75 a month on Premier. With a person answering, counted the way it bills, that month is $1,499. Talking and the work after the call count, rounded up to the next minute. Read on signius.com, Dec 27, 2026.
 
 ## Every plan
 

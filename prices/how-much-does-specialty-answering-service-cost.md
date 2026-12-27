@@ -1,6 +1,6 @@
 # How much does Specialty Answering Service cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Specialty Answering Service is a live answering service. Its lowest published plan is $44 a month. An extra minute costs $1.54. 300 calls a month of about 3 minutes each come to $1,185 a month on 500 Minute. Read on specialtyansweringservice.net, Dec 27, 2026.
+**Short answer.** Specialty Answering Service is a live answering service. Its lowest published plan is $44 a month. An extra minute costs $1.54. 300 calls a month of about 3 minutes each come to $1,185 a month on 500 Minute. With a person answering, counted the way it bills, that month is $1,264. Billed by the second, never rounded up. Read on specialtyansweringservice.net, Dec 27, 2026.
 
 ## Every plan
 

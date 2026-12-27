@@ -1,6 +1,6 @@
 # How much does Posh Virtual Receptionists cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Posh Virtual Receptionists is an AI receptionist backed by human receptionists. Its lowest published plan is $65 a month. An extra minute costs $2.35. 300 calls a month of about 3 minutes each come to $1,755 a month on Lavish AI (mixed minutes). Read on posh.com, Dec 27, 2026.
+**Short answer.** Posh Virtual Receptionists is an AI receptionist backed by human receptionists. Its lowest published plan is $65 a month. An extra minute costs $2.35. 300 calls a month of about 3 minutes each come to $1,755 a month on Lavish AI (mixed minutes). With a person answering, counted the way it bills, that month is $2,345. Talking and the work after the call count, rounded up to the next minute. Note: may use AI too. Read on posh.com, Dec 27, 2026.
 
 ## Every plan
 

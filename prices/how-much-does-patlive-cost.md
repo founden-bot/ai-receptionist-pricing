@@ -1,6 +1,6 @@
 # How much does PATLive cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** PATLive is a live answering service. Its lowest published plan is $49 a month. An extra minute costs $2.99. 300 calls a month of about 3 minutes each come to $1,475 a month on Live Call Answering: 500 minutes. Read on patlive.com, Dec 27, 2026.
+**Short answer.** PATLive is a live answering service. Its lowest published plan is $49 a month. An extra minute costs $2.99. 300 calls a month of about 3 minutes each come to $1,475 a month on Live Call Answering: 500 minutes. With a person answering, counted the way it bills, that month is $1,499. Only talking counts. The first minute is billed in full, then every 6 seconds. Read on patlive.com, Dec 27, 2026.
 
 ## Every plan
 

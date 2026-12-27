@@ -1,6 +1,6 @@
 # How much does Abby Connect cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Abby Connect is an AI receptionist backed by human receptionists. Its lowest published plan is $164 a month with 50 minutes. An extra minute costs $3.28. 300 calls a month of about 3 minutes each come to $1,348 a month on Professional (its AI answers) before extras. Billed on top: Extra minutes are billed at the plan's own rate, which we work out as its price divided by its minutes. Its AI uses half an Abby Minute a minute and a person a whole one: the rows for its AI count that already, so 200 Abby Minutes stand there as 400. Read on abby.com, Dec 27, 2026.
+**Short answer.** Abby Connect is an AI receptionist backed by human receptionists. Its lowest published plan is $164 a month with 50 minutes. An extra minute costs $3.28. 300 calls a month of about 3 minutes each come to $1,348 a month on Professional (its AI answers) before extras. With a person answering, counted the way it bills, that month is $2,829. Ringing, talking and transferring count. Each call is rounded up to the next half minute. Note: people by day. Billed on top: Extra minutes are billed at the plan's own rate, which we work out as its price divided by its minutes. Its AI uses half an Abby Minute a minute and a person a whole one: the rows for its AI count that already, so 200 Abby Minutes stand there as 400. Read on abby.com, Dec 27, 2026.
 
 ## Every plan
 

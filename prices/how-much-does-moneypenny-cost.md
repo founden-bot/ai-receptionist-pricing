@@ -1,6 +1,6 @@
 # How much does Moneypenny cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Moneypenny is an AI receptionist backed by human receptionists. Its lowest published plan is $99 a month with 50 calls. An extra call costs $2.39. 300 calls a month of about 3 minutes each come to $529.50 a month on AI Receptionist 250 calls. Read on moneypenny.com, Dec 27, 2026.
+**Short answer.** Moneypenny is an AI receptionist backed by human receptionists. Its lowest published plan is $99 a month with 50 calls. An extra call costs $2.39. 300 calls a month of about 3 minutes each come to $529.50 a month on AI Receptionist 250 calls. With a person answering, counted the way it bills, that month is $2,291. The receptionist's time and up to 3 minutes of writing up, rounded up to the next half minute. Spam and silent calls count. Read on moneypenny.com, Dec 27, 2026.
 
 ## Every plan
 

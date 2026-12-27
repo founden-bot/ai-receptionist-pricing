@@ -1,6 +1,6 @@
 # How much does Smith.ai cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Smith.ai is an AI receptionist backed by human receptionists. Its lowest published plan is $50 a month with 25 calls. An extra call costs $3.00. 300 calls a month of about 3 minutes each come to $500 a month on AI-first Pro (300 calls). Read on smith.ai, Dec 27, 2026.
+**Short answer.** Smith.ai is an AI receptionist backed by human receptionists. Its lowest published plan is $50 a month with 25 calls. An extra call costs $3.00. 300 calls a month of about 3 minutes each come to $500 a month on AI-first Pro (300 calls). With a person answering, counted the way it bills, that month is $2,100. Billed per call, however long it lasts. Spam and sales calls are not charged. Read on smith.ai, Dec 27, 2026.
 
 ## Every plan
 
