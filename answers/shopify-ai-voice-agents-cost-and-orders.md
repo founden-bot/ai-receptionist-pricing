@@ -1,6 +1,6 @@
 # Which AI voice agent works with Shopify orders, and what does it cost? (2027)
 
-**Short answer.** 6 AI phone agents say on their own pages that they can cancel a Shopify order or start a return while the customer is still on the line: Rosie ($149), CallSphere ($184), Marlie AI ($199), Consio ($267), Merrows ($441) and Ringly (up to $597) a month at 300 calls of 3 minutes. 7 more look up where an order is and leave changes to your team. Shopify's own AI answers in store chat, not on the phone.
+**Short answer.** 6 AI phone agents say on their own pages that they can cancel a Shopify order or start a return while the customer is still on the line: Rosie ($149), CallSphere ($184), Marlie AI ($199), Consio ($250), Merrows ($441) and Ringly (up to $597) a month at 300 calls of 3 minutes. 7 more look up where an order is and leave changes to your team. Shopify's own AI answers in store chat, not on the phone.
 
 Pages read on December 28, 2026. Every bill below is the lowest published plan that includes the Shopify connection and live transfer to a person.
 
@@ -11,7 +11,7 @@ Pages read on December 28, 2026. Every bill below is the lowest published plan t
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | Says where an order is; Cancels an order; Starts a return; Refunds; Changes the address; Takes a new order | $149 | $149 | $299 | 7 days |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | Says where an order is; Starts a return; Changes the address | $94 | $184 | $274 | 7 days |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | Says where an order is; Starts a return; Takes a new order | $99 | $199 | $349 | 14 days |
-| [Consio](https://aireceptionists.cc/receptionists/consio) | Says where an order is; Cancels an order; Starts a return; Changes the address; Takes a new order | $99 | $267 | $398 | Not stated |
+| [Consio](https://aireceptionists.cc/receptionists/consio) | Says where an order is; Cancels an order; Starts a return; Changes the address; Takes a new order | $90 | $250 | $400 | Not stated |
 | [Merrows](https://aireceptionists.cc/receptionists/merrows) | Says where an order is; Cancels an order; Starts a return | $171 | $441 | $562 | 14 days |
 | [Ringly](https://aireceptionists.cc/receptionists/ringly) | Says where an order is; Cancels an order; Starts a return; Refunds; Takes a new order | up to $199 | up to $597 | up to $995 | Not stated |
 

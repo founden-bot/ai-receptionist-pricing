@@ -39,11 +39,11 @@ With an AI receptionist, 1,000 calls of about 3 minutes cost from $39 a month (R
 
 | Minutes a call | Lowest bill | At | Middle bill |
 | ---: | ---: | --- | ---: |
-| 1 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $297 |
+| 1 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $298 |
 | 2 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $449 |
 | 3 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $574 |
 | 5 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $912 |
-| 8 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $1,211 |
+| 8 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $1,203 |
 
 ## Every published bill, lowest first
 
@@ -129,9 +129,9 @@ With an AI receptionist, 1,000 calls of about 3 minutes cost from $39 a month (R
 | [AI Phone 360](https://aireceptionists.cc/receptionists/ai-phone-360) | $116 | $266 | $416 | $686 |
 | [AI-Receptionist.com](https://aireceptionists.cc/receptionists/ai-receptionist-com) | $64 | $199 | $324 | $699 |
 | [Vera by Business Intelligence DNA](https://aireceptionists.cc/receptionists/vera) | $199 | $199 | $324 | $699 |
+| [Consio](https://aireceptionists.cc/receptionists/consio) | $90 | $250 | $400 | $700 |
 | [OutboundCalls.ai](https://aireceptionists.cc/receptionists/outboundcalls-ai) | $84 | $234 | $384 | $729 |
 | [Crevio](https://aireceptionists.cc/receptionists/crevio) | $75 | $225 | $375 | $750 |
-| [Consio](https://aireceptionists.cc/receptionists/consio) | $99 | $267 | $398 | $780 |
 | [Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute) | $133 | $256 | $406 | $781 |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $114 | $264 | $414 | $789 |
 | [RingFoods](https://aireceptionists.cc/receptionists/ringfoods) (for restaurants) | $135 | $300 | $425 | $800 |
@@ -189,7 +189,7 @@ It is about 45 calls on each of 22 working days, and 50 hours of talking at 3 mi
 
 **Does the length of a call change the price?**
 
-Yes, because most plans include minutes. For 1,000 calls the middle bill is $297 at 1 minute a call, $574 at 3 and $912 at 5.
+Yes, because most plans include minutes. For 1,000 calls the middle bill is $298 at 1 minute a call, $574 at 3 and $912 at 5.
 
 **What is the cheapest AI receptionist for 1,000 calls a month?**
 

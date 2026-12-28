@@ -19,7 +19,7 @@ This counts only an AI that answers the business's calls and talks with the call
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $94 | $184 | $319 |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $99 | $199 | $399 |
 | [Aircall AI Receptionist](https://aireceptionists.cc/receptionists/aircall) | $99 | $250 | $522 |
-| [AI Phone 360](https://aireceptionists.cc/receptionists/ai-phone-360) | $116 | $266 | $470 |
+| [Consio](https://aireceptionists.cc/receptionists/consio) | $90 | $250 | $450 |
 
 A bill is the plan plus the extra minutes or calls it would charge, at 3 minutes a call, on the cheapest plan for that month. Taxes and setup fees are not in it. Nobody pays for a place: the order is the bill. All of them, in their own words: [AI receptionists that work with Shopify](ai-receptionist-that-works-with-shopify.md).
 

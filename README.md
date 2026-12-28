@@ -2,7 +2,7 @@
 
 What 329 AI receptionists and answering services charge, which trades they serve and which software they connect to. Every figure is read from the company's own pages and kept with the page and its words. Pages read 2026-11-30 to 2026-12-28.
 
-With an AI receptionist, 300 calls of about 3 minutes cost from $20 a month (Caddy), and the middle of 146 published bills is $253.
+With an AI receptionist, 300 calls of about 3 minutes cost from $20 a month (Caddy), and the middle of 146 published bills is $250.
 
 ## Find yours
 
@@ -24,6 +24,7 @@ With an AI receptionist, 300 calls of about 3 minutes cost from $20 a month (Cad
 | Which AI voice agent cancels or refunds Shopify orders on the phone? | [13 Shopify voice agents compared](answers/shopify-ai-voice-agents-cost-and-orders.md) |
 | Which AI takes restaurant food orders into Toast, Square or Clover? | [13 restaurant ordering systems](answers/ai-phone-ordering-for-restaurants-cost-and-pos.md) |
 | Which AI calls back web forms, Google LSA, Thumbtack or Angi leads in seconds? | [12 speed-to-lead systems compared](answers/ai-speed-to-lead-callback-cost-and-systems.md) |
+| Which HIPAA-BAA AI receptionists book into Dentrix, Open Dental or Eaglesoft? | [11 dental PMS receptionists compared](answers/dental-ai-receptionists-for-dentrix-open-dental-eaglesoft.md) |
 | What do my missed calls cost me? | [Missed-call calculator](https://aireceptionists.cc/calculators/missed-call-roi) |
 | Can I sell one under my own brand, and what do agencies charge? | [Platforms and their cost](answers/white-label-ai-receptionist-platforms-and-cost.md), [agencies' prices](answers/how-much-do-agencies-charge-for-an-ai-receptionist.md) |
 
@@ -58,7 +59,7 @@ For any business:
 
 - [100 calls a month](https://aireceptionists.cc/cost/100-calls-a-month): With an AI receptionist, 100 calls of about 3 minutes cost from $20 a month (Caddy), and the middle of 154 published bills is $149. With booking, urgent calls put through and texts on one plan it starts at $30 (SkipCalls), and with a signed HIPAA agreement at $37 (Balaay). Where people answer, the same calls start at $420 (Go Answer).
 - [200 calls a month](https://aireceptionists.cc/cost/200-calls-a-month): With an AI receptionist, 200 calls of about 3 minutes cost from $20 a month (Caddy), and the middle of 150 published bills is $200. With booking, urgent calls put through and texts on one plan it starts at $30 (SkipCalls), and with a signed HIPAA agreement at $59 (AutomateNexus Voice). Where people answer, the same calls start at $825 (Go Answer).
-- [300 calls a month](https://aireceptionists.cc/cost/300-calls-a-month): With an AI receptionist, 300 calls of about 3 minutes cost from $20 a month (Caddy), and the middle of 146 published bills is $253. With booking, urgent calls put through and texts on one plan it starts at $50 (SkipCalls), and with a signed HIPAA agreement at $79 (Balaay). Where people answer, the same calls start at $1,175 (Go Answer).
+- [300 calls a month](https://aireceptionists.cc/cost/300-calls-a-month): With an AI receptionist, 300 calls of about 3 minutes cost from $20 a month (Caddy), and the middle of 146 published bills is $250. With booking, urgent calls put through and texts on one plan it starts at $50 (SkipCalls), and with a signed HIPAA agreement at $79 (Balaay). Where people answer, the same calls start at $1,175 (Go Answer).
 - [500 calls a month](https://aireceptionists.cc/cost/500-calls-a-month): With an AI receptionist, 500 calls of about 3 minutes cost from $39 a month (RingReady), and the middle of 139 published bills is $350. That lowest plan prints no number of calls it stops at. On one that says how much use is included it starts at $49 (Jodie). With booking, urgent calls put through and texts on one plan it starts at $70 (Clara), and with a signed HIPAA agreement at $129 (Balaay). Where people answer, the same calls start at $1,940 (Go Answer).
 - [1,000 calls a month](https://aireceptionists.cc/cost/1000-calls-a-month): With an AI receptionist, 1,000 calls of about 3 minutes cost from $39 a month (RingReady), and the middle of 131 published bills is $574. That lowest plan prints no number of calls it stops at. On one that says how much use is included it starts at $49 (Jodie). With booking, urgent calls put through and texts on one plan it starts at $70 (Clara), and with a signed HIPAA agreement at $140 (Allo AI Receptionist). Where people answer, the same calls start at $4,000 (Go Answer).
 - [2,000 calls a month](https://aireceptionists.cc/cost/2000-calls-a-month): With an AI receptionist, 2,000 calls of about 3 minutes cost from $39 a month (RingReady), and the middle of 128 published bills is $1,150. That lowest plan prints no number of calls it stops at. On one that says how much use is included it starts at $431 (CallFluent AI). With booking, urgent calls put through and texts on one plan it starts at $70 (Clara), and with a signed HIPAA agreement at $140 (Allo AI Receptionist). Where people answer, the same calls start at $8,000 (Go Answer).
@@ -92,10 +93,10 @@ One file per question:
 
 Computed from these files, each figure with its own address on [aireceptionists.cc/statistics](https://aireceptionists.cc/statistics) (vendor pages read 2026-11-30 to 2026-12-28):
 
-- **How much does an AI receptionist cost a month?** At 300 calls a month of 3 minutes each (900 minutes), the median AI receptionist costs $253 a month on its own published prices. The middle half cost $161 to $399, and the cheapest $20. ([source](https://aireceptionists.cc/statistics#monthly-cost))
-- **How does the bill change with call volume?** The median AI receptionist bill is $149 a month at 100 calls, $253 at 300 calls and $574 at 1,000 calls, each call 3 minutes long. ([source](https://aireceptionists.cc/statistics#cost-by-volume))
-- **What does an AI receptionist cost per minute?** Spread over the minutes it answers, the median AI receptionist costs $0.28 a minute at 300 calls a month, or $0.84 a call; the cheapest comes to $0.02 a minute. ([source](https://aireceptionists.cc/statistics#cost-per-minute))
-- **Is an AI receptionist cheaper than a live answering service?** At 300 calls a month, a live answering service costs a median $1,185 against $253 for an AI receptionist, so the AI receptionist costs 79% less. AI backed by human receptionists sits between them, at a median $530. ([source](https://aireceptionists.cc/statistics#ai-vs-human))
+- **How much does an AI receptionist cost a month?** At 300 calls a month of 3 minutes each (900 minutes), the median AI receptionist costs $250 a month on its own published prices. The middle half cost $161 to $399, and the cheapest $20. ([source](https://aireceptionists.cc/statistics#monthly-cost))
+- **How does the bill change with call volume?** The median AI receptionist bill is $149 a month at 100 calls, $250 at 300 calls and $574 at 1,000 calls, each call 3 minutes long. ([source](https://aireceptionists.cc/statistics#cost-by-volume))
+- **What does an AI receptionist cost per minute?** Spread over the minutes it answers, the median AI receptionist costs $0.28 a minute at 300 calls a month, or $0.83 a call; the cheapest comes to $0.02 a minute. ([source](https://aireceptionists.cc/statistics#cost-per-minute))
+- **Is an AI receptionist cheaper than a live answering service?** At 300 calls a month, a live answering service costs a median $1,185 against $250 for an AI receptionist, so the AI receptionist costs 79% less. AI backed by human receptionists sits between them, at a median $530. ([source](https://aireceptionists.cc/statistics#ai-vs-human))
 - **What is the cheapest plan an AI receptionist sells?** The median AI receptionist's lowest paid plan is $99 a month, and 6 more start at $0 with a free plan or pay-per-minute billing. ([source](https://aireceptionists.cc/statistics#starting-price))
 - **What do extra minutes cost once a plan runs out?** Past a plan's included minutes, the median AI receptionist charges $0.25 for each extra minute at its lowest published rate (from $0.05 to $0.99). ([source](https://aireceptionists.cc/statistics#overage))
 - **How many answering services publish their prices?** 223 of 329 AI receptionists and answering services (68%) publish a monthly or per-minute price; the other 106 price on request or after a demo. ([source](https://aireceptionists.cc/statistics#published-prices))
@@ -119,7 +120,7 @@ Computed from these files, each figure with its own address on [aireceptionists.
 | `benchmark.json` | structured JSON (329 vendors) | market summary, 20 trade-specific pricing benchmarks, CRM coverage matrix, and all 329 vendors' 100/300/1,000-call bills |
 | `benchmark.md` | Markdown report | citation-ready pricing tables for Dental, HVAC, Plumbing, Legal, Med Spa, and all 329 vendors |
 | `vendors.csv` | product (329) | kind, starting monthly price (with any base plan it needs), overage per minute or per call, free trial or a trial that costs a little (its days and price), setup fee, HIPAA, booking, live transfer, trades named, integrations, the page of its full record |
-| `plans.csv` | plan (846) | every plan as stated: monthly and annual price, included minutes or calls, overage, the vendor's own words, the source page |
+| `plans.csv` | plan (866) | every plan as stated: monthly and annual price, included minutes or calls, overage, the vendor's own words, the source page |
 | `monthly_cost.csv` | product and call volume | a month of 100, 300 and 1,000 calls at 3 minutes a call on the vendor's published prices, and how it is reached |
 | `integrations.csv` | integration claim (3708) | the system, native, Zapier or API, the vendor's words and page |
 | `trades.csv` | trade claim (2773) | the trade the vendor names, its words and page |
@@ -255,6 +256,7 @@ The last column is the 2am test for the trades whose calls include emergencies: 
 - [Which AI voice agent works with Shopify orders, and what does it cost? (2027)](answers/shopify-ai-voice-agents-cost-and-orders.md)
 - [Which AI phone ordering system works for restaurants (Toast, Square, Clover, SpotOn), and what does it cost? (2027)](answers/ai-phone-ordering-for-restaurants-cost-and-pos.md)
 - [Which AI phone agent calls back new web and ad leads in seconds, and what does it cost? (2027)](answers/ai-speed-to-lead-callback-cost-and-systems.md)
+- [Which HIPAA-BAA AI receptionists connect to Dentrix, Open Dental or Eaglesoft, and what do they cost? (2027)](answers/dental-ai-receptionists-for-dentrix-open-dental-eaglesoft.md)
 
 ### Promo codes, company by company
 
@@ -624,7 +626,7 @@ Each product's plans, what a month costs at your call volume, the trades and sys
 | [Clerx](https://aireceptionists.cc/receptionists/clerx) | AI receptionist | [on request](prices/how-much-does-clerx-cost.md) | 2026-11-30 |
 | [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) | Phone system with AI add-on | [$99/month](prices/how-much-does-cloudtalk-cost.md) | 2026-12-24 |
 | [Conduit AI](https://aireceptionists.cc/receptionists/conduit-ai) | AI receptionist | [on request](prices/how-much-does-conduit-ai-cost.md) | 2026-12-27 |
-| [Consio](https://aireceptionists.cc/receptionists/consio) | AI receptionist | [$30/month](prices/how-much-does-consio-cost.md) | 2026-12-27 |
+| [Consio](https://aireceptionists.cc/receptionists/consio) | AI receptionist | [$30/month](prices/how-much-does-consio-cost.md) | 2026-12-28 |
 | [ConverseNow](https://aireceptionists.cc/receptionists/conversenow) | AI receptionist | [on request](prices/how-much-does-conversenow-cost.md) | 2026-12-08 |
 | [Convocore](https://aireceptionists.cc/receptionists/convocore) | Build-your-own voice agent | [$99/month](prices/how-much-does-convocore-cost.md) | 2026-12-27 |
 | [Crevio](https://aireceptionists.cc/receptionists/crevio) | Built into practice software | [$50/month](prices/how-much-does-crevio-cost.md) | 2026-12-25 |

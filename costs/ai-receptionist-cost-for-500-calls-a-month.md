@@ -124,9 +124,9 @@ With an AI receptionist, 500 calls of about 3 minutes cost from $39 a month (Rin
 | [Leadlock](https://aireceptionists.cc/receptionists/leadlock) | $151 | $259 | $367 | $637 |
 | [Crevio](https://aireceptionists.cc/receptionists/crevio) | $75 | $225 | $375 | $750 |
 | [OutboundCalls.ai](https://aireceptionists.cc/receptionists/outboundcalls-ai) | $84 | $234 | $384 | $729 |
-| [Consio](https://aireceptionists.cc/receptionists/consio) | $99 | $267 | $398 | $780 |
 | [Evoriqa](https://aireceptionists.cc/receptionists/evoriqa) | $99 | $399 | $399 | ask |
 | [GetHelpdesk.AI](https://aireceptionists.cc/receptionists/gethelpdesk-ai) (for dental offices) | $399 | $399 | $399 | $399 |
+| [Consio](https://aireceptionists.cc/receptionists/consio) | $90 | $250 | $400 | $700 |
 | [LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai) (for law firms) | $400 | $400 | $400 | $400 |
 | [Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute) | $133 | $256 | $406 | $781 |
 | [QuickVOC](https://aireceptionists.cc/receptionists/quickvoc) | $149 | $299 | $409 | $649 |

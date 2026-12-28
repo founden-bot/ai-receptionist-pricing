@@ -90,6 +90,7 @@ With an AI receptionist, 100 calls of about 3 minutes cost from $20 a month (Cad
 | [HealOS](https://aireceptionists.cc/receptionists/healos) (for medical practices) | $89 | $199 | $274 | $464 |
 | [Voka AI](https://aireceptionists.cc/receptionists/voka-ai) | $89 | $203 | $283 | $553 |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | $90 | $90 | $90 |
+| [Consio](https://aireceptionists.cc/receptionists/consio) | $90 | $250 | $400 | $700 |
 | [Simple Phones](https://aireceptionists.cc/receptionists/simple-phones) | $97 | ask | ask | ask |
 | [AI Recepts](https://aireceptionists.cc/receptionists/ai-recepts) | $99 | $219 | $339 | $639 |
 | [Aircall AI Receptionist](https://aireceptionists.cc/receptionists/aircall) | $99 | $250 | $435 | $805 |
@@ -104,7 +105,6 @@ With an AI receptionist, 100 calls of about 3 minutes cost from $20 a month (Cad
 | [VirtualPBX](https://aireceptionists.cc/receptionists/virtualpbx) | $99 | $99 | $99 | $99 |
 | [VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet) | $99 | $299 | $599 | ask |
 | [YourAtlas (Atlas)](https://aireceptionists.cc/receptionists/youratlas) | $99 | $499 | $499 | $899 |
-| [Consio](https://aireceptionists.cc/receptionists/consio) | $99 | $267 | $398 | $780 |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $100 | $298 | $496 | $991 |
 | [Zoom AI Receptionist](https://aireceptionists.cc/receptionists/zoom-ai-receptionist) | $108 | $288 | $468 | $918 |
 | [Ringmere](https://aireceptionists.cc/receptionists/ringmere) | $111 | $303 | $495 | $916 |

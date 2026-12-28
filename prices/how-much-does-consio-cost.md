@@ -1,15 +1,35 @@
 # How much does Consio cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Consio is an AI receptionist. Its lowest published plan is $30 a month with 53 minutes. An extra minute costs $0.28. 300 calls a month of about 3 minutes each come to $267.16 a month on $30 Entry Plan. Read on consio.ai, Dec 27, 2026.
+**Short answer.** Consio is an AI receptionist. Its lowest published plan is $30 a month with 107 minutes. 300 calls a month of about 3 minutes each come to $250 a month on $250 Plan. Read on consio.ai, Dec 28, 2026.
 
 ## Every plan
 
 | Plan | A month | Included | Each extra |
 | --- | ---: | --- | --- |
-| $30 Entry Plan | $30 | 53 minutes | $0.28 a minute |
-| $300 Volume Plan | $300 | 1,117 minutes | $0.255 a minute |
+| $30 Plan | $30 | 107 minutes | Not stated |
+| $60 Plan | $60 | 220 minutes | Not stated |
+| $90 Plan | $90 | 335 minutes | Not stated |
+| $120 Plan | $120 | 452 minutes | Not stated |
+| $150 Plan | $150 | 571 minutes | Not stated |
+| $200 Plan | $200 | 771 minutes | Not stated |
+| $250 Plan | $250 | 972 minutes | Not stated |
+| $300 Plan | $300 | 1,176 minutes | Not stated |
+| $350 Plan | $350 | 1,395 minutes | Not stated |
+| $400 Plan | $400 | 1,618 minutes | Not stated |
+| $450 Plan | $450 | 1,845 minutes | Not stated |
+| $500 Plan | $500 | 2,073 minutes | Not stated |
+| $600 Plan | $600 | 2,541 minutes | Not stated |
+| $700 Plan | $700 | 3,018 minutes | Not stated |
+| $800 Plan | $800 | 3,501 minutes | Not stated |
+| $900 Plan | $900 | 3,985 minutes | Not stated |
+| $1,000 Plan | $1,000 | 4,478 minutes | Not stated |
+| $1,100 Plan | $1,100 | 4,975 minutes | Not stated |
+| $1,200 Plan | $1,200 | 5,481 minutes | Not stated |
+| $1,300 Plan | $1,300 | 5,988 minutes | Not stated |
+| $1,400 Plan | $1,400 | 6,502 minutes | Not stated |
+| $1,500 Plan | $1,500 | 7,022 minutes | Not stated |
 
-Prices read on [its own page](https://www.consio.ai/pricing), 2026-12-27.
+Prices read on [its own page](https://www.consio.ai/pricing), 2026-12-28.
 
 ## What a real month comes to
 
@@ -17,9 +37,9 @@ Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fe
 
 | Calls a month | The bill | How |
 | ---: | ---: | --- |
-| 100 | $99 | $30 Entry Plan: $30 a month with 53 minutes included, plus 247 extra minutes at $0.28 |
-| 300 | $267 | $30 Entry Plan: $30 a month with 53 minutes included, plus 847 extra minutes at $0.28 |
-| 600 | $474 | $300 Volume Plan: $300 a month with 1,117 minutes included, plus 683 extra minutes at $0.255 |
+| 100 | $90 | $90 Plan: $90 a month (335 minutes included) |
+| 300 | $250 | $250 Plan: $250 a month (972 minutes included) |
+| 600 | $450 | $450 Plan: $450 a month (1,845 minutes included) |
 
 ## Closest ones that cost less for the same month
 
@@ -28,32 +48,32 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Zendesk, Shopify |
+| [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | Shopify |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $154 | Zendesk, Shopify |
 | [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | Zendesk, Shopify |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Zendesk, Shopify |
-| [Aircall AI Receptionist](https://aireceptionists.cc/receptionists/aircall) | $250 | Zendesk, Shopify |
 
 ## More about Consio
 
 ### How much does Consio cost a year?
 
-Consio's lowest published plan, $30 Entry Plan, is $30 a month, or $360 a year. For 300 calls a month of 3 minutes each, $30 Entry Plan costs $267.16 a month, or $3,205.92 for twelve months at the same usage. Prices from consio.ai, read Dec 27, 2026. Renewal prices can change.
+Consio's lowest published plan, $30 Plan, is $30 a month, or $360 a year. For 300 calls a month of 3 minutes each, $250 Plan costs $250 a month, or $3,000 for twelve months at the same usage. Prices from consio.ai, read Dec 28, 2026. Renewal prices can change.
 
 ### Is Consio cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Consio that costs least at that volume comes to $267.16 a month on its published prices. Of the 77 other AI receptionists that serve any small business whose prices can be worked out at that volume, 52 cost less (the lowest, Caddy, $19.99) and 25 cost more. Across every kind of product for the same trades, 77 of 121 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Consio](https://aireceptionists.cc/receptionists/consio/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Consio that costs least at that volume comes to $250 a month on its published prices. Of the 77 other AI receptionists that serve any small business whose prices can be worked out at that volume, 48 cost less (the lowest, Caddy, $19.99) 1 the same, and 28 cost more. Across every kind of product for the same trades, 71 of 121 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Consio](https://aireceptionists.cc/receptionists/consio/alternatives).
 
 ### Is Consio or 800.com cheaper?
 
-At 300 calls a month of about 3 minutes, 800.com costs less: $149 a month against $267.16 for Consio, on their published prices (read Dec 27, 2026 and Dec 28, 2026). At another volume the order can change. [800.com vs Consio, side by side](https://aireceptionists.cc/compare/800-com-vs-consio).
+At 300 calls a month of about 3 minutes, 800.com costs less: $149 a month against $250 for Consio, on their published prices (read Dec 28, 2026 and Dec 28, 2026). At another volume the order can change. [800.com vs Consio, side by side](https://aireceptionists.cc/compare/800-com-vs-consio).
 
 ### Is Consio or Aeva AI cheaper?
 
-At 300 calls a month of about 3 minutes, Consio costs less: $267.16 a month against $384 for Aeva AI, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Aeva AI vs Consio, side by side](https://aireceptionists.cc/compare/aeva-vs-consio).
+At 300 calls a month of about 3 minutes, Consio costs less: $250 a month against $384 for Aeva AI, on their published prices (read Dec 28, 2026 and Dec 27, 2026). At another volume the order can change. [Aeva AI vs Consio, side by side](https://aireceptionists.cc/compare/aeva-vs-consio).
 
 ### Does Consio have a free trial?
 
-Consio's pages state no free trial of a set length. What they say about trying it: "Yes. You can create an account, set up campaigns, and explore the platform at no cost. A credit card is only required once you're ready to provision a phone number and start making live calls". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Consio's pages state no free trial of a set length. What they say about trying it: "Yes. You can set up your account and campaigns for free. We only ask for a credit card once you get a phone number and start making live calls". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
 
 ### Is Consio HIPAA compliant?
 
@@ -61,7 +81,7 @@ The pages of Consio we read say nothing about HIPAA or a business associate agre
 
 ### What does Consio integrate with?
 
-Consio says it connects to Shopify, Klaviyo, Gorgias, Zendesk, Recharge, according to its own pages (read Dec 22, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Consio says it connects to Shopify, Klaviyo, Gorgias, Zendesk, Recharge, according to its own pages (read Dec 28, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Consio for?
 

@@ -1,6 +1,6 @@
 # What is the cheapest AI receptionist for a small business? (December 2026)
 
-**Short answer.** It depends on your calls, because the lowest starting price is seldom the lowest bill. For 100 calls a month of 3 minutes the lowest bills are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($30) and [Balaay](https://aireceptionists.cc/receptionists/balaay) ($37). For 300 calls they are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39*) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40*), where the middle of 146 published bills is $253.
+**Short answer.** It depends on your calls, because the lowest starting price is seldom the lowest bill. For 100 calls a month of 3 minutes the lowest bills are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($30) and [Balaay](https://aireceptionists.cc/receptionists/balaay) ($37). For 300 calls they are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39*) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40*), where the middle of 146 published bills is $250.
 
 ## The five lowest bills by number of calls
 

@@ -42,8 +42,8 @@ With an AI receptionist, 2,000 calls of about 3 minutes cost from $39 a month (R
 | 1 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $450 |
 | 2 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $848 |
 | 3 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $1,150 |
-| 5 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $1,697 |
-| 8 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $2,580 |
+| 5 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $1,688 |
+| 8 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $2,500 |
 
 ## Every published bill, lowest first
 
@@ -126,6 +126,7 @@ With an AI receptionist, 2,000 calls of about 3 minutes cost from $39 a month (R
 | [AutoLeap AIR](https://aireceptionists.cc/receptionists/autoleap-air) (for auto repair shops) | $99 | $174 | $199 | $574 |
 | [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $74 | $149 | $344 | $494 |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $67 | $199 | $349 | $649 |
+| [Consio](https://aireceptionists.cc/receptionists/consio) | $90 | $250 | $400 | $700 |
 | [MedPhone](https://aireceptionists.cc/receptionists/medphone) | $150 | $270 | $450 | $900 |
 | [AI-Receptionist.com](https://aireceptionists.cc/receptionists/ai-receptionist-com) | $64 | $199 | $324 | $699 |
 | [Vera by Business Intelligence DNA](https://aireceptionists.cc/receptionists/vera) | $199 | $199 | $324 | $699 |
@@ -134,7 +135,6 @@ With an AI receptionist, 2,000 calls of about 3 minutes cost from $39 a month (R
 | [Property Answer AI](https://aireceptionists.cc/receptionists/property-answer-ai) (for property managers and real estate agents) | $199 | $199 | $450 | $1,500 |
 | [Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute) | $133 | $256 | $406 | $781 |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $114 | $264 | $414 | $789 |
-| [Consio](https://aireceptionists.cc/receptionists/consio) | $99 | $267 | $398 | $780 |
 | [RingFoods](https://aireceptionists.cc/receptionists/ringfoods) (for restaurants) | $135 | $300 | $425 | $800 |
 | [Hailey](https://aireceptionists.cc/receptionists/hailey) | $199 | $299 | $449 | $824 |
 | [Keepdesk](https://aireceptionists.cc/receptionists/keepdesk) | $149 | $299 | $449 | $824 |
@@ -186,7 +186,7 @@ It is about 91 calls on each of 22 working days, and 100 hours of talking at 3 m
 
 **Does the length of a call change the price?**
 
-Yes, because most plans include minutes. For 2,000 calls the middle bill is $450 at 1 minute a call, $1,150 at 3 and $1,697 at 5.
+Yes, because most plans include minutes. For 2,000 calls the middle bill is $450 at 1 minute a call, $1,150 at 3 and $1,688 at 5.
 
 **What is the cheapest AI receptionist for 2,000 calls a month?**
 
