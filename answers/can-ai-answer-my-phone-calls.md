@@ -1,6 +1,6 @@
-# Can AI answer my phone calls? ChatGPT, Gemini, Claude, Copilot, Siri and Alexa checked (December 2026)
+# Can AI answer my phone calls? ChatGPT, Gemini, Claude, Copilot, Siri, Alexa, Samsung and Grok checked (December 2026)
 
-**Short answer.** Yes, on the number you have now, but not with the assistant you already use. ChatGPT, Claude and Alexa take no calls for you. An iPhone or a Pixel only asks unknown callers who they are. Microsoft Copilot can pick up one person's calls in Teams, as an early test. An AI receptionist answers your own number through call forwarding, from $49 for 300 calls a month.
+**Short answer.** Yes, on the number you have now, but not with the assistant you already use. ChatGPT, Claude and Alexa take no calls for you. An iPhone, a Pixel or a new Samsung Galaxy only asks unknown callers who they are. Grok answers only through an agent you build yourself. Microsoft Copilot can pick up one person's calls in Teams, as an early test. An AI receptionist answers your own number through call forwarding, from $49 for 300 calls a month.
 
 | Assistant | What it does with a call |
 | --- | --- |
@@ -10,6 +10,8 @@
 | [Microsoft Copilot](can-copilot-answer-phone-calls.md) | In Teams Phone it can pick up your own calls, ask what they are about and plan a callback. It is still an early test. |
 | [Siri and iPhone](can-siri-answer-phone-calls.md) | An iPhone can ask unknown callers for a name and a reason. Then it rings and you answer. |
 | [Alexa](can-alexa-answer-phone-calls.md) | An Echo can ring when your cell phone does, and you answer by voice. You do the talking. |
+| [Samsung Galaxy and Bixby](can-samsung-answer-phone-calls.md) | The newest Galaxy phones can ask callers who they are and why they call. Then you pick up, or type and let the phone speak. |
+| [Grok](can-grok-answer-phone-calls.md) | The Grok app takes no calls. In its maker's Voice Agent Builder you can make an agent that does, billed by the minute. |
 
 ## AI receptionists that do answer your number
 

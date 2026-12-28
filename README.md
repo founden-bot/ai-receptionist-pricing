@@ -222,7 +222,9 @@ The last column is the 2am test for the trades whose calls include emergencies: 
 - [Can Microsoft Copilot answer your phone calls?](answers/can-copilot-answer-phone-calls.md)
 - [Can Siri answer your phone calls for you?](answers/can-siri-answer-phone-calls.md)
 - [Can Alexa answer your phone calls?](answers/can-alexa-answer-phone-calls.md)
-- [Can AI answer my phone calls? ChatGPT, Gemini, Claude, Copilot, Siri and Alexa checked](answers/can-ai-answer-my-phone-calls.md)
+- [Can Samsung's AI or Bixby answer your phone calls?](answers/can-samsung-answer-phone-calls.md)
+- [Can Grok answer your phone calls?](answers/can-grok-answer-phone-calls.md)
+- [Can AI answer my phone calls? ChatGPT, Gemini, Claude, Copilot, Siri, Alexa, Samsung and Grok checked](answers/can-ai-answer-my-phone-calls.md)
 - [How much does an answering service with real people cost? 14 services, billed by their own rules](answers/how-much-does-an-answering-service-cost.md)
 - [How much does a dental answering service cost?](answers/how-much-does-a-dental-answering-service-cost.md)
 - [How much does a medical answering service cost?](answers/how-much-does-a-medical-answering-service-cost.md)
@@ -892,7 +894,7 @@ Each product's plans, what a month costs at your call volume, the trades and sys
 
 For people who sell or install them: [how to start an AI receptionist business](guides/how-to-start-an-ai-receptionist-business.md), [which one for each client](https://aireceptionists.cc/for-installers), [local businesses that lose customers to a phone nobody answers](https://aireceptionists.cc/find-clients).
 
-Other countries and languages: [Español, US](https://aireceptionists.cc/es) (`spanish_bilingual_2027.csv`), [Français](https://aireceptionists.cc/fr) (`french_standardistes_ia_2027.csv`), [Deutsch](https://aireceptionists.cc/de), [UK](https://aireceptionists.cc/uk), [Australia](https://aireceptionists.cc/au), [Canada](https://aireceptionists.cc/canada) (`uk_`, `au_` and `canada_ai_receptionists_2027.csv`).
+Other countries and languages: [Español, US](https://aireceptionists.cc/es) (`spanish_bilingual_2027.csv`), [Français](https://aireceptionists.cc/fr) (`french_standardistes_ia_2027.csv`), [Deutsch](https://aireceptionists.cc/de) ([Kosten und Kündigung je Anbieter](deutsch/README.md)), [UK](https://aireceptionists.cc/uk), [Australia](https://aireceptionists.cc/au), [Canada](https://aireceptionists.cc/canada) (`uk_`, `au_` and `canada_ai_receptionists_2027.csv`).
 
 ## Citing
 
