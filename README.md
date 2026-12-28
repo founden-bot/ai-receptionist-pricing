@@ -25,6 +25,7 @@ With an AI receptionist, 300 calls of about 3 minutes cost from $20 a month (Cad
 | Which AI takes restaurant food orders into Toast, Square or Clover? | [13 restaurant ordering systems](answers/ai-phone-ordering-for-restaurants-cost-and-pos.md) |
 | Which AI calls back web forms, Google LSA, Thumbtack or Angi leads in seconds? | [12 speed-to-lead systems compared](answers/ai-speed-to-lead-callback-cost-and-systems.md) |
 | Which HIPAA-BAA AI receptionists book into Dentrix, Open Dental or Eaglesoft? | [11 dental PMS receptionists compared](answers/dental-ai-receptionists-for-dentrix-open-dental-eaglesoft.md) |
+| Which AI receptionists book jobs into ServiceTitan, Housecall Pro, Jobber or Workiz? | [13 trade dispatch systems compared](answers/ai-receptionists-for-servicetitan-housecall-pro-jobber-workiz.md) |
 | What do my missed calls cost me? | [Missed-call calculator](https://aireceptionists.cc/calculators/missed-call-roi) |
 | Can I sell one under my own brand, and what do agencies charge? | [Platforms and their cost](answers/white-label-ai-receptionist-platforms-and-cost.md), [agencies' prices](answers/how-much-do-agencies-charge-for-an-ai-receptionist.md) |
 
@@ -257,6 +258,7 @@ The last column is the 2am test for the trades whose calls include emergencies: 
 - [Which AI phone ordering system works for restaurants (Toast, Square, Clover, SpotOn), and what does it cost? (2027)](answers/ai-phone-ordering-for-restaurants-cost-and-pos.md)
 - [Which AI phone agent calls back new web and ad leads in seconds, and what does it cost? (2027)](answers/ai-speed-to-lead-callback-cost-and-systems.md)
 - [Which HIPAA-BAA AI receptionists connect to Dentrix, Open Dental or Eaglesoft, and what do they cost? (2027)](answers/dental-ai-receptionists-for-dentrix-open-dental-eaglesoft.md)
+- [Which AI receptionists book jobs into ServiceTitan, Housecall Pro, Jobber or Workiz, and what do they cost? (2027)](answers/ai-receptionists-for-servicetitan-housecall-pro-jobber-workiz.md)
 
 ### Promo codes, company by company
 
