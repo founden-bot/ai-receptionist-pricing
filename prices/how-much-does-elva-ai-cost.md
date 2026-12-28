@@ -34,7 +34,7 @@ Elva AI names one trade on its own pages: dental offices.
 
 ### What are the alternatives to Elva AI?
 
-198 other AI receptionists and answering services serve the same trades. Elva AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+210 other AI receptionists and answering services serve the same trades. Elva AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

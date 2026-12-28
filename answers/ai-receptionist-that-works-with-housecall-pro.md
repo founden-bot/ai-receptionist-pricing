@@ -1,6 +1,6 @@
-# AI receptionists that work with Housecall Pro: 57 compared by monthly bill (December 2026)
+# AI receptionists that work with Housecall Pro: 58 compared by monthly bill (December 2026)
 
-**Short answer.** 57 AI receptionists and answering services say on their own pages that they connect to Housecall Pro, 37 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146) and [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149), each on a plan that includes the connection. Housecall Pro sells an AI receptionist of its own, CSR AI. Quoted by its sales team. CSR AI answers calls and chats day or night and books the job on your Housecall Pro schedule.
+**Short answer.** 58 AI receptionists and answering services say on their own pages that they connect to Housecall Pro, 37 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146) and [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149), each on a plan that includes the connection. Housecall Pro sells an AI receptionist of its own, CSR AI. Quoted by its sales team. CSR AI answers calls and chats day or night and books the job on your Housecall Pro schedule.
 
 ## What each says about Housecall Pro
 
@@ -32,7 +32,7 @@
 | [FieldCamp](https://aireceptionists.cc/receptionists/fieldcamp) | Quote only | Direct | "Housecall Pro (read only)" ([source](https://fieldcamp.ai/ai-receptionist/)) |
 | [Goodcall](https://aireceptionists.cc/receptionists/goodcall) | $129 | Direct | "See Goodcall's Housecall Pro integration and Goodcall's cleaning services answering for adjacent home service deployment examples." ([source](https://www.goodcall.com/answering-services/jobber)) |
 
-Also: Housecall Pro CSR AI, KickCall, LeadTruffle, Open.cx, PLMBR, Podium, ScheduleBot, Sophiie, Synthflow, Vendasta AI Receptionist, VoiceValet, ZyraTalk, MapleVoice (API), AI-Receptionist.com (Zapier), Aira (Zapier), Frontivo.io (Zapier), InstantResponse.AI (Zapier), Tinylawn (Zapier), Ask Benny, Autocalls, BuzzWisely, dolfyn, Go Answer, Hailey, Hatch, HelloSetter, LumiTalk, NeverClosed.AI, RingReady, ServiceAgent, SignpostAI and Smith.ai.
+Also: Housecall Pro CSR AI, KickCall, LeadTruffle, Open.cx, PLMBR, Podium, ScheduleBot, Sophiie, Synthflow, Vendasta AI Receptionist, VoiceValet, ZyraTalk, MapleVoice (API), AI-Receptionist.com (Zapier), Aira (Zapier), Frontivo.io (Zapier), InstantResponse.AI (Zapier), Tinylawn (Zapier), Ask Benny, Autocalls, BuzzWisely, Dialbox, dolfyn, Go Answer, Hailey, Hatch, HelloSetter, LumiTalk, NeverClosed.AI, RingReady, ServiceAgent, SignpostAI and Smith.ai.
 
 ## Before you pay
 
@@ -42,7 +42,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/housecall-pro
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-27. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-28. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

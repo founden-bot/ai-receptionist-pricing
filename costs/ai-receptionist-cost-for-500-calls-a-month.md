@@ -1,16 +1,16 @@
 # What do 500 calls a month cost with an AI receptionist? (December 2026)
 
-With an AI receptionist, 500 calls of about 3 minutes cost from $39 a month (RingReady), and the middle of 132 published bills is $350. That lowest plan prints no number of calls it stops at. On one that says how much use is included it starts at $49 (Jodie). With booking, urgent calls put through and texts on one plan it starts at $70 (Clara), and with a signed HIPAA agreement at $129 (Balaay). Where people answer, the same calls start at $1,940 (Go Answer).
+With an AI receptionist, 500 calls of about 3 minutes cost from $39 a month (RingReady), and the middle of 137 published bills is $350. That lowest plan prints no number of calls it stops at. On one that says how much use is included it starts at $49 (Jodie). With booking, urgent calls put through and texts on one plan it starts at $70 (Clara), and with a signed HIPAA agreement at $129 (Balaay). Where people answer, the same calls start at $1,940 (Go Answer).
 
 ## What the plan has to do, and what that costs
 
 | The plan | Lowest at 500 calls | To choose from |
 | --- | --- | ---: |
-| Prints how much use is included | $49 (Jodie) | 91 |
-| Books the appointment | $40 (Clara) | 99 |
-| Puts urgent calls through to you | $40 (Answering Machine) | 95 |
-| Texts the caller | $39 (RingReady) | 89 |
-| Those three on one plan | $70 (Clara) | 75 |
+| Prints how much use is included | $49 (Jodie) | 93 |
+| Books the appointment | $40 (Clara) | 101 |
+| Puts urgent calls through to you | $40 (Answering Machine) | 97 |
+| Texts the caller | $39 (RingReady) | 90 |
+| Those three on one plan | $70 (Clara) | 76 |
 | Answers in Spanish | $39 (RingReady) | 67 |
 | Signs a HIPAA agreement (BAA) | $129 (Balaay) | 33 |
 
@@ -18,10 +18,10 @@ With an AI receptionist, 500 calls of about 3 minutes cost from $39 a month (Rin
 
 | Business | Lowest bill | At | Middle bill |
 | --- | ---: | --- | ---: |
-| Dental offices (BAA signed) | $129 | [Balaay](https://aireceptionists.cc/receptionists/balaay) | $414 |
-| Medical practices (BAA signed) | $140 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $449 |
+| Dental offices (BAA signed) | $129 | [Balaay](https://aireceptionists.cc/receptionists/balaay) | $407 |
+| Medical practices (BAA signed) | $140 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $447 |
 | Med spas (BAA signed) | $129 | [Balaay](https://aireceptionists.cc/receptionists/balaay) | $430 |
-| Law firms | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $299 |
+| Law firms | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $300 |
 | HVAC contractors | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $324 |
 | Plumbers | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $324 |
 | Electricians | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $317 |
@@ -40,10 +40,10 @@ With an AI receptionist, 500 calls of about 3 minutes cost from $39 a month (Rin
 | Minutes a call | Lowest bill | At | Middle bill |
 | ---: | ---: | --- | ---: |
 | 1 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $199 |
-| 2 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $289 |
+| 2 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $290 |
 | 3 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $350 |
-| 5 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $472 |
-| 8 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $599 |
+| 5 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $479 |
+| 8 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $600 |
 
 ## Every published bill, lowest first
 
@@ -59,6 +59,7 @@ With an AI receptionist, 500 calls of about 3 minutes cost from $39 a month (Rin
 | [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) | $69 | $99 | $99 | $99 |
 | [Roofr AI Receptionist](https://aireceptionists.cc/receptionists/roofr-ai-receptionist) (for roofers) | $99 | $99 | $99 | $99 |
 | [VirtualPBX](https://aireceptionists.cc/receptionists/virtualpbx) | $99 | $99 | $99 | $99 |
+| [Fasthosts](https://aireceptionists.cc/receptionists/fasthosts) | $88 | $126 | $126 | $126 |
 | [CallFluent AI](https://aireceptionists.cc/receptionists/callfluent-ai) | $67 | $121 | $127 | $224 |
 | [Balaay](https://aireceptionists.cc/receptionists/balaay) | $37 | $79 | $129 | $229 |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $49 | $89 | $149 | $297 |
@@ -90,6 +91,7 @@ With an AI receptionist, 500 calls of about 3 minutes cost from $39 a month (Rin
 | [Yelp Host](https://aireceptionists.cc/receptionists/yelp-host) (for restaurants) | $249 | $249 | $249 | $374 |
 | [NeverClosed.AI](https://aireceptionists.cc/receptionists/neverclosed-ai) | $250 | $250 | $250 | $250 |
 | [Ring Jenny](https://aireceptionists.cc/receptionists/ring-jenny) | $75 | $171 | $253 | $445 |
+| [HealOS](https://aireceptionists.cc/receptionists/healos) (for medical practices) | $89 | $199 | $274 | $464 |
 | [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $69 | $160 | $278 | $398 |
 | [LobbyStack](https://aireceptionists.cc/receptionists/lobbystack) | $60 | $172 | $280 | $550 |
 | [Voka AI](https://aireceptionists.cc/receptionists/voka-ai) | $89 | $203 | $283 | $553 |
@@ -165,6 +167,7 @@ With an AI receptionist, 500 calls of about 3 minutes cost from $39 a month (Rin
 | [VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet) | $99 | $299 | $599 | ask |
 | [VoiceController](https://aireceptionists.cc/receptionists/voicecontroller) | $134 | $359 | $659 | $1,409 |
 | [VantaWeb](https://aireceptionists.cc/receptionists/vantaweb) | $168 | $414 | $660 | $1,275 |
+| [Dialbox](https://aireceptionists.cc/receptionists/dialbox) | $138 | $416 | $694 | $1,389 |
 | [Local Call AI](https://aireceptionists.cc/receptionists/local-call-ai) | $315 | $525 | $735 | $1,260 |
 | [Newo.ai](https://aireceptionists.cc/receptionists/newo-ai) | $175 | $449 | $749 | $1,499 |
 | [RingCentral AI Receptionist](https://aireceptionists.cc/receptionists/ringcentral) | $149 | $449 | $749 | $1,499 |
@@ -177,10 +180,12 @@ With an AI receptionist, 500 calls of about 3 minutes cost from $39 a month (Rin
 | [MapleVoice](https://aireceptionists.cc/receptionists/maplevoice) | $376 | $730 | $984 | $1,569 |
 | [Ringly](https://aireceptionists.cc/receptionists/ringly) | $199 | $597 | $995 | $1,990 |
 | [Intercom Fin Voice](https://aireceptionists.cc/receptionists/intercom) | $200 | $598 | $996 | $1,991 |
+| [Talkie.ai](https://aireceptionists.cc/receptionists/talkie-ai) (for medical practices) | $1,200 | $1,200 | $1,200 | $1,200 |
 | [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $299 | $679 | $1,249 | $2,445 |
 | [BookingBee](https://aireceptionists.cc/receptionists/bookingbee) | $297 | $766 | $1,300 | $2,635 |
 | [Lace AI](https://aireceptionists.cc/receptionists/lace-ai) | $297 | $891 | $1,485 | $2,970 |
 | [InstantResponse.AI](https://aireceptionists.cc/receptionists/instantresponse-ai) | $396 | $990 | $1,584 | $3,069 |
+| [HaloDesk](https://aireceptionists.cc/receptionists/halodesk) (for dental offices and med spas) | $1,999 | $1,999 | $1,999 | $1,999 |
 
 ## Questions
 
@@ -190,7 +195,7 @@ It is about 23 calls on each of 22 working days, and 25 hours of talking at 3 mi
 
 **Does the length of a call change the price?**
 
-Yes, because most plans include minutes. For 500 calls the middle bill is $199 at 1 minute a call, $350 at 3 and $472 at 5.
+Yes, because most plans include minutes. For 500 calls the middle bill is $199 at 1 minute a call, $350 at 3 and $479 at 5.
 
 **What is the cheapest AI receptionist for 500 calls a month?**
 

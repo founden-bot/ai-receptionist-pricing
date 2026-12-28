@@ -46,7 +46,7 @@ Autocalls' lowest published plan, Starter, is $34 a month, or $408 a year. For 3
 
 ### Is Autocalls cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Autocalls that costs least at that volume comes to $161 a month on its published prices. Of the 15 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 9 cost less (the lowest, Retell AI, $63) and 6 cost more. Across every kind of product for the same trades, 42 of 144 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Autocalls](https://aireceptionists.cc/receptionists/autocalls/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Autocalls that costs least at that volume comes to $161 a month on its published prices. Of the 15 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 9 cost less (the lowest, Retell AI, $63) and 6 cost more. Across every kind of product for the same trades, 43 of 148 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Autocalls](https://aireceptionists.cc/receptionists/autocalls/alternatives).
 
 ### Is Autocalls or Bland AI cheaper?
 
@@ -78,7 +78,7 @@ Autocalls names 9 trades on its own pages: medical practices, HVAC contractors, 
 
 ### What are the alternatives to Autocalls?
 
-260 other AI receptionists and answering services serve the same trades or any small business. Autocalls alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+278 other AI receptionists and answering services serve the same trades or any small business. Autocalls alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

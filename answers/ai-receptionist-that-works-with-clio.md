@@ -1,6 +1,6 @@
-# AI receptionists that work with Clio: 43 compared by monthly bill (December 2026)
+# AI receptionists that work with Clio: 44 compared by monthly bill (December 2026)
 
-**Short answer.** 43 AI receptionists and answering services say on their own pages that they connect to Clio, 20 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($160) and [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160), each on a plan that includes the connection. Clio sells an AI receptionist of its own, Grow AI voice agent. $25 for each new client it helps a firm win. No charge for a lead that does not hire the firm. It is part of Clio Grow and takes a law firm's new-client calls. The voice agent works in the US only.
+**Short answer.** 44 AI receptionists and answering services say on their own pages that they connect to Clio, 20 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($160) and [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160), each on a plan that includes the connection. Clio sells an AI receptionist of its own, Grow AI voice agent. $25 for each new client it helps a firm win. No charge for a lead that does not hire the firm. It is part of Clio Grow and takes a law firm's new-client calls. The voice agent works in the US only.
 
 ## What each says about Clio
 
@@ -27,7 +27,7 @@
 | [Ruby](https://aireceptionists.cc/receptionists/ruby) | Quote only | Direct | "syncs to your Clio Grow Matter Pipeline, prepopulating the Quick Intake Form" ([source](https://www.ruby.com/blog/ruby-clio-happier-clients-more-billable-hours/)) |
 | [TeleWizard](https://aireceptionists.cc/receptionists/telewizard) | Quote only | Direct | "sends new leads to Clio Grow's Lead Inbox" ([source](https://telewizard.ai/en/integrations/clio)) |
 
-Also: AI-Receptionist.com (Zapier), Aira (Zapier), Frontivo.io (Zapier), Moneypenny (Zapier), RingReady (Zapier), AgentZap, Alert Communications, AnswerFirst, AnswerForce, Autocalls, BuzzWisely, Dialpad, dolfyn, Go Answer, KickCall, Leadlock, LegalClerk.ai, Lindy, LumiTalk, MAP Communications, MapleVoice, Posh Virtual Receptionists and SEEB AI.
+Also: AI-Receptionist.com (Zapier), Aira (Zapier), Frontivo.io (Zapier), Moneypenny (Zapier), RingReady (Zapier), AgentZap, Alert Communications, AnswerFirst, AnswerForce, Autocalls, BuzzWisely, Central, Dialpad, dolfyn, Go Answer, KickCall, Leadlock, LegalClerk.ai, Lindy, LumiTalk, MAP Communications, MapleVoice, Posh Virtual Receptionists and SEEB AI.
 
 ## Before you pay
 
@@ -37,7 +37,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/clio](https:/
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-27. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-28. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

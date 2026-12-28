@@ -1,6 +1,6 @@
 # Best AI receptionist for electricians: real monthly bills compared (December 2026)
 
-**Short answer.** 146 AI receptionists and answering services say on their own pages that they serve electricians. For 300 calls a month, the lowest bills are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40). If your bookings live in ServiceTitan, start with the ones that connect to it directly: [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($184). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, QuickVOC scored 98, VoiceFleet scored 95 and OrangeChat scored 95 of 100.
+**Short answer.** 149 AI receptionists and answering services say on their own pages that they serve electricians. For 300 calls a month, the lowest bills are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40). If your bookings live in ServiceTitan, start with the ones that connect to it directly: [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($184). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, QuickVOC scored 98, VoiceFleet scored 95 and OrangeChat scored 95 of 100.
 
 Electricians get service calls (a dead circuit, a tripping breaker), quote requests for panels, EV chargers and remodels, and the odd emergency. Most of them arrive while the electrician is on a job and cannot pick up.
 
@@ -24,7 +24,7 @@ Electricians get service calls (a dead circuit, a tripping breaker), quote reque
 | [CallFluent AI](https://aireceptionists.cc/receptionists/callfluent-ai) | $67 | $121 | $141 | A wider trade |  |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $120 | $144 | $234 | Yes | Jobber |
 
-77 more have a published price. 54 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/electricians](https://aireceptionists.cc/for/electricians).
+77 more have a published price. 57 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/electricians](https://aireceptionists.cc/for/electricians).
 
 ## By the software you already use
 
@@ -46,7 +46,7 @@ The bill for 300 calls a month on the cheapest plan with that connection, direct
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-27. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-28. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

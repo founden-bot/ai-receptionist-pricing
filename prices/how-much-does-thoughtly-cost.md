@@ -44,7 +44,7 @@ Thoughtly names one trade on its own pages: home service businesses. It also sel
 
 ### What are the alternatives to Thoughtly?
 
-195 other AI receptionists and answering services serve the same trades or any small business. Thoughtly alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+204 other AI receptionists and answering services serve the same trades or any small business. Thoughtly alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

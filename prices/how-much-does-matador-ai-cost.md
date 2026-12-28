@@ -34,7 +34,7 @@ Matador AI names one trade on its own pages: car dealerships.
 
 ### What are the alternatives to Matador AI?
 
-177 other AI receptionists and answering services serve the same trades. Matador AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+185 other AI receptionists and answering services serve the same trades. Matador AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

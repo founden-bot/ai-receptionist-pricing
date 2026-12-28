@@ -44,7 +44,7 @@ No. Its lowest price is $399 a month, as on 2 dated copies of its pricing page f
 
 ### Is GetHelpdesk.AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of GetHelpdesk.AI that costs least at that volume comes to $399 a month on its published prices. Of the 80 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 64 cost less (the lowest, Caddy, $19.99) 2 the same, and 14 cost more. Across every kind of product for the same trades, 94 of 124 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than GetHelpdesk.AI](https://aireceptionists.cc/receptionists/gethelpdesk-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of GetHelpdesk.AI that costs least at that volume comes to $399 a month on its published prices. Of the 83 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 65 cost less (the lowest, Caddy, $19.99) 2 the same, and 16 cost more. Across every kind of product for the same trades, 95 of 127 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than GetHelpdesk.AI](https://aireceptionists.cc/receptionists/gethelpdesk-ai/alternatives).
 
 ### Is GetHelpdesk.AI or AgentZap cheaper?
 
@@ -76,7 +76,7 @@ GetHelpdesk.AI names one trade on its own pages: dental offices.
 
 ### What are the alternatives to GetHelpdesk.AI?
 
-198 other AI receptionists and answering services serve the same trades. GetHelpdesk.AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+210 other AI receptionists and answering services serve the same trades. GetHelpdesk.AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

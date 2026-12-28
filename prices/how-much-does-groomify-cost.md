@@ -52,7 +52,7 @@ No. The lowest price of its AI receptionist is $109 a month (150 minutes), as on
 
 ### Is Groomify cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Groomify that costs least at that volume comes to $785.50 a month on its published prices. Of the 1 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Crevio, $225) and 0 cost more. Across every kind of product for the same trades, 114 of 122 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Groomify](https://aireceptionists.cc/receptionists/groomify/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Groomify that costs least at that volume comes to $785.50 a month on its published prices. Of the 1 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Crevio, $225) and 0 cost more. Across every kind of product for the same trades, 116 of 124 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Groomify](https://aireceptionists.cc/receptionists/groomify/alternatives).
 
 ### Is Groomify or AgentZap cheaper?
 
@@ -80,7 +80,7 @@ Groomify names one trade on its own pages: pet groomers.
 
 ### What are the alternatives to Groomify?
 
-178 other AI receptionists and answering services serve the same trades. Groomify alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+186 other AI receptionists and answering services serve the same trades. Groomify alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

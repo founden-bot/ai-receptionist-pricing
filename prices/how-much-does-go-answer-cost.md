@@ -51,7 +51,7 @@ Its plans changed. Two smaller plans were added under the $175 one. The others k
 
 ### Is Go Answer cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Go Answer that costs least at that volume comes to $299 a month on its published prices. Of the 6 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, ReceptionHQ, $270) and 5 cost more. Across every kind of product for the same trades, 83 of 142 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Go Answer](https://aireceptionists.cc/receptionists/go-answer/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Go Answer that costs least at that volume comes to $299 a month on its published prices. Of the 6 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, ReceptionHQ, $270) and 5 cost more. Across every kind of product for the same trades, 85 of 147 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Go Answer](https://aireceptionists.cc/receptionists/go-answer/alternatives).
 
 ### Is Go Answer or AgentZap cheaper?
 
@@ -83,7 +83,7 @@ Go Answer names 9 trades on its own pages: dental offices, medical practices, HV
 
 ### What are the alternatives to Go Answer?
 
-253 other AI receptionists and answering services serve the same trades or any small business. Go Answer alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+272 other AI receptionists and answering services serve the same trades or any small business. Go Answer alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

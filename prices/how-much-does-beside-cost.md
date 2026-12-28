@@ -44,7 +44,7 @@ Its app has 4.8 of 5 from 9,320 ratings on Apple's App Store and 3.1 of 5 from 5
 
 ### Is Beside cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Beside that costs least at that volume comes to $199 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 5 cost less (the lowest, Allo AI Receptionist, $90) and 9 cost more. Across every kind of product for the same trades, 55 of 140 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Beside](https://aireceptionists.cc/receptionists/beside/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Beside that costs least at that volume comes to $199 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 5 cost less (the lowest, Allo AI Receptionist, $90) and 9 cost more. Across every kind of product for the same trades, 56 of 142 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Beside](https://aireceptionists.cc/receptionists/beside/alternatives).
 
 ### Is Beside or AgentZap cheaper?
 
@@ -80,7 +80,7 @@ Beside names 12 trades on its own pages: HVAC contractors, plumbers, electrician
 
 ### What are the alternatives to Beside?
 
-234 other AI receptionists and answering services serve the same trades or any small business. Beside alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+245 other AI receptionists and answering services serve the same trades or any small business. Beside alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

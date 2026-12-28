@@ -1,6 +1,6 @@
 # Best AI receptionist for veterinary clinics: real monthly bills compared (December 2026)
 
-**Short answer.** 54 AI receptionists and answering services say on their own pages that they serve veterinary clinics. For 300 calls a month, the lowest bills are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Clara](https://aireceptionists.cc/receptionists/clara) ($40) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49). If your bookings live in ezyVet, start with the ones that connect to it directly: [VetRec](https://aireceptionists.cc/receptionists/vetrec) ($299), [VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet) ($299) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348). If a caller must be able to reach a person outside your team, look at [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500), [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) ($530) and [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) ($1,161). On our identical test call, PupPilot scored 96, VoiceFleet scored 95 and Reception scored 88 of 100.
+**Short answer.** 57 AI receptionists and answering services say on their own pages that they serve veterinary clinics. For 300 calls a month, the lowest bills are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Clara](https://aireceptionists.cc/receptionists/clara) ($40) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49). If your bookings live in ezyVet, start with the ones that connect to it directly: [VetRec](https://aireceptionists.cc/receptionists/vetrec) ($299), [VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet) ($299) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348). If a caller must be able to reach a person outside your team, look at [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500), [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) ($530) and [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) ($1,161). On our identical test call, PupPilot scored 96, VoiceFleet scored 95 and Reception scored 88 of 100.
 
 Vet clinic calls are appointments, refill requests and worried owners asking whether their pet needs to be seen today. The urgent ones must reach a person; the rest can be booked or answered.
 
@@ -24,7 +24,7 @@ Vet clinic calls are appointments, refill requests and worried owners asking whe
 | [AI-Receptionist.com](https://aireceptionists.cc/receptionists/ai-receptionist-com) | $64 | $199 | $399 | Yes |  |
 | [Reception](https://aireceptionists.cc/receptionists/reception-ai) | $87 | $199 | $375 | Yes |  |
 
-22 more have a published price. 17 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/veterinary-clinics](https://aireceptionists.cc/for/veterinary-clinics).
+22 more have a published price. 20 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/veterinary-clinics](https://aireceptionists.cc/for/veterinary-clinics).
 
 ## By the software you already use
 
@@ -44,7 +44,7 @@ The bill for 300 calls a month on the cheapest plan with that connection, direct
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-27. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-28. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

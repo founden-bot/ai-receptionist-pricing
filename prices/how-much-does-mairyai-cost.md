@@ -50,7 +50,7 @@ MairyAI says setup takes about 15 minutes: services, hours, calendar and a voice
 
 ### Is MairyAI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of MairyAI that costs least at that volume comes to $379 a month on its published prices. Of the 87 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 67 cost less (the lowest, Caddy, $19.99) and 20 cost more. Across every kind of product for the same trades, 102 of 137 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MairyAI](https://aireceptionists.cc/receptionists/mairyai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of MairyAI that costs least at that volume comes to $379 a month on its published prices. Of the 89 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 68 cost less (the lowest, Caddy, $19.99) and 21 cost more. Across every kind of product for the same trades, 103 of 139 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MairyAI](https://aireceptionists.cc/receptionists/mairyai/alternatives).
 
 ### Is MairyAI or AgentZap cheaper?
 
@@ -86,7 +86,7 @@ MairyAI names 11 trades on its own pages: HVAC contractors, plumbers, electricia
 
 ### What are the alternatives to MairyAI?
 
-215 other AI receptionists and answering services serve the same trades or any small business. MairyAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+224 other AI receptionists and answering services serve the same trades or any small business. MairyAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

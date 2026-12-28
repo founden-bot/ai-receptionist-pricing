@@ -1,6 +1,6 @@
 # How much does Susco Solutions cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Susco Solutions is an AI receptionist. Ask the vendor for a quote at your call volume. Billed on top: No software fee to Susco: it hands the finished app over to you, and you pay its hosting and AI model costs directly (its founder and CEO, by email to us, 24 December 2026). Read on suscosolutions.com, Dec 24, 2026.
+**Short answer.** Susco Solutions is an AI receptionist. Ask the vendor for a quote at your call volume. Billed on top: One-time build fee, no recurring SaaS fees: you own and host the application, paying only direct hosting and LLM usage costs. Read on suscosolutions.com, Dec 28, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -22,7 +22,7 @@ The pages of Susco Solutions we read do not mention a free trial; it sells throu
 
 ### Can I call Susco Solutions' AI receptionist before I buy?
 
-Yes: Susco Solutions publishes a demo phone number on its site (aiagent.susco.net, read Dec 24, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
+Yes: Susco Solutions publishes a demo phone number on its site (aiagent.susco.net, read Dec 28, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
 
 ### Is Susco Solutions HIPAA compliant?
 
@@ -30,7 +30,7 @@ Susco Solutions calls itself HIPAA compliant, but the pages we read do not say i
 
 ### What does Susco Solutions integrate with?
 
-Susco Solutions says it connects to Procore, HubSpot, Salesforce, according to its own pages (read Dec 24, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Susco Solutions says it connects to Procore, HubSpot, Salesforce, according to its own pages (read Dec 28, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Susco Solutions for?
 
@@ -38,7 +38,7 @@ Susco Solutions names 2 trades on its own pages: medical practices and contracto
 
 ### What are the alternatives to Susco Solutions?
 
-203 other AI receptionists and answering services serve the same trades. Susco Solutions alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+218 other AI receptionists and answering services serve the same trades. Susco Solutions alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -1,6 +1,6 @@
-# AI receptionists that work with NextGen: 17 compared by monthly bill (December 2026)
+# AI receptionists that work with NextGen: 18 compared by monthly bill (December 2026)
 
-**Short answer.** 17 AI receptionists and answering services say on their own pages that they connect to NextGen, 8 of them directly. For 300 calls a month, the lowest bills among the direct ones are [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633) and [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) ($679), each on a plan that includes the connection. For a US clinic, on a plan that also comes with a signed HIPAA agreement (BAA), they start at $389 a month ([BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely)). NextGen Healthcare sells an AI receptionist of its own, NextGen Navigator. NextGen Navigator, built with Luma Health, answers patients' calls in English and Spanish and passes them to a person when needed.
+**Short answer.** 18 AI receptionists and answering services say on their own pages that they connect to NextGen, 8 of them directly. For 300 calls a month, the lowest bills among the direct ones are [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633) and [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) ($679), each on a plan that includes the connection. For a US clinic, on a plan that also comes with a signed HIPAA agreement (BAA), they start at $389 a month ([BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely)). NextGen Healthcare sells an AI receptionist of its own, NextGen Navigator. NextGen Navigator, built with Luma Health, answers patients' calls in English and Spanish and passes them to a person when needed.
 
 ## What each says about NextGen
 
@@ -15,7 +15,7 @@
 | [OpenCall.ai](https://aireceptionists.cc/receptionists/opencall-ai) | Quote only | Direct | "Epic athenahealth eClinicalWorks NextGen ModMed" ([source](https://opencall.ai/)) |
 | [VoxyHealth](https://aireceptionists.cc/receptionists/voxyhealth) | Quote only | Direct | "Integrates with athenahealth eClinicalWorks Veradigm NextGen EZ-CAP" ([source](https://www.voxyhealth.ai/partners/)) |
 
-Also: Aida, Assort Health, FlowHealth, GetHelpdesk.AI, Hello Patient, MedPhone, Newo.ai, Stable and Sully.
+Also: Aida, Assort Health, FlowHealth, GetHelpdesk.AI, HealOS, Hello Patient, MedPhone, Newo.ai, Stable and Sully.
 
 ## Before you pay
 
@@ -25,7 +25,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/nextgen](http
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-27. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-28. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

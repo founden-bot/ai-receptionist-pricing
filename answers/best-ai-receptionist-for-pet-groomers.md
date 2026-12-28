@@ -31,8 +31,8 @@ A groomer's calls are owners booking or moving a groom, asking what a breed cost
 The bill for 300 calls a month on the cheapest plan with that connection, direct connections only.
 
 - **Square Appointments:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150), [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160) and [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199), and 12 more.
-- **Google Calendar:** [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), and 70 more.
-- **Calendly:** [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99), and 31 more.
+- **Google Calendar:** [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), and 72 more.
+- **Calendly:** [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99), and 32 more.
 - **Zapier:** [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) ($69) and [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), and 25 more.
 
 ## What to ask before you sign
@@ -44,7 +44,7 @@ The bill for 300 calls a month on the cheapest plan with that connection, direct
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-27. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-28. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

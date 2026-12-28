@@ -50,7 +50,7 @@ MasalaVoice names one trade on its own pages: restaurants.
 
 ### What are the alternatives to MasalaVoice?
 
-188 other AI receptionists and answering services serve the same trades. MasalaVoice alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+196 other AI receptionists and answering services serve the same trades. MasalaVoice alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

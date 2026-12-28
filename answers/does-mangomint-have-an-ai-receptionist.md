@@ -27,6 +27,6 @@ Every plan: [Mangomint Mira](https://aireceptionists.cc/receptionists/mangomint)
 
 A bill is the plan plus the extra minutes or calls it would charge, at 3 minutes a call, on the cheapest plan for that month. Taxes and setup fees are not in it. Nobody pays for a place: the order is the bill. All of them, in their own words: [AI receptionists that work with Mangomint](ai-receptionist-that-works-with-mangomint.md).
 
-Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). The same question for 116 phone companies and programs: [aireceptionists.cc/does-it-have-an-ai-receptionist](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). The same question for 151 phone companies and programs: [aireceptionists.cc/does-it-have-an-ai-receptionist](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

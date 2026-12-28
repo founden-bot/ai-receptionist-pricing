@@ -44,7 +44,7 @@ VantaWeb's lowest published plan, Pay per use, is $45 a month, or $540 a year. F
 
 ### Is VantaWeb cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of VantaWeb that costs least at that volume comes to $414 a month on its published prices. Of the 101 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 79 cost less (the lowest, Caddy, $19.99) and 22 cost more. Across every kind of product for the same trades, 113 of 151 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VantaWeb](https://aireceptionists.cc/receptionists/vantaweb/alternatives).
+At 300 calls a month of about 3 minutes, the plan of VantaWeb that costs least at that volume comes to $414 a month on its published prices. Of the 104 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 80 cost less (the lowest, Caddy, $19.99) and 24 cost more. Across every kind of product for the same trades, 114 of 154 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VantaWeb](https://aireceptionists.cc/receptionists/vantaweb/alternatives).
 
 ### Is VantaWeb or AgentZap cheaper?
 
@@ -76,7 +76,7 @@ VantaWeb names 23 trades on its own pages: dental offices, HVAC contractors, plu
 
 ### What are the alternatives to VantaWeb?
 
-253 other AI receptionists and answering services serve the same trades or any small business. VantaWeb alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+267 other AI receptionists and answering services serve the same trades or any small business. VantaWeb alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

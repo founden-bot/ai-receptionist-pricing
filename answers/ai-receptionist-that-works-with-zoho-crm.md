@@ -1,6 +1,6 @@
-# AI receptionists that work with Zoho CRM: 62 compared by monthly bill (December 2026)
+# AI receptionists that work with Zoho CRM: 63 compared by monthly bill (December 2026)
 
-**Short answer.** 62 AI receptionists and answering services say on their own pages that they connect to Zoho CRM, 43 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Jodie](https://aireceptionists.cc/receptionists/jodie) ($99) and [Squaretalk](https://aireceptionists.cc/receptionists/squaretalk) ($126), each on a plan that includes the connection.
+**Short answer.** 63 AI receptionists and answering services say on their own pages that they connect to Zoho CRM, 43 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Jodie](https://aireceptionists.cc/receptionists/jodie) ($99) and [Squaretalk](https://aireceptionists.cc/receptionists/squaretalk) ($126), each on a plan that includes the connection.
 
 ## What each says about Zoho CRM
 
@@ -32,7 +32,7 @@
 | [AnswerFirst](https://aireceptionists.cc/receptionists/answerfirst) | Quote only | Direct | "Answering Service with Zoho CRM Integration / AnswerFirst" ([source](https://answerfirst.com/answering-service-zohocrm/)) |
 | [AnswerForce](https://aireceptionists.cc/receptionists/answerforce) | Quote only | Direct | "Act on leads faster when you integrate data from calls & chats." ([source](https://www.answerforce.com/integrations)) |
 
-Also: AnswerNet, Botpress Voice, Dialpad, ElevenLabs Agents, JustCall, KrispCall, LEX Reception, Lindy, LumiTalk, Netic, NLPearl, PupPilot, Retell AI, Ruby, Synthflow, Thoughtly, VoiceValet, Yobi, MapleVoice (API), AI-Receptionist.com (Zapier), Aira (Zapier), Frontivo.io (Zapier), Goodcall (Zapier), Aircall AI Receptionist, Ask Benny, Beside, CloudTalk AI Receptionist, Dapta, dolfyn, Johnni AI, MAP Communications, Newo.ai, OnceHub, Open.cx, OutboundCalls.ai, Posh Virtual Receptionists and SEEB AI.
+Also: AnswerNet, Botpress Voice, Dialpad, ElevenLabs Agents, JustCall, KrispCall, LEX Reception, Lindy, LumiTalk, Netic, NLPearl, PupPilot, Retell AI, Ruby, Synthflow, Thoughtly, VoiceValet, Yobi, MapleVoice (API), AI-Receptionist.com (Zapier), Aira (Zapier), Frontivo.io (Zapier), Goodcall (Zapier), Aircall AI Receptionist, Ask Benny, Beside, CloudTalk AI Receptionist, Dapta, Dialbox, dolfyn, Johnni AI, MAP Communications, Newo.ai, OnceHub, Open.cx, OutboundCalls.ai, Posh Virtual Receptionists and SEEB AI.
 
 ## Before you pay
 
@@ -42,7 +42,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/zoho-crm](htt
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-27. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-28. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

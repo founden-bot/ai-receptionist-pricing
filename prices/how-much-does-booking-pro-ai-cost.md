@@ -46,7 +46,7 @@ You cancel in your account settings. It then runs to the end of the period you p
 
 ### Is Zendiva cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Zendiva that costs least at that volume comes to $314 a month on its published prices. Of the 83 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 58 cost less (the lowest, Caddy, $19.99) and 25 cost more. Across every kind of product for the same trades, 87 of 129 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Zendiva that costs least at that volume comes to $314 a month on its published prices. Of the 86 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 59 cost less (the lowest, Caddy, $19.99) and 27 cost more. Across every kind of product for the same trades, 88 of 132 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai/alternatives).
 
 ### Is Zendiva or My AI Front Desk cheaper?
 
@@ -78,7 +78,7 @@ Zendiva names 7 trades on its own pages: med spas, salons and spas, gyms and fit
 
 ### What are the alternatives to Zendiva?
 
-200 other AI receptionists and answering services serve the same trades. Zendiva alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+212 other AI receptionists and answering services serve the same trades. Zendiva alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -56,7 +56,7 @@ Its plans changed. Its AI had plans of its own until the spring, from $99 for 50
 
 ### Is Abby Connect cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Abby Connect that costs least at that volume comes to $1,348 a month on its published prices. Of the 6 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 5 cost less (the lowest, ReceptionHQ, $270) and 1 cost more. Across every kind of product for the same trades, 143 of 146 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Abby Connect](https://aireceptionists.cc/receptionists/abby-connect/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Abby Connect that costs least at that volume comes to $1,348 a month on its published prices. Of the 6 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 5 cost less (the lowest, ReceptionHQ, $270) and 1 cost more. Across every kind of product for the same trades, 147 of 151 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Abby Connect](https://aireceptionists.cc/receptionists/abby-connect/alternatives).
 
 ### Is Abby Connect or AgentZap cheaper?
 
@@ -92,7 +92,7 @@ Abby Connect names 13 trades on its own pages: dental offices, medical practices
 
 ### What are the alternatives to Abby Connect?
 
-260 other AI receptionists and answering services serve the same trades or any small business. Abby Connect alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+280 other AI receptionists and answering services serve the same trades or any small business. Abby Connect alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

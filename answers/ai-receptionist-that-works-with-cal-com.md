@@ -1,6 +1,6 @@
-# AI receptionists that work with Cal.com: 44 compared by monthly bill (December 2026)
+# AI receptionists that work with Cal.com: 45 compared by monthly bill (December 2026)
 
-**Short answer.** 44 AI receptionists and answering services say on their own pages that they connect to Cal.com, 38 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) ($99), each on a plan that includes the connection.
+**Short answer.** 45 AI receptionists and answering services say on their own pages that they connect to Cal.com, 38 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) ($99), each on a plan that includes the connection.
 
 ## What each says about Cal.com
 
@@ -32,7 +32,7 @@
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "Cal.com Integration / Open Source Scheduling" ([source](https://agentzap.ai/integrations/cal-com)) |
 | [SUPERAGENT AI](https://aireceptionists.cc/receptionists/superagent-ai) | $999 | Direct | "Google Calendar, Outlook, Cal.com and Calendly" ([source](https://getsuperagent.com/integrations)) |
 
-Also: Abby Connect, Autocalls, Bland AI, Botpress Voice, Clerx, Conduit AI, ElevenLabs Agents, KickCall, Lindy, Retell AI, Synthflow, Thoughtly, Trillet Juney, MapleVoice (API), Ask Benny, dolfyn, PickMyCall (Alex), Sharrk and Voicecon.
+Also: Abby Connect, Autocalls, Bland AI, Botpress Voice, Clerx, Conduit AI, ElevenLabs Agents, KickCall, Lindy, Retell AI, Synthflow, Thoughtly, Trillet Juney, MapleVoice (API), Ask Benny, dolfyn, Fasthosts, PickMyCall (Alex), Sharrk and Voicecon.
 
 ## Before you pay
 
@@ -42,7 +42,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/cal-com](http
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-27. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-28. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

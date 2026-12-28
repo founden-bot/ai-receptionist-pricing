@@ -42,7 +42,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does CallRail have an AI receptionist?
 
-Yes: Voice Assist. Voice Assist answers calls and texts, books appointments and takes down leads beside CallRail's call tracking. Price: from $95 a month, plus Lead Tracking from $55. After 50 calls, $1 a call. [The same answer for 116 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Voice Assist. Voice Assist answers calls and texts, books appointments and takes down leads beside CallRail's call tracking. Price: from $95 a month, plus Lead Tracking from $55. After 50 calls, $1 a call. [The same answer for 151 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does CallRail Voice Assist cost a year?
 
@@ -58,7 +58,7 @@ No. The lowest price of Voice Assist is $95 a month (50 calls), as on 4 dated co
 
 ### Is CallRail Voice Assist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of CallRail Voice Assist that costs least at that volume comes to $345 a month on its published prices. Of the 86 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 61 cost less (the lowest, Caddy, $19.99) and 25 cost more. Across every kind of product for the same trades, 91 of 133 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail/alternatives).
+At 300 calls a month of about 3 minutes, the plan of CallRail Voice Assist that costs least at that volume comes to $345 a month on its published prices. Of the 89 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 62 cost less (the lowest, Caddy, $19.99) and 27 cost more. Across every kind of product for the same trades, 93 of 137 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail/alternatives).
 
 ### Is CallRail Voice Assist or AgentZap cheaper?
 
@@ -98,7 +98,7 @@ CallRail Voice Assist names 3 trades on its own pages: medical practices, home s
 
 ### What are the alternatives to CallRail Voice Assist?
 
-227 other AI receptionists and answering services serve the same trades or any small business. CallRail Voice Assist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+243 other AI receptionists and answering services serve the same trades or any small business. CallRail Voice Assist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

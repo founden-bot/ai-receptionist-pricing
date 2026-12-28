@@ -1,17 +1,17 @@
 # What does an AI receptionist cost a law firm? (December 2026)
 
-An AI receptionist costs a law firm from $39 a month (RingReady) for 300 calls of about 3 minutes, and the middle of 60 published bills is $199. For 100 calls it starts at $30 (SkipCalls) and for 500 and 1,000 calls at $39 (RingReady). For 300 calls on a plan that connects directly to Clio it starts at $90 (Allo AI Receptionist), to MyCase at $299 (NextPhone) and to Lawmatics at $90 (Allo AI Receptionist). A plan that also books, puts urgent calls through and texts the caller starts at $50 (SkipCalls).
+An AI receptionist costs a law firm from $39 a month (RingReady) for 300 calls of about 3 minutes, and the middle of 61 published bills is $199. For 100 calls it starts at $30 (SkipCalls) and for 500 and 1,000 calls at $39 (RingReady). For 300 calls on a plan that connects directly to Clio it starts at $90 (Allo AI Receptionist), to MyCase at $299 (NextPhone) and to Lawmatics at $90 (Allo AI Receptionist). A plan that also books, puts urgent calls through and texts the caller starts at $50 (SkipCalls).
 
 ## By number of calls
 
 | Calls a month | Lowest bill | At | Middle bill | Bills published |
 | ---: | ---: | --- | ---: | ---: |
-| 100 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $107 | 62 |
-| 200 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $181 | 62 |
-| 300 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $199 | 60 |
-| 500 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $299 | 57 |
-| 1,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $509 | 53 |
-| 2,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $1,093 | 51 |
+| 100 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $114 | 63 |
+| 200 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $183 | 63 |
+| 300 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $199 | 61 |
+| 500 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $300 | 58 |
+| 1,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $531 | 54 |
+| 2,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $1,106 | 52 |
 
 A plan marked * prints no number of calls it stops at; its terms may still limit unusual use.
 
@@ -19,12 +19,12 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 
 | The plan | Lowest at 300 calls | Lowest at 1,000 calls | To choose from |
 | --- | --- | --- | ---: |
-| Books the appointment | $40 (Clara) | $40 (Clara) | 58 |
-| Puts urgent calls through to you | $40 (Answering Machine) | $40 (Answering Machine) | 57 |
-| Texts the caller | $39 (RingReady) | $39 (RingReady) | 54 |
-| All three on one plan | $50 (SkipCalls) | $70 (Clara) | 47 |
+| Books the appointment | $40 (Clara) | $40 (Clara) | 59 |
+| Puts urgent calls through to you | $40 (Answering Machine) | $40 (Answering Machine) | 58 |
+| Texts the caller | $39 (RingReady) | $39 (RingReady) | 55 |
+| All three on one plan | $50 (SkipCalls) | $70 (Clara) | 48 |
 | Answers in Spanish | $39 (RingReady) | $39 (RingReady) | 42 |
-| Prints how much use is included | $49 (Jodie) | $49 (Jodie) | 52 |
+| Prints how much use is included | $49 (Jodie) | $49 (Jodie) | 53 |
 
 ## The software law firms use
 
@@ -97,6 +97,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [Evoriqa](https://aireceptionists.cc/receptionists/evoriqa) | $99 | $399 | $399 | ask |
 | [LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai) | $400 | $400 | $400 | $400 |
 | [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $162 | $409 | ask | ask |
+| [Dialbox](https://aireceptionists.cc/receptionists/dialbox) | $138 | $416 | $694 | $1,389 |
 | [Aloware](https://aireceptionists.cc/receptionists/aloware) | $449 | $449 | $449 | $499 |
 | [RingCentral AI Receptionist](https://aireceptionists.cc/receptionists/ringcentral) | $149 | $449 | $749 | $1,499 |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $185 | $450 | ask | ask |
@@ -123,7 +124,7 @@ For the calls you forward. Set your phone to forward only when nobody answers an
 
 **What happens when a month is busier than the plan?**
 
-Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. 9 of the 62 priced here have no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
+Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. 9 of the 63 priced here have no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
 
 **Is an AI receptionist cheaper than an answering service?**
 

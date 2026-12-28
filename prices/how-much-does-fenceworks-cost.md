@@ -60,7 +60,7 @@ FenceWorks names one trade on its own pages: fence companies.
 
 ### What are the alternatives to FenceWorks?
 
-177 other AI receptionists and answering services serve the same trades. FenceWorks alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+185 other AI receptionists and answering services serve the same trades. FenceWorks alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

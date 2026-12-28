@@ -1,6 +1,6 @@
-# AI receptionists that work with Make: 46 compared by monthly bill (December 2026)
+# AI receptionists that work with Make: 47 compared by monthly bill (December 2026)
 
-**Short answer.** 46 AI receptionists and answering services say on their own pages that they connect to Make, 16 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160), each on a plan that includes the connection.
+**Short answer.** 47 AI receptionists and answering services say on their own pages that they connect to Make, 16 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160), each on a plan that includes the connection.
 
 ## What each says about Make
 
@@ -23,7 +23,7 @@
 | [Sonant AI](https://aireceptionists.cc/receptionists/sonant-ai) | Quote only | Direct | "Automation Zapier Make n8n View all integrations" ([source](https://www.sonant.ai/integrations)) |
 | [WeLoveJoe (Joe)](https://aireceptionists.cc/receptionists/welovejoe) | Quote only | Direct | "Joe starts your Make scenarios with clean, structured data from the conversation, so anything downstream just works." ([source](https://welovejoe.com/integration)) |
 
-Also: Call Agent AI (API), Captivite (API), Frontivo.io (API), MapleVoice (API), Property Answer AI (API), AI-Receptionist.com (Zapier), Allo AI Receptionist (Zapier), Bigly Sales (Zapier), CallSphere (Zapier), CaseGen.ai (Zapier), CloudTalk AI Receptionist (Zapier), LeadTruffle (Zapier), Lexidesk (Zapier), Lippy (Zapier), Marlie AI (Zapier), MooseCRM (Zapier), My AI Front Desk (Zapier), NextPhone (Zapier), NuTalk (Zapier), OnCrew (Zapier), Quo Sona (Zapier), Sharrk (Zapier), Smith.ai (Zapier), Synthflow (Zapier), Ask Benny, Autocalls, EverAnswer, OnceHub, Open.cx and Voicecon.
+Also: Call Agent AI (API), Captivite (API), Fasthosts (API), Frontivo.io (API), MapleVoice (API), Property Answer AI (API), AI-Receptionist.com (Zapier), Allo AI Receptionist (Zapier), Bigly Sales (Zapier), CallSphere (Zapier), CaseGen.ai (Zapier), CloudTalk AI Receptionist (Zapier), LeadTruffle (Zapier), Lexidesk (Zapier), Lippy (Zapier), Marlie AI (Zapier), MooseCRM (Zapier), My AI Front Desk (Zapier), NextPhone (Zapier), NuTalk (Zapier), OnCrew (Zapier), Quo Sona (Zapier), Sharrk (Zapier), Smith.ai (Zapier), Synthflow (Zapier), Ask Benny, Autocalls, EverAnswer, OnceHub, Open.cx and Voicecon.
 
 ## Before you pay
 
@@ -33,7 +33,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/make](https:/
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-27. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-28. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

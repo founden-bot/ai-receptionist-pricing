@@ -119,6 +119,11 @@ bigly-sales,Rainmaker,receptionist,no,no,9999,6999,monthly,125000,,0.08,,"Rainma
 bland-ai,Start,receptionist,no,no,0,,monthly,,,0.14,,$0.14 /min. $0 platform fee. No card required.,https://www.bland.ai/pricing
 bland-ai,Build,receptionist,no,no,299,,monthly,,,0.12,,$0.12 /min. $299/month platform fee,https://www.bland.ai/pricing
 bland-ai,Enterprise,receptionist,no,no,,,unknown,,,,,"Custom. Contracted to your volume. BAA, SSO, data residency.",https://www.bland.ai/pricing
+bonline,"AI Receptionist (add-on, £10)",receptionist,yes,no,12.78,,monthly,,,,,Add AI Receptionist to any plan · £10/mo,https://www.bonline.com/pricing/
+bonline,AI Hero (£29.95 a user),receptionist,no,no,38.26,,monthly,,,,,An AI receptionist that,https://www.bonline.com/pricing/
+bonline,AI for Business Calls (£19.95 a user),other,no,no,25.49,,monthly,,,,,"Every call recorded, transcribed and searchable.",https://www.bonline.com/pricing/
+bonline,Unlimited Calling (£13.95 a user),base,no,no,17.82,,monthly,,,,,Unlimited UK landline & mobile calls,https://www.bonline.com/pricing/
+bonline,Starter (£7 a user),base,no,no,8.94,,monthly,,,,,"Digital line, number, 40+ features",https://www.bonline.com/pricing/
 bookingbee,On The Go,receptionist,no,no,0,,monthly,0,,0.99,,"On The Go | Growing salon | $0 / free forever | Pay as you go: $0.99 per voice minute, $0.09 per message, plus a $500 one-time setup fee. | Free for up to 17 staff calendars",https://www.bookingbee.ai/pricing
 bookingbee,Standard,receptionist,no,no,499,374,either,600,,0.89,,"Standard | Busy salon | $499 / month | Includes 600 voice minutes & 1,250 messages a month. Billed monthly, or $374/month billed annually.",https://www.bookingbee.ai/pricing
 bookingbee,Enterprise,receptionist,no,no,,,unknown,,,,,"Enterprise | Custom pricing, quoted for your locations and call volume. | Talk to sales",https://www.bookingbee.ai/pricing
@@ -132,6 +137,9 @@ boulevard,Essentials,base,no,no,,,unknown,,,,,Essentials | For small teams with 
 boulevard,Premier,base,no,no,,,unknown,,,,,Premier | For growing self-care businesses with 1 or more locations | $ 234 * /mo per location | (Normally $ 293 ),https://www.joinblvd.com/pricing
 boulevard,Prestige,base,no,no,,,unknown,,,,,Prestige | More value for sophisticated businesses with 1 or more locations | $ 328 * /mo per location | (Normally $ 410 ),https://www.joinblvd.com/pricing
 boulevard,Enterprise,other,no,no,,,unknown,,,,,Enterprise | For large complex operations | Book a consultation,https://www.joinblvd.com/pricing
+brook,After Hours,receptionist,no,no,199,,monthly,,,,,Brook goes to work when your team goes home.,https://www.iambrook.com/pricing
+brook,After Hours + Overflow,receptionist,no,no,345,,monthly,,,,,"Brook goes to work when you are closed, or when your lines are busy.",https://www.iambrook.com/pricing
+brook,AI Call Center,receptionist,no,no,650,,monthly,,,,,Brook is the first line of guest support.,https://www.iambrook.com/pricing
 buzzwisely,Nectar,receptionist,no,no,289,,either,775,,,,Nectar Growth Small Business $289 /month/ ... 775 minutes per month (~380 calls),https://buzzwisely.com/pricing/
 buzzwisely,Honey,receptionist,no,no,389,,either,1200,,,,Honey Unlimited Fair Use Clinics & High Volume $389 /month/,https://buzzwisely.com/pricing/
 buzzwisely,Enterprise,receptionist,no,no,,,either,,,,,Enterprise Custom plan Multi-Location & Franchise Volume pricing,https://buzzwisely.com/pricing/
@@ -209,6 +217,7 @@ davinci-virtual,Premium 50,receptionist,no,no,249,,monthly,50,,2.5,,Premium 50 |
 davinci-virtual,Premium 100,receptionist,no,no,319,,monthly,100,,2.5,,Premium 100 | $ 319 /mo | 100 Live Answer Minutes,https://www.davincivirtual.com/live-receptionists
 dentina,Standard (Inbound),receptionist,no,yes,,299,annual,,,,,Starting at $299 / mo.,https://dentina.ai/
 dentina,Premium (Inbound),receptionist,no,yes,,399,annual,,,,,Starting at $399 / mo.,https://dentina.ai/
+dialbox,AI Receptionist (C$99),receptionist,no,no,68.92,,monthly,,50,,1.39,$99 CAD / month,https://dialbox.ca/pricing
 dialpad,Base phone plan: Dialpad Connect Standard,base,no,no,18,15,either,,,,,"Standard $15 user/month | Seamless customer and team communication with unlimited calls, AI-powered meetings, and built-in messaging",https://www.dialpad.com/pricing/
 dialpad,Base phone plan: Dialpad Connect Pro,base,no,no,30,25,either,,,,,"Pro $25 user/month | Boost productivity with advanced integrations, 24/7 support, and multi-office management",https://www.dialpad.com/pricing/
 dialpad,Dialpad AI Agents (the AI receptionist),receptionist,yes,no,,,monthly,,,,,Agentic AI for voice & digital interactions Custom Pricing ... Conversation-based pricing ... You purchase a pool of AI Agent Credits,https://www.dialpad.com/pricing/
@@ -236,6 +245,9 @@ everanswer,Enterprise,receptionist,no,no,149,127,either,1500,,0.08,,"$149/mo mon
 evoriqa,Starter,receptionist,no,no,29,,monthly,120,,,,Starter $29/mo,https://www.evoriqa.com/pricing
 evoriqa,Pro,receptionist,no,no,99,,monthly,520,,,,Pro $99/mo,https://www.evoriqa.com/pricing
 evoriqa,Business,receptionist,no,no,399,,monthly,2100,,,,Business $399/mo,https://www.evoriqa.com/pricing
+fasthosts,Lite (£39),receptionist,no,no,49.82,,monthly,,30,,0.63,Perfect for catching the occasional missed call when you're busy or away from your desk.,https://www.fasthosts.co.uk/spark/ai-receptionist
+fasthosts,Plus (£69),receptionist,no,no,88.15,,monthly,,100,,0.5,The sweet spot if your phone rings regularly and you need a reliable daily backup.,https://www.fasthosts.co.uk/spark/ai-receptionist
+fasthosts,Unlimited (£99),receptionist,no,yes,126.47,,monthly,,,,,Hand over the phones completely so you can focus on running your business.,https://www.fasthosts.co.uk/spark/ai-receptionist
 fenceworks,Pro,receptionist,no,no,149,,monthly,90,,,,$149/mo,https://fenceworks.ai/pricing
 fenceworks,Growth,receptionist,no,no,249,,monthly,210,,,,$249/mo,https://fenceworks.ai/pricing
 fenceworks,Done For You,receptionist,no,no,297,,monthly,300,,,,$297/mo,https://fenceworks.ai/pricing
@@ -303,10 +315,15 @@ groomify,AI Receptionist (150 minutes),receptionist,yes,no,109,,monthly,150,,0.8
 groomify,AI Receptionist (450 minutes),receptionist,yes,no,295,,monthly,450,,,,$295/mo,https://groomify.ai/pricing
 groomify,"AI Receptionist (1,500 minutes)",receptionist,yes,no,899,,monthly,1500,,,,$899/mo,https://groomify.ai/pricing
 hailey,500 inbound minutes,receptionist,no,no,199,,monthly,500,,0.25,,"Hailey starts at $199 a month, which includes 500 minutes of inbound calls.",https://www.usehailey.com
+halodesk,Monthly,receptionist,no,yes,1999,,monthly,,,,,"$1,999/mo flat",https://halodesk.io/pricing
 hatch,Hatch Standard,receptionist,no,no,,,annual,,,,,For growing teams turning inbound demand into booked jobs. Get pricing,https://www.usehatchapp.com/pricing
 hatch,Hatch Pro,receptionist,no,no,,,annual,,,,,"For teams scaling conversion across channels and workflows. All of the benefits of Hatch Standard, plus: More contacts, AI convos, and messaging included; Access to custom reporting and marketing blasts",https://www.usehatchapp.com/pricing
 hatch,Hatch Enterprise,receptionist,no,no,,,annual,,,,,"For complex, high-volume teams that need control and visibility. Designed for multiple locations, divisions, or service areas",https://www.usehatchapp.com/pricing
 hazel,Starting plan,receptionist,no,no,49,,monthly,,,,,PLANS START AT $49/mo,https://hazelhere.com/pricing
+healos,Starter,receptionist,no,no,49,,either,100,,0.2,,Basic call answering,https://www.healos.ai/pricing
+healos,Business,receptionist,no,no,199,,either,1000,,0.15,,Intake + routing,https://www.healos.ai/pricing
+healos,Pro,receptionist,no,no,399,,either,2500,,0.13,,Multi-location routing & outbound campaigns,https://www.healos.ai/pricing
+healos,Enterprise,receptionist,no,no,,,either,,,0.08,,No monthly base fee · unlimited phone numbers,https://www.healos.ai/pricing
 hello-gubby,Starting price,receptionist,no,no,99,,monthly,,,,,AI Receptionist Pricing from $99/month USD,https://www.hellogubby.ai/ai-receptionist-pricing
 hellosetter,AI Receptionist,receptionist,no,no,297,,monthly,,500,,,"Flat price, up to 500 calls a month",https://www.hellosetter.com/pricing
 hey-truffle,Starting price,receptionist,no,no,199,,monthly,,,,,"Starts at $199per location, per month.",https://heytruffle.ai/pricing/
@@ -366,6 +383,7 @@ lindy,Team,receptionist,no,no,49.99,,monthly,,,,,"Every active user in your work
 lippy,Solo,receptionist,no,no,185,154,either,420,,,,"Solo is $185 a month ($154 billed yearly) with 420 included minutes, inbound calls only.",https://www.lippy.ai/pricing
 lippy,Team,receptionist,no,no,450,375,either,1000,,,,"Team is $450 a month ($375 billed yearly) with 1,000 included minutes and outbound calling, for reminders, recall, and follow-ups.",https://www.lippy.ai/pricing
 lippy,Enterprise,receptionist,no,no,,,unknown,,,,,Custom. Volume pricing and a BAA available.,https://www.lippy.ai/pricing
+livelingo,Pro+,receptionist,no,no,29.99,12.5,either,120,,,,Your own US or Canadian number with an AI assistant that answers in the caller's language,https://www.livelingo.io/pricing
 lobbystack,Free,other,no,no,0,0,monthly,15,,,,Free $0 No card needed. Website chat and browser testing. No phone number.,https://lobbystack.com/pricing
 lobbystack,Starter,receptionist,no,no,30,24,either,150,,0.2,,Starter $30 /mo,https://lobbystack.com/pricing
 lobbystack,Pro,receptionist,no,no,100,80,either,500,,0.18,,Pro $100 /mo,https://lobbystack.com/pricing
@@ -378,6 +396,8 @@ loman-ai,Enterprise (contact sales),receptionist,no,no,,,unknown,,,,,Looking for
 lucrovox,Starter,receptionist,no,no,139,,monthly,1000,250,,,"Starter: Perfect for solo operators; $139/mo; AI phone answering 24/7/365; 1,000 minutes included; Up to 250 calls/month",https://lucrovox.com/pricing
 lucrovox,Professional,receptionist,no,no,349,,monthly,2400,600,,,"Professional: For growing service companies; $349/mo; Everything in Starter; 2,400 minutes included; Up to 600 calls/month; Call recordings & transcripts",https://lucrovox.com/pricing
 lucrovox,Enterprise,receptionist,no,no,999,,monthly,10000,2000,,,"Enterprise: Multi-location businesses; $999/mo; Up to 2,000 calls/month; 10,000 minutes included; Multi-location support; White-label option",https://lucrovox.com/pricing
+lucy,Lucy professional,receptionist,no,no,24,,monthly,,,,,"For Australian phone number, AUD$24, for US, UK, and CA phone number, USD$24",https://curiousthing.io/pricing/lucy-ai-phone-answering
+lucy,Lucy business,receptionist,no,no,99,,monthly,,,,,"For Australian phone number, AUD$99, for US, UK, and CA phone number, USD$99",https://curiousthing.io/pricing/lucy-ai-phone-answering
 mairyai,Starter,receptionist,no,no,199,,monthly,500,,0.45,,"Starter: $199 per month ($0.40 per minute), $0.45 per extra minute, 500 minutes included, 2 calls at a time.",https://mairyai.com/pricing
 mairyai,Premium,receptionist,no,no,499,,monthly,1500,,0.4,,"Premium: $499 per month ($0.34 per minute), $0.40 per extra minute, 1,500 minutes included, 5 calls at a time.",https://mairyai.com/pricing
 mairyai,Pro,receptionist,no,no,1499,,monthly,5000,,0.35,,"Pro: $1,499 per month ($0.30 per minute), $0.35 per extra minute, 5,000 minutes included, 15 calls at a time.",https://mairyai.com/pricing
@@ -463,6 +483,9 @@ nlpearl,Starter,receptionist,no,no,50,,monthly,138,,0.18,,$50 per month,https://
 nlpearl,Companion,receptionist,no,no,195,,monthly,937,,0.16,,$195 per month,https://nlpearl.ai/pricing
 nlpearl,Manager,receptionist,no,no,779,,monthly,5000,,0.13,,$779 per month,https://nlpearl.ai/pricing
 nlpearl,Enterprise,receptionist,no,no,,,either,,,,,Talk with sales,https://nlpearl.ai/pricing
+nucleus,Free,receptionist,no,no,0,,monthly,,,,,Ideal for start-ups and solo entrepreneurs,https://nucleus.com/platform/pricing/
+nucleus,Premium,receptionist,no,no,20,,either,,,,,Ideal for teams and growing businesses needing flexibility,https://nucleus.com/platform/pricing/
+nucleus,Enterprise,receptionist,no,no,,,either,,,,,Build your customer-facing AI with a trusted partner.,https://nucleus.com/platform/pricing/
 nuphone,Monthly,receptionist,no,no,29.99,20.83,either,,,,,Monthly $29.99/month,https://www.nuphone.ai/
 nutalk,Pay as you go,receptionist,no,no,0,,monthly,40,,0.25,,$0.25 USD per call minute · $0.05 USD per message,https://www.nutalk.ai/en/pricing
 nutalk,NuTalk SMB,receptionist,no,yes,299,,monthly,,,,,NuTalk SMB is $299 USD a month for unlimited AI calls on your own local phone line through the AiBox,https://www.nutalk.ai/en/pricing
@@ -685,6 +708,7 @@ superagent-ai,Pro,receptionist,no,no,499,,either,500,,,,Pro ($499/mo),https://ge
 superagent-ai,Scale,receptionist,no,no,999,,either,1190,,,,Scale ($999/mo),https://getsuperagent.com/pricing
 superagent-ai,Enterprise,receptionist,no,no,,,either,,,,,"$2,499+",https://getsuperagent.com/pricing
 synthflow,Enterprise,receptionist,no,no,,,annual,,,,,"The price is set for the year against the call volume you expect, so you can budget for the year before you launch.",https://synthflow.ai/pricing
+talkie-ai,Monthly rolling (starting price),receptionist,no,no,1200,,monthly,4000,,0.3,,"Plans start at $1,200/month , which covers around 4000 minutes of AI work",https://talkie.ai/pricing/
 talkroute,Business Phone Basic,base,no,no,19,,monthly,,,,,"Basic | Manage calls, texts, and meetings in one app. | $19 /month | 1 user included | $5 per additional user",https://talkroute.com/pricing/
 talkroute,Business Phone Plus,base,no,no,39,,monthly,,,,,Plus | Route calls efficiently and collaborate across your team. | $39 /month | 3 users included | $5 per additional user,https://talkroute.com/pricing/
 talkroute,Business Phone Pro,base,no,no,59,,monthly,,,,,"Pro | Unlock advanced calling, reporting, and management tools. | $59 /month | 10 users included | $5 per additional user",https://talkroute.com/pricing/

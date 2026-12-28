@@ -55,7 +55,7 @@ Missional Agents names one trade on its own pages: churches.
 
 ### What are the alternatives to Missional Agents?
 
-172 other AI receptionists and answering services serve the same trades. Missional Agents alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+180 other AI receptionists and answering services serve the same trades. Missional Agents alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

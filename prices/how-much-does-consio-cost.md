@@ -41,7 +41,7 @@ Consio's lowest published plan, $30 Entry Plan, is $30 a month, or $360 a year. 
 
 ### Is Consio cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Consio that costs least at that volume comes to $267.16 a month on its published prices. Of the 74 other AI receptionists that serve any small business whose prices can be worked out at that volume, 50 cost less (the lowest, Caddy, $19.99) and 24 cost more. Across every kind of product for the same trades, 75 of 118 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Consio](https://aireceptionists.cc/receptionists/consio/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Consio that costs least at that volume comes to $267.16 a month on its published prices. Of the 76 other AI receptionists that serve any small business whose prices can be worked out at that volume, 51 cost less (the lowest, Caddy, $19.99) and 25 cost more. Across every kind of product for the same trades, 76 of 120 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Consio](https://aireceptionists.cc/receptionists/consio/alternatives).
 
 ### Is Consio or Aeva AI cheaper?
 
@@ -69,7 +69,7 @@ Consio's pages name no trade.
 
 ### What are the alternatives to Consio?
 
-172 other AI receptionists and answering services serve the same trades. Consio alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+180 other AI receptionists and answering services serve the same trades. Consio alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

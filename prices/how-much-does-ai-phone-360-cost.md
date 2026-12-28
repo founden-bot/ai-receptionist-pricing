@@ -46,7 +46,7 @@ No, it got cheaper. Its lowest price is still $19.99 a month (plus $0.35 a minut
 
 ### Is AI Phone 360 cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of AI Phone 360 that costs least at that volume comes to $266.24 a month on its published prices. Of the 103 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 56 cost less (the lowest, Caddy, $19.99) and 47 cost more. Across every kind of product for the same trades, 83 of 152 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AI Phone 360](https://aireceptionists.cc/receptionists/ai-phone-360/alternatives).
+At 300 calls a month of about 3 minutes, the plan of AI Phone 360 that costs least at that volume comes to $266.24 a month on its published prices. Of the 107 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 57 cost less (the lowest, Caddy, $19.99) and 50 cost more. Across every kind of product for the same trades, 85 of 157 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AI Phone 360](https://aireceptionists.cc/receptionists/ai-phone-360/alternatives).
 
 ### Is AI Phone 360 or Ask Benny cheaper?
 
@@ -78,7 +78,7 @@ AI Phone 360 names 13 trades on its own pages: dental offices, medical practices
 
 ### What are the alternatives to AI Phone 360?
 
-281 other AI receptionists and answering services serve the same trades or any small business. AI Phone 360 alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+301 other AI receptionists and answering services serve the same trades or any small business. AI Phone 360 alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

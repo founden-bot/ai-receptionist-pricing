@@ -41,7 +41,7 @@ Super's lowest published plan, After hours, is $250 a month, or $3,000 a year. F
 
 ### Is Super cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Super that costs least at that volume comes to $415 a month on its published prices. Of the 79 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 68 cost less (the lowest, Caddy, $19.99) and 11 cost more. Across every kind of product for the same trades, 99 of 124 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Super](https://aireceptionists.cc/receptionists/super/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Super that costs least at that volume comes to $415 a month on its published prices. Of the 81 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 69 cost less (the lowest, Caddy, $19.99) and 12 cost more. Across every kind of product for the same trades, 100 of 126 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Super](https://aireceptionists.cc/receptionists/super/alternatives).
 
 ### Is Super or AgentZap cheaper?
 
@@ -73,7 +73,7 @@ Super names 2 trades on its own pages: real estate agents and property managers.
 
 ### What are the alternatives to Super?
 
-185 other AI receptionists and answering services serve the same trades. Super alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+193 other AI receptionists and answering services serve the same trades. Super alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

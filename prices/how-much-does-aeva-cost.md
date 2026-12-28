@@ -49,7 +49,7 @@ You pay month by month. You pause or cancel on the billing page, and pay nothing
 
 ### Is Aeva AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Aeva AI that costs least at that volume comes to $384 a month on its published prices. Of the 76 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 62 cost less (the lowest, Caddy, $19.99) and 14 cost more. Across every kind of product for the same trades, 91 of 120 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Aeva AI](https://aireceptionists.cc/receptionists/aeva/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Aeva AI that costs least at that volume comes to $384 a month on its published prices. Of the 78 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 63 cost less (the lowest, Caddy, $19.99) and 15 cost more. Across every kind of product for the same trades, 92 of 122 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Aeva AI](https://aireceptionists.cc/receptionists/aeva/alternatives).
 
 ### Is Aeva AI or Ask Benny cheaper?
 
@@ -81,7 +81,7 @@ Aeva AI names 2 trades on its own pages: chiropractors and physical therapy clin
 
 ### What are the alternatives to Aeva AI?
 
-183 other AI receptionists and answering services serve the same trades. Aeva AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+191 other AI receptionists and answering services serve the same trades. Aeva AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

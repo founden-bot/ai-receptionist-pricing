@@ -33,7 +33,7 @@ The bill for 300 calls a month on the cheapest plan with that connection, direct
 - **OpenTable:** [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200), [Yelp Host](https://aireceptionists.cc/receptionists/yelp-host) ($249), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299) and [Maple](https://aireceptionists.cc/receptionists/maple) ($350), and 1 more.
 - **Resy:** [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389).
 - **Toast:** [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), [RingFoods](https://aireceptionists.cc/receptionists/ringfoods) ($300), [Maple](https://aireceptionists.cc/receptionists/maple) ($350) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), and 1 more.
-- **Square:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [BarkReply](https://aireceptionists.cc/receptionists/barkreply) ($99), [Zolie](https://aireceptionists.cc/receptionists/zolie) ($149) and [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150), and 19 more.
+- **Square:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [BarkReply](https://aireceptionists.cc/receptionists/barkreply) ($99), [Zolie](https://aireceptionists.cc/receptionists/zolie) ($149) and [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150), and 20 more.
 - **SevenRooms:** [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389).
 - **Clover:** [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) ($298), [RingFoods](https://aireceptionists.cc/receptionists/ringfoods) ($300), [Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai) ($314) and [Maple](https://aireceptionists.cc/receptionists/maple) ($350), and 2 more.
 
@@ -46,7 +46,7 @@ The bill for 300 calls a month on the cheapest plan with that connection, direct
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-27. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-28. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

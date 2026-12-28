@@ -28,7 +28,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Is Squaretalk cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Squaretalk that costs least at that volume comes to $126 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, Allo AI Receptionist, $90) and 11 cost more. Across every kind of product for the same trades, 19 of 123 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Squaretalk](https://aireceptionists.cc/receptionists/squaretalk/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Squaretalk that costs least at that volume comes to $126 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, Allo AI Receptionist, $90) and 11 cost more. Across every kind of product for the same trades, 19 of 125 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Squaretalk](https://aireceptionists.cc/receptionists/squaretalk/alternatives).
 
 ### Is Squaretalk or Abby Connect cheaper?
 
@@ -60,7 +60,7 @@ Squaretalk names 2 trades on its own pages: financial advisors and real estate a
 
 ### What are the alternatives to Squaretalk?
 
-179 other AI receptionists and answering services serve the same trades or any small business. Squaretalk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+187 other AI receptionists and answering services serve the same trades or any small business. Squaretalk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

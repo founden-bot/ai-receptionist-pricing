@@ -46,7 +46,7 @@ No. Its lowest price is $49 a month, as on 3 dated copies of its pricing page fr
 
 ### Is ServiceAgent cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of ServiceAgent that costs least at that volume comes to $349 a month on its published prices. Of the 4 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, Roofr AI Receptionist, $99) and 1 cost more. Across every kind of product for the same trades, 93 of 139 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than ServiceAgent](https://aireceptionists.cc/receptionists/serviceagent/alternatives).
+At 300 calls a month of about 3 minutes, the plan of ServiceAgent that costs least at that volume comes to $349 a month on its published prices. Of the 5 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 4 cost less (the lowest, Roofr AI Receptionist, $99) and 1 cost more. Across every kind of product for the same trades, 95 of 143 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than ServiceAgent](https://aireceptionists.cc/receptionists/serviceagent/alternatives).
 
 ### Is ServiceAgent or AgentZap cheaper?
 
@@ -74,7 +74,7 @@ ServiceAgent names 13 trades on its own pages: medical practices, HVAC contracto
 
 ### What are the alternatives to ServiceAgent?
 
-242 other AI receptionists and answering services serve the same trades. ServiceAgent alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+259 other AI receptionists and answering services serve the same trades. ServiceAgent alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

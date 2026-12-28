@@ -28,7 +28,7 @@ What 300 calls a month cost at GoTo Connect AI Receptionist cannot be worked out
 
 ### Does GoTo Connect have an AI receptionist?
 
-Yes: GoTo Connect AI Receptionist. It answers calls, books appointments, takes down leads and transfers to your staff. Price: quoted by its sales team, on top of a phone plan. [The same answer for 116 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: GoTo Connect AI Receptionist. It answers calls, books appointments, takes down leads and transfers to your staff. Price: quoted by its sales team, on top of a phone plan. [The same answer for 151 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### What do customers say about GoTo Connect AI Receptionist?
 
@@ -60,7 +60,7 @@ GoTo Connect AI Receptionist sells to any small business and names no trade in p
 
 ### What are the alternatives to GoTo Connect AI Receptionist?
 
-171 other AI receptionists and answering services serve the same trades or any small business. GoTo Connect AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+179 other AI receptionists and answering services serve the same trades or any small business. GoTo Connect AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

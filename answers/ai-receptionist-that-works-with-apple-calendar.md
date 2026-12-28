@@ -1,6 +1,6 @@
-# AI receptionists that work with Apple Calendar: 11 compared by monthly bill (December 2026)
+# AI receptionists that work with Apple Calendar: 12 compared by monthly bill (December 2026)
 
-**Short answer.** 11 AI receptionists and answering services say on their own pages that they connect to Apple Calendar, 9 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200) and [Callbook](https://aireceptionists.cc/receptionists/callbook) ($359), each on a plan that includes the connection.
+**Short answer.** 12 AI receptionists and answering services say on their own pages that they connect to Apple Calendar, 10 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200) and [Callbook](https://aireceptionists.cc/receptionists/callbook) ($359), each on a plan that includes the connection.
 
 ## What each says about Apple Calendar
 
@@ -13,6 +13,7 @@
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Direct | "Book against Apple Calendar for teams that live in the Apple ecosystem." ([source](https://www.lippy.ai/integrations)) |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "AgentZap + iCloud Calendar Apple Calendar integration. Keep your schedule in sync." ([source](https://agentzap.ai/integrations/icloud-calendar)) |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "iCloud Calendar Calendar & Scheduling" ([source](https://www.abby.com/integrations)) |
+| [bOnline](https://aireceptionists.cc/receptionists/bonline) | Quote only | Direct | "Direct calendar integration with Google, Apple and Outlook." ([source](https://www.bonline.com/ai-receptionist/)) |
 | [Boulevard AI Receptionist](https://aireceptionists.cc/receptionists/boulevard) | Quote only | Direct | "Boulevard’s 2-way calendar sync with Apple Calendar lets you stay on top of all personal and professional obligations." ([source](https://www.joinblvd.com/integrations)) |
 | [Sophiie](https://aireceptionists.cc/receptionists/sophiie) | Quote only | Direct | "Sophiie checks your free time and writes bookings to your iCloud calendar." ([source](https://www.sophiie.ai/integrations)) |
 
@@ -26,7 +27,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/apple-calenda
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-27. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-28. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

@@ -51,7 +51,7 @@ A monthly plan you cancel yourself in the settings. It then runs to the end of t
 
 ### Is Intercom Fin Voice cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Intercom Fin Voice that costs least at that volume comes to $598.24 a month on its published prices. Of the 73 other AI receptionists that serve any small business whose prices can be worked out at that volume, 70 cost less (the lowest, Caddy, $19.99) and 3 cost more. Across every kind of product for the same trades, 107 of 117 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Intercom Fin Voice](https://aireceptionists.cc/receptionists/intercom/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Intercom Fin Voice that costs least at that volume comes to $598.24 a month on its published prices. Of the 75 other AI receptionists that serve any small business whose prices can be worked out at that volume, 72 cost less (the lowest, Caddy, $19.99) and 3 cost more. Across every kind of product for the same trades, 109 of 119 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Intercom Fin Voice](https://aireceptionists.cc/receptionists/intercom/alternatives).
 
 ### Is Intercom Fin Voice or Aeva AI cheaper?
 
@@ -83,7 +83,7 @@ Intercom Fin Voice sells to any small business and names no trade in particular.
 
 ### What are the alternatives to Intercom Fin Voice?
 
-171 other AI receptionists and answering services serve the same trades or any small business. Intercom Fin Voice alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+179 other AI receptionists and answering services serve the same trades or any small business. Intercom Fin Voice alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

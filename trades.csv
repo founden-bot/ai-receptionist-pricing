@@ -174,6 +174,7 @@ aloware,restaurants,AI voice agent support for restaurants and hospitality busin
 aloware,hotels,"AI voice agent workflows for hospitality businesses, with native Guesty integration.",https://aloware.com/ai-voice-agent/features
 aloware,schools,AI voice agents for education teams handling inbound inquiries and appointment booking.,https://aloware.com/ai-voice-agent/features
 aloware,solar,Solar services contact center solutions,https://aloware.com/solutions/solar
+anima-health,medical,Andi is an AI receptionist for GP practices. It gathers patient information and routes structured requests to the right team in Anima.,https://www.animahealth.com/products/primary/receptionist
 answerconnect,legal,"Lead conversion, call-routing, legal intake",https://www.answerconnect.com/industries/legal-answering-service
 answerconnect,dental,"Healthcare | 24-hr call answering for medical, dental, and clinics.",https://www.answerconnect.com
 answerconnect,medical,"Healthcare | 24-hr call answering for medical, dental, and clinics.",https://www.answerconnect.com
@@ -435,6 +436,7 @@ broccoli-ai,cleaning,Cleaning AI Receptionist & Phone Answering Service | Brocco
 broccoli-ai,garage_door,Garage Door AI Receptionist & Phone Answering Service | Broccoli,https://www.broccoli.com/industries/garage-door-repair
 broccoli-ai,pest_control,Pest Control AI Receptionist & Phone Answering Service | Broccoli,https://www.broccoli.com/industries/pest-control
 broccoli-ai,solar,Solar AI Receptionist & Phone Answering Service,https://www.broccoli.com/industries/solar
+brook,salon_spa,AI Salon and Spa Concierge,https://www.iambrook.com/
 buzzwisely,dental,,https://buzzwisely.com/industries/dental/
 buzzwisely,medical,Medical Office,https://buzzwisely.com/industries/medical-office/
 buzzwisely,chiropractic,,https://buzzwisely.com/industries/chiropractic/
@@ -581,6 +583,8 @@ carly,dental,,https://www.usecarly.com/
 carly,physical_therapy,Physical therapy,https://www.usecarly.com/
 carly,mental_health,Mental health,https://www.usecarly.com/
 casegen-ai,legal,"CaseGen's AI receptionists and intake agents are built specifically for law firms, delivering 24/7 coverage with no breaks or missed opportunities.",https://www.casegen.ai/
+central,home_services,Central answers every call 24/7 while your technicians are working on job sites.,https://trycentral.com/industry/home-services
+central,veterinary,"Answer every call, day or night. Central follows your triage protocol, sends emergencies like toxin ingestion or breathing trouble to your on-call vet, and books everything else.",https://trycentral.com/industry/vet
 certus,restaurants,AI phone agent for restaurants,https://www.certus-ai.com/
 clara,plumbing,,https://heyitsclara.com/us/industries/plumbers/
 clara,electrical,,https://heyitsclara.com/us/industries/electricians/
@@ -669,6 +673,10 @@ dentina,dental,the leading AI dental receptionist built by a dentist,https://den
 dextr,hotels,,https://dextr.ai/
 dextr,property_management,property management companies,https://dextr.ai/
 dextr,salon_spa,Spas & Resorts,https://dextr.ai/
+dialbox,plumbing,,https://dialbox.ca/pricing
+dialbox,medical,"We focus on trades, clinics, salons, and professional service firms across Canada.",https://dialbox.ca/about
+dialbox,salon_spa,"We focus on trades, clinics, salons, and professional service firms across Canada.",https://dialbox.ca/about
+dialbox,legal,Law Firms,https://dialbox.ca/pricing
 dialpad,medical,"AI receptionist for medical offices: ... appointment scheduling, prescription inquiries, or referrals.",https://www.dialpad.com/solutions/ai-receptionist/
 dialpad,dental,"Dialpad AI Agents can answer routine calls such as appointment requests, office hours, or insurance questions, and can schedule or reschedule appointments directly where configured.",https://www.dialpad.com/solutions/ai-receptionist/
 dialpad,legal,"Dialpad AI Agents can gather basic intake information, such as the nature of the legal matter and contact details, before routing the call to the right attorney or paralegal",https://www.dialpad.com/solutions/ai-receptionist/
@@ -723,6 +731,10 @@ dialzara,junk_removal,AI Answering Service for Junk Removal,https://dialzara.com
 dialzara,painting,AI Answering Service for Painters,https://dialzara.com/industries/painter
 dialzara,tree_service,AI Answering Service for Tree Care,https://dialzara.com/industries/tree-care
 dialzara,fitness,AI Answering Service for Yoga Studios,https://dialzara.com/industries/yoga-studios
+dodo,veterinary,Veterinary AI Receptionist & Client Communication | Dodo,https://dodo.ai/vet/
+dodo,dental,Dental AI Receptionist & Patient Communication | Dodo,https://dodo.ai/dental/
+dodo,med_spa,Med Spa A considered first hello. Explore Med Spa,https://dodo.ai/vet/
+dodo,medical,Urgent Care Ready when patients call. Explore Urgent Care,https://dodo.ai/vet/
 dolfyn,property_management,Property management,https://dolfyn.ai
 dolfyn,plumbing,,https://dolfyn.ai
 dolfyn,hvac,,https://dolfyn.ai
@@ -816,6 +828,9 @@ fieldcamp,roofing,"The trades: HVAC, Plumbing, Electrical, Cleaning and janitori
 fieldcamp,property_management,Field operations: ... Property management,https://fieldcamp.ai/ai-receptionist/
 fieldcamp,home_services,"Cleaning and janitorial, Pest control, Garage door, Landscaping",https://fieldcamp.ai/ai-receptionist/
 fixcall-ai,appliance_repair,Dedicated AI receptionist for appliance repair companies.,https://www.fixcall.ai/
+flossy,dental,Purpose-built for DSOs and multi-location dental groups.,https://www.flossy.com/
+flossy,veterinary,"Flossy speaks the language of yours, from dental groups to vet clinics to medspas",https://www.flossy.com/
+flossy,med_spa,"Consult booking, membership follow-up, and reactivation for single locations and growing medspa brands.",https://www.flossy.com/
 flowhealth,medical,AI receptionist for specialty medical practices.,https://flowhealth.ai/
 flowhealth,med_spa,Medical Spas,https://flowhealth.ai/
 flowhealth,mental_health,Mental Health,https://flowhealth.ai/
@@ -875,6 +890,7 @@ futuro,electrical,,https://www.futurocorp.com/
 futuro,hvac,,https://www.futurocorp.com/
 futuro,dental,,https://www.futurocorp.com/
 futuro,fitness,Gym & Fitness,https://www.futurocorp.com/
+gabbi,legal,Meet Gabbi was built specifically for law firms.,https://meetgabbi.com/
 gail,insurance,,https://www.meetgail.com/en
 gethelpdesk-ai,dental,dental practices,https://gethelpdesk.ai/about/
 globcall,medical,Medical clinics,https://globcall.com/ai-receptionist
@@ -967,6 +983,9 @@ hailey,barbershops,"Built for hair salons, barbershops, nail salons & multi-chai
 hailey,nail_salons,"Built for hair salons, barbershops, nail salons & multi-chair studios",https://www.usehailey.com/ai-receptionist/salons
 hailey,veterinary,Veterinary Clinics,https://www.usehailey.com
 hailey,home_care,Hailey is an AI receptionist for home care agencies that answers every call 24/7,https://www.usehailey.com/ai-receptionist/home-care
+halodesk,dental,"After-hours receptionist for independent dental, ortho and med spa practices in NYC, Long Island, Westchester and North Jersey.",https://halodesk.io/
+halodesk,med_spa,"After-hours receptionist for independent dental, ortho and med spa practices in NYC, Long Island, Westchester and North Jersey.",https://halodesk.io/
+hank,restoration,Restoration Answering Service: 24/7 AI Call Answering | Hank,https://www.dialhank.com/industries/restoration
 hatch,hvac,Hatch Voice AI ... answers calls 24/7 ... can run a separate after-hours agent ... so a 10pm emergency call is handled the same way a Tuesday afternoon one is.,https://www.usehatchapp.com/product/voice-ai
 hatch,roofing,,https://www.usehatchapp.com/product/voice-ai
 hatch,home_services,"The AI communications platform for the trades. Hatch AI CSRs answer every call, text, and email, qualify the leads worth your time, and book them 24/7.",https://www.usehatchapp.com
@@ -977,6 +996,13 @@ hatch,pressure_washing,AI for Pressure Washing Business,https://www.usehatchapp.
 hatch,handyman,AI for Handyman Business,https://www.usehatchapp.com/industry/handyman
 haven,property_management,AI workers for property management.,https://usehaven.ai/
 hazel,schools,Schools & Early Learning,https://hazelhere.com/
+healos,medical,Built for healthcare teams who need enterprise-grade reliability and data protection.,https://www.healos.ai/pricing
+hearth,roofing,"Hearth is built for roofers, HVAC pros, plumbers, remodelers, fence builders, and every other residential contractor who wants to close more jobs without more office work.",https://gethearth.com/pricing/
+hearth,hvac,"Hearth is built for roofers, HVAC pros, plumbers, remodelers, fence builders, and every other residential contractor who wants to close more jobs without more office work.",https://gethearth.com/pricing/
+hearth,plumbing,"Hearth is built for roofers, HVAC pros, plumbers, remodelers, fence builders, and every other residential contractor who wants to close more jobs without more office work.",https://gethearth.com/pricing/
+hearth,home_services,"Hearth is built for roofers, HVAC pros, plumbers, remodelers, fence builders, and every other residential contractor who wants to close more jobs without more office work.",https://gethearth.com/pricing/
+healthengine-helen,medical,Built for GP practices from the ground up.,https://practices.healthengine.com.au/specialty/gp/voice-ai-receptionist
+healthengine-helen,dental,Smart Recalls for dental,https://practices.healthengine.com.au/specialty/gp/voice-ai-receptionist
 hello-gubby,cleaning,"For a cleaning company, Gubby sends the quote in GoHighLevel",https://www.hellogubby.ai/
 hello-gubby,property_management,"For property managers, it logs maintenance tickets, coordinates with tenants and dispatches vendors.",https://www.hellogubby.ai/
 hello-patient,dental,Helping busy dental practices get more smiles through the door,https://www.hellopatient.com/specialties/dentistry
@@ -1636,6 +1662,7 @@ nextphone,schools,School Answering Service - Parent & Enrollment Calls 24/7,http
 nextphone,towing,Towing Answering Service: 24/7 Dispatch Into Towbook,https://www.getnextphone.com/answering-service-for-towing
 nextphone,tree_service,Tree Service Answering Service - Emergency & Estimates,https://www.getnextphone.com/answering-service-for-tree-services
 nlpearl,insurance,,https://nlpearl.ai/
+nucleus,home_services,Transform your trades business communication and customer experience,https://nucleus.com/solutions/industries/trades/
 numa,car_dealerships,The AI Operating System for Car Dealerships,https://numa.com/
 nutalk,dental,"Nutalk gives dental practices an AI receptionist for new patient intake, appointment requests, reminders, and follow-up.",https://www.nutalk.ai/en/dental-ai-receptionist
 nutalk,medical,AI Medical Answering Service for Clinics,https://www.nutalk.ai/en/industries/healthcare
@@ -2085,6 +2112,11 @@ servicetitan-ai-virtual-agent,plumbing,"Mechanical, Refrigeration, Plumbing, Ele
 servicetitan-ai-virtual-agent,electrical,,https://www.servicetitan.com/referrals/partner
 servicetitan-ai-virtual-agent,roofing,,https://www.servicetitan.com/referrals/partner
 servicetitan-ai-virtual-agent,home_services,This AI voice agent is designed for residential home services companies in the US and Canada who use The Essentials + The Works Packages and have an active Basic Phone integration or Phones Pro.,https://help.servicetitan.com/v1/docs/ai-voice-agent-for-basic-phones-and-phones-pro-faq.md
+shape-software,mortgage,,https://setshape.com/pricing
+shape-software,insurance,,https://setshape.com/pricing
+shape-software,solar,,https://setshape.com/pricing
+shape-software,schools,,https://setshape.com/pricing
+shape-software,med_spa,Medical Spa,https://setshape.com/pricing
 sharrk,hvac,The AI receptionist HVAC contractors actually trust.,https://sharrk.io/ai-receptionist-for-hvac
 sharrk,plumbing,The AI receptionist plumbers wish they'd hired years ago.,https://sharrk.io/ai-receptionist-for-plumbing
 sharrk,roofing,The AI receptionist built for storm-chase roofers.,https://sharrk.io/ai-receptionist-for-roofing
@@ -2263,6 +2295,7 @@ squaretalk,real_estate,Real Estate,https://squaretalk.com/pricing/
 stable,mental_health,BUILT FOR BEHAVIORAL HEALTH,https://stablehealth.io/
 stammer-ai,home_services,Do you offer emergency plumbing? I have a burst pipe.,https://stammer.ai
 stella-automotive,car_dealerships,Built exclusively for automotive retail,https://stellaautomotive.com/about/
+strello,medical,"EMR-integrated front-desk AI for modern clinics, designed by physicians and trusted by health systems.",https://strello.health/en-ca
 sully,medical,health systems,https://www.sully.ai/
 super,property_management,Property management doesn't stop at 5pm.,https://www.hiresuper.com/
 super,real_estate,Voice AI for realestate.,https://www.hiresuper.com/
@@ -2282,6 +2315,7 @@ synthflow,restaurants,Restaurant Answering Service for Groups,https://synthflow.
 synthflow,car_dealerships,AI for Car Dealerships: Voice Agents for Sales and Service,https://synthflow.ai/industry/car-dealership
 synthflow,insurance,Voice AI Platform for Insurance Claims Calls,https://synthflow.ai/industry/insurance
 synthflow,solar,Solar Call Center AI Voice Agents,https://synthflow.ai/industry/solar
+talkie-ai,medical,Talkie.ai was founded by professionals who experienced the communication gap in healthcare firsthand.,https://talkie.ai/about-us/
 talkroute,accounting,The phone system and answering service for accountants.,https://talkroute.com/industries/professional-services/phone-system-for-accountants/
 talkroute,fitness,The phone system for gyms and fitness studios.,https://talkroute.com/industries/hospitality-local-services/phone-system-for-gyms/
 talkroute,hotels,"The phone system for inns, B&Bs and small hotels.",https://talkroute.com/industries/hospitality-local-services/phone-system-for-hotels/
@@ -2650,6 +2684,7 @@ workiz-genius-answering,towing,"Your towing team does the work. Workiz handles t
 workiz-genius-answering,junk_removal,"Your junk removal team does the work. Workiz handles the rest. AI answers every call, keeps the schedule full, and sends the invoice before the truck leaves the driveway.",https://www.workiz.com/industries/junk-removal/
 workiz-genius-answering,pressure_washing,"Your pressure washing team does the work. Workiz handles the rest. AI answers every call, keeps the schedule full, and sends the invoice before the truck leaves the driveway.",https://www.workiz.com/industries/pressure-washing/
 workiz-genius-answering,it_services,IT Services Business Software,https://www.workiz.com/industries/it-services/
+avant-xaida,medical,Xaida is your 24/7 AI medical receptionist that takes patient calls and books appointments directly into Best Practice.,https://avant.org.au/practice/xaida
 yelp-host,restaurants,Yelp Host is available for all restaurants with a claimed Yelp business listing.,https://business.yelp.com/restaurants/products/yelp-host/
 yobi,dental,Yobi's agents work for more than 100 dental practices.,https://yobi.com/
 yobi,legal,"Not a dental practice? See what the agents do for law firms, home services, real estate and hospitality",https://yobi.com/

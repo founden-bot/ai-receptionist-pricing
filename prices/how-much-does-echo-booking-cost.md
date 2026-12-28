@@ -38,7 +38,7 @@ Echo Booking names 5 trades on its own pages: dental offices, medical practices,
 
 ### What are the alternatives to Echo Booking?
 
-214 other AI receptionists and answering services serve the same trades. Echo Booking alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+231 other AI receptionists and answering services serve the same trades. Echo Booking alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

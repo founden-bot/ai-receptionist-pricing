@@ -43,7 +43,7 @@ No. Its lowest price is $199.99 a month, as on 3 dated copies of its pricing pag
 
 ### Is Bookipi AI Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Bookipi AI Receptionist that costs least at that volume comes to $199.99 a month on its published prices. Of the 78 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 39 cost less (the lowest, Caddy, $19.99) and 39 cost more. Across every kind of product for the same trades, 59 of 122 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Bookipi AI Receptionist](https://aireceptionists.cc/receptionists/bookipi-ai-receptionist/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Bookipi AI Receptionist that costs least at that volume comes to $199.99 a month on its published prices. Of the 80 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 40 cost less (the lowest, Caddy, $19.99) and 40 cost more. Across every kind of product for the same trades, 60 of 124 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Bookipi AI Receptionist](https://aireceptionists.cc/receptionists/bookipi-ai-receptionist/alternatives).
 
 ### Is Bookipi AI Receptionist or AI Phone 360 cheaper?
 
@@ -71,7 +71,7 @@ Bookipi AI Receptionist names one trade on its own pages: restaurants. It also s
 
 ### What are the alternatives to Bookipi AI Receptionist?
 
-188 other AI receptionists and answering services serve the same trades or any small business. Bookipi AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+196 other AI receptionists and answering services serve the same trades or any small business. Bookipi AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

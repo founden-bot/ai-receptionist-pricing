@@ -1,6 +1,6 @@
 # Which AI receptionists have no contract and let you cancel any time? (December 2026)
 
-**Short answer.** 118 say on their own pages that you pay by the month and can stop when you like. For 300 calls a month the lowest are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40), [Clara](https://aireceptionists.cc/receptionists/clara) ($40) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49). Another 21 want notice first, most often 30 days, and 15 sell a fixed term.
+**Short answer.** 122 say on their own pages that you pay by the month and can stop when you like. For 300 calls a month the lowest are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40), [Clara](https://aireceptionists.cc/receptionists/clara) ($40) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49). Another 21 want notice first, most often 30 days, and 15 sell a fixed term.
 
 ## Pay by the month, stop any time
 

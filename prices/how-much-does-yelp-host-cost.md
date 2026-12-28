@@ -38,7 +38,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does Yelp for restaurants have an AI receptionist?
 
-Yes: Yelp Host. It takes reservations, waitlist spots and takeout orders by phone for restaurants with a claimed Yelp page. Price: from $249 a month with 500 calls. [The same answer for 116 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Yelp Host. It takes reservations, waitlist spots and takeout orders by phone for restaurants with a claimed Yelp page. Price: from $249 a month with 500 calls. [The same answer for 151 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Yelp Host cost a year?
 
@@ -50,7 +50,7 @@ Yes. Its lowest price was $149 a month (500 calls) on Jan 21, 2026 and is $249 a
 
 ### Is Yelp Host cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Yelp Host that costs least at that volume comes to $249 a month on its published prices. Of the 78 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 46 cost less (the lowest, Caddy, $19.99) 1 the same, and 31 cost more. Across every kind of product for the same trades, 68 of 122 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Yelp Host](https://aireceptionists.cc/receptionists/yelp-host/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Yelp Host that costs least at that volume comes to $249 a month on its published prices. Of the 80 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 47 cost less (the lowest, Caddy, $19.99) 1 the same, and 32 cost more. Across every kind of product for the same trades, 69 of 124 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Yelp Host](https://aireceptionists.cc/receptionists/yelp-host/alternatives).
 
 ### Is Yelp Host or AI Phone 360 cheaper?
 
@@ -78,7 +78,7 @@ Yelp Host names one trade on its own pages: restaurants.
 
 ### What are the alternatives to Yelp Host?
 
-188 other AI receptionists and answering services serve the same trades. Yelp Host alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+196 other AI receptionists and answering services serve the same trades. Yelp Host alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

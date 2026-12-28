@@ -1,6 +1,6 @@
-# AI receptionists that work with Google Calendar: 148 compared by monthly bill (December 2026)
+# AI receptionists that work with Google Calendar: 151 compared by monthly bill (December 2026)
 
-**Short answer.** 148 AI receptionists and answering services say on their own pages that they connect to Google Calendar, 116 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50) and [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), each on a plan that includes the connection.
+**Short answer.** 151 AI receptionists and answering services say on their own pages that they connect to Google Calendar, 119 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50) and [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), each on a plan that includes the connection.
 
 ## What each says about Google Calendar
 
@@ -16,6 +16,7 @@
 | [Roofr AI Receptionist](https://aireceptionists.cc/receptionists/roofr-ai-receptionist) | $99 | Direct | "We have a Google Calendar integration, so you could have your Google Calendar stuff on here as well." ([source](https://roofr.com/masterclass/production-in-roofr)) |
 | [SpeechSage](https://aireceptionists.cc/receptionists/speechsage) | $112 | Direct | "It books into Google or Outlook calendars, Calendly, or an EHR with a FHIR API." ([source](https://speechsage.ai/ai-receptionist/dental/)) |
 | [CallFluent AI](https://aireceptionists.cc/receptionists/callfluent-ai) | $121 | Direct | "Google Calendar & GHL booking" ([source](https://callfluent.com/early/)) |
+| [Fasthosts](https://aireceptionists.cc/receptionists/fasthosts) | $126 | Direct | "You can connect either Google Calendar or Microsoft Outlook (Microsoft 365) through a secure sign-in." ([source](https://www.fasthosts.co.uk/spark/ai-receptionist)) |
 | [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $149 | Direct | "Job booking on your Google Calendar and email job summaries" ([source](https://oncrew.ai/)) |
 | [OrangeChat](https://aireceptionists.cc/receptionists/orangechat) | $149 | Direct | "Google Calendar booking and availability included on Growth and Pro plans." ([source](https://orangechat.ai/pricing)) |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Direct | "Each scenario can book into a different calendar, so you can send different kinds of appointments to different calendars." ([source](https://heyrosie.com/support/en/articles/12872287-scheduling-google-calendar-integration)) |
@@ -30,9 +31,8 @@
 | [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | Direct | "Calendar Google Calendar, Outlook, Calendly, Cal.com" ([source](https://echocall.de/en/integration)) |
 | [RingOperator](https://aireceptionists.cc/receptionists/ringoperator) | $180 | Direct | "Real-time Google Calendar sync means callers get instant confirmation." ([source](https://www.ringoperator.com/)) |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $184 | Direct | "Check real-time availability, book appointments, and send reminders via Google Calendar." ([source](https://callsphere.ai/integrations)) |
-| [AI-Receptionist.com](https://aireceptionists.cc/receptionists/ai-receptionist-com) | $199 | Direct | "The AI checks your free times while the caller is on the line and books, moves and cancels appointments in your Google Calendar." ([source](https://ai-receptionist.com/integrations/)) |
 
-Also: Abby Connect, AgentZap, AI Phone 360, AI Recepts, Alert Communications, Alivo, AnswerForce, AnswerNet, Autocalls, AutoRev, Avoca, BarberReceptionist, Botpress Voice, Boulevard AI Receptionist, BuzzWisely, Call Crew, Callbook, CallRail Voice Assist, Carly, Clerx, CloudTalk AI Receptionist, Convocore, Crevio, Dialpad, Dialzara, echowin, FenceWorks, FieldCamp, Frontivo.io, Futuro AI, Goodcall, Groomify, Hatch, Hazel, Intercom Fin Voice, Johnni AI, JustCall, Kate by Markate, KickCall and LeadTruffle and 83 more.
+Also: Abby Connect, AgentZap, AI Phone 360, AI Recepts, AI-Receptionist.com, Alert Communications, Alivo, AnswerForce, AnswerNet, Autocalls, AutoRev, Avoca, BarberReceptionist, bOnline, Botpress Voice, Boulevard AI Receptionist, BuzzWisely, Call Crew, Callbook, CallRail Voice Assist, Carly, Clerx, CloudTalk AI Receptionist, Convocore, Crevio, Dialbox, Dialpad, Dialzara, echowin, FenceWorks, FieldCamp, Frontivo.io, Futuro AI, Goodcall, Groomify, Hatch, Hazel, Intercom Fin Voice, Johnni AI and JustCall and 86 more.
 
 ## Before you pay
 
@@ -42,7 +42,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/google-calend
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-27. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-28. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

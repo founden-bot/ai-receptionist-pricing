@@ -44,7 +44,7 @@ On an order form, Gail's fees cannot be cancelled and are not refunded, unless t
 
 ### Is Gail cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Gail that costs least at that volume comes to $425 a month on its published prices. Of the 75 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 65 cost less (the lowest, Caddy, $19.99) and 10 cost more. Across every kind of product for the same trades, 96 of 120 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Gail](https://aireceptionists.cc/receptionists/gail/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Gail that costs least at that volume comes to $425 a month on its published prices. Of the 77 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 67 cost less (the lowest, Caddy, $19.99) and 10 cost more. Across every kind of product for the same trades, 98 of 122 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Gail](https://aireceptionists.cc/receptionists/gail/alternatives).
 
 ### Is Gail or AgentZap cheaper?
 
@@ -72,7 +72,7 @@ Gail names one trade on its own pages: insurance agencies.
 
 ### What are the alternatives to Gail?
 
-177 other AI receptionists and answering services serve the same trades. Gail alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+185 other AI receptionists and answering services serve the same trades. Gail alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

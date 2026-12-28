@@ -49,7 +49,7 @@ PolyAI's lowest published plan, Essentials, is $49 a month, or $588 a year. For 
 
 ### Is PolyAI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of PolyAI that costs least at that volume comes to $199 a month on its published prices. Of the 15 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 13 cost less (the lowest, Retell AI, $63) and 2 cost more. Across every kind of product for the same trades, 52 of 130 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than PolyAI](https://aireceptionists.cc/receptionists/polyai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of PolyAI that costs least at that volume comes to $199 a month on its published prices. Of the 15 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 13 cost less (the lowest, Retell AI, $63) and 2 cost more. Across every kind of product for the same trades, 53 of 134 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than PolyAI](https://aireceptionists.cc/receptionists/polyai/alternatives).
 
 ### Is PolyAI or Ask Benny cheaper?
 
@@ -81,7 +81,7 @@ PolyAI names 5 trades on its own pages: medical practices, therapists and counse
 
 ### What are the alternatives to PolyAI?
 
-223 other AI receptionists and answering services serve the same trades or any small business. PolyAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+238 other AI receptionists and answering services serve the same trades or any small business. PolyAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

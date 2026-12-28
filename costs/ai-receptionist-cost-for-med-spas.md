@@ -76,7 +76,7 @@ Boulevard: 3 with a published bill, from $150 (CallPad) for 300 calls. Zenoti: 2
 
 **Does the price include a signed HIPAA agreement?**
 
-Yes, in every figure on this page. Callers tell a med spa about their health, so the vendor has to sign a business associate agreement (BAA). Of the 88 AI receptionists that name med spas, 23 say they sign one and publish a price for a plan that has it.
+Yes, in every figure on this page. Callers tell a med spa about their health, so the vendor has to sign a business associate agreement (BAA). Of the 94 AI receptionists that name med spas, 23 say they sign one and publish a price for a plan that has it.
 
 **Do I pay for every call or only for the missed ones?**
 

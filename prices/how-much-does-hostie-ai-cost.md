@@ -57,7 +57,7 @@ Hostie AI names one trade on its own pages: restaurants.
 
 ### What are the alternatives to Hostie AI?
 
-188 other AI receptionists and answering services serve the same trades. Hostie AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+196 other AI receptionists and answering services serve the same trades. Hostie AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

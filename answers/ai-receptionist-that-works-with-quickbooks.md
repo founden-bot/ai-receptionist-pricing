@@ -1,6 +1,6 @@
-# AI receptionists that work with QuickBooks: 19 compared by monthly bill (December 2026)
+# AI receptionists that work with QuickBooks: 20 compared by monthly bill (December 2026)
 
-**Short answer.** 19 AI receptionists and answering services say on their own pages that they connect to QuickBooks, 13 of them directly. For 300 calls a month, the lowest bills among the direct ones are [QuickVOC](https://aireceptionists.cc/receptionists/quickvoc) ($299), [Callbook](https://aireceptionists.cc/receptionists/callbook) ($359) and [Groomify](https://aireceptionists.cc/receptionists/groomify) ($786), each on a plan that includes the connection.
+**Short answer.** 20 AI receptionists and answering services say on their own pages that they connect to QuickBooks, 13 of them directly. For 300 calls a month, the lowest bills among the direct ones are [QuickVOC](https://aireceptionists.cc/receptionists/quickvoc) ($299), [Callbook](https://aireceptionists.cc/receptionists/callbook) ($359) and [Groomify](https://aireceptionists.cc/receptionists/groomify) ($786), each on a plan that includes the connection.
 
 ## What each says about QuickBooks
 
@@ -20,7 +20,7 @@
 | [Talopet](https://aireceptionists.cc/receptionists/talopet) | Quote only | Direct | "qb QuickBooks Connect" ([source](https://talopet.com/)) |
 | [Unmanually](https://aireceptionists.cc/receptionists/unmanually) | Quote only | Direct | "Connect QuickBooks Online once and you can ask Unmanually by voice who owes you money" ([source](https://unmanually.com/for-quickbooks-users)) |
 
-Also: MapleVoice (API), Beside (Zapier), Frontivo.io (Zapier), Ask Benny, OnceHub and ServiceAgent.
+Also: MapleVoice (API), Beside (Zapier), Frontivo.io (Zapier), Ask Benny, Dialbox, OnceHub and ServiceAgent.
 
 ## Before you pay
 
@@ -30,7 +30,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/quickbooks](h
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-27. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-28. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

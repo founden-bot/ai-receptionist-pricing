@@ -41,7 +41,7 @@ VoiceAI Connect's lowest published plan, Professional, is $99 a month, or $1,188
 
 ### Is VoiceAI Connect cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of VoiceAI Connect that costs least at that volume comes to $189 a month on its published prices. Of the 79 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 33 cost less (the lowest, Caddy, $19.99) and 46 cost more. Across every kind of product for the same trades, 50 of 126 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VoiceAI Connect](https://aireceptionists.cc/receptionists/voiceai-connect/alternatives).
+At 300 calls a month of about 3 minutes, the plan of VoiceAI Connect that costs least at that volume comes to $189 a month on its published prices. Of the 81 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 34 cost less (the lowest, Caddy, $19.99) and 47 cost more. Across every kind of product for the same trades, 51 of 128 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VoiceAI Connect](https://aireceptionists.cc/receptionists/voiceai-connect/alternatives).
 
 ### Is VoiceAI Connect or AgentZap cheaper?
 
@@ -77,7 +77,7 @@ VoiceAI Connect names one trade on its own pages: home service businesses. It al
 
 ### What are the alternatives to VoiceAI Connect?
 
-195 other AI receptionists and answering services serve the same trades or any small business. VoiceAI Connect alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+204 other AI receptionists and answering services serve the same trades or any small business. VoiceAI Connect alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

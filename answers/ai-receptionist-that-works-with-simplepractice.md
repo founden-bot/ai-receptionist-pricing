@@ -1,6 +1,6 @@
-# AI receptionists that work with SimplePractice: 8 compared by monthly bill (December 2026)
+# AI receptionists that work with SimplePractice: 9 compared by monthly bill (December 2026)
 
-**Short answer.** 8 AI receptionists and answering services say on their own pages that they connect to SimplePractice, 2 of them directly. For 300 calls a month, the lowest bills among the direct ones are [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($184) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348), each on a plan that includes the connection. For a US clinic, on a plan that also comes with a signed HIPAA agreement (BAA), they start at $184 a month ([CallSphere](https://aireceptionists.cc/receptionists/callsphere)).
+**Short answer.** 9 AI receptionists and answering services say on their own pages that they connect to SimplePractice, 2 of them directly. For 300 calls a month, the lowest bills among the direct ones are [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($184) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348), each on a plan that includes the connection. For a US clinic, on a plan that also comes with a signed HIPAA agreement (BAA), they start at $184 a month ([CallSphere](https://aireceptionists.cc/receptionists/callsphere)).
 
 ## What each says about SimplePractice
 
@@ -9,7 +9,7 @@
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $184 | Direct | "Book appointments, verify insurance, and run patient intake synced to your SimplePractice EHR." ([source](https://callsphere.ai/integrations)) |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "SimplePractice / Calendar & Scheduling" ([source](https://www.abby.com/integrations/)) |
 
-Also: MapleVoice (API), AgentZap, LumiTalk, MedReception AI, Stable and WellReceived.
+Also: MapleVoice (API), AgentZap, HealOS, LumiTalk, MedReception AI, Stable and WellReceived.
 
 ## Before you pay
 
@@ -19,7 +19,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/simplepractic
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-27. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-28. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

@@ -38,7 +38,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does Jobber have an AI receptionist?
 
-Yes: Jobber Receptionist. It answers calls and texts around the clock, books visits in your Jobber schedule and alerts you to urgent calls. Price: $99 a month with 100 conversations, then $0.79 each, on top of a Jobber plan from $49. The Plus plan includes it without a limit. [The same answer for 116 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Jobber Receptionist. It answers calls and texts around the clock, books visits in your Jobber schedule and alerts you to urgent calls. Price: $99 a month with 100 conversations, then $0.79 each, on top of a Jobber plan from $49. The Plus plan includes it without a limit. [The same answer for 151 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Jobber Receptionist cost a year?
 
@@ -62,7 +62,7 @@ No. The lowest price of its AI Receptionist is $99 a month, as on 3 dated copies
 
 ### Is Jobber Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Jobber Receptionist that costs least at that volume comes to $306 a month on its published prices. Of the 3 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Crevio, $225) and 2 cost more. Across every kind of product for the same trades, 85 of 126 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Jobber Receptionist](https://aireceptionists.cc/receptionists/jobber-receptionist/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Jobber Receptionist that costs least at that volume comes to $306 a month on its published prices. Of the 3 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Crevio, $225) and 2 cost more. Across every kind of product for the same trades, 86 of 128 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Jobber Receptionist](https://aireceptionists.cc/receptionists/jobber-receptionist/alternatives).
 
 ### Is Jobber Receptionist or Kate by Markate cheaper?
 
@@ -102,7 +102,7 @@ Jobber Receptionist names one trade on its own pages: home service businesses.
 
 ### What are the alternatives to Jobber Receptionist?
 
-195 other AI receptionists and answering services serve the same trades. Jobber Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+204 other AI receptionists and answering services serve the same trades. Jobber Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

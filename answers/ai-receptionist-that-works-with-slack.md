@@ -1,6 +1,6 @@
-# AI receptionists that work with Slack: 76 compared by monthly bill (December 2026)
+# AI receptionists that work with Slack: 77 compared by monthly bill (December 2026)
 
-**Short answer.** 76 AI receptionists and answering services say on their own pages that they connect to Slack, 45 of them directly. For 300 calls a month, the lowest bills among the direct ones are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50) and [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99), each on a plan that includes the connection.
+**Short answer.** 77 AI receptionists and answering services say on their own pages that they connect to Slack, 45 of them directly. For 300 calls a month, the lowest bills among the direct ones are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50) and [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99), each on a plan that includes the connection.
 
 ## What each says about Slack
 
@@ -32,7 +32,7 @@
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "Slack Integration: Call Summaries in Your Channels" ([source](https://www.abby.com/integration/slack/)) |
 | [AnswerConnect](https://aireceptionists.cc/receptionists/answerconnect) | Quote only | Direct | "Slack / Capture leads and share call info in a click through your Slack channels." ([source](https://www.answerconnect.com/integrations)) |
 
-Also: AnswerFirst, AnswerForce, Bland AI, Botpress Voice, Dialpad, ElevenLabs Agents, JustCall, Keragon, KrispCall, LEX Reception, Lexidesk, Lindy, NLPearl, OpenCall.ai, Phonely, PolyAI, Retell AI, Solvea, Voicecon, WeLoveJoe (Joe), Call Agent AI (API), echowin (API), LeadTruffle (API), MapleVoice (API), AI-Receptionist.com (Zapier), Aira (Zapier), Allo AI Receptionist (Zapier), Beside (Zapier), CaseGen.ai (Zapier), Clerx (Zapier), CloudTalk AI Receptionist (Zapier), InstantResponse.AI (Zapier), Jodie (Zapier), NuTalk (Zapier), OnCrew (Zapier), Sonant AI (Zapier), Tinylawn (Zapier), Upfirst (Zapier), Viva AI (Zapier) and Ask Benny and 11 more.
+Also: AnswerFirst, AnswerForce, Bland AI, Botpress Voice, Dialpad, ElevenLabs Agents, JustCall, Keragon, KrispCall, LEX Reception, Lexidesk, Lindy, NLPearl, OpenCall.ai, Phonely, PolyAI, Retell AI, Solvea, Voicecon, WeLoveJoe (Joe), Call Agent AI (API), Dialbox (API), echowin (API), LeadTruffle (API), MapleVoice (API), AI-Receptionist.com (Zapier), Aira (Zapier), Allo AI Receptionist (Zapier), Beside (Zapier), CaseGen.ai (Zapier), Clerx (Zapier), CloudTalk AI Receptionist (Zapier), InstantResponse.AI (Zapier), Jodie (Zapier), NuTalk (Zapier), OnCrew (Zapier), Sonant AI (Zapier), Tinylawn (Zapier), Upfirst (Zapier) and Viva AI (Zapier) and 12 more.
 
 ## Before you pay
 
@@ -42,7 +42,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/slack](https:
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-27. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-28. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

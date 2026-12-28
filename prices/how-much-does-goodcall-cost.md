@@ -55,7 +55,7 @@ No, it got cheaper. Its lowest price is still $79 a month (100 calls). A month o
 
 ### Is Goodcall cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Goodcall that costs least at that volume comes to $129 a month on its published prices. Of the 15 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 5 cost less (the lowest, Retell AI, $63) and 10 cost more. Across every kind of product for the same trades, 23 of 157 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Goodcall](https://aireceptionists.cc/receptionists/goodcall/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Goodcall that costs least at that volume comes to $129 a month on its published prices. Of the 15 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 5 cost less (the lowest, Retell AI, $63) and 10 cost more. Across every kind of product for the same trades, 24 of 162 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Goodcall](https://aireceptionists.cc/receptionists/goodcall/alternatives).
 
 ### Is Goodcall or Ask Benny cheaper?
 
@@ -87,7 +87,7 @@ Goodcall names 38 trades on its own pages: dental offices, medical practices, me
 
 ### What are the alternatives to Goodcall?
 
-281 other AI receptionists and answering services serve the same trades or any small business. Goodcall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+301 other AI receptionists and answering services serve the same trades or any small business. Goodcall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

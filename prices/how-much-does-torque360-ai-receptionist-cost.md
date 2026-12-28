@@ -38,7 +38,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does Torque360 have an AI receptionist?
 
-Yes: Torque360 AI Receptionist. It answers a shop's overflow calls and books and moves appointments in Torque360. Price: $49.99 a month with 350 minutes, on top of the shop software from $89.99. [The same answer for 116 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Torque360 AI Receptionist. It answers a shop's overflow calls and books and moves appointments in Torque360. Price: $49.99 a month with 350 minutes, on top of the shop software from $89.99. [The same answer for 151 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Torque360 AI Receptionist cost a year?
 
@@ -46,7 +46,7 @@ Torque360 AI Receptionist's lowest published plan, Starter, is $198.99 a month, 
 
 ### Is Torque360 AI Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Torque360 AI Receptionist that costs least at that volume comes to $297.99 a month on its published prices. Of the 2 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 2 cost less (the lowest, AutoLeap AIR, $174) and 0 cost more. Across every kind of product for the same trades, 79 of 123 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Torque360 AI Receptionist](https://aireceptionists.cc/receptionists/torque360-ai-receptionist/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Torque360 AI Receptionist that costs least at that volume comes to $297.99 a month on its published prices. Of the 2 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 2 cost less (the lowest, AutoLeap AIR, $174) and 0 cost more. Across every kind of product for the same trades, 80 of 125 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Torque360 AI Receptionist](https://aireceptionists.cc/receptionists/torque360-ai-receptionist/alternatives).
 
 ### Is Torque360 AI Receptionist or AgentZap cheaper?
 
@@ -74,7 +74,7 @@ Torque360 AI Receptionist names one trade on its own pages: auto repair shops.
 
 ### What are the alternatives to Torque360 AI Receptionist?
 
-179 other AI receptionists and answering services serve the same trades. Torque360 AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+187 other AI receptionists and answering services serve the same trades. Torque360 AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

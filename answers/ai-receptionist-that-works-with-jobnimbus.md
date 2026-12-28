@@ -1,6 +1,6 @@
-# AI receptionists that work with JobNimbus: 23 compared by monthly bill (December 2026)
+# AI receptionists that work with JobNimbus: 25 compared by monthly bill (December 2026)
 
-**Short answer.** 23 AI receptionists and answering services say on their own pages that they connect to JobNimbus, 14 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), each on a plan that includes the connection. JobNimbus sells an AI receptionist of its own, AssistAI. AssistAI answers a roofer's calls, nights and weekends included, schedules the appointment or takes a message, and notes it on the job in JobNimbus.
+**Short answer.** 25 AI receptionists and answering services say on their own pages that they connect to JobNimbus, 14 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), each on a plan that includes the connection. JobNimbus sells an AI receptionist of its own, AssistAI. AssistAI answers a roofer's calls, nights and weekends included, schedules the appointment or takes a message, and notes it on the job in JobNimbus.
 
 ## What each says about JobNimbus
 
@@ -21,7 +21,7 @@
 | [SignpostAI](https://aireceptionists.cc/receptionists/signpost) | Quote only | Direct | "Signpost Announces JobNimbus Integration" ([source](https://www.signpost.com/blog/signpost-announces-jobnimbus-integration)) |
 | [Vendasta AI Receptionist](https://aireceptionists.cc/receptionists/vendasta-ai-receptionist) | Quote only | Direct | "JobNimbus Integration / Vendasta" ([source](https://www.vendasta.com/integration/jobnimbus/)) |
 
-Also: MapleVoice (API), OnCrew (Zapier), Tinylawn (Zapier), Upfirst (Zapier), Ask Benny, Hailey, Hatch, LumiTalk and Ruby.
+Also: MapleVoice (API), OnCrew (Zapier), Tinylawn (Zapier), Upfirst (Zapier), Ask Benny, Dialbox, Hailey, Hank, Hatch, LumiTalk and Ruby.
 
 ## Before you pay
 
@@ -31,7 +31,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/jobnimbus](ht
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-27. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-28. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

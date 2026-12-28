@@ -62,7 +62,7 @@ Yes. Its lowest price was $19.99 a month on May 17, 2026 and is $29.99 a month (
 
 ### Is SkipCalls cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of SkipCalls that costs least at that volume comes to $49.99 a month on its published prices. Of the 107 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 5 cost less (the lowest, Caddy, $19.99) and 102 cost more. Across every kind of product for the same trades, 5 of 159 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than SkipCalls](https://aireceptionists.cc/receptionists/skipcalls/alternatives).
+At 300 calls a month of about 3 minutes, the plan of SkipCalls that costs least at that volume comes to $49.99 a month on its published prices. Of the 110 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 5 cost less (the lowest, Caddy, $19.99) and 105 cost more. Across every kind of product for the same trades, 5 of 162 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than SkipCalls](https://aireceptionists.cc/receptionists/skipcalls/alternatives).
 
 ### Is SkipCalls or My AI Front Desk cheaper?
 
@@ -102,7 +102,7 @@ SkipCalls names 28 trades on its own pages: dental offices, HVAC contractors, pl
 
 ### What are the alternatives to SkipCalls?
 
-283 other AI receptionists and answering services serve the same trades or any small business. SkipCalls alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+298 other AI receptionists and answering services serve the same trades or any small business. SkipCalls alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

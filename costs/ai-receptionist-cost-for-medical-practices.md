@@ -1,17 +1,17 @@
 # What does an AI receptionist cost a medical practice? (December 2026)
 
-An AI receptionist costs a medical practice from $89 a month (AutomateNexus Voice) for 300 calls of about 3 minutes, and the middle of 27 published bills is $278. For 100 calls it starts at $49 (AutomateNexus Voice) and for 500 and 1,000 calls at $140 (Allo AI Receptionist). For 300 calls on a plan that connects directly to athenahealth it starts at $140 (Allo AI Receptionist), to eClinicalWorks at $140 (Allo AI Receptionist) and to Jane at $633 (AgentZap). Every one of these is for a plan that comes with a signed HIPAA agreement (BAA).
+An AI receptionist costs a medical practice from $89 a month (AutomateNexus Voice) for 300 calls of about 3 minutes, and the middle of 28 published bills is $274. For 100 calls it starts at $49 (AutomateNexus Voice) and for 500 and 1,000 calls at $140 (Allo AI Receptionist). For 300 calls on a plan that connects directly to athenahealth it starts at $140 (Allo AI Receptionist), to eClinicalWorks at $140 (Allo AI Receptionist) and to Jane at $633 (AgentZap). Every one of these is for a plan that comes with a signed HIPAA agreement (BAA).
 
 ## By number of calls
 
 | Calls a month | Lowest bill | At | Middle bill | Bills published |
 | ---: | ---: | --- | ---: | ---: |
-| 100 | $49 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $174 | 28 |
-| 200 | $59 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $244 | 28 |
-| 300 | $89 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $278 | 27 |
-| 500 | $140* | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $449 | 27 |
-| 1,000 | $140* | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $821 | 27 |
-| 2,000 | $140* | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $1,555 | 26 |
+| 100 | $49 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $173 | 29 |
+| 200 | $59 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $239 | 29 |
+| 300 | $89 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $274 | 28 |
+| 500 | $140* | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $447 | 28 |
+| 1,000 | $140* | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $805 | 28 |
+| 2,000 | $140* | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $1,539 | 27 |
 
 A plan marked * prints no number of calls it stops at; its terms may still limit unusual use.
 
@@ -19,12 +19,12 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 
 | The plan | Lowest at 300 calls | Lowest at 1,000 calls | To choose from |
 | --- | --- | --- | ---: |
-| Books the appointment | $89 (AutomateNexus Voice) | $140 (Allo AI Receptionist) | 27 |
+| Books the appointment | $89 (AutomateNexus Voice) | $140 (Allo AI Receptionist) | 28 |
 | Puts urgent calls through to you | $89 (AutomateNexus Voice) | $140 (Allo AI Receptionist) | 26 |
-| Texts the caller | $89 (AutomateNexus Voice) | $140 (Allo AI Receptionist) | 26 |
+| Texts the caller | $89 (AutomateNexus Voice) | $140 (Allo AI Receptionist) | 27 |
 | All three on one plan | $89 (AutomateNexus Voice) | $140 (Allo AI Receptionist) | 23 |
 | Answers in Spanish | $140 (Allo AI Receptionist) | $140 (Allo AI Receptionist) | 21 |
-| Prints how much use is included | $89 (AutomateNexus Voice) | $250 (NeverClosed.AI) | 25 |
+| Prints how much use is included | $89 (AutomateNexus Voice) | $250 (NeverClosed.AI) | 26 |
 
 ## The software medical practices use
 
@@ -48,6 +48,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $64 | $154 | $244 | $469 |
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $82 | $160 | $232 | $412 |
 | [dolfyn](https://aireceptionists.cc/receptionists/dolfyn) | $179 | $179 | $179 | $179 |
+| [HealOS](https://aireceptionists.cc/receptionists/healos) | $89 | $199 | $274 | $464 |
 | [SpeechSage](https://aireceptionists.cc/receptionists/speechsage) | $199 | $199 | $225 | $449 |
 | [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) | $159 | $239 | $499 | $999 |
 | [Zinng](https://aireceptionists.cc/receptionists/zinng) | $249 | $249 | $249 | $419 |
@@ -82,7 +83,7 @@ athenahealth: 5 with a published bill, from $140 (Allo AI Receptionist) for 300 
 
 **Does the price include a signed HIPAA agreement?**
 
-Yes, in every figure on this page. Callers tell a medical practice about their health, so the vendor has to sign a business associate agreement (BAA). Of the 97 AI receptionists that name medical practices, 28 say they sign one and publish a price for a plan that has it.
+Yes, in every figure on this page. Callers tell a medical practice about their health, so the vendor has to sign a business associate agreement (BAA). Of the 105 AI receptionists that name medical practices, 29 say they sign one and publish a price for a plan that has it.
 
 **Do I pay for every call or only for the missed ones?**
 
@@ -90,11 +91,11 @@ For the calls you forward. Set your phone to forward only when nobody answers an
 
 **What happens when a month is busier than the plan?**
 
-Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. One of the 28 priced here has no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
+Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. One of the 29 priced here has no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
 
 **Is an AI receptionist cheaper than an answering service?**
 
-Usually. Where people answer, 300 calls of 3 minutes start at $1,175 (Go Answer) a month across 9 services that do the whole job, against $278 for the middle AI receptionist here. A person is still the better choice where callers are upset or no two conversations are alike.
+Usually. Where people answer, 300 calls of 3 minutes start at $1,175 (Go Answer) a month across 9 services that do the whole job, against $274 for the middle AI receptionist here. A person is still the better choice where callers are upset or no two conversations are alike.
 
 ---
 

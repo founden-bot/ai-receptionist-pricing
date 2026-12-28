@@ -1,16 +1,16 @@
 # What do 200 calls a month cost with an AI receptionist? (December 2026)
 
-With an AI receptionist, 200 calls of about 3 minutes cost from $20 a month (Caddy), and the middle of 142 published bills is $200. With booking, urgent calls put through and texts on one plan it starts at $30 (SkipCalls), and with a signed HIPAA agreement at $59 (AutomateNexus Voice). Where people answer, the same calls start at $825 (Go Answer).
+With an AI receptionist, 200 calls of about 3 minutes cost from $20 a month (Caddy), and the middle of 147 published bills is $200. With booking, urgent calls put through and texts on one plan it starts at $30 (SkipCalls), and with a signed HIPAA agreement at $59 (AutomateNexus Voice). Where people answer, the same calls start at $825 (Go Answer).
 
 ## What the plan has to do, and what that costs
 
 | The plan | Lowest at 200 calls | To choose from |
 | --- | --- | ---: |
-| Prints how much use is included | $20 (Caddy) | 99 |
-| Books the appointment | $20 (Caddy) | 107 |
-| Puts urgent calls through to you | $30 (SkipCalls) | 102 |
-| Texts the caller | $30 (SkipCalls) | 96 |
-| Those three on one plan | $30 (SkipCalls) | 82 |
+| Prints how much use is included | $20 (Caddy) | 101 |
+| Books the appointment | $20 (Caddy) | 109 |
+| Puts urgent calls through to you | $30 (SkipCalls) | 104 |
+| Texts the caller | $30 (SkipCalls) | 97 |
+| Those three on one plan | $30 (SkipCalls) | 83 |
 | Answers in Spanish | $30 (SkipCalls) | 73 |
 | Signs a HIPAA agreement (BAA) | $59 (AutomateNexus Voice) | 34 |
 
@@ -18,19 +18,19 @@ With an AI receptionist, 200 calls of about 3 minutes cost from $20 a month (Cad
 
 | Business | Lowest bill | At | Middle bill |
 | --- | ---: | --- | ---: |
-| Dental offices (BAA signed) | $59 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $250 |
-| Medical practices (BAA signed) | $59 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $244 |
+| Dental offices (BAA signed) | $59 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $249 |
+| Medical practices (BAA signed) | $59 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $239 |
 | Med spas (BAA signed) | $79 | [Balaay](https://aireceptionists.cc/receptionists/balaay) | $239 |
-| Law firms | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $181 |
+| Law firms | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $183 |
 | HVAC contractors | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $199 |
-| Plumbers | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $190 |
+| Plumbers | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $191 |
 | Electricians | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $194 |
 | Roofers | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $186 |
 | Contractors and remodelers | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $181 |
 | Real estate agents | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $183 |
 | Property managers | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $186 |
 | Veterinary clinics | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $190 |
-| Salons and spas | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $186 |
+| Salons and spas | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $189 |
 | Auto repair shops | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $199 |
 | Restaurants | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $204 |
 | Insurance agencies | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $199 |
@@ -39,11 +39,11 @@ With an AI receptionist, 200 calls of about 3 minutes cost from $20 a month (Cad
 
 | Minutes a call | Lowest bill | At | Middle bill |
 | ---: | ---: | --- | ---: |
-| 1 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $137 |
+| 1 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $138 |
 | 2 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $174 |
 | 3 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $200 |
 | 5 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $250 |
-| 8 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $325 |
+| 8 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $320 |
 
 ## Every published bill, lowest first
 
@@ -84,10 +84,12 @@ With an AI receptionist, 200 calls of about 3 minutes cost from $20 a month (Cad
 | [RingOperator](https://aireceptionists.cc/receptionists/ringoperator) | $75 | $180 | $300 | $450 |
 | [While You Work](https://aireceptionists.cc/receptionists/while-you-work) | $88 | $165 | $216 | $471 |
 | [Ring Jenny](https://aireceptionists.cc/receptionists/ring-jenny) | $75 | $171 | $253 | $445 |
+| [Fasthosts](https://aireceptionists.cc/receptionists/fasthosts) | $88 | $126 | $126 | $126 |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $67 | $199 | $349 | $649 |
 | [AI-Receptionist.com](https://aireceptionists.cc/receptionists/ai-receptionist-com) | $64 | $199 | $324 | $699 |
 | [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) | $139 | $349 | $349 | $999 |
 | [NuTalk](https://aireceptionists.cc/receptionists/nutalk) | $65 | $215 | $299 | $299 |
+| [HealOS](https://aireceptionists.cc/receptionists/healos) (for medical practices) | $89 | $199 | $274 | $464 |
 | [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $74 | $149 | $344 | $494 |
 | [OrangeChat](https://aireceptionists.cc/receptionists/orangechat) | $74 | $149 | $299 | $649 |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | $149 | $299 | ask |
@@ -147,6 +149,7 @@ With an AI receptionist, 200 calls of about 3 minutes cost from $20 a month (Cad
 | [Aeva AI](https://aireceptionists.cc/receptionists/aeva) (for physical therapy clinics and chiropractors) | $169 | $384 | $514 | $944 |
 | [Callbook](https://aireceptionists.cc/receptionists/callbook) | $149 | $359 | $499 | $899 |
 | [Johnni AI](https://aireceptionists.cc/receptionists/johnni-ai) | $170 | $365 | $527 | $917 |
+| [Dialbox](https://aireceptionists.cc/receptionists/dialbox) | $138 | $416 | $694 | $1,389 |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $289 | at most $389 | ask | ask |
 | [VantaWeb](https://aireceptionists.cc/receptionists/vantaweb) | $168 | $414 | $660 | $1,275 |
 | [HelloSetter](https://aireceptionists.cc/receptionists/hellosetter) | $297 | $297 | $297 | ask |
@@ -191,6 +194,8 @@ With an AI receptionist, 200 calls of about 3 minutes cost from $20 a month (Cad
 | [InstantResponse.AI](https://aireceptionists.cc/receptionists/instantresponse-ai) | $396 | $990 | $1,584 | $3,069 |
 | [Missional Agents](https://aireceptionists.cc/receptionists/missional-agents) (for churches) | $699 | ask | ask | ask |
 | [SUPERAGENT AI](https://aireceptionists.cc/receptionists/superagent-ai) (for insurance agencies) | $499 | $999 | ask | ask |
+| [Talkie.ai](https://aireceptionists.cc/receptionists/talkie-ai) (for medical practices) | $1,200 | $1,200 | $1,200 | $1,200 |
+| [HaloDesk](https://aireceptionists.cc/receptionists/halodesk) (for dental offices and med spas) | $1,999 | $1,999 | $1,999 | $1,999 |
 
 ## Questions
 
@@ -200,7 +205,7 @@ It is about 9.1 calls on each of 22 working days, and 10 hours of talking at 3 m
 
 **Does the length of a call change the price?**
 
-Yes, because most plans include minutes. For 200 calls the middle bill is $137 at 1 minute a call, $200 at 3 and $250 at 5.
+Yes, because most plans include minutes. For 200 calls the middle bill is $138 at 1 minute a call, $200 at 3 and $250 at 5.
 
 **What is the cheapest AI receptionist for 200 calls a month?**
 

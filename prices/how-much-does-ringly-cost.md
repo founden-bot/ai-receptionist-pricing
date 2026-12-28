@@ -44,7 +44,7 @@ Its plans changed. It charges by the conversation now, not by the minute: cheape
 
 ### Is Ringly cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Ringly that costs least at that volume comes to $596.50 a month on its published prices. Of the 74 other AI receptionists that serve any small business whose prices can be worked out at that volume, 70 cost less (the lowest, Caddy, $19.99) and 4 cost more. Across every kind of product for the same trades, 107 of 118 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Ringly](https://aireceptionists.cc/receptionists/ringly/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Ringly that costs least at that volume comes to $596.50 a month on its published prices. Of the 76 other AI receptionists that serve any small business whose prices can be worked out at that volume, 72 cost less (the lowest, Caddy, $19.99) and 4 cost more. Across every kind of product for the same trades, 109 of 120 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Ringly](https://aireceptionists.cc/receptionists/ringly/alternatives).
 
 ### Is Ringly or Aeva AI cheaper?
 
@@ -76,7 +76,7 @@ Ringly's pages name no trade.
 
 ### What are the alternatives to Ringly?
 
-172 other AI receptionists and answering services serve the same trades. Ringly alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+180 other AI receptionists and answering services serve the same trades. Ringly alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

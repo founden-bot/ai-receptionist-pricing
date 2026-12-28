@@ -56,7 +56,7 @@ Its plans changed. Until the spring it sold a $500 plan with 2,500 minutes, in A
 
 ### Is Vida cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Vida that costs least at that volume comes to $385 a month on its published prices. Of the 15 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 14 cost less (the lowest, Retell AI, $63) and 1 cost more. Across every kind of product for the same trades, 105 of 143 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Vida](https://aireceptionists.cc/receptionists/vida/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Vida that costs least at that volume comes to $385 a month on its published prices. Of the 15 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 14 cost less (the lowest, Retell AI, $63) and 1 cost more. Across every kind of product for the same trades, 107 of 147 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Vida](https://aireceptionists.cc/receptionists/vida/alternatives).
 
 ### Is Vida or Frontivo.io cheaper?
 
@@ -92,7 +92,7 @@ Vida names 14 trades on its own pages: medical practices, HVAC contractors, plum
 
 ### What are the alternatives to Vida?
 
-258 other AI receptionists and answering services serve the same trades or any small business. Vida alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+275 other AI receptionists and answering services serve the same trades or any small business. Vida alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

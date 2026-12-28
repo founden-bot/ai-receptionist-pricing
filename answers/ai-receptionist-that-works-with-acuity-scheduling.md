@@ -1,6 +1,6 @@
-# AI receptionists that work with Acuity Scheduling: 29 compared by monthly bill (December 2026)
+# AI receptionists that work with Acuity Scheduling: 30 compared by monthly bill (December 2026)
 
-**Short answer.** 29 AI receptionists and answering services say on their own pages that they connect to Acuity Scheduling, 15 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150) and [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160), each on a plan that includes the connection.
+**Short answer.** 30 AI receptionists and answering services say on their own pages that they connect to Acuity Scheduling, 16 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150) and [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160), each on a plan that includes the connection.
 
 ## What each says about Acuity Scheduling
 
@@ -13,6 +13,7 @@
 | [Property Answer AI](https://aireceptionists.cc/receptionists/property-answer-ai) | $199 | Direct | "Acuity Scheduling Automate appointment scheduling for leasing and maintenance without manual coordination using Acuity Scheduling integration" ([source](https://propertyanswerai.com/integration)) |
 | [Voka AI](https://aireceptionists.cc/receptionists/voka-ai) | $203 | Direct | "Books into your Acuity calendars and asks your required intake questions during the call." ([source](https://vokaai.com/integrations)) |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Direct | "Front desk and scheduling staff use it with NEXT and XBert AI to book, reschedule, and cancel appointments during client conversations." ([source](https://www.nextiva.com/integrations)) |
+| [Dialbox](https://aireceptionists.cc/receptionists/dialbox) | $416 | Direct | "Matches callers to your Acuity appointment types and calendars and books open times on the call." ([source](https://dialbox.ca/integrations)) |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "Acuity Scheduling Integration / AI Appointment Booking" ([source](https://agentzap.ai/integrations/acuity-scheduling)) |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "Acuity Scheduling / Calendar & Scheduling" ([source](https://www.abby.com/integrations/)) |
 | [AnswerNet](https://aireceptionists.cc/receptionists/answernet) | Quote only | Direct | "We connect with tools like Calendly, Acuity Scheduling and Microsoft Bookings to enable real-time call booking" ([source](https://answernet.com/integrations)) |
@@ -32,7 +33,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/acuity-schedu
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-27. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-28. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

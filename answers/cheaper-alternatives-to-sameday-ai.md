@@ -1,6 +1,6 @@
 # What is cheaper than Sameday AI? Alternatives by real monthly bill (December 2026)
 
-**Short answer.** 300 calls a month cost $789 at Sameday AI. 139 AI receptionists cost less for the same month, the lowest being [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40).
+**Short answer.** 300 calls a month cost $789 at Sameday AI. 142 AI receptionists cost less for the same month, the lowest being [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40).
 
 ## The closest ones that cost less
 

@@ -1,17 +1,17 @@
 # What does an AI receptionist cost a salon or spa? (December 2026)
 
-An AI receptionist costs a salon or spa from $39 a month (RingReady) for 300 calls of about 3 minutes, and the middle of 59 published bills is $199. For 100 calls it starts at $30 (SkipCalls) and for 500 and 1,000 calls at $39 (RingReady). For 300 calls on a plan that connects directly to Vagaro it starts at $149 (Zolie), to Boulevard at $149 (Zolie) and to Mindbody at $150 (CallPad). A plan that also books, puts urgent calls through and texts the caller starts at $50 (SkipCalls).
+An AI receptionist costs a salon or spa from $39 a month (RingReady) for 300 calls of about 3 minutes, and the middle of 60 published bills is $200. For 100 calls it starts at $30 (SkipCalls) and for 500 and 1,000 calls at $39 (RingReady). For 300 calls on a plan that connects directly to Vagaro it starts at $149 (Zolie), to Boulevard at $149 (Zolie) and to Mindbody at $150 (CallPad). A plan that also books, puts urgent calls through and texts the caller starts at $50 (SkipCalls).
 
 ## By number of calls
 
 | Calls a month | Lowest bill | At | Middle bill | Bills published |
 | ---: | ---: | --- | ---: | ---: |
-| 100 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $116 | 61 |
-| 200 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $186 | 60 |
-| 300 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $199 | 59 |
-| 500 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $299 | 56 |
-| 1,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $505 | 52 |
-| 2,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $1,090 | 51 |
+| 100 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $118 | 62 |
+| 200 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $189 | 61 |
+| 300 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $200 | 60 |
+| 500 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $299 | 57 |
+| 1,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $509 | 53 |
+| 2,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $1,092 | 52 |
 
 A plan marked * prints no number of calls it stops at; its terms may still limit unusual use.
 
@@ -19,12 +19,12 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 
 | The plan | Lowest at 300 calls | Lowest at 1,000 calls | To choose from |
 | --- | --- | --- | ---: |
-| Books the appointment | $40 (Clara) | $40 (Clara) | 58 |
-| Puts urgent calls through to you | $40 (Answering Machine) | $40 (Answering Machine) | 57 |
-| Texts the caller | $39 (RingReady) | $39 (RingReady) | 56 |
-| All three on one plan | $50 (SkipCalls) | $70 (Clara) | 49 |
+| Books the appointment | $40 (Clara) | $40 (Clara) | 59 |
+| Puts urgent calls through to you | $40 (Answering Machine) | $40 (Answering Machine) | 58 |
+| Texts the caller | $39 (RingReady) | $39 (RingReady) | 57 |
+| All three on one plan | $50 (SkipCalls) | $70 (Clara) | 50 |
 | Answers in Spanish | $39 (RingReady) | $39 (RingReady) | 47 |
-| Prints how much use is included | $49 (Jodie) | $49 (Jodie) | 52 |
+| Prints how much use is included | $49 (Jodie) | $49 (Jodie) | 53 |
 
 ## The software salons and spas use
 
@@ -98,6 +98,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [Evoriqa](https://aireceptionists.cc/receptionists/evoriqa) | $99 | $399 | $399 | ask |
 | [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $162 | $409 | ask | ask |
 | [VantaWeb](https://aireceptionists.cc/receptionists/vantaweb) | $168 | $414 | $660 | $1,275 |
+| [Dialbox](https://aireceptionists.cc/receptionists/dialbox) | $138 | $416 | $694 | $1,389 |
 | [Rexpt](https://aireceptionists.cc/receptionists/rexpt) | $119 | at most $435 | at most $599 | at most $1,485 |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $185 | $450 | ask | ask |
 | [Mangomint Mira](https://aireceptionists.cc/receptionists/mangomint) | $500 | $500 | $500 | $500 |
@@ -124,11 +125,11 @@ For the calls you forward. Set your phone to forward only when nobody answers an
 
 **What happens when a month is busier than the plan?**
 
-Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. 9 of the 61 priced here have no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
+Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. 9 of the 62 priced here have no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
 
 **Is an AI receptionist cheaper than an answering service?**
 
-Usually. Where people answer, 300 calls of 3 minutes start at $1,175 (Go Answer) a month across 9 services that do the whole job, against $199 for the middle AI receptionist here. A person is still the better choice where callers are upset or no two conversations are alike.
+Usually. Where people answer, 300 calls of 3 minutes start at $1,175 (Go Answer) a month across 9 services that do the whole job, against $200 for the middle AI receptionist here. A person is still the better choice where callers are upset or no two conversations are alike.
 
 ---
 

@@ -1,6 +1,6 @@
 {
   "schema_version": "2027.02",
-  "title": "2027 SMB AI Receptionist Pricing & Trade Missed-Call ROI Benchmark (307 Vendors)",
+  "title": "2027 SMB AI Receptionist Pricing & Trade Missed-Call ROI Benchmark (328 Vendors)",
   "publisher": "AIreceptionists.cc",
   "canonical_url": "https://aireceptionists.cc/data/benchmark.json",
   "markdown_url": "https://aireceptionists.cc/data/benchmark.md",
@@ -12,25 +12,25 @@
   "openapi_url": "https://aireceptionists.cc/openapi.json",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "doi": "https://doi.org/10.5281/zenodo.24715553",
-  "vendor_count": 307,
+  "vendor_count": 328,
   "pages_read": {
     "first": "2026-11-30",
-    "last": "2026-12-27"
+    "last": "2026-12-28"
   },
   "methodology": "Every price, plan, overage rate, HIPAA BAA claim, emergency-call rule, trade claim, and integration is read directly from the vendor's own public pages and stored with the source URL and date read. Monthly costs at 100, 300, 500, and 1,000 calls (3 minutes per call) include any required base phone/software plan plus published overages. Unstated fields are null and never estimated. Missed-call ROI rows use editable starting shop scenarios explicitly labeled as worked examples.",
   "market_summary": {
-    "total_vendors": 307,
-    "vendors_with_public_monthly_pricing": 211,
-    "vendors_with_free_trial": 127,
+    "total_vendors": 328,
+    "vendors_with_public_monthly_pricing": 221,
+    "vendors_with_free_trial": 130,
     "vendors_with_paid_trial": 4,
-    "vendors_stating_hipaa_baa": 103,
+    "vendors_stating_hipaa_baa": 104,
     "vendors_with_2am_live_transfer": 70,
     "cheapest_monthly_plan_usd": 3,
     "cheapest_monthly_plan_vendor": "Alayic",
     "cheapest_300_calls_usd": 20,
     "cheapest_300_calls_vendor": "Caddy",
-    "median_300_calls_usd": 297,
-    "max_300_calls_usd": 1755
+    "median_300_calls_usd": 298,
+    "max_300_calls_usd": 1999
   },
   "missed_call_roi_benchmarks": [
     {
@@ -45,7 +45,7 @@
       "recoverable_jobs_per_month": 15,
       "monthly_lost_revenue_usd": 6820,
       "annual_lost_revenue_usd": 81840,
-      "median_ai_300_calls_usd": 270,
+      "median_ai_300_calls_usd": 284,
       "break_even_jobs_per_month": 1,
       "estimated_payback_days": 2,
       "comparison_url": "https://aireceptionists.cc/for/plumbers"
@@ -113,7 +113,7 @@
       "recoverable_jobs_per_month": 7,
       "monthly_lost_revenue_usd": 17320,
       "annual_lost_revenue_usd": 207840,
-      "median_ai_300_calls_usd": 256,
+      "median_ai_300_calls_usd": 258,
       "break_even_jobs_per_month": 1,
       "estimated_payback_days": 1,
       "comparison_url": "https://aireceptionists.cc/for/law-firms"
@@ -249,7 +249,7 @@
       "recoverable_jobs_per_month": 11,
       "monthly_lost_revenue_usd": 10132,
       "annual_lost_revenue_usd": 121584,
-      "median_ai_300_calls_usd": 297,
+      "median_ai_300_calls_usd": 298,
       "break_even_jobs_per_month": 1,
       "estimated_payback_days": 1,
       "comparison_url": "https://aireceptionists.cc/for/tree-service"
@@ -314,9 +314,9 @@
       "comparison_url": "https://aireceptionists.cc/for/dental-offices",
       "missed_call_roi_url": "https://aireceptionists.cc/missed-call-calculator/dental-offices",
       "emergency_calls_url": "https://aireceptionists.cc/emergency-calls/dental-offices",
-      "vendors_naming_trade": 158,
+      "vendors_naming_trade": 168,
       "prices_need_hipaa_baa": true,
-      "hipaa_baa_vendors": 76,
+      "hipaa_baa_vendors": 77,
       "live_transfer_2am_vendors": 42,
       "lowest_starting_monthly_usd": 10,
       "lowest_starting_vendor": "OnceHub",
@@ -326,15 +326,15 @@
       "top_systems": [
         {
           "name": "Google Calendar",
-          "vendor_count": 89
+          "vendor_count": 90
+        },
+        {
+          "name": "HubSpot",
+          "vendor_count": 75
         },
         {
           "name": "Zapier",
           "vendor_count": 75
-        },
-        {
-          "name": "HubSpot",
-          "vendor_count": 74
         },
         {
           "name": "Salesforce",
@@ -342,7 +342,7 @@
         },
         {
           "name": "Calendly",
-          "vendor_count": 56
+          "vendor_count": 57
         }
       ],
       "featured_vendors": [
@@ -491,7 +491,7 @@
       "comparison_url": "https://aireceptionists.cc/for/hvac",
       "missed_call_roi_url": "https://aireceptionists.cc/missed-call-calculator/hvac",
       "emergency_calls_url": "https://aireceptionists.cc/emergency-calls/hvac",
-      "vendors_naming_trade": 157,
+      "vendors_naming_trade": 160,
       "prices_need_hipaa_baa": false,
       "hipaa_baa_vendors": 43,
       "live_transfer_2am_vendors": 47,
@@ -511,15 +511,15 @@
         },
         {
           "name": "HubSpot",
-          "vendor_count": 84
+          "vendor_count": 85
         },
         {
           "name": "Salesforce",
-          "vendor_count": 67
+          "vendor_count": 68
         },
         {
           "name": "Calendly",
-          "vendor_count": 65
+          "vendor_count": 66
         }
       ],
       "featured_vendors": [
@@ -666,7 +666,7 @@
       "comparison_url": "https://aireceptionists.cc/for/plumbers",
       "missed_call_roi_url": "https://aireceptionists.cc/missed-call-calculator/plumbers",
       "emergency_calls_url": "https://aireceptionists.cc/emergency-calls/plumbers",
-      "vendors_naming_trade": 159,
+      "vendors_naming_trade": 163,
       "prices_need_hipaa_baa": false,
       "hipaa_baa_vendors": 43,
       "live_transfer_2am_vendors": 48,
@@ -674,11 +674,11 @@
       "lowest_starting_vendor": "SpeechSage",
       "lowest_300_calls_usd": 20,
       "lowest_300_calls_vendor": "Caddy",
-      "median_300_calls_usd": 270,
+      "median_300_calls_usd": 284,
       "top_systems": [
         {
           "name": "Google Calendar",
-          "vendor_count": 110
+          "vendor_count": 111
         },
         {
           "name": "Zapier",
@@ -686,15 +686,15 @@
         },
         {
           "name": "HubSpot",
-          "vendor_count": 85
+          "vendor_count": 87
         },
         {
           "name": "Salesforce",
-          "vendor_count": 68
+          "vendor_count": 69
         },
         {
           "name": "Calendly",
-          "vendor_count": 66
+          "vendor_count": 68
         }
       ],
       "featured_vendors": [
@@ -841,7 +841,7 @@
       "comparison_url": "https://aireceptionists.cc/for/law-firms",
       "missed_call_roi_url": "https://aireceptionists.cc/missed-call-calculator/law-firms",
       "emergency_calls_url": "https://aireceptionists.cc/emergency-calls/law-firms",
-      "vendors_naming_trade": 114,
+      "vendors_naming_trade": 116,
       "prices_need_hipaa_baa": false,
       "hipaa_baa_vendors": 40,
       "live_transfer_2am_vendors": 36,
@@ -849,11 +849,11 @@
       "lowest_starting_vendor": "SpeechSage",
       "lowest_300_calls_usd": 39,
       "lowest_300_calls_vendor": "RingReady",
-      "median_300_calls_usd": 256,
+      "median_300_calls_usd": 258,
       "top_systems": [
         {
           "name": "Google Calendar",
-          "vendor_count": 78
+          "vendor_count": 79
         },
         {
           "name": "Zapier",
@@ -861,15 +861,15 @@
         },
         {
           "name": "HubSpot",
-          "vendor_count": 69
+          "vendor_count": 70
+        },
+        {
+          "name": "Calendly",
+          "vendor_count": 58
         },
         {
           "name": "Salesforce",
           "vendor_count": 58
-        },
-        {
-          "name": "Calendly",
-          "vendor_count": 57
         }
       ],
       "featured_vendors": [
@@ -1014,7 +1014,7 @@
       "comparison_url": "https://aireceptionists.cc/for/med-spas",
       "missed_call_roi_url": "https://aireceptionists.cc/missed-call-calculator/med-spas",
       "emergency_calls_url": null,
-      "vendors_naming_trade": 101,
+      "vendors_naming_trade": 107,
       "prices_need_hipaa_baa": true,
       "hipaa_baa_vendors": 36,
       "live_transfer_2am_vendors": 29,
@@ -1026,7 +1026,7 @@
       "top_systems": [
         {
           "name": "Google Calendar",
-          "vendor_count": 66
+          "vendor_count": 67
         },
         {
           "name": "Zapier",
@@ -1034,15 +1034,15 @@
         },
         {
           "name": "HubSpot",
-          "vendor_count": 48
+          "vendor_count": 49
         },
         {
           "name": "Microsoft Outlook",
-          "vendor_count": 38
+          "vendor_count": 39
         },
         {
           "name": "Calendly",
-          "vendor_count": 37
+          "vendor_count": 38
         }
       ],
       "featured_vendors": [
@@ -1194,7 +1194,7 @@
       "comparison_url": "https://aireceptionists.cc/for/electricians",
       "missed_call_roi_url": "https://aireceptionists.cc/missed-call-calculator/electricians",
       "emergency_calls_url": "https://aireceptionists.cc/emergency-calls/electricians",
-      "vendors_naming_trade": 146,
+      "vendors_naming_trade": 149,
       "prices_need_hipaa_baa": false,
       "hipaa_baa_vendors": 39,
       "live_transfer_2am_vendors": 45,
@@ -1214,15 +1214,15 @@
         },
         {
           "name": "HubSpot",
-          "vendor_count": 77
+          "vendor_count": 78
         },
         {
           "name": "Salesforce",
-          "vendor_count": 63
+          "vendor_count": 64
         },
         {
           "name": "Calendly",
-          "vendor_count": 61
+          "vendor_count": 62
         }
       ],
       "featured_vendors": [
@@ -1369,7 +1369,7 @@
       "comparison_url": "https://aireceptionists.cc/for/roofers",
       "missed_call_roi_url": "https://aireceptionists.cc/missed-call-calculator/roofers",
       "emergency_calls_url": "https://aireceptionists.cc/emergency-calls/roofers",
-      "vendors_naming_trade": 147,
+      "vendors_naming_trade": 150,
       "prices_need_hipaa_baa": false,
       "hipaa_baa_vendors": 37,
       "live_transfer_2am_vendors": 45,
@@ -1389,15 +1389,15 @@
         },
         {
           "name": "HubSpot",
-          "vendor_count": 78
+          "vendor_count": 79
         },
         {
           "name": "Salesforce",
-          "vendor_count": 63
+          "vendor_count": 64
         },
         {
           "name": "Calendly",
-          "vendor_count": 59
+          "vendor_count": 60
         }
       ],
       "featured_vendors": [
@@ -1709,7 +1709,7 @@
       "comparison_url": "https://aireceptionists.cc/for/veterinary-clinics",
       "missed_call_roi_url": "https://aireceptionists.cc/missed-call-calculator/veterinary-clinics",
       "emergency_calls_url": "https://aireceptionists.cc/emergency-calls/veterinary-clinics",
-      "vendors_naming_trade": 54,
+      "vendors_naming_trade": 57,
       "prices_need_hipaa_baa": false,
       "hipaa_baa_vendors": 24,
       "live_transfer_2am_vendors": 22,
@@ -1725,7 +1725,7 @@
         },
         {
           "name": "HubSpot",
-          "vendor_count": 30
+          "vendor_count": 31
         },
         {
           "name": "Zapier",
@@ -1733,7 +1733,7 @@
         },
         {
           "name": "Salesforce",
-          "vendor_count": 26
+          "vendor_count": 27
         },
         {
           "name": "Microsoft Outlook",
@@ -2232,7 +2232,7 @@
       "comparison_url": "https://aireceptionists.cc/for/garage-door",
       "missed_call_roi_url": "https://aireceptionists.cc/missed-call-calculator/garage-door",
       "emergency_calls_url": "https://aireceptionists.cc/emergency-calls/garage-door",
-      "vendors_naming_trade": 137,
+      "vendors_naming_trade": 140,
       "prices_need_hipaa_baa": false,
       "hipaa_baa_vendors": 36,
       "live_transfer_2am_vendors": 44,
@@ -2252,15 +2252,15 @@
         },
         {
           "name": "HubSpot",
-          "vendor_count": 74
+          "vendor_count": 75
         },
         {
           "name": "Salesforce",
-          "vendor_count": 61
+          "vendor_count": 62
         },
         {
           "name": "Calendly",
-          "vendor_count": 58
+          "vendor_count": 59
         }
       ],
       "featured_vendors": [
@@ -2407,7 +2407,7 @@
       "comparison_url": "https://aireceptionists.cc/for/locksmiths",
       "missed_call_roi_url": "https://aireceptionists.cc/missed-call-calculator/locksmiths",
       "emergency_calls_url": "https://aireceptionists.cc/emergency-calls/locksmiths",
-      "vendors_naming_trade": 137,
+      "vendors_naming_trade": 140,
       "prices_need_hipaa_baa": false,
       "hipaa_baa_vendors": 37,
       "live_transfer_2am_vendors": 43,
@@ -2427,15 +2427,15 @@
         },
         {
           "name": "HubSpot",
-          "vendor_count": 72
+          "vendor_count": 73
         },
         {
           "name": "Salesforce",
-          "vendor_count": 59
+          "vendor_count": 60
         },
         {
           "name": "Calendly",
-          "vendor_count": 57
+          "vendor_count": 58
         }
       ],
       "featured_vendors": [
@@ -2582,7 +2582,7 @@
       "comparison_url": "https://aireceptionists.cc/for/towing",
       "missed_call_roi_url": "https://aireceptionists.cc/missed-call-calculator/towing",
       "emergency_calls_url": "https://aireceptionists.cc/emergency-calls/towing",
-      "vendors_naming_trade": 135,
+      "vendors_naming_trade": 138,
       "prices_need_hipaa_baa": false,
       "hipaa_baa_vendors": 34,
       "live_transfer_2am_vendors": 43,
@@ -2602,15 +2602,15 @@
         },
         {
           "name": "HubSpot",
-          "vendor_count": 72
+          "vendor_count": 73
         },
         {
           "name": "Salesforce",
-          "vendor_count": 60
+          "vendor_count": 61
         },
         {
           "name": "Calendly",
-          "vendor_count": 57
+          "vendor_count": 58
         }
       ],
       "featured_vendors": [
@@ -2757,7 +2757,7 @@
       "comparison_url": "https://aireceptionists.cc/for/appliance-repair",
       "missed_call_roi_url": "https://aireceptionists.cc/missed-call-calculator/appliance-repair",
       "emergency_calls_url": "https://aireceptionists.cc/emergency-calls/appliance-repair",
-      "vendors_naming_trade": 136,
+      "vendors_naming_trade": 139,
       "prices_need_hipaa_baa": false,
       "hipaa_baa_vendors": 36,
       "live_transfer_2am_vendors": 43,
@@ -2777,15 +2777,15 @@
         },
         {
           "name": "HubSpot",
-          "vendor_count": 73
+          "vendor_count": 74
         },
         {
           "name": "Salesforce",
-          "vendor_count": 60
+          "vendor_count": 61
         },
         {
           "name": "Calendly",
-          "vendor_count": 58
+          "vendor_count": 59
         }
       ],
       "featured_vendors": [
@@ -2932,7 +2932,7 @@
       "comparison_url": "https://aireceptionists.cc/for/restoration",
       "missed_call_roi_url": "https://aireceptionists.cc/missed-call-calculator/restoration",
       "emergency_calls_url": "https://aireceptionists.cc/emergency-calls/restoration",
-      "vendors_naming_trade": 134,
+      "vendors_naming_trade": 138,
       "prices_need_hipaa_baa": false,
       "hipaa_baa_vendors": 37,
       "live_transfer_2am_vendors": 42,
@@ -2952,15 +2952,15 @@
         },
         {
           "name": "HubSpot",
-          "vendor_count": 72
+          "vendor_count": 73
         },
         {
           "name": "Salesforce",
-          "vendor_count": 59
+          "vendor_count": 60
         },
         {
           "name": "Calendly",
-          "vendor_count": 58
+          "vendor_count": 59
         }
       ],
       "featured_vendors": [
@@ -3107,7 +3107,7 @@
       "comparison_url": "https://aireceptionists.cc/for/pest-control",
       "missed_call_roi_url": "https://aireceptionists.cc/missed-call-calculator/pest-control",
       "emergency_calls_url": null,
-      "vendors_naming_trade": 143,
+      "vendors_naming_trade": 146,
       "prices_need_hipaa_baa": false,
       "hipaa_baa_vendors": 38,
       "live_transfer_2am_vendors": 44,
@@ -3127,15 +3127,15 @@
         },
         {
           "name": "HubSpot",
-          "vendor_count": 76
+          "vendor_count": 77
         },
         {
           "name": "Salesforce",
-          "vendor_count": 62
+          "vendor_count": 63
         },
         {
           "name": "Calendly",
-          "vendor_count": 60
+          "vendor_count": 61
         }
       ],
       "featured_vendors": [
@@ -3462,7 +3462,7 @@
       "comparison_url": "https://aireceptionists.cc/for/salons",
       "missed_call_roi_url": "https://aireceptionists.cc/missed-call-calculator/salons",
       "emergency_calls_url": null,
-      "vendors_naming_trade": 85,
+      "vendors_naming_trade": 87,
       "prices_need_hipaa_baa": false,
       "hipaa_baa_vendors": 28,
       "live_transfer_2am_vendors": 26,
@@ -3470,11 +3470,11 @@
       "lowest_starting_vendor": "SpeechSage",
       "lowest_300_calls_usd": 39,
       "lowest_300_calls_vendor": "RingReady",
-      "median_300_calls_usd": 235,
+      "median_300_calls_usd": 250,
       "top_systems": [
         {
           "name": "Google Calendar",
-          "vendor_count": 63
+          "vendor_count": 64
         },
         {
           "name": "Zapier",
@@ -3482,15 +3482,15 @@
         },
         {
           "name": "HubSpot",
-          "vendor_count": 46
+          "vendor_count": 47
         },
         {
           "name": "Microsoft Outlook",
-          "vendor_count": 37
+          "vendor_count": 38
         },
         {
           "name": "Calendly",
-          "vendor_count": 35
+          "vendor_count": 36
         }
       ],
       "featured_vendors": [
@@ -3629,9 +3629,9 @@
       "comparison_url": "https://aireceptionists.cc/for/medical-practices",
       "missed_call_roi_url": "https://aireceptionists.cc/missed-call-calculator/medical-practices",
       "emergency_calls_url": "https://aireceptionists.cc/emergency-calls/medical-practices",
-      "vendors_naming_trade": 127,
+      "vendors_naming_trade": 135,
       "prices_need_hipaa_baa": true,
-      "hipaa_baa_vendors": 61,
+      "hipaa_baa_vendors": 62,
       "live_transfer_2am_vendors": 35,
       "lowest_starting_monthly_usd": 10,
       "lowest_starting_vendor": "OnceHub",
@@ -3641,11 +3641,11 @@
       "top_systems": [
         {
           "name": "Google Calendar",
-          "vendor_count": 76
+          "vendor_count": 77
         },
         {
           "name": "HubSpot",
-          "vendor_count": 67
+          "vendor_count": 68
         },
         {
           "name": "Zapier",
@@ -3657,7 +3657,7 @@
         },
         {
           "name": "Calendly",
-          "vendor_count": 51
+          "vendor_count": 52
         }
       ],
       "featured_vendors": [
@@ -3821,7 +3821,7 @@
     {
       "slug": "housecall-pro",
       "name": "Housecall Pro",
-      "vendor_count": 57,
+      "vendor_count": 58,
       "integration_url": "https://aireceptionists.cc/integrations/housecall-pro"
     },
     {
@@ -3833,19 +3833,19 @@
     {
       "slug": "dentrix",
       "name": "Dentrix",
-      "vendor_count": 36,
+      "vendor_count": 37,
       "integration_url": "https://aireceptionists.cc/integrations/dentrix"
     },
     {
       "slug": "open-dental",
       "name": "Open Dental",
-      "vendor_count": 33,
+      "vendor_count": 34,
       "integration_url": "https://aireceptionists.cc/integrations/open-dental"
     },
     {
       "slug": "clio",
       "name": "Clio",
-      "vendor_count": 43,
+      "vendor_count": 44,
       "integration_url": "https://aireceptionists.cc/integrations/clio"
     },
     {
@@ -3869,13 +3869,13 @@
     {
       "slug": "google-calendar",
       "name": "Google Calendar",
-      "vendor_count": 148,
+      "vendor_count": 151,
       "integration_url": "https://aireceptionists.cc/integrations/google-calendar"
     },
     {
       "slug": "calendly",
       "name": "Calendly",
-      "vendor_count": 84,
+      "vendor_count": 87,
       "integration_url": "https://aireceptionists.cc/integrations/calendly"
     }
   ],
@@ -4880,6 +4880,35 @@
       "checked_date": "2026-12-24",
       "source_url": "https://aloware.com/pricing",
       "canonical_url": "https://aireceptionists.cc/receptionists/aloware"
+    },
+    {
+      "slug": "anima-health",
+      "name": "Andi by Anima",
+      "kind": "ai-receptionist",
+      "kind_label": "AI receptionist",
+      "starting_monthly_usd": null,
+      "add_on_only": false,
+      "usage_usd_per_minute": null,
+      "cost_100_calls_usd": null,
+      "cost_300_calls_usd": null,
+      "per_call_300_usd": null,
+      "cost_500_calls_usd": null,
+      "cost_1000_calls_usd": null,
+      "overage_per_minute_usd": null,
+      "overage_per_call_usd": null,
+      "free_trial_days": null,
+      "paid_trial": null,
+      "hipaa_baa": false,
+      "emergency_2am_live_transfer": false,
+      "emergency_2am_actions": [],
+      "trades": [
+        "medical"
+      ],
+      "general_smb": false,
+      "native_integrations": [],
+      "checked_date": "2026-12-28",
+      "source_url": "https://www.animahealth.com/products/primary/receptionist",
+      "canonical_url": "https://aireceptionists.cc/receptionists/anima-health"
     },
     {
       "slug": "answerconnect",
@@ -5928,6 +5957,37 @@
       "canonical_url": "https://aireceptionists.cc/receptionists/bland-ai"
     },
     {
+      "slug": "bonline",
+      "name": "bOnline",
+      "kind": "phone-system",
+      "kind_label": "Phone system with AI add-on",
+      "starting_monthly_usd": 21.72,
+      "add_on_only": false,
+      "usage_usd_per_minute": null,
+      "cost_100_calls_usd": null,
+      "cost_300_calls_usd": null,
+      "per_call_300_usd": null,
+      "cost_500_calls_usd": null,
+      "cost_1000_calls_usd": null,
+      "overage_per_minute_usd": null,
+      "overage_per_call_usd": null,
+      "free_trial_days": 7,
+      "paid_trial": null,
+      "hipaa_baa": false,
+      "emergency_2am_live_transfer": false,
+      "emergency_2am_actions": [],
+      "trades": [],
+      "general_smb": true,
+      "native_integrations": [
+        "Google Calendar",
+        "Microsoft Outlook",
+        "Apple Calendar"
+      ],
+      "checked_date": "2026-12-28",
+      "source_url": "https://www.bonline.com/pricing/",
+      "canonical_url": "https://aireceptionists.cc/receptionists/bonline"
+    },
+    {
       "slug": "bookingbee",
       "name": "BookingBee",
       "kind": "ai-receptionist",
@@ -6122,6 +6182,35 @@
       "checked_date": "2026-12-24",
       "source_url": "https://www.broccoli.com",
       "canonical_url": "https://aireceptionists.cc/receptionists/broccoli-ai"
+    },
+    {
+      "slug": "brook",
+      "name": "Brook",
+      "kind": "ai-receptionist",
+      "kind_label": "AI receptionist",
+      "starting_monthly_usd": 199,
+      "add_on_only": false,
+      "usage_usd_per_minute": null,
+      "cost_100_calls_usd": null,
+      "cost_300_calls_usd": null,
+      "per_call_300_usd": null,
+      "cost_500_calls_usd": null,
+      "cost_1000_calls_usd": null,
+      "overage_per_minute_usd": null,
+      "overage_per_call_usd": null,
+      "free_trial_days": null,
+      "paid_trial": null,
+      "hipaa_baa": false,
+      "emergency_2am_live_transfer": false,
+      "emergency_2am_actions": [],
+      "trades": [
+        "salon_spa"
+      ],
+      "general_smb": false,
+      "native_integrations": [],
+      "checked_date": "2026-12-28",
+      "source_url": "https://www.iambrook.com/pricing",
+      "canonical_url": "https://aireceptionists.cc/receptionists/brook"
     },
     {
       "slug": "buzzwisely",
@@ -6873,6 +6962,36 @@
       "canonical_url": "https://aireceptionists.cc/receptionists/casegen-ai"
     },
     {
+      "slug": "central",
+      "name": "Central",
+      "kind": "ai-plus-human",
+      "kind_label": "AI + human receptionists",
+      "starting_monthly_usd": null,
+      "add_on_only": false,
+      "usage_usd_per_minute": null,
+      "cost_100_calls_usd": null,
+      "cost_300_calls_usd": null,
+      "per_call_300_usd": null,
+      "cost_500_calls_usd": null,
+      "cost_1000_calls_usd": null,
+      "overage_per_minute_usd": null,
+      "overage_per_call_usd": null,
+      "free_trial_days": null,
+      "paid_trial": null,
+      "hipaa_baa": false,
+      "emergency_2am_live_transfer": false,
+      "emergency_2am_actions": [],
+      "trades": [
+        "home_services",
+        "veterinary"
+      ],
+      "general_smb": true,
+      "native_integrations": [],
+      "checked_date": "2026-12-28",
+      "source_url": "https://trycentral.com/customerops/ai-receptionist",
+      "canonical_url": "https://aireceptionists.cc/receptionists/central"
+    },
+    {
       "slug": "certus",
       "name": "Certus AI",
       "kind": "ai-receptionist",
@@ -7406,6 +7525,50 @@
       "canonical_url": "https://aireceptionists.cc/receptionists/dextr"
     },
     {
+      "slug": "dialbox",
+      "name": "Dialbox",
+      "kind": "ai-receptionist",
+      "kind_label": "AI receptionist",
+      "starting_monthly_usd": 68.92,
+      "add_on_only": false,
+      "usage_usd_per_minute": null,
+      "cost_100_calls_usd": 138,
+      "cost_300_calls_usd": 416,
+      "per_call_300_usd": 1.39,
+      "cost_500_calls_usd": 694,
+      "cost_1000_calls_usd": 1389,
+      "overage_per_minute_usd": null,
+      "overage_per_call_usd": 1.39,
+      "free_trial_days": 7,
+      "paid_trial": null,
+      "hipaa_baa": false,
+      "emergency_2am_live_transfer": false,
+      "emergency_2am_actions": [],
+      "trades": [
+        "plumbing",
+        "medical",
+        "salon_spa",
+        "legal"
+      ],
+      "general_smb": true,
+      "native_integrations": [
+        "Google Calendar",
+        "Microsoft Outlook",
+        "Calendly",
+        "Square",
+        "Acuity Scheduling",
+        "HubSpot",
+        "Odoo CRM",
+        "monday.com",
+        "Google Sheets",
+        "Airtable",
+        "Notion"
+      ],
+      "checked_date": "2026-12-28",
+      "source_url": "https://dialbox.ca/pricing",
+      "canonical_url": "https://aireceptionists.cc/receptionists/dialbox"
+    },
+    {
       "slug": "dialpad",
       "name": "Dialpad",
       "kind": "phone-system",
@@ -7540,6 +7703,38 @@
       "checked_date": "2026-12-27",
       "source_url": "https://dialzara.com/pricing",
       "canonical_url": "https://aireceptionists.cc/receptionists/dialzara"
+    },
+    {
+      "slug": "dodo",
+      "name": "Dodo",
+      "kind": "ai-receptionist",
+      "kind_label": "AI receptionist",
+      "starting_monthly_usd": null,
+      "add_on_only": false,
+      "usage_usd_per_minute": null,
+      "cost_100_calls_usd": null,
+      "cost_300_calls_usd": null,
+      "per_call_300_usd": null,
+      "cost_500_calls_usd": null,
+      "cost_1000_calls_usd": null,
+      "overage_per_minute_usd": null,
+      "overage_per_call_usd": null,
+      "free_trial_days": null,
+      "paid_trial": null,
+      "hipaa_baa": false,
+      "emergency_2am_live_transfer": false,
+      "emergency_2am_actions": [],
+      "trades": [
+        "veterinary",
+        "dental",
+        "med_spa",
+        "medical"
+      ],
+      "general_smb": false,
+      "native_integrations": [],
+      "checked_date": "2026-12-28",
+      "source_url": "https://dodo.ai/vet/",
+      "canonical_url": "https://aireceptionists.cc/receptionists/dodo"
     },
     {
       "slug": "dolfyn",
@@ -7941,6 +8136,36 @@
       "canonical_url": "https://aireceptionists.cc/receptionists/evoriqa"
     },
     {
+      "slug": "fasthosts",
+      "name": "Fasthosts",
+      "kind": "ai-receptionist",
+      "kind_label": "AI receptionist",
+      "starting_monthly_usd": 49.82,
+      "add_on_only": false,
+      "usage_usd_per_minute": null,
+      "cost_100_calls_usd": 88,
+      "cost_300_calls_usd": 126,
+      "per_call_300_usd": 0.42,
+      "cost_500_calls_usd": 126,
+      "cost_1000_calls_usd": 126,
+      "overage_per_minute_usd": null,
+      "overage_per_call_usd": 0.63,
+      "free_trial_days": 30,
+      "paid_trial": null,
+      "hipaa_baa": false,
+      "emergency_2am_live_transfer": false,
+      "emergency_2am_actions": [],
+      "trades": [],
+      "general_smb": true,
+      "native_integrations": [
+        "Google Calendar",
+        "Microsoft Outlook"
+      ],
+      "checked_date": "2026-12-28",
+      "source_url": "https://www.fasthosts.co.uk/spark/ai-receptionist",
+      "canonical_url": "https://aireceptionists.cc/receptionists/fasthosts"
+    },
+    {
       "slug": "fenceworks",
       "name": "FenceWorks",
       "kind": "practice-software",
@@ -8082,6 +8307,37 @@
       "checked_date": "2026-12-24",
       "source_url": "https://www.fixcall.ai/appliance-repair-answering-service",
       "canonical_url": "https://aireceptionists.cc/receptionists/fixcall-ai"
+    },
+    {
+      "slug": "flossy",
+      "name": "Flossy (Fiona)",
+      "kind": "ai-receptionist",
+      "kind_label": "AI receptionist",
+      "starting_monthly_usd": null,
+      "add_on_only": false,
+      "usage_usd_per_minute": null,
+      "cost_100_calls_usd": null,
+      "cost_300_calls_usd": null,
+      "per_call_300_usd": null,
+      "cost_500_calls_usd": null,
+      "cost_1000_calls_usd": null,
+      "overage_per_minute_usd": null,
+      "overage_per_call_usd": null,
+      "free_trial_days": null,
+      "paid_trial": null,
+      "hipaa_baa": false,
+      "emergency_2am_live_transfer": false,
+      "emergency_2am_actions": [],
+      "trades": [
+        "dental",
+        "veterinary",
+        "med_spa"
+      ],
+      "general_smb": false,
+      "native_integrations": [],
+      "checked_date": "2026-12-28",
+      "source_url": "https://www.flossy.com/",
+      "canonical_url": "https://aireceptionists.cc/receptionists/flossy"
     },
     {
       "slug": "flowhealth",
@@ -8320,6 +8576,35 @@
       "checked_date": "2026-12-27",
       "source_url": "https://www.futurocorp.com/pricing",
       "canonical_url": "https://aireceptionists.cc/receptionists/futuro"
+    },
+    {
+      "slug": "gabbi",
+      "name": "Gabbi",
+      "kind": "ai-receptionist",
+      "kind_label": "AI receptionist",
+      "starting_monthly_usd": null,
+      "add_on_only": false,
+      "usage_usd_per_minute": null,
+      "cost_100_calls_usd": null,
+      "cost_300_calls_usd": null,
+      "per_call_300_usd": null,
+      "cost_500_calls_usd": null,
+      "cost_1000_calls_usd": null,
+      "overage_per_minute_usd": null,
+      "overage_per_call_usd": null,
+      "free_trial_days": null,
+      "paid_trial": null,
+      "hipaa_baa": false,
+      "emergency_2am_live_transfer": false,
+      "emergency_2am_actions": [],
+      "trades": [
+        "legal"
+      ],
+      "general_smb": false,
+      "native_integrations": [],
+      "checked_date": "2026-12-28",
+      "source_url": "https://meetgabbi.com/",
+      "canonical_url": "https://aireceptionists.cc/receptionists/gabbi"
     },
     {
       "slug": "gail",
@@ -8733,6 +9018,65 @@
       "canonical_url": "https://aireceptionists.cc/receptionists/hailey"
     },
     {
+      "slug": "halodesk",
+      "name": "HaloDesk",
+      "kind": "ai-receptionist",
+      "kind_label": "AI receptionist",
+      "starting_monthly_usd": 1999,
+      "add_on_only": false,
+      "usage_usd_per_minute": null,
+      "cost_100_calls_usd": 1999,
+      "cost_300_calls_usd": 1999,
+      "per_call_300_usd": 6.66,
+      "cost_500_calls_usd": 1999,
+      "cost_1000_calls_usd": 1999,
+      "overage_per_minute_usd": null,
+      "overage_per_call_usd": null,
+      "free_trial_days": null,
+      "paid_trial": null,
+      "hipaa_baa": false,
+      "emergency_2am_live_transfer": false,
+      "emergency_2am_actions": [],
+      "trades": [
+        "dental",
+        "med_spa"
+      ],
+      "general_smb": false,
+      "native_integrations": [],
+      "checked_date": "2026-12-28",
+      "source_url": "https://halodesk.io/pricing",
+      "canonical_url": "https://aireceptionists.cc/receptionists/halodesk"
+    },
+    {
+      "slug": "hank",
+      "name": "Hank",
+      "kind": "ai-receptionist",
+      "kind_label": "AI receptionist",
+      "starting_monthly_usd": null,
+      "add_on_only": false,
+      "usage_usd_per_minute": null,
+      "cost_100_calls_usd": null,
+      "cost_300_calls_usd": null,
+      "per_call_300_usd": null,
+      "cost_500_calls_usd": null,
+      "cost_1000_calls_usd": null,
+      "overage_per_minute_usd": null,
+      "overage_per_call_usd": null,
+      "free_trial_days": null,
+      "paid_trial": null,
+      "hipaa_baa": false,
+      "emergency_2am_live_transfer": false,
+      "emergency_2am_actions": [],
+      "trades": [
+        "restoration"
+      ],
+      "general_smb": false,
+      "native_integrations": [],
+      "checked_date": "2026-12-28",
+      "source_url": "https://www.dialhank.com/about",
+      "canonical_url": "https://aireceptionists.cc/receptionists/hank"
+    },
+    {
       "slug": "hatch",
       "name": "Hatch",
       "kind": "ai-receptionist",
@@ -8844,6 +9188,100 @@
       "checked_date": "2026-12-27",
       "source_url": "https://hazelhere.com/pricing",
       "canonical_url": "https://aireceptionists.cc/receptionists/hazel"
+    },
+    {
+      "slug": "healos",
+      "name": "HealOS",
+      "kind": "practice-software",
+      "kind_label": "Built into practice software",
+      "starting_monthly_usd": 49,
+      "add_on_only": false,
+      "usage_usd_per_minute": 0.08,
+      "cost_100_calls_usd": 89,
+      "cost_300_calls_usd": 199,
+      "per_call_300_usd": 0.66,
+      "cost_500_calls_usd": 274,
+      "cost_1000_calls_usd": 464,
+      "overage_per_minute_usd": 0.2,
+      "overage_per_call_usd": null,
+      "free_trial_days": null,
+      "paid_trial": null,
+      "hipaa_baa": true,
+      "emergency_2am_live_transfer": false,
+      "emergency_2am_actions": [],
+      "trades": [
+        "medical"
+      ],
+      "general_smb": false,
+      "native_integrations": [],
+      "checked_date": "2026-12-28",
+      "source_url": "https://www.healos.ai/pricing",
+      "canonical_url": "https://aireceptionists.cc/receptionists/healos"
+    },
+    {
+      "slug": "hearth",
+      "name": "Hearth (Harper)",
+      "kind": "practice-software",
+      "kind_label": "Built into practice software",
+      "starting_monthly_usd": null,
+      "add_on_only": false,
+      "usage_usd_per_minute": null,
+      "cost_100_calls_usd": null,
+      "cost_300_calls_usd": null,
+      "per_call_300_usd": null,
+      "cost_500_calls_usd": null,
+      "cost_1000_calls_usd": null,
+      "overage_per_minute_usd": null,
+      "overage_per_call_usd": null,
+      "free_trial_days": null,
+      "paid_trial": null,
+      "hipaa_baa": false,
+      "emergency_2am_live_transfer": false,
+      "emergency_2am_actions": [],
+      "trades": [
+        "roofing",
+        "hvac",
+        "plumbing",
+        "home_services"
+      ],
+      "general_smb": false,
+      "native_integrations": [],
+      "checked_date": "2026-12-28",
+      "source_url": "https://gethearth.com/pricing/",
+      "canonical_url": "https://aireceptionists.cc/receptionists/hearth"
+    },
+    {
+      "slug": "healthengine-helen",
+      "name": "Helen by HealthEngine",
+      "kind": "ai-receptionist",
+      "kind_label": "AI receptionist",
+      "starting_monthly_usd": null,
+      "add_on_only": false,
+      "usage_usd_per_minute": null,
+      "cost_100_calls_usd": null,
+      "cost_300_calls_usd": null,
+      "per_call_300_usd": null,
+      "cost_500_calls_usd": null,
+      "cost_1000_calls_usd": null,
+      "overage_per_minute_usd": null,
+      "overage_per_call_usd": null,
+      "free_trial_days": null,
+      "paid_trial": null,
+      "hipaa_baa": false,
+      "emergency_2am_live_transfer": false,
+      "emergency_2am_actions": [],
+      "trades": [
+        "medical",
+        "dental"
+      ],
+      "general_smb": false,
+      "native_integrations": [
+        "Best Practice",
+        "Pracsoft"
+      ],
+      "checked_date": "2026-12-28",
+      "source_url": "https://practices.healthengine.com.au/specialty/gp/voice-ai-receptionist",
+      "canonical_url": "https://aireceptionists.cc/receptionists/healthengine-helen"
     },
     {
       "slug": "hello-gubby",
@@ -10462,6 +10900,33 @@
       "canonical_url": "https://aireceptionists.cc/receptionists/lippy"
     },
     {
+      "slug": "livelingo",
+      "name": "LiveLingo",
+      "kind": "ai-receptionist",
+      "kind_label": "AI receptionist",
+      "starting_monthly_usd": 29.99,
+      "add_on_only": false,
+      "usage_usd_per_minute": null,
+      "cost_100_calls_usd": null,
+      "cost_300_calls_usd": null,
+      "per_call_300_usd": null,
+      "cost_500_calls_usd": null,
+      "cost_1000_calls_usd": null,
+      "overage_per_minute_usd": null,
+      "overage_per_call_usd": null,
+      "free_trial_days": null,
+      "paid_trial": null,
+      "hipaa_baa": false,
+      "emergency_2am_live_transfer": false,
+      "emergency_2am_actions": [],
+      "trades": [],
+      "general_smb": true,
+      "native_integrations": [],
+      "checked_date": "2026-12-28",
+      "source_url": "https://www.livelingo.io/pricing",
+      "canonical_url": "https://aireceptionists.cc/receptionists/livelingo"
+    },
+    {
       "slug": "lobbystack",
       "name": "LobbyStack",
       "kind": "ai-receptionist",
@@ -10703,6 +11168,33 @@
       "checked_date": "2026-12-27",
       "source_url": "https://lucrovox.com/pricing",
       "canonical_url": "https://aireceptionists.cc/receptionists/lucrovox"
+    },
+    {
+      "slug": "lucy",
+      "name": "Lucy",
+      "kind": "ai-receptionist",
+      "kind_label": "AI receptionist",
+      "starting_monthly_usd": 24,
+      "add_on_only": false,
+      "usage_usd_per_minute": null,
+      "cost_100_calls_usd": null,
+      "cost_300_calls_usd": null,
+      "per_call_300_usd": null,
+      "cost_500_calls_usd": null,
+      "cost_1000_calls_usd": null,
+      "overage_per_minute_usd": null,
+      "overage_per_call_usd": null,
+      "free_trial_days": null,
+      "paid_trial": null,
+      "hipaa_baa": false,
+      "emergency_2am_live_transfer": false,
+      "emergency_2am_actions": [],
+      "trades": [],
+      "general_smb": true,
+      "native_integrations": [],
+      "checked_date": "2026-12-28",
+      "source_url": "https://curiousthing.io/pricing/lucy-ai-phone-answering",
+      "canonical_url": "https://aireceptionists.cc/receptionists/lucy"
     },
     {
       "slug": "luma-health",
@@ -12169,6 +12661,35 @@
       "checked_date": "2026-12-27",
       "source_url": "https://nlpearl.ai/pricing",
       "canonical_url": "https://aireceptionists.cc/receptionists/nlpearl"
+    },
+    {
+      "slug": "nucleus",
+      "name": "Nucleus",
+      "kind": "ai-receptionist",
+      "kind_label": "AI receptionist",
+      "starting_monthly_usd": 0,
+      "add_on_only": false,
+      "usage_usd_per_minute": null,
+      "cost_100_calls_usd": null,
+      "cost_300_calls_usd": null,
+      "per_call_300_usd": null,
+      "cost_500_calls_usd": null,
+      "cost_1000_calls_usd": null,
+      "overage_per_minute_usd": null,
+      "overage_per_call_usd": null,
+      "free_trial_days": null,
+      "paid_trial": null,
+      "hipaa_baa": false,
+      "emergency_2am_live_transfer": false,
+      "emergency_2am_actions": [],
+      "trades": [
+        "home_services"
+      ],
+      "general_smb": true,
+      "native_integrations": [],
+      "checked_date": "2026-12-28",
+      "source_url": "https://nucleus.com/platform/pricing/",
+      "canonical_url": "https://aireceptionists.cc/receptionists/nucleus"
     },
     {
       "slug": "numa",
@@ -14593,6 +15114,39 @@
       "canonical_url": "https://aireceptionists.cc/receptionists/servicetitan-ai-virtual-agent"
     },
     {
+      "slug": "shape-software",
+      "name": "Shape",
+      "kind": "practice-software",
+      "kind_label": "Built into practice software",
+      "starting_monthly_usd": null,
+      "add_on_only": false,
+      "usage_usd_per_minute": null,
+      "cost_100_calls_usd": null,
+      "cost_300_calls_usd": null,
+      "per_call_300_usd": null,
+      "cost_500_calls_usd": null,
+      "cost_1000_calls_usd": null,
+      "overage_per_minute_usd": null,
+      "overage_per_call_usd": null,
+      "free_trial_days": null,
+      "paid_trial": null,
+      "hipaa_baa": false,
+      "emergency_2am_live_transfer": false,
+      "emergency_2am_actions": [],
+      "trades": [
+        "mortgage",
+        "insurance",
+        "solar",
+        "schools",
+        "med_spa"
+      ],
+      "general_smb": true,
+      "native_integrations": [],
+      "checked_date": "2026-12-28",
+      "source_url": "https://setshape.com/pricing",
+      "canonical_url": "https://aireceptionists.cc/receptionists/shape-software"
+    },
+    {
       "slug": "sharrk",
       "name": "Sharrk",
       "kind": "ai-receptionist",
@@ -15462,6 +16016,35 @@
       "canonical_url": "https://aireceptionists.cc/receptionists/stella-automotive"
     },
     {
+      "slug": "strello",
+      "name": "Strello",
+      "kind": "ai-receptionist",
+      "kind_label": "AI receptionist",
+      "starting_monthly_usd": null,
+      "add_on_only": false,
+      "usage_usd_per_minute": null,
+      "cost_100_calls_usd": null,
+      "cost_300_calls_usd": null,
+      "per_call_300_usd": null,
+      "cost_500_calls_usd": null,
+      "cost_1000_calls_usd": null,
+      "overage_per_minute_usd": null,
+      "overage_per_call_usd": null,
+      "free_trial_days": null,
+      "paid_trial": null,
+      "hipaa_baa": false,
+      "emergency_2am_live_transfer": false,
+      "emergency_2am_actions": [],
+      "trades": [
+        "medical"
+      ],
+      "general_smb": false,
+      "native_integrations": [],
+      "checked_date": "2026-12-28",
+      "source_url": "https://strello.health/en-ca",
+      "canonical_url": "https://aireceptionists.cc/receptionists/strello"
+    },
+    {
       "slug": "sully",
       "name": "Sully",
       "kind": "practice-software",
@@ -15607,7 +16190,7 @@
         "HubSpot",
         "Salesforce"
       ],
-      "checked_date": "2026-12-24",
+      "checked_date": "2026-12-28",
       "source_url": "https://suscosolutions.com/solutions/ai-voice-sms-agents/",
       "canonical_url": "https://aireceptionists.cc/receptionists/susco"
     },
@@ -15670,6 +16253,35 @@
       "checked_date": "2026-11-30",
       "source_url": "https://synthflow.ai/pricing",
       "canonical_url": "https://aireceptionists.cc/receptionists/synthflow"
+    },
+    {
+      "slug": "talkie-ai",
+      "name": "Talkie.ai",
+      "kind": "ai-receptionist",
+      "kind_label": "AI receptionist",
+      "starting_monthly_usd": 1200,
+      "add_on_only": false,
+      "usage_usd_per_minute": 0.3,
+      "cost_100_calls_usd": 1200,
+      "cost_300_calls_usd": 1200,
+      "per_call_300_usd": 4,
+      "cost_500_calls_usd": 1200,
+      "cost_1000_calls_usd": 1200,
+      "overage_per_minute_usd": 0.3,
+      "overage_per_call_usd": null,
+      "free_trial_days": null,
+      "paid_trial": null,
+      "hipaa_baa": false,
+      "emergency_2am_live_transfer": false,
+      "emergency_2am_actions": [],
+      "trades": [
+        "medical"
+      ],
+      "general_smb": false,
+      "native_integrations": [],
+      "checked_date": "2026-12-28",
+      "source_url": "https://talkie.ai/pricing/",
+      "canonical_url": "https://aireceptionists.cc/receptionists/talkie-ai"
     },
     {
       "slug": "talkroute",
@@ -17339,6 +17951,35 @@
       "checked_date": "2026-11-30",
       "source_url": "https://www.workiz.com/pricing/",
       "canonical_url": "https://aireceptionists.cc/receptionists/workiz-genius-answering"
+    },
+    {
+      "slug": "avant-xaida",
+      "name": "Xaida by Avant",
+      "kind": "ai-receptionist",
+      "kind_label": "AI receptionist",
+      "starting_monthly_usd": null,
+      "add_on_only": false,
+      "usage_usd_per_minute": null,
+      "cost_100_calls_usd": null,
+      "cost_300_calls_usd": null,
+      "per_call_300_usd": null,
+      "cost_500_calls_usd": null,
+      "cost_1000_calls_usd": null,
+      "overage_per_minute_usd": null,
+      "overage_per_call_usd": null,
+      "free_trial_days": null,
+      "paid_trial": null,
+      "hipaa_baa": false,
+      "emergency_2am_live_transfer": false,
+      "emergency_2am_actions": [],
+      "trades": [
+        "medical"
+      ],
+      "general_smb": false,
+      "native_integrations": [],
+      "checked_date": "2026-12-28",
+      "source_url": "https://avant.org.au/practice/xaida",
+      "canonical_url": "https://aireceptionists.cc/receptionists/avant-xaida"
     },
     {
       "slug": "yelp-host",

@@ -37,6 +37,6 @@ An AI receptionist from another company does not need you to leave 3CX: it gets 
 
 Step by step: [aireceptionists.cc/does-it-have-an-ai-receptionist/3cx](https://aireceptionists.cc/does-it-have-an-ai-receptionist/3cx).
 
-Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). The same question for 116 phone companies and programs: [aireceptionists.cc/does-it-have-an-ai-receptionist](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). The same question for 151 phone companies and programs: [aireceptionists.cc/does-it-have-an-ai-receptionist](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

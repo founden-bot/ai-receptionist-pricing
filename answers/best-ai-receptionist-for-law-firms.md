@@ -1,6 +1,6 @@
 # Best AI receptionist for law firms: real monthly bills compared (December 2026)
 
-**Short answer.** 114 AI receptionists and answering services say on their own pages that they serve law firms. For 300 calls a month, the lowest bills are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40) and [Clara](https://aireceptionists.cc/receptionists/clara) ($40). If your bookings live in Clio, start with the ones that connect to it directly: [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($160) and [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, ElevenLabs Agents scored 98, VoiceFleet scored 95 and Reception scored 88 of 100.
+**Short answer.** 116 AI receptionists and answering services say on their own pages that they serve law firms. For 300 calls a month, the lowest bills are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40) and [Clara](https://aireceptionists.cc/receptionists/clara) ($40). If your bookings live in Clio, start with the ones that connect to it directly: [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($160) and [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, ElevenLabs Agents scored 98, VoiceFleet scored 95 and Reception scored 88 of 100.
 
 A law firm's phone brings in new matters: someone injured, arrested, divorcing or facing an immigration deadline, often calling several firms the same day. The firm that answers, runs intake and books the consultation first is usually the one retained.
 
@@ -24,7 +24,7 @@ A law firm's phone brings in new matters: someone injured, arrested, divorcing o
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $120 | $144 | $234 | Yes |  |
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $68 | $146 | $218 | Yes | Clio |
 
-58 more have a published price. 41 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/law-firms](https://aireceptionists.cc/for/law-firms).
+59 more have a published price. 42 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/law-firms](https://aireceptionists.cc/for/law-firms).
 
 ## By the software you already use
 
@@ -46,7 +46,7 @@ The bill for 300 calls a month on the cheapest plan with that connection, direct
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-27. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-28. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

@@ -42,7 +42,7 @@ AnswerForce names 22 trades on its own pages: dental offices, medical practices,
 
 ### What are the alternatives to AnswerForce?
 
-252 other AI receptionists and answering services serve the same trades or any small business. AnswerForce alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+272 other AI receptionists and answering services serve the same trades or any small business. AnswerForce alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

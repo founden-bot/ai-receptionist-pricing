@@ -38,7 +38,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Does RingCentral have an AI receptionist?
 
-Yes: AI Receptionist (AIR). It answers around the clock, books appointments and sends the caller to the right person. You can also buy it for a phone line that is not RingCentral's. Price: from $39 a month on top of a RingEX phone plan, or $49 on its own. Both include 100 minutes, then $0.50 a minute. [The same answer for 116 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: AI Receptionist (AIR). It answers around the clock, books appointments and sends the caller to the right person. You can also buy it for a phone line that is not RingCentral's. Price: from $39 a month on top of a RingEX phone plan, or $49 on its own. Both include 100 minutes, then $0.50 a minute. [The same answer for 151 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does RingCentral AI Receptionist cost a year?
 
@@ -50,7 +50,7 @@ Its app has 4.8 of 5 from 79,764 ratings on Apple's App Store. Of the 200 writte
 
 ### Is RingCentral AI Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of RingCentral AI Receptionist that costs least at that volume comes to $449 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 12 cost less (the lowest, Allo AI Receptionist, $90) 1 the same, and 1 cost more. Across every kind of product for the same trades, 102 of 128 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than RingCentral AI Receptionist](https://aireceptionists.cc/receptionists/ringcentral/alternatives).
+At 300 calls a month of about 3 minutes, the plan of RingCentral AI Receptionist that costs least at that volume comes to $449 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 12 cost less (the lowest, Allo AI Receptionist, $90) 1 the same, and 1 cost more. Across every kind of product for the same trades, 105 of 132 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than RingCentral AI Receptionist](https://aireceptionists.cc/receptionists/ringcentral/alternatives).
 
 ### Is RingCentral AI Receptionist or Aira cheaper?
 
@@ -90,7 +90,7 @@ RingCentral AI Receptionist names 7 trades on its own pages: medical practices, 
 
 ### What are the alternatives to RingCentral AI Receptionist?
 
-217 other AI receptionists and answering services serve the same trades or any small business. RingCentral AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+233 other AI receptionists and answering services serve the same trades or any small business. RingCentral AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

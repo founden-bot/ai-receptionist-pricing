@@ -47,7 +47,7 @@ Merrows' lowest published plan, Starter with Voice add-on, is $148 a month, or $
 
 ### Is Merrows cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Merrows that costs least at that volume comes to $440.95 a month on its published prices. Of the 80 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 71 cost less (the lowest, Caddy, $19.99) and 9 cost more. Across every kind of product for the same trades, 103 of 126 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Merrows](https://aireceptionists.cc/receptionists/merrows/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Merrows that costs least at that volume comes to $440.95 a month on its published prices. Of the 82 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 73 cost less (the lowest, Caddy, $19.99) and 9 cost more. Across every kind of product for the same trades, 105 of 128 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Merrows](https://aireceptionists.cc/receptionists/merrows/alternatives).
 
 ### Is Merrows or AI Phone 360 cheaper?
 
@@ -83,7 +83,7 @@ Merrows names 2 trades on its own pages: auto repair shops and restaurants.
 
 ### What are the alternatives to Merrows?
 
-194 other AI receptionists and answering services serve the same trades. Merrows alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+202 other AI receptionists and answering services serve the same trades. Merrows alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

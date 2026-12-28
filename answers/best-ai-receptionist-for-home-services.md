@@ -1,6 +1,6 @@
 # Best AI receptionist for home service businesses: real monthly bills compared (December 2026)
 
-**Short answer.** 125 AI receptionists and answering services say on their own pages that they serve home service businesses. For 300 calls a month, the lowest bills are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40) and [Clara](https://aireceptionists.cc/receptionists/clara) ($40). If your bookings live in Housecall Pro, start with the ones that connect to it directly: [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146) and [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, OrangeChat scored 95, VoiceFleet scored 95 and Reception scored 88 of 100.
+**Short answer.** 128 AI receptionists and answering services say on their own pages that they serve home service businesses. For 300 calls a month, the lowest bills are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40) and [Clara](https://aireceptionists.cc/receptionists/clara) ($40). If your bookings live in Housecall Pro, start with the ones that connect to it directly: [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146) and [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, OrangeChat scored 95, VoiceFleet scored 95 and Reception scored 88 of 100.
 
 A home service company that runs more than one kind of job gets calls that need sorting before they need answering: a no-heat emergency, a quote for a new install, a maintenance-plan visit to move, a question about last week's invoice. The receptionist has to tell them apart, price each from its own list and put each on the right technician's calendar, because the homeowner hires the first business that answers.
 
@@ -24,7 +24,7 @@ A home service company that runs more than one kind of job gets calls that need 
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $68 | $146 | $218 | Yes | Housecall Pro |
 | [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $74 | $149 | $349 | Yes | Housecall Pro, Workiz, Service Fusion |
 
-59 more have a published price. 51 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/home-services](https://aireceptionists.cc/for/home-services).
+59 more have a published price. 54 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/home-services](https://aireceptionists.cc/for/home-services).
 
 ## By the software you already use
 
@@ -47,7 +47,7 @@ The bill for 300 calls a month on the cheapest plan with that connection, direct
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-27. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-28. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

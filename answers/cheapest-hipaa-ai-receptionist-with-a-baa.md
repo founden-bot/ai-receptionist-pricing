@@ -1,6 +1,6 @@
 # What is the cheapest AI receptionist that signs a HIPAA BAA? (December 2026)
 
-**Short answer.** For 300 calls a month, [Balaay](https://aireceptionists.cc/receptionists/balaay) ($79), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($140) have the lowest bills on a plan that comes with a signed Business Associate Agreement (BAA). 44 with a published price say on their own pages that they sign one.
+**Short answer.** For 300 calls a month, [Balaay](https://aireceptionists.cc/receptionists/balaay) ($79), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($140) have the lowest bills on a plan that comes with a signed Business Associate Agreement (BAA). 45 with a published price say on their own pages that they sign one.
 
 "HIPAA compliant" on a home page is not enough for a clinic: the agreement has to be signed, and at some companies it comes only with a dearer plan. Every bill below is for a plan that includes it.
 
@@ -15,6 +15,7 @@
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $64 | $154 | $289 |
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $82 | $160 | $232 |
 | [dolfyn](https://aireceptionists.cc/receptionists/dolfyn) | $179 | $179 | $179 |
+| [HealOS](https://aireceptionists.cc/receptionists/healos) | $89 | $199 | $319 |
 | [SpeechSage](https://aireceptionists.cc/receptionists/speechsage) | $199 | $199 | $270 |
 | [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | $200 | $200 |
 | [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) | $159 | $239 | $559 |
@@ -30,7 +31,6 @@
 | [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | $149 | $299 | $579 |
 | [Hailey](https://aireceptionists.cc/receptionists/hailey) | $199 | $299 | $524 |
 | [Stable](https://aireceptionists.cc/receptionists/stable) | $99 | $299 | Not stated |
-| [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $135 | $349 | $629 |
 
 A bill is the plan plus the extra minutes or calls it would charge, at 3 minutes a call, on the cheapest plan for that month. Taxes and setup fees are not in it. Nobody pays for a place: the order is the bill. What each one's page says about the agreement: [aireceptionists.cc/hipaa](https://aireceptionists.cc/hipaa).
 

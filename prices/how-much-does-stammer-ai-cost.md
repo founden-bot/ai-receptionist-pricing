@@ -44,7 +44,7 @@ No, it got cheaper. Its lowest price was $197 a month (plus $0.11 a minute) on M
 
 ### Is Stammer.ai cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Stammer.ai that costs least at that volume comes to $134.80 a month on its published prices. Of the 15 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 6 cost less (the lowest, Retell AI, $63) and 9 cost more. Across every kind of product for the same trades, 24 of 126 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Stammer.ai](https://aireceptionists.cc/receptionists/stammer-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Stammer.ai that costs least at that volume comes to $134.80 a month on its published prices. Of the 15 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 6 cost less (the lowest, Retell AI, $63) and 9 cost more. Across every kind of product for the same trades, 25 of 128 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Stammer.ai](https://aireceptionists.cc/receptionists/stammer-ai/alternatives).
 
 ### Is Stammer.ai or Autocalls cheaper?
 
@@ -72,7 +72,7 @@ Stammer.ai names one trade on its own pages: home service businesses. It also se
 
 ### What are the alternatives to Stammer.ai?
 
-195 other AI receptionists and answering services serve the same trades or any small business. Stammer.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+204 other AI receptionists and answering services serve the same trades or any small business. Stammer.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

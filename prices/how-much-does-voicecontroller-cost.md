@@ -47,7 +47,7 @@ VoiceController's lowest published plan, Starter, is $89 a month on an annual pl
 
 ### Is VoiceController cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of VoiceController that costs least at that volume comes to $359 a month on its published prices. Of the 86 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 65 cost less (the lowest, Caddy, $19.99) 1 the same, and 20 cost more. Across every kind of product for the same trades, 97 of 133 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VoiceController](https://aireceptionists.cc/receptionists/voicecontroller/alternatives).
+At 300 calls a month of about 3 minutes, the plan of VoiceController that costs least at that volume comes to $359 a month on its published prices. Of the 88 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 66 cost less (the lowest, Caddy, $19.99) 1 the same, and 21 cost more. Across every kind of product for the same trades, 98 of 135 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VoiceController](https://aireceptionists.cc/receptionists/voicecontroller/alternatives).
 
 ### Is VoiceController or Dialzara cheaper?
 
@@ -79,7 +79,7 @@ VoiceController names 6 trades on its own pages: HVAC contractors, plumbers, tow
 
 ### What are the alternatives to VoiceController?
 
-215 other AI receptionists and answering services serve the same trades. VoiceController alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+224 other AI receptionists and answering services serve the same trades. VoiceController alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

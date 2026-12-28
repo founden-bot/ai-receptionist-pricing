@@ -1,6 +1,6 @@
 # Best AI receptionist for medical practices: real monthly bills compared (December 2026)
 
-**Short answer.** 127 AI receptionists and answering services say on their own pages that they serve medical practices. For 300 calls a month, the lowest bills on a plan with a signed HIPAA agreement (BAA) are [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($140) and [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) ($144). If your bookings live in athenahealth, start with the ones that connect to it directly: [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($140), [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) ($298) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389). If a caller must be able to reach a person outside your team, look at [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299), [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) ($530) and [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) ($1,185). On our identical test call, ElevenLabs Agents scored 98, OrangeChat scored 95 and CallSphere scored 75 of 100.
+**Short answer.** 135 AI receptionists and answering services say on their own pages that they serve medical practices. For 300 calls a month, the lowest bills on a plan with a signed HIPAA agreement (BAA) are [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($140) and [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) ($144). If your bookings live in athenahealth, start with the ones that connect to it directly: [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($140), [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) ($298) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389). If a caller must be able to reach a person outside your team, look at [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299), [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) ($530) and [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) ($1,185). On our identical test call, ElevenLabs Agents scored 98, OrangeChat scored 95 and CallSphere scored 75 of 100.
 
 A clinic's phone carries appointment requests, refill and results questions, referrals and the occasional urgent call that must reach a person. Front desks lose most calls at opening time and during lunch, when every line rings at once.
 
@@ -15,6 +15,7 @@ A clinic's phone carries appointment requests, refill and results questions, ref
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $64 | $154 | $289 | Yes | SimplePractice |
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $82 | $160 | $232 | Yes |  |
 | [dolfyn](https://aireceptionists.cc/receptionists/dolfyn) | $179 | $179 | $179 | Yes |  |
+| [HealOS](https://aireceptionists.cc/receptionists/healos) | $89 | $199 | $319 | Yes |  |
 | [SpeechSage](https://aireceptionists.cc/receptionists/speechsage) | $199 | $199 | $270 | Yes |  |
 | [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) | $159 | $239 | $559 | Yes |  |
 | [Zinng](https://aireceptionists.cc/receptionists/zinng) | $249 | $249 | $249 | Yes |  |
@@ -22,9 +23,8 @@ A clinic's phone carries appointment requests, refill and results questions, ref
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $114 | $264 | $489 | Yes |  |
 | [MedPhone](https://aireceptionists.cc/receptionists/medphone) | $150 | $270 | $540 | Yes |  |
 | [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $278 | $278 | $278 | Yes |  |
-| [Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute) | $173 | $296 | $521 | Yes |  |
 
-18 more have a published price. 94 do not state a BAA or do not publish a price. All of them, with free trials and what each books into: [aireceptionists.cc/for/medical-practices](https://aireceptionists.cc/for/medical-practices).
+19 more have a published price. 101 do not state a BAA or do not publish a price. All of them, with free trials and what each books into: [aireceptionists.cc/for/medical-practices](https://aireceptionists.cc/for/medical-practices).
 
 ## By the software you already use
 
@@ -46,7 +46,7 @@ The bill for 300 calls a month on the cheapest plan with that connection and a s
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-27. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-28. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

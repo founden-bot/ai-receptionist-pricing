@@ -59,7 +59,7 @@ No, it got cheaper. Its lowest price is still $14 a month: it held 60 minutes on
 
 ### Is AI-Receptionist.com cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of AI-Receptionist.com that costs least at that volume comes to $199 a month on its published prices. Of the 89 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 35 cost less (the lowest, Caddy, $19.99) 5 the same, and 49 cost more. Across every kind of product for the same trades, 53 of 135 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AI-Receptionist.com](https://aireceptionists.cc/receptionists/ai-receptionist-com/alternatives).
+At 300 calls a month of about 3 minutes, the plan of AI-Receptionist.com that costs least at that volume comes to $199 a month on its published prices. Of the 91 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 36 cost less (the lowest, Caddy, $19.99) 5 the same, and 50 cost more. Across every kind of product for the same trades, 54 of 137 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AI-Receptionist.com](https://aireceptionists.cc/receptionists/ai-receptionist-com/alternatives).
 
 ### Is AI-Receptionist.com or Dialzara cheaper?
 
@@ -95,7 +95,7 @@ AI-Receptionist.com names 7 trades on its own pages: plumbers, veterinary clinic
 
 ### What are the alternatives to AI-Receptionist.com?
 
-215 other AI receptionists and answering services serve the same trades or any small business. AI-Receptionist.com alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+226 other AI receptionists and answering services serve the same trades or any small business. AI-Receptionist.com alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

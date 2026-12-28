@@ -43,7 +43,7 @@ EverAnswer's lowest published plan, Lite, is $24.95 a month, or $299.40 a year. 
 
 ### Is EverAnswer cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of EverAnswer that costs least at that volume comes to $99 a month on its published prices. Of the 91 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 9 cost less (the lowest, Caddy, $19.99) 2 the same, and 80 cost more. Across every kind of product for the same trades, 13 of 143 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than EverAnswer](https://aireceptionists.cc/receptionists/everanswer/alternatives).
+At 300 calls a month of about 3 minutes, the plan of EverAnswer that costs least at that volume comes to $99 a month on its published prices. Of the 93 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 9 cost less (the lowest, Caddy, $19.99) 2 the same, and 82 cost more. Across every kind of product for the same trades, 13 of 145 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than EverAnswer](https://aireceptionists.cc/receptionists/everanswer/alternatives).
 
 ### Is EverAnswer or Upfirst cheaper?
 
@@ -75,7 +75,7 @@ EverAnswer names 27 trades on its own pages: HVAC contractors, plumbers, electri
 
 ### What are the alternatives to EverAnswer?
 
-223 other AI receptionists and answering services serve the same trades. EverAnswer alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+234 other AI receptionists and answering services serve the same trades. EverAnswer alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

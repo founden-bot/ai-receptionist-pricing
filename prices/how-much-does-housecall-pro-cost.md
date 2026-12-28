@@ -26,7 +26,7 @@ What 300 calls a month cost at Housecall Pro CSR AI cannot be worked out from it
 
 ### Does Housecall Pro have an AI receptionist?
 
-Yes: CSR AI. CSR AI answers calls and chats day or night and books the job on your Housecall Pro schedule. Price: quoted by its sales team. [The same answer for 116 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: CSR AI. CSR AI answers calls and chats day or night and books the job on your Housecall Pro schedule. Price: quoted by its sales team. [The same answer for 151 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### What do customers say about Housecall Pro CSR AI?
 
@@ -62,7 +62,7 @@ Housecall Pro CSR AI names 4 trades on its own pages: HVAC contractors, plumbers
 
 ### What are the alternatives to Housecall Pro CSR AI?
 
-199 other AI receptionists and answering services serve the same trades. Housecall Pro CSR AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+208 other AI receptionists and answering services serve the same trades. Housecall Pro CSR AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -41,7 +41,7 @@ Its app has 4.4 of 5 from 27 ratings on Apple's App Store. Of the 13 written App
 
 ### Is Answering Machine cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Answering Machine that costs least at that volume comes to $39.99 a month on its published prices. Of the 88 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 2 cost less (the lowest, Caddy, $19.99) 1 the same, and 85 cost more. Across every kind of product for the same trades, 2 of 136 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Answering Machine that costs least at that volume comes to $39.99 a month on its published prices. Of the 91 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 2 cost less (the lowest, Caddy, $19.99) 1 the same, and 88 cost more. Across every kind of product for the same trades, 2 of 140 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai/alternatives).
 
 ### Is Answering Machine or AgentZap cheaper?
 
@@ -69,7 +69,7 @@ Answering Machine names 4 trades on its own pages: medical practices, home servi
 
 ### What are the alternatives to Answering Machine?
 
-240 other AI receptionists and answering services serve the same trades or any small business. Answering Machine alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+258 other AI receptionists and answering services serve the same trades or any small business. Answering Machine alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

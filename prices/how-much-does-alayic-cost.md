@@ -42,7 +42,7 @@ Alayic's lowest published plan, Pay As You Go, is $3 a month, or $36 a year. For
 
 ### Is Alayic cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Alayic that costs least at that volume comes to $246 a month on its published prices. Of the 74 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 45 cost less (the lowest, Caddy, $19.99) and 29 cost more. Across every kind of product for the same trades, 67 of 118 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Alayic](https://aireceptionists.cc/receptionists/alayic/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Alayic that costs least at that volume comes to $246 a month on its published prices. Of the 76 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 46 cost less (the lowest, Caddy, $19.99) and 30 cost more. Across every kind of product for the same trades, 68 of 120 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Alayic](https://aireceptionists.cc/receptionists/alayic/alternatives).
 
 ### Is Alayic or AgentZap cheaper?
 
@@ -66,7 +66,7 @@ Alayic names one trade on its own pages: hotels and inns. It also sells to any s
 
 ### What are the alternatives to Alayic?
 
-179 other AI receptionists and answering services serve the same trades or any small business. Alayic alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+187 other AI receptionists and answering services serve the same trades or any small business. Alayic alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

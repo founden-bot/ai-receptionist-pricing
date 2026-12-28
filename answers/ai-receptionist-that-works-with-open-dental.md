@@ -1,6 +1,6 @@
-# AI receptionists that work with Open Dental: 33 compared by monthly bill (December 2026)
+# AI receptionists that work with Open Dental: 34 compared by monthly bill (December 2026)
 
-**Short answer.** 33 AI receptionists and answering services say on their own pages that they connect to Open Dental, 16 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Dentina](https://aireceptionists.cc/receptionists/dentina) ($299) and [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) ($350), each on a plan that includes the connection. For a US clinic, on a plan that also comes with a signed HIPAA agreement (BAA), they start at $140 a month ([Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo)).
+**Short answer.** 34 AI receptionists and answering services say on their own pages that they connect to Open Dental, 16 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Dentina](https://aireceptionists.cc/receptionists/dentina) ($299) and [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) ($350), each on a plan that includes the connection. For a US clinic, on a plan that also comes with a signed HIPAA agreement (BAA), they start at $140 a month ([Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo)).
 
 ## What each says about Open Dental
 
@@ -23,7 +23,7 @@
 | [Rondah](https://aireceptionists.cc/receptionists/rondah) | Quote only | Direct | "Our integrations directory lists ABELDent, athenahealth, CareStack, Cloud 9, Curve, Denticon, Dentitek, Dentrix, Dentrix Ascend, Dentrix Enterprise, Dolphin, Eaglesoft, O" ([source](https://www.rondah.ai/pricing)) |
 | [Yobi](https://aireceptionists.cc/receptionists/yobi) | Quote only | Direct | "For practices running Open Dental, Kate has direct access to your schedule." ([source](https://yobi.com/integrations/)) |
 
-Also: Arini (API), LumiTalk (API), TensorLinks AI (API), VoiceFleet (API), AutoRev, GetHelpdesk.AI, Hailey, Jodie, KickCall, NeverClosed.AI, Newo.ai, OralAI, Retell AI, Savvy Agents, SEEB AI, VoxHealth and Weave.
+Also: Arini (API), LumiTalk (API), TensorLinks AI (API), VoiceFleet (API), AutoRev, GetHelpdesk.AI, Hailey, HealOS, Jodie, KickCall, NeverClosed.AI, Newo.ai, OralAI, Retell AI, Savvy Agents, SEEB AI, VoxHealth and Weave.
 
 ## Before you pay
 
@@ -33,7 +33,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/open-dental](
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-27. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-28. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

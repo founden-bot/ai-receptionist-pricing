@@ -45,7 +45,7 @@ Conduit AI names 2 trades on its own pages: hotels and inns and property manager
 
 ### What are the alternatives to Conduit AI?
 
-188 other AI receptionists and answering services serve the same trades. Conduit AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+196 other AI receptionists and answering services serve the same trades. Conduit AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

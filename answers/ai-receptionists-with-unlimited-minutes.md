@@ -1,12 +1,18 @@
 # Which AI receptionists have unlimited minutes or calls at a flat price? (December 2026)
 
-**Short answer.** 13 sell a plan they call unlimited or flat. The lowest priced are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($19.99 a month), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($29.99 a month) and [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39 a month). Most "unlimited" plans still have a fair-use limit in their terms, so read the line on what stops it before you buy.
+**Short answer.** 15 sell a plan they call unlimited or flat. The lowest priced are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($19.99 a month), [Nucleus](https://aireceptionists.cc/receptionists/nucleus) ($20 a month) and [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($29.99 a month). Most "unlimited" plans still have a fair-use limit in their terms, so read the line on what stops it before you buy.
 
 ## Caddy: $19.99 a month
 
 **What is unlimited:** AI answering "with no caps on minutes".
 
 **What stops it:** Its price page says there are no caps on minutes. Terms Section 8.5 says "Plan limits are stated, not unlimited" and counts 1,000 minutes per seat per month, one call at a time. Over that in two billing cycles in a row, Caddy can require a bigger plan, or end the service on 14 days' notice; it says it will not bill more without your agreement. ([source](https://www.caddy.com/terms), read December 27, 2026). Its plans: [Caddy](https://aireceptionists.cc/receptionists/caddy).
+
+## Nucleus: $20 a month
+
+**What is unlimited:** Unlimited usage.
+
+**What stops it:** Both the free plan and Premium ($20 a month) say "Unlimited usage" with "some limitations apply" beside it, and no page says which limits those are. The free plan gives you a new number and passes calls to one person; bringing your own number takes Premium. Ask what the limits are before you rely on it. ([source](https://nucleus.com/platform/pricing/), read December 28, 2026). Its plans: [Nucleus](https://aireceptionists.cc/receptionists/nucleus).
 
 ## SkipCalls: $29.99 a month
 
@@ -61,6 +67,12 @@
 **What is unlimited:** Unlimited US, Canada & Mexico calling.
 
 **What stops it:** Smarter Voice + AI ($99/mo for up to 5 users) includes unlimited US, Canada, and Mexico calling, but Agreement Section 31 restricts flat-rate plans to normal two-person business calls and bans call centers, trunking, or continuous/extensive call forwarding. Section 29 adds $0.0125 per short call (6 seconds or less) if over 15% of monthly traffic, and Section 1 bars HIPAA/FISMA use. ([source](https://www.virtualpbx.com/pricing/), read December 24, 2026). Its plans: [VirtualPBX](https://aireceptionists.cc/receptionists/virtualpbx).
+
+## Fasthosts: $126.47 a month
+
+**What is unlimited:** Unlimited calls.
+
+**What stops it:** Only the Unlimited plan, £99 a month before VAT in the UK; its £39 and £69 plans count 30 and 100 calls, then bill each call. No minimum contract, and the first month is free. Its terms let it impose usage limits later. ([source](https://www.fasthosts.co.uk/spark/ai-receptionist), read December 28, 2026). Its plans: [Fasthosts](https://aireceptionists.cc/receptionists/fasthosts).
 
 ## Beside: $199 a month
 

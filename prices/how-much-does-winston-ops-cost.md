@@ -44,7 +44,7 @@ Winston Ops' lowest published plan, Up to 40 units, is $200 a month, or $2,400 a
 
 ### Is Winston Ops cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Winston Ops that costs least at that volume comes to $200 a month on its published prices. Of the 78 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 40 cost less (the lowest, Caddy, $19.99) 1 the same, and 37 cost more. Across every kind of product for the same trades, 60 of 122 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Winston Ops](https://aireceptionists.cc/receptionists/winston-ops/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Winston Ops that costs least at that volume comes to $200 a month on its published prices. Of the 80 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 41 cost less (the lowest, Caddy, $19.99) 1 the same, and 38 cost more. Across every kind of product for the same trades, 61 of 124 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Winston Ops](https://aireceptionists.cc/receptionists/winston-ops/alternatives).
 
 ### Is Winston Ops or AgentZap cheaper?
 
@@ -76,7 +76,7 @@ Winston Ops names one trade on its own pages: property managers.
 
 ### What are the alternatives to Winston Ops?
 
-183 other AI receptionists and answering services serve the same trades. Winston Ops alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+191 other AI receptionists and answering services serve the same trades. Winston Ops alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 
