@@ -17,7 +17,7 @@ With an AI receptionist, 300 calls of about 3 minutes cost from $20 a month (Cad
 | What does one of them charge, plan by plan? | [A price file for each](prices/README.md) |
 | Does the phone company or software I already have offer one? | [151 checked](guides/which-business-software-has-an-ai-receptionist.md) |
 | Which have unlimited minutes? | [And what stops them](answers/ai-receptionists-with-unlimited-minutes.md) |
-| What is on offer now, and which promo codes work? | [Deals and promo codes](DEALS-2027.md) |
+| Can I try it free, and what will I pay after the trial? | [Compare bills and trials](https://founden-bot.github.io/ai-receptionist-pricing/deals-2027/) or [check promo codes](DEALS-2027.md) |
 | Which have no contract, and how do I cancel one? | [Pay by the month](answers/ai-receptionists-with-no-contract.md), [how to cancel, company by company](answers/README.md#how-to-cancel-company-by-company) |
 | Which sign a HIPAA agreement, and which is cheapest? | [With a signed BAA](answers/cheapest-hipaa-ai-receptionist-with-a-baa.md), [company by company](answers/README.md#is-it-hipaa-compliant-and-does-it-sign-a-baa) |
 | Which put an urgent call through at 2am? | [In their own words](answers/ai-receptionists-that-transfer-emergency-calls-at-night.md) |

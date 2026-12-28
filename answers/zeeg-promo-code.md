@@ -1,9 +1,13 @@
 # Does Zeeg have a promo code or a discount? (December 2026)
 
-**Short answer.** Yes: 10% off for life on all license plans and AI voice minutes, with code AIRECEPTIONISTS10.
+Yes. These were the offers available on December 28, 2026.
 
-Without any discount, 300 calls a month cost $157 at Zeeg. Its plans and the offer: [Zeeg](https://aireceptionists.cc/receptionists/zeeg).
+10% off for life on all license plans and AI voice minutes. Use code AIRECEPTIONISTS10. [See the discount and terms](https://aireceptionists.cc/deals#deal-vendor-zeeg).
 
-Every offer running now: [DEALS-2027.md](../DEALS-2027.md), or [aireceptionists.cc/deals](https://aireceptionists.cc/deals).
+At 300 calls a month and three minutes per call, the regular monthly bill at [Zeeg](https://aireceptionists.cc/receptionists/zeeg) is $156.5.
+
+[Compare bills and trials for another call volume](https://founden-bot.github.io/ai-receptionist-pricing/deals-2027/) or [check today's offers](https://aireceptionists.cc/deals).
+
+Some of the links are from our partners. We might earn a commission if you click one.
 
 License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.
