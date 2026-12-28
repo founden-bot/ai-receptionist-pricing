@@ -15,15 +15,15 @@
     ]
   },
   "phrase": "auto repair shop answering service",
-  "generatedOn": "2026-12-27",
+  "generatedOn": "2026-12-28",
   "readSpan": {
     "first": "2026-11-30",
-    "last": "2026-12-27"
+    "last": "2026-12-28"
   },
   "minutesPerCall": 3,
   "clinic": false,
   "baaCount": null,
-  "servingCount": 160,
+  "servingCount": 168,
   "namedCount": 68,
   "groups": [
     {
@@ -32,7 +32,7 @@
       "short": "AI receptionist",
       "basis": "named",
       "count": 48,
-      "servingCount": 108,
+      "servingCount": 113,
       "namedCount": 48,
       "at": [
         {
@@ -120,8 +120,8 @@
       "label": "AI + human receptionist services",
       "short": "AI + human",
       "basis": "serving",
-      "count": 10,
-      "servingCount": 10,
+      "count": 11,
+      "servingCount": 11,
       "namedCount": 2,
       "at": [
         {
@@ -299,7 +299,7 @@
       "short": "Add-on",
       "basis": "named",
       "count": 10,
-      "servingCount": 33,
+      "servingCount": 35,
       "namedCount": 10,
       "at": [
         {
@@ -863,6 +863,11 @@
     {
       "slug": "answernet",
       "name": "AnswerNet",
+      "kind": "AI + human receptionists"
+    },
+    {
+      "slug": "central",
+      "name": "Central",
       "kind": "AI + human receptionists"
     },
     {

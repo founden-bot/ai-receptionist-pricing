@@ -15,15 +15,15 @@
     ]
   },
   "phrase": "garage door answering service",
-  "generatedOn": "2026-12-27",
+  "generatedOn": "2026-12-28",
   "readSpan": {
     "first": "2026-11-30",
-    "last": "2026-12-27"
+    "last": "2026-12-28"
   },
   "minutesPerCall": 3,
   "clinic": false,
   "baaCount": null,
-  "servingCount": 179,
+  "servingCount": 188,
   "namedCount": 36,
   "groups": [
     {
@@ -32,7 +32,7 @@
       "short": "AI receptionist",
       "basis": "named",
       "count": 29,
-      "servingCount": 119,
+      "servingCount": 124,
       "namedCount": 29,
       "at": [
         {
@@ -120,8 +120,8 @@
       "label": "AI + human receptionist services",
       "short": "AI + human",
       "basis": "serving",
-      "count": 13,
-      "servingCount": 13,
+      "count": 14,
+      "servingCount": 14,
       "namedCount": 3,
       "at": [
         {
@@ -298,8 +298,8 @@
       "label": "AI add-ons to phone systems and practice software",
       "short": "Add-on",
       "basis": "serving",
-      "count": 38,
-      "servingCount": 38,
+      "count": 41,
+      "servingCount": 41,
       "namedCount": 2,
       "at": [
         {
@@ -436,7 +436,7 @@
     {
       "slug": "housecall-pro",
       "name": "Housecall Pro",
-      "vendors": 53
+      "vendors": 54
     },
     {
       "slug": "workiz",
@@ -934,6 +934,11 @@
       "kind": "Live answering service"
     },
     {
+      "slug": "central",
+      "name": "Central",
+      "kind": "AI + human receptionists"
+    },
+    {
       "slug": "nexa",
       "name": "Nexa Receptionists",
       "kind": "AI + human receptionists"
@@ -959,7 +964,7 @@
     "AI receptionists backed by human receptionists sit between the two: a median of $530 at 300 calls (7 priced).",
     "The lowest AI receptionist prices at 300 calls among those naming garage door companies: RingReady $39, Jodie $49, SkipCalls $50.",
     "93% of the 29 AI receptionists naming garage door companies state they book appointments, and 90% state they can put a caller through to a person live.",
-    "The systems the trade books into that the most services state they connect to: Jobber (61), ServiceTitan (58), Housecall Pro (53).",
+    "The systems the trade books into that the most services state they connect to: Jobber (61), ServiceTitan (58), Housecall Pro (54).",
     "For a door stuck open at 10pm, 55 of the 97 services whose pages we read on urgent calls say they put the caller through to a person; 14 say nothing specific about urgent calls.",
     "With the calculator's starting assumptions (a $450 garage door repair, 10 missed calls a week), missed calls carry about $7,740 a month; the median AI receptionist at 300 calls costs less than one garage door repair a month."
   ]

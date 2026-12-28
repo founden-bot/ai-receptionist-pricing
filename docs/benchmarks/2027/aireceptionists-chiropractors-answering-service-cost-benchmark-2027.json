@@ -15,15 +15,15 @@
     ]
   },
   "phrase": "chiropractic answering service",
-  "generatedOn": "2026-12-27",
+  "generatedOn": "2026-12-28",
   "readSpan": {
     "first": "2026-11-30",
-    "last": "2026-12-27"
+    "last": "2026-12-28"
   },
   "minutesPerCall": 3,
   "clinic": true,
-  "baaCount": 74,
-  "servingCount": 183,
+  "baaCount": 75,
+  "servingCount": 198,
   "namedCount": 39,
   "groups": [
     {
@@ -286,15 +286,15 @@
       "label": "AI add-ons to phone systems and practice software",
       "short": "Add-on",
       "basis": "serving",
-      "count": 18,
-      "servingCount": 18,
+      "count": 19,
+      "servingCount": 19,
       "namedCount": 3,
       "at": [
         {
           "calls": 100,
-          "priced": 8,
-          "median": 144.5,
-          "perCall": 1.45,
+          "priced": 9,
+          "median": 140,
+          "perCall": 1.4,
           "lowest": [
             {
               "slug": "quo",
@@ -303,24 +303,24 @@
               "plan": "Sona credits Tier 3"
             },
             {
+              "slug": "healos",
+              "name": "HealOS",
+              "usd": 89,
+              "plan": "Starter"
+            },
+            {
               "slug": "nextiva",
               "name": "Nextiva XBert",
               "usd": 100,
               "plan": "XBert Premium"
-            },
-            {
-              "slug": "zoom-ai-receptionist",
-              "name": "Zoom AI Receptionist",
-              "usd": 108,
-              "plan": "Receptionist for Zoom Phone (bundle add-on, per minute)"
             }
           ]
         },
         {
           "calls": 300,
-          "priced": 8,
-          "median": 291.75,
-          "perCall": 0.97,
+          "priced": 9,
+          "median": 288,
+          "perCall": 0.96,
           "lowest": [
             {
               "slug": "allo",
@@ -335,18 +335,18 @@
               "plan": "Sona credits Tier 4"
             },
             {
-              "slug": "cloudtalk",
-              "name": "CloudTalk AI Receptionist",
-              "usd": 239,
-              "plan": "AI Receptionist: 1,000 minutes"
+              "slug": "healos",
+              "name": "HealOS",
+              "usd": 199,
+              "plan": "Business"
             }
           ]
         },
         {
           "calls": 1000,
-          "priced": 8,
-          "median": 954.5,
-          "perCall": 0.95,
+          "priced": 9,
+          "median": 918,
+          "perCall": 0.92,
           "lowest": [
             {
               "slug": "allo",
@@ -361,10 +361,10 @@
               "plan": "Sona credits Tier 5"
             },
             {
-              "slug": "talkroute",
-              "name": "Talkroute AI Receptionist",
-              "usd": 820.5,
-              "plan": "AI Receptionist Scale"
+              "slug": "healos",
+              "name": "HealOS",
+              "usd": 464,
+              "plan": "Pro"
             }
           ]
         }
@@ -420,7 +420,7 @@
     {
       "slug": "athenahealth",
       "name": "athenahealth",
-      "vendors": 28
+      "vendors": 30
     },
     {
       "slug": "jane-app",
@@ -430,22 +430,22 @@
     {
       "slug": "drchrono",
       "name": "DrChrono",
-      "vendors": 10
+      "vendors": 11
     },
     {
       "slug": "tebra",
       "name": "Tebra",
-      "vendors": 8
-    },
-    {
-      "slug": "simplepractice",
-      "name": "SimplePractice",
-      "vendors": 7
+      "vendors": 9
     },
     {
       "slug": "advancedmd",
       "name": "AdvancedMD",
-      "vendors": 7
+      "vendors": 9
+    },
+    {
+      "slug": "simplepractice",
+      "name": "SimplePractice",
+      "vendors": 8
     }
   ],
   "emergency": null,
@@ -789,7 +789,7 @@
     "AI receptionists backed by human receptionists sit between the two: a median of $557 at 300 calls (4 priced).",
     "The lowest AI receptionist prices at 300 calls, on a plan with a signed HIPAA agreement (BAA), which a clinic needs before a service may take a patient's call: CallPad $150, My AI Front Desk $264, Ask Benny $278.",
     "96% of the 25 AI receptionists naming chiropractors state they book appointments, and 88% state they can put a caller through to a person live. 48% state they sign a HIPAA business associate agreement.",
-    "The systems the trade books into that the most services state they connect to: athenahealth (28), Jane (11), DrChrono (10).",
+    "The systems the trade books into that the most services state they connect to: athenahealth (30), Jane (11), DrChrono (11).",
     "With the calculator's starting assumptions (a $450 new patient care plan, 8 missed calls a week), missed calls carry about $6,300 a month; the median AI receptionist at 300 calls costs less than one new patient care plan a month."
   ]
 }

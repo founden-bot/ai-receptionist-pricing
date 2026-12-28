@@ -15,31 +15,31 @@
     ]
   },
   "phrase": "plumbing business answering service",
-  "generatedOn": "2026-12-27",
+  "generatedOn": "2026-12-28",
   "readSpan": {
     "first": "2026-11-30",
-    "last": "2026-12-27"
+    "last": "2026-12-28"
   },
   "minutesPerCall": 3,
   "clinic": false,
   "baaCount": null,
-  "servingCount": 180,
-  "namedCount": 122,
+  "servingCount": 189,
+  "namedCount": 124,
   "groups": [
     {
       "key": "ai",
       "label": "AI receptionists",
       "short": "AI receptionist",
       "basis": "named",
-      "count": 80,
-      "servingCount": 120,
-      "namedCount": 80,
+      "count": 81,
+      "servingCount": 125,
+      "namedCount": 81,
       "at": [
         {
           "calls": 100,
-          "priced": 67,
-          "median": 120,
-          "perCall": 1.2,
+          "priced": 68,
+          "median": 122,
+          "perCall": 1.22,
           "lowest": [
             {
               "slug": "skipcalls",
@@ -63,9 +63,9 @@
         },
         {
           "calls": 300,
-          "priced": 66,
-          "median": 254.5,
-          "perCall": 0.85,
+          "priced": 67,
+          "median": 259,
+          "perCall": 0.86,
           "lowest": [
             {
               "slug": "ringready",
@@ -89,7 +89,7 @@
         },
         {
           "calls": 1000,
-          "priced": 54,
+          "priced": 55,
           "median": 639,
           "perCall": 0.64,
           "lowest": [
@@ -121,7 +121,7 @@
       "short": "AI + human",
       "basis": "named",
       "count": 12,
-      "servingCount": 13,
+      "servingCount": 14,
       "namedCount": 12,
       "at": [
         {
@@ -298,9 +298,9 @@
       "label": "AI add-ons to phone systems and practice software",
       "short": "Add-on",
       "basis": "named",
-      "count": 15,
-      "servingCount": 38,
-      "namedCount": 15,
+      "count": 16,
+      "servingCount": 41,
+      "namedCount": 16,
       "at": [
         {
           "calls": 100,
@@ -383,43 +383,43 @@
       ]
     }
   ],
-  "ratio300": 5.23,
+  "ratio300": 5.14,
   "features": [
     {
       "label": "State they book appointments",
-      "n": 76,
-      "of": 80,
+      "n": 77,
+      "of": 81,
       "pct": 95
     },
     {
       "label": "State they transfer a caller to a person live",
-      "n": 70,
-      "of": 80,
+      "n": 71,
+      "of": 81,
       "pct": 88
     },
     {
       "label": "State they text the caller",
-      "n": 71,
-      "of": 80,
+      "n": 72,
+      "of": 81,
       "pct": 89
     },
     {
       "label": "Let you keep your current number",
-      "n": 69,
-      "of": 80,
+      "n": 70,
+      "of": 81,
       "pct": 86
     },
     {
       "label": "Offer a free trial",
-      "n": 59,
-      "of": 80,
+      "n": 60,
+      "of": 81,
       "pct": 74
     },
     {
       "label": "State no setup fee",
       "n": 36,
-      "of": 80,
-      "pct": 45
+      "of": 81,
+      "pct": 44
     }
   ],
   "systems": [
@@ -436,7 +436,7 @@
     {
       "slug": "housecall-pro",
       "name": "Housecall Pro",
-      "vendors": 53
+      "vendors": 54
     },
     {
       "slug": "workiz",
@@ -942,6 +942,11 @@
       "slug": "answerconnect",
       "name": "AnswerConnect",
       "kind": "Live answering service"
+    },
+    {
+      "slug": "central",
+      "name": "Central",
+      "kind": "AI + human receptionists"
     }
   ],
   "roi": {
@@ -952,7 +957,7 @@
     "avgTicketUsd": 450,
     "bookedPerMonth": 15.05,
     "atRiskUsd": 6773,
-    "aiCoversIn": 0.57,
+    "aiCoversIn": 0.58,
     "liveCoversIn": 2.96,
     "whyCallsMiss": "Technicians are under sinks, on crawlspace repairs, or driving between emergency leaks when homeowners call down the Google list.",
     "calculator": "/missed-call-calculator/plumbers"
@@ -960,11 +965,11 @@
   "doi": "10.5281/zenodo.24715553",
   "page": "/for/plumbers",
   "findings": [
-    "At 300 calls a month (about 900 minutes), the median AI receptionist that names plumbers on its own pages costs $255 ($0.85 a call); the median live answering service that names plumbers on its own pages costs $1,330 ($4.43 a call), 5.2 times as much.",
+    "At 300 calls a month (about 900 minutes), the median AI receptionist that names plumbers on its own pages costs $259 ($0.86 a call); the median live answering service that names plumbers on its own pages costs $1,330 ($4.43 a call), 5.1 times as much.",
     "AI receptionists backed by human receptionists sit between the two: a median of $515 at 300 calls (6 priced).",
     "The lowest AI receptionist prices at 300 calls among those naming plumbers: RingReady $39, Clara $40, Jodie $49.",
-    "95% of the 80 AI receptionists naming plumbers state they book appointments, and 88% state they can put a caller through to a person live.",
-    "The systems the trade books into that the most services state they connect to: Jobber (61), ServiceTitan (58), Housecall Pro (53).",
+    "95% of the 81 AI receptionists naming plumbers state they book appointments, and 88% state they can put a caller through to a person live.",
+    "The systems the trade books into that the most services state they connect to: Jobber (61), ServiceTitan (58), Housecall Pro (54).",
     "For a burst pipe at 2am, 55 of the 97 services whose pages we read on urgent calls say they put the caller through to a person; 14 say nothing specific about urgent calls.",
     "With the calculator's starting assumptions (a $450 plumbing job, 10 missed calls a week), missed calls carry about $6,773 a month; the median AI receptionist at 300 calls costs less than one plumbing job a month."
   ]

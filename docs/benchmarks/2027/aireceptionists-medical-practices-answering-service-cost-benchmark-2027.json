@@ -15,16 +15,16 @@
     ]
   },
   "phrase": "medical practice answering service",
-  "generatedOn": "2026-12-27",
+  "generatedOn": "2026-12-28",
   "readSpan": {
     "first": "2026-11-30",
-    "last": "2026-12-27"
+    "last": "2026-12-28"
   },
   "minutesPerCall": 3,
   "clinic": true,
-  "baaCount": 72,
-  "servingCount": 180,
-  "namedCount": 127,
+  "baaCount": 73,
+  "servingCount": 195,
+  "namedCount": 135,
   "groups": [
     {
       "key": "ai",
@@ -286,15 +286,15 @@
       "label": "AI add-ons to phone systems and practice software",
       "short": "Add-on",
       "basis": "named",
-      "count": 15,
-      "servingCount": 17,
-      "namedCount": 15,
+      "count": 16,
+      "servingCount": 18,
+      "namedCount": 16,
       "at": [
         {
           "calls": 100,
-          "priced": 7,
-          "median": 149,
-          "perCall": 1.49,
+          "priced": 8,
+          "median": 144.5,
+          "perCall": 1.45,
           "lowest": [
             {
               "slug": "quo",
@@ -303,24 +303,24 @@
               "plan": "Sona credits Tier 3"
             },
             {
+              "slug": "healos",
+              "name": "HealOS",
+              "usd": 89,
+              "plan": "Starter"
+            },
+            {
               "slug": "nextiva",
               "name": "Nextiva XBert",
               "usd": 100,
               "plan": "XBert Premium"
-            },
-            {
-              "slug": "allo",
-              "name": "Allo AI Receptionist",
-              "usd": 140,
-              "plan": "AI Receptionist (add-on, per agent) with the $50 add-on"
             }
           ]
         },
         {
           "calls": 300,
-          "priced": 7,
-          "median": 295.5,
-          "perCall": 0.99,
+          "priced": 8,
+          "median": 267.25,
+          "perCall": 0.89,
           "lowest": [
             {
               "slug": "allo",
@@ -335,18 +335,18 @@
               "plan": "Sona credits Tier 4"
             },
             {
-              "slug": "cloudtalk",
-              "name": "CloudTalk AI Receptionist",
-              "usd": 239,
-              "plan": "AI Receptionist: 1,000 minutes"
+              "slug": "healos",
+              "name": "HealOS",
+              "usd": 199,
+              "plan": "Business"
             }
           ]
         },
         {
           "calls": 1000,
-          "priced": 7,
-          "median": 991,
-          "perCall": 0.99,
+          "priced": 8,
+          "median": 905.75,
+          "perCall": 0.91,
           "lowest": [
             {
               "slug": "allo",
@@ -361,10 +361,10 @@
               "plan": "Sona credits Tier 5"
             },
             {
-              "slug": "talkroute",
-              "name": "Talkroute AI Receptionist",
-              "usd": 820.5,
-              "plan": "AI Receptionist Scale"
+              "slug": "healos",
+              "name": "HealOS",
+              "usd": 464,
+              "plan": "Pro"
             }
           ]
         }
@@ -375,62 +375,62 @@
   "features": [
     {
       "label": "State they book appointments",
-      "n": 69,
-      "of": 71,
-      "pct": 97
+      "n": 75,
+      "of": 78,
+      "pct": 96
     },
     {
       "label": "State they transfer a caller to a person live",
-      "n": 61,
-      "of": 71,
-      "pct": 86
+      "n": 66,
+      "of": 78,
+      "pct": 85
     },
     {
       "label": "State they text the caller",
-      "n": 63,
-      "of": 71,
-      "pct": 89
+      "n": 67,
+      "of": 78,
+      "pct": 86
     },
     {
       "label": "Let you keep your current number",
-      "n": 53,
-      "of": 71,
-      "pct": 75
+      "n": 54,
+      "of": 78,
+      "pct": 69
     },
     {
       "label": "Offer a free trial",
-      "n": 38,
-      "of": 71,
-      "pct": 54
+      "n": 39,
+      "of": 78,
+      "pct": 50
     },
     {
       "label": "State no setup fee",
       "n": 33,
-      "of": 71,
-      "pct": 46
+      "of": 78,
+      "pct": 42
     },
     {
       "label": "Sign a HIPAA business associate agreement",
       "n": 38,
-      "of": 71,
-      "pct": 54
+      "of": 78,
+      "pct": 49
     }
   ],
   "systems": [
     {
       "slug": "athenahealth",
       "name": "athenahealth",
-      "vendors": 28
+      "vendors": 30
     },
     {
       "slug": "eclinicalworks",
       "name": "eClinicalWorks",
-      "vendors": 19
+      "vendors": 21
     },
     {
       "slug": "drchrono",
       "name": "DrChrono",
-      "vendors": 10
+      "vendors": 11
     },
     {
       "slug": "jane-app",
@@ -440,12 +440,12 @@
     {
       "slug": "tebra",
       "name": "Tebra",
-      "vendors": 8
+      "vendors": 9
     },
     {
       "slug": "simplepractice",
       "name": "SimplePractice",
-      "vendors": 7
+      "vendors": 8
     },
     {
       "slug": "nexhealth",
@@ -601,6 +601,22 @@
       "checked": "2026-12-27"
     },
     {
+      "slug": "healos",
+      "name": "HealOS",
+      "kind": "Built into practice software",
+      "namesTrade": true,
+      "cost": {
+        "100": 89,
+        "300": 199,
+        "1000": 464
+      },
+      "plan300": "Business",
+      "trial": null,
+      "books": true,
+      "liveTransfer": null,
+      "checked": "2026-12-28"
+    },
+    {
       "slug": "speechsage",
       "name": "SpeechSage",
       "kind": "AI receptionist",
@@ -660,22 +676,6 @@
       },
       "plan300": "Starter",
       "trial": null,
-      "books": true,
-      "liveTransfer": true,
-      "checked": "2026-12-27"
-    },
-    {
-      "slug": "my-ai-front-desk",
-      "name": "My AI Front Desk",
-      "kind": "AI receptionist",
-      "namesTrade": true,
-      "cost": {
-        "100": 114,
-        "300": 264,
-        "1000": 789
-      },
-      "plan300": "Business-in-a-Box",
-      "trial": "7 days free",
       "books": true,
       "liveTransfer": true,
       "checked": "2026-12-27"
@@ -814,8 +814,8 @@
     "At 300 calls a month (about 900 minutes), the median AI receptionist that names medical practices on its own pages and signs a HIPAA agreement (BAA) costs $278 ($0.93 a call); the median live answering service that serves medical practices and signs a HIPAA agreement (BAA) costs $1,330 ($4.43 a call), 4.8 times as much.",
     "AI receptionists backed by human receptionists sit between the two: a median of $530 at 300 calls (3 priced).",
     "The lowest AI receptionist prices at 300 calls, on a plan with a signed HIPAA agreement (BAA), which a clinic needs before a service may take a patient's call: AutomateNexus Voice $89, Call Agent AI $144, OrangeChat $149.",
-    "97% of the 71 AI receptionists naming medical practices state they book appointments, and 86% state they can put a caller through to a person live. 54% state they sign a HIPAA business associate agreement.",
-    "The systems the trade books into that the most services state they connect to: athenahealth (28), eClinicalWorks (19), DrChrono (10).",
+    "96% of the 78 AI receptionists naming medical practices state they book appointments, and 85% state they can put a caller through to a person live. 49% state they sign a HIPAA business associate agreement.",
+    "The systems the trade books into that the most services state they connect to: athenahealth (30), eClinicalWorks (21), DrChrono (11).",
     "For a patient calling at 2am with a high fever, 51 of the 91 services whose pages we read on urgent calls say they put the caller through to a person; 15 say nothing specific about urgent calls."
   ]
 }

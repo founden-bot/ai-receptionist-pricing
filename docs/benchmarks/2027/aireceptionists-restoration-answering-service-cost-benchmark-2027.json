@@ -15,25 +15,25 @@
     ]
   },
   "phrase": "restoration company answering service",
-  "generatedOn": "2026-12-27",
+  "generatedOn": "2026-12-28",
   "readSpan": {
     "first": "2026-11-30",
-    "last": "2026-12-27"
+    "last": "2026-12-28"
   },
   "minutesPerCall": 3,
   "clinic": false,
   "baaCount": null,
-  "servingCount": 177,
-  "namedCount": 33,
+  "servingCount": 187,
+  "namedCount": 34,
   "groups": [
     {
       "key": "ai",
       "label": "AI receptionists",
       "short": "AI receptionist",
       "basis": "named",
-      "count": 23,
-      "servingCount": 118,
-      "namedCount": 23,
+      "count": 24,
+      "servingCount": 124,
+      "namedCount": 24,
       "at": [
         {
           "calls": 100,
@@ -120,8 +120,8 @@
       "label": "AI + human receptionist services",
       "short": "AI + human",
       "basis": "serving",
-      "count": 12,
-      "servingCount": 12,
+      "count": 13,
+      "servingCount": 13,
       "namedCount": 4,
       "at": [
         {
@@ -298,8 +298,8 @@
       "label": "AI add-ons to phone systems and practice software",
       "short": "Add-on",
       "basis": "serving",
-      "count": 38,
-      "servingCount": 38,
+      "count": 41,
+      "servingCount": 41,
       "namedCount": 2,
       "at": [
         {
@@ -387,39 +387,39 @@
   "features": [
     {
       "label": "State they book appointments",
-      "n": 21,
-      "of": 23,
-      "pct": 91
+      "n": 22,
+      "of": 24,
+      "pct": 92
     },
     {
       "label": "State they transfer a caller to a person live",
-      "n": 21,
-      "of": 23,
-      "pct": 91
+      "n": 22,
+      "of": 24,
+      "pct": 92
     },
     {
       "label": "State they text the caller",
       "n": 21,
-      "of": 23,
-      "pct": 91
+      "of": 24,
+      "pct": 88
     },
     {
       "label": "Let you keep your current number",
       "n": 21,
-      "of": 23,
-      "pct": 91
+      "of": 24,
+      "pct": 88
     },
     {
       "label": "Offer a free trial",
       "n": 19,
-      "of": 23,
-      "pct": 83
+      "of": 24,
+      "pct": 79
     },
     {
       "label": "State no setup fee",
       "n": 12,
-      "of": 23,
-      "pct": 52
+      "of": 24,
+      "pct": 50
     }
   ],
   "systems": [
@@ -436,7 +436,7 @@
     {
       "slug": "housecall-pro",
       "name": "Housecall Pro",
-      "vendors": 52
+      "vendors": 53
     },
     {
       "slug": "workiz",
@@ -932,6 +932,11 @@
       "slug": "answerconnect",
       "name": "AnswerConnect",
       "kind": "Live answering service"
+    },
+    {
+      "slug": "central",
+      "name": "Central",
+      "kind": "AI + human receptionists"
     }
   ],
   "roi": {
@@ -953,8 +958,8 @@
     "At 300 calls a month (about 900 minutes), the median AI receptionist that names water and fire restoration companies on its own pages costs $199 ($0.66 a call); the median live answering service that serves water and fire restoration companies costs $1,185 ($3.95 a call), 6.0 times as much.",
     "AI receptionists backed by human receptionists sit between the two: a median of $530 at 300 calls (7 priced).",
     "The lowest AI receptionist prices at 300 calls among those naming water and fire restoration companies: RingReady $39, EverAnswer $99, Answrr $139.",
-    "91% of the 23 AI receptionists naming water and fire restoration companies state they book appointments, and 91% state they can put a caller through to a person live.",
-    "The systems the trade books into that the most services state they connect to: Jobber (60), ServiceTitan (57), Housecall Pro (52).",
+    "92% of the 24 AI receptionists naming water and fire restoration companies state they book appointments, and 92% state they can put a caller through to a person live.",
+    "The systems the trade books into that the most services state they connect to: Jobber (60), ServiceTitan (57), Housecall Pro (53).",
     "For a flooded basement at 3am, 55 of the 96 services whose pages we read on urgent calls say they put the caller through to a person; 14 say nothing specific about urgent calls.",
     "With the calculator's starting assumptions (a $3,000 mitigation job, 6 missed calls a week), missed calls carry about $23,400 a month; the median AI receptionist at 300 calls costs less than one mitigation job a month."
   ]

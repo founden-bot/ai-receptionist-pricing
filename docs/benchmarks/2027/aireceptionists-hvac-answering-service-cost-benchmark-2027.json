@@ -15,16 +15,16 @@
     ]
   },
   "phrase": "HVAC answering service",
-  "generatedOn": "2026-12-27",
+  "generatedOn": "2026-12-28",
   "readSpan": {
     "first": "2026-11-30",
-    "last": "2026-12-27"
+    "last": "2026-12-28"
   },
   "minutesPerCall": 3,
   "clinic": false,
   "baaCount": null,
-  "servingCount": 180,
-  "namedCount": 123,
+  "servingCount": 189,
+  "namedCount": 124,
   "groups": [
     {
       "key": "ai",
@@ -32,7 +32,7 @@
       "short": "AI receptionist",
       "basis": "named",
       "count": 79,
-      "servingCount": 120,
+      "servingCount": 125,
       "namedCount": 79,
       "at": [
         {
@@ -121,7 +121,7 @@
       "short": "AI + human",
       "basis": "named",
       "count": 12,
-      "servingCount": 13,
+      "servingCount": 14,
       "namedCount": 12,
       "at": [
         {
@@ -298,9 +298,9 @@
       "label": "AI add-ons to phone systems and practice software",
       "short": "Add-on",
       "basis": "named",
-      "count": 18,
-      "servingCount": 38,
-      "namedCount": 18,
+      "count": 19,
+      "servingCount": 41,
+      "namedCount": 19,
       "at": [
         {
           "calls": 100,
@@ -436,7 +436,7 @@
     {
       "slug": "housecall-pro",
       "name": "Housecall Pro",
-      "vendors": 53
+      "vendors": 54
     },
     {
       "slug": "workiz",
@@ -947,6 +947,11 @@
       "slug": "answerconnect",
       "name": "AnswerConnect",
       "kind": "Live answering service"
+    },
+    {
+      "slug": "central",
+      "name": "Central",
+      "kind": "AI + human receptionists"
     }
   ],
   "roi": {
@@ -969,7 +974,7 @@
     "AI receptionists backed by human receptionists sit between the two: a median of $515 at 300 calls (6 priced).",
     "The lowest AI receptionist prices at 300 calls among those naming HVAC contractors: RingReady $39, Clara $40, Jodie $49.",
     "97% of the 79 AI receptionists naming HVAC contractors state they book appointments, and 89% state they can put a caller through to a person live.",
-    "The systems the trade books into that the most services state they connect to: Jobber (61), ServiceTitan (58), Housecall Pro (53).",
+    "The systems the trade books into that the most services state they connect to: Jobber (61), ServiceTitan (58), Housecall Pro (54).",
     "For a no-heat call at 2am in January, 55 of the 97 services whose pages we read on urgent calls say they put the caller through to a person; 14 say nothing specific about urgent calls.",
     "With the calculator's starting assumptions (a $600 HVAC service call, 12 missed calls a week), missed calls carry about $10,920 a month; the median AI receptionist at 300 calls costs less than one HVAC service call a month."
   ]

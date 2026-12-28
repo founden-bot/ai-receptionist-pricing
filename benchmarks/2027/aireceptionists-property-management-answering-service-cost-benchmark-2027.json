@@ -15,15 +15,15 @@
     ]
   },
   "phrase": "property management company answering service",
-  "generatedOn": "2026-12-27",
+  "generatedOn": "2026-12-28",
   "readSpan": {
     "first": "2026-11-30",
-    "last": "2026-12-27"
+    "last": "2026-12-28"
   },
   "minutesPerCall": 3,
   "clinic": false,
   "baaCount": null,
-  "servingCount": 164,
+  "servingCount": 172,
   "namedCount": 81,
   "groups": [
     {
@@ -32,7 +32,7 @@
       "short": "AI receptionist",
       "basis": "named",
       "count": 54,
-      "servingCount": 113,
+      "servingCount": 118,
       "namedCount": 54,
       "at": [
         {
@@ -121,7 +121,7 @@
       "short": "AI + human",
       "basis": "named",
       "count": 5,
-      "servingCount": 10,
+      "servingCount": 11,
       "namedCount": 5,
       "at": [
         {
@@ -299,7 +299,7 @@
       "short": "Add-on",
       "basis": "named",
       "count": 10,
-      "servingCount": 32,
+      "servingCount": 34,
       "namedCount": 10,
       "at": [
         {
@@ -902,6 +902,11 @@
       "slug": "answerforce",
       "name": "AnswerForce",
       "kind": "Live answering service"
+    },
+    {
+      "slug": "central",
+      "name": "Central",
+      "kind": "AI + human receptionists"
     },
     {
       "slug": "signpost",

@@ -15,16 +15,16 @@
     ]
   },
   "phrase": "dental office answering service",
-  "generatedOn": "2026-12-27",
+  "generatedOn": "2026-12-28",
   "readSpan": {
     "first": "2026-11-30",
-    "last": "2026-12-27"
+    "last": "2026-12-28"
   },
   "minutesPerCall": 3,
   "clinic": true,
-  "baaCount": 82,
-  "servingCount": 192,
-  "namedCount": 114,
+  "baaCount": 83,
+  "servingCount": 209,
+  "namedCount": 118,
   "groups": [
     {
       "key": "ai",
@@ -287,7 +287,7 @@
       "short": "Add-on",
       "basis": "named",
       "count": 10,
-      "servingCount": 19,
+      "servingCount": 20,
       "namedCount": 10,
       "at": [
         {
@@ -375,57 +375,57 @@
   "features": [
     {
       "label": "State they book appointments",
-      "n": 71,
-      "of": 75,
-      "pct": 95
+      "n": 74,
+      "of": 79,
+      "pct": 94
     },
     {
       "label": "State they transfer a caller to a person live",
-      "n": 66,
-      "of": 75,
-      "pct": 88
+      "n": 68,
+      "of": 79,
+      "pct": 86
     },
     {
       "label": "State they text the caller",
-      "n": 67,
-      "of": 75,
-      "pct": 89
+      "n": 69,
+      "of": 79,
+      "pct": 87
     },
     {
       "label": "Let you keep your current number",
-      "n": 63,
-      "of": 75,
-      "pct": 84
+      "n": 64,
+      "of": 79,
+      "pct": 81
     },
     {
       "label": "Offer a free trial",
       "n": 52,
-      "of": 75,
-      "pct": 69
+      "of": 79,
+      "pct": 66
     },
     {
       "label": "State no setup fee",
-      "n": 32,
-      "of": 75,
-      "pct": 43
+      "n": 33,
+      "of": 79,
+      "pct": 42
     },
     {
       "label": "Sign a HIPAA business associate agreement",
       "n": 41,
-      "of": 75,
-      "pct": 55
+      "of": 79,
+      "pct": 52
     }
   ],
   "systems": [
     {
       "slug": "dentrix",
       "name": "Dentrix",
-      "vendors": 36
+      "vendors": 37
     },
     {
       "slug": "open-dental",
       "name": "Open Dental",
-      "vendors": 33
+      "vendors": 34
     },
     {
       "slug": "eaglesoft",
@@ -846,8 +846,8 @@
     "At 300 calls a month (about 900 minutes), the median AI receptionist that names dental offices on its own pages and signs a HIPAA agreement (BAA) costs $299 ($1 a call); the median live answering service that serves dental offices and signs a HIPAA agreement (BAA) costs $1,330 ($4.43 a call), 4.5 times as much.",
     "AI receptionists backed by human receptionists sit between the two: a median of $530 at 300 calls (3 priced).",
     "The lowest AI receptionist prices at 300 calls, on a plan with a signed HIPAA agreement (BAA), which a clinic needs before a service may take a patient's call: Balaay $79, AutomateNexus Voice $89, Call Agent AI $144.",
-    "95% of the 75 AI receptionists naming dental offices state they book appointments, and 88% state they can put a caller through to a person live. 55% state they sign a HIPAA business associate agreement.",
-    "The systems the trade books into that the most services state they connect to: Dentrix (36), Open Dental (33), Eaglesoft (27).",
+    "94% of the 79 AI receptionists naming dental offices state they book appointments, and 86% state they can put a caller through to a person live. 52% state they sign a HIPAA business associate agreement.",
+    "The systems the trade books into that the most services state they connect to: Dentrix (37), Open Dental (34), Eaglesoft (27).",
     "For a knocked-out tooth on a Saturday night, 52 of the 95 services whose pages we read on urgent calls say they put the caller through to a person; 17 say nothing specific about urgent calls.",
     "With the calculator's starting assumptions (a $500 new dental patient, 12 missed calls a week), missed calls carry about $10,400 a month; the median AI receptionist at 300 calls costs less than one new dental patient a month."
   ]

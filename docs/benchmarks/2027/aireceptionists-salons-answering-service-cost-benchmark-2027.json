@@ -15,31 +15,31 @@
     ]
   },
   "phrase": "salon answering service",
-  "generatedOn": "2026-12-27",
+  "generatedOn": "2026-12-28",
   "readSpan": {
     "first": "2026-11-30",
-    "last": "2026-12-27"
+    "last": "2026-12-28"
   },
   "minutesPerCall": 3,
   "clinic": false,
   "baaCount": null,
-  "servingCount": 166,
-  "namedCount": 85,
+  "servingCount": 175,
+  "namedCount": 87,
   "groups": [
     {
       "key": "ai",
       "label": "AI receptionists",
       "short": "AI receptionist",
       "basis": "named",
-      "count": 63,
-      "servingCount": 112,
-      "namedCount": 63,
+      "count": 65,
+      "servingCount": 118,
+      "namedCount": 65,
       "at": [
         {
           "calls": 100,
-          "priced": 55,
-          "median": 116.24,
-          "perCall": 1.16,
+          "priced": 56,
+          "median": 117.62,
+          "perCall": 1.18,
           "lowest": [
             {
               "slug": "skipcalls",
@@ -63,9 +63,9 @@
         },
         {
           "calls": 300,
-          "priced": 55,
-          "median": 203,
-          "perCall": 0.68,
+          "priced": 56,
+          "median": 211,
+          "perCall": 0.7,
           "lowest": [
             {
               "slug": "ringready",
@@ -89,8 +89,8 @@
         },
         {
           "calls": 1000,
-          "priced": 46,
-          "median": 551.5,
+          "priced": 47,
+          "median": 553,
           "perCall": 0.55,
           "lowest": [
             {
@@ -120,8 +120,8 @@
       "label": "AI + human receptionist services",
       "short": "AI + human",
       "basis": "serving",
-      "count": 10,
-      "servingCount": 10,
+      "count": 11,
+      "servingCount": 11,
       "namedCount": 3,
       "at": [
         {
@@ -299,7 +299,7 @@
       "short": "Add-on",
       "basis": "named",
       "count": 11,
-      "servingCount": 35,
+      "servingCount": 37,
       "namedCount": 11,
       "at": [
         {
@@ -383,43 +383,43 @@
       ]
     }
   ],
-  "ratio300": 5.84,
+  "ratio300": 5.62,
   "features": [
     {
       "label": "State they book appointments",
-      "n": 59,
-      "of": 63,
+      "n": 61,
+      "of": 65,
       "pct": 94
     },
     {
       "label": "State they transfer a caller to a person live",
-      "n": 55,
-      "of": 63,
-      "pct": 87
+      "n": 56,
+      "of": 65,
+      "pct": 86
     },
     {
       "label": "State they text the caller",
-      "n": 56,
-      "of": 63,
+      "n": 58,
+      "of": 65,
       "pct": 89
     },
     {
       "label": "Let you keep your current number",
-      "n": 54,
-      "of": 63,
-      "pct": 86
+      "n": 55,
+      "of": 65,
+      "pct": 85
     },
     {
       "label": "Offer a free trial",
-      "n": 48,
-      "of": 63,
-      "pct": 76
+      "n": 50,
+      "of": 65,
+      "pct": 77
     },
     {
       "label": "State no setup fee",
       "n": 27,
-      "of": 63,
-      "pct": 43
+      "of": 65,
+      "pct": 42
     }
   ],
   "systems": [
@@ -906,6 +906,11 @@
       "kind": "AI + human receptionists"
     },
     {
+      "slug": "central",
+      "name": "Central",
+      "kind": "AI + human receptionists"
+    },
+    {
       "slug": "signpost",
       "name": "SignpostAI",
       "kind": "AI + human receptionists"
@@ -919,7 +924,7 @@
     "avgTicketUsd": 125,
     "bookedPerMonth": 26,
     "atRiskUsd": 3250,
-    "aiCoversIn": 1.62,
+    "aiCoversIn": 1.69,
     "liveCoversIn": 9.48,
     "whyCallsMiss": "Stylists are with clients at the chair and small studios rarely keep a full-time desk person on the phone all day.",
     "calculator": "/missed-call-calculator/salons"
@@ -927,11 +932,11 @@
   "doi": "10.5281/zenodo.24715553",
   "page": "/for/salons",
   "findings": [
-    "At 300 calls a month (about 900 minutes), the median AI receptionist that names salons and spas on its own pages costs $203 ($0.68 a call); the median live answering service that serves salons and spas costs $1,185 ($3.95 a call), 5.8 times as much.",
+    "At 300 calls a month (about 900 minutes), the median AI receptionist that names salons and spas on its own pages costs $211 ($0.70 a call); the median live answering service that serves salons and spas costs $1,185 ($3.95 a call), 5.6 times as much.",
     "AI receptionists backed by human receptionists sit between the two: a median of $530 at 300 calls (7 priced).",
     "The lowest AI receptionist prices at 300 calls among those naming salons and spas: RingReady $39, Answering Machine $40, Clara $40.",
-    "94% of the 63 AI receptionists naming salons and spas state they book appointments, and 87% state they can put a caller through to a person live.",
+    "94% of the 65 AI receptionists naming salons and spas state they book appointments, and 86% state they can put a caller through to a person live.",
     "The systems the trade books into that the most services state they connect to: Square Appointments (20), Mindbody (19), Vagaro (15).",
-    "With the calculator's starting assumptions (a $125 salon appointment, 12 missed calls a week), missed calls carry about $3,250 a month; the median AI receptionist at 300 calls costs the price of 1.6 salon appointments a month."
+    "With the calculator's starting assumptions (a $125 salon appointment, 12 missed calls a week), missed calls carry about $3,250 a month; the median AI receptionist at 300 calls costs the price of 1.7 salon appointments a month."
   ]
 }

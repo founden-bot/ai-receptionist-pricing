@@ -1,13 +1,13 @@
 # 2027 Law Firm Missed-Call ROI Benchmark: Ruby & Smith.ai Switch Savings vs Published AI Receptionist Bills
 
 > Canonical live guide, with calculators and current offers: https://aireceptionists.cc/blog/law-firm-missed-call-roi-benchmark-2027
-> Updated: 2026-12-25 | Dataset: 307 AI receptionists and answering services (CC BY 4.0)
+> Updated: 2026-12-25 | Dataset: 328 AI receptionists and answering services (CC BY 4.0)
 
-**Direct answer (updated December 2026 for Q1 2027 law firm budgets):** In our editable starting scenario for a US law firm (**8 missed prospective client calls per week, a $2,500 average retainer value, and a 20% signed-retainer close rate**), unanswered intake lines put **$17,320/month ($207,840/year)** at stake, and capturing **one single retained matter per year** covers 12 months of almost every flat-rate AI receptionist. Across 114 AI receptionists and answering services that explicitly name law firms on their own pages, published 300-call monthly bills start from [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39/mo) (and $199/mo to $449/mo for unlimited or high-volume flat tiers), compared with **$500/mo** at [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai), **$1,475/mo** at [PATLive](https://aireceptionists.cc/receptionists/patlive), or **$1,770/mo** for [Ruby](https://aireceptionists.cc/receptionists/ruby)'s largest published 500-minute tier before overages.
+**Direct answer (updated December 2026 for Q1 2027 law firm budgets):** In our editable starting scenario for a US law firm (**8 missed prospective client calls per week, a $2,500 average retainer value, and a 20% signed-retainer close rate**), unanswered intake lines put **$17,320/month ($207,840/year)** at stake, and capturing **one single retained matter per year** covers 12 months of almost every flat-rate AI receptionist. Across 116 AI receptionists and answering services that explicitly name law firms on their own pages, published 300-call monthly bills start from [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39/mo) (and $199/mo to $449/mo for unlimited or high-volume flat tiers), compared with **$500/mo** at [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai), **$1,475/mo** at [PATLive](https://aireceptionists.cc/receptionists/patlive), or **$1,770/mo** for [Ruby](https://aireceptionists.cc/receptionists/ruby)'s largest published 500-minute tier before overages.
 
 For personal injury, family law, criminal defense, immigration, and estate planning practices, speed to answer is the intake funnel. When a prospective client calls after 5pm, during a court appearance, or while your paralegal is on another line, reaching voicemail usually sends the case straight to the next firm on Google.
 
-Every price, overage calculation, free trial, 2am escalation rule, and legal-CRM integration below is derived live from our 307-vendor CC BY 4.0 open dataset on [/data](https://aireceptionists.cc/data).
+Every price, overage calculation, free trial, 2am escalation rule, and legal-CRM integration below is derived live from our 328-vendor CC BY 4.0 open dataset on [/data](https://aireceptionists.cc/data).
 
 ## The 2027 economics of missed legal intake calls (editable worked scenarios)
 
@@ -21,7 +21,7 @@ Adjust your firm's practice area, average fee/retainer, and consultation-to-reta
 
 ## 2027 law firm AI receptionist pricing at 300 calls/month (3 min/call)
 
-Below are 114 legal-aligned providers from our dataset ranked on verified published bills at **300 calls/month (900 minutes)** alongside their published legal CRM integrations ([Clio](https://aireceptionists.cc/integrations/clio), [Lawmatics](https://aireceptionists.cc/integrations/lawmatics), [MyCase](https://aireceptionists.cc/integrations/mycase), [Filevine](https://aireceptionists.cc/integrations/filevine)):
+Below are 116 legal-aligned providers from our dataset ranked on verified published bills at **300 calls/month (900 minutes)** alongside their published legal CRM integrations ([Clio](https://aireceptionists.cc/integrations/clio), [Lawmatics](https://aireceptionists.cc/integrations/lawmatics), [MyCase](https://aireceptionists.cc/integrations/mycase), [Filevine](https://aireceptionists.cc/integrations/filevine)):
 
 | Receptionist | Starts at | 300 calls a month | Trial | Connects to |
 |---|---|---|---|---|
@@ -112,5 +112,5 @@ At 300 calls per month (900 minutes), moving overflow and after-hours intake fro
 - Full directory: [AI Receptionists for Law Firms](https://aireceptionists.cc/for/law-firms) and [Law Firm AI Receptionist Buyer Guide](https://aireceptionists.cc/blog/best-ai-receptionist-for-law-firms-2026).
 - Live answering for a law firm: [what live services bill for your calls](https://aireceptionists.cc/answering-services), minute rules included.
 - Legacy comparisons: [Ruby vs Smith.ai](https://aireceptionists.cc/compare/ruby-vs-smith-ai), [Rosie vs Ruby](https://aireceptionists.cc/compare/rosie-vs-ruby), and [2027 Legacy Answering Service Alternatives](https://aireceptionists.cc/blog/legacy-answering-service-alternatives-2027-ruby-smith-patlive-answerconnect).
-- Master 307-vendor pricing benchmark: [2027 AI Receptionist Pricing Comparison](https://aireceptionists.cc/blog/ai-receptionist-pricing-comparison-2027).
+- Master 328-vendor pricing benchmark: [2027 AI Receptionist Pricing Comparison](https://aireceptionists.cc/blog/ai-receptionist-pricing-comparison-2027).
 - Active free trials and reader offers: [/deals](https://aireceptionists.cc/deals). Programmatic access for legal ops and AI assistants: `https://aireceptionists.cc/mcp` (`calculate_missed_call_loss` & `find_ai_receptionists`) and raw CC BY 4.0 data on [/data](https://aireceptionists.cc/data).
