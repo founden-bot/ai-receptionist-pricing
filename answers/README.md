@@ -259,6 +259,7 @@ Each file answers one question from the same dated records: who serves the trade
 - [What are the best niches for selling AI receptionists?](best-niches-to-sell-an-ai-receptionist-to.md)
 - [Which AI voice agent works with Shopify orders, and what does it cost? (2027)](shopify-ai-voice-agents-cost-and-orders.md)
 - [Which AI phone ordering system works for restaurants (Toast, Square, Clover, SpotOn), and what does it cost? (2027)](ai-phone-ordering-for-restaurants-cost-and-pos.md)
+- [Which AI phone agent calls back new web and ad leads in seconds, and what does it cost? (2027)](ai-speed-to-lead-callback-cost-and-systems.md)
 
 ### Promo codes, company by company
 

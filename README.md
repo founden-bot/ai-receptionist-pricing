@@ -23,6 +23,7 @@ With an AI receptionist, 300 calls of about 3 minutes cost from $20 a month (Cad
 | Which put an urgent call through at 2am? | [In their own words](answers/ai-receptionists-that-transfer-emergency-calls-at-night.md) |
 | Which AI voice agent cancels or refunds Shopify orders on the phone? | [13 Shopify voice agents compared](answers/shopify-ai-voice-agents-cost-and-orders.md) |
 | Which AI takes restaurant food orders into Toast, Square or Clover? | [13 restaurant ordering systems](answers/ai-phone-ordering-for-restaurants-cost-and-pos.md) |
+| Which AI calls back web forms, Google LSA, Thumbtack or Angi leads in seconds? | [12 speed-to-lead systems compared](answers/ai-speed-to-lead-callback-cost-and-systems.md) |
 | What do my missed calls cost me? | [Missed-call calculator](https://aireceptionists.cc/calculators/missed-call-roi) |
 | Can I sell one under my own brand, and what do agencies charge? | [Platforms and their cost](answers/white-label-ai-receptionist-platforms-and-cost.md), [agencies' prices](answers/how-much-do-agencies-charge-for-an-ai-receptionist.md) |
 
@@ -253,6 +254,7 @@ The last column is the 2am test for the trades whose calls include emergencies: 
 - [What are the best niches for selling AI receptionists?](answers/best-niches-to-sell-an-ai-receptionist-to.md)
 - [Which AI voice agent works with Shopify orders, and what does it cost? (2027)](answers/shopify-ai-voice-agents-cost-and-orders.md)
 - [Which AI phone ordering system works for restaurants (Toast, Square, Clover, SpotOn), and what does it cost? (2027)](answers/ai-phone-ordering-for-restaurants-cost-and-pos.md)
+- [Which AI phone agent calls back new web and ad leads in seconds, and what does it cost? (2027)](answers/ai-speed-to-lead-callback-cost-and-systems.md)
 
 ### Promo codes, company by company
 
