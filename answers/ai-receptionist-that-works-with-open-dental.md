@@ -1,6 +1,6 @@
-# AI receptionists that work with Open Dental: 34 compared by monthly bill (December 2026)
+# AI receptionists that work with Open Dental: 35 compared by monthly bill (December 2026)
 
-**Short answer.** 34 AI receptionists and answering services say on their own pages that they connect to Open Dental, 16 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Dentina](https://aireceptionists.cc/receptionists/dentina) ($299) and [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) ($350), each on a plan that includes the connection. For a US clinic, on a plan that also comes with a signed HIPAA agreement (BAA), they start at $140 a month ([Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo)).
+**Short answer.** 35 AI receptionists and answering services say on their own pages that they connect to Open Dental, 17 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Dentina](https://aireceptionists.cc/receptionists/dentina) ($299) and [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) ($345), each on a plan that includes the connection. For a US clinic, on a plan that also comes with a signed HIPAA agreement (BAA), they start at $140 a month ([Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo)).
 
 ## What each says about Open Dental
 
@@ -8,6 +8,7 @@
 | --- | ---: | --- | --- |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Direct | "Your AI receptionist recognizes Open Dental patients by phone, books or cancels appointments and saves each call summary in the patient's record" ([source](https://www.withallo.com/integrations)) |
 | [Dentina](https://aireceptionists.cc/receptionists/dentina) | $299 | Direct | "Open Dental, Dentrix, Dentrix Ascend, Dentrix Enterprise, Eaglesoft, Curve, Denticon, Cloud9, Dolphin, OrthoTrac, and PracticeWorks / every booking, reschedule, and cance" ([source](https://dentina.ai/)) |
+| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | Direct | "The CallRail integration connects your call tracking data directly to Open Dental, so your practice can see which calls turn into booked appointments" ([source](https://www.callrail.com/integrations/opendental)) |
 | [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) | $350 | Direct | "PMS integrations: Henry Schein Dentrix Ascend (official partner), CareStack, Cloud9, Open Dental, Eaglesoft" ([source](https://www.getviva.ai/llms.txt)) |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Direct | "Books the visit straight into Open Dental during the call, and confirms, reschedules and cancels visits at any hour." ([source](https://buzzwisely.com/industries/dental/integrations/)) |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Direct | "Pre-built: Reads availability and books, reschedules, and cancels on your Open Dental schedule." ([source](https://www.lippy.ai/integrations)) |

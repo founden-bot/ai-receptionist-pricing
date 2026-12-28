@@ -28,11 +28,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | None of the same |
-| [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | None of the same |
-| [Maple](https://aireceptionists.cc/receptionists/maple) | $150 | OpenTable |
-| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | OpenTable |
-| [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | OpenTable |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Square |
+| [Maple](https://aireceptionists.cc/receptionists/maple) | $150 | Toast, Square, Clover, OpenTable |
+| [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $154 | Square |
+| [Loman AI](https://aireceptionists.cc/receptionists/loman-ai) | $199 | Toast, Square, Clover, OpenTable |
+| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | OpenTable, Toast |
 
 ## More about Yelp Host
 
@@ -50,7 +50,7 @@ Yes. Its lowest price was $149 a month (500 calls) on Jan 21, 2026 and is $249 a
 
 ### Is Yelp Host cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Yelp Host that costs least at that volume comes to $249 a month on its published prices. Of the 80 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 47 cost less (the lowest, Caddy, $19.99) 1 the same, and 32 cost more. Across every kind of product for the same trades, 69 of 124 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Yelp Host](https://aireceptionists.cc/receptionists/yelp-host/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Yelp Host that costs least at that volume comes to $249 a month on its published prices. Of the 82 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 49 cost less (the lowest, Caddy, $19.99) 1 the same, and 32 cost more. Across every kind of product for the same trades, 71 of 126 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Yelp Host](https://aireceptionists.cc/receptionists/yelp-host/alternatives).
 
 ### Is Yelp Host or AI Phone 360 cheaper?
 
@@ -70,7 +70,7 @@ The pages of Yelp Host we read say nothing about HIPAA or a business associate a
 
 ### What does Yelp Host integrate with?
 
-Yelp Host says it connects to Yelp Guest Manager, OpenTable, Toast, Square, Clover (POS), POS (phone orders), according to its own pages (read Dec 8, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Yelp Host says it connects to Yelp Guest Manager, OpenTable, Toast, Square, Clover, POS (phone orders), according to its own pages (read Dec 8, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Yelp Host for?
 
@@ -78,7 +78,7 @@ Yelp Host names one trade on its own pages: restaurants.
 
 ### What are the alternatives to Yelp Host?
 
-196 other AI receptionists and answering services serve the same trades. Yelp Host alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+197 other AI receptionists and answering services serve the same trades. Yelp Host alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

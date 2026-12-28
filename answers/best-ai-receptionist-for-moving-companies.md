@@ -30,11 +30,11 @@ A moving company's phone is quote requests with a date, a size and two addresses
 
 The bill for 300 calls a month on the cheapest plan with that connection, direct connections only.
 
-- **Workiz:** [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149), [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299) and [FixCall AI](https://aireceptionists.cc/receptionists/fixcall-ai) ($449), and 4 more.
+- **Workiz:** [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149), [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299) and [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) ($345), and 5 more.
 - **Jobber:** [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), and 22 more.
-- **Housecall Pro:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146), [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149) and [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), and 14 more.
-- **HubSpot:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($99), and 34 more.
-- **Salesforce:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Squaretalk](https://aireceptionists.cc/receptionists/squaretalk) ($126) and [Zeeg](https://aireceptionists.cc/receptionists/zeeg) ($157), and 20 more.
+- **Housecall Pro:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146), [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149) and [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), and 15 more.
+- **HubSpot:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($99), and 35 more.
+- **Salesforce:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Squaretalk](https://aireceptionists.cc/receptionists/squaretalk) ($126) and [800.com](https://aireceptionists.cc/receptionists/800-com) ($149), and 22 more.
 
 ## What to ask before you sign
 

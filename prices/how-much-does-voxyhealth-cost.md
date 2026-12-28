@@ -10,8 +10,8 @@ What 300 calls a month cost at VoxyHealth cannot be worked out from its pages. T
 | --- | ---: | --- |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | athenahealth, eClinicalWorks |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | athenahealth, eClinicalWorks |
+| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | athenahealth, eClinicalWorks, NextGen |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | athenahealth, eClinicalWorks, NextGen |
-| [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | eClinicalWorks, athenahealth |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | athenahealth, eClinicalWorks, NextGen |
 
 ## More about VoxyHealth
@@ -38,7 +38,7 @@ VoxyHealth names 2 trades on its own pages: medical practices and insurance agen
 
 ### What are the alternatives to VoxyHealth?
 
-219 other AI receptionists and answering services serve the same trades. VoxyHealth alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+220 other AI receptionists and answering services serve the same trades. VoxyHealth alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

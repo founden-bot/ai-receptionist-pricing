@@ -1,4 +1,13 @@
 vendor,system,name,how,quote,source
+800-com,google-calendar,Google Calendar,native,"Connect Google Calendar or Calendly so your agent can suggest available times, book appointments, and manage scheduling during the call.",https://www.800.com/ai-agents
+800-com,calendly,Calendly,native,"Connect Google Calendar or Calendly so your agent can suggest available times, book appointments, and manage scheduling during the call.",https://www.800.com/ai-agents
+800-com,outlook,Microsoft Outlook Calendar,native,Connect your Microsoft 365 calendar so your 800 AI Agent can book appointments in Outlook.,https://www.800.com/integrations
+800-com,zapier,Zapier,native,An automation tool that links apps to streamline your workflows.,https://www.800.com/integrations
+800-com,make,Make,native,A no-code platform to build automated workflows between tools.,https://www.800.com/integrations
+800-com,slack,Slack,native,"A team chat platform for fast, organized communication and collaboration.",https://www.800.com/integrations
+800-com,hubspot,HubSpot,native,"Tools for marketing, sales, and support in one easy-to-use platform.",https://www.800.com/integrations
+800-com,salesforce,Salesforce,native,"A CRM that helps manage leads, sales, and customer relationships.",https://www.800.com/integrations
+800-com,gohighlevel,GoHighLevel,native,CRM and marketing automation built for agencies and small businesses.,https://www.800.com/integrations
 9th-island-ai,dentrix,Dentrix,unclear,"Deep EMR / PMS integration (Dentrix, Eaglesoft, Epic)",https://9thislandai.com/pricing
 9th-island-ai,eaglesoft,Eaglesoft,unclear,"Deep EMR / PMS integration (Dentrix, Eaglesoft, Epic)",https://9thislandai.com/pricing
 9th-island-ai,epic,Epic,unclear,"Deep EMR / PMS integration (Dentrix, Eaglesoft, Epic)",https://9thislandai.com/pricing
@@ -68,6 +77,11 @@ abby-connect,keap,Keap,native,Keap CRM & Sales,https://www.abby.com/integrations
 abby-connect,zendesk,Zendesk,native,Zendesk Integration: Every Call Becomes a Ticket,https://www.abby.com/integration/zendesk/
 abby-connect,slack,Slack,native,Slack Integration: Call Summaries in Your Channels,https://www.abby.com/integration/slack/
 abby-connect,google-sheets,Google Sheets,native,Google Sheets Integration: Every Call Logged as a Row,https://www.abby.com/integration/google-sheets/
+abby-connect,halaxy,Halaxy,native,"offers real openings from your live Halaxy availability (first available included), and books the appointment into Halaxy while the patient is on the phone.",https://www.abby.com/integration/halaxy/
+abby-connect,make,Make,native,every call record they produce can trigger the Make scenarios you build.,https://www.abby.com/integration/make/
+abby-connect,monday-com,monday.com,native,"each one lands on your monday.com board as a new item: status set, caller details in the columns",https://www.abby.com/integration/monday/
+abby-connect,quickbooks,QuickBooks,native,"every conversation lands where your books live: matched to the QuickBooks customer, summarized, and ready to act on.",https://www.abby.com/integration/quickbooks/
+abby-connect,shopify,Shopify,native,"Who called, what they asked, and what was promised: logged on the Shopify customer, next to their orders.",https://www.abby.com/integration/shopify/
 adit,,AbelDent,native,"Adit has developed custom, direct integrations with each of the below EHRs/PMS",https://adit.com/integrations
 adit,carestream-dental,Carestream,native,"Adit has developed custom, direct integrations with each of the below EHRs/PMS",https://adit.com/integrations
 adit,,ClearDent,native,"Adit has developed custom, direct integrations with each of the below EHRs/PMS",https://adit.com/integrations
@@ -235,6 +249,9 @@ aira,casepeer,CASEpeer,zapier,CasePeer via Zapier CasePeer is a personal injury 
 aira,slack,Slack,zapier,Slack via Zapier The team messaging platform for modern workplaces.,https://www.getaira.io/integrations
 aira,zapier,Zapier,zapier,"Connect Aira to your CRM, billing, scheduling, and more through Zapier.",https://www.getaira.io/integrations
 aira,google-sheets,Google Sheets,zapier,"Google Sheets via Zapier Google's collaborative spreadsheet, used by teams for everything from budgets to lead tracking.",https://www.getaira.io/integrations
+aira,monday-com,monday.com,zapier,Send Aira call data to Monday automatically.,https://www.getaira.io/integrations/monday
+aira,quickbooks,QuickBooks,zapier,Send Aira call data to QuickBooks automatically.,https://www.getaira.io/integrations/quickbooks
+aira,shopify,Shopify,zapier,Send Aira call data to Shopify automatically.,https://www.getaira.io/integrations/shopify
 aircall,hubspot,HubSpot,native,"Aircall's AI Voice Agents connect natively with HubSpot, Salesforce, Zendesk, Shopify, Stripe, and Calendly, and can read and write data during the call.",https://aircall.io/products/ai/voice-agent/
 aircall,salesforce,Salesforce,native,"Aircall's AI Voice Agents connect natively with HubSpot, Salesforce, Zendesk, Shopify, Stripe, and Calendly, and can read and write data during the call.",https://aircall.io/products/ai/voice-agent/
 aircall,calendly,Calendly,native,"Aircall's AI Voice Agents connect natively with HubSpot, Salesforce, Zendesk, Shopify, Stripe, and Calendly, and can read and write data during the call.",https://aircall.io/products/ai/voice-agent/
@@ -318,6 +335,10 @@ allo,whatconverts,WhatConverts,native,WhatConverts CRM,https://www.withallo.com/
 allo,slack,Slack,zapier,Trigger 1. Catch Hook Webhooks by Zapier + Action 2. Send Channel Message Slack,https://www.withallo.com/integrations/zapier
 allo,make,Make,zapier,"Connect any CRM, even one you built, with webhooks, the Allo API, Zapier or Make",https://www.withallo.com/integrations
 allo,google-sheets,Google Sheets,native,Google Sheets Push call logs and outcomes to a live spreadsheet for reporting and automations,https://www.withallo.com/integrations
+allo,axiscare,AxisCare,native,"Allo connects your agency's phone to AxisCare, so every call lands in the Call Log on the right client, lead or caregiver",https://www.withallo.com/integrations/axiscare
+allo,monday-com,monday.com,native,Every call logged on the right monday.com item,https://www.withallo.com/integrations/monday
+allo,quickbooks,QuickBooks,native,"When a QuickBooks customer calls, Allo shows their outstanding invoices, total invoices and lifetime revenue before you answer.",https://www.withallo.com/integrations/quickbooks
+allo,shopify,Shopify,native,Your Shopify customers sync into Allo.,https://www.withallo.com/integrations/shopify
 aloware,hubspot,HubSpot,native,Native HubSpot integration: Aloware runs inside HubSpot and AloAi Voice Agents update HubSpot properties automatically.,https://aloware.com/integrations
 aloware,salesforce,Salesforce,native,"Native Salesforce CRM integration for calling, SMS, and call logging.",https://aloware.com/integrations
 aloware,pipedrive,Pipedrive,native,Native Pipedrive CRM integration for calling and SMS workflows.,https://aloware.com/integrations
@@ -330,6 +351,7 @@ aloware,slack,Slack,native,Native Slack integration for team notifications.,http
 aloware,zapier,Zapier,native,Native Zapier integration for workflow automation.,https://aloware.com/integrations
 aloware,n8n,n8n,native,Native n8n workflow integration.,https://aloware.com/integrations
 aloware,google-sheets,Google Sheets,zapier,Contacts to Google Sheets Clio Manage via Zapier,https://aloware.com/developers/connect-claude-mcp
+aloware,guesty,Guesty,native,"Calls and SMS can now be instantly logged to Guesty, while guest info syncs back to Aloware for pre-call information.",https://aloware.com/integrations/guesty
 answerconnect,clio,Clio,native,Each call your receptionists take goes straight to your Clio Grow Lead Inbox.,https://www.answerconnect.com/integrations/clio-grow
 answerconnect,salesforce,Salesforce,native,Salesforce | Seamlessly transfer call information and qualified leads directly to your CRM.,https://www.answerconnect.com/integrations
 answerconnect,hubspot,HubSpot,native,Hubspot | Manage calls and categorise leads directly in your dashboard.,https://www.answerconnect.com/integrations
@@ -649,6 +671,8 @@ botpress,zendesk,Zendesk,native,Botpress Integration | Works with Zendesk,https:
 botpress,slack,Slack,native,AI Customer Support Platform with Slack Integration | Botpress,https://botpress.com/integrations/slack
 botpress,zapier,Zapier,native,AI Customer Support Platform with Zapier Integration | Botpress,https://botpress.com/integrations/zapier
 botpress,google-sheets,Google Sheets,native,AI Customer Support Platform with Google Sheets Public Sync Integration | Botpress,https://botpress.com/integrations/plus-google-sheets
+botpress,monday-com,monday.com,native,Your bot can create items in your Monday.com boards.,https://botpress.com/integrations/monday
+botpress,shopify,Shopify,unclear,Botpress integrates with Shopify through three integrations on the Botpress Hub,https://botpress.com/integrations/shopify
 boulevard,google-calendar,Google Calendar,native,Boulevard’s 2-way calendar sync with your Google Calendar allows you to stay on top of all obligations.,https://www.joinblvd.com/integrations
 boulevard,apple-calendar,Apple Calendar,native,Boulevard’s 2-way calendar sync with Apple Calendar lets you stay on top of all personal and professional obligations.,https://www.joinblvd.com/integrations
 boulevard,quickbooks,QuickBooks Online,native,Boulevard’s QuickBooks Online integration automatically syncs each day’s sales and payment settlement data into QuickBooks.,https://www.joinblvd.com/integrations
@@ -793,6 +817,37 @@ callrail,yardi,Yardi,native,"For property management teams, Yardi adds real-time
 callrail,jobber,Jobber,native,your Voice Assist agent can book appointments directly into your Jobber calendar during a call.,https://support.callrail.com/hc/en-us/articles/18204436808589-Jobber-integration
 callrail,nexhealth,NexHealth (EHR connector),unclear,Connecting CallRail to your Electronic Health Record (EHR) via Nexhealth,https://support.callrail.com/hc/en-us/articles/48110897574925-Connecting-CallRail-to-your-Electronic-Health-Record-EHR-via-Nexhealth
 callrail,hubspot,HubSpot,native,HubSpot integration,https://support.callrail.com/hc/en-us/articles/5711820544269-HubSpot-integration
+callrail,athenahealth,athenahealth,native,Voice Assist checks your records in athenahealth to identify whether the caller is a new or existing patient.,https://www.callrail.com/integrations/athenahealth
+callrail,carestream-dental,Carestream Dental,native,Voice Assist checks your records in PracticeWorks to identify whether the caller is a new or existing patient.,https://www.callrail.com/integrations/practiceworks
+callrail,clio,Clio,native,"Voice Assist qualifies the caller, checks your real-time Clio Manage availability, and books the consultation directly into your calendar",https://www.callrail.com/integrations/clio-manage
+callrail,close,Close,native,"When a call comes in, your AI agent instantly references your Close records, recognizing exactly who is calling before the conversation even starts.",https://www.callrail.com/integrations/close
+callrail,cloud-9,Cloud 9,native,Voice Assist checks your records in Cloud 9 to identify whether the caller is a new or existing patient.,https://www.callrail.com/integrations/cloud-9
+callrail,curve-dental,Curve Dental,native,Voice Assist checks your records in Curve Dental to identify whether the caller is a new or existing patient.,https://www.callrail.com/integrations/curve-dental
+callrail,denticon,Denticon,native,Voice Assist checks your records in Denticon to identify whether the caller is a new or existing patient.,https://www.callrail.com/integrations/denticon
+callrail,dentrix-ascend,Dentrix Ascend,native,Voice Assist checks your records in Dentrix Ascend to identify whether the caller is a new or existing patient.,https://www.callrail.com/integrations/dentrix-ascend
+callrail,dentrix,Dentrix,native,Voice Assist checks your records in Dentrix to identify whether the caller is a new or existing patient.,https://www.callrail.com/integrations/dentrix
+callrail,docketwise,Docketwise,native,"When a call comes in, your AI agent instantly references your records in DocketWise, recognizing exactly who is calling and personalizing the conversation before it even starts.",https://www.callrail.com/integrations/docketwise
+callrail,dolphin,Dolphin Management,native,Voice Assist checks your records in Dolphin to identify whether the caller is a new or existing patient.,https://www.callrail.com/integrations/dolphin
+callrail,eaglesoft,Eaglesoft,native,Voice Assist checks your records in Eaglesoft to identify whether the caller is a new or existing patient.,https://www.callrail.com/integrations/eaglesoft
+callrail,eclinicalworks,eClinicalWorks,native,Voice Assist checks your records in eClinicalWorks to identify whether the caller is a new or existing patient.,https://www.callrail.com/integrations/eclinicalworks
+callrail,jobnimbus,JobNimbus,native,Voice Assist integrates with JobNimbus to recognize existing contacts instantly,https://www.callrail.com/integrations/jobnimbus
+callrail,jobtread,JobTread,native,"When a call comes in, your AI agent instantly references your JobTread records, recognizing exactly who is calling before the conversation even starts.",https://www.callrail.com/integrations/jobtread
+callrail,lawmatics,Lawmatics,native,"When a call comes in, your AI agent instantly references your Lawmatics records, recognizing exactly who is calling and personalizing the conversation before it even starts.",https://www.callrail.com/integrations/lawmatics
+callrail,modmed,ModMed,native,Voice Assist checks your records in ModMed to identify whether the caller is a new or existing patient.,https://www.callrail.com/integrations/modmed
+callrail,nextgen,NextGen,native,Voice Assist checks your records in NextGen Office to identify whether the caller is a new or existing patient.,https://www.callrail.com/integrations/nextgen-office
+callrail,orthotrac,OrthoTrac,native,Voice Assist checks your records in OrthoTrac to identify whether the caller is a new or existing patient.,https://www.callrail.com/integrations/orthotrac
+callrail,pipedrive,Pipedrive,native,Voice Assist integrates with Pipedrive to recognize existing contacts instantly,https://www.callrail.com/integrations/pipedrive
+callrail,serviceminder,ServiceMinder,native,"When a call comes in, your AI agent instantly references your contacts in ServiceMinder, recognizing exactly who is calling and personalizing the conversation before it even starts.",https://www.callrail.com/integrations/serviceminder
+callrail,smokeball,Smokeball,native,"When a call comes in, your AI agent instantly references your Smokeball contacts, recognizing exactly who is calling and personalizing the conversation before it even starts.",https://www.callrail.com/integrations/smokeball
+callrail,workiz,Workiz,native,"When a call comes in, your AI agent instantly references your Workiz records, recognizing exactly who is calling before the conversation even starts.",https://www.callrail.com/integrations/workiz
+callrail,zoho-crm,Zoho CRM,native,Inbound calls handled by Voice Assist create new leads in Zoho.,https://www.callrail.com/integrations/zoho
+callrail,open-dental,Open Dental,native,"The CallRail integration connects your call tracking data directly to Open Dental, so your practice can see which calls turn into booked appointments",https://www.callrail.com/integrations/opendental
+callrail,housecall-pro,Housecall Pro,native,Have CallRail data sent directly to your dashboard in Housecall Pro.,https://www.callrail.com/integrations/housecall-pro
+callrail,mycase,MyCase,native,The CallRail + MyCase integration matches inbound phone calls with existing leads and clients - or creates a new lead when there is no match.,https://www.callrail.com/integrations/mycase
+callrail,salesforce,Salesforce,native,Customize the way you create and track call leads in Salesforce.,https://www.callrail.com/integrations/salesforce
+callrail,servicetitan,ServiceTitan,native,The CallRail call log is available in ServiceTitan and captures detailed records of all inbound calls,https://www.callrail.com/integrations/servicetitan
+callrail,slack,Slack,native,"CallRail's Slack integration brings phone call, text message, and form submission data from CallRail right into your Slack workspace.",https://www.callrail.com/integrations/slack
+callrail,zapier,Zapier,native,"Automate workflows by connecting CallRail to 9,000+ apps with Zapier.",https://www.callrail.com/integrations/zapier
 callsara,,EHR systems (40+ integrations; names not listed on the pages read),unclear,40+ EHR INTEGRATIONS,https://www.callsara.ai/
 callsara,,Practice management and phone systems (named generically),unclear,"Connect directly to your EHR, PMS, and phone system.",https://www.callsara.ai/
 callsetter-ai,,Your CRM (500+ CRMs and tools),unclear,"Fully done for you, inside the CRM you already use. ... Integrates with 500+ CRMs & tools",https://callsetter.ai/
@@ -813,6 +868,8 @@ callsphere,n8n,n8n,zapier,"Pipe them to Zapier, Make, or n8n.",https://callspher
 callsphere,axxess,Axxess,unclear,"Axxess, MatrixCare, WellSky",https://callsphere.ai/blog/ai-voice-agent-home-healthcare-agencies
 callsphere,matrixcare,MatrixCare,unclear,"Axxess, MatrixCare, WellSky",https://callsphere.ai/blog/ai-voice-agent-home-healthcare-agencies
 callsphere,wellsky,WellSky,unclear,"Axxess, MatrixCare, WellSky",https://callsphere.ai/blog/ai-voice-agent-home-healthcare-agencies
+callsphere,monday-com,monday.com,native,"AI agents create items, update statuses, trigger automations, and log customer interactions directly into your Monday boards.",https://callsphere.ai/integrations/monday
+callsphere,shopify,Shopify,native,"CallSphere installs as a Shopify app (or connects via a custom app) and indexes your products, collections, and order data.",https://callsphere.ai/integrations/shopify
 canary,,Wyndham GEP,unclear,Integrates seamlessly with Wyndham GEP,https://canarytechnologies.com/partners/world-hotels
 canary,,Salto,unclear,"We partner with all major global lock manufacturers, including Salto, Assa Abloy, Dormakaba, Onity and more, to ensure our mobile key solution works with the locks you already have.",https://canarytechnologies.com/products/mobile-key
 canary,,Assa Abloy,unclear,"We partner with all major global lock manufacturers, including Salto, Assa Abloy, Dormakaba, Onity and more, to ensure our mobile key solution works with the locks you already have.",https://canarytechnologies.com/products/mobile-key
@@ -873,6 +930,8 @@ clerx,cal-com,Cal.com,native,Cal.com Integration - Clerx,https://www.clerx.com/i
 clerx,slack,Slack,zapier,"Automatically notify your team via Slack, Microsoft Teams, email, or SMS whenever high-priority leads are captured or urgent consultations are booked.",https://www.clerx.com/integrations/zapier
 clerx,zapier,Zapier,native,Zapier Integration - Clerx,https://www.clerx.com/integrations/zapier
 clerx,n8n,n8n,native,n8n Automation Open-source workflow automation platform with advanced customization for complex business process automation.,https://www.clerx.com/integrations
+clerx,make,Make,native,Workflow triggered and synced via Make,https://www.clerx.com/integrations/make
+clerx,monday-com,monday.com,native,Call summary and intake data logged in Monday.com,https://www.clerx.com/integrations/monday
 cloudtalk,google-calendar,Google Calendar,native,"Books appointments in Google Calendar, Outlook, Calendly, or Cal.com",https://www.cloudtalk.io/ai-receptionist/
 cloudtalk,outlook,Outlook,native,"Books appointments in Google Calendar, Outlook, Calendly, or Cal.com",https://www.cloudtalk.io/ai-receptionist/
 cloudtalk,calendly,Calendly,native,"Books appointments in Google Calendar, Outlook, Calendly, or Cal.com",https://www.cloudtalk.io/ai-receptionist/
@@ -906,6 +965,9 @@ convocore,outlook,Outlook Calendar,native,"Connect your calendar (Google Calenda
 convocore,calendly,Calendly,native,"Connect your calendar (Google Calendar, Outlook Calendar or Calendly)",https://convocore.app/ai-receptionist/appointment-booking
 convocore,hubspot,HubSpot,api,"Connect an AI voice agent and chatbot to HubSpot through API tools, webhooks or HubSpot's MCP server.",https://convocore.app/integrations
 convocore,zapier,Zapier,api,"Connect an AI voice and chat agent to Zapier, Make and n8n: webhooks out, REST API in",https://convocore.app/integrations
+convocore,google-sheets,Google Sheets,native,"add the Google Sheets tool to an agent, and the agent can write leads and conversation data to a sheet you choose.",https://convocore.app/integrations/google-sheets
+convocore,salesforce,Salesforce,api,"writes what it learns into Salesforce: it can look up the caller, create a lead or contact, and log the conversation as a task.",https://convocore.app/integrations/salesforce
+convocore,shopify,Shopify,native,"Customers can ask where their order is, and the agent looks up the order through the Shopify connector.",https://convocore.app/ai-chatbot-for/shopify
 crevio,google-calendar,Google Calendar,native,Google Calendar Calendar Clear a day without calling everyone,https://crevio.co/integrations
 crevio,outlook,Microsoft Outlook,native,Microsoft Outlook Email Find every quote request you missed,https://crevio.co/integrations
 crevio,,Gmail,native,Gmail Email Never leave a customer email unanswered,https://crevio.co/integrations
@@ -1095,6 +1157,7 @@ echocall,zapier,Zapier,native,"Workflow automation n8n, Zapier, Make and your ow
 echocall,make,Make,native,"Workflow automation n8n, Zapier, Make and your own webhooks",https://echocall.de/en/integration
 echocall,n8n,n8n,native,"Workflow automation n8n, Zapier, Make and your own webhooks",https://echocall.de/en/integration
 echocall,google-sheets,Google Sheets,native,"Team and documents Slack, Microsoft Teams, Gmail, Notion, Jira, Google Sheets",https://echocall.de/en/integration
+echocall,shopify,Shopify,native,"Ready-made connections for Shopify and Shopware let the agent look up orders, shipments, invoices and products.",https://echocall.de/en/use-case/ecommerce
 echowin,google-calendar,Google Calendar,native,Connect Google Calendar to an echowin phone agent so it offers open times from your calendar and books the appointment during the call.,https://echo.win/docs
 echowin,gohighlevel,GoHighLevel,unclear,"Build a client's AI phone agent in their own echowin account and connect it to their GoHighLevel sub-account, calendar and workflows.",https://echo.win/docs
 echowin,zapier,Zapier,zapier,"send every call summary to Slack, n8n, Make or Zapier.",https://echo.win/docs
@@ -1417,6 +1480,8 @@ hatch,salesforce,Salesforce,native,"Hatch integrates with ServiceTitan, LeadPerf
 hatch,serviceminder,ServiceMinder,native,Hatch Now Integrates with ServiceMinder CRM,https://www.usehatchapp.com/blog/hatch-serviceminder-integration
 hatch,companycam,CompanyCam,native,CompanyCam + Hatch,https://www.usehatchapp.com/integrations/companycam
 hatch,zapier,Zapier,native,Zapier + Hatch,https://www.usehatchapp.com/integrations/zapier
+hatch,leadperfection,LeadPerfection,native,Bidirectional sync keeps LeadPerfection as your source of truth while Hatch handles execution.,https://www.usehatchapp.com/integration/leadperfection
+hatch,leap,LEAP,native,Connect Hatch to Leap,https://www.usehatchapp.com/integrations/leap
 haven,buildium,Buildium,unclear,"Property management systems (e.g., Buildium, RentManager, Rentvine)",https://usehaven.ai/terms-of-service
 haven,rent-manager,RentManager,unclear,"Property management systems (e.g., Buildium, RentManager, Rentvine)",https://usehaven.ai/terms-of-service
 haven,rentvine,Rentvine,unclear,"Property management systems (e.g., Buildium, RentManager, Rentvine)",https://usehaven.ai/terms-of-service
@@ -1580,6 +1645,8 @@ intercom,outlook,Microsoft Outlook,native,Microsoft Outlook Fin connects to Outl
 intercom,close,Close,native,Close Operator and Copilot connect to Close with each teammate's own access.,https://www.intercom.com/integrations
 intercom,zapier,Zapier,native,Intercom + Zapier Integration (MCP) | Intercom,https://www.intercom.com/integrations/connectors/zapier
 intercom,google-sheets,Google Sheets,zapier,Tagging users from a Google Sheets You can choose to tag users from a Google Spreadsheet using Zapier by using this template.,https://www.intercom.com/help/en/articles/304-zapier-app
+intercom,shopify,Shopify,native,Fin connects to Shopify over MCP and uses the tools you allow in customer conversations,https://www.intercom.com/integrations/connectors/shopify
+intercom,quickbooks,QuickBooks,api,Set up the API call to your QuickBooks system.,https://www.intercom.com/integrations/connectors/quickbooks
 intermedia-unite,salesforce,Salesforce,native,"Salesforce, Service Now, NetSuite, MS Dynamics",https://www.intermedia.com/products/unite/pricing
 intermedia-unite,,ServiceNow,native,"Salesforce, Service Now, NetSuite, MS Dynamics",https://www.intermedia.com/products/unite/pricing
 intermedia-unite,hubspot,HubSpot CRM,native,"Sugar CRM, Zoho CRM, Zendesk, HubSpot CRM, Pipedrive",https://www.intermedia.com/products/unite/pricing
@@ -1720,6 +1787,8 @@ krispcall,zendesk,Zendesk,native,Zendesk Integration with KrispCall's Cloud Tele
 krispcall,slack,Slack,native,Slack Integration with KrispCall Cloud Phone & Call Center,https://krispcall.com/integration/slack/
 krispcall,n8n,n8n,zapier,Create sophisticated automations between KrispCall and your stack using n8n.,https://krispcall.com/integration/
 krispcall,google-sheets,Google Sheets,zapier,Create KrispCall contacts from new Google Sheets rows,https://krispcall.com/integration/zapier/
+krispcall,make,Make,native,Make helps automate your workflows and syncs your telephony interactions.,https://krispcall.com/integration/make/
+krispcall,monday-com,monday.com,native,KrispCall integration with monday.com will let you initiate calls directly from the Monday.com board.,https://krispcall.com/integration/monday/
 lace-ai,servicetitan,ServiceTitan,native,"The AI CSR connects directly with ServiceTitan to access job types, technician skills, schedules, and availability.",https://help.lace.ai/articles/8563125890-ai-csr-frequently-asked-questions-faq
 leadlock,servicetitan,ServiceTitan,api,ServiceTitan and anything else with an API can be connected.,https://www.leadlock.ai/about
 leadlock,gohighlevel,GoHighLevel,native,"GoHighLevel, Cal.com, Square Appointments, Jobber, Calendly, Pipedrive, Zoho CRM, ServiceM8, Clio, NexHealth and Housecall Pro work out of the box.",https://www.leadlock.ai/about
@@ -2143,6 +2212,7 @@ marlie-ai,zendesk,Zendesk,native,Zendesk Sell Sales CRM Integration Turn Every C
 marlie-ai,slack,Slack,native,Slack Notifications Instant Call Alerts in Your Slack Channels,https://www.marlie.ai/integrations/slack
 marlie-ai,make,Make,zapier,"For everything else, Marlie works with Zapier and Make, 8,000+ apps",https://www.marlie.ai/solutions/crm-zapier-integration
 marlie-ai,google-sheets,Google Sheets,native,Google Sheets Data & Spreadsheet Integration Every Call Automatically Logged to Google Sheets,https://www.marlie.ai/integrations/google-sheets
+marlie-ai,shopify,Shopify,native,"Marlie queries your Shopify store in real time to pull up order status, tracking information, and delivery estimates during the call.",https://www.marlie.ai/integrations/shopify
 masalavoice,toast,Toast,native,"Toast AI phone ordering with MasalaVoice: the AI answers your existing number 24/7, takes complex orders and sends them into Toast like any other order.",https://www.masalavoice.com/integrations
 masalavoice,square,Square,native,"Square AI phone ordering with MasalaVoice: keep your current number, take orders in English, Hindi and 9 more languages, and send them into Square.",https://www.masalavoice.com/integrations
 masalavoice,clover,Clover,native,"Clover AI phone ordering with MasalaVoice: AI answers your existing number 24/7, handles Jain, allergy and spice requests, and sends orders into Clover.",https://www.masalavoice.com/integrations
@@ -2371,6 +2441,9 @@ nextiva,close,Close,native,"Inside sales teams use it with NEXT and XBert AI to 
 nextiva,copper,Copper,native,"Sales reps use NEXT and XBert AI to update contacts, move opportunities, and track follow-up tasks in Copper during customer conversations.",https://www.nextiva.com/integrations
 nextiva,zendesk,Zendesk,native,"Support teams use Zendesk with NEXT, XBert AI, and NextOS to open the right ticket on a call, create new tickets, and keep every call, email, and note on the ticket.",https://www.nextiva.com/integrations
 nextiva,outlook,Microsoft Outlook,native,The Outlook Calendar integration gives Nextiva’s AI Employees direct access to Microsoft Outlook Calendar.,https://www.nextiva.com/integrations/outlook-calendar
+nextiva,monday-com,monday.com,native,XBert AI finds the ticket on your monday.com board and tells the customer where it stands.,https://www.nextiva.com/integrations/monday-com
+nextiva,quickbooks,QuickBooks,native,XBert AI finds your QuickBooks Online customer record and retrieves the invoice and its payments.,https://www.nextiva.com/integrations/quickbooks-online
+nextiva,shopify,Shopify,native,XBert AI finds the order in Shopify and reads back its status and shipment tracking.,https://www.nextiva.com/integrations/shopify
 nextphone,google-calendar,Google Calendar,native,"Books into Google, Outlook & more",https://www.getnextphone.com/pricing
 nextphone,clio,Clio,native,Features: Create Clio contacts Check availability Book consultations Log leads in Clio Grow,https://www.getnextphone.com/integrations/clio
 nextphone,hubspot,HubSpot,native,"Updates your CRM, including HubSpot, Clio & more",https://www.getnextphone.com/pricing
@@ -2422,6 +2495,7 @@ nextphone,keap,Keap,native,Keap CRM and automation for small businesses,https://
 nextphone,slack,Slack,native,Slack Team messaging and collaboration,https://www.getnextphone.com/integrations
 nextphone,make,Make,zapier,Make Build automated workflows on a visual canvas,https://www.getnextphone.com/integrations
 nextphone,towbook,Towbook,native,"creates the tow call in your Towbook account before the caller hangs up, and can send it straight to your closest checked-in driver",https://www.getnextphone.com/integrations/towbook
+nextphone,shopify,Shopify,zapier,"each caller becomes a Shopify or WooCommerce customer, a Gorgias ticket or a Klaviyo profile through Zapier",https://www.getnextphone.com/answering-service-for-ecommerce
 nlpearl,shopify,Shopify,native,Connect Shopify to NLPearl AI Phone Agents,https://nlpearl.ai/integrations
 nlpearl,pipedrive,Pipedrive,native,Connect Pipedrive to NLPearl AI Phone Agents,https://nlpearl.ai/integrations
 nlpearl,,Stripe,native,Connect Stripe to NLPearl AI Phone Agents,https://nlpearl.ai/integrations
@@ -2519,6 +2593,7 @@ oncrew,slack,Slack,zapier,"trigger multi-step routing into Jobber, ServiceTitan,
 oncrew,make,Make,zapier,"the webhook export, which you connect with Zapier or Make",https://oncrew.ai/integrations
 oncrew,n8n,n8n,zapier,"That URL is owned by Zapier, Make, n8n, or a custom endpoint",https://oncrew.ai/blog/servicetitan-ai-integration-phone-answering
 oncrew,google-sheets,Google Sheets,zapier,"trigger multi-step routing into Jobber, ServiceTitan, Airtable, Slack, or Google Sheets",https://oncrew.ai/integrations
+oncrew,fieldroutes,FieldRoutes,zapier,posts the structured JSON record to your Zapier or Make workflow for FieldRoutes.,https://oncrew.ai/answering-service-integrations/fieldroutes
 ooma,google-calendar,Google Calendar,native,AI Receptionist can schedule appointments through Ooma Online Booking Pages. The booking system integrates with: Google Calendar Microsoft Calendar. This allows callers to book available appointment times directly during the call.,https://www.ooma.com/small-business-phone-systems/ai-answering-service-ai-receptionist/
 ooma,outlook,Microsoft Calendar,native,AI Receptionist can schedule appointments through Ooma Online Booking Pages. The booking system integrates with: Google Calendar Microsoft Calendar.,https://www.ooma.com/small-business-phone-systems/ai-answering-service-ai-receptionist/
 ooma,salesforce,Salesforce,unclear,Salesforce: Boost customer experience and employee productivity by integrating Salesforce CRM with Ooma Office.,https://www.ooma.com/small-business-phone-systems/plans/
@@ -2877,7 +2952,7 @@ rosie,calendly,Calendly,native,Requires a paid Calendly account and is available
 rosie,acuity-scheduling,Acuity Scheduling,native,Direct scheduling is only available with a paid Acuity account (Premium subscription or higher).,https://heyrosie.com/support/en/articles/13162068-scheduling-acuity-integration
 rosie,appointlet,Appointlet,native,"At this time, only individual scheduling pages are supported.",https://heyrosie.com/support/en/articles/13134186-scheduling-appointlet-integration
 rosie,zapier,Zapier,native,"Zapier integration - connect to 1,000+ apps",https://heyrosie.com/pricing
-rosie,shopify,Shopify,native,,https://heyrosie.com/features/shopify
+rosie,shopify,Shopify,native,"Rosie verifies the caller, looks up the order, reads the fulfillment and shipping status, and gives them a clear answer",https://heyrosie.com/features/shopify
 rosie,jobber,Jobber,native,"Connect your CRM so every call, text, and chat Rosie handles gets logged on the right customer automatically.",https://heyrosie.com/support/en/articles/16419280-crm-integrations
 rosie,housecall-pro,Housecall Pro,native,"Connect your CRM so every call, text, and chat Rosie handles gets logged on the right customer automatically.",https://heyrosie.com/support/en/articles/16419280-crm-integrations
 rosie,servicem8,ServiceM8,native,"Connect your CRM so every call, text, and chat Rosie handles gets logged on the right customer automatically.",https://heyrosie.com/support/en/articles/16419280-crm-integrations
@@ -3579,7 +3654,9 @@ workiz-genius-answering,zapier,Zapier,native,"Workiz Zapier Integration: Automat
 avant-xaida,,Best Practice,unclear,"Connects to Best Practice so patients book on the spot, reducing delays.",https://avant.org.au/practice/xaida
 yelp-host,,Yelp Guest Manager,native,Pair Host and Yelp Guest Manager together to save on bundled pricing,https://business.yelp.com/restaurants/products/yelp-host/
 yelp-host,opentable,OpenTable,native,"Yelp Host now integrates with OpenTable, bringing AI-powered phone reservation management",https://blog.yelp.com/news/yelp-host-voice-ai-adds-opentable-reservations-and-takeout-ordering-for-restaurants/
-yelp-host,,"Toast, Square, Clover (POS)",native,"whether you use Toast, Square, Clover, or others",https://blog.yelp.com/news/yelp-host-voice-ai-adds-opentable-reservations-and-takeout-ordering-for-restaurants/
+yelp-host,toast,Toast,native,"whether you use Toast, Square, Clover, or others",https://blog.yelp.com/news/yelp-host-voice-ai-adds-opentable-reservations-and-takeout-ordering-for-restaurants/
+yelp-host,square,Square,native,"whether you use Toast, Square, Clover, or others",https://blog.yelp.com/news/yelp-host-voice-ai-adds-opentable-reservations-and-takeout-ordering-for-restaurants/
+yelp-host,clover,Clover,native,"whether you use Toast, Square, Clover, or others",https://blog.yelp.com/news/yelp-host-voice-ai-adds-opentable-reservations-and-takeout-ordering-for-restaurants/
 yelp-host,,POS (phone orders),unclear,Sync your POS for phone orders.,https://business.yelp.com/restaurants/products/yelp-host/
 yobi,zoho-crm,Zoho,native,Customer conversations handled by Kate sync directly to Zoho.,https://yobi.com/integrations/
 yobi,dentrix,Dentrix,native,"The most widely used dental practice management system, directly connected.",https://yobi.com/integrations/
@@ -3603,6 +3680,8 @@ zeeg,pipedrive,Pipedrive,native,"Every call, booking and form lands on the conta
 zeeg,salesforce,Salesforce,native,"Every call, booking and form lands on the contact, synced with HubSpot, Pipedrive and Salesforce.",https://zeeg.me/en/about-us
 zeeg,zapier,Zapier,native,Zapier,https://zeeg.me/en/pricing
 zeeg,,Webhook / API (call data to your CRM),api,Call data sent to your CRM or webhook,https://zeeg.me/en/pricing
+zeeg,apple-calendar,Apple Calendar,native,Connect Apple Calendar to your scheduling,https://zeeg.me/en/integrations/apple-calendar
+zeeg,slack,Slack,native,"posts bookings, cancellations, no-shows, form leads and AI phone agent calls to a channel or as a DM to the right person.",https://zeeg.me/en/integrations/slack
 booking-pro-ai,google-calendar,Google Calendar,native,Google Calendar sync: Included on every plan,https://zendiva.com/pricing/
 booking-pro-ai,square,Square,native,"Salon Integrations With Google Calendar, Stripe and Square",https://zendiva.com/product/integrations/
 booking-pro-ai,clover,Clover,native,"Which payment providers can we connect? Options include Stripe, Square, Sola and Clover.",https://zendiva.com/product/integrations/

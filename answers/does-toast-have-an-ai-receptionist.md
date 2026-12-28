@@ -8,10 +8,12 @@ This counts only an AI that answers the business's calls and talks with the call
 
 ## Others that connect to Toast
 
-19 others say on their own pages that they connect to Toast, 12 of them directly. The lowest bills on a plan that includes the connection:
+20 others say on their own pages that they connect to Toast, 13 of them directly. The lowest bills on a plan that includes the connection:
 
 | Receptionist | 100 calls | 300 calls | 600 calls |
 | --- | ---: | ---: | ---: |
+| [Loman AI](https://aireceptionists.cc/receptionists/loman-ai) | $199 | $199 | $199 |
+| [Yelp Host](https://aireceptionists.cc/receptionists/yelp-host) | $249 | $249 | $274 |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $299 | $299 | $299 |
 | [RingFoods](https://aireceptionists.cc/receptionists/ringfoods) | $200 | $300 | $500 |
 | [Maple](https://aireceptionists.cc/receptionists/maple) | $350 | $350 | $350 |
@@ -19,6 +21,8 @@ This counts only an AI that answers the business's calls and talks with the call
 | [Merrows](https://aireceptionists.cc/receptionists/merrows) | $171 | $441 | $676 |
 
 A bill is the plan plus the extra minutes or calls it would charge, at 3 minutes a call, on the cheapest plan for that month. Taxes and setup fees are not in it. Nobody pays for a place: the order is the bill. All of them, in their own words: [AI receptionists that work with Toast](ai-receptionist-that-works-with-toast.md).
+
+Step by step: [aireceptionists.cc/ai-phone-ordering-for-restaurants](https://aireceptionists.cc/ai-phone-ordering-for-restaurants).
 
 Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). The same question for 151 phone companies and programs: [aireceptionists.cc/does-it-have-an-ai-receptionist](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 

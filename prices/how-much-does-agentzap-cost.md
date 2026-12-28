@@ -56,7 +56,7 @@ Yes. Its lowest price was $79 a month (50 calls) on Feb 14, 2026 and is $109 a m
 
 ### Is AgentZap cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of AgentZap that costs least at that volume comes to $632.50 a month on its published prices. Of the 111 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 103 cost less (the lowest, Caddy, $19.99) and 8 cost more. Across every kind of product for the same trades, 148 of 164 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AgentZap](https://aireceptionists.cc/receptionists/agentzap/alternatives).
+At 300 calls a month of about 3 minutes, the plan of AgentZap that costs least at that volume comes to $632.50 a month on its published prices. Of the 112 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 104 cost less (the lowest, Caddy, $19.99) and 8 cost more. Across every kind of product for the same trades, 149 of 165 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AgentZap](https://aireceptionists.cc/receptionists/agentzap/alternatives).
 
 ### Is AgentZap or Frontivo.io cheaper?
 
@@ -92,7 +92,7 @@ AgentZap names 38 trades on its own pages: dental offices, medical practices, me
 
 ### What are the alternatives to AgentZap?
 
-304 other AI receptionists and answering services serve the same trades or any small business. AgentZap alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+305 other AI receptionists and answering services serve the same trades or any small business. AgentZap alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

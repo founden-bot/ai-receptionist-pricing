@@ -34,7 +34,7 @@ Juryo names one trade on its own pages: law firms.
 
 ### What are the alternatives to Juryo?
 
-196 other AI receptionists and answering services serve the same trades. Juryo alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+197 other AI receptionists and answering services serve the same trades. Juryo alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

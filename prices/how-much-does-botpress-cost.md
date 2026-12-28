@@ -42,7 +42,7 @@ Botpress Voice says on its own pages that it signs a business associate agreemen
 
 ### What does Botpress Voice integrate with?
 
-Botpress Voice says it connects to Twilio, HubSpot, Salesforce, Google Calendar, Calendly, Cal.com, LiveChat, ClickUp, GoHighLevel, Zoho CRM, Zendesk, Slack and 2 more, according to its own pages (read Dec 24, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Botpress Voice says it connects to Twilio, HubSpot, Salesforce, Google Calendar, Calendly, Cal.com, LiveChat, ClickUp, GoHighLevel, Zoho CRM, Zendesk, Slack and 4 more, according to its own pages (read Dec 24, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Botpress Voice for?
 
@@ -50,7 +50,7 @@ Botpress Voice sells to any small business and names no trade in particular.
 
 ### What are the alternatives to Botpress Voice?
 
-179 other AI receptionists and answering services serve the same trades or any small business. Botpress Voice alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+180 other AI receptionists and answering services serve the same trades or any small business. Botpress Voice alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

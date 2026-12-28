@@ -42,7 +42,7 @@ QuickVOC's lowest published plan, Starter, is $149 a month, or $1,788 a year. Wi
 
 ### Is QuickVOC cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of QuickVOC that costs least at that volume comes to $299 a month on its published prices. Of the 96 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 55 cost less (the lowest, Caddy, $19.99) 4 the same, and 37 cost more. Across every kind of product for the same trades, 86 of 145 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than QuickVOC](https://aireceptionists.cc/receptionists/quickvoc/alternatives).
+At 300 calls a month of about 3 minutes, the plan of QuickVOC that costs least at that volume comes to $299 a month on its published prices. Of the 97 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 56 cost less (the lowest, Caddy, $19.99) 4 the same, and 37 cost more. Across every kind of product for the same trades, 87 of 146 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than QuickVOC](https://aireceptionists.cc/receptionists/quickvoc/alternatives).
 
 ### Is QuickVOC or AgentZap cheaper?
 
@@ -74,7 +74,7 @@ QuickVOC names 15 trades on its own pages: dental offices, HVAC contractors, plu
 
 ### What are the alternatives to QuickVOC?
 
-252 other AI receptionists and answering services serve the same trades or any small business. QuickVOC alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+253 other AI receptionists and answering services serve the same trades or any small business. QuickVOC alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

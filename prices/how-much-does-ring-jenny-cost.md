@@ -39,7 +39,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Is Ring Jenny cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Ring Jenny that costs least at that volume comes to $171 a month on its published prices. Of the 88 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 29 cost less (the lowest, Caddy, $19.99) and 59 cost more. Across every kind of product for the same trades, 44 of 136 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Ring Jenny](https://aireceptionists.cc/receptionists/ring-jenny/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Ring Jenny that costs least at that volume comes to $171 a month on its published prices. Of the 89 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 30 cost less (the lowest, Caddy, $19.99) and 59 cost more. Across every kind of product for the same trades, 45 of 137 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Ring Jenny](https://aireceptionists.cc/receptionists/ring-jenny/alternatives).
 
 ### Is Ring Jenny or AgentZap cheaper?
 
@@ -67,7 +67,7 @@ Ring Jenny names 3 trades on its own pages: plumbers, home service businesses an
 
 ### What are the alternatives to Ring Jenny?
 
-220 other AI receptionists and answering services serve the same trades or any small business. Ring Jenny alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+221 other AI receptionists and answering services serve the same trades or any small business. Ring Jenny alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -40,7 +40,7 @@ Stable's lowest published plan, Small practices, is $99 a month, or $1,188 a yea
 
 ### Is Stable cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Stable that costs least at that volume comes to $299 a month on its published prices. Of the 77 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 51 cost less (the lowest, Caddy, $19.99) 3 the same, and 23 cost more. Across every kind of product for the same trades, 79 of 121 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Stable](https://aireceptionists.cc/receptionists/stable/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Stable that costs least at that volume comes to $299 a month on its published prices. Of the 78 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 52 cost less (the lowest, Caddy, $19.99) 3 the same, and 23 cost more. Across every kind of product for the same trades, 80 of 122 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Stable](https://aireceptionists.cc/receptionists/stable/alternatives).
 
 ### Is Stable or AgentZap cheaper?
 
@@ -68,7 +68,7 @@ Stable names one trade on its own pages: therapists and counselors.
 
 ### What are the alternatives to Stable?
 
-191 other AI receptionists and answering services serve the same trades. Stable alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+192 other AI receptionists and answering services serve the same trades. Stable alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

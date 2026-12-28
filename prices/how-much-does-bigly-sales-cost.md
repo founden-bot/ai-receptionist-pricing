@@ -48,7 +48,7 @@ Its pricing page says most teams are live within 24 hours. Its AI receptionist p
 
 ### Is Bigly Sales cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Bigly Sales that costs least at that volume comes to $179 a month on its published prices. Of the 91 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 29 cost less (the lowest, Caddy, $19.99) 2 the same, and 60 cost more. Across every kind of product for the same trades, 45 of 140 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Bigly Sales](https://aireceptionists.cc/receptionists/bigly-sales/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Bigly Sales that costs least at that volume comes to $179 a month on its published prices. Of the 92 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 30 cost less (the lowest, Caddy, $19.99) 2 the same, and 60 cost more. Across every kind of product for the same trades, 46 of 141 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Bigly Sales](https://aireceptionists.cc/receptionists/bigly-sales/alternatives).
 
 ### Is Bigly Sales or Frontivo.io cheaper?
 
@@ -80,7 +80,7 @@ Bigly Sales names 9 trades on its own pages: medical practices, roofers, home se
 
 ### What are the alternatives to Bigly Sales?
 
-260 other AI receptionists and answering services serve the same trades or any small business. Bigly Sales alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+261 other AI receptionists and answering services serve the same trades or any small business. Bigly Sales alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

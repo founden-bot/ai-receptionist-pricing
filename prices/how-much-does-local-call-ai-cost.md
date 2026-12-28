@@ -48,7 +48,7 @@ Local Call AI's lowest published plan, Standard, is $297 a month, or $3,564 a ye
 
 ### Is Local Call AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Local Call AI that costs least at that volume comes to $524.50 a month on its published prices. Of the 101 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 90 cost less (the lowest, Caddy, $19.99) and 11 cost more. Across every kind of product for the same trades, 128 of 148 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Local Call AI](https://aireceptionists.cc/receptionists/local-call-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Local Call AI that costs least at that volume comes to $524.50 a month on its published prices. Of the 102 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 91 cost less (the lowest, Caddy, $19.99) and 11 cost more. Across every kind of product for the same trades, 129 of 149 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Local Call AI](https://aireceptionists.cc/receptionists/local-call-ai/alternatives).
 
 ### Is Local Call AI or Upfirst cheaper?
 
@@ -84,7 +84,7 @@ Local Call AI names 27 trades on its own pages: dental offices, medical practice
 
 ### What are the alternatives to Local Call AI?
 
-278 other AI receptionists and answering services serve the same trades. Local Call AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+279 other AI receptionists and answering services serve the same trades. Local Call AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

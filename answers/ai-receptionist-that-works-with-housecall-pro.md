@@ -1,6 +1,6 @@
-# AI receptionists that work with Housecall Pro: 58 compared by monthly bill (December 2026)
+# AI receptionists that work with Housecall Pro: 59 compared by monthly bill (December 2026)
 
-**Short answer.** 58 AI receptionists and answering services say on their own pages that they connect to Housecall Pro, 37 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146) and [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149), each on a plan that includes the connection. Housecall Pro sells an AI receptionist of its own, CSR AI. Quoted by its sales team. CSR AI answers calls and chats day or night and books the job on your Housecall Pro schedule.
+**Short answer.** 59 AI receptionists and answering services say on their own pages that they connect to Housecall Pro, 38 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146) and [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149), each on a plan that includes the connection. Housecall Pro sells an AI receptionist of its own, CSR AI. Quoted by its sales team. CSR AI answers calls and chats day or night and books the job on your Housecall Pro schedule.
 
 ## What each says about Housecall Pro
 
@@ -16,6 +16,7 @@
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Direct | "Live (No Cost): ... Housecall Pro" ([source](https://www.nextiva.com/products/xbert.html)) |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $299 | Direct | "the call lands in Jobber, ServiceTitan or Housecall Pro with the summary" ([source](https://www.getnextphone.com/answering-service-for-plumbers)) |
 | [QuickVOC](https://aireceptionists.cc/receptionists/quickvoc) | $299 | Direct | "Integrations you choose to connect: Google Calendar (QuickVOC adds and updates the appointments it books), Google Local Services Ads, Thumbtack, Housecall Pro and Telegra" ([source](https://www.quickvoc.com/terms)) |
+| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | Direct | "Have CallRail data sent directly to your dashboard in Housecall Pro." ([source](https://www.callrail.com/integrations/housecall-pro)) |
 | [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) | $349 | Direct | "We integrate with Google Calendar, Calendly, HousecallPro, ServiceTitan, Jobber, and most popular CRMs." ([source](https://lucrovox.com/pricing)) |
 | [FixCall AI](https://aireceptionists.cc/receptionists/fixcall-ai) | $449 | Direct | "FixCall AI writes new jobs directly into the CRMs appliance repair companies actually use: ServiceWorks, Rossware Service Desk, Housecall Pro, Jobber, Workiz, Service Fus" ([source](https://www.fixcall.ai/best-ai-receptionist-for-appliance-repair)) |
 | [Newo.ai](https://aireceptionists.cc/receptionists/newo-ai) | $449 | Direct | "Connect Housecall Pro to your AI Employee to enable automated appointment scheduling and cancellation directly inside your Housecall Pro account. Prerequisites: Housecall" ([source](https://help.newo.ai/en/articles/13786208-housecall-pro-integration)) |
@@ -30,9 +31,8 @@
 | [AutoRev](https://aireceptionists.cc/receptionists/autorev) | Quote only | Direct | "AI receptionist for Housecall Pro" ([source](https://autorev.ai/industries/hvac)) |
 | [Broccoli AI](https://aireceptionists.cc/receptionists/broccoli-ai) | Quote only | Direct | "It also integrates natively with Housecall Pro, AccuLynx and many more." ([source](https://www.broccoli.com/compare/broccoli-vs-avoca)) |
 | [FieldCamp](https://aireceptionists.cc/receptionists/fieldcamp) | Quote only | Direct | "Housecall Pro (read only)" ([source](https://fieldcamp.ai/ai-receptionist/)) |
-| [Goodcall](https://aireceptionists.cc/receptionists/goodcall) | $129 | Direct | "See Goodcall's Housecall Pro integration and Goodcall's cleaning services answering for adjacent home service deployment examples." ([source](https://www.goodcall.com/answering-services/jobber)) |
 
-Also: Housecall Pro CSR AI, KickCall, LeadTruffle, Open.cx, PLMBR, Podium, ScheduleBot, Sophiie, Synthflow, Vendasta AI Receptionist, VoiceValet, ZyraTalk, MapleVoice (API), AI-Receptionist.com (Zapier), Aira (Zapier), Frontivo.io (Zapier), InstantResponse.AI (Zapier), Tinylawn (Zapier), Ask Benny, Autocalls, BuzzWisely, Dialbox, dolfyn, Go Answer, Hailey, Hatch, HelloSetter, LumiTalk, NeverClosed.AI, RingReady, ServiceAgent, SignpostAI and Smith.ai.
+Also: Goodcall, Housecall Pro CSR AI, KickCall, LeadTruffle, Open.cx, PLMBR, Podium, ScheduleBot, Sophiie, Synthflow, Vendasta AI Receptionist, VoiceValet, ZyraTalk, MapleVoice (API), AI-Receptionist.com (Zapier), Aira (Zapier), Frontivo.io (Zapier), InstantResponse.AI (Zapier), Tinylawn (Zapier), Ask Benny, Autocalls, BuzzWisely, Dialbox, dolfyn, Go Answer, Hailey, Hatch, HelloSetter, LumiTalk, NeverClosed.AI, RingReady, ServiceAgent, SignpostAI and Smith.ai.
 
 ## Before you pay
 

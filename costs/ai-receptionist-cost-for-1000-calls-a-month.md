@@ -1,17 +1,17 @@
 # What do 1,000 calls a month cost with an AI receptionist? (December 2026)
 
-With an AI receptionist, 1,000 calls of about 3 minutes cost from $39 a month (RingReady), and the middle of 129 published bills is $574. That lowest plan prints no number of calls it stops at. On one that says how much use is included it starts at $49 (Jodie). With booking, urgent calls put through and texts on one plan it starts at $70 (Clara), and with a signed HIPAA agreement at $140 (Allo AI Receptionist). Where people answer, the same calls start at $4,000 (Go Answer).
+With an AI receptionist, 1,000 calls of about 3 minutes cost from $39 a month (RingReady), and the middle of 131 published bills is $574. That lowest plan prints no number of calls it stops at. On one that says how much use is included it starts at $49 (Jodie). With booking, urgent calls put through and texts on one plan it starts at $70 (Clara), and with a signed HIPAA agreement at $140 (Allo AI Receptionist). Where people answer, the same calls start at $4,000 (Go Answer).
 
 ## What the plan has to do, and what that costs
 
 | The plan | Lowest at 1,000 calls | To choose from |
 | --- | --- | ---: |
-| Prints how much use is included | $49 (Jodie) | 86 |
-| Books the appointment | $40 (Clara) | 94 |
-| Puts urgent calls through to you | $40 (Answering Machine) | 91 |
-| Texts the caller | $39 (RingReady) | 85 |
-| Those three on one plan | $70 (Clara) | 71 |
-| Answers in Spanish | $39 (RingReady) | 64 |
+| Prints how much use is included | $49 (Jodie) | 87 |
+| Books the appointment | $40 (Clara) | 95 |
+| Puts urgent calls through to you | $40 (Answering Machine) | 92 |
+| Texts the caller | $39 (RingReady) | 86 |
+| Those three on one plan | $70 (Clara) | 72 |
+| Answers in Spanish | $39 (RingReady) | 65 |
 | Signs a HIPAA agreement (BAA) | $140 (Allo AI Receptionist) | 33 |
 
 ## 1,000 calls a month, by business
@@ -21,14 +21,14 @@ With an AI receptionist, 1,000 calls of about 3 minutes cost from $39 a month (R
 | Dental offices (BAA signed) | $140 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $559 |
 | Medical practices (BAA signed) | $140 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $805 |
 | Med spas (BAA signed) | $140 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $485 |
-| Law firms | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $531 |
+| Law firms | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $553 |
 | HVAC contractors | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $579 |
-| Plumbers | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $579 |
+| Plumbers | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $590 |
 | Electricians | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $579 |
-| Roofers | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $553 |
+| Roofers | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $566 |
 | Contractors and remodelers | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $552 |
 | Real estate agents | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $579 |
-| Property managers | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $566 |
+| Property managers | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $579 |
 | Veterinary clinics | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $579 |
 | Salons and spas | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $509 |
 | Auto repair shops | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $639 |
@@ -39,7 +39,7 @@ With an AI receptionist, 1,000 calls of about 3 minutes cost from $39 a month (R
 
 | Minutes a call | Lowest bill | At | Middle bill |
 | ---: | ---: | --- | ---: |
-| 1 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $298 |
+| 1 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $297 |
 | 2 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $449 |
 | 3 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $574 |
 | 5 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $912 |
@@ -66,6 +66,7 @@ With an AI receptionist, 1,000 calls of about 3 minutes cost from $39 a month (R
 | [dolfyn](https://aireceptionists.cc/receptionists/dolfyn) | $179 | $179 | $179 | $179 |
 | [FuneralWiseAI](https://aireceptionists.cc/receptionists/funeralwiseai) (for funeral homes) | $195 | $195 | $195 | $195 |
 | [Beside](https://aireceptionists.cc/receptionists/beside) | $199 | $199 | $199 | $199 |
+| [Loman AI](https://aireceptionists.cc/receptionists/loman-ai) (for restaurants) | $199 | $199 | $199 | $199 |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | $199 | $199 | $199 |
 | [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | $200 | $200 | $200 |
 | [Winston Ops](https://aireceptionists.cc/receptionists/winston-ops) (for property managers) | $200 | $200 | $200 | $200 |
@@ -159,6 +160,7 @@ With an AI receptionist, 1,000 calls of about 3 minutes cost from $39 a month (R
 | [CallSetter AI](https://aireceptionists.cc/receptionists/callsetter-ai) | $497 | $587 | $767 | $1,217 |
 | [Local Call AI](https://aireceptionists.cc/receptionists/local-call-ai) | $315 | $525 | $735 | $1,260 |
 | [VantaWeb](https://aireceptionists.cc/receptionists/vantaweb) | $168 | $414 | $660 | $1,275 |
+| [800.com](https://aireceptionists.cc/receptionists/800-com) | $89 | $149 | $449 | $1,349 |
 | [ServiceAgent](https://aireceptionists.cc/receptionists/serviceagent) | $119 | $349 | $449 | $1,349 |
 | [Dialbox](https://aireceptionists.cc/receptionists/dialbox) | $138 | $416 | $694 | $1,389 |
 | [VoiceController](https://aireceptionists.cc/receptionists/voicecontroller) | $134 | $359 | $659 | $1,409 |
@@ -187,7 +189,7 @@ It is about 45 calls on each of 22 working days, and 50 hours of talking at 3 mi
 
 **Does the length of a call change the price?**
 
-Yes, because most plans include minutes. For 1,000 calls the middle bill is $298 at 1 minute a call, $574 at 3 and $912 at 5.
+Yes, because most plans include minutes. For 1,000 calls the middle bill is $297 at 1 minute a call, $574 at 3 and $912 at 5.
 
 **What is the cheapest AI receptionist for 1,000 calls a month?**
 
@@ -195,7 +197,7 @@ $39 (RingReady), then $40 (Answering Machine), $40 (Clara) and $49 (Jodie). Ring
 
 **Why are some receptionists missing at 1,000 calls?**
 
-22 vendors publish a bill for 100 calls and none for 1,000: the largest plan runs out and no price for extra use is given. We leave those out and do not guess.
+23 vendors publish a bill for 100 calls and none for 1,000: the largest plan runs out and no price for extra use is given. We leave those out and do not guess.
 
 ---
 

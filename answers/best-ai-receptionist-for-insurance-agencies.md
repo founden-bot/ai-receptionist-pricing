@@ -35,7 +35,7 @@ The bill for 300 calls a month on the cheapest plan with that connection, direct
 - **Applied Epic:** [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) ($264), [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450) and [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633).
 - **AMS360:** [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) ($264), [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633) and [SUPERAGENT AI](https://aireceptionists.cc/receptionists/superagent-ai) ($999).
 - **AgencyZoom:** [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199) and [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) ($298), and 2 more.
-- **HubSpot:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($99), and 34 more.
+- **HubSpot:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($99), and 35 more.
 
 ## What to ask before you sign
 

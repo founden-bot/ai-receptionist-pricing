@@ -1,17 +1,17 @@
 # What does an AI receptionist cost a real estate agent? (December 2026)
 
-An AI receptionist costs a real estate agent from $20 a month (Caddy) for 300 calls of about 3 minutes, and the middle of 67 published bills is $200. For 100 calls it starts at $20 (Caddy) and for 500 and 1,000 calls at $39 (RingReady). For 300 calls on a plan that connects directly to Follow Up Boss it starts at $50 (SkipCalls), to kvCORE at $50 (SkipCalls) and to HubSpot at $50 (SkipCalls). A plan that also books, puts urgent calls through and texts the caller starts at $50 (SkipCalls).
+An AI receptionist costs a real estate agent from $20 a month (Caddy) for 300 calls of about 3 minutes, and the middle of 68 published bills is $200. For 100 calls it starts at $20 (Caddy) and for 500 and 1,000 calls at $39 (RingReady). For 300 calls on a plan that connects directly to Follow Up Boss it starts at $50 (SkipCalls), to kvCORE at $50 (SkipCalls) and to HubSpot at $50 (SkipCalls). A plan that also books, puts urgent calls through and texts the caller starts at $50 (SkipCalls).
 
 ## By number of calls
 
 | Calls a month | Lowest bill | At | Middle bill | Bills published |
 | ---: | ---: | --- | ---: | ---: |
-| 100 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $114 | 69 |
-| 200 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $183 | 69 |
-| 300 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $200 | 67 |
-| 500 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $300 | 61 |
-| 1,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $579 | 57 |
-| 2,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $1,124 | 55 |
+| 100 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $114 | 71 |
+| 200 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $183 | 71 |
+| 300 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $200 | 68 |
+| 500 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $300 | 62 |
+| 1,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $579 | 58 |
+| 2,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $1,162 | 56 |
 
 A plan marked * prints no number of calls it stops at; its terms may still limit unusual use.
 
@@ -19,12 +19,12 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 
 | The plan | Lowest at 300 calls | Lowest at 1,000 calls | To choose from |
 | --- | --- | --- | ---: |
-| Books the appointment | $20 (Caddy) | $40 (Clara) | 66 |
-| Puts urgent calls through to you | $50 (SkipCalls) | $70 (Clara) | 62 |
-| Texts the caller | $39 (RingReady) | $39 (RingReady) | 61 |
-| All three on one plan | $50 (SkipCalls) | $70 (Clara) | 54 |
-| Answers in Spanish | $39 (RingReady) | $39 (RingReady) | 49 |
-| Prints how much use is included | $20 (Caddy) | $49 (Jodie) | 59 |
+| Books the appointment | $20 (Caddy) | $40 (Clara) | 67 |
+| Puts urgent calls through to you | $50 (SkipCalls) | $70 (Clara) | 63 |
+| Texts the caller | $39 (RingReady) | $39 (RingReady) | 62 |
+| All three on one plan | $50 (SkipCalls) | $70 (Clara) | 55 |
+| Answers in Spanish | $39 (RingReady) | $39 (RingReady) | 50 |
+| Prints how much use is included | $20 (Caddy) | $49 (Jodie) | 60 |
 
 ## The software real estate agents use
 
@@ -32,9 +32,9 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | --- | --- | --- | ---: |
 | Follow Up Boss | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 7 |
 | kvCORE | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 5 |
-| HubSpot | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 28 |
-| Salesforce | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 20 |
-| Google Calendar | $20 (Caddy) | $90 (Allo AI Receptionist) | 44 |
+| HubSpot | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 29 |
+| Salesforce | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 21 |
+| Google Calendar | $20 (Caddy) | $90 (Allo AI Receptionist) | 45 |
 
 ## Every published bill, lowest first
 
@@ -54,6 +54,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [Squaretalk](https://aireceptionists.cc/receptionists/squaretalk) | $42 | $126 | $210 | $420 |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $120 | $144 | $225 | $390 |
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $68 | $146 | $218 | $398 |
+| [800.com](https://aireceptionists.cc/receptionists/800-com) | $89 | $149 | $449 | $1,349 |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | $149 | $299 | ask |
 | [Virtual Reception](https://aireceptionists.cc/receptionists/virtual-reception-ai) | $149 | $149 | $299 | ask |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $64 | $154 | $244 | $469 |
@@ -110,6 +111,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [MapleVoice](https://aireceptionists.cc/receptionists/maplevoice) | $376 | $730 | $984 | $1,569 |
 | [InstantResponse.AI](https://aireceptionists.cc/receptionists/instantresponse-ai) | $396 | $990 | $1,584 | $3,069 |
 | [Trillet Juney](https://aireceptionists.cc/receptionists/trillet) | $99 | ask | ask | ask |
+| [Unmanually](https://aireceptionists.cc/receptionists/unmanually) | $399 | ask | ask | ask |
 
 ## Questions
 
@@ -119,7 +121,7 @@ For 100 calls a month $20 (Caddy), for 300 calls a month $20 (Caddy), for 1,000 
 
 **Which AI receptionists connect to Follow Up Boss, kvCORE or HubSpot?**
 
-Follow Up Boss: 7 with a published bill, from $50 (SkipCalls) for 300 calls. kvCORE: 5 with a published bill, from $50 (SkipCalls) for 300 calls. HubSpot: 28 with a published bill, from $50 (SkipCalls) for 300 calls. Salesforce: 20 with a published bill, from $50 (SkipCalls) for 300 calls. Google Calendar: 44 with a published bill, from $20 (Caddy) for 300 calls. Each price is for the plan that has the connection.
+Follow Up Boss: 7 with a published bill, from $50 (SkipCalls) for 300 calls. kvCORE: 5 with a published bill, from $50 (SkipCalls) for 300 calls. HubSpot: 29 with a published bill, from $50 (SkipCalls) for 300 calls. Salesforce: 21 with a published bill, from $50 (SkipCalls) for 300 calls. Google Calendar: 45 with a published bill, from $20 (Caddy) for 300 calls. Each price is for the plan that has the connection.
 
 **Do I pay for every call or only for the missed ones?**
 
@@ -127,7 +129,7 @@ For the calls you forward. Set your phone to forward only when nobody answers an
 
 **What happens when a month is busier than the plan?**
 
-Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. 12 of the 69 priced here have no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
+Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. 13 of the 71 priced here have no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
 
 **Is an AI receptionist cheaper than an answering service?**
 

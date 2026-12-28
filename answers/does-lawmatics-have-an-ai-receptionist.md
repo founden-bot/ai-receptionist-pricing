@@ -8,12 +8,13 @@ This counts only an AI that answers the business's calls and talks with the call
 
 ## Others that connect to Lawmatics
 
-24 others say on their own pages that they connect to Lawmatics, 12 of them directly. The lowest bills on a plan that includes the connection:
+25 others say on their own pages that they connect to Lawmatics, 13 of them directly. The lowest bills on a plan that includes the connection:
 
 | Receptionist | 100 calls | 300 calls | 600 calls |
 | --- | ---: | ---: | ---: |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | $90 | $90 |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $299 | $299 | $299 |
+| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $145 | $345 | $550 |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $185 | $450 | Not stated |
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $213 | $500 | $1,151 |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $237 | $633 | $1,109 |

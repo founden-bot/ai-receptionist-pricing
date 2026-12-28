@@ -35,7 +35,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | --- | ---: | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Calendly, Jobber, HubSpot, Salesforce |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Jobber, Calendly, HubSpot, Salesforce |
-| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Calendly, Shopify, Jobber, HubSpot |
+| [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $154 | Calendly, HubSpot, Salesforce, Zendesk |
 | [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | Calendly, HubSpot, Salesforce, Zendesk |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | HubSpot, Jobber, Calendly, Salesforce |
 
@@ -59,7 +59,7 @@ Aircall says its AI receptionist can be set up in minutes, from a template, with
 
 ### Is Aircall AI Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Aircall AI Receptionist that costs least at that volume comes to $250 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 8 cost less (the lowest, Allo AI Receptionist, $90) and 6 cost more. Across every kind of product for the same trades, 73 of 131 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Aircall AI Receptionist](https://aireceptionists.cc/receptionists/aircall/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Aircall AI Receptionist that costs least at that volume comes to $250 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 8 cost less (the lowest, Allo AI Receptionist, $90) and 6 cost more. Across every kind of product for the same trades, 74 of 132 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Aircall AI Receptionist](https://aireceptionists.cc/receptionists/aircall/alternatives).
 
 ### Is Aircall AI Receptionist or Aira cheaper?
 
@@ -91,7 +91,7 @@ Aircall AI Receptionist names 4 trades on its own pages: medical practices, hote
 
 ### What are the alternatives to Aircall AI Receptionist?
 
-225 other AI receptionists and answering services serve the same trades or any small business. Aircall AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+226 other AI receptionists and answering services serve the same trades or any small business. Aircall AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

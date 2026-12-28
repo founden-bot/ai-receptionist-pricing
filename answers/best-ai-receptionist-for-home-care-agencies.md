@@ -1,6 +1,6 @@
 # Best AI receptionist for home care agencies: real monthly bills compared (December 2026)
 
-**Short answer.** 136 AI receptionists and answering services say on their own pages that they serve home care agencies. For 300 calls a month, the lowest bills on a plan with a signed HIPAA agreement (BAA) are [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($140) and [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) ($144). If your bookings live in AxisCare, start with the ones that connect to it directly: [Hailey](https://aireceptionists.cc/receptionists/hailey) ($299). If a caller must be able to reach a person outside your team, look at [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299), [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) ($530) and [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) ($1,185). On our identical test call, ElevenLabs Agents scored 98, OrangeChat scored 95 and CallSphere scored 75 of 100.
+**Short answer.** 136 AI receptionists and answering services say on their own pages that they serve home care agencies. For 300 calls a month, the lowest bills on a plan with a signed HIPAA agreement (BAA) are [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($140) and [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) ($144). If your bookings live in AxisCare, start with the ones that connect to it directly: [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($140) and [Hailey](https://aireceptionists.cc/receptionists/hailey) ($299). If a caller must be able to reach a person outside your team, look at [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299), [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) ($530) and [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) ($1,185). On our identical test call, ElevenLabs Agents scored 98, OrangeChat scored 95 and CallSphere scored 75 of 100.
 
 A home care agency's phone has two kinds of callers who cannot wait. A caregiver who is ill at five in the morning, with a client expecting somebody at seven. And a daughter ringing on a Sunday because her father fell, who is working down a list of agencies. Between them come discharge planners with a referral, families asking who is coming today, and caregivers looking for work.
 
@@ -9,7 +9,7 @@ A home care agency's phone has two kinds of callers who cannot wait. A caregiver
 | Receptionist | 100 calls | 300 calls | 600 calls | Names home care agencies? | Connects directly to |
 | --- | ---: | ---: | ---: | --- | --- |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $49 | $89 | $179 | A wider trade |  |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $140 | $140 | $140 | A wider trade |  |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $140 | $140 | $140 | A wider trade | AxisCare |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $120 | $144 | $234 | A wider trade |  |
 | [OrangeChat](https://aireceptionists.cc/receptionists/orangechat) | $149 | $149 | $299 | A wider trade |  |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $64 | $154 | $289 | Yes |  |
@@ -30,7 +30,7 @@ A home care agency's phone has two kinds of callers who cannot wait. A caregiver
 
 The bill for 300 calls a month on the cheapest plan with that connection and a signed BAA, direct connections only.
 
-- **AxisCare:** [Hailey](https://aireceptionists.cc/receptionists/hailey) ($299).
+- **AxisCare:** [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($140) and [Hailey](https://aireceptionists.cc/receptionists/hailey) ($299).
 - **WellSky:** [Hailey](https://aireceptionists.cc/receptionists/hailey) ($299).
 - **AlayaCare:** [Hailey](https://aireceptionists.cc/receptionists/hailey) ($299).
 

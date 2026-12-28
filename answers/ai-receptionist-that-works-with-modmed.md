@@ -1,6 +1,6 @@
-# AI receptionists that work with ModMed: 18 compared by monthly bill (December 2026)
+# AI receptionists that work with ModMed: 19 compared by monthly bill (December 2026)
 
-**Short answer.** 18 AI receptionists and answering services say on their own pages that they connect to ModMed, 11 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) ($298) and [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450), each on a plan that includes the connection. For a US clinic, on a plan that also comes with a signed HIPAA agreement (BAA), they start at $140 a month ([Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo)).
+**Short answer.** 19 AI receptionists and answering services say on their own pages that they connect to ModMed, 12 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) ($298) and [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) ($345), each on a plan that includes the connection. For a US clinic, on a plan that also comes with a signed HIPAA agreement (BAA), they start at $140 a month ([Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo)).
 
 ## What each says about ModMed
 
@@ -8,6 +8,7 @@
 | --- | ---: | --- | --- |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Direct | "Your AI receptionist recognizes ModMed patients by phone and books or cancels appointments in your ModMed schedule" ([source](https://www.withallo.com/integrations)) |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Direct | "Bring ModMed patient data into Nextiva Contact Center so practices cut administrative work and answer patients faster." ([source](https://www.nextiva.com/integrations)) |
+| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | Direct | "Voice Assist checks your records in ModMed to identify whether the caller is a new or existing patient." ([source](https://www.callrail.com/integrations/modmed)) |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Direct | "Pre-built: Specialty practice scheduling and patient workflows on ModMed." ([source](https://www.lippy.ai/integrations)) |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "ModMed AI receptionist for ModMed specialty practices." ([source](https://agentzap.ai/integrations)) |
 | [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $778 | Direct | "EMR Integrations: AI Receptionist for ModMed" ([source](https://www.medreception.ai/pricing)) |

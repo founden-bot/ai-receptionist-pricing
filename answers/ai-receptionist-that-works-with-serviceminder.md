@@ -1,11 +1,12 @@
-# AI receptionists that work with ServiceMinder: 5 compared by monthly bill (December 2026)
+# AI receptionists that work with ServiceMinder: 6 compared by monthly bill (December 2026)
 
-**Short answer.** 5 AI receptionists and answering services say on their own pages that they connect to ServiceMinder, all of them directly.
+**Short answer.** 6 AI receptionists and answering services say on their own pages that they connect to ServiceMinder, all of them directly. For 300 calls a month, the lowest bills among the direct ones are [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) ($345), each on a plan that includes the connection.
 
 ## What each says about ServiceMinder
 
 | Receptionist | 300 calls a month | Connection | In its own words |
 | --- | ---: | --- | --- |
+| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | Direct | "When a call comes in, your AI agent instantly references your contacts in ServiceMinder, recognizing exactly who is calling and personalizing the conversation before it e" ([source](https://www.callrail.com/integrations/serviceminder)) |
 | [AnswerConnect](https://aireceptionists.cc/receptionists/answerconnect) | Quote only | Direct | "ServiceMinder / Simplify deal management by syncing call details to your CRM." ([source](https://www.answerconnect.com/integrations)) |
 | [AnswerForce](https://aireceptionists.cc/receptionists/answerforce) | Quote only | Direct | "Update contacts with call and chat summaries." ([source](https://www.answerforce.com/integrations)) |
 | [Hatch](https://aireceptionists.cc/receptionists/hatch) | Quote only | Direct | "Hatch Now Integrates with ServiceMinder CRM" ([source](https://www.usehatchapp.com/blog/hatch-serviceminder-integration)) |

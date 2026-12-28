@@ -1,6 +1,6 @@
-# AI receptionists that work with Dentrix: 37 compared by monthly bill (December 2026)
+# AI receptionists that work with Dentrix: 38 compared by monthly bill (December 2026)
 
-**Short answer.** 37 AI receptionists and answering services say on their own pages that they connect to Dentrix, 17 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Dentina](https://aireceptionists.cc/receptionists/dentina) ($299) and [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) ($350), each on a plan that includes the connection. For a US clinic, on a plan that also comes with a signed HIPAA agreement (BAA), they start at $140 a month ([Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo)).
+**Short answer.** 38 AI receptionists and answering services say on their own pages that they connect to Dentrix, 18 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Dentina](https://aireceptionists.cc/receptionists/dentina) ($299) and [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) ($345), each on a plan that includes the connection. For a US clinic, on a plan that also comes with a signed HIPAA agreement (BAA), they start at $140 a month ([Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo)).
 
 ## What each says about Dentrix
 
@@ -8,6 +8,7 @@
 | --- | ---: | --- | --- |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Direct | "Your AI receptionist recognizes Dentrix patients by phone, books or cancels appointments and saves each call summary in the patient's record" ([source](https://www.withallo.com/integrations)) |
 | [Dentina](https://aireceptionists.cc/receptionists/dentina) | $299 | Direct | "Open Dental, Dentrix, Dentrix Ascend, Dentrix Enterprise, Eaglesoft, Curve, Denticon, Cloud9, Dolphin, OrthoTrac, and PracticeWorks / every booking, reschedule, and cance" ([source](https://dentina.ai/)) |
+| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | Direct | "Voice Assist checks your records in Dentrix to identify whether the caller is a new or existing patient." ([source](https://www.callrail.com/integrations/dentrix)) |
 | [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) | $350 | Direct | "Native integration with every major dental PMS: Dentrix & Dentrix Ascend" ([source](https://www.getviva.ai/integrations)) |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Direct | "Books the visit straight into Dentrix or Dentrix Ascend during the call, and confirms, reschedules and cancels visits at any hour." ([source](https://buzzwisely.com/industries/dental/integrations/)) |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "Dentrix Dental practice management by Henry Schein." ([source](https://agentzap.ai/integrations)) |

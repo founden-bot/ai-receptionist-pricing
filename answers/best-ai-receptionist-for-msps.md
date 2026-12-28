@@ -28,9 +28,9 @@ An IT company's calls are clients reporting an outage or a locked account, new s
 The bill for 300 calls a month on the cheapest plan with that connection, direct connections only.
 
 - **Zendesk:** [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [EchoCall](https://aireceptionists.cc/receptionists/echocall) ($180), [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($184) and [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199), and 14 more.
-- **HubSpot:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($99), and 34 more.
-- **Salesforce:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Squaretalk](https://aireceptionists.cc/receptionists/squaretalk) ($126) and [Zeeg](https://aireceptionists.cc/receptionists/zeeg) ($157), and 20 more.
-- **Slack:** [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99) and [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146), and 20 more.
+- **HubSpot:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($99), and 35 more.
+- **Salesforce:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Squaretalk](https://aireceptionists.cc/receptionists/squaretalk) ($126) and [800.com](https://aireceptionists.cc/receptionists/800-com) ($149), and 22 more.
+- **Slack:** [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99) and [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146), and 23 more.
 
 ## What to ask before you sign
 

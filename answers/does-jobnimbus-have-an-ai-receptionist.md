@@ -8,7 +8,7 @@ This counts only an AI that answers the business's calls and talks with the call
 
 ## Others that connect to JobNimbus
 
-25 others say on their own pages that they connect to JobNimbus, 14 of them directly. The lowest bills on a plan that includes the connection:
+26 others say on their own pages that they connect to JobNimbus, 15 of them directly. The lowest bills on a plan that includes the connection:
 
 | Receptionist | 100 calls | 300 calls | 600 calls |
 | --- | ---: | ---: | ---: |
@@ -16,6 +16,7 @@ This counts only an AI that answers the business's calls and talks with the call
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | $90 | $90 |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | $149 | $299 |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $67 | $199 | $399 |
+| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $145 | $345 | $550 |
 | [Local Call AI](https://aireceptionists.cc/receptionists/local-call-ai) | $497 | $637 | $952 |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $492 | $1,348 | $2,484 |
 

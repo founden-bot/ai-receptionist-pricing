@@ -27,11 +27,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Zendesk |
-| [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | Shopify |
-| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Shopify |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Zendesk, Shopify |
+| [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $154 | Zendesk, Shopify |
+| [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | Zendesk, Shopify |
+| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Zendesk, Shopify |
 | [Aircall AI Receptionist](https://aireceptionists.cc/receptionists/aircall) | $250 | Zendesk, Shopify |
-| [AI Phone 360](https://aireceptionists.cc/receptionists/ai-phone-360) | $266 | Shopify, Zendesk |
 
 ## More about Consio
 
@@ -41,15 +41,15 @@ Consio's lowest published plan, $30 Entry Plan, is $30 a month, or $360 a year. 
 
 ### Is Consio cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Consio that costs least at that volume comes to $267.16 a month on its published prices. Of the 76 other AI receptionists that serve any small business whose prices can be worked out at that volume, 51 cost less (the lowest, Caddy, $19.99) and 25 cost more. Across every kind of product for the same trades, 76 of 120 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Consio](https://aireceptionists.cc/receptionists/consio/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Consio that costs least at that volume comes to $267.16 a month on its published prices. Of the 77 other AI receptionists that serve any small business whose prices can be worked out at that volume, 52 cost less (the lowest, Caddy, $19.99) and 25 cost more. Across every kind of product for the same trades, 77 of 121 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Consio](https://aireceptionists.cc/receptionists/consio/alternatives).
+
+### Is Consio or 800.com cheaper?
+
+At 300 calls a month of about 3 minutes, 800.com costs less: $149 a month against $267.16 for Consio, on their published prices (read Dec 27, 2026 and Dec 28, 2026). At another volume the order can change. [800.com vs Consio, side by side](https://aireceptionists.cc/compare/800-com-vs-consio).
 
 ### Is Consio or Aeva AI cheaper?
 
 At 300 calls a month of about 3 minutes, Consio costs less: $267.16 a month against $384 for Aeva AI, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Aeva AI vs Consio, side by side](https://aireceptionists.cc/compare/aeva-vs-consio).
-
-### Is Consio or AgentZap cheaper?
-
-At 300 calls a month of about 3 minutes, Consio costs less: $267.16 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Consio, side by side](https://aireceptionists.cc/compare/agentzap-vs-consio).
 
 ### Does Consio have a free trial?
 
@@ -69,7 +69,7 @@ Consio's pages name no trade.
 
 ### What are the alternatives to Consio?
 
-180 other AI receptionists and answering services serve the same trades. Consio alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+181 other AI receptionists and answering services serve the same trades. Consio alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

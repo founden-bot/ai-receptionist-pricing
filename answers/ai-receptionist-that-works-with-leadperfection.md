@@ -1,11 +1,12 @@
-# AI receptionists that work with LeadPerfection: 3 compared by monthly bill (December 2026)
+# AI receptionists that work with LeadPerfection: 4 compared by monthly bill (December 2026)
 
-**Short answer.** 3 AI receptionists and answering services say on their own pages that they connect to LeadPerfection, 2 of them directly.
+**Short answer.** 4 AI receptionists and answering services say on their own pages that they connect to LeadPerfection, 3 of them directly.
 
 ## What each says about LeadPerfection
 
 | Receptionist | 300 calls a month | Connection | In its own words |
 | --- | ---: | --- | --- |
+| [Hatch](https://aireceptionists.cc/receptionists/hatch) | Quote only | Direct | "Bidirectional sync keeps LeadPerfection as your source of truth while Hatch handles execution." ([source](https://www.usehatchapp.com/integration/leadperfection)) |
 | [Revin](https://aireceptionists.cc/receptionists/revin) | Quote only | Direct | "LeadPerfection" ([source](https://revin.ai/)) |
 | [ScheduleBot](https://aireceptionists.cc/receptionists/schedulebot) | Quote only | Direct | "LeadPerfection CRM & field service Sets in-home estimate appointments with product and territory mapping." ([source](https://www.getschedulebot.com/integrations)) |
 

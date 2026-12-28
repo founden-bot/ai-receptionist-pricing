@@ -32,11 +32,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Calendly, Jobber, HubSpot |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Jobber, Google Calendar, Calendly, HubSpot |
-| [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | Google Calendar, Calendly, HubSpot |
-| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Calendly, Jobber, HubSpot |
-| [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | Google Calendar, Calendly, HubSpot |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Clio, JobNimbus, Dentrix, Open Dental |
+| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Calendly, Zapier, Jobber |
+| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, Clio, HubSpot, Zapier |
+| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Calendly, Google Calendar, Housecall Pro, Jobber |
+| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Google Calendar, Calendly, Housecall Pro, Zoho CRM |
 
 ## More about CallRail Voice Assist
 
@@ -58,7 +58,7 @@ No. The lowest price of Voice Assist is $95 a month (50 calls), as on 4 dated co
 
 ### Is CallRail Voice Assist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of CallRail Voice Assist that costs least at that volume comes to $345 a month on its published prices. Of the 89 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 62 cost less (the lowest, Caddy, $19.99) and 27 cost more. Across every kind of product for the same trades, 93 of 137 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail/alternatives).
+At 300 calls a month of about 3 minutes, the plan of CallRail Voice Assist that costs least at that volume comes to $345 a month on its published prices. Of the 90 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 63 cost less (the lowest, Caddy, $19.99) and 27 cost more. Across every kind of product for the same trades, 94 of 138 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail/alternatives).
 
 ### Is CallRail Voice Assist or AgentZap cheaper?
 
@@ -90,7 +90,7 @@ CallRail Voice Assist's own pages say it puts the caller through and alerts your
 
 ### What does CallRail Voice Assist integrate with?
 
-CallRail Voice Assist says it connects to Google Calendar, Calendly, Yardi, Jobber, NexHealth, HubSpot, according to its own pages (read Dec 25, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+CallRail Voice Assist says it connects to Google Calendar, Calendly, Yardi, Jobber, NexHealth, HubSpot, athenahealth, Carestream Dental, Clio, Close, Cloud 9, Curve Dental and 25 more, according to its own pages (read Dec 25, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is CallRail Voice Assist for?
 
@@ -98,7 +98,7 @@ CallRail Voice Assist names 3 trades on its own pages: medical practices, home s
 
 ### What are the alternatives to CallRail Voice Assist?
 
-243 other AI receptionists and answering services serve the same trades or any small business. CallRail Voice Assist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+244 other AI receptionists and answering services serve the same trades or any small business. CallRail Voice Assist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

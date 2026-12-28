@@ -1,6 +1,6 @@
-# AI receptionists that work with Clio: 44 compared by monthly bill (December 2026)
+# AI receptionists that work with Clio: 45 compared by monthly bill (December 2026)
 
-**Short answer.** 44 AI receptionists and answering services say on their own pages that they connect to Clio, 20 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($160) and [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160), each on a plan that includes the connection. Clio sells an AI receptionist of its own, Grow AI voice agent. $25 for each new client it helps a firm win. No charge for a lead that does not hire the firm. It is part of Clio Grow and takes a law firm's new-client calls. The voice agent works in the US only.
+**Short answer.** 45 AI receptionists and answering services say on their own pages that they connect to Clio, 21 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($160) and [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160), each on a plan that includes the connection. Clio sells an AI receptionist of its own, Grow AI voice agent. $25 for each new client it helps a firm win. No charge for a lead that does not hire the firm. It is part of Clio Grow and takes a law firm's new-client calls. The voice agent works in the US only.
 
 ## What each says about Clio
 
@@ -13,6 +13,7 @@
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Direct | "qualified prospects are pushed into Clio Grow as Inquiries and into Clio Manage as Contacts and Matters" ([source](https://www.marlie.ai/integrations/clio)) |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Direct | "XBert AI checks the calendar and books, reschedules, or cancels appointments in Clio Manage at any hour, and adds notes to matters." ([source](https://www.nextiva.com/integrations/clio-manage)) |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $299 | Direct | "Features: Create Clio contacts Check availability Book consultations Log leads in Clio Grow" ([source](https://www.getnextphone.com/integrations/clio)) |
+| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | Direct | "Voice Assist qualifies the caller, checks your real-time Clio Manage availability, and books the consultation directly into your calendar" ([source](https://www.callrail.com/integrations/clio-manage)) |
 | [Aloware](https://aireceptionists.cc/receptionists/aloware) | $449 | Direct | "a Contact and a linked Matter are automatically created in Clio Manage, with all intake fields populated" ([source](https://aloware.com/integrations/clio)) |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Direct | "Log the call and a summary as a note or communication on the contact." ([source](https://www.lippy.ai/integrations/clio)) |
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | Direct | "adding new leads and call summaries to your Clio Grow inbox" ([source](https://smith.ai/integrates-with/clio)) |

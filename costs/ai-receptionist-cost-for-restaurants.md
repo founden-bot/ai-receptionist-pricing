@@ -1,17 +1,17 @@
 # What does an AI receptionist cost a restaurant? (December 2026)
 
-An AI receptionist costs a restaurant from $50 a month (SkipCalls) for 300 calls of about 3 minutes, and the middle of 43 published bills is $249. For 100 calls it starts at $30 (SkipCalls) and for 500 and 1,000 calls at $90 (Allo AI Receptionist). For 300 calls on a plan that connects directly to OpenTable it starts at $200 (Futuro AI), to Resy at $200 (Futuro AI) and to Toast at $299 (NextPhone).
+An AI receptionist costs a restaurant from $50 a month (SkipCalls) for 300 calls of about 3 minutes, and the middle of 44 published bills is $249. For 100 calls it starts at $30 (SkipCalls) and for 500 and 1,000 calls at $90 (Allo AI Receptionist). For 300 calls on a plan that connects directly to OpenTable it starts at $199 (Loman AI), to Resy at $199 (Loman AI) and to Toast at $199 (Loman AI).
 
 ## By number of calls
 
 | Calls a month | Lowest bill | At | Middle bill | Bills published |
 | ---: | ---: | --- | ---: | ---: |
-| 100 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $134 | 45 |
-| 200 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $204 | 44 |
-| 300 | $50 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $249 | 43 |
-| 500 | $90* | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $339 | 41 |
-| 1,000 | $90* | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $579 | 37 |
-| 2,000 | $90* | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $1,175 | 36 |
+| 100 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $135 | 47 |
+| 200 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $204 | 46 |
+| 300 | $50 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $249 | 44 |
+| 500 | $90* | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $319 | 42 |
+| 1,000 | $90* | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $579 | 38 |
+| 2,000 | $90* | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $1,124 | 37 |
 
 A plan marked * prints no number of calls it stops at; its terms may still limit unusual use.
 
@@ -19,23 +19,23 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 
 | The plan | Lowest at 300 calls | Lowest at 1,000 calls | To choose from |
 | --- | --- | --- | ---: |
-| Books the appointment | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 45 |
-| Puts urgent calls through to you | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 41 |
-| Texts the caller | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 39 |
-| All three on one plan | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 36 |
-| Answers in Spanish | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 33 |
+| Books the appointment | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 46 |
+| Puts urgent calls through to you | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 42 |
+| Texts the caller | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 40 |
+| All three on one plan | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 37 |
+| Answers in Spanish | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 34 |
 | Prints how much use is included | $50 (SkipCalls) | $250 (NeverClosed.AI) | 38 |
 
 ## The software restaurants use
 
 | Connects directly to | Lowest at 300 calls | Lowest at 1,000 calls | To choose from |
 | --- | --- | --- | ---: |
-| OpenTable | $200 (Futuro AI) | $200 (Futuro AI) | 5 |
-| Resy | $200 (Futuro AI) | $200 (Futuro AI) | 3 |
-| Toast | $299 (NextPhone) | $299 (NextPhone) | 5 |
-| Square | $50 (SkipCalls) | $250 (NeverClosed.AI) | 10 |
+| OpenTable | $199 (Loman AI) | $199 (Loman AI) | 6 |
+| Resy | $199 (Loman AI) | $199 (Loman AI) | 4 |
+| Toast | $199 (Loman AI) | $199 (Loman AI) | 7 |
+| Square | $50 (SkipCalls) | $199 (Loman AI) | 12 |
 | SevenRooms | $200 (Futuro AI) | $200 (Futuro AI) | 3 |
-| Clover | $298 (Nextiva XBert) | $350 (Maple) | 5 |
+| Clover | $199 (Loman AI) | $199 (Loman AI) | 7 |
 
 ## Every published bill, lowest first
 
@@ -53,6 +53,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [Aira](https://aireceptionists.cc/receptionists/aira) | $70 | $160 | $299 | $579 |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $70 | $160 | $299 | $579 |
 | [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $69 | $160 | $278 | $398 |
+| [Loman AI](https://aireceptionists.cc/receptionists/loman-ai) | $199 | $199 | $199 | $199 |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $67 | $199 | $349 | $649 |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | $199 | $199 | $199 |
 | [Bookipi AI Receptionist](https://aireceptionists.cc/receptionists/bookipi-ai-receptionist) | $200 | $200 | $200 | ask |
@@ -86,6 +87,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [ZenOp](https://aireceptionists.cc/receptionists/zenop) | $350 | $550 | ask | ask |
 | [CallSetter AI](https://aireceptionists.cc/receptionists/callsetter-ai) | $497 | $587 | $767 | $1,217 |
 | [MapleVoice](https://aireceptionists.cc/receptionists/maplevoice) | $376 | $730 | $984 | $1,569 |
+| [Unmanually](https://aireceptionists.cc/receptionists/unmanually) | $399 | ask | ask | ask |
 
 ## Questions
 
@@ -95,7 +97,7 @@ For 100 calls a month $30 (SkipCalls), for 300 calls a month $50 (SkipCalls), fo
 
 **Which AI receptionists connect to OpenTable, Resy or Toast?**
 
-OpenTable: 5 with a published bill, from $200 (Futuro AI) for 300 calls. Resy: 3 with a published bill, from $200 (Futuro AI) for 300 calls. Toast: 5 with a published bill, from $299 (NextPhone) for 300 calls. Square: 10 with a published bill, from $50 (SkipCalls) for 300 calls. SevenRooms: 3 with a published bill, from $200 (Futuro AI) for 300 calls. Clover: 5 with a published bill, from $298 (Nextiva XBert) for 300 calls. Each price is for the plan that has the connection.
+OpenTable: 6 with a published bill, from $199 (Loman AI) for 300 calls. Resy: 4 with a published bill, from $199 (Loman AI) for 300 calls. Toast: 7 with a published bill, from $199 (Loman AI) for 300 calls. Square: 12 with a published bill, from $50 (SkipCalls) for 300 calls. SevenRooms: 3 with a published bill, from $200 (Futuro AI) for 300 calls. Clover: 7 with a published bill, from $199 (Loman AI) for 300 calls. Each price is for the plan that has the connection.
 
 **Do I pay for every call or only for the missed ones?**
 
@@ -103,7 +105,7 @@ For the calls you forward. Set your phone to forward only when nobody answers an
 
 **What happens when a month is busier than the plan?**
 
-Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. 8 of the 45 priced here have no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
+Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. 9 of the 47 priced here have no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
 
 **Is an AI receptionist cheaper than an answering service?**
 

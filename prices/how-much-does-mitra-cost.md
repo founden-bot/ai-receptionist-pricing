@@ -61,7 +61,7 @@ Mitra names 20 trades on its own pages: dental offices, medical practices, med s
 
 ### What are the alternatives to Mitra?
 
-289 other AI receptionists and answering services serve the same trades or any small business. Mitra alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+290 other AI receptionists and answering services serve the same trades or any small business. Mitra alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

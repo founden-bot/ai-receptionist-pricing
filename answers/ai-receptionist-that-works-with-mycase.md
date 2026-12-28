@@ -1,12 +1,13 @@
-# AI receptionists that work with MyCase: 21 compared by monthly bill (December 2026)
+# AI receptionists that work with MyCase: 22 compared by monthly bill (December 2026)
 
-**Short answer.** 21 AI receptionists and answering services say on their own pages that they connect to MyCase, 12 of them directly. For 300 calls a month, the lowest bills among the direct ones are [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389) and [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450), each on a plan that includes the connection. MyCase offers a partner's AI receptionist, Clerx AI. MyCase offers Clerx AI, a separate service that answers a law firm's calls and books consultations in MyCase.
+**Short answer.** 22 AI receptionists and answering services say on their own pages that they connect to MyCase, 13 of them directly. For 300 calls a month, the lowest bills among the direct ones are [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) ($345) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), each on a plan that includes the connection. MyCase offers a partner's AI receptionist, Clerx AI. MyCase offers Clerx AI, a separate service that answers a law firm's calls and books consultations in MyCase.
 
 ## What each says about MyCase
 
 | Receptionist | 300 calls a month | Connection | In its own words |
 | --- | ---: | --- | --- |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $299 | Direct | "Answering Service With MyCase Integration: 24/7 Intake" ([source](https://www.getnextphone.com/integrations/mycase)) |
+| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | Direct | "The CallRail + MyCase integration matches inbound phone calls with existing leads and clients - or creates a new lead when there is no match." ([source](https://www.callrail.com/integrations/mycase)) |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Direct | "M MyCase P PracticePanther S Smokeball F Filevine" ([source](https://buzzwisely.com/integrations)) |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Direct | "MyCase Matter and calendar workflows for MyCase practices." ([source](https://www.lippy.ai/integrations)) |
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | Direct | "MyCase Answering Service & Legal Intake Integration" ([source](https://smith.ai/integrates-with/mycase)) |

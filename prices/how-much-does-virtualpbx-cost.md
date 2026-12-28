@@ -50,7 +50,7 @@ VirtualPBX's lowest published plan, Smarter Voice + AI, is $99 a month, or $1,18
 
 ### Is VirtualPBX cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of VirtualPBX that costs least at that volume comes to $99 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Allo AI Receptionist, $90) 1 the same, and 12 cost more. Across every kind of product for the same trades, 13 of 137 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VirtualPBX](https://aireceptionists.cc/receptionists/virtualpbx/alternatives).
+At 300 calls a month of about 3 minutes, the plan of VirtualPBX that costs least at that volume comes to $99 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Allo AI Receptionist, $90) 1 the same, and 12 cost more. Across every kind of product for the same trades, 13 of 139 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VirtualPBX](https://aireceptionists.cc/receptionists/virtualpbx/alternatives).
 
 ### Is VirtualPBX or Aira cheaper?
 
@@ -82,7 +82,7 @@ VirtualPBX names 6 trades on its own pages: medical practices, contractors and r
 
 ### What are the alternatives to VirtualPBX?
 
-249 other AI receptionists and answering services serve the same trades or any small business. VirtualPBX alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+250 other AI receptionists and answering services serve the same trades or any small business. VirtualPBX alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

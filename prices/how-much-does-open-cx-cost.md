@@ -34,7 +34,7 @@ Open.cx names 9 trades on its own pages: dental offices, medical practices, HVAC
 
 ### What are the alternatives to Open.cx?
 
-276 other AI receptionists and answering services serve the same trades or any small business. Open.cx alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+277 other AI receptionists and answering services serve the same trades or any small business. Open.cx alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -7,19 +7,19 @@ US dollars a month. Each cell is the lowest published bill and whose it is, then
 | [Dental offices](https://aireceptionists.cc/cost/dental-offices) | $37 (Balaay), middle $179 | $79 (Balaay), middle $287 | $129 (Balaay), middle $407 | $140 (Allo AI Receptionist), middle $559 |
 | [Medical practices](https://aireceptionists.cc/cost/medical-practices) | $49 (AutomateNexus Voice), middle $173 | $89 (AutomateNexus Voice), middle $274 | $140 (Allo AI Receptionist), middle $447 | $140 (Allo AI Receptionist), middle $805 |
 | [Med spas](https://aireceptionists.cc/cost/med-spas) | $37 (Balaay), middle $199 | $79 (Balaay), middle $287 | $129 (Balaay), middle $430 | $140 (Allo AI Receptionist), middle $485 |
-| [Law firms](https://aireceptionists.cc/cost/law-firms) | $30 (SkipCalls), middle $114 | $39 (RingReady), middle $199 | $39 (RingReady), middle $300 | $39 (RingReady), middle $531 |
-| [HVAC contractors](https://aireceptionists.cc/cost/hvac) | $20 (Caddy), middle $122 | $20 (Caddy), middle $229 | $39 (RingReady), middle $324 | $39 (RingReady), middle $579 |
-| [Plumbers](https://aireceptionists.cc/cost/plumbers) | $20 (Caddy), middle $119 | $20 (Caddy), middle $215 | $39 (RingReady), middle $324 | $39 (RingReady), middle $579 |
-| [Electricians](https://aireceptionists.cc/cost/electricians) | $20 (Caddy), middle $120 | $20 (Caddy), middle $200 | $39 (RingReady), middle $317 | $39 (RingReady), middle $579 |
-| [Roofers](https://aireceptionists.cc/cost/roofers) | $20 (Caddy), middle $119 | $20 (Caddy), middle $199 | $39 (RingReady), middle $305 | $39 (RingReady), middle $553 |
-| [Contractors and remodelers](https://aireceptionists.cc/cost/contractors) | $20 (Caddy), middle $119 | $20 (Caddy), middle $199 | $39 (RingReady), middle $300 | $39 (RingReady), middle $552 |
+| [Law firms](https://aireceptionists.cc/cost/law-firms) | $30 (SkipCalls), middle $114 | $39 (RingReady), middle $199 | $39 (RingReady), middle $300 | $39 (RingReady), middle $553 |
+| [HVAC contractors](https://aireceptionists.cc/cost/hvac) | $20 (Caddy), middle $122 | $20 (Caddy), middle $219 | $39 (RingReady), middle $332 | $39 (RingReady), middle $579 |
+| [Plumbers](https://aireceptionists.cc/cost/plumbers) | $20 (Caddy), middle $119 | $20 (Caddy), middle $209 | $39 (RingReady), middle $324 | $39 (RingReady), middle $590 |
+| [Electricians](https://aireceptionists.cc/cost/electricians) | $20 (Caddy), middle $122 | $20 (Caddy), middle $200 | $39 (RingReady), middle $317 | $39 (RingReady), middle $579 |
+| [Roofers](https://aireceptionists.cc/cost/roofers) | $20 (Caddy), middle $119 | $20 (Caddy), middle $199 | $39 (RingReady), middle $309 | $39 (RingReady), middle $566 |
+| [Contractors and remodelers](https://aireceptionists.cc/cost/contractors) | $20 (Caddy), middle $120 | $20 (Caddy), middle $199 | $39 (RingReady), middle $300 | $39 (RingReady), middle $552 |
 | [Real estate agents](https://aireceptionists.cc/cost/real-estate) | $20 (Caddy), middle $114 | $20 (Caddy), middle $200 | $39 (RingReady), middle $300 | $39 (RingReady), middle $579 |
-| [Property managers](https://aireceptionists.cc/cost/property-management) | $30 (SkipCalls), middle $115 | $39 (RingReady), middle $199 | $39 (RingReady), middle $300 | $39 (RingReady), middle $566 |
+| [Property managers](https://aireceptionists.cc/cost/property-management) | $30 (SkipCalls), middle $115 | $39 (RingReady), middle $199 | $39 (RingReady), middle $300 | $39 (RingReady), middle $579 |
 | [Veterinary clinics](https://aireceptionists.cc/cost/veterinary-clinics) | $30 (SkipCalls), middle $118 | $39 (RingReady), middle $264 | $39 (RingReady), middle $304 | $39 (RingReady), middle $579 |
-| [Salons and spas](https://aireceptionists.cc/cost/salons) | $30 (SkipCalls), middle $118 | $39 (RingReady), middle $200 | $39 (RingReady), middle $299 | $39 (RingReady), middle $509 |
-| [Auto repair shops](https://aireceptionists.cc/cost/auto-repair-shops) | $30 (SkipCalls), middle $124 | $39 (RingReady), middle $253 | $39 (RingReady), middle $349 | $39 (RingReady), middle $639 |
-| [Restaurants](https://aireceptionists.cc/cost/restaurants) | $30 (SkipCalls), middle $134 | $50 (SkipCalls), middle $249 | $90 (Allo AI Receptionist), middle $339 | $90 (Allo AI Receptionist), middle $579 |
-| [Insurance agencies](https://aireceptionists.cc/cost/insurance-agencies) | $30 (SkipCalls), middle $117 | $39 (RingReady), middle $227 | $39 (RingReady), middle $299 | $39 (RingReady), middle $531 |
+| [Salons and spas](https://aireceptionists.cc/cost/salons) | $30 (SkipCalls), middle $119 | $39 (RingReady), middle $200 | $39 (RingReady), middle $299 | $39 (RingReady), middle $509 |
+| [Auto repair shops](https://aireceptionists.cc/cost/auto-repair-shops) | $30 (SkipCalls), middle $129 | $39 (RingReady), middle $253 | $39 (RingReady), middle $349 | $39 (RingReady), middle $639 |
+| [Restaurants](https://aireceptionists.cc/cost/restaurants) | $30 (SkipCalls), middle $135 | $50 (SkipCalls), middle $249 | $90 (Allo AI Receptionist), middle $319 | $90 (Allo AI Receptionist), middle $579 |
+| [Insurance agencies](https://aireceptionists.cc/cost/insurance-agencies) | $30 (SkipCalls), middle $119 | $39 (RingReady), middle $227 | $39 (RingReady), middle $299 | $39 (RingReady), middle $531 |
 
 - [What does an AI receptionist cost a dental office?](ai-receptionist-cost-for-dental-offices.md)
 - [What does an AI receptionist cost a medical practice?](ai-receptionist-cost-for-medical-practices.md)

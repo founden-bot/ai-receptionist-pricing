@@ -1,17 +1,17 @@
 # What does an AI receptionist cost a roofing company? (December 2026)
 
-An AI receptionist costs a roofing company from $20 a month (Caddy) for 300 calls of about 3 minutes, and the middle of 77 published bills is $199. For 100 calls it starts at $20 (Caddy) and for 500 and 1,000 calls at $39 (RingReady). For 300 calls on a plan that connects directly to AccuLynx it starts at $90 (Allo AI Receptionist), to JobNimbus at $50 (SkipCalls) and to ServiceTitan at $39 (RingReady). A plan that also books, puts urgent calls through and texts the caller starts at $50 (SkipCalls).
+An AI receptionist costs a roofing company from $20 a month (Caddy) for 300 calls of about 3 minutes, and the middle of 78 published bills is $199. For 100 calls it starts at $20 (Caddy) and for 500 and 1,000 calls at $39 (RingReady). For 300 calls on a plan that connects directly to AccuLynx it starts at $90 (Allo AI Receptionist), to JobNimbus at $50 (SkipCalls) and to ServiceTitan at $39 (RingReady). A plan that also books, puts urgent calls through and texts the caller starts at $50 (SkipCalls).
 
 ## By number of calls
 
 | Calls a month | Lowest bill | At | Middle bill | Bills published |
 | ---: | ---: | --- | ---: | ---: |
-| 100 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $119 | 79 |
-| 200 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $186 | 78 |
-| 300 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $199 | 77 |
-| 500 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $305 | 72 |
-| 1,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $553 | 67 |
-| 2,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $1,137 | 66 |
+| 100 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $119 | 81 |
+| 200 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $186 | 80 |
+| 300 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $199 | 78 |
+| 500 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $309 | 73 |
+| 1,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $566 | 68 |
+| 2,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $1,150 | 67 |
 
 A plan marked * prints no number of calls it stops at; its terms may still limit unusual use.
 
@@ -19,21 +19,21 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 
 | The plan | Lowest at 300 calls | Lowest at 1,000 calls | To choose from |
 | --- | --- | --- | ---: |
-| Books the appointment | $20 (Caddy) | $40 (Clara) | 74 |
-| Puts urgent calls through to you | $40 (Answering Machine) | $40 (Answering Machine) | 73 |
-| Texts the caller | $39 (RingReady) | $39 (RingReady) | 71 |
-| All three on one plan | $50 (SkipCalls) | $70 (Clara) | 64 |
-| Answers in Spanish | $39 (RingReady) | $39 (RingReady) | 50 |
-| Prints how much use is included | $20 (Caddy) | $49 (Jodie) | 69 |
+| Books the appointment | $20 (Caddy) | $40 (Clara) | 75 |
+| Puts urgent calls through to you | $40 (Answering Machine) | $40 (Answering Machine) | 74 |
+| Texts the caller | $39 (RingReady) | $39 (RingReady) | 72 |
+| All three on one plan | $50 (SkipCalls) | $70 (Clara) | 65 |
+| Answers in Spanish | $39 (RingReady) | $39 (RingReady) | 51 |
+| Prints how much use is included | $20 (Caddy) | $49 (Jodie) | 70 |
 
 ## The software roofers use
 
 | Connects directly to | Lowest at 300 calls | Lowest at 1,000 calls | To choose from |
 | --- | --- | --- | ---: |
 | AccuLynx | $90 (Allo AI Receptionist) | $90 (Allo AI Receptionist) | 5 |
-| JobNimbus | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 5 |
-| ServiceTitan | $39 (RingReady) | $39 (RingReady) | 9 |
-| Housecall Pro | $50 (SkipCalls) | $200 (Futuro AI) | 16 |
+| JobNimbus | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 6 |
+| ServiceTitan | $39 (RingReady) | $39 (RingReady) | 10 |
+| Housecall Pro | $50 (SkipCalls) | $200 (Futuro AI) | 17 |
 | Jobber | $39 (RingReady) | $39 (RingReady) | 19 |
 
 ## Every published bill, lowest first
@@ -56,6 +56,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [CallFluent AI](https://aireceptionists.cc/receptionists/callfluent-ai) | $67 | $121 | $127 | $224 |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $120 | $144 | $225 | $390 |
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $68 | $146 | $218 | $398 |
+| [800.com](https://aireceptionists.cc/receptionists/800-com) | $89 | $149 | $449 | $1,349 |
 | [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $74 | $149 | $344 | $494 |
 | [OrangeChat](https://aireceptionists.cc/receptionists/orangechat) | $74 | $149 | $299 | $649 |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | $149 | $299 | ask |
@@ -120,6 +121,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [Lace AI](https://aireceptionists.cc/receptionists/lace-ai) | $297 | $891 | $1,485 | $2,970 |
 | [InstantResponse.AI](https://aireceptionists.cc/receptionists/instantresponse-ai) | $396 | $990 | $1,584 | $3,069 |
 | [Trillet Juney](https://aireceptionists.cc/receptionists/trillet) | $99 | ask | ask | ask |
+| [Unmanually](https://aireceptionists.cc/receptionists/unmanually) | $399 | ask | ask | ask |
 
 ## Questions
 
@@ -129,7 +131,7 @@ For 100 calls a month $20 (Caddy), for 300 calls a month $20 (Caddy), for 1,000 
 
 **Which AI receptionists connect to AccuLynx, JobNimbus or ServiceTitan?**
 
-AccuLynx: 5 with a published bill, from $90 (Allo AI Receptionist) for 300 calls. JobNimbus: 5 with a published bill, from $50 (SkipCalls) for 300 calls. ServiceTitan: 9 with a published bill, from $39 (RingReady) for 300 calls. Housecall Pro: 16 with a published bill, from $50 (SkipCalls) for 300 calls. Jobber: 19 with a published bill, from $39 (RingReady) for 300 calls. Each price is for the plan that has the connection.
+AccuLynx: 5 with a published bill, from $90 (Allo AI Receptionist) for 300 calls. JobNimbus: 6 with a published bill, from $50 (SkipCalls) for 300 calls. ServiceTitan: 10 with a published bill, from $39 (RingReady) for 300 calls. Housecall Pro: 17 with a published bill, from $50 (SkipCalls) for 300 calls. Jobber: 19 with a published bill, from $39 (RingReady) for 300 calls. Each price is for the plan that has the connection.
 
 **Do I pay for every call or only for the missed ones?**
 
@@ -137,7 +139,7 @@ For the calls you forward. Set your phone to forward only when nobody answers an
 
 **What happens when a month is busier than the plan?**
 
-Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. 12 of the 79 priced here have no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
+Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. 13 of the 81 priced here have no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
 
 **Is an AI receptionist cheaper than an answering service?**
 

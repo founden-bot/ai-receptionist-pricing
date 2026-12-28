@@ -9,10 +9,10 @@ What 300 calls a month cost at Certus AI cannot be worked out from its pages. Th
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [Maple](https://aireceptionists.cc/receptionists/maple) | $150 | Toast, Square, Clover |
+| [Loman AI](https://aireceptionists.cc/receptionists/loman-ai) | $199 | Toast, Square, Clover |
+| [Yelp Host](https://aireceptionists.cc/receptionists/yelp-host) | $249 | Toast, Square, Clover |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Square, Clover |
 | [RingFoods](https://aireceptionists.cc/receptionists/ringfoods) | $300 | Square, Clover, Toast |
-| [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Toast, Clover |
-| [Rexpt](https://aireceptionists.cc/receptionists/rexpt) | $435 | Clover, Square |
 
 ## More about Certus AI
 
@@ -46,7 +46,7 @@ Certus AI names one trade on its own pages: restaurants.
 
 ### What are the alternatives to Certus AI?
 
-196 other AI receptionists and answering services serve the same trades. Certus AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+197 other AI receptionists and answering services serve the same trades. Certus AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

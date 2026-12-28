@@ -40,7 +40,7 @@ Futuro AI's lowest published plan, Small Business, is $200 a month, or $2,400 a 
 
 ### Is Futuro AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Futuro AI that costs least at that volume comes to $200 a month on its published prices. Of the 101 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 45 cost less (the lowest, Caddy, $19.99) and 56 cost more. Across every kind of product for the same trades, 65 of 149 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Futuro AI](https://aireceptionists.cc/receptionists/futuro/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Futuro AI that costs least at that volume comes to $200 a month on its published prices. Of the 103 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 47 cost less (the lowest, Caddy, $19.99) and 56 cost more. Across every kind of product for the same trades, 67 of 151 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Futuro AI](https://aireceptionists.cc/receptionists/futuro/alternatives).
 
 ### Is Futuro AI or Frontivo.io cheaper?
 
@@ -72,7 +72,7 @@ Futuro AI names 10 trades on its own pages: dental offices, HVAC contractors, pl
 
 ### What are the alternatives to Futuro AI?
 
-267 other AI receptionists and answering services serve the same trades or any small business. Futuro AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+268 other AI receptionists and answering services serve the same trades or any small business. Futuro AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

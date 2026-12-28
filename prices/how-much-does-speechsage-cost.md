@@ -50,7 +50,7 @@ SpeechSage's lowest published plan, Pay as you go, is $3 a month, or $36 a year.
 
 ### Is SpeechSage cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of SpeechSage that costs least at that volume comes to $111 a month on its published prices. Of the 99 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 11 cost less (the lowest, Caddy, $19.99) and 88 cost more. Across every kind of product for the same trades, 17 of 146 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than SpeechSage](https://aireceptionists.cc/receptionists/speechsage/alternatives).
+At 300 calls a month of about 3 minutes, the plan of SpeechSage that costs least at that volume comes to $111 a month on its published prices. Of the 100 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 11 cost less (the lowest, Caddy, $19.99) and 89 cost more. Across every kind of product for the same trades, 17 of 147 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than SpeechSage](https://aireceptionists.cc/receptionists/speechsage/alternatives).
 
 ### Is SpeechSage or Ask Benny cheaper?
 
@@ -82,7 +82,7 @@ SpeechSage names 10 trades on its own pages: dental offices, medical practices, 
 
 ### What are the alternatives to SpeechSage?
 
-272 other AI receptionists and answering services serve the same trades or any small business. SpeechSage alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+273 other AI receptionists and answering services serve the same trades or any small business. SpeechSage alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

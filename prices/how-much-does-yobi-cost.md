@@ -10,8 +10,8 @@ What 300 calls a month cost at Yobi cannot be worked out from its pages. The 5 t
 | --- | ---: | --- |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Dentrix, Open Dental, HubSpot, Salesforce |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $154 | HubSpot, Salesforce, Zoho CRM |
+| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | HubSpot, Dentrix, Eaglesoft, Zoho CRM |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Dentrix, Eaglesoft, Open Dental, Zoho CRM |
-| [Aloware](https://aireceptionists.cc/receptionists/aloware) | $449 | HubSpot, Salesforce, Zoho CRM |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Dentrix, Eaglesoft, Open Dental, HubSpot |
 
 ## More about Yobi
@@ -42,7 +42,7 @@ Yobi names 5 trades on its own pages: dental offices, home service businesses, l
 
 ### What are the alternatives to Yobi?
 
-254 other AI receptionists and answering services serve the same trades or any small business. Yobi alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+255 other AI receptionists and answering services serve the same trades or any small business. Yobi alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

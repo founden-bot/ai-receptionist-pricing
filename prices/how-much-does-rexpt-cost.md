@@ -59,7 +59,7 @@ Rexpt names 4 trades on its own pages: HVAC contractors, plumbers, salons and sp
 
 ### What are the alternatives to Rexpt?
 
-232 other AI receptionists and answering services serve the same trades or any small business. Rexpt alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+233 other AI receptionists and answering services serve the same trades or any small business. Rexpt alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

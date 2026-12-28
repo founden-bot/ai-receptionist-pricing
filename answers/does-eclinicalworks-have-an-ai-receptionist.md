@@ -8,12 +8,13 @@ This counts only an AI that answers the business's calls and talks with the call
 
 ## Others that connect to eClinicalWorks
 
-22 others say on their own pages that they connect to eClinicalWorks, 14 of them directly. The lowest bills on a plan that includes the connection:
+23 others say on their own pages that they connect to eClinicalWorks, 15 of them directly. The lowest bills on a plan that includes the connection:
 
 | Receptionist | 100 calls | 300 calls | 600 calls |
 | --- | ---: | ---: | ---: |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | $90 | $90 |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $100 | $298 | $595 |
+| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $145 | $345 | $550 |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $289 | $389 | Not stated |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $185 | $450 | Not stated |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $237 | $633 | $1,109 |

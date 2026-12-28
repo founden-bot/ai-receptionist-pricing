@@ -49,7 +49,7 @@ Zinng's lowest published plan, Essentials, is $49 a month, or $588 a year. For 3
 
 ### Is Zinng cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Zinng that costs least at that volume comes to $133 a month on its published prices. Of the 94 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 14 cost less (the lowest, Caddy, $19.99) and 80 cost more. Across every kind of product for the same trades, 24 of 140 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Zinng](https://aireceptionists.cc/receptionists/zinng/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Zinng that costs least at that volume comes to $133 a month on its published prices. Of the 95 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 14 cost less (the lowest, Caddy, $19.99) and 81 cost more. Across every kind of product for the same trades, 24 of 141 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Zinng](https://aireceptionists.cc/receptionists/zinng/alternatives).
 
 ### Is Zinng or AgentZap cheaper?
 
@@ -77,7 +77,7 @@ Zinng names 6 trades on its own pages: dental offices, medical practices, HVAC c
 
 ### What are the alternatives to Zinng?
 
-261 other AI receptionists and answering services serve the same trades or any small business. Zinng alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+262 other AI receptionists and answering services serve the same trades or any small business. Zinng alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

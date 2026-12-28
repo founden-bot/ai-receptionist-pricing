@@ -12,6 +12,7 @@ This counts only an AI that answers the business's calls and talks with the call
 
 | Receptionist | 100 calls | 300 calls | 600 calls |
 | --- | ---: | ---: | ---: |
+| [Loman AI](https://aireceptionists.cc/receptionists/loman-ai) | $199 | $199 | $199 |
 | [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | $200 | $200 |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $299 | $299 | $299 |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $289 | $389 | Not stated |

@@ -53,7 +53,7 @@ Yes. The lowest price of its phone plans is still $45 a month (90 minutes). A mo
 
 ### Is Call Agent AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Call Agent AI that costs least at that volume comes to $144 a month on its published prices. Of the 110 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 16 cost less (the lowest, Caddy, $19.99) and 94 cost more. Across every kind of product for the same trades, 28 of 162 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Call Agent AI](https://aireceptionists.cc/receptionists/callagentai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Call Agent AI that costs least at that volume comes to $144 a month on its published prices. Of the 112 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 16 cost less (the lowest, Caddy, $19.99) and 96 cost more. Across every kind of product for the same trades, 28 of 164 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Call Agent AI](https://aireceptionists.cc/receptionists/callagentai/alternatives).
 
 ### Is Call Agent AI or Frontivo.io cheaper?
 
@@ -89,7 +89,7 @@ Call Agent AI names 18 trades on its own pages: dental offices, medical practice
 
 ### What are the alternatives to Call Agent AI?
 
-307 other AI receptionists and answering services serve the same trades or any small business. Call Agent AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+308 other AI receptionists and answering services serve the same trades or any small business. Call Agent AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

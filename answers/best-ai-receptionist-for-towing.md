@@ -31,9 +31,9 @@ Towing calls are breakdowns and accidents at any hour, from callers on the roads
 The bill for 300 calls a month on the cheapest plan with that connection, direct connections only.
 
 - **Towbook:** [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299).
-- **Workiz:** [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149), [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299) and [FixCall AI](https://aireceptionists.cc/receptionists/fixcall-ai) ($449), and 4 more.
-- **ServiceTitan:** [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($184) and [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200), and 7 more.
-- **Housecall Pro:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146), [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149) and [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), and 14 more.
+- **Workiz:** [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149), [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299) and [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) ($345), and 5 more.
+- **ServiceTitan:** [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($184) and [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200), and 8 more.
+- **Housecall Pro:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146), [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149) and [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), and 15 more.
 - **Jobber:** [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), and 22 more.
 
 ## What to ask before you sign

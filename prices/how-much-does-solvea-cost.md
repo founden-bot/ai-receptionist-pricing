@@ -46,7 +46,7 @@ Solvea names 7 trades on its own pages: dental offices, medical practices, HVAC 
 
 ### What are the alternatives to Solvea?
 
-272 other AI receptionists and answering services serve the same trades or any small business. Solvea alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+273 other AI receptionists and answering services serve the same trades or any small business. Solvea alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

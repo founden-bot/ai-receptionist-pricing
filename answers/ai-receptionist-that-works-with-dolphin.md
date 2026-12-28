@@ -1,12 +1,13 @@
-# AI receptionists that work with Dolphin Management: 9 compared by monthly bill (December 2026)
+# AI receptionists that work with Dolphin Management: 10 compared by monthly bill (December 2026)
 
-**Short answer.** 9 AI receptionists and answering services say on their own pages that they connect to Dolphin Management, 5 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Dentina](https://aireceptionists.cc/receptionists/dentina) ($299) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), each on a plan that includes the connection. For a US clinic, on a plan that also comes with a signed HIPAA agreement (BAA), they start at $299 a month ([Dentina](https://aireceptionists.cc/receptionists/dentina)).
+**Short answer.** 10 AI receptionists and answering services say on their own pages that they connect to Dolphin Management, 6 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Dentina](https://aireceptionists.cc/receptionists/dentina) ($299), [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) ($345) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), each on a plan that includes the connection. For a US clinic, on a plan that also comes with a signed HIPAA agreement (BAA), they start at $299 a month ([Dentina](https://aireceptionists.cc/receptionists/dentina)).
 
 ## What each says about Dolphin Management
 
 | Receptionist | 300 calls a month | Connection | In its own words |
 | --- | ---: | --- | --- |
 | [Dentina](https://aireceptionists.cc/receptionists/dentina) | $299 | Direct | "Open Dental, Dentrix, Dentrix Ascend, Dentrix Enterprise, Eaglesoft, Curve, Denticon, Cloud9, Dolphin, OrthoTrac, and PracticeWorks / every booking, reschedule, and cance" ([source](https://dentina.ai/)) |
+| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | Direct | "Voice Assist checks your records in Dolphin to identify whether the caller is a new or existing patient." ([source](https://www.callrail.com/integrations/dolphin)) |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Direct | "Books consults and adjustment visits straight into Dolphin during the call, including calls from parents." ([source](https://buzzwisely.com/industries/dental/integrations/)) |
 | [Adit](https://aireceptionists.cc/receptionists/adit) | Quote only | Direct | "Adit has developed custom, direct integrations with each of the below EHRs/PMS" ([source](https://adit.com/integrations)) |
 | [KickCall](https://aireceptionists.cc/receptionists/kickcall) | Quote only | Direct | "Everything the AI does reflects instantly in Dolphin Management." ([source](https://www.kickcall.ai/integrations/dolphin)) |

@@ -1,12 +1,13 @@
-# AI receptionists that work with Smokeball: 15 compared by monthly bill (December 2026)
+# AI receptionists that work with Smokeball: 16 compared by monthly bill (December 2026)
 
-**Short answer.** 15 AI receptionists and answering services say on their own pages that they connect to Smokeball, 12 of them directly. For 300 calls a month, the lowest bills among the direct ones are [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389) and [LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai) ($400), each on a plan that includes the connection. Smokeball offers a partner's AI receptionist, Clerx AI. Smokeball's marketplace offers other companies' receptionists. Clerx AI answers the firm's calls and puts the lead and the call summary in Smokeball.
+**Short answer.** 16 AI receptionists and answering services say on their own pages that they connect to Smokeball, 13 of them directly. For 300 calls a month, the lowest bills among the direct ones are [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) ($345) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), each on a plan that includes the connection. Smokeball offers a partner's AI receptionist, Clerx AI. Smokeball's marketplace offers other companies' receptionists. Clerx AI answers the firm's calls and puts the lead and the call summary in Smokeball.
 
 ## What each says about Smokeball
 
 | Receptionist | 300 calls a month | Connection | In its own words |
 | --- | ---: | --- | --- |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $299 | Direct | "Smokeball AI Receptionist Integration: Leads and Bookings" ([source](https://www.getnextphone.com/integrations/smokeball)) |
+| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | Direct | "When a call comes in, your AI agent instantly references your Smokeball contacts, recognizing exactly who is calling and personalizing the conversation before it even sta" ([source](https://www.callrail.com/integrations/smokeball)) |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Direct | "M MyCase P PracticePanther S Smokeball F Filevine" ([source](https://buzzwisely.com/integrations)) |
 | [LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai) | $400 | Direct | "with Smokeball, a comprehensive legal practice management platform, can significantly enhance your law firm's client intake process and overall operational efficiency." ([source](https://legalclerk.ai/integrations)) |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Direct | "Practice management sync for Smokeball firms." ([source](https://www.lippy.ai/integrations)) |

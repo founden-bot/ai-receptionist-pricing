@@ -38,7 +38,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Is BookingBee cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of BookingBee that costs least at that volume comes to $766 a month on its published prices. Of the 84 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 82 cost less (the lowest, Caddy, $19.99) and 2 cost more. Across every kind of product for the same trades, 120 of 129 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than BookingBee](https://aireceptionists.cc/receptionists/bookingbee/alternatives).
+At 300 calls a month of about 3 minutes, the plan of BookingBee that costs least at that volume comes to $766 a month on its published prices. Of the 85 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 83 cost less (the lowest, Caddy, $19.99) and 2 cost more. Across every kind of product for the same trades, 121 of 130 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than BookingBee](https://aireceptionists.cc/receptionists/bookingbee/alternatives).
 
 ### Is BookingBee or AgentZap cheaper?
 
@@ -70,7 +70,7 @@ BookingBee names 4 trades on its own pages: med spas, salons and spas, barbersho
 
 ### What are the alternatives to BookingBee?
 
-208 other AI receptionists and answering services serve the same trades. BookingBee alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+209 other AI receptionists and answering services serve the same trades. BookingBee alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

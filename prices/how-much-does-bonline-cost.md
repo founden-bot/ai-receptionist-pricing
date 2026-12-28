@@ -20,10 +20,10 @@ What 300 calls a month cost at bOnline cannot be worked out from its pages. The 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, Apple Calendar |
+| [Zeeg](https://aireceptionists.cc/receptionists/zeeg) | $157 | Google Calendar, Microsoft Outlook, Apple Calendar |
 | [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | Google Calendar, Microsoft Outlook, Apple Calendar |
 | [LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai) | $400 | Google Calendar, Microsoft Outlook, Apple Calendar |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Google Calendar, Microsoft Outlook, Apple Calendar |
-| [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Google Calendar, Microsoft Outlook, Apple Calendar |
 
 ## More about bOnline
 
@@ -53,7 +53,7 @@ bOnline sells to any small business and names no trade in particular.
 
 ### What are the alternatives to bOnline?
 
-179 other AI receptionists and answering services serve the same trades or any small business. bOnline alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+180 other AI receptionists and answering services serve the same trades or any small business. bOnline alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

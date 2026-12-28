@@ -49,6 +49,7 @@ Ihre eigene Anrufzahl einstellen: [aireceptionists.cc/de](https://aireceptionist
 - [STARFACE KI: Was sie am Telefon kann, Kosten und Alternativen](starface-kosten-kuendigung-alternativen.md)
 - [NFON KI-Assistent: FrontDesk, Kosten 2027 und Alternativen](nfon-kosten-kuendigung-alternativen.md)
 - [easybell und KI-Telefonassistent: Anbinden, Kosten 2027](easybell-kosten-kuendigung-alternativen.md)
+- [phonea Telefonservice: Kosten 2027, Kündigung und Alternativen](phonea-kosten-kuendigung-alternativen.md)
 
 Für Arztpraxen mit Mehrwertsteuer: [aireceptionists.cc/de/arztpraxis](https://aireceptionists.cc/de/arztpraxis). Für Handwerksbetriebe: [aireceptionists.cc/de/handwerk](https://aireceptionists.cc/de/handwerk).
 

@@ -1,6 +1,6 @@
-# AI receptionists that work with GoHighLevel: 66 compared by monthly bill (December 2026)
+# AI receptionists that work with GoHighLevel: 67 compared by monthly bill (December 2026)
 
-**Short answer.** 66 AI receptionists and answering services say on their own pages that they connect to GoHighLevel, 47 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($99), each on a plan that includes the connection. GoHighLevel (HighLevel) sells an AI receptionist of its own, Voice AI. By use, or in an AI Employee plan: $50 a month covers 100 minutes, $97 covers unlimited minutes under fair use. Phone charges come on top. Its voice agents answer calls, ask about the lead and book the appointment. You or your agency build and test the agent yourselves.
+**Short answer.** 67 AI receptionists and answering services say on their own pages that they connect to GoHighLevel, 48 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($99), each on a plan that includes the connection. GoHighLevel (HighLevel) sells an AI receptionist of its own, Voice AI. By use, or in an AI Employee plan: $50 a month covers 100 minutes, $97 covers unlimited minutes under fair use. Phone charges come on top. Its voice agents answer calls, ask about the lead and book the appointment. You or your agency build and test the agent yourselves.
 
 ## What each says about GoHighLevel
 
@@ -11,6 +11,7 @@
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $99 | Direct | "Logs your calls and chats in the GoHighLevel conversation, with the recording." ([source](https://heyjodie.com/en-us/integrations/gohighlevel/)) |
 | [CallFluent AI](https://aireceptionists.cc/receptionists/callfluent-ai) | $121 | Direct | "Google Calendar & GHL booking" ([source](https://callfluent.com/early/)) |
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $146 | Direct | "Sync contacts and Quo activity with HighLevel" ([source](https://www.quo.com/integrations)) |
+| [800.com](https://aireceptionists.cc/receptionists/800-com) | $149 | Direct | "CRM and marketing automation built for agencies and small businesses." ([source](https://www.800.com/integrations)) |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Direct | "GoHighLevel connects once and does two jobs: Rosie books appointments into your GoHighLevel calendars and logs every call on the right contact." ([source](https://heyrosie.com/support/en/articles/12998658-scheduling-integrations)) |
 | [Bigly Sales](https://aireceptionists.cc/receptionists/bigly-sales) | $179 | Direct | "Works with the CRM you already run: HubSpot, Salesforce, Zoho CRM, Pipedrive, GoHighLevel, monday CRM, Close, Follow Up Boss, Keap, ActiveCampaign, Freshsales, Dynamics 3" ([source](https://biglysales.com/crm-integrations/)) |
 | [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | Direct | "GoHighLevel" ([source](https://www.futurocorp.com/about/futuro-agent-tools-and-integrations)) |
@@ -30,9 +31,8 @@
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "HighLevel All-in-one marketing." ([source](https://agentzap.ai/integrations)) |
 | [Local Call AI](https://aireceptionists.cc/receptionists/local-call-ai) | $637 | Direct | "GoHighLevel CRM Available For marketing-focused contractors" ([source](https://getlocalcall.com/features/integrations)) |
 | [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $707 | Direct | "GoHighLevel New leads and bookings go to GoHighLevel Direct connection Growth" ([source](https://frontivo.io/integrations)) |
-| [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "GoHighLevel CRM & Sales" ([source](https://www.abby.com/integrations)) |
 
-Also: Alivo, AnswerFirst, Autocalls, Botpress Voice, Clerx, Goodcall, Hello Gubby, JustCall, Keragon, KickCall, KrispCall, Lexidesk, Lindy, Lucent, LumiTalk, NLPearl, PupPilot, Retell AI, Stammer.ai, Synthflow, Thoughtly, Trillet Juney, MapleVoice (API), ZenOp (API), AI-Receptionist.com (Zapier), Aira (Zapier), InstantResponse.AI (Zapier), Marlie AI (Zapier), OnCrew (Zapier), Ask Benny, Call Agent AI, Dapta, Dextr AI, dolfyn, echowin, Evoriqa, Newo.ai, SEEB AI, Sharrk and Viva AI and 1 more.
+Also: Abby Connect, Alivo, AnswerFirst, Autocalls, Botpress Voice, Clerx, Goodcall, Hello Gubby, JustCall, Keragon, KickCall, KrispCall, Lexidesk, Lindy, Lucent, LumiTalk, NLPearl, PupPilot, Retell AI, Stammer.ai, Synthflow, Thoughtly, Trillet Juney, MapleVoice (API), ZenOp (API), AI-Receptionist.com (Zapier), Aira (Zapier), InstantResponse.AI (Zapier), Marlie AI (Zapier), OnCrew (Zapier), Ask Benny, Call Agent AI, Dapta, Dextr AI, dolfyn, echowin, Evoriqa, Newo.ai, SEEB AI and Sharrk and 2 more.
 
 ## Before you pay
 

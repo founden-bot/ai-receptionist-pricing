@@ -42,7 +42,7 @@ Arini names one trade on its own pages: dental offices.
 
 ### What are the alternatives to Arini?
 
-210 other AI receptionists and answering services serve the same trades. Arini alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+211 other AI receptionists and answering services serve the same trades. Arini alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

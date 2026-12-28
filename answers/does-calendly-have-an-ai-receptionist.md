@@ -8,7 +8,7 @@ This counts only an AI that answers the business's calls and talks with the call
 
 ## Others that connect to Calendly
 
-87 others say on their own pages that they connect to Calendly, 52 of them directly. The lowest bills on a plan that includes the connection:
+88 others say on their own pages that they connect to Calendly, 53 of them directly. The lowest bills on a plan that includes the connection:
 
 | Receptionist | 100 calls | 300 calls | 600 calls |
 | --- | ---: | ---: | ---: |
@@ -19,7 +19,7 @@ This counts only an AI that answers the business's calls and talks with the call
 | [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) | $69 | $99 | $99 |
 | [SpeechSage](https://aireceptionists.cc/receptionists/speechsage) | $79 | $112 | $220 |
 | [Zinng](https://aireceptionists.cc/receptionists/zinng) | $99 | $133 | $249 |
-| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | $149 | $299 |
+| [800.com](https://aireceptionists.cc/receptionists/800-com) | $149 | $149 | $629 |
 
 A bill is the plan plus the extra minutes or calls it would charge, at 3 minutes a call, on the cheapest plan for that month. Taxes and setup fees are not in it. Nobody pays for a place: the order is the bill. All of them, in their own words: [AI receptionists that work with Calendly](ai-receptionist-that-works-with-calendly.md).
 

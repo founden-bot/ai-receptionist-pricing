@@ -1,6 +1,6 @@
 # Which AI receptionists have no contract and let you cancel any time? (December 2026)
 
-**Short answer.** 122 say on their own pages that you pay by the month and can stop when you like. For 300 calls a month the lowest are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40), [Clara](https://aireceptionists.cc/receptionists/clara) ($40) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49). Another 21 want notice first, most often 30 days, and 15 sell a fixed term.
+**Short answer.** 123 say on their own pages that you pay by the month and can stop when you like. For 300 calls a month the lowest are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40), [Clara](https://aireceptionists.cc/receptionists/clara) ($40) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49). Another 21 want notice first, most often 30 days, and 15 sell a fixed term.
 
 ## Pay by the month, stop any time
 
@@ -27,6 +27,7 @@ A month of 300 calls at 3 minutes each, on the cheapest plan for it, lowest firs
 | [Zinng](https://aireceptionists.cc/receptionists/zinng) | $133 |
 | [Answrr](https://aireceptionists.cc/receptionists/answrr) | $139 |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 |
+| [800.com](https://aireceptionists.cc/receptionists/800-com) | $149 |
 | [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $149 |
 | [OrangeChat](https://aireceptionists.cc/receptionists/orangechat) | $149 |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 |
@@ -47,7 +48,6 @@ A month of 300 calls at 3 minutes each, on the cheapest plan for it, lowest firs
 | [FuneralWiseAI](https://aireceptionists.cc/receptionists/funeralwiseai) | $195 |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 |
-| [Vera by Business Intelligence DNA](https://aireceptionists.cc/receptionists/vera) | $199 |
 
 All of them, with those that quote a price: [aireceptionists.cc/no-contract-ai-receptionist](https://aireceptionists.cc/no-contract-ai-receptionist).
 
@@ -88,7 +88,7 @@ Some of these say "cancel any time" on the page that sells them, while their ter
 | [Call Crew](https://aireceptionists.cc/receptionists/call-crew) | 3 months first, then by the month | $497 |
 | [Canary Technologies](https://aireceptionists.cc/receptionists/canary) | a year, then a year again | on request |
 | [Hatch](https://aireceptionists.cc/receptionists/hatch) | a year, paid by the month | on request |
-| [Loman AI](https://aireceptionists.cc/receptionists/loman-ai) | 1, 3, 6 or 12 months, whichever you sign for | on request |
+| [Loman AI](https://aireceptionists.cc/receptionists/loman-ai) | 1, 3, 6 or 12 months, whichever you sign for | $199 |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | a year, paid by the month, with your money back in the first 30 days | $298 |
 | [NuPhone](https://aireceptionists.cc/receptionists/nuphone) | the term you sign for | on request |
 | [Podium](https://aireceptionists.cc/receptionists/podium) | 12 months, then 12 again | on request |

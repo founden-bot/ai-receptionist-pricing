@@ -33,11 +33,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, Cal.com, HubSpot |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Microsoft Outlook, Cal.com, HubSpot |
 | [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | Google Calendar, Microsoft Outlook, Cal.com, HubSpot |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, HubSpot, Zapier, Microsoft Outlook |
 | [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | Google Calendar, Microsoft Outlook, Salesforce, HubSpot |
+| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Google Calendar, Cal.com, Zapier, Pipedrive |
 
 ## More about Intercom Fin Voice
 
@@ -51,15 +51,15 @@ A monthly plan you cancel yourself in the settings. It then runs to the end of t
 
 ### Is Intercom Fin Voice cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Intercom Fin Voice that costs least at that volume comes to $598.24 a month on its published prices. Of the 75 other AI receptionists that serve any small business whose prices can be worked out at that volume, 72 cost less (the lowest, Caddy, $19.99) and 3 cost more. Across every kind of product for the same trades, 109 of 119 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Intercom Fin Voice](https://aireceptionists.cc/receptionists/intercom/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Intercom Fin Voice that costs least at that volume comes to $598.24 a month on its published prices. Of the 76 other AI receptionists that serve any small business whose prices can be worked out at that volume, 73 cost less (the lowest, Caddy, $19.99) and 3 cost more. Across every kind of product for the same trades, 110 of 120 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Intercom Fin Voice](https://aireceptionists.cc/receptionists/intercom/alternatives).
+
+### Is Intercom Fin Voice or 800.com cheaper?
+
+At 300 calls a month of about 3 minutes, 800.com costs less: $149 a month against $598.24 for Intercom Fin Voice, on their published prices (read Dec 27, 2026 and Dec 28, 2026). At another volume the order can change. [800.com vs Intercom Fin Voice, side by side](https://aireceptionists.cc/compare/800-com-vs-intercom).
 
 ### Is Intercom Fin Voice or Aeva AI cheaper?
 
 At 300 calls a month of about 3 minutes, Aeva AI costs less: $384 a month against $598.24 for Intercom Fin Voice, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Aeva AI vs Intercom Fin Voice, side by side](https://aireceptionists.cc/compare/aeva-vs-intercom).
-
-### Is Intercom Fin Voice or AgentZap cheaper?
-
-At 300 calls a month of about 3 minutes, Intercom Fin Voice costs less: $598.24 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Intercom Fin Voice, side by side](https://aireceptionists.cc/compare/agentzap-vs-intercom).
 
 ### Does Intercom Fin Voice have a free trial?
 
@@ -75,7 +75,7 @@ Intercom Fin Voice says on its own pages that it signs a business associate agre
 
 ### What does Intercom Fin Voice integrate with?
 
-Intercom Fin Voice says it connects to Salesforce, HubSpot, Zendesk, Freshdesk, Slack, Twilio, RingCentral, Aircall, Genesys, Five9, 8x8, Mitel and 8 more, according to its own pages (read Dec 22, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Intercom Fin Voice says it connects to Salesforce, HubSpot, Zendesk, Freshdesk, Slack, Twilio, RingCentral, Aircall, Genesys, Five9, 8x8, Mitel and 10 more, according to its own pages (read Dec 22, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Intercom Fin Voice for?
 
@@ -83,7 +83,7 @@ Intercom Fin Voice sells to any small business and names no trade in particular.
 
 ### What are the alternatives to Intercom Fin Voice?
 
-179 other AI receptionists and answering services serve the same trades or any small business. Intercom Fin Voice alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+180 other AI receptionists and answering services serve the same trades or any small business. Intercom Fin Voice alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -46,7 +46,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### Is Voicecon cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Voicecon that costs least at that volume comes to $117 a month on its published prices. Of the 15 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, Retell AI, $63) and 12 cost more. Across every kind of product for the same trades, 18 of 141 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Voicecon](https://aireceptionists.cc/receptionists/voicecon/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Voicecon that costs least at that volume comes to $117 a month on its published prices. Of the 15 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, Retell AI, $63) and 12 cost more. Across every kind of product for the same trades, 18 of 143 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Voicecon](https://aireceptionists.cc/receptionists/voicecon/alternatives).
 
 ### Is Voicecon or Aira cheaper?
 
@@ -74,7 +74,7 @@ Voicecon names 4 trades on its own pages: home service businesses, salons and sp
 
 ### What are the alternatives to Voicecon?
 
-236 other AI receptionists and answering services serve the same trades or any small business. Voicecon alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+237 other AI receptionists and answering services serve the same trades or any small business. Voicecon alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

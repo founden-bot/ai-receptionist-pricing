@@ -27,9 +27,9 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, Calendly, Cal.com |
-| [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | Google Calendar, HubSpot, Salesforce, Zapier |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Microsoft Outlook, Calendly, Cal.com |
-| [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | Google Calendar, Calendly, HubSpot, Google Sheets |
+| [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | Google Calendar, Calendly, Shopify, HubSpot |
+| [800.com](https://aireceptionists.cc/receptionists/800-com) | $149 | Google Calendar, Calendly, Microsoft Outlook, Zapier |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $154 | Google Calendar, Calendly, HubSpot, Salesforce |
 
 ## More about EchoCall
@@ -44,7 +44,7 @@ EchoCall says a first assistant is ready in a few minutes: you sign up and have 
 
 ### Is EchoCall cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of EchoCall that costs least at that volume comes to $180 a month on its published prices. Of the 90 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 32 cost less (the lowest, Caddy, $19.99) 1 the same, and 57 cost more. Across every kind of product for the same trades, 47 of 138 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than EchoCall](https://aireceptionists.cc/receptionists/echocall/alternatives).
+At 300 calls a month of about 3 minutes, the plan of EchoCall that costs least at that volume comes to $180 a month on its published prices. Of the 91 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 33 cost less (the lowest, Caddy, $19.99) 1 the same, and 57 cost more. Across every kind of product for the same trades, 48 of 139 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than EchoCall](https://aireceptionists.cc/receptionists/echocall/alternatives).
 
 ### Is EchoCall or AgentZap cheaper?
 
@@ -68,7 +68,7 @@ The pages of EchoCall we read say nothing about HIPAA or a business associate ag
 
 ### What does EchoCall integrate with?
 
-EchoCall says it connects to Google Calendar, Microsoft Outlook, Calendly, Cal.com, HubSpot, Salesforce, Zendesk, Slack, Zapier, Make, n8n, Google Sheets, according to its own pages (read Dec 23, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+EchoCall says it connects to Google Calendar, Microsoft Outlook, Calendly, Cal.com, HubSpot, Salesforce, Zendesk, Slack, Zapier, Make, n8n, Google Sheets and 1 more, according to its own pages (read Dec 23, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is EchoCall for?
 
@@ -76,7 +76,7 @@ EchoCall names 5 trades on its own pages: medical practices, home service busine
 
 ### What are the alternatives to EchoCall?
 
-248 other AI receptionists and answering services serve the same trades or any small business. EchoCall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+249 other AI receptionists and answering services serve the same trades or any small business. EchoCall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

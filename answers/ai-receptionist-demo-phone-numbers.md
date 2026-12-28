@@ -1,6 +1,18 @@
 # Which AI receptionists have a demo phone number you can call? (December 2026)
 
-**Short answer.** 28 publish a number anyone may ring to hear their AI answer, 47 numbers in all. Call one as if you were your own customer: ask for a price, ask for a time, then ask for a person.
+**Short answer.** 30 publish a number anyone may ring to hear their AI answer, 55 numbers in all. Call one as if you were your own customer: ask for a price, ask for a time, then ask for a person.
+
+## 800.com
+
+- **(844) 879-8002** (800.com)
+- **(855) 758-6224** (Plumber)
+- **(855) 548-2248** (Heating and cooling)
+- **(855) 737-8837** (Pest control)
+- **(855) 244-6825** (Law firm)
+- **(844) 762-4837** (Rental office)
+- **(866) 237-8731** (Real estate)
+
+The AI that answers for 800.com, or one of six lines where it answers for a trade: a plumber, a heating company, pest control, a law firm, a rental office or a real estate agent. ([source](https://www.800.com/ai-agents), read December 28, 2026). 300 calls a month cost $149: [800.com](https://aireceptionists.cc/receptionists/800-com).
 
 ## AI-Receptionist.com
 
@@ -146,6 +158,12 @@ Rainier Restoration, a fictional company on OrangeChat's public demo line: try a
 - **(856) 348-5830**
 
 The AI agent that answers patients for medical groups. ([source](https://www.getprosper.ai/), read December 27, 2026). Its plans: [Prosper AI](https://aireceptionists.cc/receptionists/prosper-ai).
+
+## Ringly
+
+- **(888) 433-6691**
+
+Seth, the AI that answers the phone of Shopify stores. Ask where your order is. ([source](https://www.ringly.io), read December 28, 2026). 300 calls a month cost $597: [Ringly](https://aireceptionists.cc/receptionists/ringly).
 
 ## Sadie AI
 

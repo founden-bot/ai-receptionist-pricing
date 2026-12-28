@@ -9,8 +9,8 @@ What 300 calls a month cost at Lexidesk cannot be worked out from its pages. The
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Clio, HubSpot, MyCase, Lawmatics |
+| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | HubSpot, Clio, Lawmatics, Smokeball |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | MyCase, Filevine, PracticePanther, Smokeball |
-| [LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai) | $400 | Filevine, PracticePanther, Smokeball, HubSpot |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | HubSpot, GoHighLevel, Clio, Smokeball |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | MyCase, Lawmatics, Filevine, PracticePanther |
 
@@ -42,7 +42,7 @@ Lexidesk names one trade on its own pages: law firms.
 
 ### What are the alternatives to Lexidesk?
 
-196 other AI receptionists and answering services serve the same trades. Lexidesk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+197 other AI receptionists and answering services serve the same trades. Lexidesk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

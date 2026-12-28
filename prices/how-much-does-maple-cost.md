@@ -52,7 +52,7 @@ Yes. The lowest price of Maple Voice was $120 a month on Jan 20, 2026 and is $15
 
 ### Is Maple cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Maple that costs least at that volume comes to $150 a month on its published prices. Of the 80 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 20 cost less (the lowest, Caddy, $19.99) and 60 cost more. Across every kind of product for the same trades, 34 of 124 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Maple](https://aireceptionists.cc/receptionists/maple/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Maple that costs least at that volume comes to $150 a month on its published prices. Of the 82 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 21 cost less (the lowest, Caddy, $19.99) and 61 cost more. Across every kind of product for the same trades, 35 of 126 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Maple](https://aireceptionists.cc/receptionists/maple/alternatives).
 
 ### Is Maple or AI Phone 360 cheaper?
 
@@ -80,7 +80,7 @@ Maple names one trade on its own pages: restaurants.
 
 ### What are the alternatives to Maple?
 
-196 other AI receptionists and answering services serve the same trades. Maple alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+197 other AI receptionists and answering services serve the same trades. Maple alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

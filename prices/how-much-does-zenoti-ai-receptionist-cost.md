@@ -46,7 +46,7 @@ Zenoti AI Receptionist names 3 trades on its own pages: med spas, salons and spa
 
 ### What are the alternatives to Zenoti AI Receptionist?
 
-208 other AI receptionists and answering services serve the same trades. Zenoti AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+209 other AI receptionists and answering services serve the same trades. Zenoti AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

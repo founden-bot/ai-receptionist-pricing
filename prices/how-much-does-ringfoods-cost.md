@@ -34,8 +34,8 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | --- | ---: | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Square |
 | [Maple](https://aireceptionists.cc/receptionists/maple) | $150 | Toast, Square, Clover |
-| [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $154 | Square, Google Calendar |
-| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Square |
+| [Loman AI](https://aireceptionists.cc/receptionists/loman-ai) | $199 | Toast, Square, Clover |
+| [Yelp Host](https://aireceptionists.cc/receptionists/yelp-host) | $249 | Toast, Square, Clover |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Google Calendar, Square, Clover |
 
 ## More about RingFoods
@@ -50,7 +50,7 @@ No. Its lowest price is $100 a month (200 minutes), as on 4 dated copies of its 
 
 ### Is RingFoods cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of RingFoods that costs least at that volume comes to $300 a month on its published prices. Of the 80 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 56 cost less (the lowest, Caddy, $19.99) and 24 cost more. Across every kind of product for the same trades, 85 of 124 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than RingFoods](https://aireceptionists.cc/receptionists/ringfoods/alternatives).
+At 300 calls a month of about 3 minutes, the plan of RingFoods that costs least at that volume comes to $300 a month on its published prices. Of the 82 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 58 cost less (the lowest, Caddy, $19.99) and 24 cost more. Across every kind of product for the same trades, 87 of 126 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than RingFoods](https://aireceptionists.cc/receptionists/ringfoods/alternatives).
 
 ### Is RingFoods or AI Phone 360 cheaper?
 
@@ -78,7 +78,7 @@ RingFoods names one trade on its own pages: restaurants.
 
 ### What are the alternatives to RingFoods?
 
-196 other AI receptionists and answering services serve the same trades. RingFoods alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+197 other AI receptionists and answering services serve the same trades. RingFoods alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

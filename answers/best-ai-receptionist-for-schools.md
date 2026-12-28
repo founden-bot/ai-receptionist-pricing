@@ -30,8 +30,8 @@ A school office's calls are parents reporting an absence or asking about pickup,
 
 The bill for 300 calls a month on the cheapest plan with that connection, direct connections only.
 
-- **Google Calendar:** [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), and 72 more.
-- **Microsoft Outlook:** [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) ($99), and 39 more.
+- **Google Calendar:** [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), and 73 more.
+- **Microsoft Outlook:** [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) ($99), and 40 more.
 
 ## What to ask before you sign
 

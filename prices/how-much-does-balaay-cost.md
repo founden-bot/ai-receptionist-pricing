@@ -42,7 +42,7 @@ Balaay's lowest published plan, Starter, is $29 a month, or $348 a year. For 300
 
 ### Is Balaay cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Balaay that costs least at that volume comes to $79 a month on its published prices. Of the 101 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 7 cost less (the lowest, Caddy, $19.99) and 94 cost more. Across every kind of product for the same trades, 10 of 150 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Balaay](https://aireceptionists.cc/receptionists/balaay/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Balaay that costs least at that volume comes to $79 a month on its published prices. Of the 102 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 7 cost less (the lowest, Caddy, $19.99) and 95 cost more. Across every kind of product for the same trades, 10 of 151 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Balaay](https://aireceptionists.cc/receptionists/balaay/alternatives).
 
 ### Is Balaay or AgentZap cheaper?
 
@@ -70,7 +70,7 @@ Balaay names 11 trades on its own pages: dental offices, HVAC contractors, plumb
 
 ### What are the alternatives to Balaay?
 
-272 other AI receptionists and answering services serve the same trades or any small business. Balaay alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+273 other AI receptionists and answering services serve the same trades or any small business. Balaay alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -1,6 +1,6 @@
-# AI receptionists that work with JobTread: 3 compared by monthly bill (December 2026)
+# AI receptionists that work with JobTread: 4 compared by monthly bill (December 2026)
 
-**Short answer.** 3 AI receptionists and answering services say on their own pages that they connect to JobTread, all of them directly. For 300 calls a month, the lowest bills among the direct ones are [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146), [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149) and [Local Call AI](https://aireceptionists.cc/receptionists/local-call-ai) ($637), each on a plan that includes the connection.
+**Short answer.** 4 AI receptionists and answering services say on their own pages that they connect to JobTread, all of them directly. For 300 calls a month, the lowest bills among the direct ones are [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146), [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149) and [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) ($345), each on a plan that includes the connection.
 
 ## What each says about JobTread
 
@@ -8,6 +8,7 @@
 | --- | ---: | --- | --- |
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $146 | Direct | "Keep JobTread and Quo contacts in sync automatically" ([source](https://www.quo.com/integrations)) |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Direct | "Connect your CRM so every call, text, and chat Rosie handles gets logged on the right customer automatically." ([source](https://heyrosie.com/support/en/articles/16419280-crm-integrations)) |
+| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | Direct | "When a call comes in, your AI agent instantly references your JobTread records, recognizing exactly who is calling before the conversation even starts." ([source](https://www.callrail.com/integrations/jobtread)) |
 | [Local Call AI](https://aireceptionists.cc/receptionists/local-call-ai) | $637 | Direct | "JobTread Construction Available Project inquiries qualified on scope, timeline, and budget range, then into your JobTread" ([source](https://getlocalcall.com/features/integrations)) |
 
 ## Before you pay

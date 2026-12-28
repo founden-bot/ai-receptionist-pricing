@@ -33,7 +33,7 @@ The bill for 300 calls a month on the cheapest plan with that connection, direct
 - **Mindbody:** [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150), [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), and 7 more.
 - **Vagaro:** [Zolie](https://aireceptionists.cc/receptionists/zolie) ($149), [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150), [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200) and [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), and 4 more.
 - **Square Appointments:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150), [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160) and [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199), and 12 more.
-- **Google Calendar:** [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), and 72 more.
+- **Google Calendar:** [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), and 73 more.
 
 ## What to ask before you sign
 

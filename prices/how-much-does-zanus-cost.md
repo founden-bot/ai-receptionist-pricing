@@ -58,7 +58,7 @@ Zanus AI names 17 trades on its own pages: medical practices, home service busin
 
 ### What are the alternatives to Zanus AI?
 
-281 other AI receptionists and answering services serve the same trades or any small business. Zanus AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+282 other AI receptionists and answering services serve the same trades or any small business. Zanus AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

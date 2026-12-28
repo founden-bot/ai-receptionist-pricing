@@ -1,11 +1,12 @@
-# AI receptionists that work with NextGen: 18 compared by monthly bill (December 2026)
+# AI receptionists that work with NextGen: 19 compared by monthly bill (December 2026)
 
-**Short answer.** 18 AI receptionists and answering services say on their own pages that they connect to NextGen, 8 of them directly. For 300 calls a month, the lowest bills among the direct ones are [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633) and [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) ($679), each on a plan that includes the connection. For a US clinic, on a plan that also comes with a signed HIPAA agreement (BAA), they start at $389 a month ([BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely)). NextGen Healthcare sells an AI receptionist of its own, NextGen Navigator. NextGen Navigator, built with Luma Health, answers patients' calls in English and Spanish and passes them to a person when needed.
+**Short answer.** 19 AI receptionists and answering services say on their own pages that they connect to NextGen, 9 of them directly. For 300 calls a month, the lowest bills among the direct ones are [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) ($345), [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389) and [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633), each on a plan that includes the connection. For a US clinic, on a plan that also comes with a signed HIPAA agreement (BAA), they start at $389 a month ([BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely)). NextGen Healthcare sells an AI receptionist of its own, NextGen Navigator. NextGen Navigator, built with Luma Health, answers patients' calls in English and Spanish and passes them to a person when needed.
 
 ## What each says about NextGen
 
 | Receptionist | 300 calls a month | Connection | In its own words |
 | --- | ---: | --- | --- |
+| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | Direct | "Voice Assist checks your records in NextGen Office to identify whether the caller is a new or existing patient." ([source](https://www.callrail.com/integrations/nextgen-office)) |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Direct | "OH Oracle Health N NextGen D DrChrono" ([source](https://buzzwisely.com/integrations)) |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "NextGen Healthcare AI receptionist for NextGen Healthcare medical practices." ([source](https://agentzap.ai/integrations)) |
 | [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $679 | Direct | "NextGen Live AI Receptionist for NextGen Practices" ([source](https://www.medreception.ai/integrations)) |

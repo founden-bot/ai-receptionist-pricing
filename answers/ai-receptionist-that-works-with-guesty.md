@@ -1,15 +1,15 @@
-# AI receptionists that work with Guesty: 4 compared by monthly bill (December 2026)
+# AI receptionists that work with Guesty: 5 compared by monthly bill (December 2026)
 
-**Short answer.** 4 AI receptionists and answering services say on their own pages that they connect to Guesty, 1 of them directly. For 300 calls a month, the lowest bills are [Property Answer AI](https://aireceptionists.cc/receptionists/property-answer-ai) ($199), each on a plan that includes the connection.
+**Short answer.** 5 AI receptionists and answering services say on their own pages that they connect to Guesty, 2 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Aloware](https://aireceptionists.cc/receptionists/aloware) ($449), each on a plan that includes the connection.
 
 ## What each says about Guesty
 
 | Receptionist | 300 calls a month | Connection | In its own words |
 | --- | ---: | --- | --- |
-| [Property Answer AI](https://aireceptionists.cc/receptionists/property-answer-ai) | $199 | Not said how | "Property Answer AI integrates with AppFolio, Buildium, Yardi, Guesty, and other property management systems" ([source](https://propertyanswerai.com/solutions/ai-call-center)) |
+| [Aloware](https://aireceptionists.cc/receptionists/aloware) | $449 | Direct | "Calls and SMS can now be instantly logged to Guesty, while guest info syncs back to Aloware for pre-call information." ([source](https://aloware.com/integrations/guesty)) |
 | [Conduit AI](https://aireceptionists.cc/receptionists/conduit-ai) | Quote only | Direct | "Connect Guesty to Conduit so AI agents answer guests with live booking details, change booking dates and create tasks." ([source](https://www.conduit.ai/integrations)) |
 
-Also: HuemanAI (API) and Dextr AI.
+Also: HuemanAI (API), Dextr AI and Property Answer AI.
 
 ## Before you pay
 

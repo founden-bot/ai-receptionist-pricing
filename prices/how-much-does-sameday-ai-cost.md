@@ -61,7 +61,7 @@ Sameday AI names 12 trades on its own pages: HVAC contractors, plumbers, electri
 
 ### What are the alternatives to Sameday AI?
 
-213 other AI receptionists and answering services serve the same trades. Sameday AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+214 other AI receptionists and answering services serve the same trades. Sameday AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

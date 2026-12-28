@@ -8,13 +8,16 @@ This counts only an AI that answers the business's calls and talks with the call
 
 ## Others that connect to QuickBooks
 
-20 others say on their own pages that they connect to QuickBooks, 13 of them directly. The lowest bills on a plan that includes the connection:
+25 others say on their own pages that they connect to QuickBooks, 16 of them directly. The lowest bills on a plan that includes the connection:
 
 | Receptionist | 100 calls | 300 calls | 600 calls |
 | --- | ---: | ---: | ---: |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | $90 | $90 |
+| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $100 | $298 | $595 |
 | [QuickVOC](https://aireceptionists.cc/receptionists/quickvoc) | $149 | $299 | $475 |
 | [Callbook](https://aireceptionists.cc/receptionists/callbook) | $149 | $359 | $604 |
 | [Groomify](https://aireceptionists.cc/receptionists/groomify) | $276 | $786 | $1,551 |
+| [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $492 | $1,348 | $2,484 |
 
 A bill is the plan plus the extra minutes or calls it would charge, at 3 minutes a call, on the cheapest plan for that month. Taxes and setup fees are not in it. Nobody pays for a place: the order is the bill. All of them, in their own words: [AI receptionists that work with QuickBooks](ai-receptionist-that-works-with-quickbooks.md).
 

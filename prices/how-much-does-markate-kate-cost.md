@@ -48,7 +48,7 @@ Its app has 4.1 of 5 from 166 ratings on Apple's App Store. Of the 21 written Ap
 
 ### Is Kate by Markate cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Kate by Markate that costs least at that volume comes to $349.95 a month on its published prices. Of the 3 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, Crevio, $225) and 0 cost more. Across every kind of product for the same trades, 93 of 128 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Kate by Markate](https://aireceptionists.cc/receptionists/markate-kate/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Kate by Markate that costs least at that volume comes to $349.95 a month on its published prices. Of the 3 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, Crevio, $225) and 0 cost more. Across every kind of product for the same trades, 94 of 129 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Kate by Markate](https://aireceptionists.cc/receptionists/markate-kate/alternatives).
 
 ### Is Kate by Markate or Jobber Receptionist cheaper?
 
@@ -80,7 +80,7 @@ Kate by Markate names one trade on its own pages: home service businesses.
 
 ### What are the alternatives to Kate by Markate?
 
-204 other AI receptionists and answering services serve the same trades. Kate by Markate alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+205 other AI receptionists and answering services serve the same trades. Kate by Markate alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

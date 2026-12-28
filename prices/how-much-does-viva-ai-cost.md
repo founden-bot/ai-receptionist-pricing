@@ -35,9 +35,9 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | --- | ---: | --- |
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
-| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | None of the same |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Dentrix, Open Dental, Curve Dental |
 | [Dentina](https://aireceptionists.cc/receptionists/dentina) | $299 | Open Dental, Dentrix, Dentrix Ascend, Eaglesoft |
+| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | Cloud 9, Curve Dental, Dentrix Ascend, Dentrix |
 
 ## More about Viva AI
 
@@ -51,7 +51,7 @@ No. Its lowest price is $349 a month, as on 7 dated copies of its pricing page f
 
 ### Is Viva AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Viva AI that costs least at that volume comes to $350 a month on its published prices. Of the 83 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 61 cost less (the lowest, Caddy, $19.99) and 22 cost more. Across every kind of product for the same trades, 90 of 127 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Viva AI](https://aireceptionists.cc/receptionists/viva-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Viva AI that costs least at that volume comes to $350 a month on its published prices. Of the 84 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 62 cost less (the lowest, Caddy, $19.99) and 22 cost more. Across every kind of product for the same trades, 91 of 128 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Viva AI](https://aireceptionists.cc/receptionists/viva-ai/alternatives).
 
 ### Is Viva AI or AgentZap cheaper?
 
@@ -87,7 +87,7 @@ Viva AI names one trade on its own pages: dental offices.
 
 ### What are the alternatives to Viva AI?
 
-210 other AI receptionists and answering services serve the same trades. Viva AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+211 other AI receptionists and answering services serve the same trades. Viva AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

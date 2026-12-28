@@ -2,9 +2,17 @@
 
 **Short answer.** No: by its own words Unmanually, as it is sold, is not for patient information. A dental, medical or med spa practice whose calls carry patient information needs one that signs a BAA.
 
-What was read: "You agree not to use the Services to: ... Use the Services to process protected health information (PHI) or other regulated data types unless" ([source](https://unmanually.com/terms), read December 24, 2026).
+What was read: "You agree not to use the Services to: ... Use the Services to process protected health information (PHI) or other regulated data types unless" ([source](https://unmanually.com/terms), read December 28, 2026).
 
 A Business Associate Agreement is the contract US health privacy law asks for before a company handles patient information for a practice. "HIPAA compliant" on a page does not replace it. This is what the company's pages say, not legal advice.
+
+## What Unmanually costs
+
+| Calls a month | The bill | How |
+| ---: | ---: | --- |
+| 100 | $399 | Scale: $399 a month (600 minutes included) |
+
+Every plan: [how much does Unmanually cost](../prices/how-much-does-unmanually-cost.md).
 
 ## AI receptionists that sign a BAA, lowest bill first
 

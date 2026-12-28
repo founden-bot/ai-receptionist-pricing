@@ -1,17 +1,17 @@
 # What do 200 calls a month cost with an AI receptionist? (December 2026)
 
-With an AI receptionist, 200 calls of about 3 minutes cost from $20 a month (Caddy), and the middle of 147 published bills is $200. With booking, urgent calls put through and texts on one plan it starts at $30 (SkipCalls), and with a signed HIPAA agreement at $59 (AutomateNexus Voice). Where people answer, the same calls start at $825 (Go Answer).
+With an AI receptionist, 200 calls of about 3 minutes cost from $20 a month (Caddy), and the middle of 150 published bills is $200. With booking, urgent calls put through and texts on one plan it starts at $30 (SkipCalls), and with a signed HIPAA agreement at $59 (AutomateNexus Voice). Where people answer, the same calls start at $825 (Go Answer).
 
 ## What the plan has to do, and what that costs
 
 | The plan | Lowest at 200 calls | To choose from |
 | --- | --- | ---: |
-| Prints how much use is included | $20 (Caddy) | 101 |
-| Books the appointment | $20 (Caddy) | 109 |
-| Puts urgent calls through to you | $30 (SkipCalls) | 104 |
-| Texts the caller | $30 (SkipCalls) | 97 |
-| Those three on one plan | $30 (SkipCalls) | 83 |
-| Answers in Spanish | $30 (SkipCalls) | 73 |
+| Prints how much use is included | $20 (Caddy) | 103 |
+| Books the appointment | $20 (Caddy) | 111 |
+| Puts urgent calls through to you | $30 (SkipCalls) | 105 |
+| Texts the caller | $30 (SkipCalls) | 99 |
+| Those three on one plan | $30 (SkipCalls) | 84 |
+| Answers in Spanish | $30 (SkipCalls) | 74 |
 | Signs a HIPAA agreement (BAA) | $59 (AutomateNexus Voice) | 34 |
 
 ## 200 calls a month, by business
@@ -24,14 +24,14 @@ With an AI receptionist, 200 calls of about 3 minutes cost from $20 a month (Cad
 | Law firms | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $183 |
 | HVAC contractors | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $199 |
 | Plumbers | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $191 |
-| Electricians | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $194 |
+| Electricians | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $199 |
 | Roofers | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $186 |
-| Contractors and remodelers | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $181 |
+| Contractors and remodelers | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $183 |
 | Real estate agents | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $183 |
 | Property managers | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $186 |
 | Veterinary clinics | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $190 |
-| Salons and spas | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $189 |
-| Auto repair shops | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $199 |
+| Salons and spas | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $190 |
+| Auto repair shops | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $203 |
 | Restaurants | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $204 |
 | Insurance agencies | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $199 |
 
@@ -89,6 +89,7 @@ With an AI receptionist, 200 calls of about 3 minutes cost from $20 a month (Cad
 | [AI-Receptionist.com](https://aireceptionists.cc/receptionists/ai-receptionist-com) | $64 | $199 | $324 | $699 |
 | [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) | $139 | $349 | $349 | $999 |
 | [NuTalk](https://aireceptionists.cc/receptionists/nutalk) | $65 | $215 | $299 | $299 |
+| [800.com](https://aireceptionists.cc/receptionists/800-com) | $89 | $149 | $449 | $1,349 |
 | [HealOS](https://aireceptionists.cc/receptionists/healos) (for medical practices) | $89 | $199 | $274 | $464 |
 | [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $74 | $149 | $344 | $494 |
 | [OrangeChat](https://aireceptionists.cc/receptionists/orangechat) | $74 | $149 | $299 | $649 |
@@ -116,6 +117,7 @@ With an AI receptionist, 200 calls of about 3 minutes cost from $20 a month (Cad
 | [FuneralWiseAI](https://aireceptionists.cc/receptionists/funeralwiseai) (for funeral homes) | $195 | $195 | $195 | $195 |
 | [Zoom AI Receptionist](https://aireceptionists.cc/receptionists/zoom-ai-receptionist) | $108 | $288 | $468 | $918 |
 | [Beside](https://aireceptionists.cc/receptionists/beside) | $199 | $199 | $199 | $199 |
+| [Loman AI](https://aireceptionists.cc/receptionists/loman-ai) (for restaurants) | $199 | $199 | $199 | $199 |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $100 | $298 | $496 | $991 |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | $199 | $199 | $199 |
 | [Property Answer AI](https://aireceptionists.cc/receptionists/property-answer-ai) (for property managers and real estate agents) | $199 | $199 | $450 | $1,500 |
@@ -171,6 +173,7 @@ With an AI receptionist, 200 calls of about 3 minutes cost from $20 a month (Cad
 | [FixCall AI](https://aireceptionists.cc/receptionists/fixcall-ai) (for appliance repair companies) | $279 | $449 | $599 | ask |
 | [GetHelpdesk.AI](https://aireceptionists.cc/receptionists/gethelpdesk-ai) (for dental offices) | $399 | $399 | $399 | $399 |
 | [TensorLinks AI](https://aireceptionists.cc/receptionists/tensorlinks-ai) (for dental offices) | $399 | $399 | $544 | $979 |
+| [Unmanually](https://aireceptionists.cc/receptionists/unmanually) | $399 | ask | ask | ask |
 | [Intercom Fin Voice](https://aireceptionists.cc/receptionists/intercom) | $200 | $598 | $996 | $1,991 |
 | [LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai) (for law firms) | $400 | $400 | $400 | $400 |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $237 | $633 | $899 | $1,949 |

@@ -41,15 +41,15 @@ Super's lowest published plan, After hours, is $250 a month, or $3,000 a year. F
 
 ### Is Super cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Super that costs least at that volume comes to $415 a month on its published prices. Of the 81 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 69 cost less (the lowest, Caddy, $19.99) and 12 cost more. Across every kind of product for the same trades, 100 of 126 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Super](https://aireceptionists.cc/receptionists/super/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Super that costs least at that volume comes to $415 a month on its published prices. Of the 82 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 70 cost less (the lowest, Caddy, $19.99) and 12 cost more. Across every kind of product for the same trades, 101 of 127 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Super](https://aireceptionists.cc/receptionists/super/alternatives).
+
+### Is Super or 800.com cheaper?
+
+At 300 calls a month of about 3 minutes, 800.com costs less: $149 a month against $415 for Super, on their published prices (read Dec 27, 2026 and Dec 28, 2026). At another volume the order can change. [800.com vs Super, side by side](https://aireceptionists.cc/compare/800-com-vs-super).
 
 ### Is Super or AgentZap cheaper?
 
 At 300 calls a month of about 3 minutes, Super costs less: $415 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Super, side by side](https://aireceptionists.cc/compare/agentzap-vs-super).
-
-### Is Super or AI Phone 360 cheaper?
-
-At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266.24 a month against $415 for Super, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AI Phone 360 vs Super, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-super).
 
 ### Does Super have a free trial?
 
@@ -73,7 +73,7 @@ Super names 2 trades on its own pages: real estate agents and property managers.
 
 ### What are the alternatives to Super?
 
-193 other AI receptionists and answering services serve the same trades. Super alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+194 other AI receptionists and answering services serve the same trades. Super alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -1,12 +1,13 @@
-# AI receptionists that work with Apple Calendar: 12 compared by monthly bill (December 2026)
+# AI receptionists that work with Apple Calendar: 13 compared by monthly bill (December 2026)
 
-**Short answer.** 12 AI receptionists and answering services say on their own pages that they connect to Apple Calendar, 10 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200) and [Callbook](https://aireceptionists.cc/receptionists/callbook) ($359), each on a plan that includes the connection.
+**Short answer.** 13 AI receptionists and answering services say on their own pages that they connect to Apple Calendar, 11 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Zeeg](https://aireceptionists.cc/receptionists/zeeg) ($157) and [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200), each on a plan that includes the connection.
 
 ## What each says about Apple Calendar
 
 | Receptionist | 300 calls a month | Connection | In its own words |
 | --- | ---: | --- | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Direct | "Integrations: Calendars 8. Apple Calendar" ([source](https://skipcalls.com/)) |
+| [Zeeg](https://aireceptionists.cc/receptionists/zeeg) | $157 | Direct | "Connect Apple Calendar to your scheduling" ([source](https://zeeg.me/en/integrations/apple-calendar)) |
 | [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | Direct | "Apple Calendar (iCloud)" ([source](https://www.futurocorp.com/about/futuro-agent-tools-and-integrations)) |
 | [Callbook](https://aireceptionists.cc/receptionists/callbook) | $359 | Direct | "Subscribe to your Callbook schedule as a calendar feed so booked jobs show up on iPhone, iPad, and Mac." ([source](https://getcallbook.com/integrations)) |
 | [LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai) | $400 | Direct | "Apple Calendar Integration / LegalClerk.ai" ([source](https://legalclerk.ai/integrations/apple-calendar-ai-legal-answering-workflow-integration)) |

@@ -8,12 +8,13 @@ This counts only an AI that answers the business's calls and talks with the call
 
 ## Others that connect to JobTread
 
-3 others say on their own pages that they connect to JobTread, 3 of them directly. The lowest bills on a plan that includes the connection:
+4 others say on their own pages that they connect to JobTread, 4 of them directly. The lowest bills on a plan that includes the connection:
 
 | Receptionist | 100 calls | 300 calls | 600 calls |
 | --- | ---: | ---: | ---: |
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $68 | $146 | $218 |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | $149 | $299 |
+| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $145 | $345 | $550 |
 | [Local Call AI](https://aireceptionists.cc/receptionists/local-call-ai) | $497 | $637 | $952 |
 
 A bill is the plan plus the extra minutes or calls it would charge, at 3 minutes a call, on the cheapest plan for that month. Taxes and setup fees are not in it. Nobody pays for a place: the order is the bill. All of them, in their own words: [AI receptionists that work with JobTread](ai-receptionist-that-works-with-jobtread.md).

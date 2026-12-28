@@ -40,7 +40,7 @@ HaloDesk's lowest published plan, Monthly, is $1,999 a month, or $23,988 a year.
 
 ### Is HaloDesk cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of HaloDesk that costs least at that volume comes to $1,999 a month on its published prices. Of the 86 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 86 cost less (the lowest, Caddy, $19.99) and 0 cost more. Across every kind of product for the same trades, 131 of 131 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than HaloDesk](https://aireceptionists.cc/receptionists/halodesk/alternatives).
+At 300 calls a month of about 3 minutes, the plan of HaloDesk that costs least at that volume comes to $1,999 a month on its published prices. Of the 87 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 87 cost less (the lowest, Caddy, $19.99) and 0 cost more. Across every kind of product for the same trades, 132 of 132 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than HaloDesk](https://aireceptionists.cc/receptionists/halodesk/alternatives).
 
 ### Is HaloDesk or AgentZap cheaper?
 
@@ -68,7 +68,7 @@ HaloDesk names 2 trades on its own pages: dental offices and med spas.
 
 ### What are the alternatives to HaloDesk?
 
-218 other AI receptionists and answering services serve the same trades. HaloDesk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+219 other AI receptionists and answering services serve the same trades. HaloDesk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

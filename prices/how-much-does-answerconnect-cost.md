@@ -50,7 +50,7 @@ AnswerConnect names 12 trades on its own pages: dental offices, medical practice
 
 ### What are the alternatives to AnswerConnect?
 
-276 other AI receptionists and answering services serve the same trades or any small business. AnswerConnect alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+277 other AI receptionists and answering services serve the same trades or any small business. AnswerConnect alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

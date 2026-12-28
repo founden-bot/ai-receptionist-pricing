@@ -17,9 +17,9 @@ What 300 calls a month cost at Vendasta AI Receptionist cannot be worked out fro
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Microsoft Outlook, Jobber, Housecall Pro, HubSpot |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | JobNimbus, Dentrix, Jobber, Microsoft Outlook |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | HubSpot, Zapier, Jobber, ServiceTitan |
 | [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | Mindbody, Microsoft Outlook, ServiceTitan, Housecall Pro |
+| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | Jobber, HubSpot, Dentrix, JobNimbus |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Microsoft Outlook, Dentrix, Mindbody, Housecall Pro |
 
 ## More about Vendasta AI Receptionist
@@ -46,7 +46,7 @@ Vendasta AI Receptionist sells to any small business and names no trade in parti
 
 ### What are the alternatives to Vendasta AI Receptionist?
 
-179 other AI receptionists and answering services serve the same trades or any small business. Vendasta AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+180 other AI receptionists and answering services serve the same trades or any small business. Vendasta AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

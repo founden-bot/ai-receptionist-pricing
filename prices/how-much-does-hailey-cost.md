@@ -40,7 +40,7 @@ Hailey's lowest published plan, 500 inbound minutes, is $199 a month, or $2,388 
 
 ### Is Hailey cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Hailey that costs least at that volume comes to $299 a month on its published prices. Of the 112 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 62 cost less (the lowest, Caddy, $19.99) 5 the same, and 45 cost more. Across every kind of product for the same trades, 92 of 162 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Hailey](https://aireceptionists.cc/receptionists/hailey/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Hailey that costs least at that volume comes to $299 a month on its published prices. Of the 114 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 64 cost less (the lowest, Caddy, $19.99) 5 the same, and 45 cost more. Across every kind of product for the same trades, 94 of 164 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Hailey](https://aireceptionists.cc/receptionists/hailey/alternatives).
 
 ### Is Hailey or Ask Benny cheaper?
 
@@ -68,7 +68,7 @@ Hailey names 29 trades on its own pages: dental offices, medical practices, med 
 
 ### What are the alternatives to Hailey?
 
-314 other AI receptionists and answering services serve the same trades or any small business. Hailey alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+315 other AI receptionists and answering services serve the same trades or any small business. Hailey alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

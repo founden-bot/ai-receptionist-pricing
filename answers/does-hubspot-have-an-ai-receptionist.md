@@ -8,7 +8,7 @@ This counts only an AI that answers the business's calls and talks with the call
 
 ## Others that connect to HubSpot
 
-119 others say on their own pages that they connect to HubSpot, 72 of them directly. The lowest bills on a plan that includes the connection:
+120 others say on their own pages that they connect to HubSpot, 73 of them directly. The lowest bills on a plan that includes the connection:
 
 | Receptionist | 100 calls | 300 calls | 600 calls |
 | --- | ---: | ---: | ---: |
@@ -17,9 +17,9 @@ This counts only an AI that answers the business's calls and talks with the call
 | [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | $99 | $99 |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $99 | $99 | $99 |
 | [Squaretalk](https://aireceptionists.cc/receptionists/squaretalk) | $42 | $126 | $252 |
+| [800.com](https://aireceptionists.cc/receptionists/800-com) | $149 | $149 | $629 |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | $149 | $299 |
 | [Zeeg](https://aireceptionists.cc/receptionists/zeeg) | $72 | $157 | $302 |
-| [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $82 | $160 | $232 |
 
 A bill is the plan plus the extra minutes or calls it would charge, at 3 minutes a call, on the cheapest plan for that month. Taxes and setup fees are not in it. Nobody pays for a place: the order is the bill. All of them, in their own words: [AI receptionists that work with HubSpot](ai-receptionist-that-works-with-hubspot.md).
 

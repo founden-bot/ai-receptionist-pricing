@@ -38,7 +38,7 @@ Hank names one trade on its own pages: water and fire restoration companies.
 
 ### What are the alternatives to Hank?
 
-189 other AI receptionists and answering services serve the same trades. Hank alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+190 other AI receptionists and answering services serve the same trades. Hank alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

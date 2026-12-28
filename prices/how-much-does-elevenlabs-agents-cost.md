@@ -57,7 +57,7 @@ No. Its lowest price is $6 a month (75 minutes), as on a copy of its pricing pag
 
 ### Is ElevenLabs Agents cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of ElevenLabs Agents that costs least at that volume comes to $72 a month on its published prices. Of the 15 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Retell AI, $63) and 14 cost more. Across every kind of product for the same trades, 8 of 142 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than ElevenLabs Agents](https://aireceptionists.cc/receptionists/elevenlabs-agents/alternatives).
+At 300 calls a month of about 3 minutes, the plan of ElevenLabs Agents that costs least at that volume comes to $72 a month on its published prices. Of the 15 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Retell AI, $63) and 14 cost more. Across every kind of product for the same trades, 8 of 143 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than ElevenLabs Agents](https://aireceptionists.cc/receptionists/elevenlabs-agents/alternatives).
 
 ### Is ElevenLabs Agents or AgentZap cheaper?
 
@@ -93,7 +93,7 @@ ElevenLabs Agents names 7 trades on its own pages: medical practices, plumbers, 
 
 ### What are the alternatives to ElevenLabs Agents?
 
-261 other AI receptionists and answering services serve the same trades or any small business. ElevenLabs Agents alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+262 other AI receptionists and answering services serve the same trades or any small business. ElevenLabs Agents alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

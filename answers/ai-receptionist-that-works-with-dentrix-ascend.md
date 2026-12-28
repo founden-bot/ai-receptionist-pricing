@@ -1,12 +1,13 @@
-# AI receptionists that work with Dentrix Ascend: 17 compared by monthly bill (December 2026)
+# AI receptionists that work with Dentrix Ascend: 18 compared by monthly bill (December 2026)
 
-**Short answer.** 17 AI receptionists and answering services say on their own pages that they connect to Dentrix Ascend, 11 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Dentina](https://aireceptionists.cc/receptionists/dentina) ($299), [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) ($350) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), each on a plan that includes the connection. For a US clinic, on a plan that also comes with a signed HIPAA agreement (BAA), they start at $299 a month ([Dentina](https://aireceptionists.cc/receptionists/dentina)).
+**Short answer.** 18 AI receptionists and answering services say on their own pages that they connect to Dentrix Ascend, 12 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Dentina](https://aireceptionists.cc/receptionists/dentina) ($299), [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) ($345) and [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) ($350), each on a plan that includes the connection. For a US clinic, on a plan that also comes with a signed HIPAA agreement (BAA), they start at $299 a month ([Dentina](https://aireceptionists.cc/receptionists/dentina)).
 
 ## What each says about Dentrix Ascend
 
 | Receptionist | 300 calls a month | Connection | In its own words |
 | --- | ---: | --- | --- |
 | [Dentina](https://aireceptionists.cc/receptionists/dentina) | $299 | Direct | "Open Dental, Dentrix, Dentrix Ascend, Dentrix Enterprise, Eaglesoft, Curve, Denticon, Cloud9, Dolphin, OrthoTrac, and PracticeWorks / every booking, reschedule, and cance" ([source](https://dentina.ai/)) |
+| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | Direct | "Voice Assist checks your records in Dentrix Ascend to identify whether the caller is a new or existing patient." ([source](https://www.callrail.com/integrations/dentrix-ascend)) |
 | [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) | $350 | Direct | "PMS integrations: Henry Schein Dentrix Ascend (official partner), CareStack, Cloud9, Open Dental, Eaglesoft" ([source](https://www.getviva.ai/llms.txt)) |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Direct | "Books the visit straight into Dentrix or Dentrix Ascend during the call, and confirms, reschedules and cancels visits at any hour." ([source](https://buzzwisely.com/industries/dental/integrations/)) |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "Dentrix Ascend / Calendar & Scheduling" ([source](https://www.abby.com/integrations/)) |

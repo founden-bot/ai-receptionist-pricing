@@ -1,6 +1,6 @@
-# AI receptionists that work with Calendly: 87 compared by monthly bill (December 2026)
+# AI receptionists that work with Calendly: 88 compared by monthly bill (December 2026)
 
-**Short answer.** 87 AI receptionists and answering services say on their own pages that they connect to Calendly, 52 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), each on a plan that includes the connection.
+**Short answer.** 88 AI receptionists and answering services say on their own pages that they connect to Calendly, 53 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), each on a plan that includes the connection.
 
 ## What each says about Calendly
 
@@ -13,6 +13,7 @@
 | [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) | $99 | Direct | "Compatible with Google Calendar, Outlook, Cal.com, and Calendly." ([source](https://www.ionos.com/momentum/ai-receptionist)) |
 | [SpeechSage](https://aireceptionists.cc/receptionists/speechsage) | $112 | Direct | "It books into Google or Outlook calendars, Calendly, or an EHR with a FHIR API." ([source](https://speechsage.ai/ai-receptionist/dental/)) |
 | [Zinng](https://aireceptionists.cc/receptionists/zinng) | $133 | Direct | "Today we support checking availability and scheduling appointments through Cal.com and Calendly" ([source](https://zinng.ai/)) |
+| [800.com](https://aireceptionists.cc/receptionists/800-com) | $149 | Direct | "Connect Google Calendar or Calendly so your agent can suggest available times, book appointments, and manage scheduling during the call." ([source](https://www.800.com/ai-agents)) |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Direct | "Requires a paid Calendly account and is available on the Rosie Scale Plan or higher" ([source](https://heyrosie.com/support/en/articles/12998554-scheduling-calendly-integration)) |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Direct | "Acuity Scheduling / Calendly / Clio" ([source](https://upfirst.ai/integrations)) |
 | [LobbyStack](https://aireceptionists.cc/receptionists/lobbystack) | $172 | Direct | "Connect Google Calendar, Cal.com or Calendly and your receptionist books real openings." ([source](https://lobbystack.com/features/integrations/)) |
@@ -30,9 +31,8 @@
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Direct | "Live (No Cost): Google Calendar, Calendly, Cal.com, Zoho, Telegram, Housecall Pro" ([source](https://www.nextiva.com/products/xbert.html)) |
 | [VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet) | $299 | Direct | "Turn phone calls into confirmed Calendly bookings with fewer back-and-forths." ([source](https://voicefleet.ai/integrations/calendly)) |
 | [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | Direct | "Voice Assist connects directly with Google Calendar and Calendly to handle scheduling during the call." ([source](https://www.callrail.com/blog/voice-assist-playbook)) |
-| [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) | $349 | Direct | "We integrate with Google Calendar, Calendly, HousecallPro, ServiceTitan, Jobber, and most popular CRMs." ([source](https://lucrovox.com/pricing)) |
 
-Also: Abby Connect, AgentZap, Aloware, AnswerNet, Autocalls, Bland AI, Botpress Voice, BuzzWisely, Call Crew, Clerx, Convocore, Dialbox, ElevenLabs Agents, Evoriqa, Hatch, Hazel, JustCall, Lindy, Lippy, Nexa Receptionists, PATLive, PolyAI, Retell AI, RingCentral AI Receptionist, Sonant AI, SUPERAGENT AI, Thoughtly, MapleVoice (API), Aira (Zapier), KrispCall (Zapier), Synthflow (Zapier), Answering Agent, Ask Benny, CaseGen.ai, Central, Dapta, Dialpad, dolfyn, EverAnswer and Fasthosts and 22 more.
+Also: Abby Connect, AgentZap, Aloware, AnswerNet, Autocalls, Bland AI, Botpress Voice, BuzzWisely, Call Crew, Clerx, Convocore, Dialbox, ElevenLabs Agents, Evoriqa, Hatch, Hazel, JustCall, Lindy, Lippy, LucroVox, Nexa Receptionists, PATLive, PolyAI, Retell AI, RingCentral AI Receptionist, Sonant AI, SUPERAGENT AI, Thoughtly, MapleVoice (API), Aira (Zapier), KrispCall (Zapier), Synthflow (Zapier), Answering Agent, Ask Benny, CaseGen.ai, Central, Dapta, Dialpad, dolfyn and EverAnswer and 23 more.
 
 ## Before you pay
 

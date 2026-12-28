@@ -39,7 +39,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | HubSpot, Zoho CRM, Pipedrive, Google Calendar |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Calendly, Square, HubSpot |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Calendly, HubSpot, Salesforce |
-| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Calendly, HubSpot, Pipedrive |
+| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Calendly, Shopify, HubSpot |
 
 ## More about CallSphere
 
@@ -57,7 +57,7 @@ Its plans changed. Since August the price leaves out what the AI and the phone l
 
 ### Is CallSphere cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of CallSphere that costs least at that volume comes to $154 a month on its published prices. Of the 108 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 24 cost less (the lowest, Caddy, $19.99) and 84 cost more. Across every kind of product for the same trades, 38 of 157 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CallSphere](https://aireceptionists.cc/receptionists/callsphere/alternatives).
+At 300 calls a month of about 3 minutes, the plan of CallSphere that costs least at that volume comes to $154 a month on its published prices. Of the 110 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 25 cost less (the lowest, Caddy, $19.99) and 85 cost more. Across every kind of product for the same trades, 39 of 159 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CallSphere](https://aireceptionists.cc/receptionists/callsphere/alternatives).
 
 ### Is CallSphere or Frontivo.io cheaper?
 
@@ -89,7 +89,7 @@ CallSphere's own pages say it dispatches the on-call tech when a call is urgent:
 
 ### What does CallSphere integrate with?
 
-CallSphere says it connects to SimplePractice, ServiceTitan, Square, Google Calendar, Calendly, HubSpot, Salesforce, Zoho CRM, Pipedrive, Zendesk, Follow Up Boss, Zapier and 5 more, according to its own pages (read Dec 23, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+CallSphere says it connects to SimplePractice, ServiceTitan, Square, Google Calendar, Calendly, HubSpot, Salesforce, Zoho CRM, Pipedrive, Zendesk, Follow Up Boss, Zapier and 7 more, according to its own pages (read Dec 23, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is CallSphere for?
 
@@ -97,7 +97,7 @@ CallSphere names 14 trades on its own pages: dental offices, medical practices, 
 
 ### What are the alternatives to CallSphere?
 
-299 other AI receptionists and answering services serve the same trades or any small business. CallSphere alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+300 other AI receptionists and answering services serve the same trades or any small business. CallSphere alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

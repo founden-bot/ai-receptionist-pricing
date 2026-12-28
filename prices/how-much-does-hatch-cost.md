@@ -48,7 +48,7 @@ Hatch's own pages say it puts the caller through when a call is urgent: "AI call
 
 ### What does Hatch integrate with?
 
-Hatch says it connects to Housecall Pro, ServiceTitan, Jobber, AccuLynx, Other CRMs on request, JobNimbus, Google Calendar, Calendly, HubSpot, Salesforce, ServiceMinder, CompanyCam and 1 more, according to its own pages (read Dec 23, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Hatch says it connects to Housecall Pro, ServiceTitan, Jobber, AccuLynx, Other CRMs on request, JobNimbus, Google Calendar, Calendly, HubSpot, Salesforce, ServiceMinder, CompanyCam and 3 more, according to its own pages (read Dec 23, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Hatch for?
 
@@ -56,7 +56,7 @@ Hatch names 8 trades on its own pages: HVAC contractors, roofers, home service b
 
 ### What are the alternatives to Hatch?
 
-212 other AI receptionists and answering services serve the same trades. Hatch alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+213 other AI receptionists and answering services serve the same trades. Hatch alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

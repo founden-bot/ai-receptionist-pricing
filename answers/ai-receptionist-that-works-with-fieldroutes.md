@@ -1,6 +1,6 @@
-# AI receptionists that work with FieldRoutes: 6 compared by monthly bill (December 2026)
+# AI receptionists that work with FieldRoutes: 7 compared by monthly bill (December 2026)
 
-**Short answer.** 6 AI receptionists and answering services say on their own pages that they connect to FieldRoutes, 2 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Sameday AI](https://aireceptionists.cc/receptionists/sameday-ai) ($789), each on a plan that includes the connection.
+**Short answer.** 7 AI receptionists and answering services say on their own pages that they connect to FieldRoutes, 2 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Sameday AI](https://aireceptionists.cc/receptionists/sameday-ai) ($789), each on a plan that includes the connection.
 
 ## What each says about FieldRoutes
 
@@ -9,7 +9,7 @@
 | [Sameday AI](https://aireceptionists.cc/receptionists/sameday-ai) | $789 | Direct | "FieldRoutes: Creates the customer, the subscription, and the appointment in FieldRoutes." ([source](https://sameday.ai/integration-category/field-service-software)) |
 | [ScheduleBot](https://aireceptionists.cc/receptionists/schedulebot) | Quote only | Direct | "FieldRoutes CRM & field service Books onto tech routes and sets up recurring service agreements." ([source](https://www.getschedulebot.com/integrations)) |
 
-Also: dolfyn, Hailey, Netic and Twine.
+Also: OnCrew (Zapier), dolfyn, Hailey, Netic and Twine.
 
 ## Before you pay
 

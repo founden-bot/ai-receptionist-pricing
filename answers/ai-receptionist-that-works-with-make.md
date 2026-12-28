@@ -1,6 +1,6 @@
-# AI receptionists that work with Make: 47 compared by monthly bill (December 2026)
+# AI receptionists that work with Make: 51 compared by monthly bill (December 2026)
 
-**Short answer.** 47 AI receptionists and answering services say on their own pages that they connect to Make, 16 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160), each on a plan that includes the connection.
+**Short answer.** 51 AI receptionists and answering services say on their own pages that they connect to Make, 20 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [800.com](https://aireceptionists.cc/receptionists/800-com) ($149), each on a plan that includes the connection.
 
 ## What each says about Make
 
@@ -8,6 +8,7 @@
 | --- | ---: | --- | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Direct | "Integrations: Automation 4. Make.com" ([source](https://skipcalls.com/)) |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | Direct | "Campaigns, team collaboration, Zapier & Make.com" ([source](https://automatenexusvoice.com/pricing)) |
+| [800.com](https://aireceptionists.cc/receptionists/800-com) | $149 | Direct | "A no-code platform to build automated workflows between tools." ([source](https://www.800.com/integrations)) |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Direct | "Custom Integrations / Google Calendar / Make / Outlook" ([source](https://upfirst.ai/integrations)) |
 | [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | Direct | "Workflow automation n8n, Zapier, Make and your own webhooks" ([source](https://echocall.de/en/integration)) |
 | [VoiceAI Connect](https://aireceptionists.cc/receptionists/voiceai-connect) | $189 | Direct | "Built on enterprise infrastructure ... Make, n8n, Google, Stripe, Square" ([source](https://www.myvoiceaiconnect.com/pricing)) |
@@ -16,8 +17,11 @@
 | [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $349 | Direct | "3rd-party integrations via Zapier/Make" ([source](https://dialzara.com/pricing)) |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Direct | "Z Zapier M Make N n8n P Pipedream" ([source](https://buzzwisely.com/integrations)) |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "Make (Integromat) Visual automation platform." ([source](https://agentzap.ai/integrations)) |
+| [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "every call record they produce can trigger the Make scenarios you build." ([source](https://www.abby.com/integration/make/)) |
 | [Bland AI](https://aireceptionists.cc/receptionists/bland-ai) | $126 | Direct | "Zapier Automation Make Automation Pipedream Automation" ([source](https://www.bland.ai/integrations)) |
+| [Clerx](https://aireceptionists.cc/receptionists/clerx) | Quote only | Direct | "Workflow triggered and synced via Make" ([source](https://www.clerx.com/integrations/make)) |
 | [ElevenLabs Agents](https://aireceptionists.cc/receptionists/elevenlabs-agents) | $72 | Direct | "Make Empower your AI voice agents to orchestrate complex workflows across any system through natural conversation" ([source](https://elevenlabs.io/agents/integrations)) |
+| [KrispCall](https://aireceptionists.cc/receptionists/krispcall) | Quote only | Direct | "Make helps automate your workflows and syncs your telephony interactions." ([source](https://krispcall.com/integration/make/)) |
 | [Millis AI](https://aireceptionists.cc/receptionists/millis-ai) | Quote only | Direct | "Integrate with Make.com for seamless automation." ([source](https://www.millis.ai)) |
 | [Retell AI](https://aireceptionists.cc/receptionists/retell-ai) | $63 | Direct | "Integrations Overview Make Twilio Vonage Go High Level n8n Hubspot" ([source](https://www.retellai.com/integrations)) |
 | [Sonant AI](https://aireceptionists.cc/receptionists/sonant-ai) | Quote only | Direct | "Automation Zapier Make n8n View all integrations" ([source](https://www.sonant.ai/integrations)) |

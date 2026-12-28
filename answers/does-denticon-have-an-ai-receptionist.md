@@ -8,11 +8,12 @@ This counts only an AI that answers the business's calls and talks with the call
 
 ## Others that connect to Denticon
 
-17 others say on their own pages that they connect to Denticon, 8 of them directly. The lowest bills on a plan that includes the connection:
+18 others say on their own pages that they connect to Denticon, 9 of them directly. The lowest bills on a plan that includes the connection:
 
 | Receptionist | 100 calls | 300 calls | 600 calls |
 | --- | ---: | ---: | ---: |
 | [Dentina](https://aireceptionists.cc/receptionists/dentina) | $299 | $299 | $299 |
+| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $145 | $345 | $550 |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $237 | $633 | $1,109 |
 
 A bill is the plan plus the extra minutes or calls it would charge, at 3 minutes a call, on the cheapest plan for that month. Taxes and setup fees are not in it. Nobody pays for a place: the order is the bill. All of them, in their own words: [AI receptionists that work with Denticon](ai-receptionist-that-works-with-denticon.md).

@@ -42,7 +42,7 @@ While You Work's lowest published plan, Starter (£39 + VAT), is $50 a month, or
 
 ### Is While You Work cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of While You Work that costs least at that volume comes to $165 a month on its published prices. Of the 95 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 29 cost less (the lowest, Caddy, $19.99) and 66 cost more. Across every kind of product for the same trades, 45 of 145 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than While You Work](https://aireceptionists.cc/receptionists/while-you-work/alternatives).
+At 300 calls a month of about 3 minutes, the plan of While You Work that costs least at that volume comes to $165 a month on its published prices. Of the 96 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 30 cost less (the lowest, Caddy, $19.99) and 66 cost more. Across every kind of product for the same trades, 46 of 146 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than While You Work](https://aireceptionists.cc/receptionists/while-you-work/alternatives).
 
 ### Is While You Work or Upfirst cheaper?
 
@@ -70,7 +70,7 @@ While You Work names 25 trades on its own pages: HVAC contractors, plumbers, ele
 
 ### What are the alternatives to While You Work?
 
-235 other AI receptionists and answering services serve the same trades or any small business. While You Work alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+236 other AI receptionists and answering services serve the same trades or any small business. While You Work alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

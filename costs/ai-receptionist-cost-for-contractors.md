@@ -6,8 +6,8 @@ An AI receptionist costs a contractor from $20 a month (Caddy) for 300 calls of 
 
 | Calls a month | Lowest bill | At | Middle bill | Bills published |
 | ---: | ---: | --- | ---: | ---: |
-| 100 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $119 | 77 |
-| 200 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $181 | 76 |
+| 100 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $120 | 78 |
+| 200 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $183 | 77 |
 | 300 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $199 | 75 |
 | 500 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $300 | 71 |
 | 1,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $552 | 66 |
@@ -31,10 +31,10 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | Connects directly to | Lowest at 300 calls | Lowest at 1,000 calls | To choose from |
 | --- | --- | --- | ---: |
 | Jobber | $39 (RingReady) | $39 (RingReady) | 19 |
-| ServiceTitan | $39 (RingReady) | $39 (RingReady) | 9 |
-| Housecall Pro | $50 (SkipCalls) | $200 (Futuro AI) | 15 |
-| Workiz | $149 (OnCrew) | $299 (NextPhone) | 6 |
-| JobNimbus | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 5 |
+| ServiceTitan | $39 (RingReady) | $39 (RingReady) | 10 |
+| Housecall Pro | $50 (SkipCalls) | $200 (Futuro AI) | 16 |
+| Workiz | $149 (OnCrew) | $299 (NextPhone) | 7 |
+| JobNimbus | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 6 |
 
 ## Every published bill, lowest first
 
@@ -118,6 +118,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [Lace AI](https://aireceptionists.cc/receptionists/lace-ai) | $297 | $891 | $1,485 | $2,970 |
 | [InstantResponse.AI](https://aireceptionists.cc/receptionists/instantresponse-ai) | $396 | $990 | $1,584 | $3,069 |
 | [Trillet Juney](https://aireceptionists.cc/receptionists/trillet) | $99 | ask | ask | ask |
+| [Unmanually](https://aireceptionists.cc/receptionists/unmanually) | $399 | ask | ask | ask |
 
 ## Questions
 
@@ -127,7 +128,7 @@ For 100 calls a month $20 (Caddy), for 300 calls a month $20 (Caddy), for 1,000 
 
 **Which AI receptionists connect to Jobber, ServiceTitan or Housecall Pro?**
 
-Jobber: 19 with a published bill, from $39 (RingReady) for 300 calls. ServiceTitan: 9 with a published bill, from $39 (RingReady) for 300 calls. Housecall Pro: 15 with a published bill, from $50 (SkipCalls) for 300 calls. Workiz: 6 with a published bill, from $149 (OnCrew) for 300 calls. JobNimbus: 5 with a published bill, from $50 (SkipCalls) for 300 calls. Each price is for the plan that has the connection.
+Jobber: 19 with a published bill, from $39 (RingReady) for 300 calls. ServiceTitan: 10 with a published bill, from $39 (RingReady) for 300 calls. Housecall Pro: 16 with a published bill, from $50 (SkipCalls) for 300 calls. Workiz: 7 with a published bill, from $149 (OnCrew) for 300 calls. JobNimbus: 6 with a published bill, from $50 (SkipCalls) for 300 calls. Each price is for the plan that has the connection.
 
 **Do I pay for every call or only for the missed ones?**
 
@@ -135,7 +136,7 @@ For the calls you forward. Set your phone to forward only when nobody answers an
 
 **What happens when a month is busier than the plan?**
 
-Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. 11 of the 77 priced here have no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
+Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. 12 of the 78 priced here have no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
 
 **Is an AI receptionist cheaper than an answering service?**
 

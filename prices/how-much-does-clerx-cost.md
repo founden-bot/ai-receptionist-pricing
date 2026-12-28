@@ -11,7 +11,7 @@ What 300 calls a month cost at Clerx cannot be worked out from its pages. The 5 
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, Calendly, Cal.com |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Clio, Google Calendar, Microsoft Outlook, Calendly |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, Clio, HubSpot, Zapier |
-| [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | HubSpot, GoHighLevel, Salesforce, Google Calendar |
+| [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | HubSpot, GoHighLevel, Salesforce, monday.com |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Google Calendar, Microsoft Outlook, Calendly, MyCase |
 
 ## More about Clerx
@@ -30,7 +30,7 @@ Clerx's pages say nothing specific about urgent or emergency calls. Ask in the d
 
 ### What does Clerx integrate with?
 
-Clerx says it connects to Clio Grow and Clio Manage, MyCase, Lawmatics, Filevine, PracticePanther, Smokeball, CASEpeer, Docketwise, Lawcus, Lead Docket, Salesforce, HubSpot and 12 more, according to its own pages (read Nov 30, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Clerx says it connects to Clio Grow and Clio Manage, MyCase, Lawmatics, Filevine, PracticePanther, Smokeball, CASEpeer, Docketwise, Lawcus, Lead Docket, Salesforce, HubSpot and 14 more, according to its own pages (read Nov 30, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Clerx for?
 
@@ -38,7 +38,7 @@ Clerx names one trade on its own pages: law firms.
 
 ### What are the alternatives to Clerx?
 
-196 other AI receptionists and answering services serve the same trades. Clerx alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+197 other AI receptionists and answering services serve the same trades. Clerx alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

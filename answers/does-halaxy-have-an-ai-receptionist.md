@@ -8,11 +8,12 @@ This counts only an AI that answers the business's calls and talks with the call
 
 ## Others that connect to Halaxy
 
-1 other says on its own pages that it connects to Halaxy, 1 of them directly. The lowest bills on a plan that includes the connection:
+2 others say on their own pages that they connect to Halaxy, 2 of them directly. The lowest bills on a plan that includes the connection:
 
 | Receptionist | 100 calls | 300 calls | 600 calls |
 | --- | ---: | ---: | ---: |
 | [VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet) | $99 | $299 | $599 |
+| [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $492 | $1,348 | $2,484 |
 
 A bill is the plan plus the extra minutes or calls it would charge, at 3 minutes a call, on the cheapest plan for that month. Taxes and setup fees are not in it. Nobody pays for a place: the order is the bill. All of them: [aireceptionists.cc/integrations/halaxy](https://aireceptionists.cc/integrations/halaxy).
 

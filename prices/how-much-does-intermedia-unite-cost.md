@@ -51,7 +51,7 @@ Intermedia Unite sells to any small business and names no trade in particular.
 
 ### What are the alternatives to Intermedia Unite?
 
-179 other AI receptionists and answering services serve the same trades or any small business. Intermedia Unite alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+180 other AI receptionists and answering services serve the same trades or any small business. Intermedia Unite alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

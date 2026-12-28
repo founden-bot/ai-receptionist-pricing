@@ -1,12 +1,13 @@
-# AI receptionists that work with OrthoTrac: 5 compared by monthly bill (December 2026)
+# AI receptionists that work with OrthoTrac: 6 compared by monthly bill (December 2026)
 
-**Short answer.** 5 AI receptionists and answering services say on their own pages that they connect to OrthoTrac, 2 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Dentina](https://aireceptionists.cc/receptionists/dentina) ($299), each on a plan that includes the connection. For a US clinic, on a plan that also comes with a signed HIPAA agreement (BAA), the bill is $299 a month ([Dentina](https://aireceptionists.cc/receptionists/dentina)).
+**Short answer.** 6 AI receptionists and answering services say on their own pages that they connect to OrthoTrac, 3 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Dentina](https://aireceptionists.cc/receptionists/dentina) ($299) and [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) ($345), each on a plan that includes the connection. For a US clinic, on a plan that also comes with a signed HIPAA agreement (BAA), the bill is $299 a month ([Dentina](https://aireceptionists.cc/receptionists/dentina)).
 
 ## What each says about OrthoTrac
 
 | Receptionist | 300 calls a month | Connection | In its own words |
 | --- | ---: | --- | --- |
 | [Dentina](https://aireceptionists.cc/receptionists/dentina) | $299 | Direct | "Open Dental, Dentrix, Dentrix Ascend, Dentrix Enterprise, Eaglesoft, Curve, Denticon, Cloud9, Dolphin, OrthoTrac, and PracticeWorks / every booking, reschedule, and cance" ([source](https://dentina.ai/)) |
+| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | Direct | "Voice Assist checks your records in OrthoTrac to identify whether the caller is a new or existing patient." ([source](https://www.callrail.com/integrations/orthotrac)) |
 | [Adit](https://aireceptionists.cc/receptionists/adit) | Quote only | Direct | "Adit has developed custom, direct integrations with each of the below EHRs/PMS" ([source](https://adit.com/integrations)) |
 
 Also: GetHelpdesk.AI, Newo.ai and OralAI.

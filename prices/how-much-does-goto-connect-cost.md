@@ -19,8 +19,8 @@ What 300 calls a month cost at GoTo Connect AI Receptionist cannot be worked out
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Salesforce |
-| [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | Salesforce |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | athenahealth, Salesforce |
+| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | athenahealth, Salesforce |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Salesforce, athenahealth, CDK Global |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | athenahealth, Salesforce |
 
@@ -60,7 +60,7 @@ GoTo Connect AI Receptionist sells to any small business and names no trade in p
 
 ### What are the alternatives to GoTo Connect AI Receptionist?
 
-179 other AI receptionists and answering services serve the same trades or any small business. GoTo Connect AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+180 other AI receptionists and answering services serve the same trades or any small business. GoTo Connect AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

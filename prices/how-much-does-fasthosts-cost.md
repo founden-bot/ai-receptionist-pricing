@@ -42,15 +42,15 @@ Fasthosts' lowest published plan, Lite (£39), is $49.82 a month, or $597.84 a y
 
 ### Is Fasthosts cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Fasthosts that costs least at that volume comes to $126.47 a month on its published prices. Of the 75 other AI receptionists that serve any small business whose prices can be worked out at that volume, 12 cost less (the lowest, Caddy, $19.99) and 63 cost more. Across every kind of product for the same trades, 21 of 119 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Fasthosts](https://aireceptionists.cc/receptionists/fasthosts/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Fasthosts that costs least at that volume comes to $126.47 a month on its published prices. Of the 76 other AI receptionists that serve any small business whose prices can be worked out at that volume, 12 cost less (the lowest, Caddy, $19.99) and 64 cost more. Across every kind of product for the same trades, 21 of 120 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Fasthosts](https://aireceptionists.cc/receptionists/fasthosts/alternatives).
+
+### Is Fasthosts or 800.com cheaper?
+
+At 300 calls a month of about 3 minutes, Fasthosts costs less: $126.47 a month against $149 for 800.com, on their published prices (read Dec 28, 2026 and Dec 28, 2026). At another volume the order can change. [800.com vs Fasthosts, side by side](https://aireceptionists.cc/compare/800-com-vs-fasthosts).
 
 ### Is Fasthosts or Aeva AI cheaper?
 
 At 300 calls a month of about 3 minutes, Fasthosts costs less: $126.47 a month against $384 for Aeva AI, on their published prices (read Dec 28, 2026 and Dec 27, 2026). At another volume the order can change. [Aeva AI vs Fasthosts, side by side](https://aireceptionists.cc/compare/aeva-vs-fasthosts).
-
-### Is Fasthosts or AgentZap cheaper?
-
-At 300 calls a month of about 3 minutes, Fasthosts costs less: $126.47 a month against $632.50 for AgentZap, on their published prices (read Dec 28, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Fasthosts, side by side](https://aireceptionists.cc/compare/agentzap-vs-fasthosts).
 
 ### Does Fasthosts have a free trial?
 
@@ -74,7 +74,7 @@ Fasthosts sells to any small business and names no trade in particular.
 
 ### What are the alternatives to Fasthosts?
 
-179 other AI receptionists and answering services serve the same trades or any small business. Fasthosts alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+180 other AI receptionists and answering services serve the same trades or any small business. Fasthosts alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

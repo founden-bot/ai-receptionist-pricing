@@ -1,6 +1,6 @@
 # Best AI receptionist for restaurants: real monthly bills compared (December 2026)
 
-**Short answer.** 76 AI receptionists and answering services say on their own pages that they serve restaurants. For 300 calls a month, the lowest bills are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90). If your bookings live in OpenTable, start with the ones that connect to it directly: [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200), [Yelp Host](https://aireceptionists.cc/receptionists/yelp-host) ($249) and [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299). If a caller must be able to reach a person outside your team, look at [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) ($1,161) and [Posh Virtual Receptionists](https://aireceptionists.cc/receptionists/posh) ($1,755). On our identical test call, VoiceFleet scored 95, CallSphere scored 75 and Call Agent AI scored 66 of 100.
+**Short answer.** 76 AI receptionists and answering services say on their own pages that they serve restaurants. For 300 calls a month, the lowest bills are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90). If your bookings live in OpenTable, start with the ones that connect to it directly: [Loman AI](https://aireceptionists.cc/receptionists/loman-ai) ($199), [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200) and [Yelp Host](https://aireceptionists.cc/receptionists/yelp-host) ($249). If a caller must be able to reach a person outside your team, look at [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) ($1,161) and [Posh Virtual Receptionists](https://aireceptionists.cc/receptionists/posh) ($1,755). On our identical test call, VoiceFleet scored 95, CallSphere scored 75 and Call Agent AI scored 66 of 100.
 
 Restaurant calls are reservations, takeout orders and the same questions over and over (hours, parking, the menu), most of them during service when nobody can pick up.
 
@@ -20,22 +20,22 @@ Restaurant calls are reservations, takeout orders and the same questions over an
 | [Aira](https://aireceptionists.cc/receptionists/aira) | $70 | $160 | $299 | Yes |  |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $70 | $160 | $299 | Yes |  |
 | [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $69 | $160 | $278 | Yes |  |
+| [Loman AI](https://aireceptionists.cc/receptionists/loman-ai) | $199 | $199 | $199 | Yes | OpenTable, Resy, Toast |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $67 | $199 | $399 | Yes | Square |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | $199 | $199 | Yes | OpenTable, Resy, Toast |
-| [Bookipi AI Receptionist](https://aireceptionists.cc/receptionists/bookipi-ai-receptionist) | $200 | $200 |  | Yes |  |
 
-32 more have a published price. 29 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/restaurants](https://aireceptionists.cc/for/restaurants).
+33 more have a published price. 28 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/restaurants](https://aireceptionists.cc/for/restaurants).
 
 ## By the software you already use
 
 The bill for 300 calls a month on the cheapest plan with that connection, direct connections only.
 
-- **OpenTable:** [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200), [Yelp Host](https://aireceptionists.cc/receptionists/yelp-host) ($249), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299) and [Maple](https://aireceptionists.cc/receptionists/maple) ($350), and 1 more.
-- **Resy:** [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389).
-- **Toast:** [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), [RingFoods](https://aireceptionists.cc/receptionists/ringfoods) ($300), [Maple](https://aireceptionists.cc/receptionists/maple) ($350) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), and 1 more.
-- **Square:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [BarkReply](https://aireceptionists.cc/receptionists/barkreply) ($99), [Zolie](https://aireceptionists.cc/receptionists/zolie) ($149) and [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150), and 20 more.
+- **OpenTable:** [Loman AI](https://aireceptionists.cc/receptionists/loman-ai) ($199), [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200), [Yelp Host](https://aireceptionists.cc/receptionists/yelp-host) ($249) and [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), and 2 more.
+- **Resy:** [Loman AI](https://aireceptionists.cc/receptionists/loman-ai) ($199), [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389).
+- **Toast:** [Loman AI](https://aireceptionists.cc/receptionists/loman-ai) ($199), [Yelp Host](https://aireceptionists.cc/receptionists/yelp-host) ($249), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299) and [RingFoods](https://aireceptionists.cc/receptionists/ringfoods) ($300), and 3 more.
+- **Square:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [BarkReply](https://aireceptionists.cc/receptionists/barkreply) ($99), [Zolie](https://aireceptionists.cc/receptionists/zolie) ($149) and [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150), and 22 more.
 - **SevenRooms:** [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389).
-- **Clover:** [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) ($298), [RingFoods](https://aireceptionists.cc/receptionists/ringfoods) ($300), [Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai) ($314) and [Maple](https://aireceptionists.cc/receptionists/maple) ($350), and 2 more.
+- **Clover:** [Loman AI](https://aireceptionists.cc/receptionists/loman-ai) ($199), [Yelp Host](https://aireceptionists.cc/receptionists/yelp-host) ($249), [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) ($298) and [RingFoods](https://aireceptionists.cc/receptionists/ringfoods) ($300), and 4 more.
 
 ## What to ask before you sign
 

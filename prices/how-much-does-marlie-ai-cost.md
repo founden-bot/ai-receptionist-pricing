@@ -27,6 +27,7 @@ Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fe
 
 - Booking: from the Standard plan ("Book appointments automatically (calendar sync)", [source](https://marlie.ai/pricing)).
 - Calls put through: from the Standard plan ("Transfer calls to your team (1 number)", [source](https://marlie.ai/pricing)).
+- Connecting to Shopify: from the Standard plan ("Order lookup during live calls", [source](https://apps.shopify.com/marlie-ai)).
 
 ## Closest ones that cost less for the same month
 
@@ -64,7 +65,7 @@ No. Its lowest price is $49 a month (250 minutes), as on 2 dated copies of its p
 
 ### Is Marlie AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Marlie AI that costs least at that volume comes to $199 a month on its published prices. Of the 111 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 39 cost less (the lowest, Caddy, $19.99) 5 the same, and 67 cost more. Across every kind of product for the same trades, 59 of 164 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Marlie AI that costs least at that volume comes to $199 a month on its published prices. Of the 113 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 40 cost less (the lowest, Caddy, $19.99) 6 the same, and 67 cost more. Across every kind of product for the same trades, 60 of 166 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai/alternatives).
 
 ### Is Marlie AI or Frontivo.io cheaper?
 
@@ -96,7 +97,7 @@ Marlie AI's own pages say it puts the caller through, dispatches the on-call tec
 
 ### What does Marlie AI integrate with?
 
-Marlie AI says it connects to Calendly, Google Calendar, Housecall Pro, Jobber, Procore, Clio, Lawmatics, Salesforce, HubSpot, Acuity Scheduling, Zapier, Moxie and 27 more, according to its own pages (read Dec 23, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Marlie AI says it connects to Calendly, Google Calendar, Housecall Pro, Jobber, Procore, Clio, Lawmatics, Salesforce, HubSpot, Acuity Scheduling, Zapier, Moxie and 28 more, according to its own pages (read Dec 23, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Marlie AI for?
 
@@ -104,7 +105,7 @@ Marlie AI names 39 trades on its own pages: dental offices, medical practices, m
 
 ### What are the alternatives to Marlie AI?
 
-314 other AI receptionists and answering services serve the same trades or any small business. Marlie AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+315 other AI receptionists and answering services serve the same trades or any small business. Marlie AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -1,15 +1,23 @@
-# How much does Unmanually cost? Every published plan (December 2026)
+# How much does Unmanually cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Unmanually is an AI receptionist. Its lowest published plan is $99 a month with 250 minutes. Read on unmanually.com, Dec 24, 2026.
+**Short answer.** Unmanually is an AI receptionist. Its lowest published plan is $99 a month with 250 minutes. Read on unmanually.com, Dec 28, 2026.
 
 ## Every plan
 
 | Plan | A month | Included | Each extra |
 | --- | ---: | --- | --- |
 | Growth | $99 | 250 minutes | Not stated |
-| Scale | $399 | Not stated | Not stated |
+| Scale | $399 | 600 minutes | Not stated |
 
-Prices read on [its own page](https://unmanually.com/pricing/), 2026-12-24.
+Prices read on [its own page](https://unmanually.com/pricing/), 2026-12-28.
+
+## What a real month comes to
+
+Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fees are not in it.
+
+| Calls a month | The bill | How |
+| ---: | ---: | --- |
+| 100 | $399 | Scale: $399 a month (600 minutes included) |
 
 ## Closest ones with a price you can work out
 
@@ -27,7 +35,7 @@ What 300 calls a month cost at Unmanually cannot be worked out from its pages. T
 
 ### How much does Unmanually cost a year?
 
-Unmanually's lowest published plan, Growth, is $99 a month, or $1,188 a year. With annual billing it is $79 a month, or $948 a year. Prices from unmanually.com, read Dec 24, 2026. Renewal prices can change.
+Unmanually's lowest published plan, Growth, is $99 a month, or $1,188 a year. With annual billing it is $79 a month, or $948 a year. Prices from unmanually.com, read Dec 28, 2026. Renewal prices can change.
 
 ### Can I cancel Unmanually?
 
@@ -43,7 +51,7 @@ The pages of Unmanually we read do not mention a free trial. [Every AI reception
 
 ### Can I hear Unmanually before I buy?
 
-Unmanually's site has a demo you can listen to or talk to (unmanually.com/pricing, read Dec 24, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
+Unmanually's site has a demo you can listen to or talk to (unmanually.com/pricing, read Dec 28, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
 
 ### Is Unmanually HIPAA compliant?
 
@@ -51,7 +59,7 @@ Unmanually's own words say it is not for patient information as it is sold: "You
 
 ### What does Unmanually integrate with?
 
-Unmanually says it connects to Google, Stripe, QuickBooks, Xero, Twilio, Telnyx, according to its own pages (read Dec 24, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Unmanually says it connects to Google, Stripe, QuickBooks, Xero, Twilio, Telnyx, according to its own pages (read Dec 28, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Unmanually for?
 
@@ -59,7 +67,7 @@ Unmanually names 32 trades on its own pages: dental offices, medical practices, 
 
 ### What are the alternatives to Unmanually?
 
-303 other AI receptionists and answering services serve the same trades or any small business. Unmanually alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+304 other AI receptionists and answering services serve the same trades or any small business. Unmanually alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

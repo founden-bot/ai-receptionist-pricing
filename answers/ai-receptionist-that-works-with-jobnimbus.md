@@ -1,6 +1,6 @@
-# AI receptionists that work with JobNimbus: 25 compared by monthly bill (December 2026)
+# AI receptionists that work with JobNimbus: 26 compared by monthly bill (December 2026)
 
-**Short answer.** 25 AI receptionists and answering services say on their own pages that they connect to JobNimbus, 14 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), each on a plan that includes the connection. JobNimbus sells an AI receptionist of its own, AssistAI. AssistAI answers a roofer's calls, nights and weekends included, schedules the appointment or takes a message, and notes it on the job in JobNimbus.
+**Short answer.** 26 AI receptionists and answering services say on their own pages that they connect to JobNimbus, 15 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), each on a plan that includes the connection. JobNimbus sells an AI receptionist of its own, AssistAI. AssistAI answers a roofer's calls, nights and weekends included, schedules the appointment or takes a message, and notes it on the job in JobNimbus.
 
 ## What each says about JobNimbus
 
@@ -10,6 +10,7 @@
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Direct | "Log every call and text on the right JobNimbus contact, with the AI summary and a link to the recording" ([source](https://www.withallo.com/integrations/jobnimbus)) |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Direct | "Connect your CRM so every call, text, and chat Rosie handles gets logged on the right customer automatically." ([source](https://heyrosie.com/support/en/articles/16419280-crm-integrations)) |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Direct | "Marlie AI answers every inbound call 24/7, qualifies the work, and creates Contacts and Jobs in JobNimbus" ([source](https://www.marlie.ai/integrations)) |
+| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | Direct | "Voice Assist integrates with JobNimbus to recognize existing contacts instantly" ([source](https://www.callrail.com/integrations/jobnimbus)) |
 | [Local Call AI](https://aireceptionists.cc/receptionists/local-call-ai) | $637 | Direct | "Creates the contact, logs a follow-up task, and opens the job named by property address. Running live for roofing contractors today." ([source](https://getlocalcall.com/features/integrations)) |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "JobNimbus Integration: Every Storm Call Captured" ([source](https://www.abby.com/integration/jobnimbus/)) |
 | [Alivo](https://aireceptionists.cc/receptionists/alivo) | Quote only | Direct | "inspections are booked into your CRM on the rep you choose, with no double entry." ([source](https://www.alivo.ai/)) |

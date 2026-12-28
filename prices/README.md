@@ -1,5 +1,6 @@
 # What does each AI receptionist cost? One file per receptionist
 
+- [How much does 800.com cost?](how-much-does-800-com-cost.md)
 - [How much does 9th Island AI (Nova) cost?](how-much-does-9th-island-ai-cost.md)
 - [How much does Abby Connect cost?](how-much-does-abby-connect-cost.md)
 - [How much does Adit cost?](how-much-does-adit-cost.md)

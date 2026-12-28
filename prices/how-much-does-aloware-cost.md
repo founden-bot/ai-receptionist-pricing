@@ -49,7 +49,7 @@ A small team can sign up, choose a plan and start calling on its own.
 
 ### Is Aloware cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Aloware that costs least at that volume comes to $449 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 12 cost less (the lowest, Allo AI Receptionist, $90) 1 the same, and 1 cost more. Across every kind of product for the same trades, 113 of 140 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Aloware](https://aireceptionists.cc/receptionists/aloware/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Aloware that costs least at that volume comes to $449 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 12 cost less (the lowest, Allo AI Receptionist, $90) 1 the same, and 1 cost more. Across every kind of product for the same trades, 115 of 142 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Aloware](https://aireceptionists.cc/receptionists/aloware/alternatives).
 
 ### Is Aloware or Talkroute AI Receptionist cheaper?
 
@@ -77,7 +77,7 @@ Aloware's own words say it is not for patient information as it is sold: "Alowar
 
 ### What does Aloware integrate with?
 
-Aloware says it connects to HubSpot, Salesforce, Pipedrive, GoHighLevel, Zoho CRM, Clio, Calendly, Cal.com, Slack, Zapier, n8n, Google Sheets, according to its own pages (read Dec 24, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Aloware says it connects to HubSpot, Salesforce, Pipedrive, GoHighLevel, Zoho CRM, Clio, Calendly, Cal.com, Slack, Zapier, n8n, Google Sheets and 1 more, according to its own pages (read Dec 24, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Aloware for?
 
@@ -85,7 +85,7 @@ Aloware names 11 trades on its own pages: home service businesses, solar install
 
 ### What are the alternatives to Aloware?
 
-251 other AI receptionists and answering services serve the same trades or any small business. Aloware alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+252 other AI receptionists and answering services serve the same trades or any small business. Aloware alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

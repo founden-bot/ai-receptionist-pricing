@@ -1,6 +1,6 @@
-# AI receptionists that work with Google Sheets: 55 compared by monthly bill (December 2026)
+# AI receptionists that work with Google Sheets: 56 compared by monthly bill (December 2026)
 
-**Short answer.** 55 AI receptionists and answering services say on their own pages that they connect to Google Sheets, 22 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) ($69) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), each on a plan that includes the connection.
+**Short answer.** 56 AI receptionists and answering services say on their own pages that they connect to Google Sheets, 23 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) ($69) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), each on a plan that includes the connection.
 
 ## What each says about Google Sheets
 
@@ -23,6 +23,7 @@
 | [AnswerConnect](https://aireceptionists.cc/receptionists/answerconnect) | Quote only | Direct | "Google Sheets / Add call data into your spreadsheets in real-time." ([source](https://www.answerconnect.com/integrations)) |
 | [AnswerFirst](https://aireceptionists.cc/receptionists/answerfirst) | Quote only | Direct | "Google Sheets" ([source](https://answerfirst.com/answering-service-with-api-crm-integration/)) |
 | [Botpress Voice](https://aireceptionists.cc/receptionists/botpress) | Quote only | Direct | "AI Customer Support Platform with Google Sheets Public Sync Integration / Botpress" ([source](https://botpress.com/integrations/plus-google-sheets)) |
+| [Convocore](https://aireceptionists.cc/receptionists/convocore) | $182 | Direct | "add the Google Sheets tool to an agent, and the agent can write leads and conversation data to a sheet you choose." ([source](https://convocore.app/integrations/google-sheets)) |
 | [Goodcall](https://aireceptionists.cc/receptionists/goodcall) | $129 | Direct | "Google Calendar, Google Sheets, and HighLevel connect natively." ([source](https://www.goodcall.com/faq)) |
 | [Lindy](https://aireceptionists.cc/receptionists/lindy) | Quote only | Direct | "Google Sheets Integration - AI Employee for Google Sheets" ([source](https://www.lindy.ai/integrations/google-sheets)) |
 | [OpenCall.ai](https://aireceptionists.cc/receptionists/opencall-ai) | Quote only | Direct | "Zendesk Google Sheets Google Calendar Gmail Slack" ([source](https://opencall.ai/)) |

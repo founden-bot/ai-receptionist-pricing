@@ -1,4 +1,7 @@
 vendor,calls_a_month,minutes_per_call,usd_month,plan,how,billed_on_top,source
+800-com,100,3,89,AI Starter,"AI Starter: $59 a month with 250 minutes included, plus 50 extra minutes at $0.60",Booking into your calendar during the call is on the $149 plan; on the $59 plan callers get your booking link by text. Taking a toll-free number you got here to another company later costs $100.,https://www.800.com/ai-agents/plans
+800-com,300,3,149,AI Grow,"AI Grow: $149 a month (1,000 minutes included)",Booking into your calendar during the call is on the $149 plan; on the $59 plan callers get your booking link by text. Taking a toll-free number you got here to another company later costs $100.,https://www.800.com/ai-agents/plans
+800-com,1000,3,1349,AI Grow,"AI Grow: $149 a month with 1,000 minutes included, plus 2,000 extra minutes at $0.60",Booking into your calendar during the call is on the $149 plan; on the $59 plan callers get your booking link by text. Taking a toll-free number you got here to another company later costs $100.,https://www.800.com/ai-agents/plans
 9th-island-ai,100,3,,,not computable from published prices,,https://9thislandai.com/pricing
 9th-island-ai,300,3,,,not computable from published prices,,https://9thislandai.com/pricing
 9th-island-ai,1000,3,,,not computable from published prices,,https://9thislandai.com/pricing
@@ -473,9 +476,9 @@ lobbystack,1000,3,550,Pro,"Pro: $100 a month with 500 minutes included, plus 2,5
 local-call-ai,100,3,314.5,Standard,"Standard: $297 a month with 250 minutes included, plus 50 extra minutes at $0.35",,https://getlocalcall.com/pricing
 local-call-ai,300,3,524.5,Standard,"Standard: $297 a month with 250 minutes included, plus 650 extra minutes at $0.35",,https://getlocalcall.com/pricing
 local-call-ai,1000,3,1259.5,Standard,"Standard: $297 a month with 250 minutes included, plus 2,750 extra minutes at $0.35",,https://getlocalcall.com/pricing
-loman-ai,100,3,,,not computable from published prices,,https://loman.ai/pricing
-loman-ai,300,3,,,not computable from published prices,,https://loman.ai/pricing
-loman-ai,1000,3,,,not computable from published prices,,https://loman.ai/pricing
+loman-ai,100,3,199,"Starting price, order taking included","Starting price, order taking included: $199 a month (no call limit stated)",,https://loman.ai/blog/loman-vs-slang-ai-restaurant-phone-ordering
+loman-ai,300,3,199,"Starting price, order taking included","Starting price, order taking included: $199 a month (no call limit stated)",,https://loman.ai/blog/loman-vs-slang-ai-restaurant-phone-ordering
+loman-ai,1000,3,199,"Starting price, order taking included","Starting price, order taking included: $199 a month (no call limit stated)",,https://loman.ai/blog/loman-vs-slang-ai-restaurant-phone-ordering
 lucent,100,3,,,not computable from published prices,,https://lucent.beauty/ai-phone-answering
 lucent,300,3,,,not computable from published prices,,https://lucent.beauty/ai-phone-answering
 lucent,1000,3,,,not computable from published prices,,https://lucent.beauty/ai-phone-answering
@@ -863,7 +866,7 @@ ttyl,1000,3,,,not computable from published prices,,https://apps.apple.com/us/ap
 twine,100,3,,,not computable from published prices,,https://www.usetwine.com/ai-receptionist
 twine,300,3,,,not computable from published prices,,https://www.usetwine.com/ai-receptionist
 twine,1000,3,,,not computable from published prices,,https://www.usetwine.com/ai-receptionist
-unmanually,100,3,,,not computable from published prices,,https://unmanually.com/pricing/
+unmanually,100,3,399,Scale,Scale: $399 a month (600 minutes included),,https://unmanually.com/pricing/
 unmanually,300,3,,,not computable from published prices,,https://unmanually.com/pricing/
 unmanually,1000,3,,,not computable from published prices,,https://unmanually.com/pricing/
 upfirst,100,3,69.95,Premium,"Premium: $59.95 a month with 90 calls included, plus 10 extra calls at $1",,https://upfirst.ai/pricing

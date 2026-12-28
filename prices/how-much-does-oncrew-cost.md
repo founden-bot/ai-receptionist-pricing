@@ -54,7 +54,7 @@ Its plans changed. The prices have not moved, but it counted calls until the sum
 
 ### Is OnCrew cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of OnCrew that costs least at that volume comes to $149 a month on its published prices. Of the 89 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 17 cost less (the lowest, Caddy, $19.99) 3 the same, and 69 cost more. Across every kind of product for the same trades, 32 of 137 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than OnCrew](https://aireceptionists.cc/receptionists/oncrew/alternatives).
+At 300 calls a month of about 3 minutes, the plan of OnCrew that costs least at that volume comes to $149 a month on its published prices. Of the 90 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 17 cost less (the lowest, Caddy, $19.99) 4 the same, and 69 cost more. Across every kind of product for the same trades, 32 of 138 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than OnCrew](https://aireceptionists.cc/receptionists/oncrew/alternatives).
 
 ### Is OnCrew or CallSetter AI cheaper?
 
@@ -86,7 +86,7 @@ OnCrew's own pages say it puts the caller through and alerts your on-call person
 
 ### What does OnCrew integrate with?
 
-OnCrew says it connects to Google Calendar, Cal.com, Housecall Pro, Jobber, ServiceTitan, FieldEdge, Service Fusion, Zapier, Workiz, Successware, FieldPulse, AccuLynx and 16 more, according to its own pages (read Dec 24, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+OnCrew says it connects to Google Calendar, Cal.com, Housecall Pro, Jobber, ServiceTitan, FieldEdge, Service Fusion, Zapier, Workiz, Successware, FieldPulse, AccuLynx and 17 more, according to its own pages (read Dec 24, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is OnCrew for?
 
@@ -94,7 +94,7 @@ OnCrew names 15 trades on its own pages: HVAC contractors, plumbers, electrician
 
 ### What are the alternatives to OnCrew?
 
-223 other AI receptionists and answering services serve the same trades or any small business. OnCrew alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+224 other AI receptionists and answering services serve the same trades or any small business. OnCrew alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -30,7 +30,7 @@ Hearth (Harper) names 4 trades on its own pages: HVAC contractors, plumbers, roo
 
 ### What are the alternatives to Hearth (Harper)?
 
-211 other AI receptionists and answering services serve the same trades. Hearth (Harper) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+212 other AI receptionists and answering services serve the same trades. Hearth (Harper) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

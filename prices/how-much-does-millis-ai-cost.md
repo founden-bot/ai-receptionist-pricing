@@ -18,9 +18,9 @@ What 300 calls a month cost at Millis AI cannot be worked out from its pages. Th
 | --- | ---: | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Make |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | Make |
+| [800.com](https://aireceptionists.cc/receptionists/800-com) | $149 | Make |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Make |
 | [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | Make |
-| [VoiceAI Connect](https://aireceptionists.cc/receptionists/voiceai-connect) | $189 | Make |
 
 ## More about Millis AI
 
@@ -50,7 +50,7 @@ Millis AI sells to any small business and names no trade in particular.
 
 ### What are the alternatives to Millis AI?
 
-179 other AI receptionists and answering services serve the same trades or any small business. Millis AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+180 other AI receptionists and answering services serve the same trades or any small business. Millis AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

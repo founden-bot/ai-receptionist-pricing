@@ -41,7 +41,7 @@ To stop, delete your workspace or remove your phone numbers before the period en
 
 ### Is Retell AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Retell AI that costs least at that volume comes to $63 a month on its published prices. Of the 15 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 0 cost less and 15 cost more. Across every kind of product for the same trades, 6 of 143 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Retell AI](https://aireceptionists.cc/receptionists/retell-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Retell AI that costs least at that volume comes to $63 a month on its published prices. Of the 15 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 0 cost less and 15 cost more. Across every kind of product for the same trades, 6 of 144 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Retell AI](https://aireceptionists.cc/receptionists/retell-ai/alternatives).
 
 ### Is Retell AI or Aira cheaper?
 
@@ -77,7 +77,7 @@ Retell AI names 9 trades on its own pages: dental offices, medical practices, ho
 
 ### What are the alternatives to Retell AI?
 
-270 other AI receptionists and answering services serve the same trades or any small business. Retell AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+271 other AI receptionists and answering services serve the same trades or any small business. Retell AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

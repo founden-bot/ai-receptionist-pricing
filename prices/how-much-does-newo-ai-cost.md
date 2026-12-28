@@ -45,7 +45,7 @@ Its plans changed. Below about 170 calls a month its plan without a monthly fee,
 
 ### Is Newo.ai cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Newo.ai that costs least at that volume comes to $449 a month on its published prices. Of the 98 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 82 cost less (the lowest, Caddy, $19.99) and 16 cost more. Across every kind of product for the same trades, 116 of 146 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Newo.ai](https://aireceptionists.cc/receptionists/newo-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Newo.ai that costs least at that volume comes to $449 a month on its published prices. Of the 100 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 84 cost less (the lowest, Caddy, $19.99) and 16 cost more. Across every kind of product for the same trades, 118 of 148 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Newo.ai](https://aireceptionists.cc/receptionists/newo-ai/alternatives).
 
 ### Is Newo.ai or Frontivo.io cheaper?
 
@@ -81,7 +81,7 @@ Newo.ai names 7 trades on its own pages: dental offices, medical practices, home
 
 ### What are the alternatives to Newo.ai?
 
-273 other AI receptionists and answering services serve the same trades or any small business. Newo.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+274 other AI receptionists and answering services serve the same trades or any small business. Newo.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

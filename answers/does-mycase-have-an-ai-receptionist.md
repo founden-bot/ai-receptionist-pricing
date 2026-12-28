@@ -8,11 +8,12 @@ This counts only an AI that answers the business's calls and talks with the call
 
 ## Others that connect to MyCase
 
-21 others say on their own pages that they connect to MyCase, 12 of them directly. The lowest bills on a plan that includes the connection:
+22 others say on their own pages that they connect to MyCase, 13 of them directly. The lowest bills on a plan that includes the connection:
 
 | Receptionist | 100 calls | 300 calls | 600 calls |
 | --- | ---: | ---: | ---: |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $299 | $299 | $299 |
+| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $145 | $345 | $550 |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $289 | $389 | Not stated |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $185 | $450 | Not stated |
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $213 | $500 | $1,151 |

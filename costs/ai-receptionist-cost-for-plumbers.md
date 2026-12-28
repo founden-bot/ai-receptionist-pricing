@@ -1,17 +1,17 @@
 # What does an AI receptionist cost a plumbing business? (December 2026)
 
-An AI receptionist costs a plumbing business from $20 a month (Caddy) for 300 calls of about 3 minutes, and the middle of 87 published bills is $215. For 100 calls it starts at $20 (Caddy) and for 500 and 1,000 calls at $39 (RingReady). For 300 calls on a plan that connects directly to ServiceTitan it starts at $39 (RingReady), to Housecall Pro at $50 (SkipCalls) and to Jobber at $39 (RingReady). A plan that also books, puts urgent calls through and texts the caller starts at $50 (SkipCalls).
+An AI receptionist costs a plumbing business from $20 a month (Caddy) for 300 calls of about 3 minutes, and the middle of 88 published bills is $209. For 100 calls it starts at $20 (Caddy) and for 500 and 1,000 calls at $39 (RingReady). For 300 calls on a plan that connects directly to ServiceTitan it starts at $39 (RingReady), to Housecall Pro at $50 (SkipCalls) and to Jobber at $39 (RingReady). A plan that also books, puts urgent calls through and texts the caller starts at $50 (SkipCalls).
 
 ## By number of calls
 
 | Calls a month | Lowest bill | At | Middle bill | Bills published |
 | ---: | ---: | --- | ---: | ---: |
-| 100 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $119 | 91 |
-| 200 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $191 | 89 |
-| 300 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $215 | 87 |
-| 500 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $324 | 82 |
-| 1,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $579 | 77 |
-| 2,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $1,189 | 76 |
+| 100 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $119 | 93 |
+| 200 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $191 | 91 |
+| 300 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $209 | 88 |
+| 500 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $324 | 83 |
+| 1,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $590 | 78 |
+| 2,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $1,200 | 77 |
 
 A plan marked * prints no number of calls it stops at; its terms may still limit unusual use.
 
@@ -19,21 +19,21 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 
 | The plan | Lowest at 300 calls | Lowest at 1,000 calls | To choose from |
 | --- | --- | --- | ---: |
-| Books the appointment | $20 (Caddy) | $40 (Clara) | 86 |
-| Puts urgent calls through to you | $40 (Answering Machine) | $40 (Answering Machine) | 84 |
-| Texts the caller | $39 (RingReady) | $39 (RingReady) | 80 |
-| All three on one plan | $50 (SkipCalls) | $70 (Clara) | 72 |
-| Answers in Spanish | $39 (RingReady) | $39 (RingReady) | 60 |
-| Prints how much use is included | $20 (Caddy) | $49 (Jodie) | 81 |
+| Books the appointment | $20 (Caddy) | $40 (Clara) | 87 |
+| Puts urgent calls through to you | $40 (Answering Machine) | $40 (Answering Machine) | 85 |
+| Texts the caller | $39 (RingReady) | $39 (RingReady) | 81 |
+| All three on one plan | $50 (SkipCalls) | $70 (Clara) | 73 |
+| Answers in Spanish | $39 (RingReady) | $39 (RingReady) | 61 |
+| Prints how much use is included | $20 (Caddy) | $49 (Jodie) | 82 |
 
 ## The software plumbers use
 
 | Connects directly to | Lowest at 300 calls | Lowest at 1,000 calls | To choose from |
 | --- | --- | --- | ---: |
-| ServiceTitan | $39 (RingReady) | $39 (RingReady) | 10 |
-| Housecall Pro | $50 (SkipCalls) | $200 (Futuro AI) | 16 |
+| ServiceTitan | $39 (RingReady) | $39 (RingReady) | 11 |
+| Housecall Pro | $50 (SkipCalls) | $200 (Futuro AI) | 17 |
 | Jobber | $39 (RingReady) | $39 (RingReady) | 21 |
-| Workiz | $149 (OnCrew) | $299 (NextPhone) | 6 |
+| Workiz | $149 (OnCrew) | $299 (NextPhone) | 7 |
 | FieldEdge | $149 (OnCrew) | $200 (Futuro AI) | 3 |
 | Service Fusion | $149 (OnCrew) | $299 (NextPhone) | 5 |
 
@@ -58,6 +58,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [Zinng](https://aireceptionists.cc/receptionists/zinng) | $49 | $133 | $234 | $419 |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $120 | $144 | $225 | $390 |
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $68 | $146 | $218 | $398 |
+| [800.com](https://aireceptionists.cc/receptionists/800-com) | $89 | $149 | $449 | $1,349 |
 | [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $74 | $149 | $344 | $494 |
 | [OrangeChat](https://aireceptionists.cc/receptionists/orangechat) | $74 | $149 | $299 | $649 |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | $149 | $299 | ask |
@@ -133,6 +134,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [Lace AI](https://aireceptionists.cc/receptionists/lace-ai) | $297 | $891 | $1,485 | $2,970 |
 | [InstantResponse.AI](https://aireceptionists.cc/receptionists/instantresponse-ai) | $396 | $990 | $1,584 | $3,069 |
 | [Trillet Juney](https://aireceptionists.cc/receptionists/trillet) | $99 | ask | ask | ask |
+| [Unmanually](https://aireceptionists.cc/receptionists/unmanually) | $399 | ask | ask | ask |
 
 ## Questions
 
@@ -142,7 +144,7 @@ For 100 calls a month $20 (Caddy), for 300 calls a month $20 (Caddy), for 1,000 
 
 **Which AI receptionists connect to ServiceTitan, Housecall Pro or Jobber?**
 
-ServiceTitan: 10 with a published bill, from $39 (RingReady) for 300 calls. Housecall Pro: 16 with a published bill, from $50 (SkipCalls) for 300 calls. Jobber: 21 with a published bill, from $39 (RingReady) for 300 calls. Workiz: 6 with a published bill, from $149 (OnCrew) for 300 calls. FieldEdge: 3 with a published bill, from $149 (OnCrew) for 300 calls. Service Fusion: 5 with a published bill, from $149 (OnCrew) for 300 calls. Each price is for the plan that has the connection.
+ServiceTitan: 11 with a published bill, from $39 (RingReady) for 300 calls. Housecall Pro: 17 with a published bill, from $50 (SkipCalls) for 300 calls. Jobber: 21 with a published bill, from $39 (RingReady) for 300 calls. Workiz: 7 with a published bill, from $149 (OnCrew) for 300 calls. FieldEdge: 3 with a published bill, from $149 (OnCrew) for 300 calls. Service Fusion: 5 with a published bill, from $149 (OnCrew) for 300 calls. Each price is for the plan that has the connection.
 
 **Do I pay for every call or only for the missed ones?**
 
@@ -150,11 +152,11 @@ For the calls you forward. Set your phone to forward only when nobody answers an
 
 **What happens when a month is busier than the plan?**
 
-Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. 14 of the 91 priced here have no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
+Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. 15 of the 93 priced here have no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
 
 **Is an AI receptionist cheaper than an answering service?**
 
-Usually. Where people answer, 300 calls of 3 minutes start at $1,175 (Go Answer) a month across 9 services that do the whole job, against $215 for the middle AI receptionist here. A person is still the better choice where callers are upset or no two conversations are alike.
+Usually. Where people answer, 300 calls of 3 minutes start at $1,175 (Go Answer) a month across 9 services that do the whole job, against $209 for the middle AI receptionist here. A person is still the better choice where callers are upset or no two conversations are alike.
 
 ---
 

@@ -1,6 +1,6 @@
 # What is cheaper than Upfirst? Alternatives by real monthly bill (December 2026)
 
-**Short answer.** 300 calls a month cost $160 at Upfirst. 33 AI receptionists cost less for the same month, the lowest being [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40).
+**Short answer.** 300 calls a month cost $160 at Upfirst. 34 AI receptionists cost less for the same month, the lowest being [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40).
 
 ## The closest ones that cost less
 
@@ -16,9 +16,9 @@ The 10 that connect directly to the most of the same software as Upfirst.
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | $90 | $90 | Clio, Google Calendar, Microsoft Outlook, Calendly |
 | [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) | $69 | $99 | $99 | Google Calendar, Microsoft Outlook, Calendly |
 | [SpeechSage](https://aireceptionists.cc/receptionists/speechsage) | $39 | $111 | $219 | Google Calendar, Microsoft Outlook, Calendly |
+| [800.com](https://aireceptionists.cc/receptionists/800-com) | $89 | $149 | $629 | Google Calendar, Calendly, Microsoft Outlook, Zapier |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | $149 | $299 | Google Calendar, Calendly, Acuity Scheduling, Zapier |
 | [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $74 | $149 | $349 | Google Calendar, Zapier, Microsoft Outlook |
-| [CallPad](https://aireceptionists.cc/receptionists/callpad) | $150 | $150 | $150 | Square Appointments, Google Calendar, Acuity Scheduling |
 
 A bill is the plan plus the extra minutes or calls it would charge, at 3 minutes a call, on the cheapest plan for that month. Taxes and setup fees are not in it. Nobody pays for a place: the order is the bill.
 

@@ -6,8 +6,8 @@ An AI receptionist costs an insurance agency from $39 a month (RingReady) for 30
 
 | Calls a month | Lowest bill | At | Middle bill | Bills published |
 | ---: | ---: | --- | ---: | ---: |
-| 100 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $117 | 40 |
-| 200 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $199 | 40 |
+| 100 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $119 | 41 |
+| 200 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $199 | 41 |
 | 300 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $227 | 40 |
 | 500 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $299 | 35 |
 | 1,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $531 | 32 |
@@ -82,6 +82,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $237 | $633 | $899 | $1,949 |
 | [MapleVoice](https://aireceptionists.cc/receptionists/maplevoice) | $376 | $730 | $984 | $1,569 |
 | [SUPERAGENT AI](https://aireceptionists.cc/receptionists/superagent-ai) | $499 | $999 | ask | ask |
+| [Unmanually](https://aireceptionists.cc/receptionists/unmanually) | $399 | ask | ask | ask |
 
 ## Questions
 
@@ -99,7 +100,7 @@ For the calls you forward. Set your phone to forward only when nobody answers an
 
 **What happens when a month is busier than the plan?**
 
-Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. 8 of the 40 priced here have no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
+Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. 9 of the 41 priced here have no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
 
 **Is an AI receptionist cheaper than an answering service?**
 

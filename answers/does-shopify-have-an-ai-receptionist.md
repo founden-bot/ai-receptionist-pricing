@@ -8,20 +8,22 @@ This counts only an AI that answers the business's calls and talks with the call
 
 ## Others that connect to Shopify
 
-17 others say on their own pages that they connect to Shopify, 13 of them directly. The lowest bills on a plan that includes the connection:
+28 others say on their own pages that they connect to Shopify, 21 of them directly. The lowest bills on a plan that includes the connection:
 
 | Receptionist | 100 calls | 300 calls | 600 calls |
 | --- | ---: | ---: | ---: |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | $90 | $90 |
 | [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | $99 | $99 |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | $149 | $299 |
+| [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $60 | $180 | $360 |
+| [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $94 | $184 | $319 |
+| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $99 | $199 | $399 |
 | [Aircall AI Receptionist](https://aireceptionists.cc/receptionists/aircall) | $99 | $250 | $522 |
 | [AI Phone 360](https://aireceptionists.cc/receptionists/ai-phone-360) | $116 | $266 | $470 |
-| [Consio](https://aireceptionists.cc/receptionists/consio) | $99 | $267 | $474 |
-| [Rexpt](https://aireceptionists.cc/receptionists/rexpt) | $119 | $435 | $885 |
-| [Merrows](https://aireceptionists.cc/receptionists/merrows) | $171 | $441 | $676 |
-| [Ringly](https://aireceptionists.cc/receptionists/ringly) | $199 | $597 | $1,194 |
 
 A bill is the plan plus the extra minutes or calls it would charge, at 3 minutes a call, on the cheapest plan for that month. Taxes and setup fees are not in it. Nobody pays for a place: the order is the bill. All of them, in their own words: [AI receptionists that work with Shopify](ai-receptionist-that-works-with-shopify.md).
+
+Step by step: [aireceptionists.cc/shopify-ai-voice-agent](https://aireceptionists.cc/shopify-ai-voice-agent).
 
 Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). The same question for 151 phone companies and programs: [aireceptionists.cc/does-it-have-an-ai-receptionist](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 

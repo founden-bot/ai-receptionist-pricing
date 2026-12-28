@@ -38,7 +38,7 @@ Numa names one trade on its own pages: car dealerships.
 
 ### What are the alternatives to Numa?
 
-185 other AI receptionists and answering services serve the same trades. Numa alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+186 other AI receptionists and answering services serve the same trades. Numa alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

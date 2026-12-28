@@ -58,15 +58,15 @@ Yes. Its lowest price was $9 a month (30 calls) on Mar 7, 2026 and is $39 a mont
 
 ### Is IONOS AI Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of IONOS AI Receptionist that costs least at that volume comes to $99 a month on its published prices. Of the 75 other AI receptionists that serve any small business whose prices can be worked out at that volume, 9 cost less (the lowest, Caddy, $19.99) and 66 cost more. Across every kind of product for the same trades, 13 of 119 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist/alternatives).
+At 300 calls a month of about 3 minutes, the plan of IONOS AI Receptionist that costs least at that volume comes to $99 a month on its published prices. Of the 76 other AI receptionists that serve any small business whose prices can be worked out at that volume, 9 cost less (the lowest, Caddy, $19.99) and 67 cost more. Across every kind of product for the same trades, 13 of 120 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist/alternatives).
+
+### Is IONOS AI Receptionist or 800.com cheaper?
+
+At 300 calls a month of about 3 minutes, IONOS AI Receptionist costs less: $99 a month against $149 for 800.com, on their published prices (read Dec 27, 2026 and Dec 28, 2026). At another volume the order can change. [800.com vs IONOS AI Receptionist, side by side](https://aireceptionists.cc/compare/800-com-vs-ionos-ai-receptionist).
 
 ### Is IONOS AI Receptionist or Aeva AI cheaper?
 
 At 300 calls a month of about 3 minutes, IONOS AI Receptionist costs less: $99 a month against $384 for Aeva AI, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Aeva AI vs IONOS AI Receptionist, side by side](https://aireceptionists.cc/compare/aeva-vs-ionos-ai-receptionist).
-
-### Is IONOS AI Receptionist or AgentZap cheaper?
-
-At 300 calls a month of about 3 minutes, IONOS AI Receptionist costs less: $99 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs IONOS AI Receptionist, side by side](https://aireceptionists.cc/compare/agentzap-vs-ionos-ai-receptionist).
 
 ### Does IONOS AI Receptionist have a free trial?
 
@@ -94,7 +94,7 @@ IONOS AI Receptionist sells to any small business and names no trade in particul
 
 ### What are the alternatives to IONOS AI Receptionist?
 
-179 other AI receptionists and answering services serve the same trades or any small business. IONOS AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+180 other AI receptionists and answering services serve the same trades or any small business. IONOS AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

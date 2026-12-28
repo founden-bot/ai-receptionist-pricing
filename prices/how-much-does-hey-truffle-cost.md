@@ -17,9 +17,9 @@ What 300 calls a month cost at Hey Truffle cannot be worked out from its pages. 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [Maple](https://aireceptionists.cc/receptionists/maple) | $150 | Toast, Square, Clover, SpotOn |
+| [Loman AI](https://aireceptionists.cc/receptionists/loman-ai) | $199 | Toast, Square, Clover, SpotOn |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | OpenTable, Resy, Toast, SevenRooms |
-| [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | OpenTable, Resy, SevenRooms |
-| [RingFoods](https://aireceptionists.cc/receptionists/ringfoods) | $300 | Square, Clover, Toast |
+| [Yelp Host](https://aireceptionists.cc/receptionists/yelp-host) | $249 | OpenTable, Toast, Square, Clover |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | OpenTable, Resy, Toast, SevenRooms |
 
 ## More about Hey Truffle
@@ -50,7 +50,7 @@ Hey Truffle names one trade on its own pages: restaurants.
 
 ### What are the alternatives to Hey Truffle?
 
-196 other AI receptionists and answering services serve the same trades. Hey Truffle alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+197 other AI receptionists and answering services serve the same trades. Hey Truffle alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

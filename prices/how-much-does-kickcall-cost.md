@@ -9,7 +9,7 @@ What 300 calls a month cost at KickCall cannot be worked out from its pages. The
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Dentrix, athenahealth, eClinicalWorks, ModMed |
-| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Google Calendar, Cal.com, Housecall Pro, athenahealth |
+| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | Google Calendar, athenahealth, Denticon, Dentrix |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Google Calendar, Dentrix, Eaglesoft, Dolphin Management |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | ModMed, GoHighLevel, Google Calendar, eClinicalWorks |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Google Calendar, Dentrix, Eaglesoft, Denticon |
@@ -42,7 +42,7 @@ KickCall names 6 trades on its own pages: dental offices, medical practices, med
 
 ### What are the alternatives to KickCall?
 
-252 other AI receptionists and answering services serve the same trades. KickCall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+253 other AI receptionists and answering services serve the same trades. KickCall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -11,7 +11,7 @@ What 300 calls a month cost at SignpostAI cannot be worked out from its pages. T
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | Jobber, Zapier |
 | [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) | $1,161 | None of the same |
 | [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) | $1,185 | None of the same |
-| [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Jobber, Zapier, JobNimbus |
+| [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Jobber, Zapier, JobNimbus, QuickBooks |
 | [PATLive](https://aireceptionists.cc/receptionists/patlive) | $1,475 | Jobber |
 
 ## More about SignpostAI
@@ -38,7 +38,7 @@ SignpostAI names 7 trades on its own pages: HVAC contractors, plumbers, electric
 
 ### What are the alternatives to SignpostAI?
 
-213 other AI receptionists and answering services serve the same trades or any small business. SignpostAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+214 other AI receptionists and answering services serve the same trades or any small business. SignpostAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

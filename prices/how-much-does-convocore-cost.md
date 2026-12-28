@@ -26,9 +26,9 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
-| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, Calendly |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Microsoft Outlook, Calendly |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, Calendly, Google Sheets |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Microsoft Outlook, Calendly, Google Sheets |
+| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Calendly, Shopify |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Calendly, Google Calendar, Microsoft Outlook |
 | [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | None of the same |
 
@@ -44,7 +44,7 @@ No. The lowest price of its Business plan is $99 a month, as on a copy of its pr
 
 ### Is Convocore cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Convocore that costs least at that volume comes to $182.04 a month on its published prices. Of the 15 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 10 cost less (the lowest, Retell AI, $63) and 5 cost more. Across every kind of product for the same trades, 53 of 159 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Convocore](https://aireceptionists.cc/receptionists/convocore/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Convocore that costs least at that volume comes to $182.04 a month on its published prices. Of the 15 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 10 cost less (the lowest, Retell AI, $63) and 5 cost more. Across every kind of product for the same trades, 54 of 161 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Convocore](https://aireceptionists.cc/receptionists/convocore/alternatives).
 
 ### Is Convocore or Ask Benny cheaper?
 
@@ -68,7 +68,7 @@ Convocore's own words say it is not for patient information as it is sold: "AI r
 
 ### What does Convocore integrate with?
 
-Convocore says it connects to Google Calendar, Microsoft Outlook, Calendly, HubSpot, Zapier, according to its own pages (read Dec 24, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Convocore says it connects to Google Calendar, Microsoft Outlook, Calendly, HubSpot, Zapier, Google Sheets, Salesforce, Shopify, according to its own pages (read Dec 24, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Convocore for?
 
@@ -76,7 +76,7 @@ Convocore names 18 trades on its own pages: dental offices, medical practices, m
 
 ### What are the alternatives to Convocore?
 
-302 other AI receptionists and answering services serve the same trades or any small business. Convocore alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+303 other AI receptionists and answering services serve the same trades or any small business. Convocore alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -8,7 +8,7 @@ This counts only an AI that answers the business's calls and talks with the call
 
 ## Others that connect to ServiceTitan
 
-59 others say on their own pages that they connect to ServiceTitan, 30 of them directly. The lowest bills on a plan that includes the connection:
+60 others say on their own pages that they connect to ServiceTitan, 31 of them directly. The lowest bills on a plan that includes the connection:
 
 | Receptionist | 100 calls | 300 calls | 600 calls |
 | --- | ---: | ---: | ---: |
@@ -17,9 +17,9 @@ This counts only an AI that answers the business's calls and talks with the call
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $94 | $184 | $319 |
 | [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | $200 | $200 |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $299 | $299 | $299 |
+| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $145 | $345 | $550 |
 | [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) | $139 | $349 | $349 |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $289 | $389 | Not stated |
-| [Call Crew](https://aireceptionists.cc/receptionists/call-crew) | $497 | $497 | $497 |
 
 A bill is the plan plus the extra minutes or calls it would charge, at 3 minutes a call, on the cheapest plan for that month. Taxes and setup fees are not in it. Nobody pays for a place: the order is the bill. All of them, in their own words: [AI receptionists that work with ServiceTitan](ai-receptionist-that-works-with-servicetitan.md).
 

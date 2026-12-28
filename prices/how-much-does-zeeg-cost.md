@@ -32,9 +32,9 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | HubSpot, Pipedrive, Google Calendar, Microsoft Outlook |
-| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, HubSpot, Salesforce |
-| [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | Google Calendar, HubSpot, Salesforce, Zapier |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, Apple Calendar, HubSpot |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Microsoft Outlook, HubSpot, Salesforce |
+| [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $146 | HubSpot, Salesforce, Zapier, Pipedrive |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Zapier, HubSpot, Pipedrive |
 
 ## More about Zeeg
@@ -53,7 +53,7 @@ You cancel in the billing settings of your account, or by email.
 
 ### Is Zeeg cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Zeeg that costs least at that volume comes to $156.50 a month on its published prices. Of the 99 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 22 cost less (the lowest, Caddy, $19.99) and 77 cost more. Across every kind of product for the same trades, 36 of 147 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Zeeg](https://aireceptionists.cc/receptionists/zeeg/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Zeeg that costs least at that volume comes to $156.50 a month on its published prices. Of the 100 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 23 cost less (the lowest, Caddy, $19.99) and 77 cost more. Across every kind of product for the same trades, 37 of 148 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Zeeg](https://aireceptionists.cc/receptionists/zeeg/alternatives).
 
 ### Is Zeeg or AgentZap cheaper?
 
@@ -85,7 +85,7 @@ Zeeg's own pages say it puts the caller through when a call is urgent: "The agen
 
 ### What does Zeeg integrate with?
 
-Zeeg says it connects to Google Calendar, Microsoft Outlook, HubSpot, Pipedrive, Salesforce, Zapier, Webhook / API (call data to your CRM), according to its own pages (read Dec 24, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Zeeg says it connects to Google Calendar, Microsoft Outlook, HubSpot, Pipedrive, Salesforce, Zapier, Webhook / API (call data to your CRM), Apple Calendar, Slack, according to its own pages (read Dec 24, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Zeeg for?
 
@@ -93,7 +93,7 @@ Zeeg names 10 trades on its own pages: dental offices, medical practices, electr
 
 ### What are the alternatives to Zeeg?
 
-273 other AI receptionists and answering services serve the same trades or any small business. Zeeg alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+274 other AI receptionists and answering services serve the same trades or any small business. Zeeg alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

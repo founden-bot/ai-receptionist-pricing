@@ -19,8 +19,8 @@ What 300 calls a month cost at Peerlogic cannot be worked out from its pages. Th
 | --- | ---: | --- |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Dentrix, Open Dental |
 | [Dentina](https://aireceptionists.cc/receptionists/dentina) | $299 | Open Dental, Dentrix, Eaglesoft, Denticon |
+| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | Denticon, Dentrix, Eaglesoft, Open Dental |
 | [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) | $350 | Open Dental, Eaglesoft, Dentrix |
-| [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Dentrix, Eaglesoft, Open Dental |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Dentrix, Eaglesoft, Open Dental, Denticon |
 
 ## More about Peerlogic
@@ -47,7 +47,7 @@ Peerlogic names 2 trades on its own pages: dental offices and veterinary clinics
 
 ### What are the alternatives to Peerlogic?
 
-215 other AI receptionists and answering services serve the same trades. Peerlogic alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+216 other AI receptionists and answering services serve the same trades. Peerlogic alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

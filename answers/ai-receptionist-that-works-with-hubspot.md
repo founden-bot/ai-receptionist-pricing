@@ -1,6 +1,6 @@
-# AI receptionists that work with HubSpot: 119 compared by monthly bill (December 2026)
+# AI receptionists that work with HubSpot: 120 compared by monthly bill (December 2026)
 
-**Short answer.** 119 AI receptionists and answering services say on their own pages that they connect to HubSpot, 72 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99), each on a plan that includes the connection. HubSpot sells an AI receptionist of its own, HubSpot customer agent. $0.50 a minute by phone, paid in HubSpot Credits, on a Starter, Professional or Enterprise plan. The same agent that answers chats and emails also takes incoming calls, using your website and customer records.
+**Short answer.** 120 AI receptionists and answering services say on their own pages that they connect to HubSpot, 73 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99), each on a plan that includes the connection. HubSpot sells an AI receptionist of its own, HubSpot customer agent. $0.50 a minute by phone, paid in HubSpot Credits, on a Starter, Professional or Enterprise plan. The same agent that answers chats and emails also takes incoming calls, using your website and customer records.
 
 ## What each says about HubSpot
 
@@ -11,6 +11,7 @@
 | [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | Direct | "HubSpot" ([source](https://globcall.com/ai-receptionist)) |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $99 | Direct | "Logs your calls and chats on the right contact, with the transcript and recording." ([source](https://heyjodie.com/en-us/integrations/hubspot/)) |
 | [Squaretalk](https://aireceptionists.cc/receptionists/squaretalk) | $126 | Direct | "Native Integration with HubSpot CRM" ([source](https://squaretalk.com/pricing/)) |
+| [800.com](https://aireceptionists.cc/receptionists/800-com) | $149 | Direct | "Tools for marketing, sales, and support in one easy-to-use platform." ([source](https://www.800.com/integrations)) |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Direct | "Connect your CRM so every call, text, and chat Rosie handles gets logged on the right customer automatically." ([source](https://heyrosie.com/support/en/articles/16419280-crm-integrations)) |
 | [Zeeg](https://aireceptionists.cc/receptionists/zeeg) | $157 | Direct | "Every call, booking and form lands on the contact, synced with HubSpot, Pipedrive and Salesforce." ([source](https://zeeg.me/en/about-us)) |
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $160 | Direct | "Business: HubSpot and Salesforce integrations" ([source](https://www.quo.com/pricing)) |
@@ -30,9 +31,8 @@
 | [MairyAI](https://aireceptionists.cc/receptionists/mairyai) | $379 | Direct | "The contact, the call outcome and the booking reach HubSpot after the conversation ends." ([source](https://mairyai.com/integrations)) |
 | [LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai) | $400 | Direct | "HubSpot Integration / LegalClerk.ai" ([source](https://legalclerk.ai/integrations/hubspot-ai-legal-answering-workflow-integration)) |
 | [Super](https://aireceptionists.cc/receptionists/super) | $415 | Direct | "Log calls directly into Hubspot and book meetings with Hubspot Meetings" ([source](https://www.hiresuper.com/integrations)) |
-| [Dialbox](https://aireceptionists.cc/receptionists/dialbox) | $416 | Direct | "Imports and pushes contacts and syncs completed call records into HubSpot for staff follow-up." ([source](https://dialbox.ca/integrations)) |
 
-Also: Abby Connect, AgentZap, Aloware, AnswerConnect, AnswerForce, Answering Service Care, AnswerNet, AutomateNexus Voice, Avoca, Bland AI, Botpress Voice, Call Crew, Carly, Clerx, Dialpad, ElevenLabs Agents, Frontivo.io, Hatch, Hazel, Hello Gubby, Intercom Fin Voice, Intermedia Unite, JustCall, KrispCall, LeadTruffle, LEX Reception, Lexidesk, Lindy, Lippy, Lucent, LumiTalk, Phonely, PolyAI, Posh Virtual Receptionists, Retell AI, Rexpt, RingCentral AI Receptionist, smrtPhone, Solvea and Susco Solutions and 54 more.
+Also: Abby Connect, AgentZap, Aloware, AnswerConnect, AnswerForce, Answering Service Care, AnswerNet, AutomateNexus Voice, Avoca, Bland AI, Botpress Voice, Call Crew, Carly, Clerx, Dialbox, Dialpad, ElevenLabs Agents, Frontivo.io, Hatch, Hazel, Hello Gubby, Intercom Fin Voice, Intermedia Unite, JustCall, KrispCall, LeadTruffle, LEX Reception, Lexidesk, Lindy, Lippy, Lucent, LumiTalk, Phonely, PolyAI, Posh Virtual Receptionists, Retell AI, Rexpt, RingCentral AI Receptionist, smrtPhone and Solvea and 55 more.
 
 ## Before you pay
 

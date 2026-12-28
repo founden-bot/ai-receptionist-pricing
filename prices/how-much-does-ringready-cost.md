@@ -42,7 +42,7 @@ Its plans changed. Its $39 plan has not moved. The larger Growth plan was added 
 
 ### Is RingReady cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of RingReady that costs least at that volume comes to $39 a month on its published prices. Of the 112 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Caddy, $19.99) and 111 cost more. Across every kind of product for the same trades, 1 of 163 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than RingReady](https://aireceptionists.cc/receptionists/ringready/alternatives).
+At 300 calls a month of about 3 minutes, the plan of RingReady that costs least at that volume comes to $39 a month on its published prices. Of the 113 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Caddy, $19.99) and 112 cost more. Across every kind of product for the same trades, 1 of 164 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than RingReady](https://aireceptionists.cc/receptionists/ringready/alternatives).
 
 ### Is RingReady or Frontivo.io cheaper?
 
@@ -78,7 +78,7 @@ RingReady names 41 trades on its own pages: dental offices, medical practices, m
 
 ### What are the alternatives to RingReady?
 
-301 other AI receptionists and answering services serve the same trades or any small business. RingReady alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+302 other AI receptionists and answering services serve the same trades or any small business. RingReady alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

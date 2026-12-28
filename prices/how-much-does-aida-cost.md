@@ -49,7 +49,7 @@ Yes. Its lowest price was $350 a month (unlimited) on Dec 24, 2026 and is $450 a
 
 ### Is Aida cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Aida that costs least at that volume comes to $450 a month on its published prices. Of the 91 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 77 cost less (the lowest, Caddy, $19.99) 1 the same, and 13 cost more. Across every kind of product for the same trades, 111 of 138 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Aida](https://aireceptionists.cc/receptionists/aida/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Aida that costs least at that volume comes to $450 a month on its published prices. Of the 92 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 78 cost less (the lowest, Caddy, $19.99) 1 the same, and 13 cost more. Across every kind of product for the same trades, 112 of 139 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Aida](https://aireceptionists.cc/receptionists/aida/alternatives).
 
 ### Is Aida or AgentZap cheaper?
 
@@ -81,7 +81,7 @@ Aida names 4 trades on its own pages: dental offices, medical practices, med spa
 
 ### What are the alternatives to Aida?
 
-240 other AI receptionists and answering services serve the same trades. Aida alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+241 other AI receptionists and answering services serve the same trades. Aida alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

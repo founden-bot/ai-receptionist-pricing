@@ -1,6 +1,6 @@
 # What is cheaper than My AI Front Desk? Alternatives by real monthly bill (December 2026)
 
-**Short answer.** 300 calls a month cost $264 at My AI Front Desk. 73 AI receptionists cost less for the same month, the lowest being [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40).
+**Short answer.** 300 calls a month cost $264 at My AI Front Desk. 75 AI receptionists cost less for the same month, the lowest being [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40).
 
 ## The closest ones that cost less
 
@@ -12,8 +12,8 @@ The 10 that connect directly to the most of the same software as My AI Front Des
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | $49 | $49 | HubSpot, Pipedrive, GoHighLevel, Google Calendar |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $30 | $50 | $281 | Google Calendar, Microsoft Outlook, Cal.com, HubSpot |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | $90 | $90 | Google Calendar, Microsoft Outlook, Cal.com, HubSpot |
-| [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $68 | $146 | $218 | HubSpot, Zapier, GoHighLevel, Pipedrive |
-| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | $149 | $299 | Google Calendar, Zapier, HubSpot, GoHighLevel |
+| [800.com](https://aireceptionists.cc/receptionists/800-com) | $89 | $149 | $629 | Google Calendar, Microsoft Outlook, Zapier, Slack |
+| [Zeeg](https://aireceptionists.cc/receptionists/zeeg) | $72 | $157 | $302 | Google Calendar, Microsoft Outlook, HubSpot, Pipedrive |
 | [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $60 | $180 | $360 | Google Calendar, Microsoft Outlook, Cal.com, HubSpot |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | $199 | $199 | Google Calendar, HubSpot, Zapier, Microsoft Outlook |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $67 | $199 | $399 | Google Calendar, EZLynx, Buildium, Pipedrive |

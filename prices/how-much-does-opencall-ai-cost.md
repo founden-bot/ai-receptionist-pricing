@@ -9,10 +9,10 @@ What 300 calls a month cost at OpenCall.ai cannot be worked out from its pages. 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Dentrix, Open Dental, athenahealth, eClinicalWorks |
+| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | athenahealth, Denticon, Dentrix Ascend, Dentrix |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Dentrix, Dentrix Ascend, Eaglesoft, Open Dental |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Open Dental, ModMed, eClinicalWorks, Zendesk |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Dentrix, Eaglesoft, Open Dental, Denticon |
-| [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $679 | ModMed, eClinicalWorks, athenahealth, NextGen |
 
 ## More about OpenCall.ai
 
@@ -42,7 +42,7 @@ OpenCall.ai names 4 trades on its own pages: dental offices, medical practices, 
 
 ### What are the alternatives to OpenCall.ai?
 
-230 other AI receptionists and answering services serve the same trades. OpenCall.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+231 other AI receptionists and answering services serve the same trades. OpenCall.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

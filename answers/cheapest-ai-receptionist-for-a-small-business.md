@@ -1,6 +1,6 @@
 # What is the cheapest AI receptionist for a small business? (December 2026)
 
-**Short answer.** It depends on your calls, because the lowest starting price is seldom the lowest bill. For 100 calls a month of 3 minutes the lowest bills are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($30) and [Balaay](https://aireceptionists.cc/receptionists/balaay) ($37). For 300 calls they are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39*) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40*), where the middle of 144 published bills is $257.
+**Short answer.** It depends on your calls, because the lowest starting price is seldom the lowest bill. For 100 calls a month of 3 minutes the lowest bills are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($30) and [Balaay](https://aireceptionists.cc/receptionists/balaay) ($37). For 300 calls they are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39*) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40*), where the middle of 146 published bills is $253.
 
 ## The five lowest bills by number of calls
 
@@ -17,12 +17,12 @@ A price marked * is of a plan that prints no number of calls it stops at; its te
 
 | The plan | Lowest at 300 calls a month | To choose from |
 | --- | --- | ---: |
-| Prints how much use is included | [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20) | 100 |
-| Books the appointment | [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20) | 108 |
-| Puts urgent calls through to you | [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40*) | 103 |
-| Texts the caller | [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39*) | 96 |
-| Those three on one plan | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50) | 82 |
-| Answers in Spanish | [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39*) | 72 |
+| Prints how much use is included | [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20) | 101 |
+| Books the appointment | [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20) | 109 |
+| Puts urgent calls through to you | [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40*) | 104 |
+| Texts the caller | [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39*) | 97 |
+| Those three on one plan | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50) | 83 |
+| Answers in Spanish | [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39*) | 73 |
 | Signs a HIPAA agreement (BAA) | [Balaay](https://aireceptionists.cc/receptionists/balaay) ($79) | 34 |
 
 ## Why the starting price misleads

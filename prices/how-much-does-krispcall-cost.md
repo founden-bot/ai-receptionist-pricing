@@ -42,7 +42,7 @@ KrispCall's pages say nothing specific about urgent or emergency calls. Ask in t
 
 ### What does KrispCall integrate with?
 
-KrispCall says it connects to HubSpot, Salesforce, Pipedrive, Zapier, Jobber, Clio, Follow Up Boss, Calendly, Acuity Scheduling, SimplyBook.me, GoHighLevel, Zoho CRM and 7 more, according to its own pages (read Dec 17, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+KrispCall says it connects to HubSpot, Salesforce, Pipedrive, Zapier, Jobber, Clio, Follow Up Boss, Calendly, Acuity Scheduling, SimplyBook.me, GoHighLevel, Zoho CRM and 9 more, according to its own pages (read Dec 17, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is KrispCall for?
 
@@ -50,7 +50,7 @@ KrispCall names 8 trades on its own pages: medical practices, home service busin
 
 ### What are the alternatives to KrispCall?
 
-260 other AI receptionists and answering services serve the same trades or any small business. KrispCall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+261 other AI receptionists and answering services serve the same trades or any small business. KrispCall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

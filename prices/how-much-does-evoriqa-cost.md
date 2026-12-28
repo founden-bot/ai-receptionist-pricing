@@ -42,7 +42,7 @@ Evoriqa's lowest published plan, Starter, is $29 a month, or $348 a year. For 30
 
 ### Is Evoriqa cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Evoriqa that costs least at that volume comes to $399 a month on its published prices. Of the 104 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 79 cost less (the lowest, Caddy, $19.99) and 25 cost more. Across every kind of product for the same trades, 113 of 153 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Evoriqa](https://aireceptionists.cc/receptionists/evoriqa/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Evoriqa that costs least at that volume comes to $399 a month on its published prices. Of the 106 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 81 cost less (the lowest, Caddy, $19.99) and 25 cost more. Across every kind of product for the same trades, 115 of 155 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Evoriqa](https://aireceptionists.cc/receptionists/evoriqa/alternatives).
 
 ### Is Evoriqa or Bland AI cheaper?
 
@@ -74,7 +74,7 @@ Evoriqa names 15 trades on its own pages: medical practices, HVAC contractors, p
 
 ### What are the alternatives to Evoriqa?
 
-291 other AI receptionists and answering services serve the same trades or any small business. Evoriqa alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+292 other AI receptionists and answering services serve the same trades or any small business. Evoriqa alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

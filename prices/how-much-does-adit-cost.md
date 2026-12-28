@@ -8,8 +8,8 @@ What 300 calls a month cost at Adit cannot be worked out from its pages. The 5 t
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Dentrix, Open Dental, Curve Dental |
 | [Dentina](https://aireceptionists.cc/receptionists/dentina) | $299 | Open Dental, Dentrix, Dentrix Ascend, Eaglesoft |
+| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | Carestream Dental, Cloud 9, Curve Dental, Denticon |
 | [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) | $350 | Dentrix Ascend, Cloud 9, Open Dental, Eaglesoft |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Dentrix, Dentrix Ascend, Eaglesoft, Open Dental |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Dentrix, Eaglesoft, Open Dental, Curve Dental |
@@ -50,7 +50,7 @@ Adit names 3 trades on its own pages: dental offices, chiropractors and optometr
 
 ### What are the alternatives to Adit?
 
-215 other AI receptionists and answering services serve the same trades. Adit alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+216 other AI receptionists and answering services serve the same trades. Adit alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -10,7 +10,7 @@ What 300 calls a month cost at Prosper AI cannot be worked out from its pages. T
 | --- | ---: | --- |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | athenahealth, eClinicalWorks, ModMed |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | athenahealth, eClinicalWorks, Epic, ModMed |
-| [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | athenahealth, eClinicalWorks, Epic |
+| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | athenahealth, eClinicalWorks, ModMed |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | ModMed, eClinicalWorks, athenahealth, Epic |
 | [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $679 | ModMed, eClinicalWorks, athenahealth |
 
@@ -38,7 +38,7 @@ Prosper AI names 2 trades on its own pages: medical practices and optometrists.
 
 ### What are the alternatives to Prosper AI?
 
-216 other AI receptionists and answering services serve the same trades. Prosper AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+217 other AI receptionists and answering services serve the same trades. Prosper AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

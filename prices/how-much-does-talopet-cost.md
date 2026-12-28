@@ -51,7 +51,7 @@ Talopet names one trade on its own pages: pet groomers.
 
 ### What are the alternatives to Talopet?
 
-186 other AI receptionists and answering services serve the same trades. Talopet alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+187 other AI receptionists and answering services serve the same trades. Talopet alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

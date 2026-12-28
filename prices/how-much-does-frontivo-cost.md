@@ -56,7 +56,7 @@ In the US and Canada your number works seconds after you subscribe. Most other c
 
 ### Is Frontivo.io cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Frontivo.io that costs least at that volume comes to $409 a month on its published prices. Of the 116 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 89 cost less (the lowest, Caddy, $19.99) and 27 cost more. Across every kind of product for the same trades, 126 of 169 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Frontivo.io](https://aireceptionists.cc/receptionists/frontivo/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Frontivo.io that costs least at that volume comes to $409 a month on its published prices. Of the 118 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 91 cost less (the lowest, Caddy, $19.99) and 27 cost more. Across every kind of product for the same trades, 128 of 171 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Frontivo.io](https://aireceptionists.cc/receptionists/frontivo/alternatives).
 
 ### Is Frontivo.io or Ask Benny cheaper?
 
@@ -96,7 +96,7 @@ Frontivo.io names 45 trades on its own pages: dental offices, medical practices,
 
 ### What are the alternatives to Frontivo.io?
 
-321 other AI receptionists and answering services serve the same trades or any small business. Frontivo.io alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+322 other AI receptionists and answering services serve the same trades or any small business. Frontivo.io alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

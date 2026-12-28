@@ -1,6 +1,6 @@
-# AI receptionists that work with Close: 18 compared by monthly bill (December 2026)
+# AI receptionists that work with Close: 19 compared by monthly bill (December 2026)
 
-**Short answer.** 18 AI receptionists and answering services say on their own pages that they connect to Close, 15 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Bigly Sales](https://aireceptionists.cc/receptionists/bigly-sales) ($179) and [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199), each on a plan that includes the connection.
+**Short answer.** 19 AI receptionists and answering services say on their own pages that they connect to Close, 16 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Bigly Sales](https://aireceptionists.cc/receptionists/bigly-sales) ($179) and [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199), each on a plan that includes the connection.
 
 ## What each says about Close
 
@@ -12,6 +12,7 @@
 | [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | Direct | "Close.com" ([source](https://www.futurocorp.com/about/futuro-agent-tools-and-integrations)) |
 | [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) | $239 | Direct | "Connect Close CRM for seamless calls and SMS. Sync data, track performance, and boost sales efficiency." ([source](https://www.cloudtalk.io/integrations/)) |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Direct | "Inside sales teams use it with NEXT and XBert AI to find leads, log calls, check busy times, and create follow-up tasks." ([source](https://www.nextiva.com/integrations)) |
+| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | Direct | "When a call comes in, your AI agent instantly references your Close records, recognizing exactly who is calling before the conversation even starts." ([source](https://www.callrail.com/integrations/close)) |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Direct | "ZC Zoho CRM C Copper C Close F Freshsales" ([source](https://buzzwisely.com/integrations)) |
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | Direct | "Smith.ai Integrates with Close CRM" ([source](https://smith.ai/integrates-with/close-crm)) |
 | [Intercom Fin Voice](https://aireceptionists.cc/receptionists/intercom) | $598 | Direct | "Close Operator and Copilot connect to Close with each teammate's own access." ([source](https://www.intercom.com/integrations)) |

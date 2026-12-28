@@ -1,6 +1,6 @@
 # Best AI receptionist for real estate agents: real monthly bills compared (December 2026)
 
-**Short answer.** 112 AI receptionists and answering services say on their own pages that they serve real estate agents. For 300 calls a month, the lowest bills are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Clara](https://aireceptionists.cc/receptionists/clara) ($40). If your bookings live in Follow Up Boss, start with the ones that connect to it directly: [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, ElevenLabs Agents scored 98, VoiceFleet scored 95 and Reception scored 88 of 100.
+**Short answer.** 113 AI receptionists and answering services say on their own pages that they serve real estate agents. For 300 calls a month, the lowest bills are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Clara](https://aireceptionists.cc/receptionists/clara) ($40). If your bookings live in Follow Up Boss, start with the ones that connect to it directly: [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, ElevenLabs Agents scored 98, VoiceFleet scored 95 and Reception scored 88 of 100.
 
 Real estate calls are buyers asking about a listing, sellers asking for a valuation, and showing requests, often in the evening and at weekends. A lead that waits for a call back has often called another agent.
 
@@ -22,9 +22,9 @@ Real estate calls are buyers asking about a listing, sellers asking for a valuat
 | [Squaretalk](https://aireceptionists.cc/receptionists/squaretalk) | $42 | $126 | $252 | Yes | HubSpot, Salesforce |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $120 | $144 | $234 | Yes | HubSpot |
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $68 | $146 | $218 | Yes | HubSpot, Salesforce |
-| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | $149 | $299 | Yes | Follow Up Boss, HubSpot, Google Calendar |
+| [800.com](https://aireceptionists.cc/receptionists/800-com) | $89 | $149 | $629 | Yes | HubSpot, Salesforce, Google Calendar |
 
-65 more have a published price. 32 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/real-estate](https://aireceptionists.cc/for/real-estate).
+66 more have a published price. 32 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/real-estate](https://aireceptionists.cc/for/real-estate).
 
 ## By the software you already use
 
@@ -32,9 +32,9 @@ The bill for 300 calls a month on the cheapest plan with that connection, direct
 
 - **Follow Up Boss:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149) and [Bigly Sales](https://aireceptionists.cc/receptionists/bigly-sales) ($179), and 5 more.
 - **kvCORE:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), and 2 more.
-- **HubSpot:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($99), and 34 more.
-- **Salesforce:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Squaretalk](https://aireceptionists.cc/receptionists/squaretalk) ($126) and [Zeeg](https://aireceptionists.cc/receptionists/zeeg) ($157), and 20 more.
-- **Google Calendar:** [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), and 72 more.
+- **HubSpot:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($99), and 35 more.
+- **Salesforce:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Squaretalk](https://aireceptionists.cc/receptionists/squaretalk) ($126) and [800.com](https://aireceptionists.cc/receptionists/800-com) ($149), and 22 more.
+- **Google Calendar:** [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), and 73 more.
 
 ## What to ask before you sign
 

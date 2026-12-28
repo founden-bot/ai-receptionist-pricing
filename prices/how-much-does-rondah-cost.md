@@ -18,8 +18,8 @@ What 300 calls a month cost at Rondah cannot be worked out from its pages. The 5
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Dentrix, Open Dental, Curve Dental, athenahealth |
 | [Dentina](https://aireceptionists.cc/receptionists/dentina) | $299 | Open Dental, Dentrix, Dentrix Ascend, Eaglesoft |
+| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | athenahealth, Carestream Dental, Cloud 9, Curve Dental |
 | [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) | $350 | Dentrix Ascend, CareStack, Cloud 9, Open Dental |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Dentrix, Dentrix Ascend, Eaglesoft, Open Dental |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Dentrix, Eaglesoft, Open Dental, Curve Dental |
@@ -52,7 +52,7 @@ Rondah names one trade on its own pages: dental offices.
 
 ### What are the alternatives to Rondah?
 
-210 other AI receptionists and answering services serve the same trades. Rondah alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+211 other AI receptionists and answering services serve the same trades. Rondah alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

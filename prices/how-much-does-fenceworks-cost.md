@@ -27,10 +27,10 @@ What 300 calls a month cost at FenceWorks cannot be worked out from its pages. T
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, QuickBooks |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Google Calendar |
 | [While You Work](https://aireceptionists.cc/receptionists/while-you-work) | $165 | Google Calendar |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | Google Calendar |
-| [QuickVOC](https://aireceptionists.cc/receptionists/quickvoc) | $299 | Google Calendar, QuickBooks |
 
 ## More about FenceWorks
 
@@ -60,7 +60,7 @@ FenceWorks names one trade on its own pages: fence companies.
 
 ### What are the alternatives to FenceWorks?
 
-185 other AI receptionists and answering services serve the same trades. FenceWorks alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+186 other AI receptionists and answering services serve the same trades. FenceWorks alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 
