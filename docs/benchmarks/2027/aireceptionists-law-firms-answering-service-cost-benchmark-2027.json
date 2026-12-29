@@ -15,29 +15,29 @@
     ]
   },
   "phrase": "law firm answering service",
-  "generatedOn": "2026-12-28",
+  "generatedOn": "2026-12-29",
   "readSpan": {
     "first": "2026-11-30",
-    "last": "2026-12-28"
+    "last": "2026-12-29"
   },
   "minutesPerCall": 3,
   "clinic": false,
   "baaCount": null,
-  "servingCount": 177,
-  "namedCount": 116,
+  "servingCount": 178,
+  "namedCount": 117,
   "groups": [
     {
       "key": "ai",
       "label": "AI receptionists",
       "short": "AI receptionist",
       "basis": "named",
-      "count": 71,
-      "servingCount": 120,
-      "namedCount": 71,
+      "count": 72,
+      "servingCount": 121,
+      "namedCount": 72,
       "at": [
         {
           "calls": 100,
-          "priced": 53,
+          "priced": 55,
           "median": 99,
           "perCall": 0.99,
           "lowest": [
@@ -63,7 +63,7 @@
         },
         {
           "calls": 300,
-          "priced": 52,
+          "priced": 53,
           "median": 199,
           "perCall": 0.66,
           "lowest": [
@@ -89,9 +89,9 @@
         },
         {
           "calls": 1000,
-          "priced": 43,
-          "median": 553,
-          "perCall": 0.55,
+          "priced": 44,
+          "median": 566,
+          "perCall": 0.57,
           "lowest": [
             {
               "slug": "ringready",
@@ -387,38 +387,38 @@
   "features": [
     {
       "label": "State they book appointments",
-      "n": 66,
-      "of": 71,
+      "n": 67,
+      "of": 72,
       "pct": 93
     },
     {
       "label": "State they transfer a caller to a person live",
-      "n": 62,
-      "of": 71,
-      "pct": 87
+      "n": 63,
+      "of": 72,
+      "pct": 88
     },
     {
       "label": "State they text the caller",
-      "n": 63,
-      "of": 71,
+      "n": 64,
+      "of": 72,
       "pct": 89
     },
     {
       "label": "Let you keep your current number",
-      "n": 55,
-      "of": 71,
-      "pct": 77
+      "n": 57,
+      "of": 72,
+      "pct": 79
     },
     {
       "label": "Offer a free trial",
-      "n": 46,
-      "of": 71,
+      "n": 47,
+      "of": 72,
       "pct": 65
     },
     {
       "label": "State no setup fee",
       "n": 33,
-      "of": 71,
+      "of": 72,
       "pct": 46
     }
   ],
@@ -426,17 +426,17 @@
     {
       "slug": "clio",
       "name": "Clio",
-      "vendors": 44
+      "vendors": 45
     },
     {
       "slug": "lawmatics",
       "name": "Lawmatics",
-      "vendors": 24
+      "vendors": 25
     },
     {
       "slug": "mycase",
       "name": "MyCase",
-      "vendors": 21
+      "vendors": 22
     },
     {
       "slug": "practicepanther",
@@ -444,13 +444,13 @@
       "vendors": 18
     },
     {
-      "slug": "filevine",
-      "name": "Filevine",
-      "vendors": 15
-    },
-    {
       "slug": "smokeball",
       "name": "Smokeball",
+      "vendors": 16
+    },
+    {
+      "slug": "filevine",
+      "name": "Filevine",
       "vendors": 15
     },
     {
@@ -466,13 +466,13 @@
   ],
   "emergency": {
     "call": "a family calling about an arrest at 2am",
-    "read": 90,
+    "read": 91,
     "silent": 14,
     "counts": [
       {
         "action": "transfer",
         "label": "Puts the caller through",
-        "n": 51
+        "n": 52
       },
       {
         "action": "dispatch",
@@ -495,7 +495,7 @@
         "n": 2
       }
     ],
-    "checked": "2026-12-22",
+    "checked": "2026-12-28",
     "page": "/emergency-calls/law-firms"
   },
   "cheapestNamed": [
@@ -973,9 +973,9 @@
     "At 300 calls a month (about 900 minutes), the median AI receptionist that names law firms on its own pages costs $199 ($0.66 a call); the median live answering service that names law firms on its own pages costs $1,185 ($3.95 a call), 6.0 times as much.",
     "AI receptionists backed by human receptionists sit between the two: a median of $515 at 300 calls (6 priced).",
     "The lowest AI receptionist prices at 300 calls among those naming law firms: RingReady $39, Answering Machine $40, Clara $40.",
-    "93% of the 71 AI receptionists naming law firms state they book appointments, and 87% state they can put a caller through to a person live.",
-    "The systems the trade books into that the most services state they connect to: Clio (44), Lawmatics (24), MyCase (21).",
-    "For a family calling about an arrest at 2am, 51 of the 90 services whose pages we read on urgent calls say they put the caller through to a person; 14 say nothing specific about urgent calls.",
+    "93% of the 72 AI receptionists naming law firms state they book appointments, and 88% state they can put a caller through to a person live.",
+    "The systems the trade books into that the most services state they connect to: Clio (45), Lawmatics (25), MyCase (22).",
+    "For a family calling about an arrest at 2am, 52 of the 91 services whose pages we read on urgent calls say they put the caller through to a person; 14 say nothing specific about urgent calls.",
     "With the calculator's starting assumptions (a $2,500 retained legal matter, 8 missed calls a week), missed calls carry about $17,500 a month; the median AI receptionist at 300 calls costs less than one retained legal matter a month."
   ]
 }

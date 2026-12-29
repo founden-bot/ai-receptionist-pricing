@@ -15,29 +15,29 @@
     ]
   },
   "phrase": "HVAC answering service",
-  "generatedOn": "2026-12-28",
+  "generatedOn": "2026-12-29",
   "readSpan": {
     "first": "2026-11-30",
-    "last": "2026-12-28"
+    "last": "2026-12-29"
   },
   "minutesPerCall": 3,
   "clinic": false,
   "baaCount": null,
-  "servingCount": 189,
-  "namedCount": 124,
+  "servingCount": 190,
+  "namedCount": 125,
   "groups": [
     {
       "key": "ai",
       "label": "AI receptionists",
       "short": "AI receptionist",
       "basis": "named",
-      "count": 79,
-      "servingCount": 125,
-      "namedCount": 79,
+      "count": 81,
+      "servingCount": 127,
+      "namedCount": 81,
       "at": [
         {
           "calls": 100,
-          "priced": 67,
+          "priced": 69,
           "median": 124,
           "perCall": 1.24,
           "lowest": [
@@ -63,9 +63,9 @@
         },
         {
           "calls": 300,
-          "priced": 66,
-          "median": 261.5,
-          "perCall": 0.87,
+          "priced": 67,
+          "median": 259,
+          "perCall": 0.86,
           "lowest": [
             {
               "slug": "ringready",
@@ -89,7 +89,7 @@
         },
         {
           "calls": 1000,
-          "priced": 54,
+          "priced": 55,
           "median": 639,
           "perCall": 0.64,
           "lowest": [
@@ -120,9 +120,9 @@
       "label": "AI + human receptionist services",
       "short": "AI + human",
       "basis": "named",
-      "count": 12,
-      "servingCount": 14,
-      "namedCount": 12,
+      "count": 11,
+      "servingCount": 13,
+      "namedCount": 11,
       "at": [
         {
           "calls": 100,
@@ -383,43 +383,43 @@
       ]
     }
   ],
-  "ratio300": 5.09,
+  "ratio300": 5.14,
   "features": [
     {
       "label": "State they book appointments",
-      "n": 77,
-      "of": 79,
-      "pct": 97
+      "n": 79,
+      "of": 81,
+      "pct": 98
     },
     {
       "label": "State they transfer a caller to a person live",
-      "n": 70,
-      "of": 79,
+      "n": 72,
+      "of": 81,
       "pct": 89
     },
     {
       "label": "State they text the caller",
-      "n": 72,
-      "of": 79,
+      "n": 74,
+      "of": 81,
       "pct": 91
     },
     {
       "label": "Let you keep your current number",
-      "n": 67,
-      "of": 79,
-      "pct": 85
+      "n": 68,
+      "of": 81,
+      "pct": 84
     },
     {
       "label": "Offer a free trial",
       "n": 55,
-      "of": 79,
-      "pct": 70
+      "of": 81,
+      "pct": 68
     },
     {
       "label": "State no setup fee",
       "n": 38,
-      "of": 79,
-      "pct": 48
+      "of": 81,
+      "pct": 47
     }
   ],
   "systems": [
@@ -431,17 +431,17 @@
     {
       "slug": "servicetitan",
       "name": "ServiceTitan",
-      "vendors": 58
+      "vendors": 59
     },
     {
       "slug": "housecall-pro",
       "name": "Housecall Pro",
-      "vendors": 54
+      "vendors": 55
     },
     {
       "slug": "workiz",
       "name": "Workiz",
-      "vendors": 20
+      "vendors": 21
     },
     {
       "slug": "service-fusion",
@@ -466,13 +466,13 @@
   ],
   "emergency": {
     "call": "a no-heat call at 2am in January",
-    "read": 97,
+    "read": 98,
     "silent": 14,
     "counts": [
       {
         "action": "transfer",
         "label": "Puts the caller through",
-        "n": 55
+        "n": 56
       },
       {
         "action": "dispatch",
@@ -495,7 +495,7 @@
         "n": 2
       }
     ],
-    "checked": "2026-12-22",
+    "checked": "2026-12-28",
     "page": "/emergency-calls/hvac"
   },
   "cheapestNamed": [
@@ -914,11 +914,6 @@
       "kind": "AI + human receptionists"
     },
     {
-      "slug": "schedulebot",
-      "name": "ScheduleBot",
-      "kind": "AI + human receptionists"
-    },
-    {
       "slug": "answerfirst",
       "name": "AnswerFirst",
       "kind": "Live answering service"
@@ -962,7 +957,7 @@
     "avgTicketUsd": 600,
     "bookedPerMonth": 18.2,
     "atRiskUsd": 10920,
-    "aiCoversIn": 0.44,
+    "aiCoversIn": 0.43,
     "liveCoversIn": 2.22,
     "whyCallsMiss": "Peak summer and winter heat/AC outages flood one office line at once; callers with a broken furnace rarely leave a voicemail.",
     "calculator": "/missed-call-calculator/hvac"
@@ -970,12 +965,12 @@
   "doi": "10.5281/zenodo.24715553",
   "page": "/for/hvac",
   "findings": [
-    "At 300 calls a month (about 900 minutes), the median AI receptionist that names HVAC contractors on its own pages costs $262 ($0.87 a call); the median live answering service that names HVAC contractors on its own pages costs $1,330 ($4.43 a call), 5.1 times as much.",
+    "At 300 calls a month (about 900 minutes), the median AI receptionist that names HVAC contractors on its own pages costs $259 ($0.86 a call); the median live answering service that names HVAC contractors on its own pages costs $1,330 ($4.43 a call), 5.1 times as much.",
     "AI receptionists backed by human receptionists sit between the two: a median of $515 at 300 calls (6 priced).",
     "The lowest AI receptionist prices at 300 calls among those naming HVAC contractors: RingReady $39, Clara $40, Jodie $49.",
-    "97% of the 79 AI receptionists naming HVAC contractors state they book appointments, and 89% state they can put a caller through to a person live.",
-    "The systems the trade books into that the most services state they connect to: Jobber (61), ServiceTitan (58), Housecall Pro (54).",
-    "For a no-heat call at 2am in January, 55 of the 97 services whose pages we read on urgent calls say they put the caller through to a person; 14 say nothing specific about urgent calls.",
+    "98% of the 81 AI receptionists naming HVAC contractors state they book appointments, and 89% state they can put a caller through to a person live.",
+    "The systems the trade books into that the most services state they connect to: Jobber (61), ServiceTitan (59), Housecall Pro (55).",
+    "For a no-heat call at 2am in January, 56 of the 98 services whose pages we read on urgent calls say they put the caller through to a person; 14 say nothing specific about urgent calls.",
     "With the calculator's starting assumptions (a $600 HVAC service call, 12 missed calls a week), missed calls carry about $10,920 a month; the median AI receptionist at 300 calls costs less than one HVAC service call a month."
   ]
 }

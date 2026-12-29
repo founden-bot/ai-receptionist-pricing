@@ -15,15 +15,15 @@
     ]
   },
   "phrase": "salon answering service",
-  "generatedOn": "2026-12-28",
+  "generatedOn": "2026-12-29",
   "readSpan": {
     "first": "2026-11-30",
-    "last": "2026-12-28"
+    "last": "2026-12-29"
   },
   "minutesPerCall": 3,
   "clinic": false,
   "baaCount": null,
-  "servingCount": 175,
+  "servingCount": 176,
   "namedCount": 87,
   "groups": [
     {
@@ -32,14 +32,14 @@
       "short": "AI receptionist",
       "basis": "named",
       "count": 65,
-      "servingCount": 118,
+      "servingCount": 119,
       "namedCount": 65,
       "at": [
         {
           "calls": 100,
-          "priced": 56,
-          "median": 117.62,
-          "perCall": 1.18,
+          "priced": 57,
+          "median": 119,
+          "perCall": 1.19,
           "lowest": [
             {
               "slug": "skipcalls",
@@ -411,9 +411,9 @@
     },
     {
       "label": "Offer a free trial",
-      "n": 50,
+      "n": 49,
       "of": 65,
-      "pct": 77
+      "pct": 75
     },
     {
       "label": "State no setup fee",

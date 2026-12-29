@@ -15,29 +15,29 @@
     ]
   },
   "phrase": "property management company answering service",
-  "generatedOn": "2026-12-28",
+  "generatedOn": "2026-12-29",
   "readSpan": {
     "first": "2026-11-30",
-    "last": "2026-12-28"
+    "last": "2026-12-29"
   },
   "minutesPerCall": 3,
   "clinic": false,
   "baaCount": null,
-  "servingCount": 172,
-  "namedCount": 81,
+  "servingCount": 173,
+  "namedCount": 82,
   "groups": [
     {
       "key": "ai",
       "label": "AI receptionists",
       "short": "AI receptionist",
       "basis": "named",
-      "count": 54,
-      "servingCount": 118,
-      "namedCount": 54,
+      "count": 55,
+      "servingCount": 119,
+      "namedCount": 55,
       "at": [
         {
           "calls": 100,
-          "priced": 43,
+          "priced": 45,
           "median": 116.24,
           "perCall": 1.16,
           "lowest": [
@@ -63,8 +63,8 @@
         },
         {
           "calls": 300,
-          "priced": 43,
-          "median": 200,
+          "priced": 44,
+          "median": 199.5,
           "perCall": 0.67,
           "lowest": [
             {
@@ -89,7 +89,7 @@
         },
         {
           "calls": 1000,
-          "priced": 34,
+          "priced": 35,
           "median": 579,
           "perCall": 0.58,
           "lowest": [
@@ -383,43 +383,43 @@
       ]
     }
   ],
-  "ratio300": 5.93,
+  "ratio300": 5.94,
   "features": [
     {
       "label": "State they book appointments",
-      "n": 53,
-      "of": 54,
+      "n": 54,
+      "of": 55,
       "pct": 98
     },
     {
       "label": "State they transfer a caller to a person live",
-      "n": 46,
-      "of": 54,
+      "n": 47,
+      "of": 55,
       "pct": 85
     },
     {
       "label": "State they text the caller",
-      "n": 52,
-      "of": 54,
+      "n": 53,
+      "of": 55,
       "pct": 96
     },
     {
       "label": "Let you keep your current number",
-      "n": 42,
-      "of": 54,
-      "pct": 78
+      "n": 44,
+      "of": 55,
+      "pct": 80
     },
     {
       "label": "Offer a free trial",
-      "n": 35,
-      "of": 54,
-      "pct": 65
+      "n": 34,
+      "of": 55,
+      "pct": 62
     },
     {
       "label": "State no setup fee",
       "n": 25,
-      "of": 54,
-      "pct": 46
+      "of": 55,
+      "pct": 45
     }
   ],
   "systems": [
@@ -441,13 +441,13 @@
   ],
   "emergency": {
     "call": "a tenant's leak at 2am",
-    "read": 85,
+    "read": 86,
     "silent": 12,
     "counts": [
       {
         "action": "transfer",
         "label": "Puts the caller through",
-        "n": 48
+        "n": 49
       },
       {
         "action": "dispatch",
@@ -470,7 +470,7 @@
         "n": 2
       }
     ],
-    "checked": "2026-12-22",
+    "checked": "2026-12-28",
     "page": "/emergency-calls/property-management"
   },
   "cheapestNamed": [
@@ -651,20 +651,20 @@
       "checked": "2026-12-27"
     },
     {
-      "slug": "rosie",
-      "name": "Rosie",
+      "slug": "800-com",
+      "name": "800.com",
       "kind": "AI receptionist",
       "namesTrade": true,
       "cost": {
-        "100": 149,
+        "100": 89,
         "300": 149,
-        "1000": null
+        "1000": 1349
       },
-      "plan300": "Scale",
+      "plan300": "AI Grow",
       "trial": "7 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-27"
+      "checked": "2026-12-28"
     }
   ],
   "live": [
@@ -933,9 +933,9 @@
     "At 300 calls a month (about 900 minutes), the median AI receptionist that names property managers on its own pages costs $200 ($0.67 a call); the median live answering service that names property managers on its own pages costs $1,185 ($3.95 a call), 5.9 times as much.",
     "AI receptionists backed by human receptionists sit between the two: a median of $1,348 at 300 calls (3 priced).",
     "The lowest AI receptionist prices at 300 calls among those naming property managers: RingReady $39, Jodie $49, SkipCalls $50.",
-    "98% of the 54 AI receptionists naming property managers state they book appointments, and 85% state they can put a caller through to a person live.",
+    "98% of the 55 AI receptionists naming property managers state they book appointments, and 85% state they can put a caller through to a person live.",
     "The systems the trade books into that the most services state they connect to: Buildium (11), AppFolio (9), Yardi (7).",
-    "For a tenant's leak at 2am, 48 of the 85 services whose pages we read on urgent calls say they put the caller through to a person; 12 say nothing specific about urgent calls.",
+    "For a tenant's leak at 2am, 49 of the 86 services whose pages we read on urgent calls say they put the caller through to a person; 12 say nothing specific about urgent calls.",
     "With the calculator's starting assumptions (a $900 leasing or owner inquiry, 12 missed calls a week), missed calls carry about $11,700 a month; the median AI receptionist at 300 calls costs less than one leasing or owner inquiry a month."
   ]
 }

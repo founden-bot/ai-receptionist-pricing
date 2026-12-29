@@ -15,15 +15,15 @@
     ]
   },
   "phrase": "garage door answering service",
-  "generatedOn": "2026-12-28",
+  "generatedOn": "2026-12-29",
   "readSpan": {
     "first": "2026-11-30",
-    "last": "2026-12-28"
+    "last": "2026-12-29"
   },
   "minutesPerCall": 3,
   "clinic": false,
   "baaCount": null,
-  "servingCount": 188,
+  "servingCount": 189,
   "namedCount": 36,
   "groups": [
     {
@@ -31,15 +31,15 @@
       "label": "AI receptionists",
       "short": "AI receptionist",
       "basis": "named",
-      "count": 29,
-      "servingCount": 124,
-      "namedCount": 29,
+      "count": 30,
+      "servingCount": 126,
+      "namedCount": 30,
       "at": [
         {
           "calls": 100,
-          "priced": 24,
-          "median": 117,
-          "perCall": 1.17,
+          "priced": 25,
+          "median": 135,
+          "perCall": 1.35,
           "lowest": [
             {
               "slug": "skipcalls",
@@ -120,9 +120,9 @@
       "label": "AI + human receptionist services",
       "short": "AI + human",
       "basis": "serving",
-      "count": 14,
-      "servingCount": 14,
-      "namedCount": 3,
+      "count": 13,
+      "servingCount": 13,
+      "namedCount": 2,
       "at": [
         {
           "calls": 100,
@@ -387,39 +387,39 @@
   "features": [
     {
       "label": "State they book appointments",
-      "n": 27,
-      "of": 29,
+      "n": 28,
+      "of": 30,
       "pct": 93
     },
     {
       "label": "State they transfer a caller to a person live",
-      "n": 26,
-      "of": 29,
+      "n": 27,
+      "of": 30,
       "pct": 90
     },
     {
       "label": "State they text the caller",
-      "n": 27,
-      "of": 29,
+      "n": 28,
+      "of": 30,
       "pct": 93
     },
     {
       "label": "Let you keep your current number",
       "n": 28,
-      "of": 29,
-      "pct": 97
+      "of": 30,
+      "pct": 93
     },
     {
       "label": "Offer a free trial",
-      "n": 22,
-      "of": 29,
-      "pct": 76
+      "n": 21,
+      "of": 30,
+      "pct": 70
     },
     {
       "label": "State no setup fee",
       "n": 15,
-      "of": 29,
-      "pct": 52
+      "of": 30,
+      "pct": 50
     }
   ],
   "systems": [
@@ -431,17 +431,17 @@
     {
       "slug": "servicetitan",
       "name": "ServiceTitan",
-      "vendors": 58
+      "vendors": 59
     },
     {
       "slug": "housecall-pro",
       "name": "Housecall Pro",
-      "vendors": 54
+      "vendors": 55
     },
     {
       "slug": "workiz",
       "name": "Workiz",
-      "vendors": 20
+      "vendors": 21
     },
     {
       "slug": "service-fusion",
@@ -456,13 +456,13 @@
   ],
   "emergency": {
     "call": "a door stuck open at 10pm",
-    "read": 97,
+    "read": 98,
     "silent": 14,
     "counts": [
       {
         "action": "transfer",
         "label": "Puts the caller through",
-        "n": 55
+        "n": 56
       },
       {
         "action": "dispatch",
@@ -485,7 +485,7 @@
         "n": 2
       }
     ],
-    "checked": "2026-12-22",
+    "checked": "2026-12-28",
     "page": "/emergency-calls/garage-door"
   },
   "cheapestNamed": [
@@ -644,7 +644,7 @@
         "1000": 550
       },
       "plan300": "Pro",
-      "trial": "14 days free",
+      "trial": null,
       "books": true,
       "liveTransfer": true,
       "checked": "2026-12-27"
@@ -904,11 +904,6 @@
       "kind": "AI + human receptionists"
     },
     {
-      "slug": "schedulebot",
-      "name": "ScheduleBot",
-      "kind": "AI + human receptionists"
-    },
-    {
       "slug": "avoca",
       "name": "Avoca",
       "kind": "AI + human receptionists"
@@ -963,9 +958,9 @@
     "At 300 calls a month (about 900 minutes), the median AI receptionist that names garage door companies on its own pages costs $199 ($0.66 a call); the median live answering service that serves garage door companies costs $1,185 ($3.95 a call), 6.0 times as much.",
     "AI receptionists backed by human receptionists sit between the two: a median of $530 at 300 calls (7 priced).",
     "The lowest AI receptionist prices at 300 calls among those naming garage door companies: RingReady $39, Jodie $49, SkipCalls $50.",
-    "93% of the 29 AI receptionists naming garage door companies state they book appointments, and 90% state they can put a caller through to a person live.",
-    "The systems the trade books into that the most services state they connect to: Jobber (61), ServiceTitan (58), Housecall Pro (54).",
-    "For a door stuck open at 10pm, 55 of the 97 services whose pages we read on urgent calls say they put the caller through to a person; 14 say nothing specific about urgent calls.",
+    "93% of the 30 AI receptionists naming garage door companies state they book appointments, and 90% state they can put a caller through to a person live.",
+    "The systems the trade books into that the most services state they connect to: Jobber (61), ServiceTitan (59), Housecall Pro (55).",
+    "For a door stuck open at 10pm, 56 of the 98 services whose pages we read on urgent calls say they put the caller through to a person; 14 say nothing specific about urgent calls.",
     "With the calculator's starting assumptions (a $450 garage door repair, 10 missed calls a week), missed calls carry about $7,740 a month; the median AI receptionist at 300 calls costs less than one garage door repair a month."
   ]
 }

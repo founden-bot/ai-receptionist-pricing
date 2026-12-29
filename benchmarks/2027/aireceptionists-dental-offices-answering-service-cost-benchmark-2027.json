@@ -15,15 +15,15 @@
     ]
   },
   "phrase": "dental office answering service",
-  "generatedOn": "2026-12-28",
+  "generatedOn": "2026-12-29",
   "readSpan": {
     "first": "2026-11-30",
-    "last": "2026-12-28"
+    "last": "2026-12-29"
   },
   "minutesPerCall": 3,
   "clinic": true,
-  "baaCount": 83,
-  "servingCount": 209,
+  "baaCount": 82,
+  "servingCount": 210,
   "namedCount": 118,
   "groups": [
     {
@@ -32,7 +32,7 @@
       "short": "AI receptionist",
       "basis": "named",
       "count": 41,
-      "servingCount": 54,
+      "servingCount": 53,
       "namedCount": 41,
       "at": [
         {
@@ -399,9 +399,9 @@
     },
     {
       "label": "Offer a free trial",
-      "n": 52,
+      "n": 51,
       "of": 79,
-      "pct": 66
+      "pct": 65
     },
     {
       "label": "State no setup fee",
@@ -420,37 +420,37 @@
     {
       "slug": "dentrix",
       "name": "Dentrix",
-      "vendors": 37
+      "vendors": 38
     },
     {
       "slug": "open-dental",
       "name": "Open Dental",
-      "vendors": 34
+      "vendors": 35
     },
     {
       "slug": "eaglesoft",
       "name": "Eaglesoft",
-      "vendors": 27
+      "vendors": 28
     },
     {
       "slug": "curve-dental",
       "name": "Curve Dental",
-      "vendors": 19
+      "vendors": 20
     },
     {
       "slug": "dentrix-ascend",
       "name": "Dentrix Ascend",
-      "vendors": 17
+      "vendors": 18
     },
     {
       "slug": "denticon",
       "name": "Denticon",
-      "vendors": 17
+      "vendors": 18
     },
     {
       "slug": "cloud-9",
       "name": "Cloud 9",
-      "vendors": 9
+      "vendors": 10
     },
     {
       "slug": "carestack",
@@ -465,7 +465,7 @@
     {
       "slug": "orthotrac",
       "name": "OrthoTrac",
-      "vendors": 5
+      "vendors": 6
     },
     {
       "slug": "weave",
@@ -475,13 +475,13 @@
   ],
   "emergency": {
     "call": "a knocked-out tooth on a Saturday night",
-    "read": 95,
+    "read": 96,
     "silent": 17,
     "counts": [
       {
         "action": "transfer",
         "label": "Puts the caller through",
-        "n": 52
+        "n": 53
       },
       {
         "action": "dispatch",
@@ -504,7 +504,7 @@
         "n": 2
       }
     ],
-    "checked": "2026-12-22",
+    "checked": "2026-12-28",
     "page": "/emergency-calls/dental-offices"
   },
   "cheapestNamed": [
@@ -847,8 +847,8 @@
     "AI receptionists backed by human receptionists sit between the two: a median of $530 at 300 calls (3 priced).",
     "The lowest AI receptionist prices at 300 calls, on a plan with a signed HIPAA agreement (BAA), which a clinic needs before a service may take a patient's call: Balaay $79, AutomateNexus Voice $89, Call Agent AI $144.",
     "94% of the 79 AI receptionists naming dental offices state they book appointments, and 86% state they can put a caller through to a person live. 52% state they sign a HIPAA business associate agreement.",
-    "The systems the trade books into that the most services state they connect to: Dentrix (37), Open Dental (34), Eaglesoft (27).",
-    "For a knocked-out tooth on a Saturday night, 52 of the 95 services whose pages we read on urgent calls say they put the caller through to a person; 17 say nothing specific about urgent calls.",
+    "The systems the trade books into that the most services state they connect to: Dentrix (38), Open Dental (35), Eaglesoft (28).",
+    "For a knocked-out tooth on a Saturday night, 53 of the 96 services whose pages we read on urgent calls say they put the caller through to a person; 17 say nothing specific about urgent calls.",
     "With the calculator's starting assumptions (a $500 new dental patient, 12 missed calls a week), missed calls carry about $10,400 a month; the median AI receptionist at 300 calls costs less than one new dental patient a month."
   ]
 }

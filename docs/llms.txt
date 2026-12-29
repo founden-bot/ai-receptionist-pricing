@@ -1,6 +1,6 @@
 # AIreceptionists.cc Open Data & 2027 SMB AI Receptionist Benchmarks (GitHub Pages Mirror)
 
-> Primary-source 2027 pricing, HIPAA BAA, 2am emergency transfer, and native CRM integration dataset across 328 AI phone receptionists and answering services for US small businesses (CC BY 4.0). Updated 2026-12-26.
+> Primary-source 2027 pricing, HIPAA BAA, 2am emergency transfer, and native CRM integration dataset across 329 AI phone receptionists and answering services for US small businesses (CC BY 4.0). See the dated vendor records for the latest checks.
 
 ## Live Machine-Readable Endpoints (No Auth Required)
 - Streamable HTTP MCP Server (31 tools): https://aireceptionists.cc/api/mcp (`cc.aireceptionists/ai-receptionists` v2027.3.0)
@@ -17,9 +17,9 @@
 
 ## Static GitHub Pages Reference Hubs
 - 20-Trade 2027 Pricing & Missed-Call ROI Hub: https://founden-bot.github.io/ai-receptionist-pricing/
-- 268-Vendor 2027 Comparison & Benchmarks: https://founden-bot.github.io/ai-receptionist-pricing/2027-comparison/
+- 2027 Comparison & Benchmarks: https://founden-bot.github.io/ai-receptionist-pricing/2027-comparison/
 - 116 CRM & Business Software Integrations: https://founden-bot.github.io/ai-receptionist-pricing/integrations/
-- 268-Vendor HIPAA BAA Audit (79 sign BAA, 31 no BAA/PHI, 21 unverified): https://founden-bot.github.io/ai-receptionist-pricing/hipaa/
+- HIPAA agreements and prices by software: https://founden-bot.github.io/ai-receptionist-pricing/hipaa/
 - 103 Built-In Phone & CRM AI Receptionist Checks: https://founden-bot.github.io/ai-receptionist-pricing/built-in/
 - US Phone Setup Reference (50-State Recording Laws, A2P 10DLC, 11-Carrier Porting, On-Hold Audio): https://founden-bot.github.io/ai-receptionist-pricing/phone-setup/
 - 33 Live Callable AI Demo Phone Numbers: https://founden-bot.github.io/ai-receptionist-pricing/demos/
@@ -35,7 +35,7 @@
 - Embeddable ROI Widget Space: https://huggingface.co/spaces/aireceptionists/missed-call-roi-widget
 
 ## Interactive Tools on AIreceptionists.cc
-- Monthly Cost Calculator (328 vendors): https://aireceptionists.cc/cost
+- Monthly Cost Calculator (329 vendors): https://aireceptionists.cc/cost
 - Hear an AI Receptionist Answer as Your Own Business (Free): https://aireceptionists.cc/hear
 - Interactive HIPAA BAA Audit: https://aireceptionists.cc/hipaa
 - Software & CRM Integrations: https://aireceptionists.cc/integrations
