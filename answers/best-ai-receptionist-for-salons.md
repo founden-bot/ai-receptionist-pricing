@@ -4,6 +4,8 @@
 
 Salon and spa calls are bookings, reschedules and price questions, most of them while every stylist or therapist has their hands full. A call that is not answered is often a booking made somewhere else.
 
+Multiple locations? [Compare the group bill with a separate number for each branch](multi-location-ai-receptionist-pricing.md). The prices below cover a single account.
+
 ## What each costs salons and spas
 
 | Receptionist | 100 calls | 300 calls | 600 calls | Names salons and spas? | Connects directly to |
@@ -46,7 +48,7 @@ The bill for 300 calls a month on the cheapest plan with that connection, direct
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-28. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-29. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

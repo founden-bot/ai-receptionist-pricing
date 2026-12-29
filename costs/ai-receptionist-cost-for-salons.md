@@ -88,7 +88,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet) | $99 | $299 | $599 | ask |
 | [Mitra](https://aireceptionists.cc/receptionists/mitra) | at most $90 | at most $300 | at most $300 | ask |
 | [Ringmere](https://aireceptionists.cc/receptionists/ringmere) | $111 | $303 | $495 | $916 |
-| [Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai) | $164 | $314 | $429 | $429 |
+| [Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai) | $179 | $329 | $429 | $429 |
 | [Captivite](https://aireceptionists.cc/receptionists/captivite) | $159 | $339 | $449 | $674 |
 | [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $135 | $349 | $524 | $1,049 |
 | [Callbook](https://aireceptionists.cc/receptionists/callbook) | $149 | $359 | $499 | $899 |

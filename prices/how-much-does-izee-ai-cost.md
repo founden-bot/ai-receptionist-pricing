@@ -43,7 +43,7 @@ iZee AI's lowest published plan, Starter, is $49 a month, or $588 a year. With a
 
 ### Is iZee AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of iZee AI that costs least at that volume comes to $324 a month on its published prices. Of the 101 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 64 cost less (the lowest, Caddy, $19.99) and 37 cost more. Across every kind of product for the same trades, 97 of 152 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than iZee AI](https://aireceptionists.cc/receptionists/izee-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of iZee AI that costs least at that volume comes to $324 a month on its published prices. Of the 101 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 63 cost less (the lowest, Caddy, $19.99) and 38 cost more. Across every kind of product for the same trades, 96 of 152 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than iZee AI](https://aireceptionists.cc/receptionists/izee-ai/alternatives).
 
 ### Is iZee AI or AgentZap cheaper?
 
@@ -55,7 +55,7 @@ At 300 calls a month of about 3 minutes, iZee AI costs less: $324 a month agains
 
 ### Does iZee AI have a free trial?
 
-The pages of iZee AI we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of iZee AI we read do not mention a free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear iZee AI before I buy?
 

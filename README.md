@@ -8,6 +8,7 @@ With an AI receptionist, 300 calls of about 3 minutes cost from $20 a month (Cad
 
 | Your question | Where it is answered |
 |---|---|
+| What if each branch needs its own number? | [Multi-location prices and call routing](answers/multi-location-ai-receptionist-pricing.md) |
 | Which one fits my kind of business, and what would my month cost? | [Best AI receptionist by trade](guides/best-ai-receptionist-by-trade.md) |
 | Which one works with the software I use? | [By program, 145 of them](guides/which-ai-receptionist-works-with-your-software.md) |
 | What do my own calls cost at each one? | [Type your calls: aireceptionists.cc/cost](https://aireceptionists.cc/cost) |
@@ -140,6 +141,8 @@ Of the 125 read for urgent calls, 102 say on their own pages what they do with o
 
 ## How a month is costed
 
+The plans file marks how a provider rounds minutes up in the round_minutes_up column. The value each_call rounds each call to the next whole minute when needed. The value month rounds only the full month. An empty field means we have no special rounding rule on file.
+
 Where `minimum_licenses_in_price` is filled in, both monthly prices already include that many users. The per-license columns give each user's rate. A separate AI bundle may still require a quote. Where calls draw from a credit balance, `approximate_phone_minutes` describes what that balance might buy if spent only on calls. It adds no minutes to the balance. Quoted and estimated totals stay out of the monthly rankings.
 
 For each receptionist plan: its price, plus the stated overage beyond any included minutes or calls, plus the cheapest base plan when the receptionist is sold on top of a phone or software plan. The cheapest plan wins. When the allowance runs out and the vendor states no overage, that month is not computed. A product priced only by the minute costs its minutes at its lowest stated all-in rate. Phone-line and telephony charges a vendor bills separately are listed in `billed_on_top`, not added. The full method: [aireceptionists.cc/methodology](https://aireceptionists.cc/methodology). A calculator for any call volume: [aireceptionists.cc/cost](https://aireceptionists.cc/cost).
@@ -262,6 +265,7 @@ The last column is the 2am test for the trades whose calls include emergencies: 
 - [Which AI phone agent calls back new web and ad leads in seconds, and what does it cost? (2027)](answers/ai-speed-to-lead-callback-cost-and-systems.md)
 - [Which HIPAA-BAA AI receptionists connect to Dentrix, Open Dental or Eaglesoft, and what do they cost? (2027)](answers/dental-ai-receptionists-for-dentrix-open-dental-eaglesoft.md)
 - [Which AI receptionists book jobs into ServiceTitan, Housecall Pro, Jobber or Workiz, and what do they cost? (2027)](answers/ai-receptionists-for-servicetitan-housecall-pro-jobber-workiz.md)
+- [What does an AI receptionist cost for several locations?](answers/multi-location-ai-receptionist-pricing.md)
 
 ### Promo codes, company by company
 
@@ -883,7 +887,7 @@ Each product's plans, what a month costs at your call volume, the trades and sys
 | [YourAtlas (Atlas)](https://aireceptionists.cc/receptionists/youratlas) | AI receptionist | [$99/month](prices/how-much-does-youratlas-cost.md) | 2026-12-27 |
 | [Zanus AI](https://aireceptionists.cc/receptionists/zanus) | AI receptionist | [$99/month](prices/how-much-does-zanus-cost.md) | 2026-12-29 |
 | [Zeeg](https://aireceptionists.cc/receptionists/zeeg) | AI receptionist | [$59/month](prices/how-much-does-zeeg-cost.md) | 2026-12-24 |
-| [Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai) | AI receptionist | [$89/month](prices/how-much-does-booking-pro-ai-cost.md) | 2026-12-27 |
+| [Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai) | AI receptionist | [$179/month](prices/how-much-does-booking-pro-ai-cost.md) | 2026-12-27 |
 | [ZenOp](https://aireceptionists.cc/receptionists/zenop) | AI receptionist | [$150/month](prices/how-much-does-zenop-cost.md) | 2026-12-27 |
 | [Zenoti AI Receptionist](https://aireceptionists.cc/receptionists/zenoti-ai-receptionist) | Built into practice software | [on request](prices/how-much-does-zenoti-ai-receptionist-cost.md) | 2026-11-30 |
 | [Zinng](https://aireceptionists.cc/receptionists/zinng) | AI receptionist | [$49/month](prices/how-much-does-zinng-cost.md) | 2026-12-27 |

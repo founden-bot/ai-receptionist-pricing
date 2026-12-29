@@ -142,8 +142,8 @@ With an AI receptionist, 300 calls of about 3 minutes cost from $20 a month (Cad
 | [RingFoods](https://aireceptionists.cc/receptionists/ringfoods) (for restaurants) | $135 | $300 | $425 | $800 |
 | [Ringmere](https://aireceptionists.cc/receptionists/ringmere) | $111 | $303 | $495 | $916 |
 | [Jobber Receptionist](https://aireceptionists.cc/receptionists/jobber-receptionist) (for home service businesses) | $148 | $306 | $464 | $499 |
-| [Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai) | $164 | $314 | $429 | $429 |
 | [iZee AI](https://aireceptionists.cc/receptionists/izee-ai) | $124 | $324 | $549 | $1,149 |
+| [Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai) | $179 | $329 | $429 | $429 |
 | [Captivite](https://aireceptionists.cc/receptionists/captivite) | $159 | $339 | $449 | $674 |
 | [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $145 | $345 | $545 | $550 |
 | [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $135 | $349 | $524 | $1,049 |

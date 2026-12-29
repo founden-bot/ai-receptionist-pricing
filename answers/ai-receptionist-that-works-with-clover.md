@@ -10,7 +10,7 @@
 | [Yelp Host](https://aireceptionists.cc/receptionists/yelp-host) | $249 | Direct | "whether you use Toast, Square, Clover, or others" ([source](https://blog.yelp.com/news/yelp-host-voice-ai-adds-opentable-reservations-and-takeout-ordering-for-restaurants/)) |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Direct | "Bring Clover items, stock, orders, and customers into NEXT so your team and XBert AI answer product and order questions from the conversation." ([source](https://www.nextiva.com/integrations)) |
 | [RingFoods](https://aireceptionists.cc/receptionists/ringfoods) | $300 | Direct | "Works seamlessly with Square, Clover, Toast, and Lightspeed. ... (Professional & Enterprise plans)" ([source](https://www.ringfoods.com/)) |
-| [Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai) | $314 | Direct | "Which payment providers can we connect? Options include Stripe, Square, Sola and Clover." ([source](https://zendiva.com/product/integrations/)) |
+| [Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai) | $329 | Direct | "Which payment providers can we connect? Options include Stripe, Square, Sola and Clover." ([source](https://zendiva.com/product/integrations/)) |
 | [Maple](https://aireceptionists.cc/receptionists/maple) | $350 | Direct | "Maple Pro takes phone orders into Chowbus, Clover, Genius, Lightspeed, Linga, NCR Aloha, NCR Voyix, Oracle Simphony, OrderCounter, Quantic, Shift4 Dine, Smile, SpotOn, Sq" ([source](https://maple.inc/product)) |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Direct | "T Tock T Toast C Clover L Lightspeed" ([source](https://buzzwisely.com/integrations)) |
 | [Rexpt](https://aireceptionists.cc/receptionists/rexpt) | $435 | Direct | "Integrations with Clover and Square POS allow order handling and stock checks." ([source](https://www.rxpt.ai/pricing)) |
@@ -29,7 +29,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/clover](https
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-28. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-29. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

@@ -36,7 +36,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [EverAnswer](https://aireceptionists.cc/receptionists/everanswer) | $99 | None of the same |
 | [Voka AI](https://aireceptionists.cc/receptionists/voka-ai) | $203 | None of the same |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | None of the same |
-| [Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai) | $314 | None of the same |
+| [Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai) | $329 | None of the same |
 
 ## More about Mangomint Mira
 
@@ -58,7 +58,7 @@ At 300 calls a month of about 3 minutes, the plan of Mangomint Mira that costs l
 
 ### Is Mangomint Mira or Zendiva cheaper?
 
-At 300 calls a month of about 3 minutes, Zendiva costs less: $314 a month against $500 for Mangomint Mira, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Zendiva vs Mangomint Mira, side by side](https://aireceptionists.cc/compare/booking-pro-ai-vs-mangomint).
+At 300 calls a month of about 3 minutes, Zendiva costs less: $329 a month against $500 for Mangomint Mira, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Zendiva vs Mangomint Mira, side by side](https://aireceptionists.cc/compare/booking-pro-ai-vs-mangomint).
 
 ### Is Mangomint Mira or My AI Front Desk cheaper?
 
@@ -66,7 +66,7 @@ At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $264 a mon
 
 ### Does Mangomint Mira have a free trial?
 
-Mangomint Mira offers a free trial, but the pages we read do not state how long it runs. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Mangomint Mira offers a free trial, but the pages we read do not state how long it runs. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Mangomint Mira HIPAA compliant?
 

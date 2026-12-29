@@ -530,7 +530,7 @@ Published monthly costs at 300 calls/month (3 minutes/call) for legacy live and 
 | [YourAtlas (Atlas)](https://aireceptionists.cc/receptionists/youratlas) | AI receptionist | $99/mo | $99 | $499 | $1.66 | $499 | $899 | - | - | 2026-12-27 |
 | [Zanus AI](https://aireceptionists.cc/receptionists/zanus) | AI receptionist | $99/mo | Not stated | Not stated | - | Not stated | Not stated | 7d | - | 2026-12-29 |
 | [Zeeg](https://aireceptionists.cc/receptionists/zeeg) | AI receptionist | $59/mo | $72 | $157 | $0.52 | $239 | $484 | - | - | 2026-12-24 |
-| [Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai) | AI receptionist | $89/mo | $164 | $314 | $1.05 | $429 | $429 | 14d | - | 2026-12-27 |
+| [Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai) | AI receptionist | $179/mo | $179 | $329 | $1.10 | $429 | $429 | 14d | - | 2026-12-27 |
 | [ZenOp](https://aireceptionists.cc/receptionists/zenop) | AI receptionist | $150/mo | $350 | $550 | $1.83 | Not stated | Not stated | 30d | - | 2026-12-27 |
 | [Zenoti AI Receptionist](https://aireceptionists.cc/receptionists/zenoti-ai-receptionist) | Built into practice software | Quote | Not stated | Not stated | - | Not stated | Not stated | - | Yes | 2026-11-30 |
 | [Zinng](https://aireceptionists.cc/receptionists/zinng) | AI receptionist | $49/mo | $49 | $133 | $0.44 | $234 | $419 | 7d | Yes | 2026-12-27 |

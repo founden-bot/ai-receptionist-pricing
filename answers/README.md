@@ -262,6 +262,7 @@ Each file answers one question from the same dated records: who serves the trade
 - [Which AI phone agent calls back new web and ad leads in seconds, and what does it cost? (2027)](ai-speed-to-lead-callback-cost-and-systems.md)
 - [Which HIPAA-BAA AI receptionists connect to Dentrix, Open Dental or Eaglesoft, and what do they cost? (2027)](dental-ai-receptionists-for-dentrix-open-dental-eaglesoft.md)
 - [Which AI receptionists book jobs into ServiceTitan, Housecall Pro, Jobber or Workiz, and what do they cost? (2027)](ai-receptionists-for-servicetitan-housecall-pro-jobber-workiz.md)
+- [What does an AI receptionist cost for several locations?](multi-location-ai-receptionist-pricing.md)
 
 ### Promo codes, company by company
 

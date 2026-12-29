@@ -590,9 +590,9 @@ nutalk,1000,3,299,NuTalk SMB,NuTalk SMB: $299 a month (no call limit stated),,ht
 oncehub,100,3,,,not computable from published prices,,https://www.oncehub.com/pricing
 oncehub,300,3,,,not computable from published prices,,https://www.oncehub.com/pricing
 oncehub,1000,3,,,not computable from published prices,,https://www.oncehub.com/pricing
-oncrew,100,3,73.5,Starter,"Starter: $49 a month with 250 minutes included, plus 50 extra minutes at $0.49",,https://oncrew.ai/
-oncrew,300,3,149,Pro,"Pro: $149 a month (1,000 minutes included)",,https://oncrew.ai/
-oncrew,1000,3,494,Business,"Business: $349 a month with 2,500 minutes included, plus 500 extra minutes at $0.29",,https://oncrew.ai/
+oncrew,100,3,73.5,Starter,"Starter: $49 a month with 250 minutes included, plus 50 extra minutes at $0.49",,https://oncrew.ai/pricing
+oncrew,300,3,149,Pro,"Pro: $149 a month (1,000 minutes included)",,https://oncrew.ai/pricing
+oncrew,1000,3,494,Business,"Business: $349 a month with 2,500 minutes included, plus 500 extra minutes at $0.29",,https://oncrew.ai/pricing
 ooma,100,3,,,not computable from published prices,,https://www.ooma.com/small-business-phone-systems/ai-answering-service-ai-receptionist/
 ooma,300,3,,,not computable from published prices,,https://www.ooma.com/small-business-phone-systems/ai-answering-service-ai-receptionist/
 ooma,1000,3,,,not computable from published prices,,https://www.ooma.com/small-business-phone-systems/ai-answering-service-ai-receptionist/
@@ -965,9 +965,9 @@ zanus,1000,3,,,not computable from published prices,,https://zanusai.com/fo/pric
 zeeg,100,3,71.5,Package XS,"Package XS: $59 a month with 250 minutes included, plus 50 extra minutes at $0.25",,https://zeeg.me/en/pricing
 zeeg,300,3,156.5,Package S,"Package S: $119 a month with 750 minutes included, plus 150 extra minutes at $0.25",,https://zeeg.me/en/pricing
 zeeg,1000,3,484,Package L,"Package L: $359 a month with 2,500 minutes included, plus 500 extra minutes at $0.25",,https://zeeg.me/en/pricing
-booking-pro-ai,100,3,164,Essential,"Essential: $89 a month, plus 300 minutes at $0.25",,https://zendiva.com/pricing/
-booking-pro-ai,300,3,314,Essential,"Essential: $89 a month, plus 900 minutes at $0.25",,https://zendiva.com/pricing/
-booking-pro-ai,1000,3,429,Enterprise Unlimited,Enterprise Unlimited: $429 a month (no call limit stated),,https://zendiva.com/pricing/
+booking-pro-ai,100,3,179,Complete,Complete: $179 a month (300 minutes included),Essential requires a separate phone number with no published rate. Complete and Enterprise Unlimited include a number per location.,https://zendiva.com/pricing/
+booking-pro-ai,300,3,329,Complete,"Complete: $179 a month with 300 minutes included, plus 600 extra minutes at $0.25",Essential requires a separate phone number with no published rate. Complete and Enterprise Unlimited include a number per location.,https://zendiva.com/pricing/
+booking-pro-ai,1000,3,429,Enterprise Unlimited,Enterprise Unlimited: $429 a month (no call limit stated),Essential requires a separate phone number with no published rate. Complete and Enterprise Unlimited include a number per location.,https://zendiva.com/pricing/
 zenop,100,3,350,Pro,Pro: $350 a month (400 minutes included),,https://thezenop.com/pricing
 zenop,300,3,550,Business,"Business: $550 a month (1,000 minutes included)",,https://thezenop.com/pricing
 zenop,1000,3,,,not computable from published prices,,https://thezenop.com/pricing

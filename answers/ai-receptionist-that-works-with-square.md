@@ -19,7 +19,7 @@
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Direct | "Bring Square customers, orders, catalog items, and appointments into NEXT so your team and XBert AI can book and manage visits from the conversation." ([source](https://www.nextiva.com/integrations)) |
 | [VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet) | $299 | Direct | "Square Appointments AI Phone Booking / VoiceFleet" ([source](https://voicefleet.ai/integrations/square)) |
 | [RingFoods](https://aireceptionists.cc/receptionists/ringfoods) | $300 | Direct | "Works seamlessly with Square, Clover, Toast, and Lightspeed. ... (Professional & Enterprise plans)" ([source](https://www.ringfoods.com/)) |
-| [Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai) | $314 | Direct | "Salon Integrations With Google Calendar, Stripe and Square" ([source](https://zendiva.com/product/integrations/)) |
+| [Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai) | $329 | Direct | "Salon Integrations With Google Calendar, Stripe and Square" ([source](https://zendiva.com/product/integrations/)) |
 | [Kate by Markate](https://aireceptionists.cc/receptionists/markate-kate) | $350 | Direct | "Square users can securely store customer credit cards for seamless future transactions." ([source](https://www.markate.com/pricing)) |
 | [Maple](https://aireceptionists.cc/receptionists/maple) | $350 | Direct | "Maple Pro takes phone orders into Chowbus, Clover, Genius, Lightspeed, Linga, NCR Aloha, NCR Voyix, Oracle Simphony, OrderCounter, Quantic, Shift4 Dine, Smile, SpotOn, Sq" ([source](https://maple.inc/product)) |
 | [Callbook](https://aireceptionists.cc/receptionists/callbook) | $359 | Direct | "Customers pay invoices through the Square account you already use." ([source](https://getcallbook.com/integrations)) |
@@ -42,7 +42,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/square](https
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-28. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-29. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

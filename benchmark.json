@@ -12980,7 +12980,7 @@
         "Microsoft Outlook"
       ],
       "checked_date": "2026-12-27",
-      "source_url": "https://oncrew.ai/",
+      "source_url": "https://oncrew.ai/pricing",
       "canonical_url": "https://aireceptionists.cc/receptionists/oncrew"
     },
     {
@@ -18289,12 +18289,12 @@
       "name": "Zendiva",
       "kind": "ai-receptionist",
       "kind_label": "AI receptionist",
-      "starting_monthly_usd": 89,
+      "starting_monthly_usd": 179,
       "add_on_only": false,
       "usage_usd_per_minute": 0.25,
-      "cost_100_calls_usd": 164,
-      "cost_300_calls_usd": 314,
-      "per_call_300_usd": 1.05,
+      "cost_100_calls_usd": 179,
+      "cost_300_calls_usd": 329,
+      "per_call_300_usd": 1.1,
       "cost_500_calls_usd": 429,
       "cost_1000_calls_usd": 429,
       "overage_per_minute_usd": 0.25,

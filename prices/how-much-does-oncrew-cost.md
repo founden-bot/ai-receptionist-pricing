@@ -10,7 +10,7 @@
 | Pro | $149 | 1,000 minutes | $0.39 a minute |
 | Business | $349 | 2,500 minutes | $0.29 a minute |
 
-Prices read on [its own page](https://oncrew.ai/), 2026-12-27.
+Prices read on [its own page](https://oncrew.ai/pricing), 2026-12-27.
 
 ## What a real month comes to
 
@@ -70,7 +70,7 @@ OnCrew gives a new customer who signs up through our link 50% off your first mon
 
 ### Does OnCrew have a free trial?
 
-Yes: OnCrew states a 14-day free trial with no card needed, and its plans then start at $49 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+OnCrew states a 14-day free trial with no card needed, and its plans then start at $49 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call OnCrew's AI receptionist before I buy?
 

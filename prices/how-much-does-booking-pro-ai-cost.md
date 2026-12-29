@@ -1,6 +1,6 @@
 # How much does Zendiva cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Zendiva is an AI receptionist. Its lowest published plan is $89 a month. An extra minute costs $0.25. 300 calls a month of about 3 minutes each come to $314 a month on Essential. Read on zendiva.com, Dec 27, 2026.
+**Short answer.** Zendiva is an AI receptionist. Its lowest published plan is $179 a month with 300 minutes. An extra minute costs $0.25. 300 calls a month of about 3 minutes each come to $329 a month on Complete before extras. Essential requires a separate phone number with no published rate. Complete and Enterprise Unlimited include a number per location. Read on zendiva.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -18,8 +18,8 @@ Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fe
 
 | Calls a month | The bill | How |
 | ---: | ---: | --- |
-| 100 | $164 | Essential: $89 a month, plus 300 minutes at $0.25 |
-| 300 | $314 | Essential: $89 a month, plus 900 minutes at $0.25 |
+| 100 | $179 | Complete: $179 a month (300 minutes included) |
+| 300 | $329 | Complete: $179 a month with 300 minutes included, plus 600 extra minutes at $0.25 |
 | 600 | $429 | Enterprise Unlimited: $429 a month (no call limit stated) |
 
 ## Closest ones that cost less for the same month
@@ -38,7 +38,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### How much does Zendiva cost a year?
 
-Zendiva's lowest published plan, Essential, is $89 a month, or $1,068 a year. With annual billing it is $80.10 a month, or $961.20 a year. For 300 calls a month of 3 minutes each, Essential costs $314 a month, or $3,768 for twelve months at the same usage. Prices from zendiva.com, read Dec 27, 2026. Renewal prices can change.
+Zendiva's lowest published plan, Complete, is $179 a month, or $2,148 a year. With annual billing it is $161.10 a month, or $1,933.20 a year. For 300 calls a month of 3 minutes each, Complete costs $329 a month, or $3,948 for twelve months at the same usage before extras. Prices from zendiva.com, read Dec 27, 2026. Renewal prices can change.
 
 ### Can I cancel Zendiva?
 
@@ -46,15 +46,15 @@ You cancel in your account settings. It then runs to the end of the period you p
 
 ### Is Zendiva cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Zendiva that costs least at that volume comes to $314 a month on its published prices. Of the 87 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 60 cost less (the lowest, Caddy, $19.99) and 27 cost more. Across every kind of product for the same trades, 89 of 133 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Zendiva that costs least at that volume comes to $329 a month on its published prices. Of the 87 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 61 cost less (the lowest, Caddy, $19.99) and 26 cost more. Across every kind of product for the same trades, 90 of 133 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai/alternatives).
 
 ### Is Zendiva or My AI Front Desk cheaper?
 
-At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $264 a month against $314 for Zendiva, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Zendiva vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/booking-pro-ai-vs-my-ai-front-desk).
+At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $264 a month against $329 for Zendiva, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Zendiva vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/booking-pro-ai-vs-my-ai-front-desk).
 
 ### Is Zendiva or Voka AI cheaper?
 
-At 300 calls a month of about 3 minutes, Voka AI costs less: $203 a month against $314 for Zendiva, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Zendiva vs Voka AI, side by side](https://aireceptionists.cc/compare/booking-pro-ai-vs-voka-ai).
+At 300 calls a month of about 3 minutes, Voka AI costs less: $203 a month against $329 for Zendiva, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Zendiva vs Voka AI, side by side](https://aireceptionists.cc/compare/booking-pro-ai-vs-voka-ai).
 
 ### Does Zendiva have a promo code or discount?
 
@@ -62,7 +62,7 @@ We found no promo code. Zendiva lists a 14-day free trial on Complete. Try Compl
 
 ### Does Zendiva have a free trial?
 
-Zendiva states a 14-day free trial on Complete with no card needed, and its plans then start at $89 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
+Zendiva states a 14-day free trial on Complete with no card needed, and its plans then start at $179 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Zendiva HIPAA compliant?
 
