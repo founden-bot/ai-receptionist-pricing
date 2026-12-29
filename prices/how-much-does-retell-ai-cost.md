@@ -57,7 +57,7 @@ We found no public promo code on Retell AI's own pages. Every new account gets $
 
 ### Does Retell AI have a free trial?
 
-Retell AI's pages state no free trial of a set length. What they say about trying it: "Go live in minutes with $10 in free credits. Full platform access, no commitments". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Retell AI gives new accounts $10 to try calls. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Retell AI HIPAA compliant?
 

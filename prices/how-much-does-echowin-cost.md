@@ -59,7 +59,7 @@ At 300 calls a month of about 3 minutes, both come to $144 a month on their publ
 
 ### Does echowin have a free trial?
 
-echowin's pages state no free trial of a set length. What they say about trying it: "Build and test free. No card needed". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+echowin gives new accounts $5 to try calls. You can build and test without a card. Add one to take live calls with $5 of credit, valid for 30 days. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call echowin's AI receptionist before I buy?
 

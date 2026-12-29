@@ -57,7 +57,7 @@ At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month again
 
 ### Does Bland AI have a free trial?
 
-Bland AI's pages state no free trial of a set length. What they say about trying it: "Sign up on the Start plan and you get two credits plus an inbound number valued at $15/month, with no card required". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Bland AI gives new accounts 2 credits to try calls without a payment card. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Bland AI HIPAA compliant?
 

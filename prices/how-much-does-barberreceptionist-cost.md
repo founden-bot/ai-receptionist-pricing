@@ -31,7 +31,7 @@ BarberReceptionist's lowest published plan, Starter, is $39 a month, or $468 a y
 
 ### Does BarberReceptionist have a free trial?
 
-BarberReceptionist's pages state no free trial of a set length. What they say about trying it: "Every account starts with 15 free minutes, no card required". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+BarberReceptionist gives new accounts 15 minutes to try calls without a payment card. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear BarberReceptionist before I buy?
 

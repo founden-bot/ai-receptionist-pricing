@@ -71,7 +71,7 @@ Callbook publishes no promo code, and we never guess one. What every new custome
 
 ### Does Callbook have a free trial?
 
-The pages of Callbook we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Callbook charges $29 for a 7-day trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call Callbook's AI receptionist before I buy?
 

@@ -57,7 +57,7 @@ We found no public promo code on Vapi's own pages. A new account starts with $5 
 
 ### Does Vapi have a free trial?
 
-Vapi's pages state no free trial of a set length. What they say about trying it: "$5 free credits to get you started". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Vapi gives new accounts $5 to try calls. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call Vapi's AI receptionist before I buy?
 

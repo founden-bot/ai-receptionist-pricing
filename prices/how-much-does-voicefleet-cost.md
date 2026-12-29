@@ -66,7 +66,7 @@ VoiceFleet publishes no promo code, and we never guess one. What every new custo
 
 ### Does VoiceFleet have a free trial?
 
-The pages of VoiceFleet we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+VoiceFleet charges $19 for a 7-day trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear VoiceFleet before I buy?
 

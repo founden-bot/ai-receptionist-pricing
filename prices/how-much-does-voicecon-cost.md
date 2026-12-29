@@ -58,7 +58,7 @@ At 300 calls a month of about 3 minutes, Allo AI Receptionist costs less: $90 a 
 
 ### Does Voicecon have a free trial?
 
-The pages of Voicecon we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Voicecon states a 14-day free trial. Add a card before calling. It charges automatically when the $5 credit runs low. Buying a number requires a paid plan. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Voicecon HIPAA compliant?
 

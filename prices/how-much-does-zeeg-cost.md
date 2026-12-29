@@ -69,7 +69,7 @@ Zeeg gives a new customer 10% off for life on all license plans and AI voice min
 
 ### Does Zeeg have a free trial?
 
-Zeeg's pages state no free trial of a set length. What they say about trying it: "For the AI phone agent, every new account gets 5 free minutes". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Zeeg gives new accounts 5 minutes to try calls. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call Zeeg's AI receptionist before I buy?
 

@@ -59,13 +59,9 @@ At 300 calls a month of about 3 minutes, Talkroute AI Receptionist costs less: $
 
 At 300 calls a month of about 3 minutes, Aloware costs less: $449 a month against $632.50 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Aloware, side by side](https://aireceptionists.cc/compare/agentzap-vs-aloware).
 
-### Does Aloware have a promo code or discount?
-
-Aloware publishes no promo code, and we never guess one. What every new customer gets is a 7-day free trial, in its pricing page's words: "Try Aloware free for 7 days, no credit card required." (aloware.com, read Dec 24, 2026). [Aloware promo code and 7-day free trial](https://aireceptionists.cc/receptionists/aloware/promo-code).
-
 ### Does Aloware have a free trial?
 
-Yes: Aloware states a 7-day free trial with no card needed, and its plans then start at $449 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Aloware's pages state no free trial of a set length. What they say about trying it: "You can test calls and explore Aloware for 7 days without a card. AloAI Voice and Text Agents are excluded and require a paid account and setup with Aloware". [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear Aloware before I buy?
 

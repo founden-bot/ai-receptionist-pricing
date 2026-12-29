@@ -45,7 +45,7 @@ Its plans changed. The $99 plan for one-person businesses is gone. Its lowest pr
 
 ### Does BuzzWisely have a free trial?
 
-The pages of BuzzWisely we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+BuzzWisely charges $5 for a 10-day trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call BuzzWisely's AI receptionist before I buy?
 
