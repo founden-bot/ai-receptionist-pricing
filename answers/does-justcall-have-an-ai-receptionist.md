@@ -2,7 +2,7 @@
 
 **Short answer.** Yes: JustCall AI Voice Agent. It answers calls at any hour and transfers to your team when a person is needed. Price: quoted by its sales team, on top of a phone plan. Minutes past the bundle cost $0.99.
 
-Read on [its own page](https://help.justcall.io/en/articles/10353843-ai-voice-agent-pricing-and-how-to-get-started), November 30, 2026.
+Read on [its own page](https://help.justcall.io/en/articles/18454315-how-much-does-the-ai-voice-agent-cost), December 29, 2026.
 
 This counts only an AI that answers the business's calls and talks with the caller. A phone menu, voicemail transcripts, a text after a missed call or a website chatbot is not one.
 

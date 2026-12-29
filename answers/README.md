@@ -482,6 +482,7 @@ Each file answers one question from the same dated records: who serves the trade
 
 ### Is it HIPAA compliant, and does it sign a BAA?
 
+- [Does Zanus AI sign a HIPAA business associate agreement for its AI receptionist?](is-zanus-hipaa-compliant.md)
 - [Is Abby Connect HIPAA compliant, and does it sign a BAA?](is-abby-connect-hipaa-compliant.md)
 - [Is Adit HIPAA compliant, and does it sign a BAA?](is-adit-hipaa-compliant.md)
 - [Is AgentZap HIPAA compliant, and does it sign a BAA?](is-agentzap-hipaa-compliant.md)
@@ -554,7 +555,6 @@ Each file answers one question from the same dated records: who serves the trade
 - [Is VoxyHealth HIPAA compliant, and does it sign a BAA?](is-voxyhealth-hipaa-compliant.md)
 - [Is Weave HIPAA compliant, and does it sign a BAA?](is-weave-hipaa-compliant.md)
 - [Is Yobi HIPAA compliant, and does it sign a BAA?](is-yobi-hipaa-compliant.md)
-- [Is Zanus AI HIPAA compliant, and does it sign a BAA?](is-zanus-hipaa-compliant.md)
 - [Is Zenoti AI Receptionist HIPAA compliant, and does it sign a BAA?](is-zenoti-ai-receptionist-hipaa-compliant.md)
 - [Is Zinng HIPAA compliant, and does it sign a BAA?](is-zinng-hipaa-compliant.md)
 - [Is Zoom AI Receptionist HIPAA compliant, and does it sign a BAA?](is-zoom-ai-receptionist-hipaa-compliant.md)

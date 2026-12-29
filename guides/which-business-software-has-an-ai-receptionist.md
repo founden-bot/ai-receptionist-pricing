@@ -68,7 +68,7 @@ Yes, CloudTalk AI Receptionist. $99 a month with 200 minutes, after 50 free minu
 
 ### [Does JustCall have an AI receptionist?](../answers/does-justcall-have-an-ai-receptionist.md)
 
-Yes, JustCall AI Voice Agent. Quoted by its sales team, on top of a phone plan. Minutes past the bundle cost $0.99. It answers calls at any hour and transfers to your team when a person is needed. ([source](https://help.justcall.io/en/articles/10353843-ai-voice-agent-pricing-and-how-to-get-started))
+Yes, JustCall AI Voice Agent. Quoted by its sales team, on top of a phone plan. Minutes past the bundle cost $0.99. It answers calls at any hour and transfers to your team when a person is needed. ([source](https://help.justcall.io/en/articles/18454315-how-much-does-the-ai-voice-agent-cost))
 
 ### [Does KrispCall have an AI receptionist?](../answers/does-krispcall-have-an-ai-receptionist.md)
 

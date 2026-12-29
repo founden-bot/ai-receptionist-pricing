@@ -1,18 +1,18 @@
 # How much does Zanus AI cost? Every published plan (December 2026)
 
-**Short answer.** Zanus AI is an AI receptionist. Its lowest published plan is $99 a month with 100 minutes. Billed on top: The $99 plan is the phone alone. Its bundles with chat, email and booking start at $299 a month. Read on zanusai.com, Dec 24, 2026.
+**Short answer.** Zanus AI is an AI receptionist. Zanus AI answers calls, takes messages and books appointments. AI Phone starts at $99/mo for about 100 minutes. For 300 calls of 3 minutes each, 900 minutes use about 35,100 credits. Allow about $410/mo for calls alone ($99 plan plus $311 in extra credits). AI Phone can be bought separately. On Front Office plans, calls share credits with chat, email and other tasks. Read on zanusai.com, Dec 29, 2026.
 
 ## Every plan
 
-| Plan | A month | Included | Each extra |
+| Plan | Price | Included | Each extra |
 | --- | ---: | --- | --- |
-| AI Phone (single function) | $99 | 100 minutes | Not stated |
-| AI ANSWER (level) | $299 | 2 operators and 10,000 credits a month included | Not stated |
-| AI MANAGE (level) | $749 | 5 operators and 20,000 credits a month included | Not stated |
-| AI COMPLETE (level) | $1,895 | 10 operators and 40,000 credits a month included | Not stated |
-| AI PRIVATE (level) | $2,495 billed yearly | 25 operators and 100,000 credits a month included | Not stated |
+| AI Phone | $99/mo or $1,089 per year | 4,000 credits (about 100 phone minutes) | $0.01 per credit, about 39 credits per phone minute |
+| AI ANSWER | $299/mo or $3,289 per year | 10,000 credits | $0.01 per credit, about 39 credits per phone minute |
+| AI MANAGE | $749/mo or $8,239 per year | 20,000 credits | $0.01 per credit, about 39 credits per phone minute |
+| AI COMPLETE | $1,895/mo or $20,845 per year | 40,000 credits | $0.01 per credit, about 39 credits per phone minute |
+| AI PRIVATE | from $27,445 per year | 100,000 credits | $0.01 per credit, about 39 credits per phone minute |
 
-Prices read on [its own page](https://zanusai.com/fo/pricing.html), 2026-12-24.
+Prices checked on 2026-12-29 using zanusai.com and zanus.ai. [Calculate your monthly cost](https://aireceptionists.cc/receptionists/zanus).
 
 ## Closest ones with a price you can work out
 
@@ -30,7 +30,7 @@ What 300 calls a month cost at Zanus AI cannot be worked out from its pages. The
 
 ### How much does Zanus AI cost a year?
 
-Zanus AI's lowest published plan, AI Phone (single function), is $99 a month, or $1,188 a year. Prices from zanusai.com, read Dec 24, 2026. Renewal prices can change.
+Zanus AI's lowest published plan, AI Phone, is $99 a month, or $1,188 a year. With annual billing it is $90.75 a month, or $1,089 a year. Prices from zanusai.com, read Dec 29, 2026. Renewal prices can change.
 
 ### Can I cancel Zanus AI?
 
@@ -42,11 +42,11 @@ Zanus says it is running within days: you add a line to your site, forward your 
 
 ### Does Zanus AI have a free trial?
 
-Yes: Zanus AI states a 7-day free trial with no card needed, and its plans then start at $99 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Zanus AI states a 7-day free trial with no card needed, and its plans then start at $99 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Zanus AI HIPAA compliant?
 
-Zanus AI says on its own pages that it signs a business associate agreement (BAA). As we read it: "on-premises architecture with RBAC, encryption, and audit trails supports HIPAA Security Rule requirements. BAA available". Get the BAA in writing before patient calls go through it. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
+The archived security page describes a private server. We could not verify a business associate agreement for AI Phone or Front Office. Ask which calls, recordings and transcripts an agreement would cover. [Which AI receptionists sign a BAA](https://aireceptionists.cc/hipaa).
 
 ### What does Zanus AI integrate with?
 

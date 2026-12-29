@@ -1,6 +1,6 @@
 # How much does ScheduleBot cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** ScheduleBot is an AI receptionist backed by human receptionists. Ask the vendor for a quote at your call volume. Read on getschedulebot.com, Dec 24, 2026.
+**Short answer.** ScheduleBot is an AI receptionist. Ask the vendor for a quote at your call volume. Read on getschedulebot.com, Dec 24, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -8,17 +8,17 @@ What 300 calls a month cost at ScheduleBot cannot be worked out from its pages. 
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | Jobber |
-| [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) | $1,161 | None of the same |
-| [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) | $1,185 | None of the same |
-| [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | ServiceTitan, Jobber, Housecall Pro, Workiz |
-| [PATLive](https://aireceptionists.cc/receptionists/patlive) | $1,475 | Jobber |
+| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Jobber, ServiceTitan, Housecall Pro, Workiz |
+| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Housecall Pro, Jobber, AccuLynx, JobNimbus |
+| [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Jobber, Housecall Pro, AccuLynx |
+| [Call Crew](https://aireceptionists.cc/receptionists/call-crew) | $497 | ServiceTitan, Housecall Pro, Jobber, Workiz |
+| [Sameday AI](https://aireceptionists.cc/receptionists/sameday-ai) | $789 | ServiceTitan, Housecall Pro, Jobber, Service Fusion |
 
 ## More about ScheduleBot
 
 ### Does ScheduleBot have a free trial?
 
-The pages of ScheduleBot we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of ScheduleBot we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear ScheduleBot before I buy?
 

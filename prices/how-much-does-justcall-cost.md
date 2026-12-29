@@ -1,15 +1,15 @@
-# How much does JustCall cost? Every published plan (December 2026)
+# How much does JustCall cost? Minimum phone bill and AI quote (December 2026)
 
-**Short answer.** JustCall is a business phone system with an AI receptionist add-on. The AI receptionist requires a separate quote on top of the base plan. Only extra minutes cost $0.99 each. Billed on top: Plus a JustCall phone plan (Team from $29 a user a month billed annually); the AI Voice Agent's minutes are sold as a negotiated bundle. Read on help.justcall.io, Nov 30, 2026.
+**Short answer.** JustCall is a business phone system with an AI receptionist add-on. JustCall Team requires at least 2 licenses. That’s $78/mo, or $58/mo billed yearly, before the separate quote for AI minutes. Only extra minutes cost $0.99 each. You need a JustCall phone plan even if you forward your current number. Sales quotes the AI minutes separately. Read on help.justcall.io, Dec 29, 2026.
 
-## Every plan
+## Starting phone plan and AI bundle
 
-| Plan | A month | Included | Each extra |
+| Plan | Price | Included | Each extra |
 | --- | ---: | --- | --- |
-| Base phone plan: JustCall Team (the phone or software plan it needs) | $39 | Unlimited inbound minutes Fair Usage Policy | Not stated |
-| AI Voice Agent add-on (negotiated minute bundle) | On request | minutes per agreed offer; unused minutes do not carry over | $0.99 a minute |
+| Base phone plan: JustCall Team (the phone or software plan it needs) | $78/mo for 2 at $39 each, or $58/mo billed yearly | 2 phone licenses, AI separate | Not stated |
+| AI Voice Agent add-on (negotiated minute bundle) | On request | Unused minutes don’t carry over. They reset at the start of each billing cycle. | $0.99 a minute |
 
-Prices read on [its own page](https://help.justcall.io/en/articles/10353843-ai-voice-agent-pricing-and-how-to-get-started), 2026-11-30.
+Prices checked on 2026-12-29 using help.justcall.io and justcall.io. [Calculate your monthly cost](https://aireceptionists.cc/receptionists/justcall).
 
 ## What costs more
 
@@ -39,7 +39,7 @@ Its app has 4.4 of 5 from 1,148 ratings on Apple's App Store. Of the 16 written 
 
 ### Does JustCall have a free trial?
 
-Yes: JustCall states a 14-day free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+JustCall states a 14-day free trial. Ask sales to activate the voice agent trial (100 shared minutes). [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is JustCall HIPAA compliant?
 
