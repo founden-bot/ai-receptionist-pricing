@@ -923,3 +923,4 @@ AIreceptionists.cc (2027). *2027 SMB AI Receptionist Pricing & Integration Bench
 ## Corrections
 
 A figure a vendor has changed: write to the address on [aireceptionists.cc/contact](https://aireceptionists.cc/contact) with the page that states the new one.
+- **Free Firefox Add-on (PBX Audio Converter for 24 Phone Systems):** [Mozilla Add-ons v1.0.0](https://addons.mozilla.org/addon/pbx-audio-converter-24-system/) | [Web Converter](https://aireceptionists.cc/phone-audio-converter?utm_source=github&utm_medium=readme&utm_campaign=ai_receptionist_pricing)
