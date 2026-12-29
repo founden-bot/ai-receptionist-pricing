@@ -67,7 +67,7 @@ At 300 calls a month of about 3 minutes, Callbook costs less: $359 a month again
 
 ### Does Callbook have a promo code or discount?
 
-Callbook publishes no promo code, and we never guess one. What every new customer gets is a 7-day trial for $29, in its pricing page's words: "You pay $29 today for a 7-day trial with up to 60 AI minutes. A card is required. When the trial ends, your plan starts at its normal price unless you cancel before then. It is never free" (getcallbook.com, read Dec 27, 2026). [Callbook promo code and 7-day trial for $29](https://aireceptionists.cc/receptionists/callbook/promo-code).
+We found no promo code. Callbook lists a 7-day trial for $29. You pay $29 today for a 7-day trial with up to 60 AI minutes. A card is required. When the trial ends, your plan starts at its normal price unless you cancel before then. It is never free (getcallbook.com, checked Dec 27, 2026). [Callbook promo code and 7-day trial for $29](https://aireceptionists.cc/receptionists/callbook/promo-code).
 
 ### Does Callbook have a free trial?
 

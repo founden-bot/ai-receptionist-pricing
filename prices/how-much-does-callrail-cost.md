@@ -70,11 +70,11 @@ At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month agains
 
 ### Does CallRail Voice Assist have a promo code or discount?
 
-CallRail Voice Assist publishes no promo code, and we never guess one. What every new customer gets is a 14-day free trial, in its pricing page's words: "Every account starts with a 14-day free trial. We don’t require a credit card to get started, and we won’t bill you until your trial is over." (voiceassist.callrail.com, read Dec 25, 2026). [CallRail Voice Assist promo code and 14-day free trial](https://aireceptionists.cc/receptionists/callrail/promo-code).
+We found no promo code. CallRail Voice Assist lists a 14-day free trial. Every account starts with a 14-day free trial. We don’t require a credit card to get started, and we won’t bill you until your trial is over. (voiceassist.callrail.com, checked Dec 25, 2026). [CallRail Voice Assist promo code and 14-day free trial](https://aireceptionists.cc/receptionists/callrail/promo-code).
 
 ### Does CallRail Voice Assist have a free trial?
 
-Yes: CallRail Voice Assist states a 14-day free trial with no card needed, and its plans then start at $95 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+CallRail Voice Assist states a 14-day free trial with no card needed, and its plans then start at $95 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call CallRail Voice Assist's AI receptionist before I buy?
 

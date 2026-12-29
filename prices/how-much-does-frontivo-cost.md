@@ -68,11 +68,11 @@ At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $264 a mon
 
 ### Does Frontivo.io have a promo code or discount?
 
-Frontivo.io publishes no promo code, and we never guess one. What every new customer gets is a 14-day free trial, in its pricing page's words: "14-day free trial with no credit card" (frontivo.io, read Dec 27, 2026). [Frontivo.io promo code and 14-day free trial](https://aireceptionists.cc/receptionists/frontivo/promo-code).
+We found no promo code. Frontivo.io lists a 14-day free trial. 14-day free trial with no credit card (frontivo.io, checked Dec 27, 2026). [Frontivo.io promo code and 14-day free trial](https://aireceptionists.cc/receptionists/frontivo/promo-code).
 
 ### Does Frontivo.io have a free trial?
 
-Yes: Frontivo.io states a 14-day free trial with no card needed, and its plans then start at $99 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Frontivo.io states a 14-day free trial with no card needed, and its plans then start at $99 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear Frontivo.io before I buy?
 

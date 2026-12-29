@@ -58,11 +58,11 @@ At 300 calls a month of about 3 minutes, Voka AI costs less: $203 a month agains
 
 ### Does Zendiva have a promo code or discount?
 
-Zendiva publishes no promo code, and we never guess one. What every new customer gets is a 14-day free trial, in its pricing page's words: "Try Complete free for 14 days, no credit card required." (zendiva.com, read Dec 27, 2026). [Zendiva promo code and 14-day free trial](https://aireceptionists.cc/receptionists/booking-pro-ai/promo-code).
+We found no promo code. Zendiva lists a 14-day free trial on Complete. Try Complete free for 14 days, no credit card required. (zendiva.com, checked Dec 29, 2026). [Zendiva promo code and 14-day free trial](https://aireceptionists.cc/receptionists/booking-pro-ai/promo-code).
 
 ### Does Zendiva have a free trial?
 
-Yes: Zendiva states a 14-day free trial with no card needed, and its plans then start at $89 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Zendiva states a 14-day free trial on Complete with no card needed, and its plans then start at $89 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Zendiva HIPAA compliant?
 

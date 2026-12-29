@@ -39,11 +39,11 @@ A specialist sets up your roofing workflow with you in about 15 minutes, then yo
 
 ### Does Roof AI Lead Recovery have a promo code or discount?
 
-Roof AI Lead Recovery publishes no promo code, and we never guess one. What every new customer gets is a 14-day free trial, in its pricing page's words: "Free missed-call audit; free 14-day trial (up to 40 recovered calls). A card authorization reserves the pilot and nothing is due at reservation; unless you cancel before the 14 full days elapse, monthly billing begins at the rate you authorized. The 14 days begin after setup and a successful live test. A trial-end report is built from the trial's real recovered calls." (roofaileadrecovery.com, read Dec 27, 2026). [Roof AI Lead Recovery promo code and 14-day free trial](https://aireceptionists.cc/receptionists/roof-ai-lead-recovery/promo-code).
+We found no promo code. Roof AI Lead Recovery lists a 14-day free trial. Free missed-call audit; free 14-day trial (up to 40 recovered calls). A card authorization reserves the pilot and nothing is due at reservation; unless you cancel before the 14 full days elapse, monthly billing begins at the rate you authorized. The 14 days begin after setup and a successful live test. A trial-end report is built from the trial's real recovered calls. (roofaileadrecovery.com, checked Dec 27, 2026). [Roof AI Lead Recovery promo code and 14-day free trial](https://aireceptionists.cc/receptionists/roof-ai-lead-recovery/promo-code).
 
 ### Does Roof AI Lead Recovery have a free trial?
 
-Yes: Roof AI Lead Recovery states a 14-day free trial, and its plans then start at $199 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Roof AI Lead Recovery states a 14-day free trial, and its plans then start at $199 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Roof AI Lead Recovery HIPAA compliant?
 

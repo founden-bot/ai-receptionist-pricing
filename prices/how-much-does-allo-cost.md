@@ -69,11 +69,11 @@ At 300 calls a month of about 3 minutes, Allo AI Receptionist costs less: $90 a 
 
 ### Does Allo AI Receptionist have a promo code or discount?
 
-Allo AI Receptionist publishes no promo code, and we never guess one. What every new customer gets is a 3-day free trial, in its pricing page's words: "includes a 3-day free trial" (withallo.com, read Dec 23, 2026). [Allo AI Receptionist promo code and 3-day free trial](https://aireceptionists.cc/receptionists/allo/promo-code).
+We found no promo code. Allo AI Receptionist lists a 3-day free trial on Business. 3 days on the Business plan. A credit card is required. Your card is charged and your subscription starts automatically when the trial ends unless you cancel. (withallo.com, checked Dec 29, 2026). [Allo AI Receptionist promo code and 3-day free trial](https://aireceptionists.cc/receptionists/allo/promo-code).
 
 ### Does Allo AI Receptionist have a free trial?
 
-Yes: Allo AI Receptionist states a 3-day free trial, and its plans then start at $90 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Allo AI Receptionist states a 3-day free trial on Business, and its plans then start at $90 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call Allo AI Receptionist's AI receptionist before I buy?
 

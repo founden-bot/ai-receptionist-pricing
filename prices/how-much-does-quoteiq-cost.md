@@ -55,11 +55,11 @@ Signing up takes under two minutes, QuoteIQ says. You then download the app and 
 
 ### Does QuoteIQ have a promo code or discount?
 
-QuoteIQ publishes no promo code, and we never guess one. What every new customer gets is a 14-day free trial, in its pricing page's words: "Every plan has a 14-day free trial." (myquoteiq.com, read Dec 27, 2026). [QuoteIQ promo code and 14-day free trial](https://aireceptionists.cc/receptionists/quoteiq/promo-code).
+We found no promo code. QuoteIQ lists a 14-day free trial. Every plan has a 14-day free trial. (myquoteiq.com, checked Dec 27, 2026). [QuoteIQ promo code and 14-day free trial](https://aireceptionists.cc/receptionists/quoteiq/promo-code).
 
 ### Does QuoteIQ have a free trial?
 
-Yes: QuoteIQ states a 14-day free trial, and its plans then start at $29.99 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+QuoteIQ states a 14-day free trial, and its plans then start at $29.99 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is QuoteIQ HIPAA compliant?
 

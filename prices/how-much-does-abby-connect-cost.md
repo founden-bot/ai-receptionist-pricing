@@ -68,11 +68,11 @@ At 300 calls a month of about 3 minutes, Allo AI Receptionist costs less: $90 a 
 
 ### Does Abby Connect have a promo code or discount?
 
-Abby Connect publishes no promo code, and we never guess one. What every new customer gets is a 14-day free trial, in its pricing page's words: "Every Abby plan starts with a free trial: 14 days or 500 Abby Minutes, whichever comes first, with no setup fee." (abby.com, read Dec 27, 2026). [Abby Connect promo code and 14-day free trial](https://aireceptionists.cc/receptionists/abby-connect/promo-code).
+We found no promo code. Abby Connect lists a 14-day free trial. Every Abby plan starts with a free trial: 14 days or 500 Abby Minutes, whichever comes first, with no setup fee. (abby.com, checked Dec 27, 2026). [Abby Connect promo code and 14-day free trial](https://aireceptionists.cc/receptionists/abby-connect/promo-code).
 
 ### Does Abby Connect have a free trial?
 
-Yes: Abby Connect states a 14-day free trial, and its plans then start at $164 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Abby Connect states a 14-day free trial, and its plans then start at $164 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Abby Connect HIPAA compliant?
 

@@ -60,7 +60,11 @@ smrtPhone gives a new customer 30% off smrtPhone Standard or Pro for 3 months th
 
 ### Does smrtPhone have a free trial?
 
-Yes: smrtPhone states a 14-day free trial, and its plans then start at $156 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+smrtPhone's pages state no free trial of a set length. What they say about trying it: "You get 14 days on the base platform. You add a card at sign-up and pay nothing if you cancel before day 15. AI Voice Agents and the power dialer are paid add-ons, not part of the trial". [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
+
+### Can I hear smrtPhone before I buy?
+
+smrtPhone's site has a demo you can listen to or talk to (smrtphone.io/pricing, read Dec 24, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
 
 ### Is smrtPhone HIPAA compliant?
 

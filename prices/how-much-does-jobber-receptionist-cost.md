@@ -78,7 +78,7 @@ Jobber Receptionist gives a new customer who signs up through our link 20% off y
 
 ### Does Jobber Receptionist have a free trial?
 
-Jobber Receptionist offers a free trial, but the pages we read do not state how long it runs. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Jobber Receptionist's pages state no free trial of a set length. What they say about trying it: "Receptionist requires a dedicated phone number and a paid Jobber plan". [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call Jobber Receptionist's AI receptionist before I buy?
 

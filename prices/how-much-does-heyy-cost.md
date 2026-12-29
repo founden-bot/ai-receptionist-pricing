@@ -31,11 +31,11 @@ Heyy's lowest published plan, Pro (AI Voice Employee), is $299 a month, or $3,58
 
 ### Does Heyy have a promo code or discount?
 
-Heyy publishes no promo code, and we never guess one. What every new customer gets is a 7-day free trial, in its pricing page's words: "7-day free trial. Start today, no credit card required." (heyy.io, read Dec 5, 2026). [Heyy promo code and 7-day free trial](https://aireceptionists.cc/receptionists/heyy/promo-code).
+We found no promo code. Heyy lists a 7-day free trial. 7-day free trial. Start today, no credit card required. (heyy.io, checked Dec 5, 2026). [Heyy promo code and 7-day free trial](https://aireceptionists.cc/receptionists/heyy/promo-code).
 
 ### Does Heyy have a free trial?
 
-Yes: Heyy states a 7-day free trial with no card needed, and its plans then start at $299 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Heyy states a 7-day free trial with no card needed, and its plans then start at $299 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Heyy HIPAA compliant?
 

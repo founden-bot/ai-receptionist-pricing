@@ -64,13 +64,9 @@ At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month again
 
 At 300 calls a month of about 3 minutes, LobbyStack costs less: $172 a month against $587 for CallSetter AI, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [CallSetter AI vs LobbyStack, side by side](https://aireceptionists.cc/compare/callsetter-ai-vs-lobbystack).
 
-### Does LobbyStack have a promo code or discount?
-
-LobbyStack publishes no promo code, and we never guess one. What every new customer gets is a 14-day free trial, in its pricing page's words: "Start free with 30 voice minutes a month and a phone number for 14 days." (lobbystack.com, read Dec 27, 2026). [LobbyStack promo code and 14-day free trial](https://aireceptionists.cc/receptionists/lobbystack/promo-code).
-
 ### Does LobbyStack have a free trial?
 
-Yes: LobbyStack states a 14-day free trial, and its plans then start at $30 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+LobbyStack has no free trial, but offers money back: "15 browser test minutes a month. No phone number. Starter and Pro add a dedicated number and a 14-day money-back guarantee". [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is LobbyStack HIPAA compliant?
 

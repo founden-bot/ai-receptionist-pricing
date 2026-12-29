@@ -74,11 +74,11 @@ At 300 calls a month of about 3 minutes, SkipCalls costs less: $49.99 a month ag
 
 ### Does SkipCalls have a promo code or discount?
 
-SkipCalls publishes no promo code, and we never guess one. What every new customer gets is a 7-day free trial, in its pricing page's words: "7-day free trial on Starter monthly · card required" (skipcalls.com, read Dec 27, 2026). [SkipCalls promo code and 7-day free trial](https://aireceptionists.cc/receptionists/skipcalls/promo-code).
+We found no promo code. SkipCalls lists a 7-day free trial on Starter monthly. 7-day free trial on Starter monthly · card required (skipcalls.com, checked Dec 29, 2026). [SkipCalls promo code and 7-day free trial](https://aireceptionists.cc/receptionists/skipcalls/promo-code).
 
 ### Does SkipCalls have a free trial?
 
-Yes: SkipCalls states a 7-day free trial, and its plans then start at $29.99 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+SkipCalls states a 7-day free trial on Starter monthly, and its plans then start at $29.99 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call SkipCalls' AI receptionist before I buy?
 

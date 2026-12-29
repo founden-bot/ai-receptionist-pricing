@@ -69,11 +69,11 @@ At 300 calls a month of about 3 minutes, CallSphere costs less: $154 a month aga
 
 ### Does CallSphere have a promo code or discount?
 
-CallSphere publishes no promo code, and we never guess one. What every new customer gets is a 7-day free trial, in its pricing page's words: "7-day free trial on every plan for new customers ($1 card check, refunded right away). Cancel anytime." (callsphere.ai, read Dec 27, 2026). [CallSphere promo code and 7-day free trial](https://aireceptionists.cc/receptionists/callsphere/promo-code).
+We found no promo code. CallSphere lists a 7-day free trial. 7-day free trial on every plan for new customers ($1 card check, refunded right away). Cancel anytime. (callsphere.ai, checked Dec 27, 2026). [CallSphere promo code and 7-day free trial](https://aireceptionists.cc/receptionists/callsphere/promo-code).
 
 ### Does CallSphere have a free trial?
 
-Yes: CallSphere states a 7-day free trial, and its plans then start at $19 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+CallSphere states a 7-day free trial, and its plans then start at $19 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear CallSphere before I buy?
 

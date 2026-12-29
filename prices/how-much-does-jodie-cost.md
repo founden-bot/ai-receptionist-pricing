@@ -74,11 +74,11 @@ At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $
 
 ### Does Jodie have a promo code or discount?
 
-Jodie publishes no promo code, and we never guess one. What every new customer gets is a 7-day free trial, in its pricing page's words: "Free for your first 7 days. No credit card required. Cancel anytime." (heyjodie.com, read Dec 27, 2026). [Jodie promo code and 7-day free trial](https://aireceptionists.cc/receptionists/jodie/promo-code).
+We found no promo code. Jodie lists a 7-day free trial. Free for your first 7 days. No credit card required. Cancel anytime. (heyjodie.com, checked Dec 27, 2026). [Jodie promo code and 7-day free trial](https://aireceptionists.cc/receptionists/jodie/promo-code).
 
 ### Does Jodie have a free trial?
 
-Yes: Jodie states a 7-day free trial with no card needed, and its plans then start at $49 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Jodie states a 7-day free trial with no card needed, and its plans then start at $49 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Jodie HIPAA compliant?
 

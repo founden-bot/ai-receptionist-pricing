@@ -56,11 +56,11 @@ At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month agains
 
 ### Does EchoCall have a promo code or discount?
 
-EchoCall publishes no promo code, and we never guess one. What every new customer gets is a 14-day free trial, in its pricing page's words: "30 voice minutes and 30 chats free for 14 days, no card required." (echocall.de, read Dec 23, 2026). [EchoCall promo code and 14-day free trial](https://aireceptionists.cc/receptionists/echocall/promo-code).
+We found no promo code. EchoCall lists a 14-day free trial. 30 voice minutes and 30 chats free for 14 days, no card required. (echocall.de, checked Dec 23, 2026). [EchoCall promo code and 14-day free trial](https://aireceptionists.cc/receptionists/echocall/promo-code).
 
 ### Does EchoCall have a free trial?
 
-Yes: EchoCall states a 14-day free trial with no card needed. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+EchoCall states a 14-day free trial with no card needed. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is EchoCall HIPAA compliant?
 

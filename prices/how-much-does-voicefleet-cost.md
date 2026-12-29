@@ -62,7 +62,7 @@ At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month agai
 
 ### Does VoiceFleet have a promo code or discount?
 
-VoiceFleet publishes no promo code, and we never guess one. What every new customer gets is a 7-day trial for $19, in its pricing page's words: "Start 7-Day Live Trial. Free browser test · 7-day live trial ($19 credited to Month 1) · Cancel anytime." (voicefleet.ai, read Dec 27, 2026). [VoiceFleet promo code and 7-day trial for $19](https://aireceptionists.cc/receptionists/voicefleet/promo-code).
+We found no promo code. VoiceFleet lists a 7-day trial for $19. Start 7-Day Live Trial. Free browser test · 7-day live trial ($19 credited to Month 1) · Cancel anytime. (voicefleet.ai, checked Dec 27, 2026). [VoiceFleet promo code and 7-day trial for $19](https://aireceptionists.cc/receptionists/voicefleet/promo-code).
 
 ### Does VoiceFleet have a free trial?
 

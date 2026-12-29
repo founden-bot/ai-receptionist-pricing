@@ -77,11 +77,11 @@ At 300 calls a month of about 3 minutes, Marlie AI costs less: $199 a month agai
 
 ### Does Marlie AI have a promo code or discount?
 
-Marlie AI publishes no promo code, and we never guess one. What every new customer gets is a 14-day free trial, in its pricing page's words: "14-day free trial" (marlie.ai, read Dec 27, 2026). [Marlie AI promo code and 14-day free trial](https://aireceptionists.cc/receptionists/marlie-ai/promo-code).
+We found no promo code. Marlie AI lists a 14-day free trial. Eligible new customers get 14 days free. Add a card at Stripe checkout. $0 is due today. (marlie.ai, checked Dec 29, 2026). [Marlie AI promo code and 14-day free trial](https://aireceptionists.cc/receptionists/marlie-ai/promo-code).
 
 ### Does Marlie AI have a free trial?
 
-Yes: Marlie AI states a 14-day free trial, and its plans then start at $49 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Marlie AI states a 14-day free trial, and its plans then start at $49 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call Marlie AI's AI receptionist before I buy?
 

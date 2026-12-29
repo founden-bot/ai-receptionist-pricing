@@ -59,11 +59,11 @@ At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month agai
 
 ### Does Merrows have a promo code or discount?
 
-Merrows publishes no promo code, and we never guess one. What every new customer gets is a 14-day free trial, in its pricing page's words: "Every paid plan starts with 14 days free." (merrows.ai, read Dec 7, 2026). [Merrows promo code and 14-day free trial](https://aireceptionists.cc/receptionists/merrows/promo-code).
+We found no promo code. Merrows lists a 14-day free trial. Every paid plan starts with 14 days free. (merrows.ai, checked Dec 7, 2026). [Merrows promo code and 14-day free trial](https://aireceptionists.cc/receptionists/merrows/promo-code).
 
 ### Does Merrows have a free trial?
 
-Yes: Merrows states a 14-day free trial, and its plans then start at $148 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Merrows states a 14-day free trial, and its plans then start at $148 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear Merrows before I buy?
 

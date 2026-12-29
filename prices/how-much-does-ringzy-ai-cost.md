@@ -63,11 +63,11 @@ At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month 
 
 ### Does Ringzy AI have a promo code or discount?
 
-Ringzy AI publishes no promo code, and we never guess one. What every new customer gets is a 7-day free trial, in its pricing page's words: "7-day free trial on every plan (card required at signup, not charged until trial ends, cancel any time)" (ringzy.ai, read Dec 23, 2026). [Ringzy AI promo code and 7-day free trial](https://aireceptionists.cc/receptionists/ringzy-ai/promo-code).
+We found no promo code. Ringzy AI lists a 7-day free trial. 7-day free trial on every plan (card required at signup, not charged until trial ends, cancel any time) (ringzy.ai, checked Dec 23, 2026). [Ringzy AI promo code and 7-day free trial](https://aireceptionists.cc/receptionists/ringzy-ai/promo-code).
 
 ### Does Ringzy AI have a free trial?
 
-Yes: Ringzy AI states a 7-day free trial, and its plans then start at $39 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Ringzy AI states a 7-day free trial, and its plans then start at $39 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear Ringzy AI before I buy?
 
