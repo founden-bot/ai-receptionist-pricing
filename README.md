@@ -13,21 +13,21 @@ With an AI receptionist, 300 calls of about 3 minutes cost from $20 a month (Cad
 | Which one works with the software I use? | [By program, 145 of them](guides/which-ai-receptionist-works-with-your-software.md) |
 | What do my own calls cost at each one? | [Type your calls: aireceptionists.cc/cost](https://aireceptionists.cc/cost) |
 | How would one sound answering as my business? | [Hear it in the browser, free: aireceptionists.cc/hear](https://aireceptionists.cc/hear) |
-| What does an answering service with real people cost? | [Billed by their own rules](answers/how-much-does-an-answering-service-cost.md) |
+| What does an answering service with real people cost? | [Billed by their own rules](answers/how-much-does-an-answering-service-cost.md) · [Legal answering services compared](https://aireceptionists.cc/legal-answering-service?utm_source=github&utm_medium=readme&utm_campaign=q1_law_firms) |
 | Which can I ring right now? | [Demo phone numbers](answers/ai-receptionist-demo-phone-numbers.md) |
 | What does one of them charge, plan by plan? | [A price file for each](prices/README.md) |
 | Does the phone company or software I already have offer one? | [151 checked](guides/which-business-software-has-an-ai-receptionist.md) |
 | Which have unlimited minutes? | [And what stops them](answers/ai-receptionists-with-unlimited-minutes.md) |
 | Which can I try without a credit card? | [Trial lengths and limits](https://aireceptionists.cc/free-trial/no-credit-card?utm_source=github&utm_medium=dataset&utm_campaign=no-card-trials) or filter [vendors.csv](vendors.csv) by `card_to_start` equal to `not required`. A blank means unconfirmed. |
-| Can I try it free, and what will I pay after the trial? | [Compare bills and trials](https://founden-bot.github.io/ai-receptionist-pricing/deals-2027/) or [check promo codes](DEALS-2027.md) |
+| Can I try it free, and what will I pay after the trial? | [New Year 2027 deals & free trials](https://aireceptionists.cc/deals?utm_source=github&utm_medium=readme&utm_campaign=q1_expiring_deals) · [Deals finder](https://founden-bot.github.io/ai-receptionist-pricing/deals-2027/) · [DEALS-2027.md](DEALS-2027.md) |
 | Which have no contract, and how do I cancel one? | [Pay by the month](answers/ai-receptionists-with-no-contract.md), [how to cancel, company by company](answers/README.md#how-to-cancel-company-by-company) |
 | Which sign a HIPAA agreement, and which is cheapest? | [With a signed BAA](answers/cheapest-hipaa-ai-receptionist-with-a-baa.md), [company by company](answers/README.md#is-it-hipaa-compliant-and-does-it-sign-a-baa) |
 | Which put an urgent call through at 2am? | [In their own words](answers/ai-receptionists-that-transfer-emergency-calls-at-night.md) |
 | Which AI voice agent cancels or refunds Shopify orders on the phone? | [13 Shopify voice agents compared](answers/shopify-ai-voice-agents-cost-and-orders.md) |
 | Which AI takes restaurant food orders into Toast, Square or Clover? | [13 restaurant ordering systems](answers/ai-phone-ordering-for-restaurants-cost-and-pos.md) |
-| Which AI calls back web forms, Google LSA, Thumbtack or Angi leads in seconds? | [12 speed-to-lead systems compared](answers/ai-speed-to-lead-callback-cost-and-systems.md) |
-| Which HIPAA-BAA AI receptionists book into Dentrix, Open Dental or Eaglesoft? | [11 dental PMS receptionists compared](answers/dental-ai-receptionists-for-dentrix-open-dental-eaglesoft.md) |
-| Which AI receptionists book jobs into ServiceTitan, Housecall Pro, Jobber or Workiz? | [13 trade dispatch systems compared](answers/ai-receptionists-for-servicetitan-housecall-pro-jobber-workiz.md) |
+| Which AI calls back web forms, Google LSA, Thumbtack or Angi leads in seconds? | [12 speed-to-lead systems compared](answers/ai-speed-to-lead-callback-cost-and-systems.md) · [Live comparison](https://aireceptionists.cc/ai-speed-to-lead-callback?utm_source=github&utm_medium=readme&utm_campaign=q1_speed_to_lead) |
+| Which HIPAA-BAA AI receptionists book into Dentrix, Open Dental or Eaglesoft? | [11 dental PMS receptionists compared](answers/dental-ai-receptionists-for-dentrix-open-dental-eaglesoft.md) · [Live comparison](https://aireceptionists.cc/dental-pms-ai-receptionist?utm_source=github&utm_medium=readme&utm_campaign=q1_dental_pms) |
+| Which AI receptionists book jobs into ServiceTitan, Housecall Pro, Jobber or Workiz? | [13 trade dispatch systems compared](answers/ai-receptionists-for-servicetitan-housecall-pro-jobber-workiz.md) · [Live comparison](https://aireceptionists.cc/field-service-dispatch-ai-receptionist?utm_source=github&utm_medium=readme&utm_campaign=q1_field_dispatch) |
 | What do my missed calls cost me? | [Missed-call calculator](https://aireceptionists.cc/calculators/missed-call-roi) |
 | Can I sell one under my own brand, and what do agencies charge? | [Platforms and their cost](answers/white-label-ai-receptionist-platforms-and-cost.md), [agencies' prices](answers/how-much-do-agencies-charge-for-an-ai-receptionist.md) |
 
