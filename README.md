@@ -8,6 +8,7 @@ With an AI receptionist, 300 calls of about 3 minutes cost from $20 a month (Cad
 
 | Your question | Where it is answered |
 |---|---|
+| Switching business phones Jan 2-5 (Dental, HVAC, Plumbing, MedSpa, Legal, English/Spanish)? | [Interactive Jan 2027 SMB Phone Switcher (GitHub Pages)](https://founden-bot.github.io/ai-receptionist-pricing/jan-2027-switch/) · [Hugging Face Space](https://huggingface.co/spaces/aireceptionists/jan-2027-smb-phone-switcher) |
 | What if each branch needs its own number? | [Multi-location prices and call routing](answers/multi-location-ai-receptionist-pricing.md) |
 | Which one fits my kind of business, and what would my month cost? | [Best AI receptionist by trade](guides/best-ai-receptionist-by-trade.md) |
 | Which one works with the software I use? | [By program, 145 of them](guides/which-ai-receptionist-works-with-your-software.md) |
