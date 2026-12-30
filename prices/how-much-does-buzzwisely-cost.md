@@ -1,6 +1,6 @@
 # How much does BuzzWisely cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** BuzzWisely is an AI receptionist. Its lowest published plan is $289 a month with 775 minutes. 300 calls a month of about 3 minutes each come to up to $389 a month on Honey. Read on buzzwisely.com, Dec 27, 2026.
+**Short answer.** BuzzWisely is an AI receptionist. Its lowest published plan is $289 a month with 775 minutes. 300 calls a month of about 3 minutes each come to up to $389 a month on Honey. Read on buzzwisely.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Honey | $389 | 1,200 minutes | Not stated |
 | Enterprise | On request | Pooled minutes shared across every location | Not stated |
 
-Prices read on [its own page](https://buzzwisely.com/pricing/), 2026-12-27.
+Prices read on [its own page](https://buzzwisely.com/pricing/), 2026-12-30.
 
 ## What a real month comes to
 
@@ -27,21 +27,29 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Dentrix, Open Dental, Curve Dental, athenahealth |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, Jobber, ServiceTitan, Boulevard |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Calendly, Google Calendar, Jobber, PracticePanther |
 | [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | Square Appointments, Boulevard, Mindbody, Google Calendar |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Google Calendar, Calendly, Zoho CRM, athenahealth |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $310 | Dentrix, Open Dental, Curve Dental, athenahealth |
 
 ## More about BuzzWisely
 
+### What is BuzzWisely?
+
+BuzzWisely is an AI receptionist for small businesses, from dental offices to law firms and salons. BuzzWisely is a 24/7 AI receptionist for small businesses (dental, medical, chiropractic, law firms, salons, restaurants, home services and real estate) that answers in 15 languages, books into calendars and practice software, routes urgent calls and offers a HIPAA BAA on every plan, from $289 a month.
+
 ### How much does BuzzWisely cost a year?
 
-BuzzWisely's lowest published plan, Nectar, is $289 a month, or $3,468 a year. For 300 calls a month of 3 minutes each, Honey costs $389 a month, or $4,668 for twelve months at the same usage. A lower tier may cost less, depending on its unpublished overage rate. Prices from buzzwisely.com, read Dec 27, 2026. Renewal prices can change.
+BuzzWisely's lowest published plan, Nectar, is $289 a month, or $3,468 a year. For 300 calls a month of 3 minutes each, Honey costs $389 a month, or $4,668 for twelve months at the same usage. A lower tier may cost less, depending on its unpublished overage rate. Prices from buzzwisely.com, read Dec 30, 2026. Renewal prices can change.
+
+### Is BuzzWisely legit, and is it any good?
+
+It is based in Irvine, California, US. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
 
 ### Has BuzzWisely raised its prices?
 
-Its plans changed. The $99 plan for one-person businesses is gone. Its lowest price was $99 a month (200 minutes) on Aug 13, 2026 and is $289 a month (775 minutes) today. A page that says BuzzWisely starts at $99 gives an earlier price, last seen on its own page on Aug 13, 2026. From dated copies of buzzwisely.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+Its plans changed. The $99 plan for one-person businesses is gone. Its lowest price was $99 a month (200 minutes) on Aug 13, 2026 and is $289 a month (775 minutes) today. A page that says BuzzWisely starts at $99 gives an earlier price, last seen on its own page on Aug 13, 2026. From dated copies of buzzwisely.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 30, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Does BuzzWisely have a free trial?
 
@@ -69,7 +77,7 @@ BuzzWisely names 9 trades on its own pages: dental offices, medical practices, H
 
 ### What are the alternatives to BuzzWisely?
 
-291 other AI receptionists and answering services serve the same trades or any small business. BuzzWisely alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+344 other AI receptionists and answering services serve the same trades or any small business. BuzzWisely alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -1,6 +1,6 @@
 # How much does Marblism cost? Every published plan (December 2026)
 
-**Short answer.** Marblism is an AI receptionist. Its lowest published plan is $44 a month. Read on marblism.com, Dec 27, 2026.
+**Short answer.** Marblism is an AI receptionist. Its lowest published plan is $44 a month. Read on marblism.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -8,7 +8,7 @@
 | --- | ---: | --- | --- |
 | All 7 AI employees, Receptionist Rachel included | $44 | Answers every call, 24/7 | Not stated |
 
-Prices read on [its own page](https://www.marblism.com/pricing), 2026-12-27.
+Prices read on [its own page](https://www.marblism.com/pricing), 2026-12-30.
 
 ## Closest ones with a price you can work out
 
@@ -19,18 +19,26 @@ What 300 calls a month cost at Marblism cannot be worked out from its pages. The
 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $20 | Google Calendar, Microsoft Outlook |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar, Microsoft Outlook |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Microsoft Outlook |
 | [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $149 | Google Calendar, Microsoft Outlook |
+| [Zeeg](https://aireceptionists.cc/receptionists/zeeg) | $157 | Google Calendar, Microsoft Outlook |
 
 ## More about Marblism
 
+### What is Marblism?
+
+Marblism sells AI employees for small businesses, including a receptionist that answers the phone. Marblism sells one subscription covering seven AI employees (email, social, leads, SEO, website, legal and a phone receptionist named Rachel), aimed at solo owners and small businesses; Rachel answers calls on her own number, books into Google or Outlook calendars and transfers urgent calls.
+
 ### How much does Marblism cost a year?
 
-Marblism's lowest published plan, All 7 AI employees, Receptionist Rachel included, is $44 a month, or $528 a year. With annual billing it is $24 a month, or $288 a year. Prices from marblism.com, read Dec 27, 2026. Renewal prices can change.
+Marblism's lowest published plan, All 7 AI employees, Receptionist Rachel included, is $44 a month, or $528 a year. With annual billing it is $24 a month, or $288 a year. Prices from marblism.com, read Dec 30, 2026. Renewal prices can change.
+
+### Is Marblism legit, and is it any good?
+
+It is based in London, United Kingdom. It has 4.7 of 5 from 1,331 Trustpilot reviews of Marblism. Its app has 4.0 of 5 from 29 ratings on Apple's App Store.
 
 ### What do customers say about Marblism?
 
-Its app has 4.0 of 5 from 29 ratings on Apple's App Store. Of the 19 written App Store reviews we read (Oct 2025 to Dec 2026), the praise that comes back: saves owners time on everyday business tasks (3); price feels worth it for what you get (3); support takes care of problems customers run into (2). The complaints that come back: bugs and glitches sometimes stop things working (3); aI assistants get tasks wrong (3); sales and lead efforts show little result (3). The reviews are of the whole app, not of its AI receptionist alone.
+It has 4.7 of 5 from 1,331 reviews on Trustpilot (Dec 30, 2026). They are about all of Marblism, not its AI receptionist alone. Its app has 4.0 of 5 from 29 ratings on Apple's App Store. Of the 19 written App Store reviews we read (Oct 2025 to Dec 2026), the praise that comes back: saves owners time on everyday business tasks (3); price feels worth it for what you get (3); support takes care of problems customers run into (2). The complaints that come back: bugs and glitches sometimes stop things working (3); AI assistants get tasks wrong (3); sales and lead efforts show little result (3). The app's reviews are of the whole app, not of its AI receptionist alone.
 
 ### How long does Marblism take to set up?
 
@@ -38,7 +46,7 @@ You give Rachel a new US number or forward your own, then describe your business
 
 ### Has Marblism raised its prices?
 
-No. Its lowest price is $44 a month, as on 6 dated copies of its pricing page from Jan 18 to Aug 17, 2026. Its plans cost the same today. From dated copies of marblism.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No. Its lowest price is $44 a month, as on 6 dated copies of its pricing page from Jan 18 to Aug 17, 2026. Its plans cost the same today. From dated copies of marblism.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 30, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Does Marblism have a promo code or discount?
 
@@ -46,7 +54,7 @@ Marblism gives a new customer who signs up through our link 60% off the yearly p
 
 ### Does Marblism have a free trial?
 
-The pages of Marblism we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Marblism we read do not mention a free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call Marblism's AI receptionist before I buy?
 
@@ -70,7 +78,7 @@ Marblism names one trade on its own pages: home service businesses. It also sell
 
 ### What are the alternatives to Marblism?
 
-205 other AI receptionists and answering services serve the same trades or any small business. Marblism alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+250 other AI receptionists and answering services serve the same trades or any small business. Marblism alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

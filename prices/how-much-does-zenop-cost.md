@@ -1,6 +1,6 @@
 # How much does ZenOp cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** ZenOp is an AI receptionist. Its lowest published plan is $150 a month with 100 minutes. 300 calls a month of about 3 minutes each come to $550 a month on Business. Read on thezenop.com, Dec 27, 2026.
+**Short answer.** ZenOp is an AI receptionist. Its lowest published plan is $150 a month with 100 minutes. 300 calls a month of about 3 minutes each come to $550 a month on Business. Read on thezenop.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -11,7 +11,7 @@
 | Pro | $350 | 400 minutes | Not stated |
 | Business | $550 | 1,000 minutes | Not stated |
 
-Prices read on [its own page](https://thezenop.com/pricing), 2026-12-27.
+Prices read on [its own page](https://thezenop.com/pricing), 2026-12-30.
 
 ## What a real month comes to
 
@@ -36,29 +36,37 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ## More about ZenOp
 
+### What is ZenOp?
+
+ZenOp is an AI receptionist that answers small business calls around the clock and books appointments. An AI phone receptionist for small businesses that answers calls 24/7, books appointments on Google Calendar and texts callers, on four flat monthly plans from $150 with every feature on every plan.
+
 ### How much does ZenOp cost a year?
 
-ZenOp's lowest published plan, Starter, is $150 a month, or $1,800 a year. For 300 calls a month of 3 minutes each, Business costs $550 a month, or $6,600 for twelve months at the same usage. Prices from thezenop.com, read Dec 27, 2026. Renewal prices can change.
+ZenOp's lowest published plan, Starter, is $150 a month, or $1,800 a year. For 300 calls a month of 3 minutes each, Business costs $550 a month, or $6,600 for twelve months at the same usage. Prices from thezenop.com, read Dec 30, 2026. Renewal prices can change.
+
+### Is ZenOp legit, and is it any good?
+
+It is based in Irvine, California, United States. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call. You can try it for 30 days before you pay.
 
 ### Has ZenOp raised its prices?
 
-Yes. Its lowest price was $97 a month (50 minutes) on Jun 9, 2026 and is $150 a month (100 minutes) today. A month of 300 calls of three minutes came to $497 then and comes to $550 now. A page that says ZenOp starts at $97 gives an earlier price, last seen on its own page on Jun 9, 2026. From dated copies of thezenop.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+Yes. Its lowest price was $97 a month (50 minutes) on Jun 9, 2026 and is $150 a month (100 minutes) today. A month of 300 calls of three minutes came to $497 then and comes to $550 now. A page that says ZenOp starts at $97 gives an earlier price, last seen on its own page on Jun 9, 2026. From dated copies of thezenop.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 30, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is ZenOp cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of ZenOp that costs least at that volume comes to $550 a month on its published prices. Of the 109 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 98 cost less (the lowest, Caddy, $19.99) and 11 cost more. Across every kind of product for the same trades, 139 of 158 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than ZenOp](https://aireceptionists.cc/receptionists/zenop/alternatives).
+At 300 calls a month of about 3 minutes, the plan of ZenOp that costs least at that volume comes to $550 a month on its published prices. Of the 110 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 100 cost less (the lowest, Caddy, $19.99) and 10 cost more. Across every kind of product for the same trades, 144 of 170 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than ZenOp](https://aireceptionists.cc/receptionists/zenop/alternatives).
 
 ### Is ZenOp or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $550 for ZenOp, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs ZenOp, side by side](https://aireceptionists.cc/compare/ask-benny-vs-zenop).
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $550 for ZenOp, on their published prices (read Dec 30, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs ZenOp, side by side](https://aireceptionists.cc/compare/ask-benny-vs-zenop).
 
 ### Is ZenOp or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $550 for ZenOp, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Frontivo.io vs ZenOp, side by side](https://aireceptionists.cc/compare/frontivo-vs-zenop).
+At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $550 for ZenOp, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [Frontivo.io vs ZenOp, side by side](https://aireceptionists.cc/compare/frontivo-vs-zenop).
 
 ### Does ZenOp have a free trial?
 
-Yes: ZenOp states a 30-day free trial with no card needed, and its plans then start at $150 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+ZenOp states a 30-day free trial with no card needed, and its plans then start at $150 a month. [Every AI receptionist you can start without a card](https://aireceptionists.cc/free-trial/no-credit-card).
 
 ### Can I call ZenOp's AI receptionist before I buy?
 
@@ -78,7 +86,7 @@ ZenOp names 15 trades on its own pages: dental offices, med spas, HVAC contracto
 
 ### What are the alternatives to ZenOp?
 
-282 other AI receptionists and answering services serve the same trades or any small business. ZenOp alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+332 other AI receptionists and answering services serve the same trades or any small business. ZenOp alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -8,11 +8,10 @@ This counts only an AI that answers the business's calls and talks with the call
 
 ## Others that connect to Pipedrive
 
-65 others say on their own pages that they connect to Pipedrive, 43 of them directly. The lowest bills on a plan that includes the connection:
+66 others say on their own pages that they connect to Pipedrive, 43 of them directly. The lowest bills on a plan that includes the connection:
 
 | Receptionist | 100 calls | 300 calls | 600 calls |
 | --- | ---: | ---: | ---: |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | $90 | $90 |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $99 | $99 | $99 |
 | [Squaretalk](https://aireceptionists.cc/receptionists/squaretalk) | $42 | $126 | $252 |
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $68 | $146 | $218 |
@@ -20,6 +19,7 @@ This counts only an AI that answers the business's calls and talks with the call
 | [Zeeg](https://aireceptionists.cc/receptionists/zeeg) | $72 | $157 | $302 |
 | [Bigly Sales](https://aireceptionists.cc/receptionists/bigly-sales) | $99 | $179 | $359 |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $94 | $184 | $319 |
+| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $67 | $199 | $399 |
 
 A bill is the plan plus the extra minutes or calls it would charge, at 3 minutes a call, on the cheapest plan for that month. Taxes and setup fees are not in it. Nobody pays for a place: the order is the bill. All of them, in their own words: [AI receptionists that work with Pipedrive](ai-receptionist-that-works-with-pipedrive.md).
 

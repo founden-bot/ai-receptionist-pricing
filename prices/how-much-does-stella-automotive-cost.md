@@ -16,13 +16,21 @@ What 300 calls a month cost at STELLA Automotive AI cannot be worked out from it
 
 ## More about STELLA Automotive AI
 
+### What is STELLA Automotive AI?
+
+STELLA Automotive AI sells an AI that answers car dealers' calls around the clock. STELLA Automotive AI sells an AI voice assistant to car dealerships. STELLA Reception answers inbound calls around the clock, routes them and books sales and service appointments, and sister products cover outbound calls, texting and reporting. It is built only for automotive retail, with a Tampa, Florida base.
+
+### Is STELLA Automotive AI legit, and is it any good?
+
+STELLA was founded in 2022, together with car dealers and investors from the trade. It is based in Tampa, FL, United States. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### How long does STELLA Automotive AI take to set up?
 
 STELLA says its onboarding team handles setup and integration, and that most dealerships are live within days.
 
 ### Does STELLA Automotive AI have a free trial?
 
-The pages of STELLA Automotive AI we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of STELLA Automotive AI we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is STELLA Automotive AI HIPAA compliant?
 
@@ -34,7 +42,7 @@ STELLA Automotive AI names one trade on its own pages: car dealerships.
 
 ### What are the alternatives to STELLA Automotive AI?
 
-186 other AI receptionists and answering services serve the same trades. STELLA Automotive AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+229 other AI receptionists and answering services serve the same trades. STELLA Automotive AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

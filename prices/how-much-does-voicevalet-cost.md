@@ -16,9 +16,17 @@ What 300 calls a month cost at VoiceValet cannot be worked out from its pages. T
 
 ## More about VoiceValet
 
+### What is VoiceValet?
+
+VoiceValet is an AI receptionist that answers calls and texts for home service businesses. VoiceValet is an AI receptionist for home service businesses and franchises, based in Vancouver. It answers calls and texts 24/7, books jobs into field service and CRM software, and passes urgent calls to a person.
+
+### Is VoiceValet legit, and is it any good?
+
+It is based in Vancouver, Canada. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call. You can try it for 14 days before you pay.
+
 ### Does VoiceValet have a free trial?
 
-Yes: VoiceValet states a 14-day free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+VoiceValet states a 14-day free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is VoiceValet HIPAA compliant?
 
@@ -34,7 +42,7 @@ VoiceValet names 23 trades on its own pages: medical practices, HVAC contractors
 
 ### What are the alternatives to VoiceValet?
 
-275 other AI receptionists and answering services serve the same trades. VoiceValet alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+325 other AI receptionists and answering services serve the same trades. VoiceValet alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

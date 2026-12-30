@@ -2,7 +2,7 @@
 
 **Short answer.** Yes: Weave AI Receptionist. It answers calls and texts and books appointments for dental, medical and optometry offices. Weave calls it early access, and veterinary offices join a waitlist. Price: quoted by its sales team, on top of a Weave plan.
 
-Read on [its own page](https://www.getweave.com/plans/), December 27, 2026.
+Read on [its own page](https://www.getweave.com/plans/), December 30, 2026.
 
 This counts only an AI that answers the business's calls and talks with the caller. A phone menu, voicemail transcripts, a text after a missed call or a website chatbot is not one.
 

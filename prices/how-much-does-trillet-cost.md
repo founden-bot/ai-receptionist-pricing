@@ -37,9 +37,17 @@ What 300 calls a month cost at Trillet Juney cannot be worked out from its pages
 
 ## More about Trillet Juney
 
+### What is Trillet Juney?
+
+Trillet Juney is an AI receptionist that answers calls for small trades and practices. AI receptionist for small trades and practices (Juney, a phone app that answers calls, texts booking links and books into Google Calendar on its Pro plan), sold alongside a voice AI platform that agencies resell to their own clients.
+
 ### How much does Trillet Juney cost a year?
 
 Trillet Juney's lowest published plan, Juney Starter, is $49 a month, or $588 a year. Prices from trillet.ai, read Dec 1, 2026. Renewal prices can change.
+
+### Is Trillet Juney legit, and is it any good?
+
+It is based in Cremorne, VIC, Australia. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call. You can try it for 7 days before you pay.
 
 ### Has Trillet Juney raised its prices?
 
@@ -47,7 +55,7 @@ Yes. The lowest price of its one-business receptionist was $29 a month (150 minu
 
 ### Does Trillet Juney have a free trial?
 
-Yes: Trillet Juney states a 7-day free trial, and its plans then start at $49 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Trillet Juney states a 7-day free trial, and its plans then start at $49 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Trillet Juney HIPAA compliant?
 
@@ -67,7 +75,7 @@ Trillet Juney names 27 trades on its own pages: dental offices, medical practice
 
 ### What are the alternatives to Trillet Juney?
 
-283 other AI receptionists and answering services serve the same trades or any small business. Trillet Juney alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+336 other AI receptionists and answering services serve the same trades or any small business. Trillet Juney alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

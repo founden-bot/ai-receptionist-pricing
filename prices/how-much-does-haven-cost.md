@@ -16,9 +16,17 @@ What 300 calls a month cost at Haven cannot be worked out from its pages. The 5 
 
 ## More about Haven
 
+### What is Haven?
+
+Haven sells AI agents that answer resident and leasing calls and texts for property managers. Haven sells AI voice and text agents to property management companies. The agents answer resident and leasing calls and texts at any hour, triage maintenance requests, dispatch vendors and book tours inside the property management software the firm already runs.
+
+### Is Haven legit, and is it any good?
+
+It is based in Dover, United States. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Does Haven have a free trial?
 
-The pages of Haven we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Haven we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear Haven before I buy?
 
@@ -38,7 +46,7 @@ Haven names one trade on its own pages: property managers.
 
 ### What are the alternatives to Haven?
 
-192 other AI receptionists and answering services serve the same trades. Haven alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+236 other AI receptionists and answering services serve the same trades. Haven alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

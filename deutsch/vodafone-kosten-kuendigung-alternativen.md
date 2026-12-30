@@ -26,7 +26,7 @@ Die günstigsten in unserem Vergleich. Preise im Monat ohne MwSt., 2 Minuten je 
 | [Famulor](https://aireceptionists.cc/de/anbieter/famulor) | 30 € | 81 € | 129 € | 800 Credits zum Start, ohne Kreditkarte |
 | [IONOS](https://aireceptionists.cc/de/anbieter/ionos) | 58 € | 83 € | 83 € | 1 Monat kostenlos |
 | [Placetel AI](https://aireceptionists.cc/de/anbieter/placetel) | 88 € | 88 € | 158 € | 30 Tage mit 50 Freiminuten, ohne Zahlungsdaten |
-| Allo | 90 € | 90 € | 90 € | 3 Tage kostenlos |
+| [EchoCall](https://aireceptionists.cc/de/anbieter/echocall) | 36 € | 108 € | 180 € | 30 Minuten, 14 Tage gültig, ohne Kreditkarte |
 
 - **Die Umleitung am Handy reicht, wenn** Ihre Kunden auf einer Mobilnummer anrufen. Der Code ist in einer Minute eingetippt und genauso schnell wieder aus.
 - **Fragen Sie nach einer Telefonanlage, wenn** mehrere Leute unter einer Festnetznummer arbeiten. Dann stellen Sie die Umleitung in der Telefonanlage oder im Router ein, nicht am einzelnen Handy.

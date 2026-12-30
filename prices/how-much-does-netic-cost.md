@@ -16,13 +16,21 @@ What 300 calls a month cost at Netic cannot be worked out from its pages. The 5 
 
 ## More about Netic
 
+### What is Netic?
+
+Netic is an AI that answers and books calls and texts for large home service companies. Netic is an enterprise AI revenue platform that answers and books inbound calls, texts and web leads for large home-service and similar companies and runs outbound campaigns, sold through a demo.
+
+### Is Netic legit, and is it any good?
+
+It is based in San Francisco, US. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### How long does Netic take to set up?
 
 Netic says it can go live within minutes. It names no setup fee, so ask whether there is one.
 
 ### Does Netic have a free trial?
 
-The pages of Netic we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Netic we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Netic HIPAA compliant?
 
@@ -42,7 +50,7 @@ Netic names 8 trades on its own pages: HVAC contractors, plumbers, electricians,
 
 ### What are the alternatives to Netic?
 
-229 other AI receptionists and answering services serve the same trades. Netic alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+277 other AI receptionists and answering services serve the same trades. Netic alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -29,18 +29,32 @@ Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fe
 
 ## Closest ones that cost less for the same month
 
-The 2 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+The 4 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) | $270 | None of the same |
 | [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | $299 | Filevine, Pipedrive |
+| [Answering Specialists](https://aireceptionists.cc/receptionists/answering-specialists) | $340 | None of the same |
+| [Virtual Headquarters](https://aireceptionists.cc/receptionists/virtual-headquarters) | $391 | None of the same |
 
 ## More about Smith.ai
+
+### What is Smith.ai?
+
+Smith.ai answers small-business calls with AI, live human receptionists, or both. Smith.ai answers small-business calls with an AI receptionist, live North American human receptionists, or a hybrid of both, with per-call (not per-minute) pricing and a strong legal and home-services focus.
 
 ### How much does Smith.ai cost a year?
 
 Smith.ai's lowest published plan, AI-first Basic, is $50 a month, or $600 a year. For 300 calls a month of 3 minutes each, AI-first Pro (300 calls) costs $500 a month, or $6,000 for twelve months at the same usage. Prices from smith.ai, read Dec 27, 2026. Renewal prices can change.
+
+### Is Smith.ai legit, and is it any good?
+
+It is based in Los Altos, California, United States. It has 4.2 of 5 from 389 Trustpilot reviews. Smith goes month by month. When you cancel, you pay to the end of the month you are in.
+
+### What do customers say about Smith.ai?
+
+It has 4.2 of 5 from 389 reviews on Trustpilot and 4.8 of 5 from 50 reviews on Capterra (Dec 30, 2026).
 
 ### Can I cancel Smith.ai?
 
@@ -56,11 +70,11 @@ No, it got cheaper. The lowest price of its AI receptionist was $95 a month (50 
 
 ### Is Smith.ai cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Smith.ai that costs least at that volume comes to $500 a month on its published prices. Of the 6 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 2 cost less (the lowest, ReceptionHQ, $270) and 4 cost more. Across every kind of product for the same trades, 129 of 151 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Smith.ai](https://aireceptionists.cc/receptionists/smith-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Smith.ai that costs least at that volume comes to $500 a month on its published prices. Of the 9 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, ReceptionHQ, $270) and 6 cost more. Across every kind of product for the same trades, 134 of 164 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Smith.ai](https://aireceptionists.cc/receptionists/smith-ai/alternatives).
 
 ### Is Smith.ai or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Smith.ai costs less: $500 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Smith.ai, side by side](https://aireceptionists.cc/compare/agentzap-vs-smith-ai).
+At 300 calls a month of about 3 minutes, Smith.ai costs less: $500 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 30, 2026). At another volume the order can change. [AgentZap vs Smith.ai, side by side](https://aireceptionists.cc/compare/agentzap-vs-smith-ai).
 
 ### Is Smith.ai or Ask Benny cheaper?
 
@@ -72,7 +86,7 @@ We found no Smith.ai code for everyone. The ones it publishes are for members of
 
 ### Does Smith.ai have a free trial?
 
-Smith.ai has no free trial, but offers money back: "AI Receptionist Basic: 25 calls/month $2.00/call (~1 call/day) 30-day money-back guarantee $50 /mo | Human plans: All plans include a 30-day money-back guarantee". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Smith.ai has no free trial, but offers money back: "AI Receptionist Basic: 25 calls/month $2.00/call (~1 call/day) 30-day money-back guarantee $50 /mo | Human plans: All plans include a 30-day money-back guarantee". [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call Smith.ai's AI receptionist before I buy?
 
@@ -96,7 +110,7 @@ Smith.ai names 21 trades on its own pages: medical practices, HVAC contractors, 
 
 ### What are the alternatives to Smith.ai?
 
-277 other AI receptionists and answering services serve the same trades or any small business. Smith.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+329 other AI receptionists and answering services serve the same trades or any small business. Smith.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

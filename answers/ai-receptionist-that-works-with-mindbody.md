@@ -10,9 +10,9 @@
 | [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | Direct | "Mindbody" ([source](https://www.futurocorp.com/about/futuro-agent-tools-and-integrations)) |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $299 | Direct | "Mindbody The marketplace for fitness and wellness" ([source](https://www.getnextphone.com/integrations)) |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Direct | "V Vagaro M Mindbody B Booker" ([source](https://buzzwisely.com/integrations)) |
-| [Rexpt](https://aireceptionists.cc/receptionists/rexpt) | $435 | Direct | "We have a Mindbody integration for wellness booking flows." ([source](https://www.rxpt.ai/pricing)) |
 | [Merrows](https://aireceptionists.cc/receptionists/merrows) | $441 | Direct | "A client who calls to book is offered the open times on the schedule, the appointment is written to the schedule, and Mindbody sends the confirmation, as it does for a bo" ([source](https://www.merrows.ai/en/integrations/mindbody)) |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Direct | "Mindbody Wellness and studio booking for Mindbody businesses." ([source](https://www.lippy.ai/integrations)) |
+| [Rexpt](https://aireceptionists.cc/receptionists/rexpt) | $460 | Direct | "We have a Mindbody integration for wellness booking flows." ([source](https://www.rxpt.ai/pricing)) |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "Mindbody AI Receptionist / Fitness & Spa Answering Service" ([source](https://agentzap.ai/integrations/mindbody)) |
 | [BookingBee](https://aireceptionists.cc/receptionists/bookingbee) | $766 | Direct | "Mindbody / Treatments booked into Mindbody while your team stays with the client in the room." ([source](https://www.bookingbee.ai/integrations)) |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "Mindbody / Calendar & Scheduling" ([source](https://www.abby.com/integrations/)) |
@@ -31,7 +31,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/mindbody](htt
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-28. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-30. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

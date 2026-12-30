@@ -28,7 +28,7 @@ Als Konversation zählen auch SMS und automatische Rückrufe, die Sie über die 
 
 ## Was andere für dieselben Anrufe kosten
 
-Bei 300 Anrufen kosten 8 Anbieter weniger als VITAS, hier die sechs günstigsten. Preise im Monat ohne MwSt., 2 Minuten je Anruf.
+Bei 300 Anrufen kosten 7 Anbieter weniger als VITAS, hier die sechs günstigsten. Preise im Monat ohne MwSt., 2 Minuten je Anruf.
 
 | Anbieter | 100 Anrufe | 300 Anrufe | 500 Anrufe | Kostenlos testen |
 | --- | ---: | ---: | ---: | --- |
@@ -37,7 +37,7 @@ Bei 300 Anrufen kosten 8 Anbieter weniger als VITAS, hier die sechs günstigsten
 | [Famulor](https://aireceptionists.cc/de/anbieter/famulor) | 30 € | 81 € | 129 € | 800 Credits zum Start, ohne Kreditkarte |
 | [IONOS](https://aireceptionists.cc/de/anbieter/ionos) | 58 € | 83 € | 83 € | 1 Monat kostenlos |
 | [Placetel AI](https://aireceptionists.cc/de/anbieter/placetel) | 88 € | 88 € | 158 € | 30 Tage mit 50 Freiminuten, ohne Zahlungsdaten |
-| Allo | 90 € | 90 € | 90 € | 3 Tage kostenlos |
+| [EchoCall](https://aireceptionists.cc/de/anbieter/echocall) | 36 € | 108 € | 180 € | 30 Minuten, 14 Tage gültig, ohne Kreditkarte |
 
 - **VITAS passt, wenn** Ihre Gespräche lang sind: Ein Anruf von zehn Minuten kostet bei VITAS so viel wie einer von einer Minute.
 - **Nehmen Sie einen anderen, wenn** Ihre Anrufe kurz sind oder Ihre Kunden mehrere Sprachen sprechen. Bei Abrechnung je Minute zahlen Sie für einen kurzen Anruf weniger, und andere Sprachen sind meist enthalten.

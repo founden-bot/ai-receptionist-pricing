@@ -16,9 +16,21 @@ What 300 calls a month cost at Adit cannot be worked out from its pages. The 5 t
 
 ## More about Adit
 
+### What is Adit?
+
+Adit is practice software for dental, eye and chiropractic offices; its AI answers missed calls. Adit is an all-in-one dental/optometry/chiropractic practice platform whose AI Front Desk agent answers after-hours and missed calls, books appointments and syncs summaries to the EHR.
+
 ### Does Adit have an AI receptionist?
 
 Yes: AI Front Desk. It answers after-hours and missed calls for dental, eye care and chiropractic offices and books the appointment. Price: quoted by its sales team. [The same answer for 151 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+
+### Is Adit legit, and is it any good?
+
+It is based in Houston, Texas, United States. It has 4.7 of 5 from 316 Capterra reviews of Adit. Adit says there is no binding contract and you can cancel at any time, but it ties that to a one-year marketing programme. Ask what holds without it.
+
+### What do customers say about Adit?
+
+It has 4.7 of 5 from 316 reviews on Capterra (Dec 30, 2026). They are about all of Adit, not its AI receptionist alone.
 
 ### Can I cancel Adit?
 
@@ -30,7 +42,7 @@ Adit's average customer is live within 21 days, it says.
 
 ### Does Adit have a free trial?
 
-The pages of Adit we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Adit we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Adit HIPAA compliant?
 
@@ -50,7 +62,7 @@ Adit names 3 trades on its own pages: dental offices, chiropractors and optometr
 
 ### What are the alternatives to Adit?
 
-216 other AI receptionists and answering services serve the same trades. Adit alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+263 other AI receptionists and answering services serve the same trades. Adit alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

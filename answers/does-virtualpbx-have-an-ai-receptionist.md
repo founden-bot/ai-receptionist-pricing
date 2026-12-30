@@ -2,7 +2,7 @@
 
 **Short answer.** Yes: AI Employee. It answers after hours, screens calls and sends them to the right person. Price: $99 a month with the phone service for up to 5 people.
 
-Read on [its own page](https://www.virtualpbx.com/pricing/), December 27, 2026.
+Read on [its own page](https://www.virtualpbx.com/pricing/), December 30, 2026.
 
 This counts only an AI that answers the business's calls and talks with the caller. A phone menu, voicemail transcripts, a text after a missed call or a website chatbot is not one.
 

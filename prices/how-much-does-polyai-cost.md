@@ -1,6 +1,6 @@
 # How much does PolyAI cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** PolyAI is a platform for building your own AI voice agent. Its lowest published plan is $49 a month with 250 minutes. An extra minute costs $0.30. 300 calls a month of about 3 minutes each come to $199 a month on Plus. Read on poly.ai, Dec 27, 2026.
+**Short answer.** PolyAI is a platform for building your own AI voice agent. Its lowest published plan is $49 a month with 250 minutes. An extra minute costs $0.30. 300 calls a month of about 3 minutes each come to $199 a month on Plus. Read on poly.ai, Dec 30, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Plus | $199 | 1,000 minutes | $0.25 a minute |
 | Scale | $299 | 1,500 minutes | $0.20 a minute |
 
-Prices read on [its own page](https://poly.ai/pricing), 2026-12-27.
+Prices read on [its own page](https://poly.ai/pricing), 2026-12-30.
 
 ## What a real month comes to
 
@@ -36,32 +36,44 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, Calendly, HubSpot |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Dentrix, ModMed, Google Calendar, Microsoft Outlook |
 | [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | Google Calendar, Calendly, Shopify, HubSpot |
+| [800.com](https://aireceptionists.cc/receptionists/800-com) | $149 | Google Calendar, Calendly, Microsoft Outlook, Slack |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $154 | Google Calendar, Calendly, HubSpot, Salesforce |
 | [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | Google Calendar, Microsoft Outlook, Calendly, HubSpot |
 
 ## More about PolyAI
 
+### What is PolyAI?
+
+PolyAI builds voice AI that answers calls for large and multi-site businesses, such as restaurants. PolyAI builds voice agents that answer and handle phone calls for enterprise and multi-site businesses, including restaurants, hotels and healthcare providers, with a self-serve plan tier for smaller operators.
+
 ### How much does PolyAI cost a year?
 
-PolyAI's lowest published plan, Essentials, is $49 a month, or $588 a year. For 300 calls a month of 3 minutes each, Plus costs $199 a month, or $2,388 for twelve months at the same usage. Prices from poly.ai, read Dec 27, 2026. Renewal prices can change.
+PolyAI's lowest published plan, Essentials, is $49 a month, or $588 a year. For 300 calls a month of 3 minutes each, Plus costs $199 a month, or $2,388 for twelve months at the same usage. Prices from poly.ai, read Dec 30, 2026. Renewal prices can change.
+
+### Is PolyAI legit, and is it any good?
+
+It is based in London, UK. It has 5.0 of 5 from 3 reviews on Capterra (Dec 30, 2026).
+
+### What do customers say about PolyAI?
+
+It has 5.0 of 5 from 3 reviews on Capterra (Dec 30, 2026).
 
 ### Is PolyAI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of PolyAI that costs least at that volume comes to $199 a month on its published prices. Of the 15 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 13 cost less (the lowest, Retell AI, $63) and 2 cost more. Across every kind of product for the same trades, 54 of 136 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than PolyAI](https://aireceptionists.cc/receptionists/polyai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of PolyAI that costs least at that volume comes to $199 a month on its published prices. Of the 16 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 14 cost less (the lowest, Telnyx AI, $45) and 2 cost more. Across every kind of product for the same trades, 55 of 149 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than PolyAI](https://aireceptionists.cc/receptionists/polyai/alternatives).
 
 ### Is PolyAI or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $199 for PolyAI, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs PolyAI, side by side](https://aireceptionists.cc/compare/ask-benny-vs-polyai).
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $199 for PolyAI, on their published prices (read Dec 30, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs PolyAI, side by side](https://aireceptionists.cc/compare/ask-benny-vs-polyai).
 
 ### Is PolyAI or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, PolyAI costs less: $199 a month against $409 for Frontivo.io, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Frontivo.io vs PolyAI, side by side](https://aireceptionists.cc/compare/frontivo-vs-polyai).
+At 300 calls a month of about 3 minutes, PolyAI costs less: $199 a month against $409 for Frontivo.io, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [Frontivo.io vs PolyAI, side by side](https://aireceptionists.cc/compare/frontivo-vs-polyai).
 
 ### Does PolyAI have a free trial?
 
-PolyAI offers a free trial, but the pages we read do not state how long it runs. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+PolyAI offers a free trial, but the pages we read do not state how long it runs. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is PolyAI HIPAA compliant?
 
@@ -81,7 +93,7 @@ PolyAI names 5 trades on its own pages: medical practices, therapists and counse
 
 ### What are the alternatives to PolyAI?
 
-239 other AI receptionists and answering services serve the same trades or any small business. PolyAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+287 other AI receptionists and answering services serve the same trades or any small business. PolyAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

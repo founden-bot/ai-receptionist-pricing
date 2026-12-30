@@ -1,6 +1,6 @@
 # How much does Bland AI cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Bland AI is a platform for building your own AI voice agent. It charges from $0.14 per minute. 300 calls a month of about 3 minutes each come to $126.00 a month on Start before extras. Billed on top: Plus the phone line, billed separately on your own carrier or Bland's at pass-through cost. Read on bland.ai, Dec 27, 2026.
+**Short answer.** Bland AI is a platform for building your own AI voice agent. It charges from $0.14 per minute. 300 calls a month of about 3 minutes each come to $126.00 a month on Start before extras. Billed on top: Plus the phone line, billed separately on your own carrier or Bland's at pass-through cost. Read on bland.ai, Dec 30, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Build | $299 | 50 concurrent calls, 2,000 calls/day, 50 knowledge bases | $0.12 a minute |
 | Enterprise | On request | Not stated | Not stated |
 
-Prices read on [its own page](https://www.bland.ai/pricing), 2026-12-27.
+Prices read on [its own page](https://www.bland.ai/pricing), 2026-12-30.
 
 ## What a real month comes to
 
@@ -39,25 +39,33 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | HubSpot, Zapier |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Calendly, Cal.com, HubSpot, Salesforce |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Calendly, Cal.com, HubSpot, Salesforce |
+| [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | HubSpot, Salesforce, Zapier, Make |
 
 ## More about Bland AI
 
+### What is Bland AI?
+
+Bland AI is a platform where developers and teams build AI agents that talk on the phone. Voice agent platform for developers and teams that bundles LLM, speech-to-text and text-to-speech into one per-minute rate; phone carrier billed separately.
+
+### Is Bland AI legit, and is it any good?
+
+Bland says it has raised more than $50 million. It is based in San Francisco, United States. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Is Bland AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Bland AI that costs least at that volume comes to $126 a month on its published prices. Of the 15 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 4 cost less (the lowest, Retell AI, $63) and 11 cost more. Across every kind of product for the same trades, 21 of 167 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Bland AI](https://aireceptionists.cc/receptionists/bland-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Bland AI that costs least at that volume comes to $126 a month on its published prices. Of the 16 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 5 cost less (the lowest, Telnyx AI, $45) and 11 cost more. Across every kind of product for the same trades, 21 of 180 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Bland AI](https://aireceptionists.cc/receptionists/bland-ai/alternatives).
 
 ### Is Bland AI or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $160 for Ask Benny, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Bland AI, side by side](https://aireceptionists.cc/compare/ask-benny-vs-bland-ai).
+At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $160 for Ask Benny, on their published prices (read Dec 30, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Bland AI, side by side](https://aireceptionists.cc/compare/ask-benny-vs-bland-ai).
 
 ### Is Bland AI or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $409 for Frontivo.io, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Bland AI vs Frontivo.io, side by side](https://aireceptionists.cc/compare/bland-ai-vs-frontivo).
+At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $409 for Frontivo.io, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [Bland AI vs Frontivo.io, side by side](https://aireceptionists.cc/compare/bland-ai-vs-frontivo).
 
 ### Does Bland AI have a free trial?
 
-Bland AI gives new accounts 2 credits to try calls without a payment card. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
+Bland AI gives new accounts 2 credits to try calls without a payment card. [Every AI receptionist you can start without a card](https://aireceptionists.cc/free-trial/no-credit-card).
 
 ### Is Bland AI HIPAA compliant?
 
@@ -77,7 +85,7 @@ Bland AI names 34 trades on its own pages: dental offices, medical practices, HV
 
 ### What are the alternatives to Bland AI?
 
-317 other AI receptionists and answering services serve the same trades or any small business. Bland AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+373 other AI receptionists and answering services serve the same trades or any small business. Bland AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

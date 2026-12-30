@@ -9,13 +9,13 @@
 | [Famulor](https://aireceptionists.cc/de/anbieter/famulor) | 30 € | 81 € | 129 € | 800 Credits zum Start, ohne Kreditkarte |
 | [IONOS](https://aireceptionists.cc/de/anbieter/ionos) | 58 € | 83 € | 83 € | 1 Monat kostenlos |
 | [Placetel AI](https://aireceptionists.cc/de/anbieter/placetel) | 88 € | 88 € | 158 € | 30 Tage mit 50 Freiminuten, ohne Zahlungsdaten |
-| Allo | 90 € | 90 € | 90 € | 3 Tage kostenlos |
 | [EchoCall](https://aireceptionists.cc/de/anbieter/echocall) | 36 € | 108 € | 180 € | 30 Minuten, 14 Tage gültig, ohne Kreditkarte |
 | [Safina](https://aireceptionists.cc/de/anbieter/safina) | 42 € | 118 € | 194 € | 14 Tage kostenlos |
 | [Zeeg](https://aireceptionists.cc/de/anbieter/zeeg) | 50 € | 119 € | 182 € | 5 freie Minuten zum Testen |
 | [fonio](https://aireceptionists.cc/de/anbieter/fonio) | 119 € | 119 € | 119 € | 30 Tage Geld-zurück-Garantie statt Testphase |
 | [VITAS](https://aireceptionists.cc/de/anbieter/vitas) | 77 € | 119 € | 119 € | 30 Tage kostenlos |
-| [CloudTalk](https://aireceptionists.cc/de/anbieter/cloudtalk) | 99 € | 249 € | 299 € | 50 Minuten einmalig kostenlos |
+| Allo | 165 € | 246 € | 335 € | 3 Tage kostenlos, mit Kreditkarte |
+| [CloudTalk](https://aireceptionists.cc/de/anbieter/cloudtalk) | 99 € | 249 € | 299 € | 50 Minuten einmalig kostenlos, ohne Kreditkarte |
 | [HalloPetra](https://aireceptionists.cc/de/anbieter/hallopetra) | 199 € | 399 € | 599 € | 10 Testminuten, ohne Bezahldaten |
 
 Ihre eigene Anrufzahl einstellen: [aireceptionists.cc/de](https://aireceptionists.cc/de). Eine Vorführung mit Ihrer eigenen Website hören: [aireceptionists.cc/de/ki-telefonassistent-testen](https://aireceptionists.cc/de/ki-telefonassistent-testen).
@@ -53,6 +53,6 @@ Ihre eigene Anrufzahl einstellen: [aireceptionists.cc/de](https://aireceptionist
 
 Für Arztpraxen mit Mehrwertsteuer: [aireceptionists.cc/de/arztpraxis](https://aireceptionists.cc/de/arztpraxis). Für Handwerksbetriebe: [aireceptionists.cc/de/handwerk](https://aireceptionists.cc/de/handwerk).
 
-Preise gelesen bis 28. Dezember 2026 auf den Seiten der Anbieter, die älteste am 26. Dezember 2026. IONOS und STRATO nennen Preise mit Mehrwertsteuer, hier sind sie auf netto umgerechnet (1,19).
+Preise gelesen bis 29. Dezember 2026 auf den Seiten der Anbieter, die älteste am 28. Dezember 2026. IONOS und STRATO nennen Preise mit Mehrwertsteuer, hier sind sie auf netto umgerechnet (1,19).
 
 Lizenz: CC BY 4.0, Nennung von [AIreceptionists.cc](https://aireceptionists.cc) mit Link.

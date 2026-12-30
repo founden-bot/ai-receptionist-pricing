@@ -25,7 +25,7 @@ Die günstigsten in unserem Vergleich. Preise im Monat ohne MwSt., 2 Minuten je 
 | [Famulor](https://aireceptionists.cc/de/anbieter/famulor) | 30 € | 81 € | 129 € | 800 Credits zum Start, ohne Kreditkarte |
 | [IONOS](https://aireceptionists.cc/de/anbieter/ionos) | 58 € | 83 € | 83 € | 1 Monat kostenlos |
 | [Placetel AI](https://aireceptionists.cc/de/anbieter/placetel) | 88 € | 88 € | 158 € | 30 Tage mit 50 Freiminuten, ohne Zahlungsdaten |
-| Allo | 90 € | 90 € | 90 € | 3 Tage kostenlos |
+| [EchoCall](https://aireceptionists.cc/de/anbieter/echocall) | 36 € | 108 € | 180 € | 30 Minuten, 14 Tage gültig, ohne Kreditkarte |
 
 - **Die direkte Anbindung lohnt sich, wenn** der Assistent jeden Anruf zuerst annimmt und Anrufe an Ihre Nebenstellen zurückgibt. Fragen Sie den Anbieter vorher, ob er SIP über FQDN unterstützt.
 - **Die Rufumleitung reicht, wenn** er nur einspringt, wenn niemand abnimmt oder geschlossen ist. Das ist der häufigste Fall und kostet keine Anbindung.

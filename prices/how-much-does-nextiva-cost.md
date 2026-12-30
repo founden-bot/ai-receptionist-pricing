@@ -31,13 +31,17 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Clio, AgencyZoom, athenahealth, eClinicalWorks |
+| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | ServiceM8, Zoho CRM, Pipedrive, GoHighLevel |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Calendly, Acuity Scheduling, Zapier |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, Clio, Zapier, Jobber |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Calendly, Google Calendar, Housecall Pro, Jobber |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | GoHighLevel, Google Calendar, Microsoft Outlook, Cal.com |
 
 ## More about Nextiva XBert
+
+### What is Nextiva XBert?
+
+Nextiva XBert is a phone system company's AI that answers calls, texts and chats and books appointments. Nextiva's XBert answers calls, texts and chats, books appointments and hands off to staff. It works on its own or with a Nextiva phone plan.
 
 ### Does Nextiva have an AI receptionist?
 
@@ -47,9 +51,13 @@ Yes: XBert. XBert answers calls, texts and chats, books appointments and hands o
 
 Nextiva XBert's lowest published plan, XBert Premium, is $100 a month on an annual plan, or $1,200 a year. For 300 calls a month of 3 minutes each, XBert Premium costs $298 a month, or $3,576 for twelve months at the same usage. Prices from xbert.ai, read Dec 24, 2026. Renewal prices can change.
 
+### Is Nextiva XBert legit, and is it any good?
+
+It is based in Scottsdale, Arizona, United States. It has 4.5 of 5 from 8,801 Trustpilot reviews of Nextiva. Its app has 4.2 of 5 from 7,130 ratings on Apple's App Store and 4.0 of 5 from 3,579 ratings on Google Play. You sign for a year and pay by the month. In the first 30 days you can have your money back.
+
 ### What do customers say about Nextiva XBert?
 
-Its app has 4.2 of 5 from 7,130 ratings on Apple's App Store and 4.0 of 5 from 3,579 ratings on Google Play. Of the 100 written App Store reviews we read (Jan 2025 to Dec 2026), the praise that comes back: call sound quality is good (3); support helps and resolves problems (3); work calls can be taken on a mobile phone (2). The complaints that come back: support is poor or fails to fix problems (30); calls drop or fail to connect (29); incoming calls often do not ring the phone (21). The reviews are of the whole app, not of its AI receptionist alone.
+It has 4.5 of 5 from 8,801 reviews on Trustpilot and 4.5 of 5 from 3,742 reviews on G2 (Dec 30, 2026). They are about all of Nextiva, not its AI receptionist alone. Its app has 4.2 of 5 from 7,130 ratings on Apple's App Store and 4.0 of 5 from 3,579 ratings on Google Play. Of the 100 written App Store reviews we read (Jan 2025 to Dec 2026), the praise that comes back: call sound quality is good (3); support helps and resolves problems (3); work calls can be taken on a mobile phone (2). The complaints that come back: support is poor or fails to fix problems (30); calls drop or fail to connect (29); incoming calls often do not ring the phone (21). The app's reviews are of the whole app, not of its AI receptionist alone.
 
 ### Can I cancel Nextiva XBert?
 
@@ -61,7 +69,7 @@ Nextiva says most businesses are running within days. Premium includes three hou
 
 ### Is Nextiva XBert cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Nextiva XBert that costs least at that volume comes to $298 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 11 cost less (the lowest, Allo AI Receptionist, $90) and 3 cost more. Across every kind of product for the same trades, 94 of 163 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Nextiva XBert that costs least at that volume comes to $298 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 9 cost less (the lowest, GlobCall, $99) and 5 cost more. Across every kind of product for the same trades, 95 of 176 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva/alternatives).
 
 ### Is Nextiva XBert or Ask Benny cheaper?
 
@@ -69,11 +77,11 @@ At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month agai
 
 ### Is Nextiva XBert or Bland AI cheaper?
 
-At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $298 for Nextiva XBert, on their published prices (read Dec 24, 2026 and Dec 27, 2026). At another volume the order can change. [Bland AI vs Nextiva XBert, side by side](https://aireceptionists.cc/compare/bland-ai-vs-nextiva).
+At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $298 for Nextiva XBert, on their published prices (read Dec 24, 2026 and Dec 30, 2026). At another volume the order can change. [Bland AI vs Nextiva XBert, side by side](https://aireceptionists.cc/compare/bland-ai-vs-nextiva).
 
 ### Does Nextiva XBert have a free trial?
 
-Nextiva XBert offers a free trial, but the pages we read do not state how long it runs. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Nextiva XBert offers a free trial, but the pages we read do not state how long it runs. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear Nextiva XBert before I buy?
 
@@ -97,7 +105,7 @@ Nextiva XBert names 21 trades on its own pages: dental offices, medical practice
 
 ### What are the alternatives to Nextiva XBert?
 
-307 other AI receptionists and answering services serve the same trades or any small business. Nextiva XBert alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+361 other AI receptionists and answering services serve the same trades or any small business. Nextiva XBert alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

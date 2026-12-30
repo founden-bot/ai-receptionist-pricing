@@ -16,9 +16,13 @@ What 300 calls a month cost at Hank cannot be worked out from its pages. The 5 t
 
 ## More about Hank
 
+### What is Hank?
+
+Hank is an AI that answers damage calls around the clock for restoration companies. Hank is an AI phone answering service for restoration companies that handles water, fire, mold and storm damage calls around the clock, captures the caller, property and loss details, and routes urgent calls by the company's own rules. It is sold to restoration businesses after a demo, with prices not published on the site.
+
 ### Does Hank have a free trial?
 
-The pages of Hank we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Hank we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear Hank before I buy?
 
@@ -38,7 +42,7 @@ Hank names one trade on its own pages: water and fire restoration companies.
 
 ### What are the alternatives to Hank?
 
-190 other AI receptionists and answering services serve the same trades. Hank alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+233 other AI receptionists and answering services serve the same trades. Hank alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

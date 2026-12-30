@@ -29,17 +29,29 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) | $270 | None of the same |
-| [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | $299 | None of the same |
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | None of the same |
 | [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) | $530 | None of the same |
-| [Signius Communications](https://aireceptionists.cc/receptionists/signius) | $1,124 | None of the same |
+| [AnswerHero](https://aireceptionists.cc/receptionists/answerhero) | $949 | None of the same |
+| [Responsive Answering Service](https://aireceptionists.cc/receptionists/responsive-answering-service) | $1,009 | None of the same |
+| [AnswerMTI](https://aireceptionists.cc/receptionists/answermti) | $1,160 | None of the same |
 
 ## More about MAP Communications
+
+### What is MAP Communications?
+
+MAP Communications is a phone answering service run by people, for clinics, contractors and law firms. A US live telephone answering service run by human operators, with virtual receptionist, answering and call center plans for small to midsize businesses and larger teams, aimed at medical, contractor, property management and legal firms.
 
 ### How much does MAP Communications cost a year?
 
 MAP Communications' lowest published plan, Pay As You Go, is $49 a month, or $588 a year. For 300 calls a month of 3 minutes each, Premium costs $1,161 a month, or $13,932 for twelve months at the same usage. Prices from mapcommunications.com, read Dec 8, 2026. Renewal prices can change.
+
+### Is MAP Communications legit, and is it any good?
+
+It is based in Chesapeake, VA, United States. It has 4.2 of 5 from 94 Trustpilot reviews. You can try it for 7 days before you pay.
+
+### What do customers say about MAP Communications?
+
+It has 4.2 of 5 from 94 reviews on Trustpilot and 4.2 of 5 from 14 reviews on Clutch (Dec 30, 2026).
 
 ### Has MAP Communications raised its prices?
 
@@ -47,19 +59,19 @@ No. Its lowest price is $49 a month (plus $1.37 a minute), as on 2 dated copies 
 
 ### Is MAP Communications cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of MAP Communications that costs least at that volume comes to $1,161 a month on its published prices. Of the 4 other live answering services that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Signius Communications, $1,123.75) and 3 cost more. Across every kind of product for the same trades, 158 of 165 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MAP Communications](https://aireceptionists.cc/receptionists/map-communications/alternatives).
+At 300 calls a month of about 3 minutes, the plan of MAP Communications that costs least at that volume comes to $1,161 a month on its published prices. Of the 12 other live answering services that serve the same trades whose prices can be worked out at that volume, 5 cost less (the lowest, Answering Specialists, $340) and 7 cost more. Across every kind of product for the same trades, 167 of 178 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MAP Communications](https://aireceptionists.cc/receptionists/map-communications/alternatives).
 
 ### Is MAP Communications or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $1,161 for MAP Communications, on their published prices (read Dec 8, 2026 and Dec 27, 2026). At another volume the order can change. [Frontivo.io vs MAP Communications, side by side](https://aireceptionists.cc/compare/frontivo-vs-map-communications).
+At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $1,161 for MAP Communications, on their published prices (read Dec 8, 2026 and Dec 30, 2026). At another volume the order can change. [Frontivo.io vs MAP Communications, side by side](https://aireceptionists.cc/compare/frontivo-vs-map-communications).
 
 ### Is MAP Communications or My AI Front Desk cheaper?
 
-At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $264 a month against $1,161 for MAP Communications, on their published prices (read Dec 8, 2026 and Dec 27, 2026). At another volume the order can change. [MAP Communications vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/map-communications-vs-my-ai-front-desk).
+At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $264 a month against $1,161 for MAP Communications, on their published prices (read Dec 8, 2026 and Dec 30, 2026). At another volume the order can change. [MAP Communications vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/map-communications-vs-my-ai-front-desk).
 
 ### Does MAP Communications have a free trial?
 
-Yes: MAP Communications states a 7-day free trial, and its plans then start at $49 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+MAP Communications states a 7-day free trial, and its plans then start at $49 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is MAP Communications HIPAA compliant?
 
@@ -79,7 +91,7 @@ MAP Communications names 33 trades on its own pages: dental offices, medical pra
 
 ### What are the alternatives to MAP Communications?
 
-315 other AI receptionists and answering services serve the same trades or any small business. MAP Communications alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+371 other AI receptionists and answering services serve the same trades or any small business. MAP Communications alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

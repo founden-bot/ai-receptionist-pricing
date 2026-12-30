@@ -26,13 +26,21 @@ What 300 calls a month cost at Solutionreach cannot be worked out from its pages
 
 ## More about Solutionreach
 
+### What is Solutionreach?
+
+Solutionreach is patient messaging software whose AI answers calls for dental, eye and medical practices. Solutionreach is patient-messaging and scheduling software for dental, eye care and medical practices and multi-site groups. Its AI receptionist, Stella, answers calls the front desk cannot take and books routine appointments, sold as one of its feature add-ons on top of a package.
+
+### Is Solutionreach legit, and is it any good?
+
+Solutionreach started in 2000 as a service that texts patients, well before AI answering. It has 3.8 of 5 from 237 Capterra reviews of Solutionreach. Its app has 2.6 of 5 from 15 ratings on Apple's App Store.
+
 ### What do customers say about Solutionreach?
 
-Its app has 2.6 of 5 from 15 ratings on Apple's App Store. The reviews are of the whole app, not of its AI receptionist alone.
+It has 3.8 of 5 from 237 reviews on Capterra and 1.4 of 5 from 22 reviews on Yelp (Dec 30, 2026). They are about all of Solutionreach, not its AI receptionist alone. Its app has 2.6 of 5 from 15 ratings on Apple's App Store. The app's reviews are of the whole app, not of its AI receptionist alone.
 
 ### Does Solutionreach have a free trial?
 
-The pages of Solutionreach we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Solutionreach we read do not mention a free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Solutionreach HIPAA compliant?
 
@@ -48,7 +56,7 @@ Solutionreach names 3 trades on its own pages: dental offices, medical practices
 
 ### What are the alternatives to Solutionreach?
 
-230 other AI receptionists and answering services serve the same trades. Solutionreach alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+278 other AI receptionists and answering services serve the same trades. Solutionreach alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -8,17 +8,25 @@ What 300 calls a month cost at PupPilot cannot be worked out from its pages. The
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | GoHighLevel, Zoho CRM, Pipedrive, Copper |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Square, Zoho CRM, Pipedrive, Copper |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | GoHighLevel, Zoho CRM, Pipedrive, Copper |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Zoho CRM, Square, GoHighLevel, Pipedrive |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $310 | GoHighLevel, Zoho CRM, Pipedrive, Copper |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Square, GoHighLevel, Zoho CRM, Pipedrive |
 
 ## More about PupPilot
 
+### What is PupPilot?
+
+PupPilot is front-office software for vet clinics whose AI answers calls and texts. PupPilot is an AI front office and optional replacement phone system built only for veterinary clinics, answering calls and texts and writing into the clinic's practice-management system.
+
+### Is PupPilot legit, and is it any good?
+
+On our own test calls its receptionist scored 96 of 100. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. You can try it for 7 days before you pay. [How each receptionist did on the same calls](https://aireceptionists.cc/call-test).
+
 ### Does PupPilot have a free trial?
 
-Yes: PupPilot states a 7-day free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+PupPilot states a 7-day free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is PupPilot HIPAA compliant?
 
@@ -34,7 +42,7 @@ PupPilot names one trade on its own pages: veterinary clinics.
 
 ### What are the alternatives to PupPilot?
 
-195 other AI receptionists and answering services serve the same trades. PupPilot alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+241 other AI receptionists and answering services serve the same trades. PupPilot alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

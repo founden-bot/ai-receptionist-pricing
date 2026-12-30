@@ -14,7 +14,7 @@ How the month of 300 calls comes about:
 - **Dialzara:** Business Elite: $349 a month (1,000 minutes included).
 - **My AI Front Desk:** Business-in-a-Box: $99 a month with 200 minutes included, plus 700 extra minutes at $0.25, less the $10 of extra use it includes.
 
-Calls of 3 minutes, on the cheapest plan for the month, without tax and setup fees. Dialzara's pages were read December 27, 2026, My AI Front Desk's December 27, 2026.
+Calls of 3 minutes, on the cheapest plan for the month, without tax and setup fees. Dialzara's pages were read December 30, 2026, My AI Front Desk's December 30, 2026.
 
 ## What else differs
 

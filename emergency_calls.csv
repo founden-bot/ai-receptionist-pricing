@@ -52,7 +52,7 @@ justcall,yes,alerts your on-call person,the vendor's AI,,It flags urgent jobs an
 markate-kate,no,,,,,,2026-12-14
 kickcall,yes,puts the caller through; books the first slot,the business,,Handle Dental Emergencies Triages pain calls and fits them into same-day openings or routes to the on-call dentist.,https://www.kickcall.ai/healthcare/canada/ai-receptionist-for-dental-clinics,2026-12-14
 krispcall,no,,,,,,2026-12-14
-leadlock,no,,,,,,2026-12-14
+leadlock,yes,puts the caller through,the vendor's AI,,"When the agent detects emergency signals - flooding, no heat, gas smell, active fire - it captures the address and problem description, then transfers the call to your on-call dispatcher.",https://www.leadlock.ai/blog/ai-receptionist-for-home-services-that-books-the-job-not-just-the-call/,2026-12-29
 leadtruffle,yes,puts the caller through; alerts your on-call person,the business,,Add hours and urgent-call guidance Save your team’s availability and emergency instructions to guide transfer decisions.,https://www.leadtruffle.co/features/ai-voice-agent/,2026-12-14
 lex-reception,yes,puts the caller through,the business,,Our receptionists can transfer urgent calls following your custom workflow to ensure every caller reaches the right person.,https://www.lexreception.com/services/after-hours-answering-service-lawyers,2026-12-14
 lexidesk,yes,puts the caller through,,,"screens potential clients, books consultations and connects urgent matters to your team 24/7/365.",https://lexidesk.ai/solutions/ai-receptionist,2026-12-14

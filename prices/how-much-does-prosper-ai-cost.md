@@ -8,17 +8,21 @@ What 300 calls a month cost at Prosper AI cannot be worked out from its pages. T
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | athenahealth, eClinicalWorks, ModMed |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | athenahealth, eClinicalWorks, Epic, ModMed |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $310 | athenahealth, eClinicalWorks, ModMed |
 | [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | athenahealth, eClinicalWorks, ModMed |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | ModMed, eClinicalWorks, athenahealth, Epic |
 | [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $679 | ModMed, eClinicalWorks, athenahealth |
 
 ## More about Prosper AI
 
+### What is Prosper AI?
+
+Prosper AI sells AI voice agents that handle scheduling and billing calls for specialty medical groups. Prosper AI sells voice agents to multi-location specialty medical groups and health systems. The agents take scheduling calls, check insurance benefits and handle patient billing, and they book into the EHR. Pricing is quoted after a demo and depends on usage.
+
 ### Does Prosper AI have a free trial?
 
-The pages of Prosper AI we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Prosper AI we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call Prosper AI's AI receptionist before I buy?
 
@@ -38,7 +42,7 @@ Prosper AI names 2 trades on its own pages: medical practices and optometrists.
 
 ### What are the alternatives to Prosper AI?
 
-217 other AI receptionists and answering services serve the same trades. Prosper AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+264 other AI receptionists and answering services serve the same trades. Prosper AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

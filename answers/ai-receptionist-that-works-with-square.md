@@ -25,9 +25,9 @@
 | [Callbook](https://aireceptionists.cc/receptionists/callbook) | $359 | Direct | "Customers pay invoices through the Square account you already use." ([source](https://getcallbook.com/integrations)) |
 | [LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai) | $400 | Direct | "Square Integration / LegalClerk.ai" ([source](https://legalclerk.ai/integrations/square-ai-legal-answering-workflow-integration)) |
 | [Dialbox](https://aireceptionists.cc/receptionists/dialbox) | $416 | Direct | "Checks Square Appointments availability by service and staff member, then creates the booking." ([source](https://dialbox.ca/integrations)) |
-| [Rexpt](https://aireceptionists.cc/receptionists/rexpt) | $435 | Direct | "Integrations with Clover and Square POS allow order handling and stock checks." ([source](https://www.rxpt.ai/pricing)) |
 | [Merrows](https://aireceptionists.cc/receptionists/merrows) | $441 | Direct | "The order arrives in Square as an order, with the customer's name and phone number and the pickup time they were given, and the kitchen ticket prints in real time." ([source](https://www.merrows.ai/en/integrations/square)) |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Direct | "Connect Square locations, team members, and catalog so the agent works with your real business data." ([source](https://www.lippy.ai/integrations)) |
+| [Rexpt](https://aireceptionists.cc/receptionists/rexpt) | $460 | Direct | "Integrations with Clover and Square POS allow order handling and stock checks." ([source](https://www.rxpt.ai/pricing)) |
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | Direct | "Square Appointments + Smith.ai / Fill Your Calendar" ([source](https://smith.ai/integrates-with/square-appointments)) |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "Square Payment processing." ([source](https://agentzap.ai/integrations)) |
 | [BookingBee](https://aireceptionists.cc/receptionists/bookingbee) | $766 | Direct | "Bookings land in Square without you pausing a cut to grab the phone." ([source](https://bookingbee.ai/integration/)) |
@@ -42,7 +42,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/square](https
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-29. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-30. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

@@ -1,6 +1,6 @@
 # How much does Carly cost? Every published plan (December 2026)
 
-**Short answer.** Carly is a business phone system with an AI receptionist add-on. Its lowest published plan is $35 a month. Read on usecarly.com, Dec 27, 2026.
+**Short answer.** Carly is a business phone system with an AI receptionist add-on. Its lowest published plan is $35 a month. Read on usecarly.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -8,7 +8,7 @@
 | --- | ---: | --- | --- |
 | Organization (per seat) | $35 | 200 pooled credits and 1 business phone number per seat | Not stated |
 
-Prices read on [its own page](https://www.usecarly.com/pricing/), 2026-12-27.
+Prices read on [its own page](https://www.usecarly.com/pricing/), 2026-12-30.
 
 ## Closest ones with a price you can work out
 
@@ -24,13 +24,17 @@ What 300 calls a month cost at Carly cannot be worked out from its pages. The 5 
 
 ## More about Carly
 
+### What is Carly?
+
+Carly is an AI assistant for business phone, email and calendar that answers calls and books. Carly is an AI assistant for a business's phone line, email and calendar. Its Organization plan gives each seat a business phone number with an AI receptionist that answers calls and texts, books appointments on the team's calendar, and records and summarizes every call.
+
 ### How much does Carly cost a year?
 
-Carly's lowest published plan, Organization (per seat), is $35 a month, or $420 a year. Prices from usecarly.com, read Dec 27, 2026. Renewal prices can change.
+Carly's lowest published plan, Organization (per seat), is $35 a month, or $420 a year. Prices from usecarly.com, read Dec 30, 2026. Renewal prices can change.
 
 ### Does Carly have a free trial?
 
-The pages of Carly we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Carly we read do not mention a free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call Carly's AI receptionist before I buy?
 
@@ -50,7 +54,7 @@ Carly names 4 trades on its own pages: dental offices, medical practices, therap
 
 ### What are the alternatives to Carly?
 
-232 other AI receptionists and answering services serve the same trades or any small business. Carly alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+280 other AI receptionists and answering services serve the same trades or any small business. Carly alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

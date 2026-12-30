@@ -2,7 +2,7 @@
 
 **Short answer.** Yes: CloudTalk AI Receptionist. It answers at any hour, books appointments and hands callers to your team. Price: $99 a month with 200 minutes, after 50 free minutes.
 
-Read on [its own page](https://www.cloudtalk.io/ai-receptionist/), December 24, 2026.
+Read on [its own page](https://www.cloudtalk.io/ai-receptionist/), December 29, 2026.
 
 This counts only an AI that answers the business's calls and talks with the caller. A phone menu, voicemail transcripts, a text after a missed call or a website chatbot is not one.
 
@@ -10,9 +10,9 @@ This counts only an AI that answers the business's calls and talks with the call
 
 | Calls a month | The bill | How |
 | ---: | ---: | --- |
-| 100 | $159 | AI Receptionist: 500 minutes: $159 a month (500 minutes included) (billed annually) |
-| 300 | $239 | AI Receptionist: 1,000 minutes: $239 a month (1,000 minutes included) (billed annually) |
-| 600 | $559 | AI Receptionist: 2,500 minutes: $559 a month (2,500 minutes included) (billed annually) |
+| 100 | $149 | AI Receptionist: 200 minutes: $99 a month with 200 minutes included, plus 100 extra minutes at $0.50 |
+| 300 | $299 | AI Receptionist: 1,000 minutes: $299 a month (1,000 minutes included) |
+| 600 | $649 | AI Specialist: 1,500 minutes: $499 a month with 1,500 minutes included, plus 300 extra minutes at $0.50 |
 
 Every plan: [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk).
 

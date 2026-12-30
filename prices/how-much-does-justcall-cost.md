@@ -21,21 +21,29 @@ What 300 calls a month cost at JustCall cannot be worked out from its pages. The
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Jobber, Follow Up Boss, Google Calendar, Microsoft Outlook |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, HubSpot, Zapier, Jobber |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Calendly, Google Calendar, Jobber, Follow Up Boss |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | HubSpot, GoHighLevel, Google Calendar, Microsoft Outlook |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $310 | Jobber, Follow Up Boss, Google Calendar, Microsoft Outlook |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Google Calendar, Microsoft Outlook, Calendly, Jobber |
 
 ## More about JustCall
+
+### What is JustCall?
+
+JustCall is a business phone system with an optional AI that answers calls and books meetings. JustCall combines a business phone system with an optional AI Voice Agent. It takes incoming calls, books meetings and transfers callers to your team. You can forward your existing number, but you still need a JustCall subscription.
 
 ### Does JustCall have an AI receptionist?
 
 Yes: JustCall AI Voice Agent. It answers calls at any hour and transfers to your team when a person is needed. Price: quoted by its sales team, on top of a phone plan. Minutes past the bundle cost $0.99. [The same answer for 151 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
+### Is JustCall legit, and is it any good?
+
+It is based in San Francisco, California (company is SaaS Labs; large India engineering and support team), United States. It has 3.8 of 5 from 752 Trustpilot reviews of JustCall. Its app has 4.4 of 5 from 1,148 ratings on Apple's App Store. You can try it for 14 days before you pay.
+
 ### What do customers say about JustCall?
 
-Its app has 4.4 of 5 from 1,148 ratings on Apple's App Store. Of the 16 written App Store reviews we read (Mar 2025 to Nov 2026), the complaints that come back: the app is full of bugs (6); support is slow, weak or missing (5); calls sometimes fail to connect or get dropped (3). The reviews are of the whole app, not of its AI receptionist alone.
+It has 3.8 of 5 from 752 reviews on Trustpilot and 4.1 of 5 from 233 reviews on Capterra (Dec 30, 2026). They are about all of JustCall, not its AI receptionist alone. Its app has 4.4 of 5 from 1,148 ratings on Apple's App Store. Of the 16 written App Store reviews we read (Mar 2025 to Nov 2026), the complaints that come back: the app is full of bugs (6); support is slow, weak or missing (5); calls sometimes fail to connect or get dropped (3). The app's reviews are of the whole app, not of its AI receptionist alone.
 
 ### Does JustCall have a free trial?
 
@@ -59,7 +67,7 @@ JustCall names 23 trades on its own pages: dental offices, medical practices, HV
 
 ### What are the alternatives to JustCall?
 
-298 other AI receptionists and answering services serve the same trades or any small business. JustCall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+351 other AI receptionists and answering services serve the same trades or any small business. JustCall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

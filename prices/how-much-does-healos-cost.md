@@ -37,21 +37,29 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ## More about HealOS
 
+### What is HealOS?
+
+HealOS is medical practice software whose AI receptionist answers patient calls and books visits. HealOS is an AI healthcare automation platform for medical practices, with six AI agents for clinical notes, benefits checks, prior authorisation, front-desk calls, faxes and billing. Its AI Receptionist answers patient calls, books visits and routes requests, and it is priced by plan and minutes.
+
 ### How much does HealOS cost a year?
 
 HealOS' lowest published plan, Starter, is $49 a month, or $588 a year. For 300 calls a month of 3 minutes each, Business costs $199 a month, or $2,388 for twelve months at the same usage before extras. Prices from healos.ai, read Dec 28, 2026. Renewal prices can change.
 
+### Is HealOS legit, and is it any good?
+
+It is based in Brooklyn, New York, United States. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Is HealOS cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of HealOS that costs least at that volume comes to $199 a month on its published prices. Of the 2 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 0 cost less and 2 cost more. Across every kind of product for the same trades, 53 of 128 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than HealOS](https://aireceptionists.cc/receptionists/healos/alternatives).
+At 300 calls a month of about 3 minutes, the plan of HealOS that costs least at that volume comes to $199 a month on its published prices. Of the 2 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 0 cost less and 2 cost more. Across every kind of product for the same trades, 54 of 141 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than HealOS](https://aireceptionists.cc/receptionists/healos/alternatives).
 
 ### Is HealOS or ServiceAgent cheaper?
 
-At 300 calls a month of about 3 minutes, HealOS costs less: $199 a month against $349 for ServiceAgent, on their published prices (read Dec 28, 2026 and Dec 27, 2026). At another volume the order can change. [HealOS vs ServiceAgent, side by side](https://aireceptionists.cc/compare/healos-vs-serviceagent).
+At 300 calls a month of about 3 minutes, HealOS costs less: $199 a month against $349 for ServiceAgent, on their published prices (read Dec 28, 2026 and Dec 30, 2026). At another volume the order can change. [HealOS vs ServiceAgent, side by side](https://aireceptionists.cc/compare/healos-vs-serviceagent).
 
 ### Does HealOS have a free trial?
 
-HealOS's pages state no free trial of a set length. What they say about trying it: "Try for Free". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+HealOS's pages state no free trial of a set length. What they say about trying it: "Try for Free". [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is HealOS HIPAA compliant?
 
@@ -67,7 +75,7 @@ HealOS names one trade on its own pages: medical practices.
 
 ### What are the alternatives to HealOS?
 
-216 other AI receptionists and answering services serve the same trades. HealOS alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+263 other AI receptionists and answering services serve the same trades. HealOS alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

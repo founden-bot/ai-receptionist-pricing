@@ -17,12 +17,24 @@ What 300 calls a month cost at Botpress Voice cannot be worked out from its page
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Calendly, Cal.com, HubSpot |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Calendly, Cal.com, HubSpot |
 | [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | Google Calendar, Calendly, Cal.com, HubSpot |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, HubSpot, Zapier, Calendly |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $310 | Google Calendar, Calendly, Cal.com, HubSpot |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Google Calendar, Calendly, Cal.com, HubSpot |
 
 ## More about Botpress Voice
+
+### What is Botpress Voice?
+
+Botpress Voice adds phone answering to AI agents trained on your information, with handoff to staff. Botpress Voice adds 24/7 inbound phone answering and live browser handoff (Botpress Desk) to AI agents trained on your knowledge base and playbooks. Agents look up orders, move appointments, and hand off calls with full live transcripts on screen; Voice mode in Webchat is included on Free ($0/mo, 100 conversations) and Plus ($189/mo monthly, $150/mo annual, 250 conversations), while Twilio phone numbers start on Team ($939/mo monthly, $750/mo annual, 1,500 conversations).
+
+### Is Botpress Voice legit, and is it any good?
+
+It is based in Montreal, Quebec, CA. It has 4.5 of 5 from 521 G2 reviews of Botpress. You cancel by deleting your account yourself, at any time.
+
+### What do customers say about Botpress Voice?
+
+It has 4.5 of 5 from 521 reviews on G2 and 4.5 of 5 from 43 reviews on Capterra (Dec 30, 2026). They are about all of Botpress, not its AI receptionist alone.
 
 ### Can I cancel Botpress Voice?
 
@@ -30,7 +42,7 @@ You cancel by deleting your account yourself, at any time.
 
 ### Does Botpress Voice have a free trial?
 
-Botpress Voice's pages state no free trial of a set length. What they say about trying it: "Start for free with no upfront commitment: Free plan ($0/mo) includes 100 conversations and voice mode in webchat". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Botpress Voice's pages state no free trial of a set length. What they say about trying it: "Start for free with no upfront commitment: Free plan ($0/mo) includes 100 conversations and voice mode in webchat". [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear Botpress Voice before I buy?
 
@@ -50,7 +62,7 @@ Botpress Voice sells to any small business and names no trade in particular.
 
 ### What are the alternatives to Botpress Voice?
 
-180 other AI receptionists and answering services serve the same trades or any small business. Botpress Voice alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+223 other AI receptionists and answering services serve the same trades or any small business. Botpress Voice alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

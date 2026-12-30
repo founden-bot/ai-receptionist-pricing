@@ -16,9 +16,13 @@ What 300 calls a month cost at Introva AI cannot be worked out from its pages. T
 
 ## More about Introva AI
 
+### What is Introva AI?
+
+Introva AI sells an AI receptionist that answers calls for roofers, car dealers, clinics and more. Introva AI sells Voca, an AI receptionist that answers a business's phone for roofers, car dealers, auto parts and service shops, orthopedic practices, real estate offices, schools, managed service providers and other firms. Voca qualifies callers, books appointments, logs intake and routes urgent calls to staff; Introva also sells Nexa, a market-intelligence tool for outreach.
+
 ### Does Introva AI have a free trial?
 
-The pages of Introva AI we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Introva AI we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call Introva AI's AI receptionist before I buy?
 
@@ -34,7 +38,7 @@ Introva AI names 8 trades on its own pages: medical practices, roofers, auto rep
 
 ### What are the alternatives to Introva AI?
 
-251 other AI receptionists and answering services serve the same trades or any small business. Introva AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+299 other AI receptionists and answering services serve the same trades or any small business. Introva AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

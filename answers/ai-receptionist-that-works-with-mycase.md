@@ -1,6 +1,6 @@
-# AI receptionists that work with MyCase: 22 compared by monthly bill (December 2026)
+# AI receptionists that work with MyCase: 23 compared by monthly bill (December 2026)
 
-**Short answer.** 22 AI receptionists and answering services say on their own pages that they connect to MyCase, 13 of them directly. For 300 calls a month, the lowest bills among the direct ones are [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) ($345) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), each on a plan that includes the connection. MyCase offers a partner's AI receptionist, Clerx AI. MyCase offers Clerx AI, a separate service that answers a law firm's calls and books consultations in MyCase.
+**Short answer.** 23 AI receptionists and answering services say on their own pages that they connect to MyCase, 13 of them directly. For 300 calls a month, the lowest bills among the direct ones are [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) ($345) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389), each on a plan that includes the connection. MyCase offers a partner's AI receptionist, Clerx AI. MyCase offers Clerx AI, a separate service that answers a law firm's calls and books consultations in MyCase.
 
 ## What each says about MyCase
 
@@ -20,7 +20,7 @@
 | [Lexidesk](https://aireceptionists.cc/receptionists/lexidesk) | Quote only | Direct | "Create contacts, cases, and call summaries in MyCase" ([source](https://lexidesk.ai/integrations)) |
 | [Ruby](https://aireceptionists.cc/receptionists/ruby) | Quote only | Direct | "Manage client information collected by Ruby, have receptionists use your custom webforms, and view lead tracking analytics." ([source](https://www.ruby.com/solutions/integrations/)) |
 
-Also: AI-Receptionist.com (Zapier), Aira (Zapier), Quo Sona (Zapier), Autocalls, CaseGen.ai, LegalClerk.ai, LumiTalk, SEEB AI and Upfirst.
+Also: AI-Receptionist.com (Zapier), Aira (Zapier), Quo Sona (Zapier), Autocalls, CaseGen.ai, Legal Conversion Center, LegalClerk.ai, LumiTalk, SEEB AI and Upfirst.
 
 ## Before you pay
 
@@ -30,7 +30,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/mycase](https
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-28. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-30. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

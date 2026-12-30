@@ -26,7 +26,7 @@ Three sample businesses, each with a receptionist trained on it. ([source](https
 
 - **888-298-ALLO**
 
-Allo's own main line. Its AI picks up and puts you through to sales or support. ([source](https://www.withallo.com/pricing), read December 25, 2026). 300 calls a month cost $90: [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo).
+Allo's own main line. Its AI picks up and puts you through to sales or support. ([source](https://www.withallo.com/pricing), read December 25, 2026). 300 calls a month cost $310: [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo).
 
 ## Answering Machine
 

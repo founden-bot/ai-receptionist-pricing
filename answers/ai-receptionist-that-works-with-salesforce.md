@@ -1,13 +1,12 @@
-# AI receptionists that work with Salesforce: 99 compared by monthly bill (December 2026)
+# AI receptionists that work with Salesforce: 103 compared by monthly bill (December 2026)
 
-**Short answer.** 99 AI receptionists and answering services say on their own pages that they connect to Salesforce, 57 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [Squaretalk](https://aireceptionists.cc/receptionists/squaretalk) ($126), each on a plan that includes the connection. Salesforce sells an AI receptionist of its own, Agentforce Voice. It answers customers' calls to a contact center that runs on Salesforce, handles routine questions, passes on the hard ones and logs each call. It needs Salesforce Voice and a phone provider.
+**Short answer.** 103 AI receptionists and answering services say on their own pages that they connect to Salesforce, 58 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Squaretalk](https://aireceptionists.cc/receptionists/squaretalk) ($126) and [800.com](https://aireceptionists.cc/receptionists/800-com) ($149), each on a plan that includes the connection. Salesforce sells an AI receptionist of its own, Agentforce Voice. It answers customers' calls to a contact center that runs on Salesforce, handles routine questions, passes on the hard ones and logs each call. It needs Salesforce Voice and a phone provider.
 
 ## What each says about Salesforce
 
 | Receptionist | 300 calls a month | Connection | In its own words |
 | --- | ---: | --- | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Direct | "Integrations: CRM 7. Salesforce" ([source](https://skipcalls.com/)) |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Direct | "Auto-log activities, summaries and follow-ups on the matching Salesforce records" ([source](https://www.withallo.com/integrations)) |
 | [Squaretalk](https://aireceptionists.cc/receptionists/squaretalk) | $126 | Direct | "Salesforce CTI" ([source](https://squaretalk.com/pricing/)) |
 | [800.com](https://aireceptionists.cc/receptionists/800-com) | $149 | Direct | "A CRM that helps manage leads, sales, and customer relationships." ([source](https://www.800.com/integrations)) |
 | [Zeeg](https://aireceptionists.cc/receptionists/zeeg) | $157 | Direct | "Every call, booking and form lands on the contact, synced with HubSpot, Pipedrive and Salesforce." ([source](https://zeeg.me/en/about-us)) |
@@ -19,6 +18,7 @@
 | [Aircall AI Receptionist](https://aireceptionists.cc/receptionists/aircall) | $250 | Direct | "Aircall's AI Voice Agents connect natively with HubSpot, Salesforce, Zendesk, Shopify, Stripe, and Calendly, and can read and write data during the call." ([source](https://aircall.io/products/ai/voice-agent/)) |
 | [AI Phone 360](https://aireceptionists.cc/receptionists/ai-phone-360) | $266 | Direct | "AI reads your Salesforce deals and contact records during calls. Call notes are pushed back automatically after every conversation." ([source](https://www.aiphone360.com/integrations)) |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $299 | Direct | "Salesforce AI Receptionist: Calls Become Leads, 24/7" ([source](https://www.getnextphone.com/integrations/salesforce)) |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $310 | Direct | "Auto-log activities, summaries and follow-ups on the matching Salesforce records" ([source](https://www.withallo.com/integrations)) |
 | [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | Direct | "Customize the way you create and track call leads in Salesforce." ([source](https://www.callrail.com/integrations/salesforce)) |
 | [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $349 | Direct | "Dialzara supports over 5,000 business tools , including popular CRM platforms like Salesforce , HubSpot , Zoho , and Pipedrive" ([source](https://dialzara.com/blog/ai-phone-agents-and-crm-integration-explained)) |
 | [MairyAI](https://aireceptionists.cc/receptionists/mairyai) | $379 | Direct | "Salesforce receives the same material through your own connected account, under the permissions you grant" ([source](https://mairyai.com/integrations)) |
@@ -32,7 +32,7 @@
 | [smrtPhone](https://aireceptionists.cc/receptionists/smrtphone) | $606 | Direct | "smrtPhone works inside HubSpot, Salesforce, GoHighLevel, Podio and the real estate CRMs your team already runs." ([source](https://www.smrtphone.io/integrations/)) |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "Salesforce Integration / Enterprise CRM Sync" ([source](https://agentzap.ai/integrations/salesforce)) |
 
-Also: Abby Connect, Alert Communications, AnswerConnect, AnswerForce, AnswerNet, Avoca, Bland AI, Botpress Voice, Carly, Clerx, Dialpad, ElevenLabs Agents, GoTo Connect AI Receptionist, Hatch, Hazel, Intermedia Unite, JustCall, Keragon, KrispCall, LEX Reception, Lindy, LumiTalk, Phonely, PolyAI, Retell AI, Revin, Susco Solutions, Synthflow, Thoughtly, Vendasta AI Receptionist, WeLoveJoe (Joe), Yobi, Convocore (API), Fasthosts (API), MapleVoice (API), AI-Receptionist.com (Zapier), Aira (Zapier), Beside (Zapier), Frontivo.io (Zapier) and Goodcall (Zapier) and 34 more.
+Also: Abby Connect, Alert Communications, AnswerConnect, AnswerForce, AnswerNet, Avoca, Bland AI, Botpress Voice, Carly, Clerx, Dialpad, ElevenLabs Agents, GoTo Connect AI Receptionist, Hatch, Hazel, Intermedia Unite, JustCall, Keragon, KrispCall, LEX Reception, Lindy, LumiTalk, Phonely, PolyAI, Retell AI, Revin, Susco Solutions, Synthflow, Telnyx AI, Thoughtly, Vendasta AI Receptionist, WeLoveJoe (Joe), Yobi, Convocore (API), Fasthosts (API), MapleVoice (API), AI-Receptionist.com (Zapier), Aira (Zapier), Beside (Zapier) and Frontivo.io (Zapier) and 38 more.
 
 ## Before you pay
 
@@ -42,7 +42,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/salesforce](h
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-28. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-30. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

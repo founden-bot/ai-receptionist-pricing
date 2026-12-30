@@ -1,6 +1,6 @@
 # How much does SimplyWise cost? Every published plan (December 2026)
 
-**Short answer.** SimplyWise is an AI receptionist. Its lowest published plan is $29.99 a month. Billed on top: One subscription covers all its apps: receipts, estimates, mileage and the Receptionist. Read on simplywise.com, Dec 27, 2026.
+**Short answer.** SimplyWise is an AI receptionist. Its lowest published plan is $29.99 a month. Billed on top: One subscription covers all its apps: receipts, estimates, mileage and the Receptionist. Read on simplywise.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -8,7 +8,7 @@
 | --- | ---: | --- | --- |
 | SimplyWise subscription | $29.99 | Not stated | Not stated |
 
-Prices read on [its own page](https://www.simplywise.com/blog/ai-receptionist-for-contractors/), 2026-12-27.
+Prices read on [its own page](https://www.simplywise.com/blog/ai-receptionist-for-contractors/), 2026-12-30.
 
 ## Closest ones with a price you can work out
 
@@ -24,13 +24,21 @@ What 300 calls a month cost at SimplyWise cannot be worked out from its pages. T
 
 ## More about SimplyWise
 
+### What is SimplyWise?
+
+SimplyWise sells apps for contractors, including an AI receptionist that answers missed calls. SimplyWise is a suite of phone and paperwork apps for contractors, sold as one subscription: estimates, receipts, mileage, room scans and a Receptionist app that answers missed calls. It is aimed at trade businesses such as HVAC, electrical and remodelers.
+
 ### How much does SimplyWise cost a year?
 
-SimplyWise's lowest published plan, SimplyWise subscription, is $29.99 a month, or $359.88 a year. With annual billing it is $20 a month, or $240 a year. Prices from simplywise.com, read Dec 27, 2026. Renewal prices can change.
+SimplyWise's lowest published plan, SimplyWise subscription, is $29.99 a month, or $359.88 a year. With annual billing it is $20 a month, or $240 a year. Prices from simplywise.com, read Dec 30, 2026. Renewal prices can change.
+
+### Is SimplyWise legit, and is it any good?
+
+SimplyWise makes tools for contractors, and the receptionist is one of its companion apps in one shared suite. It is based in New York City, United States. It has 4.8 of 5 from 174 Capterra reviews of SimplyWise. Its app has 4.8 of 5 from 681 ratings on Apple's App Store. SimplyWise shows a 4.8 App Store rating for its apps together. It is not a rating of the receptionist alone. You can try it for 7 days before you pay. The subscription renews by itself, monthly or yearly, until you cancel.
 
 ### What do customers say about SimplyWise?
 
-Its app has 4.8 of 5 from 681 ratings on Apple's App Store.
+It has 4.8 of 5 from 174 reviews on Capterra and 4.7 of 5 from 96 reviews on Trustpilot (Dec 30, 2026). They are about all of SimplyWise, not its AI receptionist alone. Its app has 4.8 of 5 from 681 ratings on Apple's App Store. SimplyWise shows a 4.8 App Store rating for its apps together. It is not a rating of the receptionist alone.
 
 ### Can I cancel SimplyWise?
 
@@ -38,7 +46,7 @@ The subscription renews by itself, monthly or yearly, until you cancel. Fees alr
 
 ### Does SimplyWise have a free trial?
 
-Yes: SimplyWise states a 7-day free trial, and its plans then start at $29.99 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+SimplyWise states a 7-day free trial, and its plans then start at $29.99 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is SimplyWise HIPAA compliant?
 
@@ -50,7 +58,7 @@ SimplyWise names one trade on its own pages: home service businesses. It also se
 
 ### What are the alternatives to SimplyWise?
 
-205 other AI receptionists and answering services serve the same trades or any small business. SimplyWise alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+250 other AI receptionists and answering services serve the same trades or any small business. SimplyWise alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

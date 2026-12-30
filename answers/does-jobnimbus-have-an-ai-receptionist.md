@@ -13,9 +13,9 @@ This counts only an AI that answers the business's calls and talks with the call
 | Receptionist | 100 calls | 300 calls | 600 calls |
 | --- | ---: | ---: | ---: |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | $50 | $281 |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | $90 | $90 |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | $149 | $299 |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $67 | $199 | $399 |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $165 | $310 | $535 |
 | [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $145 | $345 | $550 |
 | [Local Call AI](https://aireceptionists.cc/receptionists/local-call-ai) | $497 | $637 | $952 |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $492 | $1,348 | $2,484 |

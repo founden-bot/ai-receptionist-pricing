@@ -1,6 +1,6 @@
 # How much does AI-Receptionist.com cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** AI-Receptionist.com is an AI receptionist. Its lowest published plan is $14 a month with 75 minutes. An extra minute costs $0.25. 300 calls a month of about 3 minutes each come to $199 a month on Business. Read on ai-receptionist.com, Dec 27, 2026.
+**Short answer.** AI-Receptionist.com is an AI receptionist. Its lowest published plan is $14 a month with 75 minutes. An extra minute costs $0.25. 300 calls a month of about 3 minutes each come to $199 a month on Business. Read on ai-receptionist.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -11,7 +11,7 @@
 | Solopreneur | $99 | 350 minutes | $0.25 a minute |
 | Business | $199 | 1,000 minutes | $0.25 a minute |
 
-Prices read on [its own page](https://ai-receptionist.com/pricing/), 2026-12-27.
+Prices read on [its own page](https://ai-receptionist.com/pricing/), 2026-12-30.
 
 ## What a real month comes to
 
@@ -41,9 +41,21 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ## More about AI-Receptionist.com
 
+### What is AI-Receptionist.com?
+
+AI-Receptionist.com is an AI that answers the phone for small businesses around the clock. 24/7 AI phone receptionist for US and Canada small businesses with plans from $14/month, 30 languages, Google Calendar booking, warm call transfers, and Zapier/MCP integrations.
+
 ### How much does AI-Receptionist.com cost a year?
 
-AI-Receptionist.com's lowest published plan, Essential, is $14 a month, or $168 a year. With annual billing it is $11.67 a month, or $140.04 a year. For 300 calls a month of 3 minutes each, Business costs $199 a month, or $2,388 for twelve months at the same usage. Prices from ai-receptionist.com, read Dec 27, 2026. Renewal prices can change.
+AI-Receptionist.com's lowest published plan, Essential, is $14 a month, or $168 a year. With annual billing it is $11.67 a month, or $140.04 a year. For 300 calls a month of 3 minutes each, Business costs $199 a month, or $2,388 for twelve months at the same usage. Prices from ai-receptionist.com, read Dec 30, 2026. Renewal prices can change.
+
+### Is AI-Receptionist.com legit, and is it any good?
+
+It is based in New Mexico, US. It has 4.0 of 5 from 4 reviews on Trustpilot (Dec 30, 2026). You can try it for 7 days before you pay. You cancel yourself on the subscription page of your account.
+
+### What do customers say about AI-Receptionist.com?
+
+It has 4.0 of 5 from 4 reviews on Trustpilot (Dec 30, 2026).
 
 ### Can I cancel AI-Receptionist.com?
 
@@ -55,23 +67,23 @@ You set it up yourself. That takes five minutes to half an hour, by its own word
 
 ### Has AI-Receptionist.com raised its prices?
 
-No, it got cheaper. Its lowest price is still $14 a month: it held 60 minutes on Mar 9, 2026 and holds 75 minutes today. A month of 300 calls of three minutes came to $224 then and comes to $199 now. From dated copies of ai-receptionist.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No, it got cheaper. Its lowest price is still $14 a month: it held 60 minutes on Mar 9, 2026 and holds 75 minutes today. A month of 300 calls of three minutes came to $224 then and comes to $199 now. From dated copies of ai-receptionist.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 30, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is AI-Receptionist.com cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of AI-Receptionist.com that costs least at that volume comes to $199 a month on its published prices. Of the 92 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 37 cost less (the lowest, Caddy, $19.99) 5 the same, and 50 cost more. Across every kind of product for the same trades, 55 of 138 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AI-Receptionist.com](https://aireceptionists.cc/receptionists/ai-receptionist-com/alternatives).
+At 300 calls a month of about 3 minutes, the plan of AI-Receptionist.com that costs least at that volume comes to $199 a month on its published prices. Of the 93 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 38 cost less (the lowest, Caddy, $19.99) 5 the same, and 50 cost more. Across every kind of product for the same trades, 56 of 150 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AI-Receptionist.com](https://aireceptionists.cc/receptionists/ai-receptionist-com/alternatives).
 
 ### Is AI-Receptionist.com or Dialzara cheaper?
 
-At 300 calls a month of about 3 minutes, AI-Receptionist.com costs less: $199 a month against $349 for Dialzara, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AI-Receptionist.com vs Dialzara, side by side](https://aireceptionists.cc/compare/ai-receptionist-com-vs-dialzara).
+At 300 calls a month of about 3 minutes, AI-Receptionist.com costs less: $199 a month against $349 for Dialzara, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [AI-Receptionist.com vs Dialzara, side by side](https://aireceptionists.cc/compare/ai-receptionist-com-vs-dialzara).
 
 ### Is AI-Receptionist.com or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, AI-Receptionist.com costs less: $199 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs AI-Receptionist.com, side by side](https://aireceptionists.cc/compare/agentzap-vs-ai-receptionist-com).
+At 300 calls a month of about 3 minutes, AI-Receptionist.com costs less: $199 a month against $632.50 for AgentZap, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [AgentZap vs AI-Receptionist.com, side by side](https://aireceptionists.cc/compare/agentzap-vs-ai-receptionist-com).
 
 ### Does AI-Receptionist.com have a free trial?
 
-Yes: AI-Receptionist.com states a 7-day free trial with no card needed, and its plans then start at $14 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+AI-Receptionist.com states a 7-day free trial with no card needed, and its plans then start at $14 a month. [Every AI receptionist you can start without a card](https://aireceptionists.cc/free-trial/no-credit-card).
 
 ### Can I call AI-Receptionist.com's AI receptionist before I buy?
 
@@ -95,7 +107,7 @@ AI-Receptionist.com names 7 trades on its own pages: plumbers, veterinary clinic
 
 ### What are the alternatives to AI-Receptionist.com?
 
-227 other AI receptionists and answering services serve the same trades or any small business. AI-Receptionist.com alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+275 other AI receptionists and answering services serve the same trades or any small business. AI-Receptionist.com alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

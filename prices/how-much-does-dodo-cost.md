@@ -9,16 +9,24 @@ What 300 calls a month cost at Dodo cannot be worked out from its pages. The 5 t
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | None of the same |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | None of the same |
 | [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | None of the same |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | None of the same |
+| [AI Phone 360](https://aireceptionists.cc/receptionists/ai-phone-360) | $266 | None of the same |
 
 ## More about Dodo
 
+### What is Dodo?
+
+Dodo is an AI receptionist that answers calls, texts and emails for vet and other clinics. Dodo is an AI receptionist for clinics that answers calls, texts and emails, books appointments and transfers calls to staff when the clinic's rules say so. It started with veterinary practices and also sells to dental, ophthalmology, med spa and other specialty clinics, with pricing only by sales quote.
+
+### Is Dodo legit, and is it any good?
+
+It is based in San Francisco, California, United States. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Does Dodo have a free trial?
 
-The pages of Dodo we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Dodo we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Dodo HIPAA compliant?
 
@@ -34,7 +42,7 @@ Dodo names 4 trades on its own pages: dental offices, medical practices, med spa
 
 ### What are the alternatives to Dodo?
 
-241 other AI receptionists and answering services serve the same trades. Dodo alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+290 other AI receptionists and answering services serve the same trades. Dodo alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

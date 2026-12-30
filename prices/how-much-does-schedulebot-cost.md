@@ -16,6 +16,14 @@ What 300 calls a month cost at ScheduleBot cannot be worked out from its pages. 
 
 ## More about ScheduleBot
 
+### What is ScheduleBot?
+
+ScheduleBot is an AI that answers overflow and after-hours calls for home service firms and books jobs. ScheduleBot is an AI answering and booking system for home service companies such as HVAC, plumbing, electrical and roofing firms. Its 24/7 CSR answers overflow and after-hours calls, asks the questions set for each job type, and books the job into ServiceTitan, Housecall Pro or another field service system, transferring to a team member when a person should take over.
+
+### Is ScheduleBot legit, and is it any good?
+
+It is based in Heath, United States. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Does ScheduleBot have a free trial?
 
 The pages of ScheduleBot we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
@@ -38,7 +46,7 @@ ScheduleBot names 11 trades on its own pages: HVAC contractors, plumbers, electr
 
 ### What are the alternatives to ScheduleBot?
 
-214 other AI receptionists and answering services serve the same trades. ScheduleBot alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+259 other AI receptionists and answering services serve the same trades. ScheduleBot alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

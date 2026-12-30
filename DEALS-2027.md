@@ -2,7 +2,7 @@
 
 [Compare the regular monthly bill, discounts and free trials for your call volume](https://founden-bot.github.io/ai-receptionist-pricing/deals-2027/).
 
-As of December 28, 2026, 7 sales appeared on vendors' own pages and 11 discounts were available to our readers. Some companies offer both. Sales with a stated last day include [Aircall AI Receptionist](https://aireceptionists.cc/deals#deal-sale-seasonal-aircall) (December 30, 2026), [Jobber Receptionist](https://aireceptionists.cc/deals#deal-sale-seasonal-jobber-receptionist) (December 31, 2026) and [Ringzy AI](https://aireceptionists.cc/deals#deal-sale-seasonal-ringzy-ai) (January 31, 2027). The bills below assume three minutes per call. Check the [current offers](https://aireceptionists.cc/deals) before signing up.
+As of December 30, 2026, 7 sales appeared on vendors' own pages and 12 discounts were available to our readers. Some companies offer both. Sales with a stated last day include [Aircall AI Receptionist](https://aireceptionists.cc/deals#deal-sale-seasonal-aircall) (December 30, 2026), [Jobber Receptionist](https://aireceptionists.cc/deals#deal-sale-seasonal-jobber-receptionist) (December 31, 2026) and [Ringzy AI](https://aireceptionists.cc/deals#deal-sale-seasonal-ringzy-ai) (January 31, 2027). The bills below assume three minutes per call. Check the [current offers](https://aireceptionists.cc/deals) before signing up.
 
 ## Sales on the companies' own pages
 
@@ -12,7 +12,7 @@ As of December 28, 2026, 7 sales appeared on vendors' own pages and 11 discounts
 | [CallRail Voice Assist](https://aireceptionists.cc/deals#deal-sale-seasonal-callrail) | $75 a month shown with $95 crossed out, for 50 calls and texting (checked December 26, 2026) | No date stated | $345 |
 | [Jobber Receptionist](https://aireceptionists.cc/deals#deal-sale-seasonal-jobber-receptionist) | Year-end offer: up to 40% off a Jobber plan's first 12 months, paid a year ahead, by 31 Dec (checked December 26, 2026) | December 31, 2026 | $306 |
 | [Ringzy AI](https://aireceptionists.cc/deals#deal-sale-seasonal-ringzy-ai) | Holiday offer: 2 months free on Basic or Pro with code HOLIDAY2026, by 31 Jan (checked December 26, 2026) | January 31, 2027 | $179 |
-| [SkipCalls](https://aireceptionists.cc/deals#deal-sale-seasonal-skipcalls) | New Year 3-month pass: 3 months for the price of 2 ($59 Starter, $99 PRO; save 34%) (checked December 26, 2026) | No date stated | $49.99 |
+| [SkipCalls](https://aireceptionists.cc/deals#deal-sale-seasonal-skipcalls) | New Year pass, 3 months for the price of 2. $59 Starter for up to 200 calls a month or $99 PRO for up to 350. (checked December 26, 2026) | No date stated | $49.99 |
 | [Nextiva XBert](https://aireceptionists.cc/deals#deal-sale-seasonal-nextiva) | Switching offer: up to 12 months free for businesses with fewer than 200 employees (checked December 26, 2026) | No date stated | $298 |
 | [Phone.com AI Receptionist](https://aireceptionists.cc/deals#deal-sale-first-year-phone-com) | Limited-time offer: the AI Receptionist add-on at $24.99 a month for the first year, then $49.99 (checked December 26, 2026) | No date stated | $467.99 |
 
@@ -43,6 +43,7 @@ Select a company for the terms and the link to use.
 | [OnCrew](https://aireceptionists.cc/deals#deal-vendor-oncrew) | 50% off your first monthly bill ($24.50 Starter, $74.50 Pro, or $174.50 Business), 14-day no-card trial, and first overage month free (new OnCrew shops on monthly plans; annual plans already include 2 months free) | None needed | No date stated | $149 |
 | [Phone.com AI Receptionist](https://aireceptionists.cc/deals#deal-vendor-phone-com) | 50% off every phone plan user for 3 months with code HALFOFF | `HALFOFF` | No date stated | $467.99 |
 | [Zeeg](https://aireceptionists.cc/deals#deal-vendor-zeeg) | 10% off for life on all license plans and AI voice minutes | `AIRECEPTIONISTS10` | No date stated | $156.5 |
+| [Leadlock](https://aireceptionists.cc/deals#deal-vendor-leadlock) | 25% off the first month with code AIRECEPTIONISTS | `AIRECEPTIONISTS` | No date stated | $259 |
 
 A discount for a month or three is small beside a year of monthly bills, so compare the last column first. Free trials: [aireceptionists.cc/free-trial](https://aireceptionists.cc/free-trial). No contract: [who lets you stop any time](answers/ai-receptionists-with-no-contract.md).
 

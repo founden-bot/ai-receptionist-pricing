@@ -16,9 +16,21 @@ What 300 calls a month cost at Luma Health cannot be worked out from its pages. 
 
 ## More about Luma Health
 
+### What is Luma Health?
+
+Luma Health sells software for clinics and health systems whose AI handles patient calls and booking. Luma Health sells an AI platform that takes patient-access work for healthcare organizations: inbound and outbound calls, texts and chat, scheduling, intake, payments and faxed referrals, with results written back to the electronic health record. It is sold to health systems and clinics after a demo.
+
+### Is Luma Health legit, and is it any good?
+
+Luma Health was started in 2015 by a radiologist whose patients waited weeks for care. It has 4.6 of 5 from 83 Capterra reviews of Luma Health.
+
+### What do customers say about Luma Health?
+
+It has 4.6 of 5 from 83 reviews on Capterra (Dec 30, 2026). They are about all of Luma Health, not its AI receptionist alone.
+
 ### Does Luma Health have a free trial?
 
-The pages of Luma Health we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Luma Health we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Luma Health HIPAA compliant?
 
@@ -34,7 +46,7 @@ Luma Health names one trade on its own pages: medical practices.
 
 ### What are the alternatives to Luma Health?
 
-216 other AI receptionists and answering services serve the same trades. Luma Health alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+263 other AI receptionists and answering services serve the same trades. Luma Health alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -29,7 +29,7 @@ Die günstigsten in unserem Vergleich. Preise im Monat ohne MwSt., 2 Minuten je 
 | [Famulor](https://aireceptionists.cc/de/anbieter/famulor) | 30 € | 81 € | 129 € | 800 Credits zum Start, ohne Kreditkarte |
 | [IONOS](https://aireceptionists.cc/de/anbieter/ionos) | 58 € | 83 € | 83 € | 1 Monat kostenlos |
 | [Placetel AI](https://aireceptionists.cc/de/anbieter/placetel) | 88 € | 88 € | 158 € | 30 Tage mit 50 Freiminuten, ohne Zahlungsdaten |
-| Allo | 90 € | 90 € | 90 € | 3 Tage kostenlos |
+| [EchoCall](https://aireceptionists.cc/de/anbieter/echocall) | 36 € | 108 € | 180 € | 30 Minuten, 14 Tage gültig, ohne Kreditkarte |
 
 - **phonea passt, wenn** Ihre Anrufer mit einem Menschen sprechen sollen und die meisten zu Bürozeiten anrufen. Bei wenigen Anrufen bleibt die Rechnung klein: 20 im Monat kosten 34 €.
 - **Ein KI-Telefonassistent passt besser, wenn** viele Anrufe abends, nachts oder am Wochenende kommen, oder wenn es viele kurze Anrufe sind. Eine KI nimmt rund um die Uhr zum selben Preis ab, der Telefonservice berechnet außerhalb der Bürozeiten 2,70 € je Anruf und 29,50 € im Monat.

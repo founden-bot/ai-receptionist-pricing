@@ -1,12 +1,11 @@
 # AI receptionists that work with Zendesk: 48 compared by monthly bill (December 2026)
 
-**Short answer.** 48 AI receptionists and answering services say on their own pages that they connect to Zendesk, 36 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [EchoCall](https://aireceptionists.cc/receptionists/echocall) ($180) and [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($184), each on a plan that includes the connection.
+**Short answer.** 48 AI receptionists and answering services say on their own pages that they connect to Zendesk, 36 of them directly. For 300 calls a month, the lowest bills among the direct ones are [EchoCall](https://aireceptionists.cc/receptionists/echocall) ($180), [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($184) and [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199), each on a plan that includes the connection.
 
 ## What each says about Zendesk
 
 | Receptionist | 300 calls a month | Connection | In its own words |
 | --- | ---: | --- | --- |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Direct | "Log every call and text as an internal note on the caller's Zendesk ticket, with the AI summary and transcript" ([source](https://www.withallo.com/integrations)) |
 | [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | Direct | "Helpdesk and contact centre Zendesk, Freshdesk, ServiceNow, Genesys Cloud" ([source](https://echocall.de/en/integration)) |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $184 | Direct | "Create and update support tickets, escalate to agents, and sync customer data with Zendesk." ([source](https://callsphere.ai/integrations)) |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Direct | "Zendesk Sell Sales CRM Integration Turn Every Call Into A Zendesk Sell Deal" ([source](https://www.marlie.ai/integrations/zendesk-sell)) |
@@ -16,6 +15,7 @@
 | [AI Phone 360](https://aireceptionists.cc/receptionists/ai-phone-360) | $266 | Direct | "AI reads open tickets and creates new ones after every call." ([source](https://www.aiphone360.com/integrations)) |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Direct | "Support teams use Zendesk with NEXT, XBert AI, and NextOS to open the right ticket on a call, create new tickets, and keep every call, email, and note on the ticket." ([source](https://www.nextiva.com/integrations)) |
 | [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | $299 | Direct | "Zapier Logo Zendesk Logo Twilio Logo Pipedrive Logo Microsoft Logo" ([source](https://www.goanswer.io/integrations)) |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $310 | Direct | "Log every call and text as an internal note on the caller's Zendesk ticket, with the AI summary and transcript" ([source](https://www.withallo.com/integrations)) |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Direct | "Z Zendesk I Intercom F Freshdesk HS Help Scout" ([source](https://buzzwisely.com/integrations)) |
 | [Merrows](https://aireceptionists.cc/receptionists/merrows) | $441 | Direct | "Escalations file Zendesk tickets with the transcript attached, and agent updates flow back." ([source](https://www.merrows.ai/en/integrations)) |
 | [RingCentral AI Receptionist](https://aireceptionists.cc/receptionists/ringcentral) | $449 | Direct | "Create effortless workflows with over 600 pre-built integrations, including top CRMs like Salesforce, HubSpot, and Zendesk." ([source](https://www.ringcentral.com/integrations)) |
@@ -42,7 +42,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/zendesk](http
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-28. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-30. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

@@ -24,13 +24,21 @@ What 300 calls a month cost at Millis AI cannot be worked out from its pages. Th
 
 ## More about Millis AI
 
+### What is Millis AI?
+
+Millis AI gives developers a platform for building their own AI voice agents. Developer platform for building LLM-based voice agents, billed per minute from $0.02 platform charge plus speech, language-model and voice costs; no plan tiers published.
+
+### Is Millis AI legit, and is it any good?
+
+It is based in San Leandro, California (as given by the founder's brief; not stated on the pages read), United States. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### How long does Millis AI take to set up?
 
 Millis AI says you can build a voice agent in 5 minutes, by writing down what it should do or with a few lines of code.
 
 ### Does Millis AI have a free trial?
 
-The pages of Millis AI we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Millis AI we read do not mention a free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear Millis AI before I buy?
 
@@ -50,7 +58,7 @@ Millis AI sells to any small business and names no trade in particular.
 
 ### What are the alternatives to Millis AI?
 
-180 other AI receptionists and answering services serve the same trades or any small business. Millis AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+223 other AI receptionists and answering services serve the same trades or any small business. Millis AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

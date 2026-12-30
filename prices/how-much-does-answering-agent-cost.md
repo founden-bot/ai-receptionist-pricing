@@ -1,6 +1,6 @@
 # How much does Answering Agent cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Answering Agent is an AI receptionist. Its lowest published plan is $249 a month. 300 calls a month of about 3 minutes each come to $249 a month on One location. Read on answeringagent.com, Dec 27, 2026.
+**Short answer.** Answering Agent is an AI receptionist. Its lowest published plan is $249 a month. 300 calls a month of about 3 minutes each come to $249 a month on One location. Read on answeringagent.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -8,7 +8,7 @@
 | --- | ---: | --- | --- |
 | One location | $249 | No limit | None |
 
-Prices read on [its own page](https://answeringagent.com/pricing), 2026-12-27.
+Prices read on [its own page](https://answeringagent.com/pricing), 2026-12-30.
 
 ## What a real month comes to
 
@@ -34,25 +34,33 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ## More about Answering Agent
 
+### What is Answering Agent?
+
+Answering Agent is an AI that answers calls, chats, texts and email for local businesses. AI front desk for local businesses that answers phone calls, website chat, texts and email 24/7 and can look up and change customer accounts in connected point-of-sale systems, sold as month-to-month plans with a per-location phone price.
+
 ### How much does Answering Agent cost a year?
 
-Answering Agent's lowest published plan, One location, is $249 a month, or $2,988 a year. For 300 calls a month of 3 minutes each, One location costs $249 a month, or $2,988 for twelve months at the same usage. Prices from answeringagent.com, read Dec 27, 2026. Renewal prices can change.
+Answering Agent's lowest published plan, One location, is $249 a month, or $2,988 a year. For 300 calls a month of 3 minutes each, One location costs $249 a month, or $2,988 for twelve months at the same usage. Prices from answeringagent.com, read Dec 30, 2026. Renewal prices can change.
+
+### Is Answering Agent legit, and is it any good?
+
+Chris Sevilleja and Aden Cesmat founded it in 2024. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
 
 ### Is Answering Agent cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Answering Agent that costs least at that volume comes to $249 a month on its published prices. Of the 81 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 48 cost less (the lowest, Caddy, $19.99) and 33 cost more. Across every kind of product for the same trades, 71 of 128 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Answering Agent](https://aireceptionists.cc/receptionists/answering-agent/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Answering Agent that costs least at that volume comes to $249 a month on its published prices. Of the 83 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 50 cost less (the lowest, Caddy, $19.99) and 33 cost more. Across every kind of product for the same trades, 72 of 141 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Answering Agent](https://aireceptionists.cc/receptionists/answering-agent/alternatives).
 
 ### Is Answering Agent or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $249 for Answering Agent, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Answering Agent vs Ask Benny, side by side](https://aireceptionists.cc/compare/answering-agent-vs-ask-benny).
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $249 for Answering Agent, on their published prices (read Dec 30, 2026 and Dec 24, 2026). At another volume the order can change. [Answering Agent vs Ask Benny, side by side](https://aireceptionists.cc/compare/answering-agent-vs-ask-benny).
 
 ### Is Answering Agent or Clara cheaper?
 
-At 300 calls a month of about 3 minutes, Clara costs less: $39.99 a month against $249 for Answering Agent, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Answering Agent vs Clara, side by side](https://aireceptionists.cc/compare/answering-agent-vs-clara).
+At 300 calls a month of about 3 minutes, Clara costs less: $39.99 a month against $249 for Answering Agent, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [Answering Agent vs Clara, side by side](https://aireceptionists.cc/compare/answering-agent-vs-clara).
 
 ### Does Answering Agent have a free trial?
 
-The pages of Answering Agent we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Answering Agent we read do not mention a free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call Answering Agent's AI receptionist before I buy?
 
@@ -76,7 +84,7 @@ Answering Agent names 3 trades on its own pages: auto repair shops, gyms and fit
 
 ### What are the alternatives to Answering Agent?
 
-192 other AI receptionists and answering services serve the same trades or any small business. Answering Agent alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+235 other AI receptionists and answering services serve the same trades or any small business. Answering Agent alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

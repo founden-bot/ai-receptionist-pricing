@@ -10,9 +10,9 @@ A Business Associate Agreement is the contract US health privacy law asks for be
 
 | Calls a month | The bill | How |
 | ---: | ---: | --- |
-| 100 | $159 | AI Receptionist: 500 minutes: $159 a month (500 minutes included) (billed annually) |
-| 300 | $239 | AI Receptionist: 1,000 minutes: $239 a month (1,000 minutes included) (billed annually) |
-| 600 | $559 | AI Receptionist: 2,500 minutes: $559 a month (2,500 minutes included) (billed annually) |
+| 100 | $149 | AI Receptionist: 200 minutes: $99 a month with 200 minutes included, plus 100 extra minutes at $0.50 |
+| 300 | $299 | AI Receptionist: 1,000 minutes: $299 a month (1,000 minutes included) |
+| 600 | $649 | AI Specialist: 1,500 minutes: $499 a month with 1,500 minutes included, plus 300 extra minutes at $0.50 |
 
 Every plan: [how much does CloudTalk AI Receptionist cost](../prices/how-much-does-cloudtalk-cost.md).
 
@@ -22,10 +22,10 @@ Every plan: [how much does CloudTalk AI Receptionist cost](../prices/how-much-do
 | --- | ---: | ---: | ---: |
 | [Balaay](https://aireceptionists.cc/receptionists/balaay) | $37 | $79 | $149 |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $49 | $89 | $179 |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $140 | $140 | $140 |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $120 | $144 | $234 |
 | [OrangeChat](https://aireceptionists.cc/receptionists/orangechat) | $149 | $149 | $299 |
 | [CallPad](https://aireceptionists.cc/receptionists/callpad) | $150 | $150 | $150 |
+| [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $64 | $154 | $289 |
 
 A bill is the plan plus the extra minutes or calls it would charge, at 3 minutes a call, on the cheapest plan for that month. Taxes and setup fees are not in it. Nobody pays for a place: the order is the bill. Every bill is for a plan that comes with the agreement. All 45: [the cheapest with a signed BAA](cheapest-hipaa-ai-receptionist-with-a-baa.md).
 

@@ -27,32 +27,40 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, Calendly, Square |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Microsoft Outlook, Calendly, HubSpot |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Calendly, Acuity Scheduling, HubSpot |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Calendly, Google Calendar, Square, Microsoft Outlook |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Google Calendar, Calendly, Square, Acuity Scheduling |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $310 | Google Calendar, Microsoft Outlook, Calendly, HubSpot |
 
 ## More about Dialbox
+
+### What is Dialbox?
+
+Dialbox is an AI that answers phones in English and French for Canadian service businesses. Dialbox is a Toronto-operated AI phone receptionist for Canadian service businesses, bilingual in English and French. It answers calls, takes messages, transfers callers and books into a connected calendar, on a month-to-month plan with a 7-day trial.
 
 ### How much does Dialbox cost a year?
 
 Dialbox's lowest published plan, AI Receptionist (C$99), is $68.92 a month, or $827.04 a year. For 300 calls a month of 3 minutes each, AI Receptionist (C$99) costs $416.42 a month, or $4,997.04 for twelve months at the same usage before extras. Prices from dialbox.ca, read Dec 28, 2026. Renewal prices can change.
 
+### Is Dialbox legit, and is it any good?
+
+It is based in Toronto, Ontario, Canada. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call. You can try it for 7 days before you pay.
+
 ### Is Dialbox cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Dialbox that costs least at that volume comes to $416.42 a month on its published prices. Of the 93 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 77 cost less (the lowest, Caddy, $19.99) and 16 cost more. Across every kind of product for the same trades, 109 of 140 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Dialbox](https://aireceptionists.cc/receptionists/dialbox/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Dialbox that costs least at that volume comes to $416.42 a month on its published prices. Of the 94 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 79 cost less (the lowest, Caddy, $19.99) and 15 cost more. Across every kind of product for the same trades, 114 of 153 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Dialbox](https://aireceptionists.cc/receptionists/dialbox/alternatives).
 
 ### Is Dialbox or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Dialbox costs less: $416.42 a month against $632.50 for AgentZap, on their published prices (read Dec 28, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Dialbox, side by side](https://aireceptionists.cc/compare/agentzap-vs-dialbox).
+At 300 calls a month of about 3 minutes, Dialbox costs less: $416.42 a month against $632.50 for AgentZap, on their published prices (read Dec 28, 2026 and Dec 30, 2026). At another volume the order can change. [AgentZap vs Dialbox, side by side](https://aireceptionists.cc/compare/agentzap-vs-dialbox).
 
 ### Is Dialbox or AI Phone 360 cheaper?
 
-At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266.24 a month against $416.42 for Dialbox, on their published prices (read Dec 28, 2026 and Dec 27, 2026). At another volume the order can change. [AI Phone 360 vs Dialbox, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-dialbox).
+At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266.24 a month against $416.42 for Dialbox, on their published prices (read Dec 28, 2026 and Dec 30, 2026). At another volume the order can change. [AI Phone 360 vs Dialbox, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-dialbox).
 
 ### Does Dialbox have a free trial?
 
-Yes: Dialbox states a 7-day free trial, and its plans then start at $68.92 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Dialbox states a 7-day free trial, and its plans then start at $68.92 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Dialbox HIPAA compliant?
 
@@ -68,7 +76,7 @@ Dialbox names 4 trades on its own pages: medical practices, plumbers, law firms 
 
 ### What are the alternatives to Dialbox?
 
-258 other AI receptionists and answering services serve the same trades or any small business. Dialbox alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+309 other AI receptionists and answering services serve the same trades or any small business. Dialbox alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

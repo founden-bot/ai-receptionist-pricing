@@ -1,54 +1,40 @@
-# How much does Lace AI cost? The real monthly bill (December 2026)
+# How much does Lace AI cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Lace AI is an AI receptionist. It charges from $0.99 per minute. 300 calls a month of about 3 minutes each come to $891 a month on Pay per minute. Read on help.lace.ai, Dec 20, 2026.
+**Short answer.** Lace AI is an AI receptionist. It publishes no price. Lace gives a rate per minute only in a help article last updated a year ago, so ask for today's rate in writing. Read on help.lace.ai, Dec 20, 2026.
 
 ## Every plan
 
 | Plan | A month | Included | Each extra |
 | --- | ---: | --- | --- |
-| AI CSR (usage-based) | On request | Not stated | Not stated |
+| AI CSR (monthly minute commitment) | On request | Not stated | Not stated |
 
 Prices read on [its own page](https://help.lace.ai/articles/8563125890-ai-csr-frequently-asked-questions-faq), 2026-12-20.
 
-## What a real month comes to
+## Closest ones with a price you can work out
 
-Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fees are not in it.
-
-| Calls a month | The bill | How |
-| ---: | ---: | --- |
-| 100 | $297 | 300 minutes at $0.99 a minute, the lowest all-in rate stated |
-| 300 | $891 | 900 minutes at $0.99 a minute, the lowest all-in rate stated |
-| 600 | $1,782 | 1,800 minutes at $0.99 a minute, the lowest all-in rate stated |
-
-## Closest ones that cost less for the same month
-
-The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+What 300 calls a month cost at Lace AI cannot be worked out from its pages. The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | ServiceTitan |
 | [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | ServiceTitan |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $310 | ServiceTitan |
 | [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) | $349 | ServiceTitan |
 | [Call Crew](https://aireceptionists.cc/receptionists/call-crew) | $497 | ServiceTitan |
 | [Sameday AI](https://aireceptionists.cc/receptionists/sameday-ai) | $789 | ServiceTitan |
 
 ## More about Lace AI
 
-### Is Lace AI cheaper than other AI receptionists?
+### What is Lace AI?
 
-At 300 calls a month of about 3 minutes, the plan of Lace AI that costs least at that volume comes to $891 a month on its published prices. Of the 85 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 84 cost less (the lowest, Caddy, $19.99) and 1 cost more. Across every kind of product for the same trades, 124 of 132 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Lace AI](https://aireceptionists.cc/receptionists/lace-ai/alternatives).
+Lace AI sells an AI that answers and books calls for established home service companies. Lace sells an AI customer service rep (AI CSR) that answers and books inbound calls for home services companies directly into ServiceTitan, plus a call analytics and CSR coaching product (AI Revenue Engine); it is aimed at call centers of established trades companies, not at tiny owner-operators.
 
-### Is Lace AI or AgentZap cheaper?
+### Is Lace AI legit, and is it any good?
 
-At 300 calls a month of about 3 minutes, AgentZap costs less: $632.50 a month against $891 for Lace AI, on their published prices (read Dec 20, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Lace AI, side by side](https://aireceptionists.cc/compare/agentzap-vs-lace-ai).
-
-### Is Lace AI or AutomateNexus Voice cheaper?
-
-At 300 calls a month of about 3 minutes, AutomateNexus Voice costs less: $89 a month against $891 for Lace AI, on their published prices (read Dec 20, 2026 and Dec 27, 2026). At another volume the order can change. [AutomateNexus Voice vs Lace AI, side by side](https://aireceptionists.cc/compare/automatenexus-voice-vs-lace-ai).
+It is based in Mountain View, California, United States. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
 
 ### Does Lace AI have a free trial?
 
-The pages of Lace AI we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Lace AI we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Lace AI HIPAA compliant?
 
@@ -64,7 +50,7 @@ Lace AI names 3 trades on its own pages: HVAC contractors, plumbers and home ser
 
 ### What are the alternatives to Lace AI?
 
-209 other AI receptionists and answering services serve the same trades. Lace AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+254 other AI receptionists and answering services serve the same trades. Lace AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

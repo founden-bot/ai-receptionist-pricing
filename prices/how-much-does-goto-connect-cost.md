@@ -19,24 +19,32 @@ What 300 calls a month cost at GoTo Connect AI Receptionist cannot be worked out
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Salesforce |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | athenahealth, Salesforce |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $310 | athenahealth, Salesforce |
 | [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | athenahealth, Salesforce |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Salesforce, athenahealth, CDK Global |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | athenahealth, Salesforce |
 
 ## More about GoTo Connect AI Receptionist
 
+### What is GoTo Connect AI Receptionist?
+
+GoTo Connect AI Receptionist is an AI that answers calls and messages, books and transfers to staff. GoTo Connect's AI Receptionist answers voice, SMS, WhatsApp and webchat 24/7, books appointments and transfers to staff; included with 100 minutes (credits) on CX Complete and the Phone System bundle, or sold as a pay-as-you-go / 100-, 500-, or 3,000-minute add-on by sales quote.
+
 ### Does GoTo Connect have an AI receptionist?
 
 Yes: GoTo Connect AI Receptionist. It answers calls, books appointments, takes down leads and transfers to your staff. Price: quoted by its sales team, on top of a phone plan. [The same answer for 151 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
+### Is GoTo Connect AI Receptionist legit, and is it any good?
+
+It is based in Boston, Massachusetts, United States. It has 4.5 of 5 from 701 Capterra reviews of GoTo. Its app has 4.8 of 5 from 144,699 ratings on Apple's App Store.
+
 ### What do customers say about GoTo Connect AI Receptionist?
 
-Its app has 4.8 of 5 from 144,699 ratings on Apple's App Store. Of the 200 written App Store reviews we read (Mar 2025 to Dec 2026), the praise that comes back: the app is easy to use (13); staff can handle work calls away from the office (4). The complaints that come back: calls drop or fail to connect (8); text or picture messages sometimes fail (6); ringtone is harsh or cannot be changed (4). The reviews are of the whole app, not of its AI receptionist alone.
+It has 4.5 of 5 from 701 reviews on Capterra and 2.1 of 5 from 229 reviews on Trustpilot (Dec 30, 2026). They are about all of GoTo, not its AI receptionist alone. Its app has 4.8 of 5 from 144,699 ratings on Apple's App Store. Of the 200 written App Store reviews we read (Mar 2025 to Dec 2026), the praise that comes back: the app is easy to use (13); staff can handle work calls away from the office (4). The complaints that come back: calls drop or fail to connect (8); text or picture messages sometimes fail (6); ringtone is harsh or cannot be changed (4). The app's reviews are of the whole app, not of its AI receptionist alone.
 
 ### Does GoTo Connect AI Receptionist have a free trial?
 
-The pages of GoTo Connect AI Receptionist we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of GoTo Connect AI Receptionist we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear GoTo Connect AI Receptionist before I buy?
 
@@ -60,7 +68,7 @@ GoTo Connect AI Receptionist sells to any small business and names no trade in p
 
 ### What are the alternatives to GoTo Connect AI Receptionist?
 
-180 other AI receptionists and answering services serve the same trades or any small business. GoTo Connect AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+223 other AI receptionists and answering services serve the same trades or any small business. GoTo Connect AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

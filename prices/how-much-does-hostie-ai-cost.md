@@ -1,6 +1,6 @@
 # How much does Hostie AI cost? Every published plan (December 2026)
 
-**Short answer.** Hostie AI is an AI receptionist. Its lowest published plan is $199 a month. Read on hostie.ai, Dec 27, 2026.
+**Short answer.** Hostie AI is an AI receptionist. Its lowest published plan is $199 a month. Read on hostie.ai, Dec 30, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Mid tier | $399 | Not stated | Not stated |
 | Top tier | $599 | Not stated | Not stated |
 
-Prices read on [its own page](https://hostie.ai/articles/how-much-does-an-ai-answering-service-cost), 2026-12-27.
+Prices read on [its own page](https://hostie.ai/articles/how-much-does-an-ai-answering-service-cost), 2026-12-30.
 
 ## What costs more
 
@@ -31,13 +31,21 @@ What 300 calls a month cost at Hostie AI cannot be worked out from its pages. Th
 
 ## More about Hostie AI
 
+### What is Hostie AI?
+
+Hostie AI is an AI phone host that answers calls and texts for restaurants and takes reservations. Hostie is an AI phone host (it calls itself a virtual concierge) that answers calls and texts for restaurants and hospitality groups, taking reservations, takeout orders and event inquiries.
+
 ### How much does Hostie AI cost a year?
 
-Hostie AI's lowest published plan, Essential, is $199 a month, or $2,388 a year. Prices from hostie.ai, read Dec 27, 2026. Renewal prices can change.
+Hostie AI's lowest published plan, Essential, is $199 a month, or $2,388 a year. Prices from hostie.ai, read Dec 30, 2026. Renewal prices can change.
+
+### Is Hostie AI legit, and is it any good?
+
+It is based in San Francisco, United States. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
 
 ### Does Hostie AI have a free trial?
 
-The pages of Hostie AI we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Hostie AI we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call Hostie AI's AI receptionist before I buy?
 
@@ -57,7 +65,7 @@ Hostie AI names one trade on its own pages: restaurants.
 
 ### What are the alternatives to Hostie AI?
 
-197 other AI receptionists and answering services serve the same trades. Hostie AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+241 other AI receptionists and answering services serve the same trades. Hostie AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

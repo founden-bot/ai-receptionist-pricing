@@ -8,15 +8,15 @@ This counts only an AI that answers the business's calls and talks with the call
 
 ## Others that connect to ServiceTitan
 
-60 others say on their own pages that they connect to ServiceTitan, 31 of them directly. The lowest bills on a plan that includes the connection:
+63 others say on their own pages that they connect to ServiceTitan, 32 of them directly. The lowest bills on a plan that includes the connection:
 
 | Receptionist | 100 calls | 300 calls | 600 calls |
 | --- | ---: | ---: | ---: |
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | $39 | $39 |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | $90 | $90 |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $94 | $184 | $319 |
 | [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | $200 | $200 |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $299 | $299 | $299 |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $165 | $310 | $535 |
 | [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $145 | $345 | $550 |
 | [LucroVox](https://aireceptionists.cc/receptionists/lucrovox) | $139 | $349 | $349 |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $289 | $389 | Not stated |

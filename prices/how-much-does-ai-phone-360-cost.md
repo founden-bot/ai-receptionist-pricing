@@ -1,6 +1,6 @@
 # How much does AI Phone 360 cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** AI Phone 360 is an AI receptionist. Its lowest published plan is $19.99 a month. An extra minute costs $0.35. 300 calls a month of about 3 minutes each come to $266.24 a month on Pro. Read on aiphone360.com, Dec 27, 2026.
+**Short answer.** AI Phone 360 is an AI receptionist. Its lowest published plan is $19.99 a month. An extra minute costs $0.35. 300 calls a month of about 3 minutes each come to $266.24 a month on Pro. Read on aiphone360.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Pro | $59.99 | 75 minutes | $0.25 a minute |
 | Enterprise | $199.99 | 300 minutes | $0.18 a minute |
 
-Prices read on [its own page](https://www.aiphone360.com/pricing), 2026-12-27.
+Prices read on [its own page](https://www.aiphone360.com/pricing), 2026-12-30.
 
 ## What a real month comes to
 
@@ -29,36 +29,44 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, HubSpot, Salesforce |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, HubSpot, Salesforce, Zendesk |
+| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | HubSpot |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Shopify, HubSpot |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Zendesk, Shopify |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | HubSpot, Google Calendar |
 
 ## More about AI Phone 360
 
+### What is AI Phone 360?
+
+AI Phone 360 is an AI that answers calls, books appointments and texts callers for small businesses. A Texas AI phone receptionist that answers business calls 24/7, books appointments and texts callers, with plans from $19.99 a month, for small businesses across many trades.
+
 ### How much does AI Phone 360 cost a year?
 
-AI Phone 360's lowest published plan, Basic, is $19.99 a month, or $239.88 a year. For 300 calls a month of 3 minutes each, Pro costs $266.24 a month, or $3,194.88 for twelve months at the same usage. Prices from aiphone360.com, read Dec 27, 2026. Renewal prices can change.
+AI Phone 360's lowest published plan, Basic, is $19.99 a month, or $239.88 a year. For 300 calls a month of 3 minutes each, Pro costs $266.24 a month, or $3,194.88 for twelve months at the same usage. Prices from aiphone360.com, read Dec 30, 2026. Renewal prices can change.
+
+### Is AI Phone 360 legit, and is it any good?
+
+It is based in Conroe, United States. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
 
 ### Has AI Phone 360 raised its prices?
 
-No, it got cheaper. Its lowest price is still $19.99 a month (plus $0.35 a minute). A month of 300 calls of three minutes came to $285 then and comes to $266 now. From dated copies of aiphone360.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No, it got cheaper. Its lowest price is still $19.99 a month (plus $0.35 a minute). A month of 300 calls of three minutes came to $285 then and comes to $266 now. From dated copies of aiphone360.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 30, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is AI Phone 360 cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of AI Phone 360 that costs least at that volume comes to $266.24 a month on its published prices. Of the 109 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 59 cost less (the lowest, Caddy, $19.99) and 50 cost more. Across every kind of product for the same trades, 87 of 159 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AI Phone 360](https://aireceptionists.cc/receptionists/ai-phone-360/alternatives).
+At 300 calls a month of about 3 minutes, the plan of AI Phone 360 that costs least at that volume comes to $266.24 a month on its published prices. Of the 110 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 61 cost less (the lowest, Caddy, $19.99) and 49 cost more. Across every kind of product for the same trades, 88 of 172 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AI Phone 360](https://aireceptionists.cc/receptionists/ai-phone-360/alternatives).
 
 ### Is AI Phone 360 or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $266.24 for AI Phone 360, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [AI Phone 360 vs Ask Benny, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-ask-benny).
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $266.24 for AI Phone 360, on their published prices (read Dec 30, 2026 and Dec 24, 2026). At another volume the order can change. [AI Phone 360 vs Ask Benny, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-ask-benny).
 
 ### Is AI Phone 360 or Call Agent AI cheaper?
 
-At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $266.24 for AI Phone 360, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AI Phone 360 vs Call Agent AI, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-callagentai).
+At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $266.24 for AI Phone 360, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [AI Phone 360 vs Call Agent AI, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-callagentai).
 
 ### Does AI Phone 360 have a free trial?
 
-The pages of AI Phone 360 we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of AI Phone 360 we read do not mention a free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear AI Phone 360 before I buy?
 
@@ -78,7 +86,7 @@ AI Phone 360 names 13 trades on its own pages: dental offices, medical practices
 
 ### What are the alternatives to AI Phone 360?
 
-302 other AI receptionists and answering services serve the same trades or any small business. AI Phone 360 alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+357 other AI receptionists and answering services serve the same trades or any small business. AI Phone 360 alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

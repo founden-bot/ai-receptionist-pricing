@@ -16,13 +16,21 @@ What 300 calls a month cost at Zenoti AI Receptionist cannot be worked out from 
 
 ## More about Zenoti AI Receptionist
 
+### What is Zenoti AI Receptionist?
+
+Zenoti AI Receptionist is an AI in Zenoti's salon and spa software that books by voice or text. Zenoti AI Receptionist is an AI front desk for salons, spas and medspas that books, reschedules and confirms appointments by voice or text, but only inside Zenoti's own software.
+
 ### Does Zenoti have an AI receptionist?
 
 Yes: Zenoti AI Receptionist. It answers missed and after-hours calls, then books, moves and confirms appointments. Price: quoted by its sales team. [The same answer for 151 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
+### Is Zenoti AI Receptionist legit, and is it any good?
+
+It has 4.5 of 5 from 1,319 Capterra reviews of Zenoti. Its app has 2.8 of 5 from 772 ratings on Apple's App Store.
+
 ### What do customers say about Zenoti AI Receptionist?
 
-Its app has 2.8 of 5 from 772 ratings on Apple's App Store. Of the 40 written App Store reviews we read (Jan 2025 to Dec 2026), the complaints that come back: users get logged out or cannot log in (16); the app crashes or freezes often (11); the app is slow or fails to load (9). The reviews are of the whole app, not of its AI receptionist alone.
+It has 4.5 of 5 from 1,319 reviews on Capterra, 4.5 of 5 from 342 reviews on G2 and 4.4 of 5 from 276 reviews on Trustpilot (Dec 30, 2026). They are about all of Zenoti, not its AI receptionist alone. Its app has 2.8 of 5 from 772 ratings on Apple's App Store. Of the 40 written App Store reviews we read (Jan 2025 to Dec 2026), the complaints that come back: users get logged out or cannot log in (16); the app crashes or freezes often (11); the app is slow or fails to load (9). The app's reviews are of the whole app, not of its AI receptionist alone.
 
 ### How long does Zenoti AI Receptionist take to set up?
 
@@ -30,7 +38,7 @@ Zenoti says most customers are running within days to weeks.
 
 ### Does Zenoti AI Receptionist have a free trial?
 
-The pages of Zenoti AI Receptionist we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Zenoti AI Receptionist we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Zenoti AI Receptionist HIPAA compliant?
 
@@ -46,7 +54,7 @@ Zenoti AI Receptionist names 3 trades on its own pages: med spas, salons and spa
 
 ### What are the alternatives to Zenoti AI Receptionist?
 
-209 other AI receptionists and answering services serve the same trades. Zenoti AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+252 other AI receptionists and answering services serve the same trades. Zenoti AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

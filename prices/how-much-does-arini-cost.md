@@ -16,13 +16,21 @@ What 300 calls a month cost at Arini cannot be worked out from its pages. The 5 
 
 ## More about Arini
 
+### What is Arini?
+
+Arini is an AI receptionist that answers the phone for dental practices and dental groups. Arini is an AI receptionist and patient-engagement platform for dental practices and dental groups, sold through a sales demo with a dedicated success manager.
+
+### Is Arini legit, and is it any good?
+
+It is based in San Francisco area (415 phone), United States (inferred from contact number). We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### How long does Arini take to set up?
 
 Arini says it can be running in days, connected to the systems you have.
 
 ### Does Arini have a free trial?
 
-The pages of Arini we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Arini we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Arini HIPAA compliant?
 
@@ -42,7 +50,7 @@ Arini names one trade on its own pages: dental offices.
 
 ### What are the alternatives to Arini?
 
-211 other AI receptionists and answering services serve the same trades. Arini alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+257 other AI receptionists and answering services serve the same trades. Arini alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

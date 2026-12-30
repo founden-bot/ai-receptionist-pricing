@@ -8,17 +8,25 @@ What 300 calls a month cost at CaseGen.ai cannot be worked out from its pages. T
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Clio |
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $146 | Clio |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Clio |
 | [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | Clio |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Clio |
+| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Clio |
 
 ## More about CaseGen.ai
 
+### What is CaseGen.ai?
+
+CaseGen.ai is an AI that answers calls and takes new client details for law firms. CaseGen is an AI-only phone receptionist and intake agent for law firms (mainly personal injury), with a separate outbound follow-up agent, sold on a quote basis.
+
+### Is CaseGen.ai legit, and is it any good?
+
+It is based in Irvine, California, United States. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Does CaseGen.ai have a free trial?
 
-The pages of CaseGen.ai we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of CaseGen.ai we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear CaseGen.ai before I buy?
 
@@ -38,7 +46,7 @@ CaseGen.ai names one trade on its own pages: law firms.
 
 ### What are the alternatives to CaseGen.ai?
 
-197 other AI receptionists and answering services serve the same trades. CaseGen.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+242 other AI receptionists and answering services serve the same trades. CaseGen.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

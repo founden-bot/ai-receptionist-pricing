@@ -1,6 +1,6 @@
 # How much does Weave cost? Every published plan (December 2026)
 
-**Short answer.** Weave is AI phone answering built into practice or business software. The AI receptionist requires a separate quote on top of the base plan. Read on getweave.com, Dec 27, 2026.
+**Short answer.** Weave is AI phone answering built into practice or business software. The AI receptionist requires a separate quote on top of the base plan. Read on getweave.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -9,7 +9,7 @@
 | Base Plan (platform, required) (the phone or software plan it needs) | $199 | Base Plan (included) ... Call Pop, Two-way Texting, Missed Call Text, Text to Pay, Mobile  | Not stated |
 | AI Receptionist add-on | On request | Not stated | Not stated |
 
-Prices read on [its own page](https://www.getweave.com/plans/), 2026-12-27.
+Prices read on [its own page](https://www.getweave.com/plans/), 2026-12-30.
 
 ## Closest ones with a price you can work out
 
@@ -25,13 +25,21 @@ What 300 calls a month cost at Weave cannot be worked out from its pages. The 5 
 
 ## More about Weave
 
+### What is Weave?
+
+Weave is a phone and patient messaging system for medical practices, with an AI receptionist add-on. Weave is a US patient-communication and phone platform for dental, medical, vet and med spa practices; its AI Receptionist answers calls and texts and is sold as an add-on to a Weave plan.
+
 ### Does Weave have an AI receptionist?
 
 Yes: Weave AI Receptionist. It answers calls and texts and books appointments for dental, medical and optometry offices. Weave calls it early access, and veterinary offices join a waitlist. Price: quoted by its sales team, on top of a Weave plan. [The same answer for 151 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
+### Is Weave legit, and is it any good?
+
+It is based in Lehi, Utah, United States. It has 4.6 of 5 from 971 Trustpilot reviews of Weave. Its app has 4.4 of 5 from 1,251 ratings on Apple's App Store. Nothing is refunded when you cancel.
+
 ### What do customers say about Weave?
 
-Its app has 4.4 of 5 from 1,251 ratings on Apple's App Store. Of the 47 written App Store reviews we read (Dec 2024 to Nov 2026), the praise that comes back: the app is easy to use (9); staff can text and communicate with patients through it (8); users can stay connected while away from the office (7). The complaints that come back: the app crashes, freezes or needs restarting (8); calls drop, fail or have sound problems (4); notifications or alert badges do not always show (2). The reviews are of the whole app, not of its AI receptionist alone.
+It has 4.6 of 5 from 971 reviews on Trustpilot, 4.4 of 5 from 746 reviews on Capterra and 4.7 of 5 from 574 reviews on G2 (Dec 30, 2026). They are about all of Weave, not its AI receptionist alone. Its app has 4.4 of 5 from 1,251 ratings on Apple's App Store. Of the 47 written App Store reviews we read (Dec 2024 to Nov 2026), the praise that comes back: the app is easy to use (9); staff can text and communicate with patients through it (8); users can stay connected while away from the office (7). The complaints that come back: the app crashes, freezes or needs restarting (8); calls drop, fail or have sound problems (4); notifications or alert badges do not always show (2). The app's reviews are of the whole app, not of its AI receptionist alone.
 
 ### Can I cancel Weave?
 
@@ -39,7 +47,7 @@ Nothing is refunded when you cancel. Without a fixed term, cancel at least 30 da
 
 ### Does Weave have a free trial?
 
-Weave says it offers no free trial: "Weave does not offer a free trial for our full platform, but we do offer free trials for new products to our customers as we release them". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Weave says it offers no free trial: "Weave does not offer a free trial for our full platform, but we do offer free trials for new products to our customers as we release them". [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Weave HIPAA compliant?
 
@@ -59,7 +67,7 @@ Weave names 7 trades on its own pages: dental offices, medical practices, med sp
 
 ### What are the alternatives to Weave?
 
-243 other AI receptionists and answering services serve the same trades. Weave alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+292 other AI receptionists and answering services serve the same trades. Weave alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

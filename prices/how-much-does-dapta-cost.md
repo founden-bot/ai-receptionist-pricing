@@ -1,6 +1,6 @@
 # How much does Dapta cost? Every published plan (December 2026)
 
-**Short answer.** Dapta is a platform for building your own AI voice agent. Its lowest published plan is $99 a month. Billed on top: Each plan holds credits that calls and texts use up. Its pages print no price per minute. Read on dapta.ai, Dec 27, 2026.
+**Short answer.** Dapta is a platform for building your own AI voice agent. Its lowest published plan is $99 a month. Billed on top: Each plan holds credits that calls and texts use up. Its pages print no price per minute. Read on dapta.ai, Dec 30, 2026.
 
 ## Every plan
 
@@ -11,7 +11,7 @@
 | Prime | $1,499 | 1.5M Credits | Not stated |
 | Custom | On request | Consumption-based credits | Not stated |
 
-Prices read on [its own page](https://dapta.ai/pricing/), 2026-12-27.
+Prices read on [its own page](https://dapta.ai/pricing/), 2026-12-30.
 
 ## Closest ones with a price you can work out
 
@@ -27,9 +27,21 @@ What 300 calls a month cost at Dapta cannot be worked out from its pages. The 5 
 
 ## More about Dapta
 
+### What is Dapta?
+
+Dapta is a no-code platform for sales teams to build AI agents that call, text and answer leads. Dapta is a no-code platform for building AI voice and text agents that call and text leads, qualify them and book meetings, aimed at small and mid-sized sales teams. Its agents answer inbound calls, and hot prospects can be transferred live to a person on the customer's team.
+
 ### How much does Dapta cost a year?
 
-Dapta's lowest published plan, Pro, is $99 a month, or $1,188 a year. Prices from dapta.ai, read Dec 27, 2026. Renewal prices can change.
+Dapta's lowest published plan, Pro, is $99 a month, or $1,188 a year. Prices from dapta.ai, read Dec 30, 2026. Renewal prices can change.
+
+### Is Dapta legit, and is it any good?
+
+It is based in Bogotá, Colombia. It has 4.8 of 5 from 166 Trustpilot reviews. You can try it for 7 days before you pay. The Pro plan can be tried free for seven days, and cancelled at any time.
+
+### What do customers say about Dapta?
+
+It has 4.8 of 5 from 166 reviews on Trustpilot (Dec 30, 2026).
 
 ### Can I cancel Dapta?
 
@@ -41,11 +53,11 @@ Dapta says a first AI sales agent can be built in two minutes.
 
 ### Has Dapta raised its prices?
 
-No. Its lowest price is $99 a month, as on 3 dated copies of its pricing page from Jan 19 to Jul 20, 2026. Its plans cost the same today. From dated copies of dapta.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No. Its lowest price is $99 a month, as on 3 dated copies of its pricing page from Jan 19 to Jul 20, 2026. Its plans cost the same today. From dated copies of dapta.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 30, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Does Dapta have a free trial?
 
-Yes: Dapta states a 7-day free trial, and its plans then start at $99 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Dapta states a 7-day free trial, and its plans then start at $99 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear Dapta before I buy?
 
@@ -65,7 +77,7 @@ Dapta names 9 trades on its own pages: HVAC contractors, plumbers, home service 
 
 ### What are the alternatives to Dapta?
 
-234 other AI receptionists and answering services serve the same trades or any small business. Dapta alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+281 other AI receptionists and answering services serve the same trades or any small business. Dapta alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

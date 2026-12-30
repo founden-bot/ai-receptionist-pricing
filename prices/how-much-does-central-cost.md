@@ -8,17 +8,29 @@ What 300 calls a month cost at Central cannot be worked out from its pages. The 
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) | $270 | None of the same |
-| [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | $299 | None of the same |
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | None of the same |
 | [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) | $530 | None of the same |
+| [Ambs Call Center](https://aireceptionists.cc/receptionists/ambs-call-center) | $638 | None of the same |
+| [AnswerMTI](https://aireceptionists.cc/receptionists/answermti) | $1,160 | None of the same |
 | [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) | $1,161 | None of the same |
 
 ## More about Central
 
+### What is Central?
+
+Central is an AI receptionist for many trades that can hand callers to a human receptionist. Central is an AI receptionist that answers calls, web chat, SMS, WhatsApp and email, books into the customer's calendar and hands off to a human virtual receptionist when needed. It sells to many trades, with industry pages for home services, veterinary and trades, and is operated by Central AI LLC, a subsidiary of Wing AI Technologies.
+
+### Is Central legit, and is it any good?
+
+It has 3.5 of 5 from 3 reviews on Trustpilot (Dec 30, 2026).
+
+### What do customers say about Central?
+
+It has 3.5 of 5 from 3 reviews on Trustpilot (Dec 30, 2026).
+
 ### Does Central have a free trial?
 
-The pages of Central we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Central we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Central HIPAA compliant?
 
@@ -34,7 +46,7 @@ Central names 2 trades on its own pages: home service businesses and veterinary 
 
 ### What are the alternatives to Central?
 
-219 other AI receptionists and answering services serve the same trades or any small business. Central alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+267 other AI receptionists and answering services serve the same trades or any small business. Central alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

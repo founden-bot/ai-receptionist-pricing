@@ -30,7 +30,7 @@ Der Tarif Solo nimmt keine zwei Anrufe gleichzeitig an. Zusatzminuten kommen in 
 
 ## Was andere für dieselben Anrufe kosten
 
-Bei 300 Anrufen kosten 8 Anbieter weniger als fonio, hier die sechs günstigsten. Preise im Monat ohne MwSt., 2 Minuten je Anruf.
+Bei 300 Anrufen kosten 7 Anbieter weniger als fonio, hier die sechs günstigsten. Preise im Monat ohne MwSt., 2 Minuten je Anruf.
 
 | Anbieter | 100 Anrufe | 300 Anrufe | 500 Anrufe | Kostenlos testen |
 | --- | ---: | ---: | ---: | --- |
@@ -39,7 +39,7 @@ Bei 300 Anrufen kosten 8 Anbieter weniger als fonio, hier die sechs günstigsten
 | [Famulor](https://aireceptionists.cc/de/anbieter/famulor) | 30 € | 81 € | 129 € | 800 Credits zum Start, ohne Kreditkarte |
 | [IONOS](https://aireceptionists.cc/de/anbieter/ionos) | 58 € | 83 € | 83 € | 1 Monat kostenlos |
 | [Placetel AI](https://aireceptionists.cc/de/anbieter/placetel) | 88 € | 88 € | 158 € | 30 Tage mit 50 Freiminuten, ohne Zahlungsdaten |
-| Allo | 90 € | 90 € | 90 € | 3 Tage kostenlos |
+| [EchoCall](https://aireceptionists.cc/de/anbieter/echocall) | 36 € | 108 € | 180 € | 30 Minuten, 14 Tage gültig, ohne Kreditkarte |
 
 - **fonio passt, wenn** Sie jeden Monat 400 bis 500 Anrufe haben. Im Tarif Solo stecken 1.000 Minuten, damit kostet der Monat weniger als bei den meisten Anbietern, die je Minute abrechnen.
 - **Nehmen Sie einen anderen, wenn** bei Ihnen weniger als 300 Anrufe eingehen oder zwei Kunden zur selben Zeit anrufen. Solo nimmt nur ein Gespräch gleichzeitig an, und der nächste Tarif kostet das Dreifache.

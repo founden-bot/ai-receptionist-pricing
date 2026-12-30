@@ -31,27 +31,31 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | --- | ---: | --- |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar |
 | [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | Google Calendar |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar |
+| [Virtual Reception](https://aireceptionists.cc/receptionists/virtual-reception-ai) | $149 | Google Calendar |
 
 ## More about Ring Jenny
 
+### What is Ring Jenny?
+
+Ring Jenny is an AI receptionist for Australian trades, salons and clinics that answers calls. Ring Jenny is an AI receptionist for Australian businesses, with a local number, an Australian voice and a free plan of 5 minutes a month. It answers calls, takes details, books appointments on higher plans, and transfers callers to a team member. It is aimed at trades, salons and clinics.
+
 ### Is Ring Jenny cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Ring Jenny that costs least at that volume comes to $171 a month on its published prices. Of the 89 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 30 cost less (the lowest, Caddy, $19.99) and 59 cost more. Across every kind of product for the same trades, 45 of 137 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Ring Jenny](https://aireceptionists.cc/receptionists/ring-jenny/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Ring Jenny that costs least at that volume comes to $171 a month on its published prices. Of the 90 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 31 cost less (the lowest, Caddy, $19.99) and 59 cost more. Across every kind of product for the same trades, 46 of 149 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Ring Jenny](https://aireceptionists.cc/receptionists/ring-jenny/alternatives).
 
 ### Is Ring Jenny or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Ring Jenny costs less: $171 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Ring Jenny, side by side](https://aireceptionists.cc/compare/agentzap-vs-ring-jenny).
+At 300 calls a month of about 3 minutes, Ring Jenny costs less: $171 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 30, 2026). At another volume the order can change. [AgentZap vs Ring Jenny, side by side](https://aireceptionists.cc/compare/agentzap-vs-ring-jenny).
 
 ### Is Ring Jenny or Balaay cheaper?
 
-At 300 calls a month of about 3 minutes, Balaay costs less: $79 a month against $171 for Ring Jenny, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Balaay vs Ring Jenny, side by side](https://aireceptionists.cc/compare/balaay-vs-ring-jenny).
+At 300 calls a month of about 3 minutes, Balaay costs less: $79 a month against $171 for Ring Jenny, on their published prices (read Dec 27, 2026 and Dec 30, 2026). At another volume the order can change. [Balaay vs Ring Jenny, side by side](https://aireceptionists.cc/compare/balaay-vs-ring-jenny).
 
 ### Does Ring Jenny have a free trial?
 
-Ring Jenny has a plan that costs nothing a month or starts you with free credits, capped at what its pricing page states. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Ring Jenny has a plan that costs nothing a month or starts you with free credits, capped at what its pricing page states. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Ring Jenny HIPAA compliant?
 
@@ -67,7 +71,7 @@ Ring Jenny names 3 trades on its own pages: plumbers, home service businesses an
 
 ### What are the alternatives to Ring Jenny?
 
-221 other AI receptionists and answering services serve the same trades or any small business. Ring Jenny alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+266 other AI receptionists and answering services serve the same trades or any small business. Ring Jenny alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -16,9 +16,17 @@ What 300 calls a month cost at HelloCounsel cannot be worked out from its pages.
 
 ## More about HelloCounsel
 
+### What is HelloCounsel?
+
+HelloCounsel sells AI agents that answer calls and handle intake for injury and disability law firms. HelloCounsel sells AI agents to personal injury, disability and mass tort law firms. Its receptionist agent answers the firm's calls, matches each caller to the case file and transfers the call to the right person, while its intake, case-opening, medical-records and client-communication agents make calls and send follow-ups.
+
+### Is HelloCounsel legit, and is it any good?
+
+It is based in Wilmington, United States. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Does HelloCounsel have a free trial?
 
-The pages of HelloCounsel we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of HelloCounsel we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is HelloCounsel HIPAA compliant?
 
@@ -30,7 +38,7 @@ HelloCounsel names one trade on its own pages: law firms.
 
 ### What are the alternatives to HelloCounsel?
 
-197 other AI receptionists and answering services serve the same trades. HelloCounsel alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+242 other AI receptionists and answering services serve the same trades. HelloCounsel alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

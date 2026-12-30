@@ -16,9 +16,17 @@ What 300 calls a month cost at Xaida by Avant cannot be worked out from its page
 
 ## More about Xaida by Avant
 
+### What is Xaida by Avant?
+
+Xaida by Avant is an AI receptionist that answers patient calls for Australian GP practices. Xaida is an AI receptionist from Avant, a member-owned doctors' organisation in Australia. It answers patients' calls around the clock and books appointments into Best Practice, for Australian general practices that use that software.
+
+### Is Xaida by Avant legit, and is it any good?
+
+It is based in Sydney, Australia. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Does Xaida by Avant have a free trial?
 
-The pages of Xaida by Avant we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Xaida by Avant we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Xaida by Avant HIPAA compliant?
 
@@ -34,7 +42,7 @@ Xaida by Avant names one trade on its own pages: medical practices.
 
 ### What are the alternatives to Xaida by Avant?
 
-216 other AI receptionists and answering services serve the same trades. Xaida by Avant alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+263 other AI receptionists and answering services serve the same trades. Xaida by Avant alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

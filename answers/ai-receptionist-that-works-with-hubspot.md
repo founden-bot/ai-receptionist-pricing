@@ -1,13 +1,12 @@
-# AI receptionists that work with HubSpot: 120 compared by monthly bill (December 2026)
+# AI receptionists that work with HubSpot: 123 compared by monthly bill (December 2026)
 
-**Short answer.** 120 AI receptionists and answering services say on their own pages that they connect to HubSpot, 73 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99), each on a plan that includes the connection. HubSpot sells an AI receptionist of its own, HubSpot customer agent. $0.50 a minute by phone, paid in HubSpot Credits, on a Starter, Professional or Enterprise plan. The same agent that answers chats and emails also takes incoming calls, using your website and customer records.
+**Short answer.** 123 AI receptionists and answering services say on their own pages that they connect to HubSpot, 74 of them directly. For 300 calls a month, the lowest bills among the direct ones are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($99), each on a plan that includes the connection. HubSpot sells an AI receptionist of its own, HubSpot customer agent. $0.50 a minute by phone, paid in HubSpot Credits, on a Starter, Professional or Enterprise plan. The same agent that answers chats and emails also takes incoming calls, using your website and customer records.
 
 ## What each says about HubSpot
 
 | Receptionist | 300 calls a month | Connection | In its own words |
 | --- | ---: | --- | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Direct | "Integrations: CRM 7. HubSpot" ([source](https://skipcalls.com/)) |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Direct | "Auto-log calls, summaries and next steps on the matching HubSpot deal and contact" ([source](https://www.withallo.com/integrations)) |
 | [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | Direct | "HubSpot" ([source](https://globcall.com/ai-receptionist)) |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $99 | Direct | "Logs your calls and chats on the right contact, with the transcript and recording." ([source](https://heyjodie.com/en-us/integrations/hubspot/)) |
 | [Squaretalk](https://aireceptionists.cc/receptionists/squaretalk) | $126 | Direct | "Native Integration with HubSpot CRM" ([source](https://squaretalk.com/pricing/)) |
@@ -26,13 +25,14 @@
 | [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | $299 | Direct | "LeadDocket Logo Law Ruler Logo Zapier Logo Case Peer logo SmartAdvocate logo Filevine logo Angies List logo Hubspot Logo Google Maps Logo" ([source](https://www.goanswer.io/integrations)) |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $299 | Direct | "Updates your CRM, including HubSpot, Clio & more" ([source](https://www.getnextphone.com/pricing)) |
 | [NuTalk](https://aireceptionists.cc/receptionists/nutalk) | $299 | Direct | "HubSpot, Kommo, REST API and webhooks" ([source](https://www.nutalk.ai/en)) |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $310 | Direct | "Auto-log calls, summaries and next steps on the matching HubSpot deal and contact" ([source](https://www.withallo.com/integrations)) |
 | [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | Direct | "HubSpot integration" ([source](https://support.callrail.com/hc/en-us/articles/5711820544269-HubSpot-integration)) |
 | [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $349 | Direct | "Dialzara supports over 5,000 business tools , including popular CRM platforms like Salesforce , HubSpot , Zoho , and Pipedrive" ([source](https://dialzara.com/blog/ai-phone-agents-and-crm-integration-explained)) |
 | [MairyAI](https://aireceptionists.cc/receptionists/mairyai) | $379 | Direct | "The contact, the call outcome and the booking reach HubSpot after the conversation ends." ([source](https://mairyai.com/integrations)) |
 | [LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai) | $400 | Direct | "HubSpot Integration / LegalClerk.ai" ([source](https://legalclerk.ai/integrations/hubspot-ai-legal-answering-workflow-integration)) |
 | [Super](https://aireceptionists.cc/receptionists/super) | $415 | Direct | "Log calls directly into Hubspot and book meetings with Hubspot Meetings" ([source](https://www.hiresuper.com/integrations)) |
 
-Also: Abby Connect, AgentZap, Aloware, AnswerConnect, AnswerForce, Answering Service Care, AnswerNet, AutomateNexus Voice, Avoca, Bland AI, Botpress Voice, Call Crew, Carly, Clerx, Dialbox, Dialpad, ElevenLabs Agents, Frontivo.io, Hatch, Hazel, Hello Gubby, Intercom Fin Voice, Intermedia Unite, JustCall, KrispCall, LeadTruffle, LEX Reception, Lexidesk, Lindy, Lippy, Lucent, LumiTalk, Phonely, PolyAI, Posh Virtual Receptionists, Retell AI, Rexpt, RingCentral AI Receptionist, smrtPhone and Solvea and 55 more.
+Also: Abby Connect, AgentZap, Aloware, AnswerConnect, AnswerForce, Answering Service Care, AnswerNet, AutomateNexus Voice, Avoca, Bland AI, Botpress Voice, Call Crew, Carly, Clerx, Dialbox, Dialpad, ElevenLabs Agents, Frontivo.io, Hatch, Hazel, Hello Gubby, Intercom Fin Voice, Intermedia Unite, JustCall, KrispCall, LeadTruffle, LEX Reception, Lexidesk, Lindy, Lippy, Lucent, LumiTalk, Phonely, PolyAI, Posh Virtual Receptionists, Retell AI, Rexpt, RingCentral AI Receptionist, smrtPhone and Solvea and 58 more.
 
 ## Before you pay
 
@@ -42,7 +42,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/hubspot](http
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-28. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-30. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

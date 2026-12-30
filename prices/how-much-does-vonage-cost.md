@@ -27,13 +27,21 @@ What 300 calls a month cost at Vonage Business cannot be worked out from its pag
 
 ## More about Vonage Business
 
+### What is Vonage Business?
+
+Vonage Business is a business phone system with an automated menu for small and mid-size companies. Vonage Business Communications (VBC) is a cloud business phone system sold per line, with apps, desk phones, a virtual receptionist (auto attendant) and a call-centre tier. It is part of the Vonage group, which is owned by Ericsson, and it targets small and mid-size businesses that want a hosted phone system.
+
+### Is Vonage Business legit, and is it any good?
+
+It is based in Holmdel, New Jersey, United States. It has 2.5 of 5 from 1,578 Trustpilot reviews of Vonage. Its app has 4.7 of 5 from 22,237 ratings on Apple's App Store.
+
 ### What do customers say about Vonage Business?
 
-Its app has 4.7 of 5 from 22,237 ratings on Apple's App Store. The reviews are of the whole app, not of its AI receptionist alone.
+It has 2.5 of 5 from 1,578 reviews on Trustpilot (Dec 30, 2026). They are about all of Vonage, not its AI receptionist alone. Its app has 4.7 of 5 from 22,237 ratings on Apple's App Store. The app's reviews are of the whole app, not of its AI receptionist alone.
 
 ### Does Vonage Business have a free trial?
 
-The pages of Vonage Business we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Vonage Business we read do not mention a free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Vonage Business HIPAA compliant?
 
@@ -49,7 +57,7 @@ Vonage Business names one trade on its own pages: property managers. It also sel
 
 ### What are the alternatives to Vonage Business?
 
-192 other AI receptionists and answering services serve the same trades or any small business. Vonage Business alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+236 other AI receptionists and answering services serve the same trades or any small business. Vonage Business alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

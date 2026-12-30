@@ -2,7 +2,7 @@
 
 **Short answer.** Yes: Roofr AI Receptionist. It answers around the clock, books home visits and logs every call as a lead. Price: $99 a month with 200 minutes. Roofr charges nothing for going over today.
 
-Read on [its own page](https://roofr.com/ai-receptionist), December 27, 2026.
+Read on [its own page](https://roofr.com/ai-receptionist), December 30, 2026.
 
 This counts only an AI that answers the business's calls and talks with the caller. A phone menu, voicemail transcripts, a text after a missed call or a website chatbot is not one.
 

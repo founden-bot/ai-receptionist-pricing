@@ -1,6 +1,6 @@
 # How much does Ruby cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Ruby is a live answering service. Its lowest published plan is $255 a month with 50 minutes. Read on ruby.com, Dec 27, 2026.
+**Short answer.** Ruby is a live answering service. Its lowest published plan is $255 a month with 50 minutes. Read on ruby.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -11,7 +11,7 @@
 | Virtual receptionist 200 minutes | $740 | 200 minutes | Not stated |
 | Virtual receptionist 500 minutes | $1,770 | 500 minutes | Not stated |
 
-Prices read on [its own page](https://www.ruby.com/pricing/), 2026-12-27.
+Prices read on [its own page](https://www.ruby.com/pricing/), 2026-12-30.
 
 ## What a real month comes to
 
@@ -28,20 +28,28 @@ What 300 calls a month cost at Ruby cannot be worked out from its pages. The 5 t
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | Clio, Zapier, MyCase, Rocket Matter |
+| [AnswerHero](https://aireceptionists.cc/receptionists/answerhero) | $949 | None of the same |
+| [AnswerMTI](https://aireceptionists.cc/receptionists/answermti) | $1,160 | None of the same |
 | [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) | $1,161 | None of the same |
-| [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) | $1,185 | None of the same |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Clio, MyCase, Rocket Matter, Zapier |
-| [Posh Virtual Receptionists](https://aireceptionists.cc/receptionists/posh) | $1,755 | None of the same |
 
 ## More about Ruby
 
+### What is Ruby?
+
+Ruby is a service where real people answer calls and chats for small businesses. Ruby is a US-based live virtual receptionist and live-chat service (100% human receptionists, with AI assist tools) billed by receptionist minute for small businesses, strongest in legal, home services and healthcare.
+
 ### How much does Ruby cost a year?
 
-Ruby's lowest published plan, Virtual receptionist 50 minutes, is $255 a month, or $3,060 a year. Prices from ruby.com, read Dec 27, 2026. Renewal prices can change.
+Ruby's lowest published plan, Virtual receptionist 50 minutes, is $255 a month, or $3,060 a year. Prices from ruby.com, read Dec 30, 2026. Renewal prices can change.
+
+### Is Ruby legit, and is it any good?
+
+It is based in Portland, Oregon, United States. It has 4.5 of 5 from 853 Trustpilot reviews. Its app has 4.8 of 5 from 338 ratings on Apple's App Store and 4.0 of 5 from 12 ratings on Google Play. To stop, contact Ruby before the next invoice. The service then ends with the month you are in.
 
 ### What do customers say about Ruby?
 
-Its app has 4.8 of 5 from 338 ratings on Apple's App Store and 4.0 of 5 from 12 ratings on Google Play.
+It has 4.5 of 5 from 853 reviews on Trustpilot, 2.0 of 5 from 29 reviews on ConsumerAffairs, 3.9 of 5 from 11 reviews on Capterra and 4.6 of 5 from 7 reviews on Clutch (Dec 30, 2026). Its app has 4.8 of 5 from 338 ratings on Apple's App Store and 4.0 of 5 from 12 ratings on Google Play.
 
 ### Can I cancel Ruby?
 
@@ -49,7 +57,7 @@ To stop, contact Ruby before the next invoice. The service then ends with the mo
 
 ### Has Ruby raised its prices?
 
-Yes. The lowest price of its phone plans was $245 a month (50 minutes) on Nov 16, 2025 and is $255 a month (50 minutes) today. A month of 100 calls of three minutes came to $1,695 then and comes to $1,770 now. A page that says Ruby starts at $245 or $250 gives an earlier price: $245 was last seen on its own page on Nov 16, 2025, $250 was last seen on its own page on Nov 30, 2026. From dated copies of ruby.com/plans-and-pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+Yes. The lowest price of its phone plans was $245 a month (50 minutes) on Nov 16, 2025 and is $255 a month (50 minutes) today. A month of 100 calls of three minutes came to $1,695 then and comes to $1,770 now. A page that says Ruby starts at $245 or $250 gives an earlier price: $245 was last seen on its own page on Nov 16, 2025, $250 was last seen on its own page on Nov 30, 2026. From dated copies of ruby.com/plans-and-pricing in the Common Crawl web archive and its prices as we read them on Dec 30, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Does Ruby have a promo code or discount?
 
@@ -57,7 +65,7 @@ Ruby gives a new customer who signs up through our link Up to $150 off the first
 
 ### Does Ruby have a free trial?
 
-The pages of Ruby we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Ruby we read do not mention a free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Ruby HIPAA compliant?
 
@@ -77,7 +85,7 @@ Ruby names 20 trades on its own pages: dental offices, medical practices, HVAC c
 
 ### What are the alternatives to Ruby?
 
-285 other AI receptionists and answering services serve the same trades or any small business. Ruby alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+339 other AI receptionists and answering services serve the same trades or any small business. Ruby alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

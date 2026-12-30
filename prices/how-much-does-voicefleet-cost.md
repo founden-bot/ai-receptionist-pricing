@@ -1,6 +1,6 @@
 # How much does VoiceFleet cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** VoiceFleet is an AI receptionist. Its lowest published plan is $99 a month with 500 minutes. 300 calls a month of about 3 minutes each come to $299 a month on Growth. Read on voicefleet.ai, Dec 27, 2026. On our identical test call it scored 95 of 100.
+**Short answer.** VoiceFleet is an AI receptionist. Its lowest published plan is $99 a month with 500 minutes. 300 calls a month of about 3 minutes each come to $299 a month on Growth. Read on voicefleet.ai, Dec 30, 2026. On our identical test call it scored 95 of 100.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Growth | $299 | 1,000 minutes | Not stated |
 | Pro | $599 | 2,000 minutes | Not stated |
 
-Prices read on [its own page](https://voicefleet.ai/us), 2026-12-27.
+Prices read on [its own page](https://voicefleet.ai/us), 2026-12-30.
 
 ## What a real month comes to
 
@@ -33,16 +33,24 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, Calendly, Cal.com |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Microsoft Outlook, Calendly, Cal.com |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Calendly, Google Calendar, Square, Microsoft Outlook |
+| [Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute) | $256 | Google Calendar, Microsoft Outlook |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | Google Calendar, Microsoft Outlook, Cal.com |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Google Calendar, Calendly, Cal.com, Square |
 
 ## More about VoiceFleet
 
+### What is VoiceFleet?
+
+VoiceFleet is an AI receptionist that answers small businesses' calls around the clock and books appointments. A Dublin-based AI phone receptionist that answers business calls 24/7, books appointments into connected calendars and practice software, and escalates urgent calls, for small businesses.
+
 ### How much does VoiceFleet cost a year?
 
-VoiceFleet's lowest published plan, Starter, is $99 a month, or $1,188 a year. For 300 calls a month of 3 minutes each, Growth costs $299 a month, or $3,588 for twelve months at the same usage. Prices from voicefleet.ai, read Dec 27, 2026. Renewal prices can change.
+VoiceFleet's lowest published plan, Starter, is $99 a month, or $1,188 a year. For 300 calls a month of 3 minutes each, Growth costs $299 a month, or $3,588 for twelve months at the same usage. Prices from voicefleet.ai, read Dec 30, 2026. Renewal prices can change.
+
+### Is VoiceFleet legit, and is it any good?
+
+VoiceFleet was founded by Mariano Rodriguez. It is based in Dublin, Ireland. On our own test calls its receptionist scored 95 of 100. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Your plan renews every month until you cancel in your account. [How each receptionist did on the same calls](https://aireceptionists.cc/call-test).
 
 ### Can I cancel VoiceFleet?
 
@@ -50,23 +58,23 @@ Your plan renews every month until you cancel in your account.
 
 ### Is VoiceFleet cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of VoiceFleet that costs least at that volume comes to $299 a month on its published prices. Of the 112 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 63 cost less (the lowest, Caddy, $19.99) 5 the same, and 44 cost more. Across every kind of product for the same trades, 94 of 163 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet/alternatives).
+At 300 calls a month of about 3 minutes, the plan of VoiceFleet that costs least at that volume comes to $299 a month on its published prices. Of the 113 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 65 cost less (the lowest, Caddy, $19.99) 5 the same, and 43 cost more. Across every kind of product for the same trades, 95 of 176 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet/alternatives).
 
 ### Is VoiceFleet or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, VoiceFleet costs less: $299 a month against $409 for Frontivo.io, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Frontivo.io vs VoiceFleet, side by side](https://aireceptionists.cc/compare/frontivo-vs-voicefleet).
+At 300 calls a month of about 3 minutes, VoiceFleet costs less: $299 a month against $409 for Frontivo.io, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [Frontivo.io vs VoiceFleet, side by side](https://aireceptionists.cc/compare/frontivo-vs-voicefleet).
 
 ### Is VoiceFleet or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $299 for VoiceFleet, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs VoiceFleet, side by side](https://aireceptionists.cc/compare/ask-benny-vs-voicefleet).
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $299 for VoiceFleet, on their published prices (read Dec 30, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs VoiceFleet, side by side](https://aireceptionists.cc/compare/ask-benny-vs-voicefleet).
 
 ### Does VoiceFleet have a promo code or discount?
 
-We found no promo code. VoiceFleet lists a 7-day trial for $19. Start 7-Day Live Trial. Free browser test · 7-day live trial ($19 credited to Month 1) · Cancel anytime. (voicefleet.ai, checked Dec 27, 2026). [VoiceFleet promo code and 7-day trial for $19](https://aireceptionists.cc/receptionists/voicefleet/promo-code).
+We found no promo code. VoiceFleet lists a 7-day trial for $9. Start 7-Day Live Trial. Free browser test · 7-day live trial ($9 credited to Month 1) · Cancel anytime. (voicefleet.ai, checked Dec 30, 2026). [VoiceFleet promo code and 7-day trial for $9](https://aireceptionists.cc/receptionists/voicefleet/promo-code).
 
 ### Does VoiceFleet have a free trial?
 
-VoiceFleet charges $19 for a 7-day trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
+VoiceFleet charges $9 for a 7-day trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear VoiceFleet before I buy?
 
@@ -90,7 +98,7 @@ VoiceFleet names 18 trades on its own pages: dental offices, medical practices, 
 
 ### What are the alternatives to VoiceFleet?
 
-310 other AI receptionists and answering services serve the same trades or any small business. VoiceFleet alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+365 other AI receptionists and answering services serve the same trades or any small business. VoiceFleet alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

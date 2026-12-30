@@ -8,17 +8,29 @@ What 300 calls a month cost at Susco Solutions cannot be worked out from its pag
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | HubSpot, Salesforce |
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $146 | HubSpot, Salesforce |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $310 | HubSpot, Salesforce |
 | [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $349 | HubSpot, Salesforce |
 | [RingCentral AI Receptionist](https://aireceptionists.cc/receptionists/ringcentral) | $449 | Salesforce, HubSpot |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | HubSpot, Salesforce |
 
 ## More about Susco Solutions
 
+### What is Susco Solutions?
+
+Susco Solutions builds custom AI agents for voice and text for contractors and field service firms. Custom-built AI voice and text agents for general contractors, equipment rental and field service companies, connected to Procore, a CRM or the company's own software by a New Orleans software firm.
+
+### Is Susco Solutions legit, and is it any good?
+
+It is based in New Orleans, Louisiana, United States. It has 4.9 of 5 from 11 Clutch reviews of Susco Solutions.
+
+### What do customers say about Susco Solutions?
+
+It has 4.9 of 5 from 11 reviews on Clutch (Dec 30, 2026). They are about all of Susco Solutions, not its AI receptionist alone.
+
 ### Does Susco Solutions have a free trial?
 
-The pages of Susco Solutions we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Susco Solutions we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call Susco Solutions' AI receptionist before I buy?
 
@@ -38,7 +50,7 @@ Susco Solutions names 2 trades on its own pages: medical practices and contracto
 
 ### What are the alternatives to Susco Solutions?
 
-219 other AI receptionists and answering services serve the same trades. Susco Solutions alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+267 other AI receptionists and answering services serve the same trades. Susco Solutions alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

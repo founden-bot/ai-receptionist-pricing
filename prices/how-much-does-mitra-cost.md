@@ -1,6 +1,6 @@
 # How much does Mitra cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Mitra is an AI receptionist. Its lowest published plan is $30 a month with 150 minutes. 300 calls a month of about 3 minutes each come to up to $300 a month on Mitra Prime. Read on getmitra.com, Dec 27, 2026.
+**Short answer.** Mitra is an AI receptionist. Its lowest published plan is $30 a month with 150 minutes. 300 calls a month of about 3 minutes each come to up to $300 a month on Mitra Prime. Read on getmitra.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Mitra Premier | $90 | 450 minutes | Not stated |
 | Mitra Prime | $300 | 1,500 minutes | Not stated |
 
-Prices read on [its own page](https://www.getmitra.com/pricing), 2026-12-27.
+Prices read on [its own page](https://www.getmitra.com/pricing), 2026-12-30.
 
 ## What a real month comes to
 
@@ -35,9 +35,17 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ## More about Mitra
 
+### What is Mitra?
+
+Mitra is an AI that answers and places calls for contractors, salons, clinics and other small firms. Mitra is an AI phone agent from DeusMachina, Inc. that answers calls on a customer's own number and places follow-up calls for them. Its receptionist pages sell it to small businesses such as trade contractors, salons, gyms, hotels and clinics, from $30 a month.
+
 ### How much does Mitra cost a year?
 
-Mitra's lowest published plan, Mitra Pro, is $30 a month, or $360 a year. With annual billing it is $25 a month, or $300 a year. For 300 calls a month of 3 minutes each, Mitra Prime costs $300 a month, or $3,600 for twelve months at the same usage. A lower tier may cost less, depending on its unpublished overage rate. Prices from getmitra.com, read Dec 27, 2026. Renewal prices can change.
+Mitra's lowest published plan, Mitra Pro, is $30 a month, or $360 a year. With annual billing it is $25 a month, or $300 a year. For 300 calls a month of 3 minutes each, Mitra Prime costs $300 a month, or $3,600 for twelve months at the same usage. A lower tier may cost less, depending on its unpublished overage rate. Prices from getmitra.com, read Dec 30, 2026. Renewal prices can change.
+
+### Is Mitra legit, and is it any good?
+
+Its app has 4.6 of 5 from 403 ratings on Apple's App Store. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. You can try it for 7 days before you pay.
 
 ### What do customers say about Mitra?
 
@@ -45,7 +53,7 @@ Its app has 4.6 of 5 from 403 ratings on Apple's App Store.
 
 ### Does Mitra have a free trial?
 
-Yes: Mitra states a 7-day free trial, and its plans then start at $30 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Mitra states a 7-day free trial, and its plans then start at $30 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Mitra HIPAA compliant?
 
@@ -61,7 +69,7 @@ Mitra names 20 trades on its own pages: dental offices, medical practices, med s
 
 ### What are the alternatives to Mitra?
 
-290 other AI receptionists and answering services serve the same trades or any small business. Mitra alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+343 other AI receptionists and answering services serve the same trades or any small business. Mitra alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

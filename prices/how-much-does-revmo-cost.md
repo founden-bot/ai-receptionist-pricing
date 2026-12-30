@@ -16,9 +16,17 @@ What 300 calls a month cost at Revmo cannot be worked out from its pages. The 5 
 
 ## More about Revmo
 
+### What is Revmo?
+
+Revmo is a voice AI that answers calls, takes orders and books tables for restaurant chains. Revmo is an enterprise voice AI that answers restaurant calls, takes phone orders and books reservations for multi-location brands, sold on annual agreements quoted after a free call audit.
+
+### Is Revmo legit, and is it any good?
+
+It is based in Phoenix, Arizona, US. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Does Revmo have a free trial?
 
-The pages of Revmo we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Revmo we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Revmo HIPAA compliant?
 
@@ -38,7 +46,7 @@ Revmo names 6 trades on its own pages: medical practices, home service businesse
 
 ### What are the alternatives to Revmo?
 
-268 other AI receptionists and answering services serve the same trades or any small business. Revmo alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+319 other AI receptionists and answering services serve the same trades or any small business. Revmo alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -40,17 +40,25 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar, Microsoft Outlook |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, Calendly |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Microsoft Outlook, Calendly |
+| [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $69 | None of the same |
 
 ## More about SpeechSage
+
+### What is SpeechSage?
+
+SpeechSage is an AI receptionist that answers calls for clinics and other businesses. AI receptionist for clinics that comes with a signed BAA on every healthcare plan, and in cheaper plans for other businesses. Every call shows what it cost, and it stops at a spending limit you set.
 
 ### How much does SpeechSage cost a year?
 
 SpeechSage's lowest published plan, Pay as you go, is $3 a month, or $36 a year. For 300 calls a month of 3 minutes each, Pay as you go costs $111 a month, or $1,332 for twelve months at the same usage. Prices from speechsage.ai, read Dec 27, 2026. Renewal prices can change.
 
+### Is SpeechSage legit, and is it any good?
+
+It is based in Sioux Falls, SD, US. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Is SpeechSage cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of SpeechSage that costs least at that volume comes to $111 a month on its published prices. Of the 100 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 11 cost less (the lowest, Caddy, $19.99) and 89 cost more. Across every kind of product for the same trades, 17 of 147 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than SpeechSage](https://aireceptionists.cc/receptionists/speechsage/alternatives).
+At 300 calls a month of about 3 minutes, the plan of SpeechSage that costs least at that volume comes to $111 a month on its published prices. Of the 101 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 11 cost less (the lowest, Caddy, $19.99) and 90 cost more. Across every kind of product for the same trades, 17 of 160 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than SpeechSage](https://aireceptionists.cc/receptionists/speechsage/alternatives).
 
 ### Is SpeechSage or Ask Benny cheaper?
 
@@ -58,11 +66,11 @@ At 300 calls a month of about 3 minutes, SpeechSage costs less: $111 a month aga
 
 ### Is SpeechSage or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, SpeechSage costs less: $111 a month against $409 for Frontivo.io, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Frontivo.io vs SpeechSage, side by side](https://aireceptionists.cc/compare/frontivo-vs-speechsage).
+At 300 calls a month of about 3 minutes, SpeechSage costs less: $111 a month against $409 for Frontivo.io, on their published prices (read Dec 27, 2026 and Dec 30, 2026). At another volume the order can change. [Frontivo.io vs SpeechSage, side by side](https://aireceptionists.cc/compare/frontivo-vs-speechsage).
 
 ### Does SpeechSage have a free trial?
 
-SpeechSage's pages state no free trial of a set length. What they say about trying it: "$5 of calls free to start, on our demo number". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+SpeechSage's pages state no free trial of a set length. What they say about trying it: "$5 of calls free to start, on our demo number". [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear SpeechSage before I buy?
 
@@ -82,7 +90,7 @@ SpeechSage names 10 trades on its own pages: dental offices, medical practices, 
 
 ### What are the alternatives to SpeechSage?
 
-273 other AI receptionists and answering services serve the same trades or any small business. SpeechSage alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+325 other AI receptionists and answering services serve the same trades or any small business. SpeechSage alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

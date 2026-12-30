@@ -33,9 +33,21 @@ Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fe
 
 ## More about ReceptionHQ
 
+### What is ReceptionHQ?
+
+ReceptionHQ answers business calls with AI backed by people, or with live receptionists alone. ReceptionHQ offers MyAI Receptionist (24/7 bilingual English and Spanish hybrid AI phone answering with US-based live receptionist backup, from $10/month for 10 calls to $450/month for 500 calls) alongside US-based live virtual receptionist plans from $25/month.
+
 ### How much does ReceptionHQ cost a year?
 
 ReceptionHQ's lowest published plan, MyAI Receptionist 10, is $10 a month, or $120 a year. For 300 calls a month of 3 minutes each, MyAI Receptionist 300 costs $270 a month, or $3,240 for twelve months at the same usage. Prices from receptionhq.com, read Dec 10, 2026. Renewal prices can change.
+
+### Is ReceptionHQ legit, and is it any good?
+
+It is based in Phoenix, US. It has 4.2 of 5 from 57 Trustpilot reviews. You can try it for 7 days before you pay.
+
+### What do customers say about ReceptionHQ?
+
+It has 4.2 of 5 from 57 reviews on Trustpilot and 4.2 of 5 from 9 reviews on Clutch (Dec 30, 2026).
 
 ### Has ReceptionHQ raised its prices?
 
@@ -43,19 +55,19 @@ No. Its lowest price is $10 a month (10 calls), as on 2 dated copies of its pric
 
 ### Is ReceptionHQ cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of ReceptionHQ that costs least at that volume comes to $270 a month on its published prices. Of the 6 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 0 cost less and 6 cost more. Across every kind of product for the same trades, 82 of 142 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq/alternatives).
+At 300 calls a month of about 3 minutes, the plan of ReceptionHQ that costs least at that volume comes to $270 a month on its published prices. Of the 9 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 0 cost less and 9 cost more. Across every kind of product for the same trades, 83 of 155 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq/alternatives).
 
 ### Is ReceptionHQ or Bland AI cheaper?
 
-At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $270 for ReceptionHQ, on their published prices (read Dec 10, 2026 and Dec 27, 2026). At another volume the order can change. [Bland AI vs ReceptionHQ, side by side](https://aireceptionists.cc/compare/bland-ai-vs-receptionhq).
+At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $270 for ReceptionHQ, on their published prices (read Dec 10, 2026 and Dec 30, 2026). At another volume the order can change. [Bland AI vs ReceptionHQ, side by side](https://aireceptionists.cc/compare/bland-ai-vs-receptionhq).
 
 ### Is ReceptionHQ or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, ReceptionHQ costs less: $270 a month against $409 for Frontivo.io, on their published prices (read Dec 10, 2026 and Dec 27, 2026). At another volume the order can change. [Frontivo.io vs ReceptionHQ, side by side](https://aireceptionists.cc/compare/frontivo-vs-receptionhq).
+At 300 calls a month of about 3 minutes, ReceptionHQ costs less: $270 a month against $409 for Frontivo.io, on their published prices (read Dec 10, 2026 and Dec 30, 2026). At another volume the order can change. [Frontivo.io vs ReceptionHQ, side by side](https://aireceptionists.cc/compare/frontivo-vs-receptionhq).
 
 ### Does ReceptionHQ have a free trial?
 
-Yes: ReceptionHQ states a 7-day free trial, and its plans then start at $10 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+ReceptionHQ states a 7-day free trial, and its plans then start at $10 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call ReceptionHQ's AI receptionist before I buy?
 
@@ -75,7 +87,7 @@ ReceptionHQ names 9 trades on its own pages: medical practices, HVAC contractors
 
 ### What are the alternatives to ReceptionHQ?
 
-257 other AI receptionists and answering services serve the same trades or any small business. ReceptionHQ alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+309 other AI receptionists and answering services serve the same trades or any small business. ReceptionHQ alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -1,6 +1,6 @@
 # How to start an AI receptionist business: what the software costs, what agencies charge, who pays commission
 
-For someone with no client yet. Every price is a vendor's or an agency's own, read on its page up to 2026-12-27. The page with the free tools for each step: [aireceptionists.cc/start-an-ai-receptionist-business](https://aireceptionists.cc/start-an-ai-receptionist-business).
+For someone with no client yet. Every price is a vendor's or an agency's own, read on its page up to 2026-12-28. The page with the free tools for each step: [aireceptionists.cc/start-an-ai-receptionist-business](https://aireceptionists.cc/start-an-ai-receptionist-business).
 
 ## How much can you make with an AI receptionist business?
 
@@ -25,10 +25,10 @@ Of 20 agencies that print a price in US dollars, the middle one asks $373 a mont
 | [VoiceAI Connect](https://aireceptionists.cc/receptionists/voiceai-connect) | $139 | $219 | $499 |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $129 | $129 | $509 |
 | [Convocore](https://aireceptionists.cc/receptionists/convocore) | $199 | $255 | $533 |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | no price for this many | no price for this many | $630 |
 | [Alayic](https://aireceptionists.cc/receptionists/alayic) | $72 | $216 | $660 |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $997 | $997 | $997 |
 | [echowin](https://aireceptionists.cc/receptionists/echowin) | $560 | $680 | $1,100 |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | no price for this many | no price for this many | $1,155 |
 | [Leadlock](https://aireceptionists.cc/receptionists/leadlock) | $1,033 | $1,105 | $1,357 |
 | [OutboundCalls.ai](https://aireceptionists.cc/receptionists/outboundcalls-ai) | $160 | $481 | $1,603 |
 | [Call Crew](https://aireceptionists.cc/receptionists/call-crew) | $200 | $600 | $2,000 |

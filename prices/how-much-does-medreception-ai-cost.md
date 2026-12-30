@@ -1,6 +1,6 @@
 # How much does MedReception AI cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** MedReception AI is an AI receptionist. Its lowest published plan is $299 a month with 500 minutes. An extra minute costs $0.95. 300 calls a month of about 3 minutes each come to $679 a month on Studio. Read on medreception.ai, Dec 27, 2026.
+**Short answer.** MedReception AI is an AI receptionist. Its lowest published plan is $299 a month with 500 minutes. An extra minute costs $0.95. 300 calls a month of about 3 minutes each come to $679 a month on Studio. Read on medreception.ai, Dec 30, 2026.
 
 ## Every plan
 
@@ -11,7 +11,7 @@
 | Professional | $995 | 1,000 minutes | $0.99 a minute |
 | Elite | $1,495 | 2,000 minutes | $0.95 a minute |
 
-Prices read on [its own page](https://www.medreception.ai/pricing), 2026-12-27.
+Prices read on [its own page](https://www.medreception.ai/pricing), 2026-12-30.
 
 ## What a real month comes to
 
@@ -43,9 +43,17 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ## More about MedReception AI
 
+### What is MedReception AI?
+
+MedReception AI is an AI receptionist that answers and books patient calls for medical practices. MedReception AI is a HIPAA-compliant AI receptionist built for medical practices that answers, routes and books patient calls around the practice's EHR, as managed plans from $495 a month or a self-serve Studio plan at $299 a month.
+
 ### How much does MedReception AI cost a year?
 
-MedReception AI's lowest published plan, Studio, is $299 a month, or $3,588 a year. For 300 calls a month of 3 minutes each, Studio costs $679 a month, or $8,148 for twelve months at the same usage. Prices from medreception.ai, read Dec 27, 2026. Renewal prices can change.
+MedReception AI's lowest published plan, Studio, is $299 a month, or $3,588 a year. For 300 calls a month of 3 minutes each, Studio costs $679 a month, or $8,148 for twelve months at the same usage. Prices from medreception.ai, read Dec 30, 2026. Renewal prices can change.
+
+### Is MedReception AI legit, and is it any good?
+
+Paul Toomey, MD, a surgeon with his own practice, made it. It is based in Bradenton, US. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call. Minutes you do not use are not refunded, and ending a yearly plan early gives nothing back unless you agreed otherwise in writing.
 
 ### Can I cancel MedReception AI?
 
@@ -53,23 +61,23 @@ Minutes you do not use are not refunded, and ending a yearly plan early gives no
 
 ### Has MedReception AI raised its prices?
 
-No, it got cheaper. Its lowest price was $495 a month (500 minutes) on May 12, 2026 and is $299 a month (500 minutes) today. A month of 300 calls of three minutes came to $995 then and comes to $679 now. From dated copies of medreception.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No, it got cheaper. Its lowest price was $495 a month (500 minutes) on May 12, 2026 and is $299 a month (500 minutes) today. A month of 300 calls of three minutes came to $995 then and comes to $679 now. From dated copies of medreception.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 30, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is MedReception AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of MedReception AI that costs least at that volume comes to $679 a month on its published prices. Of the 92 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 87 cost less (the lowest, Caddy, $19.99) and 5 cost more. Across every kind of product for the same trades, 127 of 139 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of MedReception AI that costs least at that volume comes to $679 a month on its published prices. Of the 94 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 89 cost less (the lowest, Caddy, $19.99) and 5 cost more. Across every kind of product for the same trades, 133 of 152 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai/alternatives).
 
 ### Is MedReception AI or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $679 for MedReception AI, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs MedReception AI, side by side](https://aireceptionists.cc/compare/ask-benny-vs-medreception-ai).
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $679 for MedReception AI, on their published prices (read Dec 30, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs MedReception AI, side by side](https://aireceptionists.cc/compare/ask-benny-vs-medreception-ai).
 
 ### Is MedReception AI or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $679 for MedReception AI, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Frontivo.io vs MedReception AI, side by side](https://aireceptionists.cc/compare/frontivo-vs-medreception-ai).
+At 300 calls a month of about 3 minutes, Frontivo.io costs less: $409 a month against $679 for MedReception AI, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [Frontivo.io vs MedReception AI, side by side](https://aireceptionists.cc/compare/frontivo-vs-medreception-ai).
 
 ### Does MedReception AI have a free trial?
 
-The pages of MedReception AI we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of MedReception AI we read do not mention a free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is MedReception AI HIPAA compliant?
 
@@ -89,7 +97,7 @@ MedReception AI names 8 trades on its own pages: dental offices, medical practic
 
 ### What are the alternatives to MedReception AI?
 
-238 other AI receptionists and answering services serve the same trades. MedReception AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+286 other AI receptionists and answering services serve the same trades. MedReception AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

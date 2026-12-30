@@ -1,6 +1,6 @@
 # How much does Yelp Host cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Yelp Host is an AI receptionist. Its lowest published plan is $249 a month with 500 calls. An extra call costs $0.25. 300 calls a month of about 3 minutes each come to $249 a month on Yelp Host Basic. Read on business.yelp.com, Dec 27, 2026.
+**Short answer.** Yelp Host is an AI receptionist. Its lowest published plan is $249 a month with 500 calls. An extra call costs $0.25. 300 calls a month of about 3 minutes each come to $249 a month on Yelp Host Basic. Read on business.yelp.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Yelp Host Plus | $399 | No limit | None |
 | Yelp Host Enterprise | On request | Not stated | Not stated |
 
-Prices read on [its own page](https://business.yelp.com/restaurants/yelp-restaurants-pricing/), 2026-12-27.
+Prices read on [its own page](https://business.yelp.com/restaurants/yelp-restaurants-pricing/), 2026-12-30.
 
 ## What a real month comes to
 
@@ -36,33 +36,45 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ## More about Yelp Host
 
+### What is Yelp Host?
+
+Yelp Host is Yelp's AI phone host that answers restaurant calls around the clock and takes reservations. Yelp's own AI phone host for restaurants with a claimed Yelp listing: it answers calls around the clock, takes reservations, waitlist and takeout orders, and texts callers links.
+
 ### Does Yelp for restaurants have an AI receptionist?
 
 Yes: Yelp Host. It takes reservations, waitlist spots and takeout orders by phone for restaurants with a claimed Yelp page. Price: from $249 a month with 500 calls. [The same answer for 151 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Yelp Host cost a year?
 
-Yelp Host's lowest published plan, Yelp Host Basic, is $249 a month, or $2,988 a year. For 300 calls a month of 3 minutes each, Yelp Host Basic costs $249 a month, or $2,988 for twelve months at the same usage. Prices from business.yelp.com, read Dec 27, 2026. Renewal prices can change.
+Yelp Host's lowest published plan, Yelp Host Basic, is $249 a month, or $2,988 a year. For 300 calls a month of 3 minutes each, Yelp Host Basic costs $249 a month, or $2,988 for twelve months at the same usage. Prices from business.yelp.com, read Dec 30, 2026. Renewal prices can change.
+
+### Is Yelp Host legit, and is it any good?
+
+It is based in San Francisco, CA, US. It has 1.3 of 5 from 145 Trustpilot reviews of Yelp for Business. You can try it for 30 days before you pay.
+
+### What do customers say about Yelp Host?
+
+It has 1.3 of 5 from 145 reviews on Trustpilot (Dec 30, 2026). They are about all of Yelp for Business, not its AI receptionist alone.
 
 ### Has Yelp Host raised its prices?
 
-Yes. Its lowest price was $149 a month (500 calls) on Jan 21, 2026 and is $249 a month (500 calls) today. A month of 300 calls of three minutes came to $149 then and comes to $249 now. A page that says Yelp Host starts at $149 gives an earlier price, last seen on its own page on Apr 17, 2026. From dated copies of business.yelp.com/restaurants/yelp-restaurants-pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+Yes. Its lowest price was $149 a month (500 calls) on Jan 21, 2026 and is $249 a month (500 calls) today. A month of 300 calls of three minutes came to $149 then and comes to $249 now. A page that says Yelp Host starts at $149 gives an earlier price, last seen on its own page on Apr 17, 2026. From dated copies of business.yelp.com/restaurants/yelp-restaurants-pricing in the Common Crawl web archive and its prices as we read them on Dec 30, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is Yelp Host cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Yelp Host that costs least at that volume comes to $249 a month on its published prices. Of the 82 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 49 cost less (the lowest, Caddy, $19.99) 1 the same, and 32 cost more. Across every kind of product for the same trades, 71 of 126 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Yelp Host](https://aireceptionists.cc/receptionists/yelp-host/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Yelp Host that costs least at that volume comes to $249 a month on its published prices. Of the 84 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 51 cost less (the lowest, Caddy, $19.99) 1 the same, and 32 cost more. Across every kind of product for the same trades, 72 of 139 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Yelp Host](https://aireceptionists.cc/receptionists/yelp-host/alternatives).
 
 ### Is Yelp Host or AI Phone 360 cheaper?
 
-At 300 calls a month of about 3 minutes, Yelp Host costs less: $249 a month against $266.24 for AI Phone 360, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AI Phone 360 vs Yelp Host, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-yelp-host).
+At 300 calls a month of about 3 minutes, Yelp Host costs less: $249 a month against $266.24 for AI Phone 360, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [AI Phone 360 vs Yelp Host, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-yelp-host).
 
 ### Is Yelp Host or AI Recepts cheaper?
 
-At 300 calls a month of about 3 minutes, AI Recepts costs less: $219 a month against $249 for Yelp Host, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AI Recepts vs Yelp Host, side by side](https://aireceptionists.cc/compare/ai-recepts-vs-yelp-host).
+At 300 calls a month of about 3 minutes, AI Recepts costs less: $219 a month against $249 for Yelp Host, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [AI Recepts vs Yelp Host, side by side](https://aireceptionists.cc/compare/ai-recepts-vs-yelp-host).
 
 ### Does Yelp Host have a free trial?
 
-Yes: Yelp Host states a 30-day free trial, and its plans then start at $249 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Yelp Host states a 30-day free trial, and its plans then start at $249 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Yelp Host HIPAA compliant?
 
@@ -78,7 +90,7 @@ Yelp Host names one trade on its own pages: restaurants.
 
 ### What are the alternatives to Yelp Host?
 
-197 other AI receptionists and answering services serve the same trades. Yelp Host alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+241 other AI receptionists and answering services serve the same trades. Yelp Host alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

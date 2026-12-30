@@ -1,6 +1,6 @@
 # How much does Upfirst cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Upfirst is an AI receptionist. Its lowest published plan is $24.95 a month with 30 calls. An extra call costs $1.50. 300 calls a month of about 3 minutes each come to $159.95 a month on Pro. Read on upfirst.ai, Dec 27, 2026.
+**Short answer.** Upfirst is an AI receptionist. Its lowest published plan is $24.95 a month with 30 calls. An extra call costs $1.50. 300 calls a month of about 3 minutes each come to $159.95 a month on Pro. Read on upfirst.ai, Dec 30, 2026.
 
 ## Every plan
 
@@ -12,7 +12,7 @@
 | Scale | $299 | 600 calls | $0.70 a call |
 | Enterprise | On request | 1,000 calls | Not stated |
 
-Prices read on [its own page](https://upfirst.ai/pricing), 2026-12-27.
+Prices read on [its own page](https://upfirst.ai/pricing), 2026-12-30.
 
 ## What a real month comes to
 
@@ -42,9 +42,21 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ## More about Upfirst
 
+### What is Upfirst?
+
+Upfirst is an AI answering service for small businesses, especially law firms. Pay-per-call AI answering service for small businesses (law firms are its lead vertical) that takes messages, books appointments, texts callers and warm-transfers calls.
+
 ### How much does Upfirst cost a year?
 
-Upfirst's lowest published plan, Starter, is $24.95 a month, or $299.40 a year. With annual billing it is $20 a month, or $240 a year. For 300 calls a month of 3 minutes each, Pro costs $159.95 a month, or $1,919.40 for twelve months at the same usage. Prices from upfirst.ai, read Dec 27, 2026. Renewal prices can change.
+Upfirst's lowest published plan, Starter, is $24.95 a month, or $299.40 a year. With annual billing it is $20 a month, or $240 a year. For 300 calls a month of 3 minutes each, Pro costs $159.95 a month, or $1,919.40 for twelve months at the same usage. Prices from upfirst.ai, read Dec 30, 2026. Renewal prices can change.
+
+### Is Upfirst legit, and is it any good?
+
+It is based in Miami, FL, US. It has 4.9 of 5 from 33 G2 reviews. You can try it for 14 days before you pay.
+
+### What do customers say about Upfirst?
+
+It has 4.9 of 5 from 33 reviews on G2 and 5.0 of 5 from 23 reviews on Capterra (Dec 30, 2026).
 
 ### How long does Upfirst take to set up?
 
@@ -52,19 +64,19 @@ Upfirst says it can set up an AI receptionist in under 10 minutes.
 
 ### Has Upfirst raised its prices?
 
-No. Its lowest price is $24.95 a month (30 calls), as on 5 dated copies of its pricing page from Nov 7, 2025 to Nov 17, 2026. Its plans cost the same today. From dated copies of upfirst.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No. Its lowest price is $24.95 a month (30 calls), as on 5 dated copies of its pricing page from Nov 7, 2025 to Nov 17, 2026. Its plans cost the same today. From dated copies of upfirst.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 30, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is Upfirst cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Upfirst that costs least at that volume comes to $159.95 a month on its published prices. Of the 116 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 28 cost less (the lowest, Caddy, $19.99) 1 the same, and 87 cost more. Across every kind of product for the same trades, 43 of 166 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Upfirst](https://aireceptionists.cc/receptionists/upfirst/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Upfirst that costs least at that volume comes to $159.95 a month on its published prices. Of the 117 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 29 cost less (the lowest, Caddy, $19.99) 1 the same, and 87 cost more. Across every kind of product for the same trades, 44 of 180 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Upfirst](https://aireceptionists.cc/receptionists/upfirst/alternatives).
 
 ### Is Upfirst or Dialzara cheaper?
 
-At 300 calls a month of about 3 minutes, Upfirst costs less: $159.95 a month against $349 for Dialzara, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Dialzara vs Upfirst, side by side](https://aireceptionists.cc/compare/dialzara-vs-upfirst).
+At 300 calls a month of about 3 minutes, Upfirst costs less: $159.95 a month against $349 for Dialzara, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [Dialzara vs Upfirst, side by side](https://aireceptionists.cc/compare/dialzara-vs-upfirst).
 
 ### Is Upfirst or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Upfirst costs less: $159.95 a month against $160 for Ask Benny, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Upfirst, side by side](https://aireceptionists.cc/compare/ask-benny-vs-upfirst).
+At 300 calls a month of about 3 minutes, Upfirst costs less: $159.95 a month against $160 for Ask Benny, on their published prices (read Dec 30, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Upfirst, side by side](https://aireceptionists.cc/compare/ask-benny-vs-upfirst).
 
 ### Does Upfirst have a promo code or discount?
 
@@ -72,7 +84,7 @@ We found no public promo code on Upfirst's own pages. Paying by the year takes 2
 
 ### Does Upfirst have a free trial?
 
-Yes: Upfirst states a 14-day free trial with no card needed, and its plans then start at $24.95 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Upfirst states a 14-day free trial with no card needed, and its plans then start at $24.95 a month. [Every AI receptionist you can start without a card](https://aireceptionists.cc/free-trial/no-credit-card).
 
 ### Can I call Upfirst's AI receptionist before I buy?
 
@@ -96,7 +108,7 @@ Upfirst names 44 trades on its own pages: dental offices, HVAC contractors, plum
 
 ### What are the alternatives to Upfirst?
 
-309 other AI receptionists and answering services serve the same trades or any small business. Upfirst alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+363 other AI receptionists and answering services serve the same trades or any small business. Upfirst alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

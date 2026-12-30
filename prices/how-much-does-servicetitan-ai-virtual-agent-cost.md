@@ -24,13 +24,21 @@ What 300 calls a month cost at ServiceTitan Virtual Agent cannot be worked out f
 
 ## More about ServiceTitan Virtual Agent
 
+### What is ServiceTitan Virtual Agent?
+
+ServiceTitan Virtual Agent is an AI inside ServiceTitan's job software that answers and books calls. ServiceTitan's built-in AI voice agent that answers inbound calls for ServiceTitan customers, books and reschedules jobs against live ServiceTitan data, and bills per call.
+
 ### Does ServiceTitan have an AI receptionist?
 
 Yes: Virtual Agent. It answers incoming calls and books and moves jobs against your live ServiceTitan schedule. Price: from $2.75 a call, less at higher volume. [The same answer for 151 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
+### Is ServiceTitan Virtual Agent legit, and is it any good?
+
+It is based in Glendale, California, United States. It has 3.8 of 5 from 433 Trustpilot reviews of ServiceTitan. Its app has 3.5 of 5 from 6,183 ratings on Apple's App Store. A monthly subscription renews unless you write 30 days ahead.
+
 ### What do customers say about ServiceTitan Virtual Agent?
 
-Its app has 3.5 of 5 from 6,183 ratings on Apple's App Store. Of the 200 written App Store reviews we read (Jan 2026 to Dec 2026), the complaints that come back: app is hard to navigate and takes extra steps (61); app is slow, lags or takes long to load (35); app crashes, freezes or closes during work (22). The reviews are of the whole app, not of its AI receptionist alone.
+It has 3.8 of 5 from 433 reviews on Trustpilot and 4.3 of 5 from 375 reviews on Capterra (Dec 30, 2026). They are about all of ServiceTitan, not its AI receptionist alone. Its app has 3.5 of 5 from 6,183 ratings on Apple's App Store. Of the 200 written App Store reviews we read (Jan 2026 to Dec 2026), the complaints that come back: app is hard to navigate and takes extra steps (61); app is slow, lags or takes long to load (35); app crashes, freezes or closes during work (22). The app's reviews are of the whole app, not of its AI receptionist alone.
 
 ### Can I cancel ServiceTitan Virtual Agent?
 
@@ -42,7 +50,7 @@ ServiceTitan says a business sets up its virtual agent in minutes.
 
 ### Does ServiceTitan Virtual Agent have a free trial?
 
-The pages of ServiceTitan Virtual Agent we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of ServiceTitan Virtual Agent we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear ServiceTitan Virtual Agent before I buy?
 
@@ -66,7 +74,7 @@ ServiceTitan Virtual Agent names 5 trades on its own pages: HVAC contractors, pl
 
 ### What are the alternatives to ServiceTitan Virtual Agent?
 
-212 other AI receptionists and answering services serve the same trades. ServiceTitan Virtual Agent alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+257 other AI receptionists and answering services serve the same trades. ServiceTitan Virtual Agent alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

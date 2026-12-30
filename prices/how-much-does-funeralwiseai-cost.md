@@ -1,6 +1,6 @@
 # How much does FuneralWiseAI cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** FuneralWiseAI is an AI receptionist. Its lowest published plan is $195 a month. 300 calls a month of about 3 minutes each come to $195 a month on FuneralWiseAI monthly plan. Read on funeralwiseai.com, Dec 27, 2026.
+**Short answer.** FuneralWiseAI is an AI receptionist. Its lowest published plan is $195 a month. 300 calls a month of about 3 minutes each come to $195 a month on FuneralWiseAI monthly plan. Read on funeralwiseai.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -8,7 +8,7 @@
 | --- | ---: | --- | --- |
 | FuneralWiseAI monthly plan | $195 | No limit | None |
 
-Prices read on [its own page](https://funeralwiseai.com/pricing), 2026-12-27.
+Prices read on [its own page](https://funeralwiseai.com/pricing), 2026-12-30.
 
 ## What a real month comes to
 
@@ -38,25 +38,29 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ## More about FuneralWiseAI
 
+### What is FuneralWiseAI?
+
+FuneralWiseAI is an AI answering service that takes forwarded calls for funeral homes. FuneralWiseAI is an AI answering service for funeral homes, built by ChurchWiseAI LTD. Calls are forwarded to the agent, which takes the caller's name, relationship to the deceased and contact details, sends a summary by text and email to the staff, and routes urgent calls to the director's phone.
+
 ### How much does FuneralWiseAI cost a year?
 
-FuneralWiseAI's lowest published plan, FuneralWiseAI monthly plan, is $195 a month, or $2,340 a year. For 300 calls a month of 3 minutes each, FuneralWiseAI monthly plan costs $195 a month, or $2,340 for twelve months at the same usage. Prices from funeralwiseai.com, read Dec 27, 2026. Renewal prices can change.
+FuneralWiseAI's lowest published plan, FuneralWiseAI monthly plan, is $195 a month, or $2,340 a year. For 300 calls a month of 3 minutes each, FuneralWiseAI monthly plan costs $195 a month, or $2,340 for twelve months at the same usage. Prices from funeralwiseai.com, read Dec 30, 2026. Renewal prices can change.
 
 ### Is FuneralWiseAI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of FuneralWiseAI that costs least at that volume comes to $195 a month on its published prices. Of the 77 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 35 cost less (the lowest, Caddy, $19.99) and 42 cost more. Across every kind of product for the same trades, 52 of 121 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than FuneralWiseAI](https://aireceptionists.cc/receptionists/funeralwiseai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of FuneralWiseAI that costs least at that volume comes to $195 a month on its published prices. Of the 79 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 36 cost less (the lowest, Caddy, $19.99) and 43 cost more. Across every kind of product for the same trades, 53 of 134 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than FuneralWiseAI](https://aireceptionists.cc/receptionists/funeralwiseai/alternatives).
 
 ### Is FuneralWiseAI or Aira cheaper?
 
-At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $195 for FuneralWiseAI, on their published prices (read Dec 27, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs FuneralWiseAI, side by side](https://aireceptionists.cc/compare/aira-vs-funeralwiseai).
+At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $195 for FuneralWiseAI, on their published prices (read Dec 30, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs FuneralWiseAI, side by side](https://aireceptionists.cc/compare/aira-vs-funeralwiseai).
 
 ### Is FuneralWiseAI or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $195 for FuneralWiseAI, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs FuneralWiseAI, side by side](https://aireceptionists.cc/compare/ask-benny-vs-funeralwiseai).
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $195 for FuneralWiseAI, on their published prices (read Dec 30, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs FuneralWiseAI, side by side](https://aireceptionists.cc/compare/ask-benny-vs-funeralwiseai).
 
 ### Does FuneralWiseAI have a free trial?
 
-The pages of FuneralWiseAI we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of FuneralWiseAI we read do not mention a free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear FuneralWiseAI before I buy?
 
@@ -72,7 +76,7 @@ FuneralWiseAI names one trade on its own pages: funeral homes.
 
 ### What are the alternatives to FuneralWiseAI?
 
-181 other AI receptionists and answering services serve the same trades. FuneralWiseAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+225 other AI receptionists and answering services serve the same trades. FuneralWiseAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

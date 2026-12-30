@@ -16,9 +16,17 @@ What 300 calls a month cost at Strello cannot be worked out from its pages. The 
 
 ## More about Strello
 
+### What is Strello?
+
+Strello is an AI receptionist that answers calls and books appointments for medical clinics. Strello Health sells an AI receptionist to medical clinics in Canada and the United States. It answers incoming calls, triages routine and urgent requests, books and changes appointments from the clinic's live schedule, and writes the booking back to the patient's chart. It is sold after a 30-minute demo, with no prices published.
+
+### Is Strello legit, and is it any good?
+
+It is based in Toronto, Canada. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Does Strello have a free trial?
 
-The pages of Strello we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Strello we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Strello HIPAA compliant?
 
@@ -34,7 +42,7 @@ Strello names one trade on its own pages: medical practices.
 
 ### What are the alternatives to Strello?
 
-216 other AI receptionists and answering services serve the same trades. Strello alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+263 other AI receptionists and answering services serve the same trades. Strello alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

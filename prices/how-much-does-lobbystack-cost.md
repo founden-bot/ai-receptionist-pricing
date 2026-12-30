@@ -1,6 +1,6 @@
 # How much does LobbyStack cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** LobbyStack is an AI receptionist. Its lowest published plan is $30 a month with 150 minutes. An extra minute costs $0.20. 300 calls a month of about 3 minutes each come to $172 a month on Pro. Read on lobbystack.com, Dec 27, 2026.
+**Short answer.** LobbyStack is an AI receptionist. Its lowest published plan is $30 a month with 150 minutes. An extra minute costs $0.20. 300 calls a month of about 3 minutes each come to $172 a month on Pro. Read on lobbystack.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -9,7 +9,7 @@
 | Starter | $30 | 150 minutes | $0.20 a minute |
 | Pro | $100 | 500 minutes | $0.18 a minute |
 
-Prices read on [its own page](https://lobbystack.com/pricing), 2026-12-27.
+Prices read on [its own page](https://lobbystack.com/pricing), 2026-12-30.
 
 ## What a real month comes to
 
@@ -40,9 +40,17 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ## More about LobbyStack
 
+### What is LobbyStack?
+
+LobbyStack is an AI that answers calls and web chats for trades, dentists and local businesses. LobbyStack is a 24/7 AI phone receptionist and website chat platform for home-service trades, dental offices, and local businesses, at $30 a month for 150 minutes or $100 a month for 500, after a free 14-day start with 30 minutes, with appointment booking, urgent call handoff, and 70+ languages.
+
 ### How much does LobbyStack cost a year?
 
-LobbyStack's lowest published plan, Starter, is $30 a month, or $360 a year. With annual billing it is $24 a month, or $288 a year. For 300 calls a month of 3 minutes each, Pro costs $172 a month, or $2,064 for twelve months at the same usage. Prices from lobbystack.com, read Dec 27, 2026. Renewal prices can change.
+LobbyStack's lowest published plan, Starter, is $30 a month, or $360 a year. With annual billing it is $24 a month, or $288 a year. For 300 calls a month of 3 minutes each, Pro costs $172 a month, or $2,064 for twelve months at the same usage. Prices from lobbystack.com, read Dec 30, 2026. Renewal prices can change.
+
+### Is LobbyStack legit, and is it any good?
+
+It is based in Quebec, CA. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call. When you cancel, you keep it until the end of the term you paid for.
 
 ### Can I cancel LobbyStack?
 
@@ -50,19 +58,19 @@ When you cancel, you keep it until the end of the term you paid for.
 
 ### Has LobbyStack raised its prices?
 
-No. Its lowest price is $30 a month (150 minutes), as on 4 dated copies of its pricing page from Jul 14 to Oct 7, 2026. Its plans cost the same today. The free plan went from 30 to 15 minutes a month. From dated copies of lobbystack.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No. Its lowest price is $30 a month (150 minutes), as on 4 dated copies of its pricing page from Jul 14 to Oct 7, 2026. Its plans cost the same today. The free plan went from 30 to 15 minutes a month. From dated copies of lobbystack.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 30, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is LobbyStack cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of LobbyStack that costs least at that volume comes to $172 a month on its published prices. Of the 100 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 31 cost less (the lowest, Caddy, $19.99) and 69 cost more. Across every kind of product for the same trades, 47 of 149 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than LobbyStack](https://aireceptionists.cc/receptionists/lobbystack/alternatives).
+At 300 calls a month of about 3 minutes, the plan of LobbyStack that costs least at that volume comes to $172 a month on its published prices. Of the 101 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 32 cost less (the lowest, Caddy, $19.99) and 69 cost more. Across every kind of product for the same trades, 48 of 161 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than LobbyStack](https://aireceptionists.cc/receptionists/lobbystack/alternatives).
 
 ### Is LobbyStack or Bland AI cheaper?
 
-At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $172 for LobbyStack, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Bland AI vs LobbyStack, side by side](https://aireceptionists.cc/compare/bland-ai-vs-lobbystack).
+At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $172 for LobbyStack, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [Bland AI vs LobbyStack, side by side](https://aireceptionists.cc/compare/bland-ai-vs-lobbystack).
 
 ### Is LobbyStack or CallSetter AI cheaper?
 
-At 300 calls a month of about 3 minutes, LobbyStack costs less: $172 a month against $587 for CallSetter AI, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [CallSetter AI vs LobbyStack, side by side](https://aireceptionists.cc/compare/callsetter-ai-vs-lobbystack).
+At 300 calls a month of about 3 minutes, LobbyStack costs less: $172 a month against $587 for CallSetter AI, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [CallSetter AI vs LobbyStack, side by side](https://aireceptionists.cc/compare/callsetter-ai-vs-lobbystack).
 
 ### Does LobbyStack have a free trial?
 
@@ -86,7 +94,7 @@ LobbyStack names 12 trades on its own pages: dental offices, HVAC contractors, p
 
 ### What are the alternatives to LobbyStack?
 
-261 other AI receptionists and answering services serve the same trades or any small business. LobbyStack alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+310 other AI receptionists and answering services serve the same trades or any small business. LobbyStack alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

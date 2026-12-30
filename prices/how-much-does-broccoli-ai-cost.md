@@ -8,17 +8,25 @@ What 300 calls a month cost at Broccoli AI cannot be worked out from its pages. 
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) | $270 | None of the same |
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | None of the same |
+| [AnswerHero](https://aireceptionists.cc/receptionists/answerhero) | $949 | None of the same |
+| [Responsive Answering Service](https://aireceptionists.cc/receptionists/responsive-answering-service) | $1,009 | None of the same |
 | [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) | $1,161 | None of the same |
 | [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) | $1,185 | None of the same |
-| [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | ServiceTitan, Housecall Pro |
 
 ## More about Broccoli AI
 
+### What is Broccoli AI?
+
+Broccoli AI answers home-service companies' calls with AI, books jobs and has human backup. AI platform for home-service companies (AI CSR for inbound calls, outbound, speed to lead, QA and coaching) that books jobs into ServiceTitan, Housecall Pro, Jobber, AccuLynx and 11 other home-service CRMs, sold by demo, with a human backup call center.
+
+### Is Broccoli AI legit, and is it any good?
+
+It has raised a Series B, its second large round of money from investors. It is based in San Francisco, California, United States. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Does Broccoli AI have a free trial?
 
-The pages of Broccoli AI we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Broccoli AI we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Broccoli AI HIPAA compliant?
 
@@ -38,7 +46,7 @@ Broccoli AI names 8 trades on its own pages: HVAC contractors, plumbers, electri
 
 ### What are the alternatives to Broccoli AI?
 
-211 other AI receptionists and answering services serve the same trades. Broccoli AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+256 other AI receptionists and answering services serve the same trades. Broccoli AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -1,6 +1,6 @@
-# AI receptionists that work with Toast: 20 compared by monthly bill (December 2026)
+# AI receptionists that work with Toast: 21 compared by monthly bill (December 2026)
 
-**Short answer.** 20 AI receptionists and answering services say on their own pages that they connect to Toast, 13 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Loman AI](https://aireceptionists.cc/receptionists/loman-ai) ($199), [Yelp Host](https://aireceptionists.cc/receptionists/yelp-host) ($249) and [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), each on a plan that includes the connection. Toast offers a partner's AI receptionist, Incept AI. Restaurants add Incept AI, a separate service, from Toast's integrations page. It answers the phone, takes a pickup order and sends it to the kitchen.
+**Short answer.** 21 AI receptionists and answering services say on their own pages that they connect to Toast, 14 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Loman AI](https://aireceptionists.cc/receptionists/loman-ai) ($199), [Yelp Host](https://aireceptionists.cc/receptionists/yelp-host) ($249) and [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), each on a plan that includes the connection. Toast offers a partner's AI receptionist, Incept AI. Restaurants add Incept AI, a separate service, from Toast's integrations page. It answers the phone, takes a pickup order and sends it to the kitchen.
 
 ## What each says about Toast
 
@@ -19,6 +19,7 @@
 | [MasalaVoice](https://aireceptionists.cc/receptionists/masalavoice) | Quote only | Direct | "Toast AI phone ordering with MasalaVoice: the AI answers your existing number 24/7, takes complex orders and sends them into Toast like any other order." ([source](https://www.masalavoice.com/integrations)) |
 | [Revmo](https://aireceptionists.cc/receptionists/revmo) | Quote only | Direct | "Revmo integrates directly with Toast, Olo, Square, OpenTable, SevenRooms, Resy, TripleSeat, and major loyalty platforms." ([source](https://revmo.ai/industries/restaurants)) |
 | [SoundHound Smart Answering](https://aireceptionists.cc/receptionists/soundhound) | Quote only | Direct | "SoundHound joined the Toast Partner Ecosystem, enabling Toast restaurants to deploy voice ordering over phone, kiosk, or drive-thru channels." ([source](https://www.soundhound.com/partners)) |
+| [VOICEplug AI](https://aireceptionists.cc/receptionists/voiceplug) | Quote only | Direct | "Phone AI Pro and PizzaVOICE AI Pro send orders into Toast, Clover, Revel, Lightspeed and Olo" ([source](https://voiceplug.ai/pricing/)) |
 
 Also: HuemanAI (API), MapleVoice (API), Ask Benny, Autocalls, Hostie AI, LumiTalk and Newo.ai.
 
@@ -30,7 +31,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/toast](https:
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-28. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-30. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

@@ -33,7 +33,7 @@ Eine eigene deutsche Festnetznummer kostet ab 1,26 € im Monat extra. Live-Weit
 
 ## Was andere für dieselben Anrufe kosten
 
-Bei 300 Anrufen kosten 8 Anbieter weniger als Zeeg, hier die sechs günstigsten. Preise im Monat ohne MwSt., 2 Minuten je Anruf.
+Bei 300 Anrufen kosten 7 Anbieter weniger als Zeeg, hier die sechs günstigsten. Preise im Monat ohne MwSt., 2 Minuten je Anruf.
 
 | Anbieter | 100 Anrufe | 300 Anrufe | 500 Anrufe | Kostenlos testen |
 | --- | ---: | ---: | ---: | --- |
@@ -42,7 +42,7 @@ Bei 300 Anrufen kosten 8 Anbieter weniger als Zeeg, hier die sechs günstigsten.
 | [Famulor](https://aireceptionists.cc/de/anbieter/famulor) | 30 € | 81 € | 129 € | 800 Credits zum Start, ohne Kreditkarte |
 | [IONOS](https://aireceptionists.cc/de/anbieter/ionos) | 58 € | 83 € | 83 € | 1 Monat kostenlos |
 | [Placetel AI](https://aireceptionists.cc/de/anbieter/placetel) | 88 € | 88 € | 158 € | 30 Tage mit 50 Freiminuten, ohne Zahlungsdaten |
-| Allo | 90 € | 90 € | 90 € | 3 Tage kostenlos |
+| [EchoCall](https://aireceptionists.cc/de/anbieter/echocall) | 36 € | 108 € | 180 € | 30 Minuten, 14 Tage gültig, ohne Kreditkarte |
 
 - **Zeeg passt, wenn** Ihre Anrufer vor allem Termine wollen. Zeeg verkauft neben dem Assistenten auch die Online-Terminbuchung, mit freien Zeiten aus Outlook und Google Kalender.
 - **Nehmen Sie einen anderen, wenn** es nur um den Preis je Minute geht. EchoCall und Famulor nehmen dieselben Anrufe günstiger an.

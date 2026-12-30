@@ -11,14 +11,26 @@ What 300 calls a month cost at Answering Legal cannot be worked out from its pag
 | [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) | $270 | None of the same |
 | [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | $299 | None of the same |
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | Clio, Zapier, MyCase, Lawmatics |
-| [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) | $530 | None of the same |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Clio, Lawmatics, MyCase, PracticePanther |
+| [Back Office Betties](https://aireceptionists.cc/receptionists/back-office-betties) | $2,727 | Clio |
 
 ## More about Answering Legal
 
+### What is Answering Legal?
+
+Answering Legal is a live answering service where US-based receptionists take calls for law firms. Answering Legal is a live answering service for law firms, staffed by U.S.-based virtual receptionists who take calls, send messages, qualify leads and run legal intake. It also offers an app, a web chatbot, and integrations with law-firm software.
+
+### Is Answering Legal legit, and is it any good?
+
+It is based in Nesconset, United States. It has 4.8 of 5 from 230 Reviews.io reviews. You can try it for 14 days before you pay.
+
+### What do customers say about Answering Legal?
+
+It has 4.8 of 5 from 230 reviews on Reviews.io and 4.7 of 5 from 129 reviews on Trustpilot (Dec 30, 2026).
+
 ### Does Answering Legal have a free trial?
 
-Yes: Answering Legal states a 14-day free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Answering Legal states a 14-day free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Answering Legal HIPAA compliant?
 
@@ -34,7 +46,7 @@ Answering Legal names one trade on its own pages: law firms.
 
 ### What are the alternatives to Answering Legal?
 
-197 other AI receptionists and answering services serve the same trades. Answering Legal alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+242 other AI receptionists and answering services serve the same trades. Answering Legal alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

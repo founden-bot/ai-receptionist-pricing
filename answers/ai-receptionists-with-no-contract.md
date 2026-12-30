@@ -1,6 +1,6 @@
 # Which AI receptionists have no contract and let you cancel any time? (December 2026)
 
-**Short answer.** 123 say on their own pages that you pay by the month and can stop when you like. For 300 calls a month the lowest are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40), [Clara](https://aireceptionists.cc/receptionists/clara) ($40) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49). Another 21 want notice first, most often 30 days, and 15 sell a fixed term.
+**Short answer.** 125 say on their own pages that you pay by the month and can stop when you like. For 300 calls a month the lowest are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40), [Clara](https://aireceptionists.cc/receptionists/clara) ($40) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49). Another 21 want notice first, most often 30 days, and 15 sell a fixed term.
 
 ## Pay by the month, stop any time
 
@@ -17,7 +17,6 @@ A month of 300 calls at 3 minutes each, on the cheapest plan for it, lowest firs
 | [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $69 |
 | [Balaay](https://aireceptionists.cc/receptionists/balaay) | $79 |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 |
 | [BarkReply](https://aireceptionists.cc/receptionists/barkreply) | $99 |
 | [EverAnswer](https://aireceptionists.cc/receptionists/everanswer) | $99 |
 | [Roofr AI Receptionist](https://aireceptionists.cc/receptionists/roofr-ai-receptionist) | $99 |
@@ -36,6 +35,7 @@ A month of 300 calls at 3 minutes each, on the cheapest plan for it, lowest firs
 | [CallPad](https://aireceptionists.cc/receptionists/callpad) | $150 |
 | [Maple](https://aireceptionists.cc/receptionists/maple) | $150 |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $154 |
+| [Dialora AI](https://aireceptionists.cc/receptionists/dialora) | $154 |
 | [Aira](https://aireceptionists.cc/receptionists/aira) | $160 |
 | [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 |
@@ -101,7 +101,7 @@ Some of these say "cancel any time" on the page that sells them, while their ter
 
 ## With people on the phone, also by the month
 
-[ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299), [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) ($1,161), [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) ($1,185), [PATLive](https://aireceptionists.cc/receptionists/patlive) ($1,475), [Posh Virtual Receptionists](https://aireceptionists.cc/receptionists/posh) ($1,755), [Alert Communications](https://aireceptionists.cc/receptionists/alert-communications), [AnswerFirst](https://aireceptionists.cc/receptionists/answerfirst), [Answering Legal](https://aireceptionists.cc/receptionists/answering-legal), [AnswerNet](https://aireceptionists.cc/receptionists/answernet) and [LEX Reception](https://aireceptionists.cc/receptionists/lex-reception).
+[ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299), [Answering Specialists](https://aireceptionists.cc/receptionists/answering-specialists) ($340), [Virtual Headquarters](https://aireceptionists.cc/receptionists/virtual-headquarters) ($391), [AnswerMTI](https://aireceptionists.cc/receptionists/answermti) ($1,160), [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) ($1,161), [StatCall](https://aireceptionists.cc/receptionists/stat-communications) ($1,163), [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) ($1,185), [PATLive](https://aireceptionists.cc/receptionists/patlive) ($1,475), [Posh Virtual Receptionists](https://aireceptionists.cc/receptionists/posh) ($1,755), [Gabbyville](https://aireceptionists.cc/receptionists/gabbyville) ($1,949), [Alert Communications](https://aireceptionists.cc/receptionists/alert-communications), [Anserve](https://aireceptionists.cc/receptionists/anserve), [AnswerFirst](https://aireceptionists.cc/receptionists/answerfirst), [Answering Legal](https://aireceptionists.cc/receptionists/answering-legal), [AnswerNet](https://aireceptionists.cc/receptionists/answernet), [Centratel](https://aireceptionists.cc/receptionists/centratel), [Continental Message Solution](https://aireceptionists.cc/receptionists/continental-message-solution), [Contractor In Charge](https://aireceptionists.cc/receptionists/contractor-in-charge), [Dental Support Specialties](https://aireceptionists.cc/receptionists/dental-support-specialties), [Dexcomm](https://aireceptionists.cc/receptionists/dexcomm), [Hello Rache](https://aireceptionists.cc/receptionists/hello-rache), [Legal Conversion Center](https://aireceptionists.cc/receptionists/legal-conversion-center), [LEX Reception](https://aireceptionists.cc/receptionists/lex-reception), [OfficeHQ](https://aireceptionists.cc/receptionists/officehq), [Opus Virtual Offices](https://aireceptionists.cc/receptionists/opus-virtual-offices), [Sound Telecom](https://aireceptionists.cc/receptionists/sound-telecom), [TAS United](https://aireceptionists.cc/receptionists/tas-united) and [Westpark Communications](https://aireceptionists.cc/receptionists/westpark-communications).
 
 Before you leave any of them, move your phone number out or stop the call forwarding first. How to cancel each: [aireceptionists.cc/cancel](https://aireceptionists.cc/cancel).
 

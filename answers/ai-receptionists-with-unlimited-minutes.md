@@ -1,6 +1,6 @@
 # Which AI receptionists have unlimited minutes or calls at a flat price? (December 2026)
 
-**Short answer.** 15 sell a plan they call unlimited or flat. The lowest priced are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($19.99 a month), [Nucleus](https://aireceptionists.cc/receptionists/nucleus) ($20 a month) and [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($29.99 a month). Most "unlimited" plans still have a fair-use limit in their terms, so read the line on what stops it before you buy.
+**Short answer.** 14 sell a plan they call unlimited or flat. The lowest priced are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($19.99 a month), [Nucleus](https://aireceptionists.cc/receptionists/nucleus) ($20 a month) and [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($29.99 a month). Most "unlimited" plans still have a fair-use limit in their terms, so read the line on what stops it before you buy.
 
 ## Caddy: $19.99 a month
 
@@ -37,12 +37,6 @@
 **What is unlimited:** Unlimited answered minutes.
 
 **What stops it:** One plan with no overage fees. Its terms end each call at 15 minutes and answer up to three calls at once; a fourth is not answered. Past 1,000 minutes in a month the company may get in touch, and it says that figure is not a cap. ([source](https://tryansweringmachine.com/terms), read December 27, 2026). Its plans: [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai).
-
-## Allo AI Receptionist: $45 a month
-
-**What is unlimited:** Unlimited national calls.
-
-**What stops it:** Business ($45/mo monthly or $32/mo billed yearly per seat) includes unlimited national calls, while AI Receptionist is a separate per-agent add-on of the same price ($90/mo monthly or $64/mo yearly combined for 1 seat plus 1 AI agent). Allo's Fair Use Policy allows limits, overages, or termination for non-normal business use, and SMS is capped at 150 messages/day per number (plus $24 one-time 10DLC registration). ([source](https://www.withallo.com/allo-pricing.md), read December 24, 2026). Its plans: [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo).
 
 ## Jodie: $49 a month
 

@@ -1,6 +1,6 @@
 # How much does Beside cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Beside is a business phone system with an AI receptionist add-on. Its lowest published plan is $199 a month. 300 calls a month of about 3 minutes each come to $199 a month on Beside Pro. Read on help.beside.com, Dec 27, 2026.
+**Short answer.** Beside is a business phone system with an AI receptionist add-on. Its lowest published plan is $199 a month. 300 calls a month of about 3 minutes each come to $199 a month on Beside Pro. Read on help.beside.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -8,7 +8,7 @@
 | --- | ---: | --- | --- |
 | Beside Pro | $199 | No limit | None |
 
-Prices read on [its own page](https://help.beside.com/en/articles/10509427-beside-plans-and-pricing), 2026-12-27.
+Prices read on [its own page](https://help.beside.com/en/articles/10509427-beside-plans-and-pricing), 2026-12-30.
 
 ## What a real month comes to
 
@@ -34,29 +34,37 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ## More about Beside
 
+### What is Beside?
+
+Beside is a business phone line whose AI answers calls and texts for trades and local shops. A business phone line with an AI Receptionist that answers calls and texts, books appointments and transfers calls to a team member, plus a credit-based agent workspace for follow-ups, reviews and scheduling; built for trades and local shops.
+
 ### How much does Beside cost a year?
 
-Beside's lowest published plan, Beside Pro, is $199 a month, or $2,388 a year. For 300 calls a month of 3 minutes each, Beside Pro costs $199 a month, or $2,388 for twelve months at the same usage. Prices from help.beside.com, read Dec 27, 2026. Renewal prices can change.
+Beside's lowest published plan, Beside Pro, is $199 a month, or $2,388 a year. For 300 calls a month of 3 minutes each, Beside Pro costs $199 a month, or $2,388 for twelve months at the same usage. Prices from help.beside.com, read Dec 30, 2026. Renewal prices can change.
+
+### Is Beside legit, and is it any good?
+
+It has 3.1 of 5 from 5 reviews on Trustpilot (Dec 30, 2026). They are about all of Beside, not its AI receptionist alone. Its app has 4.8 of 5 from 9,320 ratings on Apple's App Store and 3.1 of 5 from 53 ratings on Google Play. You can try it for 7 days before you pay.
 
 ### What do customers say about Beside?
 
-Its app has 4.8 of 5 from 9,320 ratings on Apple's App Store and 3.1 of 5 from 53 ratings on Google Play. Of the 200 written App Store reviews we read (Nov 2025 to Dec 2026), the praise that comes back: aI takes calls when owners are busy (17); calls get recorded, transcribed or summarized for later (15); aI sounds natural, and some callers think it's human (8). The complaints that come back: calls often fail to ring, connect or stay connected (41); support is slow, hard to reach or unhelpful (24); call audio is often poor or cannot be heard (17).
+It has 3.1 of 5 from 5 reviews on Trustpilot (Dec 30, 2026). They are about all of Beside, not its AI receptionist alone. Its app has 4.8 of 5 from 9,320 ratings on Apple's App Store and 3.1 of 5 from 53 ratings on Google Play. Of the 200 written App Store reviews we read (Nov 2025 to Dec 2026), the praise that comes back: AI takes calls when owners are busy (17); calls get recorded, transcribed or summarized for later (15); AI sounds natural, and some callers think it's human (8). The complaints that come back: calls often fail to ring, connect or stay connected (41); support is slow, hard to reach or unhelpful (24); call audio is often poor or cannot be heard (17).
 
 ### Is Beside cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Beside that costs least at that volume comes to $199 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 5 cost less (the lowest, Allo AI Receptionist, $90) and 9 cost more. Across every kind of product for the same trades, 57 of 143 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Beside](https://aireceptionists.cc/receptionists/beside/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Beside that costs least at that volume comes to $199 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 4 cost less (the lowest, GlobCall, $99) and 10 cost more. Across every kind of product for the same trades, 58 of 156 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Beside](https://aireceptionists.cc/receptionists/beside/alternatives).
 
 ### Is Beside or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Beside costs less: $199 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Beside, side by side](https://aireceptionists.cc/compare/agentzap-vs-beside).
+At 300 calls a month of about 3 minutes, Beside costs less: $199 a month against $632.50 for AgentZap, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [AgentZap vs Beside, side by side](https://aireceptionists.cc/compare/agentzap-vs-beside).
 
 ### Is Beside or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $199 for Beside, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Beside, side by side](https://aireceptionists.cc/compare/ask-benny-vs-beside).
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $199 for Beside, on their published prices (read Dec 30, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Beside, side by side](https://aireceptionists.cc/compare/ask-benny-vs-beside).
 
 ### Does Beside have a free trial?
 
-Yes: Beside states a 7-day free trial, and its plans then start at $199 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Beside states a 7-day free trial, and its plans then start at $199 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call Beside's AI receptionist before I buy?
 
@@ -80,7 +88,7 @@ Beside names 12 trades on its own pages: HVAC contractors, plumbers, electrician
 
 ### What are the alternatives to Beside?
 
-246 other AI receptionists and answering services serve the same trades or any small business. Beside alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+294 other AI receptionists and answering services serve the same trades or any small business. Beside alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

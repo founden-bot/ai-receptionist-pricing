@@ -27,9 +27,21 @@ What 300 calls a month cost at Conduit AI cannot be worked out from its pages. T
 
 ## More about Conduit AI
 
+### What is Conduit AI?
+
+Conduit AI sells AI that answers guest calls and messages for hotels and vacation rental managers. Conduit AI sells AI agents that answer guest messages and calls, and a managed 24/7 service called Overwatch, to hotels, vacation rental managers and hospitality groups. It connects to property management and booking systems so the agent can quote live reservation details and change bookings.
+
+### Is Conduit AI legit, and is it any good?
+
+It is based in San Francisco, United States. It has 5.0 of 5 from 3 reviews on Product Hunt (Dec 30, 2026).
+
+### What do customers say about Conduit AI?
+
+It has 5.0 of 5 from 3 reviews on Product Hunt (Dec 30, 2026).
+
 ### Does Conduit AI have a free trial?
 
-The pages of Conduit AI we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Conduit AI we read do not mention a free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Conduit AI HIPAA compliant?
 
@@ -45,7 +57,7 @@ Conduit AI names 2 trades on its own pages: hotels and inns and property manager
 
 ### What are the alternatives to Conduit AI?
 
-197 other AI receptionists and answering services serve the same trades. Conduit AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+241 other AI receptionists and answering services serve the same trades. Conduit AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

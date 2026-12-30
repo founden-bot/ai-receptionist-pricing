@@ -2,7 +2,7 @@
 
 **Short answer.** Yes: Mira. Mira answers calls and texts and books, moves and cancels appointments in your Mangomint calendar. Price: $300 a month for one location with no cap on calls, on top of Mangomint itself ($120 a location plus $10 a user) and its phone line ($70).
 
-Read on [its own page](https://www.mangomint.com/pricing), December 27, 2026.
+Read on [its own page](https://www.mangomint.com/pricing), December 30, 2026.
 
 This counts only an AI that answers the business's calls and talks with the caller. A phone menu, voicemail transcripts, a text after a missed call or a website chatbot is not one.
 

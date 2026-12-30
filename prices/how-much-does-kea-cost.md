@@ -16,9 +16,13 @@ What 300 calls a month cost at Kea cannot be worked out from its pages. The 5 th
 
 ## More about Kea
 
+### What is Kea?
+
+Kea is an AI that answers restaurant phones, takes orders and payments, and handles reservations. Kea is a voice AI for restaurants that answers calls, takes orders into the POS, takes payments and handles FAQs and reservations, sold at a quoted flat price per restaurant.
+
 ### Does Kea have a free trial?
 
-The pages of Kea we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Kea we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear Kea before I buy?
 
@@ -38,7 +42,7 @@ Kea names one trade on its own pages: restaurants.
 
 ### What are the alternatives to Kea?
 
-197 other AI receptionists and answering services serve the same trades. Kea alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+241 other AI receptionists and answering services serve the same trades. Kea alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

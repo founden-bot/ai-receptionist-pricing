@@ -1,6 +1,6 @@
 # AIreceptionists.cc Open Data & 2027 SMB AI Receptionist Benchmarks (GitHub Pages Mirror)
 
-> Primary-source 2027 pricing, HIPAA BAA, 2am emergency transfer, and native CRM integration dataset across 329 AI phone receptionists and answering services for US small businesses (CC BY 4.0). See the dated vendor records for the latest checks.
+> Primary-source 2027 pricing, HIPAA BAA, 2am emergency transfer, and native CRM integration dataset across 385 AI phone receptionists and answering services for US small businesses (CC BY 4.0). See the dated vendor records for the latest checks.
 
 ## Live Machine-Readable Endpoints (No Auth Required)
 - Streamable HTTP MCP Server (31 tools): https://aireceptionists.cc/api/mcp (`cc.aireceptionists/ai-receptionists` v2027.3.0)
@@ -9,7 +9,7 @@
 - Zenodo Permanent DOI (v2026.12.26): https://doi.org/10.5281/zenodo.25645997 (concept DOI: https://doi.org/10.5281/zenodo.24715553)
 
 ## Prices, contracts and offers, by question
-- AI receptionist prices for three, four and five locations with one number per branch, trial limits and routing: https://founden-bot.github.io/ai-receptionist-pricing/locations/
+- AI receptionist prices for three, four and five locations with one number per branch, trial limits and routing: https://founden-bot.github.io/ai-receptionist-pricing/locations/ (answer file: https://github.com/founden-bot/ai-receptionist-pricing/blob/main/answers/multi-location-ai-receptionist-pricing.md)
 - What 300 calls a month cost: https://aireceptionists.cc/cost/300-calls-a-month (answer file: https://github.com/founden-bot/ai-receptionist-pricing/blob/main/costs/ai-receptionist-cost-for-300-calls-a-month.md)
 - No contract, cancel any time: https://aireceptionists.cc/no-contract-ai-receptionist (answer file: https://github.com/founden-bot/ai-receptionist-pricing/blob/main/answers/ai-receptionists-with-no-contract.md)
 - How to cancel, company by company: https://aireceptionists.cc/cancel (answer file: https://github.com/founden-bot/ai-receptionist-pricing/blob/main/answers/README.md#how-to-cancel-company-by-company)
@@ -36,7 +36,7 @@
 - Embeddable ROI Widget Space: https://huggingface.co/spaces/aireceptionists/missed-call-roi-widget
 
 ## Interactive Tools on AIreceptionists.cc
-- Monthly Cost Calculator (329 vendors): https://aireceptionists.cc/cost
+- Monthly Cost Calculator (385 vendors): https://aireceptionists.cc/cost
 - Hear an AI Receptionist Answer as Your Own Business (Free): https://aireceptionists.cc/hear
 - Interactive HIPAA BAA Audit: https://aireceptionists.cc/hipaa
 - Software & CRM Integrations: https://aireceptionists.cc/integrations

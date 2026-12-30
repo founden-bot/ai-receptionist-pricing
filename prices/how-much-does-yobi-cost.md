@@ -8,21 +8,29 @@ What 300 calls a month cost at Yobi cannot be worked out from its pages. The 5 t
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Dentrix, Open Dental, HubSpot, Salesforce |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $154 | HubSpot, Salesforce, Zoho CRM |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $310 | Dentrix, Open Dental, HubSpot, Salesforce |
 | [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | HubSpot, Dentrix, Eaglesoft, Zoho CRM |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Dentrix, Eaglesoft, Open Dental, Zoho CRM |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Dentrix, Eaglesoft, Open Dental, HubSpot |
 
 ## More about Yobi
 
+### What is Yobi?
+
+Yobi sells an AI receptionist that answers and books for small businesses such as dental practices. Yobi sells an AI agent platform for small businesses, led in its marketing by dental practices. Its AI receptionist, Kate, answers calls and books into the practice's schedule, alongside ad, social and website agents; pricing is set per proposal by monthly call volume.
+
+### Is Yobi legit, and is it any good?
+
+The company behind Yobi is YiB Inc. It is based in San Francisco, United States. Its app has 4.9 of 5 from 32 ratings on Apple's App Store. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website.
+
 ### What do customers say about Yobi?
 
-Its app has 4.9 of 5 from 32 ratings on Apple's App Store. The reviews are of the whole app, not of its AI receptionist alone.
+Its app has 4.9 of 5 from 32 ratings on Apple's App Store. The app's reviews are of the whole app, not of its AI receptionist alone.
 
 ### Does Yobi have a free trial?
 
-The pages of Yobi we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Yobi we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call Yobi's AI receptionist before I buy?
 
@@ -42,7 +50,7 @@ Yobi names 5 trades on its own pages: dental offices, home service businesses, l
 
 ### What are the alternatives to Yobi?
 
-255 other AI receptionists and answering services serve the same trades or any small business. Yobi alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+305 other AI receptionists and answering services serve the same trades or any small business. Yobi alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

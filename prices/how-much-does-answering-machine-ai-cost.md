@@ -31,9 +31,17 @@ The 2 that serve the most of the same trades and connect to the most of the same
 
 ## More about Answering Machine
 
+### What is Answering Machine?
+
+Answering Machine is an AI receptionist that answers small business calls and sends you a summary. Answering Machine is an AI phone receptionist for small businesses. It learns the business from its website, answers every inbound call, collects caller details and sends the owner a summary and transcript, and can transfer important calls to the owner or a team member. It sells one plan with unlimited answered minutes under a fair use policy.
+
 ### How much does Answering Machine cost a year?
 
 Answering Machine's lowest published plan, Answering Machine, is $39.99 a month, or $479.88 a year. With annual billing it is $29.99 a month, or $359.88 a year. For 300 calls a month of 3 minutes each, Answering Machine costs $39.99 a month, or $479.88 for twelve months at the same usage before extras. Prices from tryansweringmachine.com, read Dec 27, 2026. Renewal prices can change.
+
+### Is Answering Machine legit, and is it any good?
+
+Its app has 4.4 of 5 from 27 ratings on Apple's App Store. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. You can try it for 7 days before you pay.
 
 ### What do customers say about Answering Machine?
 
@@ -41,11 +49,11 @@ Its app has 4.4 of 5 from 27 ratings on Apple's App Store. Of the 13 written App
 
 ### Is Answering Machine cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Answering Machine that costs least at that volume comes to $39.99 a month on its published prices. Of the 92 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 2 cost less (the lowest, Caddy, $19.99) 1 the same, and 89 cost more. Across every kind of product for the same trades, 2 of 141 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Answering Machine that costs least at that volume comes to $39.99 a month on its published prices. Of the 93 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 2 cost less (the lowest, Caddy, $19.99) 1 the same, and 90 cost more. Across every kind of product for the same trades, 2 of 154 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai/alternatives).
 
 ### Is Answering Machine or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Answering Machine costs less: $39.99 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Answering Machine, side by side](https://aireceptionists.cc/compare/agentzap-vs-answering-machine-ai).
+At 300 calls a month of about 3 minutes, Answering Machine costs less: $39.99 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 30, 2026). At another volume the order can change. [AgentZap vs Answering Machine, side by side](https://aireceptionists.cc/compare/agentzap-vs-answering-machine-ai).
 
 ### Is Answering Machine or Aira cheaper?
 
@@ -53,7 +61,7 @@ At 300 calls a month of about 3 minutes, Answering Machine costs less: $39.99 a 
 
 ### Does Answering Machine have a free trial?
 
-Yes: Answering Machine states a 7-day free trial, and its plans then start at $39.99 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Answering Machine states a 7-day free trial, and its plans then start at $39.99 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call Answering Machine's AI receptionist before I buy?
 
@@ -69,7 +77,7 @@ Answering Machine names 4 trades on its own pages: medical practices, home servi
 
 ### What are the alternatives to Answering Machine?
 
-259 other AI receptionists and answering services serve the same trades or any small business. Answering Machine alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+310 other AI receptionists and answering services serve the same trades or any small business. Answering Machine alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

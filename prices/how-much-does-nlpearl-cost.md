@@ -30,12 +30,16 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Zoho CRM, Pipedrive, GoHighLevel |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | GoHighLevel, Zoho CRM, Pipedrive, Keap |
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $146 | GoHighLevel, Zoho CRM, Pipedrive, Slack |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Shopify, GoHighLevel, Pipedrive, Zoho CRM |
+| [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $154 | Zoho CRM, Pipedrive, Shopify |
 | [Bigly Sales](https://aireceptionists.cc/receptionists/bigly-sales) | $179 | GoHighLevel, Pipedrive, Zoho CRM, Keap |
 
 ## More about NLPearl
+
+### What is NLPearl?
+
+NLPearl sells a platform for building AI agents that handle calls and texts for businesses. NLPearl sells Pearl AI voice and text agents as a metered platform with an API, and a self-serve subscription from $50 a month. Its pages aim at hospitality, retail, debt management, insurance and call centres, and name a list of CRMs and tools it connects to.
 
 ### How much does NLPearl cost a year?
 
@@ -43,11 +47,11 @@ NLPearl's lowest published plan, Starter, is $50 a month, or $600 a year. For 30
 
 ### Is NLPearl cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of NLPearl that costs least at that volume comes to $187.16 a month on its published prices. Of the 15 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 11 cost less (the lowest, Retell AI, $63) and 4 cost more. Across every kind of product for the same trades, 50 of 123 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than NLPearl](https://aireceptionists.cc/receptionists/nlpearl/alternatives).
+At 300 calls a month of about 3 minutes, the plan of NLPearl that costs least at that volume comes to $187.16 a month on its published prices. Of the 16 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 12 cost less (the lowest, Telnyx AI, $45) and 4 cost more. Across every kind of product for the same trades, 51 of 136 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than NLPearl](https://aireceptionists.cc/receptionists/nlpearl/alternatives).
 
 ### Is NLPearl or Bland AI cheaper?
 
-At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $187.16 for NLPearl, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Bland AI vs NLPearl, side by side](https://aireceptionists.cc/compare/bland-ai-vs-nlpearl).
+At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $187.16 for NLPearl, on their published prices (read Dec 27, 2026 and Dec 30, 2026). At another volume the order can change. [Bland AI vs NLPearl, side by side](https://aireceptionists.cc/compare/bland-ai-vs-nlpearl).
 
 ### Is NLPearl or Callers AI cheaper?
 
@@ -55,7 +59,7 @@ At 300 calls a month of about 3 minutes, Callers AI costs less: $144 a month aga
 
 ### Does NLPearl have a free trial?
 
-The pages of NLPearl we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of NLPearl we read do not mention a free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is NLPearl HIPAA compliant?
 
@@ -71,7 +75,7 @@ NLPearl names one trade on its own pages: insurance agencies. It also sells to a
 
 ### What are the alternatives to NLPearl?
 
-186 other AI receptionists and answering services serve the same trades or any small business. NLPearl alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+229 other AI receptionists and answering services serve the same trades or any small business. NLPearl alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

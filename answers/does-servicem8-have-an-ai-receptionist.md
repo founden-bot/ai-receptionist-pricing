@@ -24,13 +24,13 @@ This counts only an AI that answers the business's calls and talks with the call
 
 | Receptionist | 100 calls | 300 calls | 600 calls |
 | --- | ---: | ---: | ---: |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | $90 | $90 |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $99 | $99 | $99 |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | $149 | $299 |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $67 | $199 | $399 |
 | [Leadlock](https://aireceptionists.cc/receptionists/leadlock) | $151 | $259 | $421 |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $100 | $298 | $595 |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $299 | $299 | $299 |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $165 | $310 | $535 |
 | [Call Crew](https://aireceptionists.cc/receptionists/call-crew) | $497 | $497 | $497 |
 
 A bill is the plan plus the extra minutes or calls it would charge, at 3 minutes a call, on the cheapest plan for that month. Taxes and setup fees are not in it. Nobody pays for a place: the order is the bill. All of them, in their own words: [AI receptionists that work with ServiceM8](ai-receptionist-that-works-with-servicem8.md).

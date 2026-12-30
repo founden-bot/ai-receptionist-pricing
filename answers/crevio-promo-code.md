@@ -1,6 +1,6 @@
 # Does Crevio have a promo code or a discount? (December 2026)
 
-Yes. These were the offers available on December 28, 2026.
+Yes. These were the offers available on December 30, 2026.
 
 20% off for 3 months. [See the discount and terms](https://aireceptionists.cc/deals#deal-vendor-crevio).
 

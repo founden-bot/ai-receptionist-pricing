@@ -24,7 +24,7 @@ Die günstigsten in unserem Vergleich. Preise im Monat ohne MwSt., 2 Minuten je 
 | [Famulor](https://aireceptionists.cc/de/anbieter/famulor) | 30 € | 81 € | 129 € | 800 Credits zum Start, ohne Kreditkarte |
 | [IONOS](https://aireceptionists.cc/de/anbieter/ionos) | 58 € | 83 € | 83 € | 1 Monat kostenlos |
 | [Placetel AI](https://aireceptionists.cc/de/anbieter/placetel) | 88 € | 88 € | 158 € | 30 Tage mit 50 Freiminuten, ohne Zahlungsdaten |
-| Allo | 90 € | 90 € | 90 € | 3 Tage kostenlos |
+| [EchoCall](https://aireceptionists.cc/de/anbieter/echocall) | 36 € | 108 € | 180 € | 30 Minuten, 14 Tage gültig, ohne Kreditkarte |
 
 - **telli passt, wenn** Sie sehr viele Anrufe führen, auch ausgehende, und sich für zwei Jahre festlegen können.
 - **Nehmen Sie einen anderen, wenn** Sie Anrufe annehmen lassen wollen und monatlich kündigen möchten.

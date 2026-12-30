@@ -1,6 +1,6 @@
 # How much does Thread cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Thread is AI phone answering built into practice or business software. The AI receptionist requires a separate quote on top of the base plan. Billed on top: Its phone agent costs $15 a month per managed customer on top of AI Pro at $34, so $49 for each customer you look after. Read on getthread.com, Dec 27, 2026.
+**Short answer.** Thread is AI phone answering built into practice or business software. The AI receptionist requires a separate quote on top of the base plan. Billed on top: Its phone agent costs $15 a month per managed customer on top of AI Pro at $34, so $49 for each customer you look after. Read on getthread.com, Dec 30, 2026.
 
 ## Closest ones with a price you can work out
 
@@ -16,9 +16,13 @@ What 300 calls a month cost at Thread cannot be worked out from its pages. The 5
 
 ## More about Thread
 
+### What is Thread?
+
+Thread is a service desk for IT providers, with AI that answers client calls and messages. Thread is an AI service desk for managed service providers (MSPs). Its AI agents answer client requests in Teams, Slack, email, chat, SMS and phone, resolve routine ones, and write each conversation into the MSP's PSA ticketing system such as ConnectWise, Autotask or HaloPSA.
+
 ### Does Thread have a free trial?
 
-The pages of Thread we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Thread we read do not mention a free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Thread HIPAA compliant?
 
@@ -34,7 +38,7 @@ Thread names one trade on its own pages: IT companies and MSPs.
 
 ### What are the alternatives to Thread?
 
-182 other AI receptionists and answering services serve the same trades. Thread alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+225 other AI receptionists and answering services serve the same trades. Thread alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

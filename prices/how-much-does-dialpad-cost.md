@@ -1,6 +1,6 @@
 # How much does Dialpad cost? Every published plan (December 2026)
 
-**Short answer.** Dialpad is a business phone system with an AI receptionist add-on. The AI receptionist requires a separate quote on top of the base plan. Read on dialpad.com, Dec 27, 2026.
+**Short answer.** Dialpad is a business phone system with an AI receptionist add-on. The AI receptionist requires a separate quote on top of the base plan. Read on dialpad.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Base phone plan: Dialpad Connect Pro (the phone or software plan it needs) | $30 | Per user; key CRM integrations, 24/7 support, multi-office | Not stated |
 | Dialpad AI Agents (the AI receptionist) | On request | Not stated | Not stated |
 
-Prices read on [its own page](https://www.dialpad.com/pricing/), 2026-12-27.
+Prices read on [its own page](https://www.dialpad.com/pricing/), 2026-12-30.
 
 ## What costs more
 
@@ -22,21 +22,29 @@ What 300 calls a month cost at Dialpad cannot be worked out from its pages. The 
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | athenahealth, Google Calendar, HubSpot, Salesforce |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, HubSpot, Zapier, Salesforce |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Google Calendar, Zoho CRM, Zapier, athenahealth |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $310 | athenahealth, Google Calendar, HubSpot, Salesforce |
 | [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $349 | Google Calendar, Zapier, HubSpot, Salesforce |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Google Calendar, athenahealth, HubSpot, Salesforce |
 
 ## More about Dialpad
 
+### What is Dialpad?
+
+Dialpad is a business phone system whose AI agents can answer, route and schedule calls. Business phone platform whose Dialpad AI Agents act as an AI receptionist (answer, route, schedule, hand off) but are sold on a custom, sales-quoted credit pool on top of per-seat phone plans.
+
 ### Does Dialpad have an AI receptionist?
 
 Yes: Dialpad AI Agents. Its AI Agents answer, schedule and hand off calls. You buy a pool of credits, and a call counts when the AI finds an answer or does something. Price: quoted by its sales team, on top of a phone plan. [The same answer for 151 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
+### Is Dialpad legit, and is it any good?
+
+It is based in San Ramon, California, United States. It has 4.1 of 5 from 3,294 Trustpilot reviews of Dialpad. Its app has 4.6 of 5 from 4,578 ratings on Apple's App Store. You can try it for 14 days before you pay.
+
 ### What do customers say about Dialpad?
 
-Its app has 4.6 of 5 from 4,578 ratings on Apple's App Store. Of the 80 written App Store reviews we read (Dec 2024 to Dec 2026), the praise that comes back: work calls and messages can be handled from mobile (3); service works reliably, without errors (3); it is easy to use (3). The complaints that come back: app glitches or lags, sometimes after updates (17); support is hard to reach or leaves problems unsolved (16); calls fail to connect or drop mid-conversation (9). The reviews are of the whole app, not of its AI receptionist alone.
+It has 4.1 of 5 from 3,294 reviews on Trustpilot (Dec 30, 2026). They are about all of Dialpad, not its AI receptionist alone. Its app has 4.6 of 5 from 4,578 ratings on Apple's App Store. Of the 80 written App Store reviews we read (Dec 2024 to Dec 2026), the praise that comes back: work calls and messages can be handled from mobile (3); service works reliably, without errors (3); it is easy to use (3). The complaints that come back: app glitches or lags, sometimes after updates (17); support is hard to reach or leaves problems unsolved (16); calls fail to connect or drop mid-conversation (9). The app's reviews are of the whole app, not of its AI receptionist alone.
 
 ### Does Dialpad have a promo code or discount?
 
@@ -44,7 +52,7 @@ We found no public promo code on Dialpad's own pages. It has two programs instea
 
 ### Does Dialpad have a free trial?
 
-Yes: Dialpad states a 14-day free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Dialpad states a 14-day free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Dialpad HIPAA compliant?
 
@@ -64,7 +72,7 @@ Dialpad names 12 trades on its own pages: dental offices, medical practices, HVA
 
 ### What are the alternatives to Dialpad?
 
-294 other AI receptionists and answering services serve the same trades or any small business. Dialpad alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+347 other AI receptionists and answering services serve the same trades or any small business. Dialpad alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -16,9 +16,21 @@ What 300 calls a month cost at Andi by Anima cannot be worked out from its pages
 
 ## More about Andi by Anima
 
+### What is Andi by Anima?
+
+Andi by Anima is an AI receptionist that takes patient calls for GP practices in the UK. Andi is an AI receptionist from Anima Health, a London company, for GP practices in the UK. It takes patients' calls, gathers what they need, and passes structured requests to the practice's team.
+
+### Is Andi by Anima legit, and is it any good?
+
+It is based in London, United Kingdom. It has 4.7 of 5 from 3,826 Trustpilot reviews of Anima.
+
+### What do customers say about Andi by Anima?
+
+It has 4.7 of 5 from 3,826 reviews on Trustpilot (Dec 30, 2026). They are about all of Anima, not its AI receptionist alone.
+
 ### Does Andi by Anima have a free trial?
 
-The pages of Andi by Anima we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Andi by Anima we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Andi by Anima HIPAA compliant?
 
@@ -30,7 +42,7 @@ Andi by Anima names one trade on its own pages: medical practices.
 
 ### What are the alternatives to Andi by Anima?
 
-216 other AI receptionists and answering services serve the same trades. Andi by Anima alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+263 other AI receptionists and answering services serve the same trades. Andi by Anima alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

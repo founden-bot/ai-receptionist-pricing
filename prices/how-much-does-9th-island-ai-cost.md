@@ -1,6 +1,6 @@
 # How much does 9th Island AI (Nova) cost? Every published plan (December 2026)
 
-**Short answer.** 9th Island AI (Nova) is an AI receptionist. Its lowest published plan is $500 a month. Read on 9thislandai.com, Dec 27, 2026.
+**Short answer.** 9th Island AI (Nova) is an AI receptionist. Its lowest published plan is $500 a month. Read on 9thislandai.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Full Replacement | $1,000 | Not stated | Not stated |
 | Custom Integration | $2,500 | One-time setup $5,000+ for Custom Integration | Not stated |
 
-Prices read on [its own page](https://9thislandai.com/pricing), 2026-12-27.
+Prices read on [its own page](https://9thislandai.com/pricing), 2026-12-30.
 
 ## What costs more
 
@@ -33,13 +33,21 @@ What 300 calls a month cost at 9th Island AI (Nova) cannot be worked out from it
 
 ## More about 9th Island AI (Nova)
 
+### What is 9th Island AI (Nova)?
+
+9th Island AI (Nova) is an AI receptionist that answers calls for healthcare practices and law firms. 9th Island AI sells Nova, an AI front desk and receptionist for healthcare practices (chiropractic, dental, physical therapy, med spa) and law firms that answers 24/7, books into the practice calendar and follows up by text and email, on flat monthly plans with a one-time setup fee.
+
 ### How much does 9th Island AI (Nova) cost a year?
 
-9th Island AI (Nova)'s lowest published plan, Staff Augmentation, is $500 a month, or $6,000 a year. Prices from 9thislandai.com, read Dec 27, 2026. Renewal prices can change.
+9th Island AI (Nova)'s lowest published plan, Staff Augmentation, is $500 a month, or $6,000 a year. Prices from 9thislandai.com, read Dec 30, 2026. Renewal prices can change.
+
+### Is 9th Island AI (Nova) legit, and is it any good?
+
+It is based in Hawaii, US. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call. You can try it for 30 days before you pay.
 
 ### Does 9th Island AI (Nova) have a free trial?
 
-Yes: 9th Island AI (Nova) states a 30-day free trial, and its plans then start at $500 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+9th Island AI (Nova) states a 30-day free trial, and its plans then start at $500 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is 9th Island AI (Nova) HIPAA compliant?
 
@@ -59,7 +67,7 @@ Yes: 9th Island AI (Nova) states a 30-day free trial, and its plans then start a
 
 ### What are the alternatives to 9th Island AI (Nova)?
 
-248 other AI receptionists and answering services serve the same trades. 9th Island AI (Nova) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+298 other AI receptionists and answering services serve the same trades. 9th Island AI (Nova) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

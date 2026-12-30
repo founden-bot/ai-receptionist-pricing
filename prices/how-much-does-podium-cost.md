@@ -8,21 +8,29 @@ What 300 calls a month cost at Podium cannot be worked out from its pages. The 5
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | athenahealth, ServiceTitan |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Housecall Pro |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Housecall Pro, athenahealth |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $310 | athenahealth, ServiceTitan |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | athenahealth, Housecall Pro |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | athenahealth, Zenoti, Housecall Pro, FieldEdge |
 
 ## More about Podium
 
+### What is Podium?
+
+Podium is messaging software for local businesses whose AI answers and books by text, chat and phone. Podium is a US lead-conversion and messaging platform for local businesses (auto, home services, retail, aesthetics) whose AI Employee answers and books across text, chat and phone; it also sells a med spa EMR.
+
 ### Does Podium have an AI receptionist?
 
 Yes: AI Employee. It answers and books by phone, text and chat for local businesses. Price: quoted by its sales team, as an add-on to any plan. [The same answer for 151 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
+### Is Podium legit, and is it any good?
+
+It is based in Lehi, Utah, United States. It has 4.2 of 5 from 527 Capterra reviews of Podium. Its app has 4.7 of 5 from 32,326 ratings on Apple's App Store. The first term is 12 months and renews for as long again, unless your order form says otherwise.
+
 ### What do customers say about Podium?
 
-Its app has 4.7 of 5 from 32,326 ratings on Apple's App Store. Of the 49 written App Store reviews we read (Jan 2025 to Nov 2026), the praise that comes back: helps the business keep in touch with customers (6); easy to use (5); helps with collecting and managing customer reviews (4). The complaints that come back: glitches, outages or unreliable functions disrupt work (6); support is unhelpful or does not respond (6); aI replies confuse, mislead or annoy customers (4). The reviews are of the whole app, not of its AI receptionist alone.
+It has 4.2 of 5 from 527 reviews on Capterra and 4.1 of 5 from 415 reviews on Trustpilot (Dec 30, 2026). They are about all of Podium, not its AI receptionist alone. Its app has 4.7 of 5 from 32,326 ratings on Apple's App Store. Of the 49 written App Store reviews we read (Jan 2025 to Nov 2026), the praise that comes back: helps the business keep in touch with customers (6); easy to use (5); helps with collecting and managing customer reviews (4). The complaints that come back: glitches, outages or unreliable functions disrupt work (6); support is unhelpful or does not respond (6); AI replies confuse, mislead or annoy customers (4). The app's reviews are of the whole app, not of its AI receptionist alone.
 
 ### Can I cancel Podium?
 
@@ -30,7 +38,7 @@ The first term is 12 months and renews for as long again, unless your order form
 
 ### Does Podium have a free trial?
 
-The pages of Podium we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Podium we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Podium HIPAA compliant?
 
@@ -50,7 +58,7 @@ Podium names 5 trades on its own pages: dental offices, medical practices, med s
 
 ### What are the alternatives to Podium?
 
-262 other AI receptionists and answering services serve the same trades or any small business. Podium alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+312 other AI receptionists and answering services serve the same trades or any small business. Podium alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

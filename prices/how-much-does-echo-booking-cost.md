@@ -16,9 +16,17 @@ What 300 calls a month cost at Echo Booking cannot be worked out from its pages.
 
 ## More about Echo Booking
 
+### What is Echo Booking?
+
+Echo Booking is an AI receptionist that answers and books for medical, radiology and dental practices. Echo Booking is an AI receptionist for medical, radiology, and dental practices, built by Echo Health Solutions. It answers calls, texts, email, chat and web forms 24/7 in 70+ languages, and books visits under the practice's own scheduling rules into a connected EHR where one exists.
+
+### Is Echo Booking legit, and is it any good?
+
+It is based in Greenbrae, United States. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Does Echo Booking have a free trial?
 
-The pages of Echo Booking we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Echo Booking we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear Echo Booking before I buy?
 
@@ -38,7 +46,7 @@ Echo Booking names 5 trades on its own pages: dental offices, medical practices,
 
 ### What are the alternatives to Echo Booking?
 
-232 other AI receptionists and answering services serve the same trades. Echo Booking alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+280 other AI receptionists and answering services serve the same trades. Echo Booking alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

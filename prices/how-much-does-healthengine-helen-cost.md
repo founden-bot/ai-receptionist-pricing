@@ -12,13 +12,25 @@ What 300 calls a month cost at Helen by HealthEngine cannot be worked out from i
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | None of the same |
 | [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $69 | None of the same |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | None of the same |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | None of the same |
+| [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | None of the same |
 
 ## More about Helen by HealthEngine
 
+### What is Helen by HealthEngine?
+
+Helen by HealthEngine is an AI that answers clinic calls around the clock and books appointments. Helen is an AI receptionist from HealthEngine, the Australian healthcare booking platform, built for general practices and sold to clinics. It answers patient calls around the clock, books, reschedules and cancels appointments in the clinic's practice software, and passes other calls to the front desk with the caller's context.
+
+### Is Helen by HealthEngine legit, and is it any good?
+
+It has 3.3 of 5 from 184 Trustpilot reviews of HealthEngine.
+
+### What do customers say about Helen by HealthEngine?
+
+It has 3.3 of 5 from 184 reviews on Trustpilot (Dec 30, 2026). They are about all of HealthEngine, not its AI receptionist alone.
+
 ### Does Helen by HealthEngine have a free trial?
 
-The pages of Helen by HealthEngine we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Helen by HealthEngine we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Helen by HealthEngine HIPAA compliant?
 
@@ -34,7 +46,7 @@ Helen by HealthEngine names 2 trades on its own pages: dental offices and medica
 
 ### What are the alternatives to Helen by HealthEngine?
 
-230 other AI receptionists and answering services serve the same trades. Helen by HealthEngine alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+278 other AI receptionists and answering services serve the same trades. Helen by HealthEngine alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

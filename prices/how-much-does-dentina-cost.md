@@ -31,13 +31,21 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | None of the same |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | None of the same |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Dentrix, Open Dental, Curve Dental |
+| [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $69 | None of the same |
 
 ## More about Dentina
+
+### What is Dentina?
+
+Dentina is an AI receptionist for dental offices that answers calls and texts patients back. Dentina is an AI dental receptionist built by a dentist that answers inbound calls, texts back, and makes recall/confirmation calls, with published per-location pricing.
 
 ### How much does Dentina cost a year?
 
 Dentina's lowest published plan, Standard (Inbound), is $299 a month on an annual plan, or $3,588 a year. For 300 calls a month of 3 minutes each, Standard (Inbound) costs $299 a month, or $3,588 for twelve months at the same usage. Prices from dentina.ai, read Dec 27, 2026. Renewal prices can change.
+
+### Is Dentina legit, and is it any good?
+
+It is based in Los Angeles, California (footer: 'Made in Los Angeles'), United States. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call. You can try it for 30 days before you pay.
 
 ### Has Dentina raised its prices?
 
@@ -45,19 +53,19 @@ No. Its lowest price is $299 a month, as on 3 dated copies of its pricing page f
 
 ### Is Dentina cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Dentina that costs least at that volume comes to $299 a month on its published prices. Of the 84 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 52 cost less (the lowest, Caddy, $19.99) 3 the same, and 29 cost more. Across every kind of product for the same trades, 80 of 128 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Dentina](https://aireceptionists.cc/receptionists/dentina/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Dentina that costs least at that volume comes to $299 a month on its published prices. Of the 86 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 54 cost less (the lowest, Caddy, $19.99) 3 the same, and 29 cost more. Across every kind of product for the same trades, 81 of 141 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Dentina](https://aireceptionists.cc/receptionists/dentina/alternatives).
 
 ### Is Dentina or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Dentina costs less: $299 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Dentina, side by side](https://aireceptionists.cc/compare/agentzap-vs-dentina).
+At 300 calls a month of about 3 minutes, Dentina costs less: $299 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 30, 2026). At another volume the order can change. [AgentZap vs Dentina, side by side](https://aireceptionists.cc/compare/agentzap-vs-dentina).
 
 ### Is Dentina or AI Phone 360 cheaper?
 
-At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266.24 a month against $299 for Dentina, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AI Phone 360 vs Dentina, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-dentina).
+At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266.24 a month against $299 for Dentina, on their published prices (read Dec 27, 2026 and Dec 30, 2026). At another volume the order can change. [AI Phone 360 vs Dentina, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-dentina).
 
 ### Does Dentina have a free trial?
 
-Yes: Dentina states a 30-day free trial, and its plans then start at $299 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Dentina states a 30-day free trial, and its plans then start at $299 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call Dentina's AI receptionist before I buy?
 
@@ -81,7 +89,7 @@ Dentina names one trade on its own pages: dental offices.
 
 ### What are the alternatives to Dentina?
 
-211 other AI receptionists and answering services serve the same trades. Dentina alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+257 other AI receptionists and answering services serve the same trades. Dentina alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

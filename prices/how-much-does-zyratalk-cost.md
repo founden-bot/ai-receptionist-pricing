@@ -16,13 +16,25 @@ What 300 calls a month cost at ZyraTalk cannot be worked out from its pages. The
 
 ## More about ZyraTalk
 
+### What is ZyraTalk?
+
+ZyraTalk is an AI that answers calls and chats for home service businesses and law firms. ZyraTalk, sold as ZyraTalk by EverPro and operated by Joblyt LLC, is an AI customer communications product for home-service businesses and law firms. It answers inbound calls and chats around the clock, qualifies the caller, books or logs jobs into field service software, and places outbound calls and texts about open estimates and unpaid invoices.
+
+### Is ZyraTalk legit, and is it any good?
+
+It is based in Phoenix, United States. It has 4.7 of 5 from 17 Capterra reviews. The first contract runs two months, then goes on month by month.
+
+### What do customers say about ZyraTalk?
+
+It has 4.7 of 5 from 17 reviews on Capterra (Dec 30, 2026).
+
 ### Can I cancel ZyraTalk?
 
 The first contract runs two months, then goes on month by month. To stop the monthly charge, write to ZyraTalk at least 15 days before the next billing date.
 
 ### Does ZyraTalk have a free trial?
 
-The pages of ZyraTalk we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of ZyraTalk we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is ZyraTalk HIPAA compliant?
 
@@ -38,7 +50,7 @@ ZyraTalk names 9 trades on its own pages: HVAC contractors, plumbers, electricia
 
 ### What are the alternatives to ZyraTalk?
 
-226 other AI receptionists and answering services serve the same trades. ZyraTalk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+273 other AI receptionists and answering services serve the same trades. ZyraTalk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

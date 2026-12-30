@@ -16,9 +16,17 @@ What 300 calls a month cost at AutoRev cannot be worked out from its pages. The 
 
 ## More about AutoRev
 
+### What is AutoRev?
+
+AutoRev is an AI that answers calls and books jobs for HVAC, plumbing, roofing and similar firms. AutoRev is an AI coworker for home and field service businesses such as HVAC, plumbing and roofing. It answers calls, texts and web chat, books jobs into the company's calendar or field-service software, and follows up on estimates.
+
+### Is AutoRev legit, and is it any good?
+
+It is based in Miami, United States. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call. You can try it for 14 days before you pay.
+
 ### Does AutoRev have a free trial?
 
-Yes: AutoRev states a 14-day free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+AutoRev states a 14-day free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear AutoRev before I buy?
 
@@ -38,7 +46,7 @@ AutoRev names 22 trades on its own pages: dental offices, med spas, HVAC contrac
 
 ### What are the alternatives to AutoRev?
 
-268 other AI receptionists and answering services serve the same trades. AutoRev alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+318 other AI receptionists and answering services serve the same trades. AutoRev alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

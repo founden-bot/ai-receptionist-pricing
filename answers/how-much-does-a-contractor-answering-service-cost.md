@@ -1,11 +1,12 @@
-# How much does a contractor answering service cost? (December 2026)
+# How much does a contractor answering service cost? (Invalid Date)
 
-**Short answer.** With people answering, $456 to $1,770 a month for 100 calls of 3 minutes. The lowest of those that name contractors and remodelers is [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service), at $456. What an AI receptionist costs for the same work: [the ones for contractors and remodelers](best-ai-receptionist-for-contractors.md).
+**Short answer.** With people answering, $353 to $1,770 a month for 100 calls of 3 minutes. The lowest of those that name contractors and remodelers is [AnswerHero](https://aireceptionists.cc/receptionists/answerhero), at $353. What an AI receptionist costs for the same work: [the ones for contractors and remodelers](best-ai-receptionist-for-contractors.md).
 
 ## Services that name contractors and remodelers: 100 calls of 3 minutes a month
 
 | Service | Minutes on the invoice | The month |
 | --- | ---: | ---: |
+| [AnswerHero](https://aireceptionists.cc/receptionists/answerhero) | 305 | $353 |
 | [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) | 350 | $456 |
 | [PATLive](https://aireceptionists.cc/receptionists/patlive) | 305 | $488 |
 | [Signius Communications](https://aireceptionists.cc/receptionists/signius) | 400 | $499 |
@@ -17,6 +18,6 @@
 
 Ask whether it takes what an estimate needs (the address, the work, when it should start) or only a name and a number, and whether it books the site visit.
 
-Read on December 25, 2026. More: [aireceptionists.cc/for/contractors](https://aireceptionists.cc/for/contractors).
+Read on Invalid Date. More: [aireceptionists.cc/for/contractors](https://aireceptionists.cc/for/contractors).
 
 License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

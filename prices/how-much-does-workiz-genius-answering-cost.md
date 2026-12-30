@@ -16,13 +16,21 @@ What 300 calls a month cost at Workiz Genius Answering cannot be worked out from
 
 ## More about Workiz Genius Answering
 
+### What is Workiz Genius Answering?
+
+Workiz Genius Answering is an add-on to Workiz job software, with AI that answers calls and books jobs. AI answering add-on inside Workiz field-service software that answers calls, emails and texts for Workiz customers and books, reschedules and dispatches jobs in Workiz.
+
 ### Does Workiz have an AI receptionist?
 
 Yes: Genius Answering. It answers calls, emails and texts and books, moves and dispatches jobs in Workiz. Price: quoted by its sales team, on top of a Workiz plan. [The same answer for 151 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
+### Is Workiz Genius Answering legit, and is it any good?
+
+It is based in San Diego, California, United States. It has 4.4 of 5 from 223 Capterra reviews of Workiz. Its app has 4.6 of 5 from 2,249 ratings on Apple's App Store and 2.6 of 5 from 430 ratings on Google Play. A plan renews every twelve months, unless you tell Workiz in writing at least 30 days before the term ends.
+
 ### What do customers say about Workiz Genius Answering?
 
-Its app has 4.6 of 5 from 2,249 ratings on Apple's App Store and 2.6 of 5 from 430 ratings on Google Play. Of the 24 written App Store reviews we read (Jan 2025 to Dec 2026), the praise that comes back: the app is easy to use (2). The complaints that come back: support does not respond or fix problems (8); cancelling is hard, and charges or contracts continue (7); price is high, with extra fees or add-ons (7). The reviews are of the whole app, not of its AI receptionist alone.
+It has 4.4 of 5 from 223 reviews on Capterra and 3.5 of 5 from 145 reviews on Trustpilot (Dec 30, 2026). They are about all of Workiz, not its AI receptionist alone. Its app has 4.6 of 5 from 2,249 ratings on Apple's App Store and 2.6 of 5 from 430 ratings on Google Play. Of the 24 written App Store reviews we read (Jan 2025 to Dec 2026), the praise that comes back: the app is easy to use (2). The complaints that come back: support does not respond or fix problems (8); cancelling is hard, and charges or contracts continue (7); price is high, with extra fees or add-ons (7). The app's reviews are of the whole app, not of its AI receptionist alone.
 
 ### Can I cancel Workiz Genius Answering?
 
@@ -34,7 +42,7 @@ Workiz says you add Genius Answering to your phone line in under five clicks.
 
 ### Does Workiz Genius Answering have a free trial?
 
-Workiz Genius Answering offers a free trial, but the pages we read do not state how long it runs. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Workiz Genius Answering offers a free trial, but the pages we read do not state how long it runs. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Workiz Genius Answering HIPAA compliant?
 
@@ -54,7 +62,7 @@ Workiz Genius Answering names 18 trades on its own pages: HVAC contractors, plum
 
 ### What are the alternatives to Workiz Genius Answering?
 
-214 other AI receptionists and answering services serve the same trades. Workiz Genius Answering alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+259 other AI receptionists and answering services serve the same trades. Workiz Genius Answering alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -9,16 +9,24 @@ What 300 calls a month cost at Sonant AI cannot be worked out from its pages. Th
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Calendly, Make, n8n |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | AgencyZoom, Calendly, EZLynx |
+| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Calendly, EZLynx, AgencyZoom |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | Applied Epic, AMS360, EZLynx, HawkSoft |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Calendly, HawkSoft, EZLynx, Applied Epic |
 | [SUPERAGENT AI](https://aireceptionists.cc/receptionists/superagent-ai) | $999 | AgencyZoom, HawkSoft, EZLynx, AMS360 |
 
 ## More about Sonant AI
 
+### What is Sonant AI?
+
+Sonant AI is an AI receptionist that answers calls for insurance agencies and books appointments. Sonant is an AI receptionist for insurance agencies that answers calls across offices, books producers' calendars and writes call records into the agency management system; pricing is quote-only.
+
+### Is Sonant AI legit, and is it any good?
+
+It is based in Miami, United States. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Does Sonant AI have a free trial?
 
-The pages of Sonant AI we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Sonant AI we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear Sonant AI before I buy?
 
@@ -38,7 +46,7 @@ Sonant AI names one trade on its own pages: insurance agencies.
 
 ### What are the alternatives to Sonant AI?
 
-186 other AI receptionists and answering services serve the same trades. Sonant AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+229 other AI receptionists and answering services serve the same trades. Sonant AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

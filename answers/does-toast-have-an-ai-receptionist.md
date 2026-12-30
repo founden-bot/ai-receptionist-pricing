@@ -8,7 +8,7 @@ This counts only an AI that answers the business's calls and talks with the call
 
 ## Others that connect to Toast
 
-20 others say on their own pages that they connect to Toast, 13 of them directly. The lowest bills on a plan that includes the connection:
+21 others say on their own pages that they connect to Toast, 14 of them directly. The lowest bills on a plan that includes the connection:
 
 | Receptionist | 100 calls | 300 calls | 600 calls |
 | --- | ---: | ---: | ---: |

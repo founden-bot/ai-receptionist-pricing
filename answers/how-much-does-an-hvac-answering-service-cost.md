@@ -1,16 +1,18 @@
-# How much does an HVAC answering service cost? (December 2026)
+# How much does an HVAC answering service cost? (Invalid Date)
 
-**Short answer.** With people answering, $420 to $1,770 a month for 100 calls of 3 minutes. The lowest of those that name HVAC contractors is [Go Answer](https://aireceptionists.cc/receptionists/go-answer), at $420. What an AI receptionist costs for the same work: [the ones for HVAC contractors](best-ai-receptionist-for-hvac.md).
+**Short answer.** With people answering, $353 to $1,770 a month for 100 calls of 3 minutes. The lowest of those that name HVAC contractors is [AnswerHero](https://aireceptionists.cc/receptionists/answerhero), at $353. What an AI receptionist costs for the same work: [the ones for HVAC contractors](best-ai-receptionist-for-hvac.md).
 
 ## Services that name HVAC contractors: 100 calls of 3 minutes a month
 
 | Service | Minutes on the invoice | The month |
 | --- | ---: | ---: |
 | [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) (messages only) | billed by the call | $224 |
+| [AnswerHero](https://aireceptionists.cc/receptionists/answerhero) | 305 | $353 |
 | [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | 350 | $420 |
 | [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) | 350 | $456 |
 | [PATLive](https://aireceptionists.cc/receptionists/patlive) | 305 | $488 |
 | [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) | 400 | $531 |
+| [Ambs Call Center](https://aireceptionists.cc/receptionists/ambs-call-center) | 375 | $533 |
 | [Davinci Virtual](https://aireceptionists.cc/receptionists/davinci-virtual) (weekdays, $95 setup) | 300 | $567 |
 | [AnswerFirst](https://aireceptionists.cc/receptionists/answerfirst) | 350 | $713 |
 | [Posh Virtual Receptionists](https://aireceptionists.cc/receptionists/posh) (may use AI too) | 400 | $828 |
@@ -23,6 +25,6 @@
 
 A person costs more per call than an AI, so decide which calls need one: a house without heat at night, or every call. Ask each service whether it books the job or only writes it down.
 
-Read on December 25, 2026. More: [aireceptionists.cc/for/hvac](https://aireceptionists.cc/for/hvac).
+Read on Invalid Date. More: [aireceptionists.cc/for/hvac](https://aireceptionists.cc/for/hvac).
 
 License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

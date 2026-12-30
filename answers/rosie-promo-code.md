@@ -1,6 +1,6 @@
 # Does Rosie have a promo code or a discount? (December 2026)
 
-Yes. These were the offers available on December 28, 2026.
+Yes. These were the offers available on December 30, 2026.
 
 50% off the first month (applied automatically at checkout). [See the discount and terms](https://aireceptionists.cc/deals#deal-vendor-rosie).
 

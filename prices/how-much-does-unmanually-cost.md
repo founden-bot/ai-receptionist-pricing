@@ -33,9 +33,17 @@ What 300 calls a month cost at Unmanually cannot be worked out from its pages. T
 
 ## More about Unmanually
 
+### What is Unmanually?
+
+Unmanually is an AI office manager for trade businesses that can answer calls and book jobs. Unmanually is an AI office manager that owners of trade and service businesses run by voice from their phone. On Growth and Scale it answers the business line around the clock and books jobs on the call, and it asks the owner before anything that spends money or can't be undone.
+
 ### How much does Unmanually cost a year?
 
 Unmanually's lowest published plan, Growth, is $99 a month, or $1,188 a year. With annual billing it is $79 a month, or $948 a year. Prices from unmanually.com, read Dec 28, 2026. Renewal prices can change.
+
+### Is Unmanually legit, and is it any good?
+
+It is based in Wilmington, United States. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call. You cancel at any time in the billing portal linked from your account.
 
 ### Can I cancel Unmanually?
 
@@ -47,7 +55,7 @@ Every paid plan comes with a setup call of about 30 minutes, in which its team c
 
 ### Does Unmanually have a free trial?
 
-The pages of Unmanually we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Unmanually we read do not mention a free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear Unmanually before I buy?
 
@@ -67,7 +75,7 @@ Unmanually names 32 trades on its own pages: dental offices, medical practices, 
 
 ### What are the alternatives to Unmanually?
 
-304 other AI receptionists and answering services serve the same trades or any small business. Unmanually alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+358 other AI receptionists and answering services serve the same trades or any small business. Unmanually alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

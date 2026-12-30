@@ -2,7 +2,7 @@
 
 **Short answer.** Yes: Zoom AI Receptionist. It greets callers, answers questions, books appointments and routes calls. The version for other phone systems is marked coming soon. Price: $0.30 a minute on top of a Zoom Phone plan.
 
-Read on [its own page](https://zoom.us/pricing/receptionist), December 21, 2026.
+Read on [its own page](https://zoom.us/pricing/receptionist), December 29, 2026.
 
 This counts only an AI that answers the business's calls and talks with the caller. A phone menu, voicemail transcripts, a text after a missed call or a website chatbot is not one.
 

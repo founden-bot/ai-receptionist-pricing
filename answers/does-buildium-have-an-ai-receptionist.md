@@ -8,7 +8,7 @@ This counts only an AI that answers the business's calls and talks with the call
 
 ## Others that connect to Buildium
 
-11 others say on their own pages that they connect to Buildium, 5 of them directly. The lowest bills on a plan that includes the connection:
+12 others say on their own pages that they connect to Buildium, 6 of them directly. The lowest bills on a plan that includes the connection:
 
 | Receptionist | 100 calls | 300 calls | 600 calls |
 | --- | ---: | ---: | ---: |

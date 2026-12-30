@@ -1,6 +1,6 @@
 # How much does Brook cost? Every published plan (December 2026)
 
-**Short answer.** Brook is an AI receptionist. Its lowest published plan is $199 a month. Billed on top: Its price page gives no limit on calls for any plan. Two locations cost 5% less, three 10%, four or more 15%. Read on iambrook.com, Dec 28, 2026.
+**Short answer.** Brook is an AI receptionist. Its lowest published plan is $199 a month. Billed on top: Its price page gives no limit on calls for any plan. Two locations cost 5% less, three 10%, four or more 15%. Read on iambrook.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | After Hours + Overflow | $345 | Not stated | Not stated |
 | AI Call Center | $650 | Not stated | Not stated |
 
-Prices read on [its own page](https://www.iambrook.com/pricing), 2026-12-28.
+Prices read on [its own page](https://www.iambrook.com/pricing), 2026-12-30.
 
 ## Closest ones with a price you can work out
 
@@ -26,13 +26,17 @@ What 300 calls a month cost at Brook cannot be worked out from its pages. The 5 
 
 ## More about Brook
 
+### What is Brook?
+
+Brook is an AI receptionist that books salon and spa appointments by voice, text or web chat. Brook is an AI receptionist for hair salons and spas, a product of Rozie AI. It books, changes and cancels guests' appointments by voice, text or web chat, and is sold by monthly subscription.
+
 ### How much does Brook cost a year?
 
-Brook's lowest published plan, After Hours, is $199 a month, or $2,388 a year. Prices from iambrook.com, read Dec 28, 2026. Renewal prices can change.
+Brook's lowest published plan, After Hours, is $199 a month, or $2,388 a year. Prices from iambrook.com, read Dec 30, 2026. Renewal prices can change.
 
 ### Does Brook have a free trial?
 
-Brook offers a free trial, but the pages we read do not state how long it runs. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Brook offers a free trial, but the pages we read do not state how long it runs. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call Brook's AI receptionist before I buy?
 
@@ -48,7 +52,7 @@ Brook names one trade on its own pages: salons and spas.
 
 ### What are the alternatives to Brook?
 
-195 other AI receptionists and answering services serve the same trades. Brook alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+238 other AI receptionists and answering services serve the same trades. Brook alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

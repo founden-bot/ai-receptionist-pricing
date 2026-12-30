@@ -1,6 +1,6 @@
 # How much does Signius Communications cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Signius Communications is a live answering service. Its lowest published plan is $45 a month. An extra minute costs $1.35. 300 calls a month of about 3 minutes each come to $1,123.75 a month on Premier. With a person answering, counted the way it bills, that month is $1,499. Talking and the work after the call count, rounded up to the next minute. Read on signius.com, Dec 27, 2026.
+**Short answer.** Signius Communications is a live answering service. Its lowest published plan is $45 a month. An extra minute costs $1.35. 300 calls a month of about 3 minutes each come to $1,123.75 a month on Premier. With a person answering, counted the way it bills, that month is $1,499. Talking and the work after the call count, rounded up to the next minute. Read on signius.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Pro | $170 | 125 minutes | $1.25 a minute |
 | Premier | $280 | 225 minutes | $1.25 a minute |
 
-Prices read on [its own page](https://signius.com/pricing/), 2026-12-27.
+Prices read on [its own page](https://signius.com/pricing/), 2026-12-30.
 
 ## What a real month comes to
 
@@ -24,40 +24,49 @@ Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fe
 
 ## Closest ones that cost less for the same month
 
-The 4 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) | $270 | None of the same |
 | [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | $299 | None of the same |
-| [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | None of the same |
+| [Virtual Headquarters](https://aireceptionists.cc/receptionists/virtual-headquarters) | $391 | None of the same |
 | [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) | $530 | None of the same |
+| [AnswerHero](https://aireceptionists.cc/receptionists/answerhero) | $949 | None of the same |
+| [Responsive Answering Service](https://aireceptionists.cc/receptionists/responsive-answering-service) | $1,009 | None of the same |
 
 ## More about Signius Communications
 
+### What is Signius Communications?
+
+Signius Communications is an answering service where people take calls for small businesses and offices. A US live answering service and call center (12 locations, live agents 24/7/365) that takes calls for small businesses, healthcare, legal and property management offices.
+
 ### How much does Signius Communications cost a year?
 
-Signius Communications' lowest published plan, Starter, is $45 a month, or $540 a year. For 300 calls a month of 3 minutes each, Premier costs $1,123.75 a month, or $13,485 for twelve months at the same usage. Prices from signius.com, read Dec 27, 2026. Renewal prices can change.
+Signius Communications' lowest published plan, Starter, is $45 a month, or $540 a year. For 300 calls a month of 3 minutes each, Premier costs $1,123.75 a month, or $13,485 for twelve months at the same usage. Prices from signius.com, read Dec 30, 2026. Renewal prices can change.
+
+### Is Signius Communications legit, and is it any good?
+
+It is based in Mobile, AL, US. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call. You can try it for 7 days before you pay.
 
 ### Has Signius Communications raised its prices?
 
-No. Its lowest price is $45 a month (plus $1.35 a minute), as on 4 dated copies of its pricing page from Jan 17 to Aug 19, 2026. Its plans cost the same today. From dated copies of signius.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No. Its lowest price is $45 a month (plus $1.35 a minute), as on 4 dated copies of its pricing page from Jan 17 to Aug 19, 2026. Its plans cost the same today. From dated copies of signius.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 30, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is Signius Communications cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Signius Communications that costs least at that volume comes to $1,123.75 a month on its published prices. Of the 4 other live answering services that serve the same trades whose prices can be worked out at that volume, 0 cost less and 4 cost more. Across every kind of product for the same trades, 136 of 144 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Signius Communications](https://aireceptionists.cc/receptionists/signius/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Signius Communications that costs least at that volume comes to $1,123.75 a month on its published prices. Of the 12 other live answering services that serve the same trades whose prices can be worked out at that volume, 2 cost less (the lowest, Answering Specialists, $340) and 10 cost more. Across every kind of product for the same trades, 143 of 157 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Signius Communications](https://aireceptionists.cc/receptionists/signius/alternatives).
 
 ### Is Signius Communications or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, AgentZap costs less: $632.50 a month against $1,123.75 for Signius Communications, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Signius Communications, side by side](https://aireceptionists.cc/compare/agentzap-vs-signius).
+At 300 calls a month of about 3 minutes, AgentZap costs less: $632.50 a month against $1,123.75 for Signius Communications, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [AgentZap vs Signius Communications, side by side](https://aireceptionists.cc/compare/agentzap-vs-signius).
 
 ### Is Signius Communications or Aira cheaper?
 
-At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $1,123.75 for Signius Communications, on their published prices (read Dec 27, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs Signius Communications, side by side](https://aireceptionists.cc/compare/aira-vs-signius).
+At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $1,123.75 for Signius Communications, on their published prices (read Dec 30, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs Signius Communications, side by side](https://aireceptionists.cc/compare/aira-vs-signius).
 
 ### Does Signius Communications have a free trial?
 
-Yes: Signius Communications states a 7-day free trial with no card needed, and its plans then start at $45 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Signius Communications states a 7-day free trial with no card needed, and its plans then start at $45 a month. [Every AI receptionist you can start without a card](https://aireceptionists.cc/free-trial/no-credit-card).
 
 ### Is Signius Communications HIPAA compliant?
 
@@ -77,7 +86,7 @@ Signius Communications names 7 trades on its own pages: dental offices, medical 
 
 ### What are the alternatives to Signius Communications?
 
-267 other AI receptionists and answering services serve the same trades or any small business. Signius Communications alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+320 other AI receptionists and answering services serve the same trades or any small business. Signius Communications alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

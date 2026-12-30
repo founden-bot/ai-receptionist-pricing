@@ -1,11 +1,11 @@
 # 2027 Home-Services Missed-Call ROI & AI Receptionist Comparison: Electricians, Locksmiths, Garage Door, Appliance Repair & Towing
 
 > Canonical live guide, with calculators and current offers: https://aireceptionists.cc/blog/home-services-trades-missed-call-roi-benchmark-2027
-> Updated: 2026-12-19 | Dataset: 328 AI receptionists and answering services (CC BY 4.0)
+> Updated: 2026-12-19 | Dataset: 385 AI receptionists and answering services (CC BY 4.0)
 
 **Direct answer (updated December 2026 for Q1 2027 home-service budgets):** Across rapid-dispatch local trades (electricians, locksmiths, garage door repair, appliance repair, towing, and general contractors), callers almost never leave voicemails because the job is immediate: a car trapped behind a broken torsion spring, a tripped main breaker, a driver locked out at 11pm, or a warm refrigerator. In our editable starting scenarios, missing **8 to 12 calls per week** leaves **from $58,455 a year (locksmiths) to $207,840 (general contractors)** in recoverable revenue on the table, while a month of 300 calls on an AI receptionist starts at [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39/mo) for electricians and [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20/mo) across home-service contractors. A plan that also puts a 2am caller through to a person can cost more: the table below has each one.
 
-Every vendor price, overage calculation, free trial, 2am emergency routing rule, and dispatch software integration below is generated live from our 328-vendor open dataset on [/data](https://aireceptionists.cc/data).
+Every vendor price, overage calculation, free trial, 2am emergency routing rule, and dispatch software integration below is generated live from our 385-vendor open dataset on [/data](https://aireceptionists.cc/data).
 
 ## 2027 missed-call revenue loss by trade (editable worked scenarios)
 
@@ -27,7 +27,7 @@ Because these six trades share field-dispatch requirements (2am live transfers, 
 | Receptionist | Starts at | 300 calls a month | Trial | Urgent call at 2am |
 |---|---|---|---|---|
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39/mo | **$39/mo** | 7-day free trial | Alerts your on-call |
-| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $29.99/mo | **$50/mo** | 7-day free trial | Puts the caller through |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $29.99/mo | **$50/mo** | 7-day free trial on Starter monthly | Puts the caller through |
 | [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $5/mo | **$69/mo** | no trial stated | Puts the caller through |
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $69.99/mo on Clara Pro | **$70/mo** | 7-day free trial | Puts the caller through |
 | [Balaay](https://aireceptionists.cc/receptionists/balaay) | $29/mo | **$79/mo** | 30-day free trial | Not checked yet |
@@ -46,7 +46,7 @@ Because these six trades share field-dispatch requirements (2am live transfers, 
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $24.95/mo | **$160/mo** | 14-day free trial | Puts the caller through |
 | [Autocalls](https://aireceptionists.cc/receptionists/autocalls) | $34/mo | **$161/mo** | no trial stated | Not checked yet |
 | [While You Work](https://aireceptionists.cc/receptionists/while-you-work) | $50/mo | **$165/mo** | 7-day free trial | Not checked yet |
-| [LobbyStack](https://aireceptionists.cc/receptionists/lobbystack) | $30/mo | **$172/mo** | 14-day free trial | Puts the caller through |
+| [LobbyStack](https://aireceptionists.cc/receptionists/lobbystack) | $30/mo | **$172/mo** | no trial stated | Puts the caller through |
 | [dolfyn](https://aireceptionists.cc/receptionists/dolfyn) | $179/mo | **$179/mo** | 14-day free trial | Not checked yet |
 | [Phonely](https://aireceptionists.cc/receptionists/phonely) | $50/mo | **$195/mo** | no trial stated | Puts the caller through |
 | [Beside](https://aireceptionists.cc/receptionists/beside) | $199/mo | **$199/mo** | 7-day free trial | Puts the caller through |
@@ -59,16 +59,16 @@ Many solo electricians, locksmiths, garage door techs, and appliance repair owne
 
 | Receptionist | Starts at | 100 calls a month | Trial | Urgent call at 2am |
 |---|---|---|---|---|
-| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $29.99/mo | **$30/mo** | 7-day free trial | Puts the caller through |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $29.99/mo | **$30/mo** | 7-day free trial on Starter monthly | Puts the caller through |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $99/mo on Professional | **$99/mo** | 7-day free trial | Puts the caller through |
-| [LobbyStack](https://aireceptionists.cc/receptionists/lobbystack) | $30/mo | **$60/mo** | 14-day free trial | Puts the caller through |
+| [LobbyStack](https://aireceptionists.cc/receptionists/lobbystack) | $30/mo | **$60/mo** | no trial stated | Puts the caller through |
 | [Ringzy AI](https://aireceptionists.cc/receptionists/ringzy-ai) | $39/mo | **$64/mo** | 7-day free trial | Puts the caller through |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $99/mo on Orchestrate | **$144/mo** | 7-day free trial | Dispatches your on-call |
 | [Aira](https://aireceptionists.cc/receptionists/aira) | $24.95/mo | **$70/mo** | no trial stated | Puts the caller through |
 | [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $49/mo | **$74/mo** | 14-day free trial | Puts the caller through |
 | [Goodcall](https://aireceptionists.cc/receptionists/goodcall) | $79/mo | **$79/mo** | no trial stated | Puts the caller through |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $99/mo on Standard | **$99/mo** | 14-day free trial | Puts the caller through |
-| [VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet) | $299/mo on Growth | **$299/mo** | 7-day trial for $19 | Puts the caller through |
+| [VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet) | $299/mo on Growth | **$299/mo** | 7-day trial for $9 | Puts the caller through |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $100/mo | **$100/mo** | Free trial | Puts the caller through |
 | [Zeeg](https://aireceptionists.cc/receptionists/zeeg) | $59/mo | **$72/mo** | Free to start | Puts the caller through |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149/mo on Scale | **$149/mo** | 7-day free trial | Puts the caller through |
@@ -79,8 +79,8 @@ Many solo electricians, locksmiths, garage door techs, and appliance repair owne
 | [Newo.ai](https://aireceptionists.cc/receptionists/newo-ai) | $0/mo | **$175/mo** | no trial stated | Puts the caller through |
 | [Call Crew](https://aireceptionists.cc/receptionists/call-crew) | $497/mo | **$497/mo** | no trial stated | Puts the caller through |
 | [YourAtlas (Atlas)](https://aireceptionists.cc/receptionists/youratlas) | $99/mo | **$99/mo** | no trial stated | Not on its pages |
-| [Jobber Receptionist](https://aireceptionists.cc/receptionists/jobber-receptionist) | $148/mo | **$148/mo** | Free trial | Puts the caller through |
-| [Aloware](https://aireceptionists.cc/receptionists/aloware) | $449/mo | **$449/mo** | 7-day free trial | Not checked yet |
+| [Jobber Receptionist](https://aireceptionists.cc/receptionists/jobber-receptionist) | $148/mo | **$148/mo** | no trial stated | Puts the caller through |
+| [Aloware](https://aireceptionists.cc/receptionists/aloware) | $449/mo | **$449/mo** | no trial stated | Not checked yet |
 | [CallSetter AI](https://aireceptionists.cc/receptionists/callsetter-ai) | $497/mo | **$497/mo** | no trial stated | Not on its pages |
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $50/mo | **$213/mo** | no trial stated | Puts the caller through |
 | [PATLive](https://aireceptionists.cc/receptionists/patlive) | $49/mo | **$479/mo** | 14-day free trial | Dispatches your on-call |
@@ -104,21 +104,21 @@ Before choosing a provider, confirm whether it connects natively to your dispatc
 | Receptionist | Starts at | 300 calls a month | Trial | Connects to |
 |---|---|---|---|---|
 | [Call Crew](https://aireceptionists.cc/receptionists/call-crew) | $497/mo | **$497/mo** | no trial stated | Housecall Pro, Jobber +4 |
-| [Jobber Receptionist](https://aireceptionists.cc/receptionists/jobber-receptionist) | $148/mo | **$306/mo** | Free trial | Jobber |
+| [Jobber Receptionist](https://aireceptionists.cc/receptionists/jobber-receptionist) | $148/mo | **$306/mo** | no trial stated | Jobber |
 | [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $49/mo | **$149/mo** | 14-day free trial | Housecall Pro, Workiz +1 |
-| [LobbyStack](https://aireceptionists.cc/receptionists/lobbystack) | $30/mo | **$172/mo** | 14-day free trial | None stated |
+| [LobbyStack](https://aireceptionists.cc/receptionists/lobbystack) | $30/mo | **$172/mo** | no trial stated | None stated |
 | [MairyAI](https://aireceptionists.cc/receptionists/mairyai) | $199/mo | **$379/mo** | 14-day free trial | None stated |
 | [Newo.ai](https://aireceptionists.cc/receptionists/newo-ai) | $0/mo | **$449/mo** | no trial stated | Housecall Pro |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $100/mo | **$298/mo** | Free trial | Housecall Pro, Jobber |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $299/mo on Growth | **$299/mo** | 7-day free trial | Housecall Pro, Jobber +3 |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $49/mo | **$149/mo** | 7-day free trial | Housecall Pro, Jobber +1 |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $49/mo | **$199/mo** | 14-day free trial | Housecall Pro, Jobber +1 |
-| [VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet) | $99/mo | **$299/mo** | 7-day trial for $19 | None stated |
-| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $95/mo | **$345/mo** | 14-day free trial | Jobber |
+| [VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet) | $99/mo | **$299/mo** | 7-day trial for $9 | None stated |
+| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $95/mo | **$345/mo** | 14-day free trial | Housecall Pro, Jobber +2 |
 | [Vida](https://aireceptionists.cc/receptionists/vida) | $250/mo | **$385/mo** | no trial stated | None stated |
 | [YourAtlas (Atlas)](https://aireceptionists.cc/receptionists/youratlas) | $99/mo | **$499/mo** | no trial stated | None stated |
-| [Aloware](https://aireceptionists.cc/receptionists/aloware) | $449/mo | **$449/mo** | 7-day free trial | None stated |
-| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $49.99/mo on PRO | **$50/mo** | 7-day free trial | Housecall Pro, Jobber |
+| [Aloware](https://aireceptionists.cc/receptionists/aloware) | $449/mo | **$449/mo** | no trial stated | None stated |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $49.99/mo on PRO | **$50/mo** | 7-day free trial on Starter monthly | Housecall Pro, Jobber |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49/mo | **$49/mo** | 7-day free trial | None stated |
 | [Hatch](https://aireceptionists.cc/receptionists/hatch) | a quote | Quote | no trial stated | ServiceTitan |
 | [LeadTruffle](https://aireceptionists.cc/receptionists/leadtruffle) | a quote | Quote | no trial stated | Housecall Pro, Jobber +2 |
@@ -143,4 +143,4 @@ Explore every vendor supporting your exact software stack on [ServiceTitan](http
 - Compare trade hubs directly: [Electricians](https://aireceptionists.cc/for/electricians), [Locksmiths](https://aireceptionists.cc/for/locksmiths), [Garage Door](https://aireceptionists.cc/for/garage-door), [Appliance Repair](https://aireceptionists.cc/for/appliance-repair), [Towing](https://aireceptionists.cc/for/towing), and [Contractors](https://aireceptionists.cc/for/contractors).
 - Compare 2am emergency handling: [Emergency Calls Hub](https://aireceptionists.cc/emergency-calls) and [After-Hours Comparison](https://aireceptionists.cc/after-hours).
 - Check active free trials and verified reader discounts on [/deals](https://aireceptionists.cc/deals) and [/free-trial](https://aireceptionists.cc/free-trial).
-- See the master 328-vendor matrix in our [2027 AI Receptionist Pricing Comparison](https://aireceptionists.cc/blog/ai-receptionist-pricing-comparison-2027), download raw CSV/JSON data on [/data](https://aireceptionists.cc/data), or connect an AI assistant to `https://aireceptionists.cc/mcp`.
+- See the master 385-vendor matrix in our [2027 AI Receptionist Pricing Comparison](https://aireceptionists.cc/blog/ai-receptionist-pricing-comparison-2027), download raw CSV/JSON data on [/data](https://aireceptionists.cc/data), or connect an AI assistant to `https://aireceptionists.cc/mcp`.

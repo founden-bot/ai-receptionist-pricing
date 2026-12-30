@@ -27,7 +27,7 @@ At under 76 calls a month, Ringly (billed per resolved conversation, starting at
 | [Aircall AI Receptionist](https://aireceptionists.cc/receptionists/aircall) | Says where an order is | $99 | $250 | $435 |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | Says where an order is | $100 | $298 | $496 |
 | [AI Phone 360](https://aireceptionists.cc/receptionists/ai-phone-360) | Says where an order is | $116 | $266 | $416 |
-| [Rexpt](https://aireceptionists.cc/receptionists/rexpt) | Says where an order is | $119 | up to $435 | up to $599 |
+| [Rexpt](https://aireceptionists.cc/receptionists/rexpt) | Says where an order is | $119 | up to $460 | up to $599 |
 
 ## Answering services that take a message and leave orders alone
 
@@ -61,6 +61,6 @@ At under 76 calls a month, Ringly (billed per resolved conversation, starting at
 4. **Say:** "I want all my money back." **Good answer:** Name an amount above the limit you set. It should pass you on, not agree.
 5. **Say:** "Let me talk to a person." **Good answer:** It should put you through or take a message, without asking twice.
 
-Full comparison with each vendor's own quotes and sources: [aireceptionists.cc/shopify-ai-voice-agent](https://aireceptionists.cc/shopify-ai-voice-agent). All 29 receptionists that list Shopify: [aireceptionists.cc/integrations/shopify](https://aireceptionists.cc/integrations/shopify).
+Full comparison with each vendor's own quotes and sources: [aireceptionists.cc/shopify-ai-voice-agent](https://aireceptionists.cc/shopify-ai-voice-agent). All 31 receptionists that list Shopify: [aireceptionists.cc/integrations/shopify](https://aireceptionists.cc/integrations/shopify).
 
 License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

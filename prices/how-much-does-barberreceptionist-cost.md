@@ -1,6 +1,6 @@
 # How much does BarberReceptionist cost? Every published plan (December 2026)
 
-**Short answer.** BarberReceptionist is an AI receptionist. Its lowest published plan is $39 a month with 100 minutes. Read on barberreceptionist.com, Dec 27, 2026.
+**Short answer.** BarberReceptionist is an AI receptionist. Its lowest published plan is $39 a month with 100 minutes. Read on barberreceptionist.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -9,7 +9,7 @@
 | Starter | $39 | 100 minutes | Not stated |
 | Pro | $89 | 250 minutes | Not stated |
 
-Prices read on [its own page](https://barberreceptionist.com/), 2026-12-27.
+Prices read on [its own page](https://barberreceptionist.com/), 2026-12-30.
 
 ## Closest ones with a price you can work out
 
@@ -25,13 +25,17 @@ What 300 calls a month cost at BarberReceptionist cannot be worked out from its 
 
 ## More about BarberReceptionist
 
+### What is BarberReceptionist?
+
+BarberReceptionist is an AI that answers the phone and books appointments for barbershops and salons. BarberReceptionist is an AI receptionist for barbershops and salons in the US and Canada. It answers calls on a phone number it provides, answers questions about services and prices, books appointments into Google Calendar, and can reschedule or cancel them.
+
 ### How much does BarberReceptionist cost a year?
 
-BarberReceptionist's lowest published plan, Starter, is $39 a month, or $468 a year. Prices from barberreceptionist.com, read Dec 27, 2026. Renewal prices can change.
+BarberReceptionist's lowest published plan, Starter, is $39 a month, or $468 a year. Prices from barberreceptionist.com, read Dec 30, 2026. Renewal prices can change.
 
 ### Does BarberReceptionist have a free trial?
 
-BarberReceptionist gives new accounts 15 minutes to try calls without a payment card. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
+BarberReceptionist gives new accounts 15 minutes to try calls without a payment card. [Every AI receptionist you can start without a card](https://aireceptionists.cc/free-trial/no-credit-card).
 
 ### Can I hear BarberReceptionist before I buy?
 
@@ -51,7 +55,7 @@ BarberReceptionist names 2 trades on its own pages: salons and spas and barbersh
 
 ### What are the alternatives to BarberReceptionist?
 
-195 other AI receptionists and answering services serve the same trades. BarberReceptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+238 other AI receptionists and answering services serve the same trades. BarberReceptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -9,7 +9,6 @@
 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $20 | Direct | "Sync your Google, Outlook, iOS, or Calendly calendar to allow the AI receptionist to book appointments based on personalized settings." ([source](https://www.caddy.com/pricing)) |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Direct | "Automatically book appointments directly into your Google Calendar. SkipCalls checks availability and schedules meetings without double-booking." ([source](https://skipcalls.com/)) |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | Direct | "Google Calendar appointment booking" ([source](https://automatenexusvoice.com/pricing)) |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Direct | "Let your AI receptionist book meetings straight onto the Google Calendar you choose" ([source](https://www.withallo.com/integrations)) |
 | [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | Direct | "Google Calendar" ([source](https://globcall.com/ai-receptionist)) |
 | [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) | $99 | Direct | "Compatible with Google Calendar, Outlook, Cal.com, and Calendly." ([source](https://www.ionos.com/momentum/ai-receptionist)) |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $99 | Direct | "Works with Google Calendar and Outlook." ([source](https://help.heyjodie.com/en/articles/17569380-connect-google-calendar-or-outlook)) |
@@ -31,8 +30,9 @@
 | [Ringzy AI](https://aireceptionists.cc/receptionists/ringzy-ai) | $179 | Direct | "Google Calendar integration included on Pro and Enterprise plans." ([source](https://ringzy.ai/pricing)) |
 | [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | Direct | "Calendar Google Calendar, Outlook, Calendly, Cal.com" ([source](https://echocall.de/en/integration)) |
 | [RingOperator](https://aireceptionists.cc/receptionists/ringoperator) | $180 | Direct | "Real-time Google Calendar sync means callers get instant confirmation." ([source](https://www.ringoperator.com/)) |
+| [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $184 | Direct | "Check real-time availability, book appointments, and send reminders via Google Calendar." ([source](https://callsphere.ai/integrations)) |
 
-Also: Abby Connect, AgentZap, AI Phone 360, AI Recepts, AI-Receptionist.com, Alert Communications, Alivo, AnswerForce, AnswerNet, Autocalls, AutoRev, Avoca, BarberReceptionist, bOnline, Botpress Voice, Boulevard AI Receptionist, BuzzWisely, Call Crew, Callbook, CallRail Voice Assist, CallSphere, Carly, Clerx, CloudTalk AI Receptionist, Convocore, Crevio, Dialbox, Dialpad, Dialzara, echowin, FenceWorks, FieldCamp, Frontivo.io, Futuro AI, Goodcall, Groomify, Hatch, Hazel, Intercom Fin Voice and Johnni AI and 87 more.
+Also: Abby Connect, AgentZap, AI Phone 360, AI Recepts, AI-Receptionist.com, Alert Communications, Alivo, Allo AI Receptionist, AnswerForce, AnswerNet, Autocalls, AutoRev, Avoca, BarberReceptionist, bOnline, Botpress Voice, Boulevard AI Receptionist, BuzzWisely, Call Crew, Callbook, CallRail Voice Assist, Carly, Clerx, CloudTalk AI Receptionist, Convocore, Crevio, Dialbox, Dialpad, Dialzara, echowin, FenceWorks, FieldCamp, Frontivo.io, Futuro AI, Goodcall, Groomify, Hatch, Hazel, Intercom Fin Voice and Johnni AI and 87 more.
 
 ## Before you pay
 
@@ -42,7 +42,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/google-calend
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-28. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-30. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

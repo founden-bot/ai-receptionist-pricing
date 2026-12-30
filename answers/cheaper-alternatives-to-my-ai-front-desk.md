@@ -11,7 +11,7 @@ The 10 that connect directly to the most of the same software as My AI Front Des
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $114 | $264 | $489 | |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | $49 | $49 | HubSpot, Pipedrive, GoHighLevel, Google Calendar |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $30 | $50 | $281 | Google Calendar, Microsoft Outlook, Cal.com, HubSpot |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | $90 | $90 | Google Calendar, Microsoft Outlook, Cal.com, HubSpot |
+| [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $68 | $146 | $218 | HubSpot, Zapier, GoHighLevel, Pipedrive |
 | [800.com](https://aireceptionists.cc/receptionists/800-com) | $89 | $149 | $629 | Google Calendar, Microsoft Outlook, Zapier, Slack |
 | [Zeeg](https://aireceptionists.cc/receptionists/zeeg) | $72 | $157 | $302 | Google Calendar, Microsoft Outlook, HubSpot, Pipedrive |
 | [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $60 | $180 | $360 | Google Calendar, Microsoft Outlook, Cal.com, HubSpot |

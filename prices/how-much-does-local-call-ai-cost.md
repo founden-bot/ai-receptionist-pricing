@@ -1,6 +1,6 @@
 # How much does Local Call AI cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Local Call AI is an AI receptionist. Its lowest published plan is $297 a month with 250 minutes. An extra minute costs $0.35. 300 calls a month of about 3 minutes each come to $524.50 a month on Standard. Read on getlocalcall.com, Dec 27, 2026.
+**Short answer.** Local Call AI is an AI receptionist. Its lowest published plan is $297 a month with 250 minutes. An extra minute costs $0.35. 300 calls a month of about 3 minutes each come to $524.50 a month on Standard. Read on getlocalcall.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Connected | $497 | 500 minutes | $0.35 a minute |
 | Concierge | $750 | 1,000 minutes | $0.35 a minute |
 
-Prices read on [its own page](https://getlocalcall.com/pricing), 2026-12-27.
+Prices read on [its own page](https://getlocalcall.com/pricing), 2026-12-30.
 
 ## What a real month comes to
 
@@ -42,25 +42,33 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ## More about Local Call AI
 
+### What is Local Call AI?
+
+Local Call AI is an AI receptionist that answers calls for roofers, plumbers and other contractors. Flat-rate AI receptionist for contractors (roofing, HVAC, plumbing, electrical and more) with published month-to-month plans, English and Spanish, and CRM filing into Jobber and other field-service tools on higher plans.
+
 ### How much does Local Call AI cost a year?
 
-Local Call AI's lowest published plan, Standard, is $297 a month, or $3,564 a year. For 300 calls a month of 3 minutes each, Standard costs $524.50 a month, or $6,294 for twelve months at the same usage. Prices from getlocalcall.com, read Dec 27, 2026. Renewal prices can change.
+Local Call AI's lowest published plan, Standard, is $297 a month, or $3,564 a year. For 300 calls a month of 3 minutes each, Standard costs $524.50 a month, or $6,294 for twelve months at the same usage. Prices from getlocalcall.com, read Dec 30, 2026. Renewal prices can change.
+
+### Is Local Call AI legit, and is it any good?
+
+It is based in Austin, Texas, United States. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
 
 ### Is Local Call AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Local Call AI that costs least at that volume comes to $524.50 a month on its published prices. Of the 102 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 91 cost less (the lowest, Caddy, $19.99) and 11 cost more. Across every kind of product for the same trades, 129 of 149 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Local Call AI](https://aireceptionists.cc/receptionists/local-call-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Local Call AI that costs least at that volume comes to $524.50 a month on its published prices. Of the 103 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 93 cost less (the lowest, Caddy, $19.99) and 10 cost more. Across every kind of product for the same trades, 135 of 163 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Local Call AI](https://aireceptionists.cc/receptionists/local-call-ai/alternatives).
 
 ### Is Local Call AI or Upfirst cheaper?
 
-At 300 calls a month of about 3 minutes, Upfirst costs less: $159.95 a month against $524.50 for Local Call AI, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Local Call AI vs Upfirst, side by side](https://aireceptionists.cc/compare/local-call-ai-vs-upfirst).
+At 300 calls a month of about 3 minutes, Upfirst costs less: $159.95 a month against $524.50 for Local Call AI, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [Local Call AI vs Upfirst, side by side](https://aireceptionists.cc/compare/local-call-ai-vs-upfirst).
 
 ### Is Local Call AI or RingReady cheaper?
 
-At 300 calls a month of about 3 minutes, RingReady costs less: $39 a month against $524.50 for Local Call AI, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Local Call AI vs RingReady, side by side](https://aireceptionists.cc/compare/local-call-ai-vs-ringready).
+At 300 calls a month of about 3 minutes, RingReady costs less: $39 a month against $524.50 for Local Call AI, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [Local Call AI vs RingReady, side by side](https://aireceptionists.cc/compare/local-call-ai-vs-ringready).
 
 ### Does Local Call AI have a free trial?
 
-Local Call AI has no free trial, but offers money back: "30-day money-back guarantee". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Local Call AI has no free trial, but offers money back: "30-day money-back guarantee". [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call Local Call AI's AI receptionist before I buy?
 
@@ -84,7 +92,7 @@ Local Call AI names 27 trades on its own pages: dental offices, medical practice
 
 ### What are the alternatives to Local Call AI?
 
-279 other AI receptionists and answering services serve the same trades. Local Call AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+333 other AI receptionists and answering services serve the same trades. Local Call AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

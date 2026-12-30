@@ -33,19 +33,27 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | --- | ---: | --- |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | HubSpot, Pipedrive, Google Calendar, Microsoft Outlook |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, Apple Calendar, HubSpot |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Microsoft Outlook, HubSpot, Salesforce |
+| [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | Google Calendar, HubSpot, Salesforce, Zapier |
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $146 | HubSpot, Salesforce, Zapier, Pipedrive |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Zapier, HubSpot, Pipedrive |
 
 ## More about Zeeg
 
+### What is Zeeg?
+
+Zeeg is scheduling software with an AI phone agent that answers calls and books appointments. Zeeg is a Berlin software company whose AI phone agent answers calls around the clock, books appointments into the team calendar and also does outbound calls, sold in monthly minute packages next to its scheduling software.
+
 ### How much does Zeeg cost a year?
 
 Zeeg's lowest published plan, Package XS, is $59 a month, or $708 a year. With annual billing it is $49 a month, or $588 a year. For 300 calls a month of 3 minutes each, Package S costs $156.50 a month, or $1,878 for twelve months at the same usage. Prices from zeeg.me, read Dec 24, 2026. Renewal prices can change.
 
-### What do Zeeg reviews say?
+### Is Zeeg legit, and is it any good?
 
-Zeeg has 4.9 of 5 from 222 reviews on OMR Reviews. They are about the whole booking tool, not its phone assistant alone.
+Florian Horbach and Mohammad Moghaddas founded Zeeg in Berlin in June 2023. It has 4.9 of 5 from 222 OMR Reviews reviews of Zeeg. You cancel in the billing settings of your account, or by email.
+
+### What do customers say about Zeeg?
+
+It has 4.9 of 5 from 222 reviews on OMR Reviews, 4.9 of 5 from 45 reviews on Capterra, 4.9 of 5 from 22 reviews on G2 and 3.9 of 5 from 21 reviews on Trustpilot (Dec 30, 2026). They are about all of Zeeg, not its AI receptionist alone.
 
 ### Can I cancel Zeeg?
 
@@ -53,15 +61,15 @@ You cancel in the billing settings of your account, or by email.
 
 ### Is Zeeg cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Zeeg that costs least at that volume comes to $156.50 a month on its published prices. Of the 100 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 23 cost less (the lowest, Caddy, $19.99) and 77 cost more. Across every kind of product for the same trades, 37 of 148 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Zeeg](https://aireceptionists.cc/receptionists/zeeg/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Zeeg that costs least at that volume comes to $156.50 a month on its published prices. Of the 101 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 24 cost less (the lowest, Caddy, $19.99) and 77 cost more. Across every kind of product for the same trades, 38 of 161 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Zeeg](https://aireceptionists.cc/receptionists/zeeg/alternatives).
 
 ### Is Zeeg or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Zeeg costs less: $156.50 a month against $632.50 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Zeeg, side by side](https://aireceptionists.cc/compare/agentzap-vs-zeeg).
+At 300 calls a month of about 3 minutes, Zeeg costs less: $156.50 a month against $632.50 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 30, 2026). At another volume the order can change. [AgentZap vs Zeeg, side by side](https://aireceptionists.cc/compare/agentzap-vs-zeeg).
 
 ### Is Zeeg or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Zeeg costs less: $156.50 a month against $409 for Frontivo.io, on their published prices (read Dec 24, 2026 and Dec 27, 2026). At another volume the order can change. [Frontivo.io vs Zeeg, side by side](https://aireceptionists.cc/compare/frontivo-vs-zeeg).
+At 300 calls a month of about 3 minutes, Zeeg costs less: $156.50 a month against $409 for Frontivo.io, on their published prices (read Dec 24, 2026 and Dec 30, 2026). At another volume the order can change. [Frontivo.io vs Zeeg, side by side](https://aireceptionists.cc/compare/frontivo-vs-zeeg).
 
 ### Does Zeeg have a promo code or discount?
 
@@ -93,7 +101,7 @@ Zeeg names 10 trades on its own pages: dental offices, medical practices, electr
 
 ### What are the alternatives to Zeeg?
 
-274 other AI receptionists and answering services serve the same trades or any small business. Zeeg alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+327 other AI receptionists and answering services serve the same trades or any small business. Zeeg alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

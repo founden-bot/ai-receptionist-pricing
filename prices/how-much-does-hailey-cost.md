@@ -1,6 +1,6 @@
 # How much does Hailey cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Hailey is an AI receptionist. Its lowest published plan is $199 a month with 500 minutes. An extra minute costs $0.25. 300 calls a month of about 3 minutes each come to $299 a month on 500 inbound minutes. Read on usehailey.com, Dec 27, 2026.
+**Short answer.** Hailey is an AI receptionist. Its lowest published plan is $199 a month with 500 minutes. An extra minute costs $0.25. 300 calls a month of about 3 minutes each come to $299 a month on 500 inbound minutes. Read on usehailey.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -8,7 +8,7 @@
 | --- | ---: | --- | --- |
 | 500 inbound minutes | $199 | 500 minutes | $0.25 a minute |
 
-Prices read on [its own page](https://www.usehailey.com), 2026-12-27.
+Prices read on [its own page](https://www.usehailey.com), 2026-12-30.
 
 ## What a real month comes to
 
@@ -34,25 +34,29 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ## More about Hailey
 
+### What is Hailey?
+
+Hailey is an AI receptionist that answers calls and books appointments for small service businesses. Hailey is an AI customer service platform for small service businesses, with an AI receptionist that answers calls, books appointments into a connected calendar or booking system, and texts back callers who hang up. Its plans are priced per minute of inbound calls.
+
 ### How much does Hailey cost a year?
 
-Hailey's lowest published plan, 500 inbound minutes, is $199 a month, or $2,388 a year. For 300 calls a month of 3 minutes each, 500 inbound minutes costs $299 a month, or $3,588 for twelve months at the same usage. Prices from usehailey.com, read Dec 27, 2026. Renewal prices can change.
+Hailey's lowest published plan, 500 inbound minutes, is $199 a month, or $2,388 a year. For 300 calls a month of 3 minutes each, 500 inbound minutes costs $299 a month, or $3,588 for twelve months at the same usage. Prices from usehailey.com, read Dec 30, 2026. Renewal prices can change.
 
 ### Is Hailey cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Hailey that costs least at that volume comes to $299 a month on its published prices. Of the 114 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 64 cost less (the lowest, Caddy, $19.99) 5 the same, and 45 cost more. Across every kind of product for the same trades, 94 of 164 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Hailey](https://aireceptionists.cc/receptionists/hailey/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Hailey that costs least at that volume comes to $299 a month on its published prices. Of the 115 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 66 cost less (the lowest, Caddy, $19.99) 5 the same, and 44 cost more. Across every kind of product for the same trades, 95 of 177 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Hailey](https://aireceptionists.cc/receptionists/hailey/alternatives).
 
 ### Is Hailey or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $299 for Hailey, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Hailey, side by side](https://aireceptionists.cc/compare/ask-benny-vs-hailey).
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $299 for Hailey, on their published prices (read Dec 30, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Hailey, side by side](https://aireceptionists.cc/compare/ask-benny-vs-hailey).
 
 ### Is Hailey or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Hailey costs less: $299 a month against $409 for Frontivo.io, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Frontivo.io vs Hailey, side by side](https://aireceptionists.cc/compare/frontivo-vs-hailey).
+At 300 calls a month of about 3 minutes, Hailey costs less: $299 a month against $409 for Frontivo.io, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [Frontivo.io vs Hailey, side by side](https://aireceptionists.cc/compare/frontivo-vs-hailey).
 
 ### Does Hailey have a free trial?
 
-Hailey's pages state no free trial of a set length. What they say about trying it: "try Hailey free". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Hailey's pages state no free trial of a set length. What they say about trying it: "try Hailey free". [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Hailey HIPAA compliant?
 
@@ -68,7 +72,7 @@ Hailey names 29 trades on its own pages: dental offices, medical practices, med 
 
 ### What are the alternatives to Hailey?
 
-315 other AI receptionists and answering services serve the same trades or any small business. Hailey alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+371 other AI receptionists and answering services serve the same trades or any small business. Hailey alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

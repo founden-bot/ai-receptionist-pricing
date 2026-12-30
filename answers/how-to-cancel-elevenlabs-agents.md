@@ -1,4 +1,4 @@
-# How do I cancel ElevenLabs Agents (ElevenLabs Conversational AI), and does it have a contract? (December 2026)
+# How do I cancel ElevenLabs Agents, and does it have a contract? (December 2026)
 
 **Short answer.** To cancel ElevenLabs, open Subscription, Billing, Modify Plan, Cancel Plan. It ends with the billing cycle, and unused subscription credits are lost. Its pages state no notice period.
 

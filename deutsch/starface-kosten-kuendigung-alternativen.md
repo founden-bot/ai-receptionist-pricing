@@ -22,7 +22,7 @@ Die günstigsten in unserem Vergleich. Preise im Monat ohne MwSt., 2 Minuten je 
 | [Famulor](https://aireceptionists.cc/de/anbieter/famulor) | 30 € | 81 € | 129 € | 800 Credits zum Start, ohne Kreditkarte |
 | [IONOS](https://aireceptionists.cc/de/anbieter/ionos) | 58 € | 83 € | 83 € | 1 Monat kostenlos |
 | [Placetel AI](https://aireceptionists.cc/de/anbieter/placetel) | 88 € | 88 € | 158 € | 30 Tage mit 50 Freiminuten, ohne Zahlungsdaten |
-| Allo | 90 € | 90 € | 90 € | 3 Tage kostenlos |
+| [EchoCall](https://aireceptionists.cc/de/anbieter/echocall) | 36 € | 108 € | 180 € | 30 Minuten, 14 Tage gültig, ohne Kreditkarte |
 
 - **Die KI von STARFACE reicht, wenn** immer jemand da ist, der abnimmt, und Anrufer nur schneller bei der richtigen Person landen sollen.
 - **Nehmen Sie einen Assistenten dazu, wenn** abends, mittags oder am Wochenende niemand abnimmt oder Anrufer einen Termin wollen. In der Anlage tragen Sie dafür eine Rufumleitung auf die Nummer des Assistenten ein.

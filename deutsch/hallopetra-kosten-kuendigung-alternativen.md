@@ -40,7 +40,7 @@ Bei 300 Anrufen kosten 12 Anbieter weniger als HalloPetra, hier die sechs günst
 | [Famulor](https://aireceptionists.cc/de/anbieter/famulor) | 30 € | 81 € | 129 € | 800 Credits zum Start, ohne Kreditkarte |
 | [IONOS](https://aireceptionists.cc/de/anbieter/ionos) | 58 € | 83 € | 83 € | 1 Monat kostenlos |
 | [Placetel AI](https://aireceptionists.cc/de/anbieter/placetel) | 88 € | 88 € | 158 € | 30 Tage mit 50 Freiminuten, ohne Zahlungsdaten |
-| Allo | 90 € | 90 € | 90 € | 3 Tage kostenlos |
+| [EchoCall](https://aireceptionists.cc/de/anbieter/echocall) | 36 € | 108 € | 180 € | 30 Minuten, 14 Tage gültig, ohne Kreditkarte |
 
 - **HalloPetra passt, wenn** Sie einen Handwerksbetrieb führen und der Assistent direkt in Ihre Handwerkersoftware schreiben soll. HalloPetra nennt unter anderem HERO, TAIFUN, kwp, pds und mfr.
 - **Nehmen Sie einen anderen, wenn** der Assistent nur Anrufe annehmen, Fragen beantworten und Termine in den Google Kalender eintragen soll. Das kostet bei den Anbietern oben für dieselben Anrufe deutlich weniger.

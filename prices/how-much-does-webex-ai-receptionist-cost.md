@@ -12,13 +12,21 @@ Prices read on [its own page](https://blog.webex.com/collaboration/ai-receptioni
 
 ## More about Webex AI Receptionist (Cisco)
 
+### What is Webex AI Receptionist (Cisco)?
+
+Webex AI Receptionist (Cisco) is a phone system add-on where AI answers and transfers calls. An AI receptionist add-on for Webex Calling that answers calls, responds to common questions from a business knowledge base, and transfers callers to people or Webex Calling destinations.
+
 ### Does Webex Calling have an AI receptionist?
 
 Yes: Webex AI Receptionist. It answers calls, replies to common questions from your own information and transfers callers to people. Price: $100 for a bundle of 250 minutes, on top of Webex Calling. [The same answer for 151 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
+### Is Webex AI Receptionist (Cisco) legit, and is it any good?
+
+It is based in San Jose, United States. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Does Webex AI Receptionist (Cisco) have a free trial?
 
-Webex AI Receptionist (Cisco)'s pages state no free trial of a set length. What they say about trying it: "The trials include an entitlement to 2 bundles of the AI Receptionist agent, with each bundle providing 250 minutes of usage". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Webex AI Receptionist (Cisco)'s pages state no free trial of a set length. What they say about trying it: "The trials include an entitlement to 2 bundles of the AI Receptionist agent, with each bundle providing 250 minutes of usage". [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Webex AI Receptionist (Cisco) HIPAA compliant?
 
@@ -34,7 +42,7 @@ Webex AI Receptionist (Cisco) sells to any small business and names no trade in 
 
 ### What are the alternatives to Webex AI Receptionist (Cisco)?
 
-180 other AI receptionists and answering services serve the same trades or any small business. Webex AI Receptionist (Cisco) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+223 other AI receptionists and answering services serve the same trades or any small business. Webex AI Receptionist (Cisco) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

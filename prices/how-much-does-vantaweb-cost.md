@@ -1,6 +1,6 @@
 # How much does VantaWeb cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** VantaWeb is an AI receptionist. Its lowest published plan is $45 a month. An extra minute costs $0.41. 300 calls a month of about 3 minutes each come to $414 a month on Pay per use. Read on vantaweb.io, Dec 27, 2026.
+**Short answer.** VantaWeb is an AI receptionist. Its lowest published plan is $45 a month. An extra minute costs $0.41. 300 calls a month of about 3 minutes each come to $414 a month on Pay per use. Read on vantaweb.io, Dec 30, 2026.
 
 ## Every plan
 
@@ -8,7 +8,7 @@
 | --- | ---: | --- | --- |
 | Pay per use | $45 | 0 minutes | $0.41 a minute |
 
-Prices read on [its own page](https://vantaweb.io/pricing), 2026-12-27.
+Prices read on [its own page](https://vantaweb.io/pricing), 2026-12-30.
 
 ## What a real month comes to
 
@@ -38,25 +38,33 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ## More about VantaWeb
 
+### What is VantaWeb?
+
+VantaWeb is an AI receptionist that answers calls around the clock for home service businesses. VantaWeb is a pay-per-use AI receptionist (Anna) for US home-service businesses such as plumbing, HVAC, electrical and roofing: it answers 24/7, qualifies callers, routes urgent calls and books to Google Calendar or its own scheduling, at $0.41 a minute plus $45 a month for the number.
+
 ### How much does VantaWeb cost a year?
 
-VantaWeb's lowest published plan, Pay per use, is $45 a month, or $540 a year. For 300 calls a month of 3 minutes each, Pay per use costs $414 a month, or $4,968 for twelve months at the same usage. Prices from vantaweb.io, read Dec 27, 2026. Renewal prices can change.
+VantaWeb's lowest published plan, Pay per use, is $45 a month, or $540 a year. For 300 calls a month of 3 minutes each, Pay per use costs $414 a month, or $4,968 for twelve months at the same usage. Prices from vantaweb.io, read Dec 30, 2026. Renewal prices can change.
+
+### Is VantaWeb legit, and is it any good?
+
+It is based in Florida, US. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
 
 ### Is VantaWeb cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of VantaWeb that costs least at that volume comes to $414 a month on its published prices. Of the 105 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 81 cost less (the lowest, Caddy, $19.99) and 24 cost more. Across every kind of product for the same trades, 115 of 155 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VantaWeb](https://aireceptionists.cc/receptionists/vantaweb/alternatives).
+At 300 calls a month of about 3 minutes, the plan of VantaWeb that costs least at that volume comes to $414 a month on its published prices. Of the 106 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 83 cost less (the lowest, Caddy, $19.99) and 23 cost more. Across every kind of product for the same trades, 120 of 167 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VantaWeb](https://aireceptionists.cc/receptionists/vantaweb/alternatives).
 
 ### Is VantaWeb or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, VantaWeb costs less: $414 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs VantaWeb, side by side](https://aireceptionists.cc/compare/agentzap-vs-vantaweb).
+At 300 calls a month of about 3 minutes, VantaWeb costs less: $414 a month against $632.50 for AgentZap, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [AgentZap vs VantaWeb, side by side](https://aireceptionists.cc/compare/agentzap-vs-vantaweb).
 
 ### Is VantaWeb or Upfirst cheaper?
 
-At 300 calls a month of about 3 minutes, Upfirst costs less: $159.95 a month against $414 for VantaWeb, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Upfirst vs VantaWeb, side by side](https://aireceptionists.cc/compare/upfirst-vs-vantaweb).
+At 300 calls a month of about 3 minutes, Upfirst costs less: $159.95 a month against $414 for VantaWeb, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [Upfirst vs VantaWeb, side by side](https://aireceptionists.cc/compare/upfirst-vs-vantaweb).
 
 ### Does VantaWeb have a free trial?
 
-VantaWeb says it offers no free trial: "There is no free trial". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+VantaWeb says it offers no free trial: "There is no free trial". [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is VantaWeb HIPAA compliant?
 
@@ -76,7 +84,7 @@ VantaWeb names 23 trades on its own pages: dental offices, HVAC contractors, plu
 
 ### What are the alternatives to VantaWeb?
 
-268 other AI receptionists and answering services serve the same trades or any small business. VantaWeb alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+317 other AI receptionists and answering services serve the same trades or any small business. VantaWeb alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

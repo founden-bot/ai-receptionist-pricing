@@ -8,12 +8,12 @@ This counts only an AI that answers the business's calls and talks with the call
 
 ## Others that connect to AccuLynx
 
-19 others say on their own pages that they connect to AccuLynx, 11 of them directly. The lowest bills on a plan that includes the connection:
+20 others say on their own pages that they connect to AccuLynx, 12 of them directly. The lowest bills on a plan that includes the connection:
 
 | Receptionist | 100 calls | 300 calls | 600 calls |
 | --- | ---: | ---: | ---: |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | $90 | $90 |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $67 | $199 | $399 |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $165 | $310 | $535 |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $185 | $450 | Not stated |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $237 | $633 | $1,109 |
 | [Local Call AI](https://aireceptionists.cc/receptionists/local-call-ai) | $497 | $637 | $952 |

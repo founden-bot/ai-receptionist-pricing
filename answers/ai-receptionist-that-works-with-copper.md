@@ -1,16 +1,16 @@
 # AI receptionists that work with Copper: 18 compared by monthly bill (December 2026)
 
-**Short answer.** 18 AI receptionists and answering services say on their own pages that they connect to Copper, 15 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199) and [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) ($239), each on a plan that includes the connection.
+**Short answer.** 18 AI receptionists and answering services say on their own pages that they connect to Copper, 15 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199), [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) ($298) and [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) ($299), each on a plan that includes the connection.
 
 ## What each says about Copper
 
 | Receptionist | 300 calls a month | Connection | In its own words |
 | --- | ---: | --- | --- |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Direct | "Log every call as a Phone Call activity on the right Copper person, with the AI summary, the tags and the recording link, and texts by day" ([source](https://www.withallo.com/integrations)) |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Direct | "Marlie AI answers your calls, qualifies the lead, and creates People, Companies, and Opportunities in Copper" ([source](https://www.marlie.ai/integrations)) |
-| [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) | $239 | Direct | "Copper Keep all contacts in the same place, automate recurring tasks, and maintain personalized relations at scale." ([source](https://www.cloudtalk.io/integrations)) |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Direct | "Sales reps use NEXT and XBert AI to update contacts, move opportunities, and track follow-up tasks in Copper during customer conversations." ([source](https://www.nextiva.com/integrations)) |
+| [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) | $299 | Direct | "Copper Keep all contacts in the same place, automate recurring tasks, and maintain personalized relations at scale." ([source](https://www.cloudtalk.io/integrations)) |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $299 | Direct | "Copper CRM + NextPhone: Google Workspace Native Integration" ([source](https://www.getnextphone.com/blog/topic/integrations)) |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $310 | Direct | "Log every call as a Phone Call activity on the right Copper person, with the AI summary, the tags and the recording link, and texts by day" ([source](https://www.withallo.com/integrations)) |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Direct | "ZC Zoho CRM C Copper C Close F Freshsales" ([source](https://buzzwisely.com/integrations)) |
 | [LegalClerk.ai](https://aireceptionists.cc/receptionists/legalclerk-ai) | $400 | Direct | "Copper Integration / LegalClerk.ai" ([source](https://legalclerk.ai/integrations/copper-ai-legal-answering-workflow-integration)) |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Direct | "Copper CRM Integration / Google Workspace CRM" ([source](https://agentzap.ai/integrations/copper)) |
@@ -32,7 +32,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/copper](https
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-28. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-30. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

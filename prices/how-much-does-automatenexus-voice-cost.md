@@ -1,6 +1,6 @@
 # How much does AutomateNexus Voice cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** AutomateNexus Voice is an AI receptionist. Its lowest published plan is $49 a month with 500 minutes. An extra minute costs $0.10. 300 calls a month of about 3 minutes each come to $89 a month on Call Catcher. Read on automatenexusvoice.com, Dec 27, 2026.
+**Short answer.** AutomateNexus Voice is an AI receptionist. Its lowest published plan is $49 a month with 500 minutes. An extra minute costs $0.10. 300 calls a month of about 3 minutes each come to $89 a month on Call Catcher. Read on automatenexusvoice.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -11,7 +11,7 @@
 | Revenue Rescue | $497 | 5,000 minutes | $0.10 a minute |
 | Total Takeover | $997 | 10,000 minutes | $0.10 a minute |
 
-Prices read on [its own page](https://automatenexusvoice.com/pricing), 2026-12-27.
+Prices read on [its own page](https://automatenexusvoice.com/pricing), 2026-12-30.
 
 ## What a real month comes to
 
@@ -42,9 +42,21 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ## More about AutomateNexus Voice
 
+### What is AutomateNexus Voice?
+
+AutomateNexus Voice is an AI receptionist that answers and transfers calls around the clock. AutomateNexus Voice is a veteran-owned Seattle AI receptionist that answers calls 24/7 in 32+ languages, qualifies callers, books into Google Calendar and transfers calls, on month-to-month plans from $49 a month with a flat $0.10 a minute over the plan.
+
 ### How much does AutomateNexus Voice cost a year?
 
-AutomateNexus Voice's lowest published plan, Call Catcher, is $49 a month, or $588 a year. For 300 calls a month of 3 minutes each, Call Catcher costs $89 a month, or $1,068 for twelve months at the same usage. Prices from automatenexusvoice.com, read Dec 27, 2026. Renewal prices can change.
+AutomateNexus Voice's lowest published plan, Call Catcher, is $49 a month, or $588 a year. For 300 calls a month of 3 minutes each, Call Catcher costs $89 a month, or $1,068 for twelve months at the same usage. Prices from automatenexusvoice.com, read Dec 30, 2026. Renewal prices can change.
+
+### Is AutomateNexus Voice legit, and is it any good?
+
+Erin, its CEO, founded it in Seattle. It is owned by a veteran. It has 5.0 of 5 from 3 reviews on Clutch (Dec 30, 2026). You cancel in your account settings. It then runs to the end of the period you paid for.
+
+### What do customers say about AutomateNexus Voice?
+
+It has 5.0 of 5 from 3 reviews on Clutch (Dec 30, 2026).
 
 ### Can I cancel AutomateNexus Voice?
 
@@ -56,23 +68,23 @@ You set up the two smaller plans yourself, in under 20 minutes by its own word. 
 
 ### Has AutomateNexus Voice raised its prices?
 
-Its plans changed. A $49 plan was added under the $197 one in the summer. The larger plans kept their prices. Its lowest price was $197 a month (2,000 minutes) on May 13, 2026 and is $49 a month (500 minutes) today. From dated copies of automatenexusvoice.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+Its plans changed. A $49 plan was added under the $197 one in the summer. The larger plans kept their prices. Its lowest price was $197 a month (2,000 minutes) on May 13, 2026 and is $49 a month (500 minutes) today. From dated copies of automatenexusvoice.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 30, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is AutomateNexus Voice cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of AutomateNexus Voice that costs least at that volume comes to $89 a month on its published prices. Of the 106 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 8 cost less (the lowest, Caddy, $19.99) and 98 cost more. Across every kind of product for the same trades, 11 of 154 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice/alternatives).
+At 300 calls a month of about 3 minutes, the plan of AutomateNexus Voice that costs least at that volume comes to $89 a month on its published prices. Of the 107 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 8 cost less (the lowest, Caddy, $19.99) and 99 cost more. Across every kind of product for the same trades, 12 of 167 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice/alternatives).
 
 ### Is AutomateNexus Voice or Bland AI cheaper?
 
-At 300 calls a month of about 3 minutes, AutomateNexus Voice costs less: $89 a month against $126 for Bland AI, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AutomateNexus Voice vs Bland AI, side by side](https://aireceptionists.cc/compare/automatenexus-voice-vs-bland-ai).
+At 300 calls a month of about 3 minutes, AutomateNexus Voice costs less: $89 a month against $126 for Bland AI, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [AutomateNexus Voice vs Bland AI, side by side](https://aireceptionists.cc/compare/automatenexus-voice-vs-bland-ai).
 
 ### Is AutomateNexus Voice or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, AutomateNexus Voice costs less: $89 a month against $409 for Frontivo.io, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AutomateNexus Voice vs Frontivo.io, side by side](https://aireceptionists.cc/compare/automatenexus-voice-vs-frontivo).
+At 300 calls a month of about 3 minutes, AutomateNexus Voice costs less: $89 a month against $409 for Frontivo.io, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [AutomateNexus Voice vs Frontivo.io, side by side](https://aireceptionists.cc/compare/automatenexus-voice-vs-frontivo).
 
 ### Does AutomateNexus Voice have a free trial?
 
-AutomateNexus Voice's pages state no free trial of a set length. What they say about trying it: "Can I see it in action before I subscribe? Yes, book a demo ... or try the interactive demo on our homepage". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+AutomateNexus Voice's pages state no free trial of a set length. What they say about trying it: "Can I see it in action before I subscribe? Yes, book a demo ... or try the interactive demo on our homepage". [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear AutomateNexus Voice before I buy?
 
@@ -96,7 +108,7 @@ AutomateNexus Voice names 12 trades on its own pages: dental offices, medical pr
 
 ### What are the alternatives to AutomateNexus Voice?
 
-296 other AI receptionists and answering services serve the same trades or any small business. AutomateNexus Voice alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+351 other AI receptionists and answering services serve the same trades or any small business. AutomateNexus Voice alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

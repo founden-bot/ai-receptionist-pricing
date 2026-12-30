@@ -1,17 +1,17 @@
 # What does an AI receptionist cost a restaurant? (December 2026)
 
-An AI receptionist costs a restaurant from $50 a month (SkipCalls) for 300 calls of about 3 minutes, and the middle of 44 published bills is $249. For 100 calls it starts at $30 (SkipCalls) and for 500 and 1,000 calls at $90 (Allo AI Receptionist). For 300 calls on a plan that connects directly to OpenTable it starts at $199 (Loman AI), to Resy at $199 (Loman AI) and to Toast at $199 (Loman AI).
+An AI receptionist costs a restaurant from $50 a month (SkipCalls) for 300 calls of about 3 minutes, and the middle of 45 published bills is $250. For 100 calls it starts at $30 (SkipCalls) and for 500 and 1,000 calls at $99 (GlobCall). For 300 calls on a plan that connects directly to OpenTable it starts at $199 (Loman AI), to Resy at $199 (Loman AI) and to Toast at $199 (Loman AI).
 
 ## By number of calls
 
 | Calls a month | Lowest bill | At | Middle bill | Bills published |
 | ---: | ---: | --- | ---: | ---: |
-| 100 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $135 | 47 |
-| 200 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $204 | 46 |
-| 300 | $50 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $249 | 44 |
-| 500 | $90* | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $319 | 42 |
-| 1,000 | $90* | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $579 | 38 |
-| 2,000 | $90* | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $1,124 | 37 |
+| 100 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $135 | 48 |
+| 200 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $206 | 47 |
+| 300 | $50 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $250 | 45 |
+| 500 | $99* | [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $339 | 43 |
+| 1,000 | $99* | [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $579 | 39 |
+| 2,000 | $99* | [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $1,226 | 39 |
 
 A plan marked * prints no number of calls it stops at; its terms may still limit unusual use.
 
@@ -19,12 +19,12 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 
 | The plan | Lowest at 300 calls | Lowest at 1,000 calls | To choose from |
 | --- | --- | --- | ---: |
-| Books the appointment | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 46 |
-| Puts urgent calls through to you | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 42 |
-| Texts the caller | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 40 |
-| All three on one plan | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 37 |
-| Answers in Spanish | $50 (SkipCalls) | $90 (Allo AI Receptionist) | 34 |
-| Prints how much use is included | $50 (SkipCalls) | $250 (NeverClosed.AI) | 38 |
+| Books the appointment | $50 (SkipCalls) | $99 (GlobCall) | 47 |
+| Puts urgent calls through to you | $50 (SkipCalls) | $99 (GlobCall) | 43 |
+| Texts the caller | $50 (SkipCalls) | $99 (GlobCall) | 40 |
+| All three on one plan | $50 (SkipCalls) | $99 (GlobCall) | 37 |
+| Answers in Spanish | $50 (SkipCalls) | $150 (Maple) | 34 |
+| Prints how much use is included | $50 (SkipCalls) | $250 (NeverClosed.AI) | 40 |
 
 ## The software restaurants use
 
@@ -43,13 +43,13 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | --- | ---: | ---: | ---: | ---: |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $30 | $50 | $224 | $509 |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $49 | $89 | $149 | $297 |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | $90 | $90 | $90 |
 | [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | $99 | $99 | $99 |
 | [VirtualPBX](https://aireceptionists.cc/receptionists/virtualpbx) | $99 | $99 | $99 | $99 |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $120 | $144 | $225 | $390 |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | $149 | $299 | ask |
 | [Maple](https://aireceptionists.cc/receptionists/maple) | $150 | $150 | $150 | $150 |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $64 | $154 | $244 | $469 |
+| [Dialora AI](https://aireceptionists.cc/receptionists/dialora) | $64 | $154 | $244 | $437 |
 | [Aira](https://aireceptionists.cc/receptionists/aira) | $70 | $160 | $299 | $579 |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $70 | $160 | $299 | $579 |
 | [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $69 | $160 | $278 | $398 |
@@ -61,7 +61,6 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [Voka AI](https://aireceptionists.cc/receptionists/voka-ai) | $89 | $203 | $283 | $553 |
 | [NuTalk](https://aireceptionists.cc/receptionists/nutalk) | $65 | $215 | $299 | $299 |
 | [AI Recepts](https://aireceptionists.cc/receptionists/ai-recepts) | $99 | $219 | $339 | $639 |
-| [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) | $159 | $239 | $499 | $999 |
 | [OpenVBX](https://aireceptionists.cc/receptionists/openvbx) | $249 | $249 | $249 | $249 |
 | [Yelp Host](https://aireceptionists.cc/receptionists/yelp-host) | $249 | $249 | $249 | $374 |
 | [NeverClosed.AI](https://aireceptionists.cc/receptionists/neverclosed-ai) | $250 | $250 | $250 | $250 |
@@ -69,10 +68,12 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $114 | $264 | $414 | $789 |
 | [AI Phone 360](https://aireceptionists.cc/receptionists/ai-phone-360) | $116 | $266 | $416 | $686 |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $100 | $298 | $496 | $991 |
+| [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) | $149 | $299 | $499 | $874 |
 | [Hailey](https://aireceptionists.cc/receptionists/hailey) | $199 | $299 | $449 | $824 |
 | [VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet) | $99 | $299 | $599 | ask |
 | [RingFoods](https://aireceptionists.cc/receptionists/ringfoods) | $135 | $300 | $425 | $800 |
-| [Ringmere](https://aireceptionists.cc/receptionists/ringmere) | $111 | $303 | $495 | $916 |
+| [Ringmere](https://aireceptionists.cc/receptionists/ringmere) | $110 | $302 | $494 | $914 |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $165 | $310 | $460 | $835 |
 | [Captivite](https://aireceptionists.cc/receptionists/captivite) | $159 | $339 | $449 | $674 |
 | [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $135 | $349 | $524 | $1,049 |
 | [VoiceController](https://aireceptionists.cc/receptionists/voicecontroller) | $134 | $359 | $659 | $1,409 |
@@ -80,10 +81,10 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [SEEB AI](https://aireceptionists.cc/receptionists/seeb-ai) | $195 | $395 | $595 | $995 |
 | [Evoriqa](https://aireceptionists.cc/receptionists/evoriqa) | $99 | $399 | $399 | ask |
 | [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $162 | $409 | ask | ask |
-| [Rexpt](https://aireceptionists.cc/receptionists/rexpt) | $119 | at most $435 | at most $599 | at most $1,485 |
 | [Merrows](https://aireceptionists.cc/receptionists/merrows) | $171 | $441 | $562 | $1,048 |
 | [Aloware](https://aireceptionists.cc/receptionists/aloware) | $449 | $449 | $449 | $499 |
 | [Newo.ai](https://aireceptionists.cc/receptionists/newo-ai) | $175 | $449 | $749 | $1,499 |
+| [Rexpt](https://aireceptionists.cc/receptionists/rexpt) | $119 | at most $460 | at most $599 | at most $1,510 |
 | [ZenOp](https://aireceptionists.cc/receptionists/zenop) | $350 | $550 | ask | ask |
 | [CallSetter AI](https://aireceptionists.cc/receptionists/callsetter-ai) | $497 | $587 | $767 | $1,217 |
 | [MapleVoice](https://aireceptionists.cc/receptionists/maplevoice) | $376 | $730 | $984 | $1,569 |
@@ -93,7 +94,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 
 **What is the cheapest AI receptionist for restaurants?**
 
-For 100 calls a month $30 (SkipCalls), for 300 calls a month $50 (SkipCalls), for 1,000 calls a month $90 (Allo AI Receptionist). Allo AI Receptionist prints no number of calls its plan stops at, so ask before you send it a busy line. On a plan that says how much use is included, 300 calls start at $50 (SkipCalls) and 1,000 at $250 (NeverClosed.AI).
+For 100 calls a month $30 (SkipCalls), for 300 calls a month $50 (SkipCalls), for 1,000 calls a month $99 (GlobCall). GlobCall prints no number of calls its plan stops at, so ask before you send it a busy line. On a plan that says how much use is included, 300 calls start at $50 (SkipCalls) and 1,000 at $250 (NeverClosed.AI).
 
 **Which AI receptionists connect to OpenTable, Resy or Toast?**
 
@@ -105,11 +106,11 @@ For the calls you forward. Set your phone to forward only when nobody answers an
 
 **What happens when a month is busier than the plan?**
 
-Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. 9 of the 47 priced here have no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
+Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. 9 of the 48 priced here have no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
 
 **Is an AI receptionist cheaper than an answering service?**
 
-Usually. Where people answer, 300 calls of 3 minutes start at $1,175 (Go Answer) a month across 9 services that do the whole job, against $249 for the middle AI receptionist here. A person is still the better choice where callers are upset or no two conversations are alike.
+Usually. Where people answer, 300 calls of 3 minutes start at $340 (Answering Specialists) a month across 12 services that do the whole job, against $250 for the middle AI receptionist here. A person is still the better choice where callers are upset or no two conversations are alike.
 
 ---
 

@@ -1,4 +1,4 @@
-# How much does a locksmith answering service cost? (December 2026)
+# How much does a locksmith answering service cost? (Invalid Date)
 
 **Short answer.** With people answering, $456 to $915 a month for 100 calls of 3 minutes. The lowest of those that name locksmiths is [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service), at $456. What an AI receptionist costs for the same work: [the ones for locksmiths](best-ai-receptionist-for-locksmiths.md).
 
@@ -14,6 +14,6 @@
 
 Somebody locked out wants a time and a price on the first call. Ask whether the service may give yours, and whether it dispatches or only takes a message.
 
-Read on December 25, 2026. More: [aireceptionists.cc/for/locksmiths](https://aireceptionists.cc/for/locksmiths).
+Read on Invalid Date. More: [aireceptionists.cc/for/locksmiths](https://aireceptionists.cc/for/locksmiths).
 
 License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

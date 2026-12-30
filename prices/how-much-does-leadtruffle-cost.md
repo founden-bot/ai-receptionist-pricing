@@ -16,6 +16,18 @@ What 300 calls a month cost at LeadTruffle cannot be worked out from its pages. 
 
 ## More about LeadTruffle
 
+### What is LeadTruffle?
+
+LeadTruffle is an AI that answers calls, follows up leads and books jobs for home-service contractors. LeadTruffle is a 24/7 AI voice answering, missed-call text-back, and lead-qualification platform built for home-service contractors. It answers inbound calls, follows up with Google LSA, Yelp, Thumbtack, and Meta leads, transfers live calls, and books directly into ServiceTitan, Housecall Pro, and Jobber on month-to-month plans (quote on demo).
+
+### Is LeadTruffle legit, and is it any good?
+
+It is based in Dripping Springs, Texas, US. It has 4.5 of 5 from 13 Trustpilot reviews. Every plan is month to month, and only Enterprise may offer an annual agreement.
+
+### What do customers say about LeadTruffle?
+
+It has 4.5 of 5 from 13 reviews on Trustpilot (Dec 30, 2026).
+
 ### Can I cancel LeadTruffle?
 
 Every plan is month to month, and only Enterprise may offer an annual agreement.
@@ -26,7 +38,7 @@ LeadTruffle says most customers are live within 24 to 48 hours.
 
 ### Does LeadTruffle have a free trial?
 
-LeadTruffle's pages state no free trial of a set length. What they say about trying it: "No long-term contracts, month-to-month, cancel anytime; demo required for pricing". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+LeadTruffle's pages state no free trial of a set length. What they say about trying it: "No long-term contracts, month-to-month, cancel anytime; demo required for pricing". [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call LeadTruffle's AI receptionist before I buy?
 
@@ -50,7 +62,7 @@ LeadTruffle names 10 trades on its own pages: HVAC contractors, plumbers, electr
 
 ### What are the alternatives to LeadTruffle?
 
-213 other AI receptionists and answering services serve the same trades. LeadTruffle alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+258 other AI receptionists and answering services serve the same trades. LeadTruffle alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -16,9 +16,17 @@ What 300 calls a month cost at LEX Reception cannot be worked out from its pages
 
 ## More about LEX Reception
 
+### What is LEX Reception?
+
+LEX Reception is a team of people, not AI, answering law firm calls around the clock. Human-only 24/7 legal answering and intake service for law firms (explicitly no AI; operated by AnywhereWorks, Inc.), billed per minute month-to-month with a 30-day / 150-minute free trial and prices given by quote.
+
+### Is LEX Reception legit, and is it any good?
+
+It is based in United States (governed by North Carolina law; AnywhereWorks, Inc. dba LEX Reception). It has 4.9 of 5 from 1,389 Trustpilot reviews. Its app has 4.8 of 5 from 561 ratings on Apple's App Store. You can try it for 30 days before you pay. You can end the agreement at any time by writing to Lex. So can Lex.
+
 ### What do customers say about LEX Reception?
 
-Its app has 4.8 of 5 from 561 ratings on Apple's App Store.
+It has 4.9 of 5 from 1,389 reviews on Trustpilot (Dec 30, 2026). Its app has 4.8 of 5 from 561 ratings on Apple's App Store.
 
 ### Can I cancel LEX Reception?
 
@@ -26,7 +34,7 @@ You can end the agreement at any time by writing to Lex. So can Lex.
 
 ### Does LEX Reception have a free trial?
 
-Yes: LEX Reception states a 30-day free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+LEX Reception states a 30-day free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is LEX Reception HIPAA compliant?
 
@@ -46,7 +54,7 @@ LEX Reception names one trade on its own pages: law firms.
 
 ### What are the alternatives to LEX Reception?
 
-197 other AI receptionists and answering services serve the same trades. LEX Reception alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+242 other AI receptionists and answering services serve the same trades. LEX Reception alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

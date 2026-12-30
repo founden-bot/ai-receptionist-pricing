@@ -1,6 +1,6 @@
 # How much does Goodcall cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Goodcall is a platform for building your own AI voice agent. Its lowest published plan is $79 a month with 100 different callers. An extra caller costs $0.79. 300 calls a month of about 3 minutes each come to $129 a month on Growth. Read on goodcall.com, Dec 27, 2026.
+**Short answer.** Goodcall is a platform for building your own AI voice agent. Its lowest published plan is $79 a month with 100 different callers. An extra caller costs $0.79. 300 calls a month of about 3 minutes each come to $129 a month on Growth. Read on goodcall.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -11,7 +11,7 @@
 | Scale | $299 | 2,000 different callers | $0.15 a caller |
 | Enterprise | On request | Not stated | Not stated |
 
-Prices read on [its own page](https://www.goodcall.com/pricing), 2026-12-27.
+Prices read on [its own page](https://www.goodcall.com/pricing), 2026-12-30.
 
 ## What a real month comes to
 
@@ -41,9 +41,21 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ## More about Goodcall
 
+### What is Goodcall?
+
+Goodcall is an AI phone agent for small businesses, set up by chatting with its AI builder. Goodcall is an AI-only phone agent for small businesses, built by chatting with an AI builder called Gabi, billed per unique customer served per month rather than per minute.
+
 ### How much does Goodcall cost a year?
 
-Goodcall's lowest published plan, Starter, is $79 a month, or $948 a year. For 300 calls a month of 3 minutes each, Growth costs $129 a month, or $1,548 for twelve months at the same usage. Prices from goodcall.com, read Dec 27, 2026. Renewal prices can change.
+Goodcall's lowest published plan, Starter, is $79 a month, or $948 a year. For 300 calls a month of 3 minutes each, Growth costs $129 a month, or $1,548 for twelve months at the same usage. Prices from goodcall.com, read Dec 30, 2026. Renewal prices can change.
+
+### Is Goodcall legit, and is it any good?
+
+It is based in Palo Alto, California, United States. It has 2.5 of 5 from 5 reviews on Trustpilot (Dec 30, 2026). Goodcall plans are month to month, and you can cancel or downgrade at any time from Settings and Billing in the app.
+
+### What do customers say about Goodcall?
+
+It has 2.5 of 5 from 5 reviews on Trustpilot (Dec 30, 2026).
 
 ### Can I cancel Goodcall?
 
@@ -51,23 +63,23 @@ Goodcall plans are month to month, and you can cancel or downgrade at any time f
 
 ### Has Goodcall raised its prices?
 
-No, it got cheaper. Its lowest price is still $79 a month (100 calls). A month of 300 calls of three minutes came to $154 then and comes to $129 now. Goodcall counts callers, not calls: the same person ringing twice in a month is one. From dated copies of goodcall.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No, it got cheaper. Its lowest price is still $79 a month (100 calls). A month of 300 calls of three minutes came to $154 then and comes to $129 now. Goodcall counts callers, not calls: the same person ringing twice in a month is one. From dated copies of goodcall.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 30, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is Goodcall cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Goodcall that costs least at that volume comes to $129 a month on its published prices. Of the 15 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 5 cost less (the lowest, Retell AI, $63) and 10 cost more. Across every kind of product for the same trades, 24 of 164 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Goodcall](https://aireceptionists.cc/receptionists/goodcall/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Goodcall that costs least at that volume comes to $129 a month on its published prices. Of the 16 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 6 cost less (the lowest, Telnyx AI, $45) and 10 cost more. Across every kind of product for the same trades, 24 of 176 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Goodcall](https://aireceptionists.cc/receptionists/goodcall/alternatives).
 
 ### Is Goodcall or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Goodcall costs less: $129 a month against $160 for Ask Benny, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Goodcall, side by side](https://aireceptionists.cc/compare/ask-benny-vs-goodcall).
+At 300 calls a month of about 3 minutes, Goodcall costs less: $129 a month against $160 for Ask Benny, on their published prices (read Dec 30, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Goodcall, side by side](https://aireceptionists.cc/compare/ask-benny-vs-goodcall).
 
 ### Is Goodcall or Dialzara cheaper?
 
-At 300 calls a month of about 3 minutes, Goodcall costs less: $129 a month against $349 for Dialzara, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Dialzara vs Goodcall, side by side](https://aireceptionists.cc/compare/dialzara-vs-goodcall).
+At 300 calls a month of about 3 minutes, Goodcall costs less: $129 a month against $349 for Dialzara, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [Dialzara vs Goodcall, side by side](https://aireceptionists.cc/compare/dialzara-vs-goodcall).
 
 ### Does Goodcall have a free trial?
 
-Goodcall's pages state no free trial of a set length. What they say about trying it: "A free demo agent. Build it, test it, hear it answer, and only pay when you connect a number". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Goodcall's pages state no free trial of a set length. What they say about trying it: "A free demo agent. Build it, test it, hear it answer, and only pay when you connect a number". [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Goodcall HIPAA compliant?
 
@@ -87,7 +99,7 @@ Goodcall names 38 trades on its own pages: dental offices, medical practices, me
 
 ### What are the alternatives to Goodcall?
 
-302 other AI receptionists and answering services serve the same trades or any small business. Goodcall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+355 other AI receptionists and answering services serve the same trades or any small business. Goodcall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

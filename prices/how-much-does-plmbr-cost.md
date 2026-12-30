@@ -16,9 +16,13 @@ What 300 calls a month cost at PLMBR cannot be worked out from its pages. The 5 
 
 ## More about PLMBR
 
+### What is PLMBR?
+
+PLMBR is office software for home-service and construction firms, with an AI that answers calls. PLMBR is an AI 'office' for home-service and construction companies: its company-line voice agent answers and books calls into ServiceTitan, Housecall Pro or Jobber, and it also does dispatch, estimates, invoicing and bookkeeping, priced per company with no published price.
+
 ### Does PLMBR have a free trial?
 
-PLMBR's pages state no free trial of a set length. What they say about trying it: "Every company starts with setup: your jobs, prices and accounts come across ... Before it goes live it rehearses on a copy of your company, so you see what it would do before it does it". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+PLMBR's pages state no free trial of a set length. What they say about trying it: "Every company starts with setup: your jobs, prices and accounts come across ... Before it goes live it rehearses on a copy of your company, so you see what it would do before it does it". [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is PLMBR HIPAA compliant?
 
@@ -34,7 +38,7 @@ PLMBR names 6 trades on its own pages: HVAC contractors, plumbers, electricians,
 
 ### What are the alternatives to PLMBR?
 
-212 other AI receptionists and answering services serve the same trades. PLMBR alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+257 other AI receptionists and answering services serve the same trades. PLMBR alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

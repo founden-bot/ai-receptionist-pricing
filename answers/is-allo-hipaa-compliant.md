@@ -2,7 +2,7 @@
 
 **Short answer.** Yes: Allo AI Receptionist says on its own pages that it signs a HIPAA Business Associate Agreement (BAA), as a $50 a month add-on on its Business and Ultra plans. Get it signed before the first patient call goes through, and check in writing that it covers recordings, transcripts, text messages and whatever the receptionist connects to.
 
-What was read: "Yes. Allo signs a HIPAA Business Associate Agreement (BAA) with healthcare teams. It is a $50 a month add-on for the whole workspace, on the Business and Ultra plans" ([source](https://www.withallo.com/pricing), read December 23, 2026).
+What was read: "Yes. Allo signs a HIPAA Business Associate Agreement (BAA) with healthcare teams. It is a $50 a month add-on for the whole workspace, on the Business and Ultra plans" ([source](https://www.withallo.com/pricing), read December 29, 2026).
 
 A Business Associate Agreement is the contract US health privacy law asks for before a company handles patient information for a practice. "HIPAA compliant" on a page does not replace it. This is what the company's pages say, not legal advice.
 
@@ -10,9 +10,9 @@ A Business Associate Agreement is the contract US health privacy law asks for be
 
 | Calls a month | The bill | How |
 | ---: | ---: | --- |
-| 100 | $140 | AI Receptionist (add-on, per agent) with the $50 add-on: $95 a month (no call limit stated), plus the Business (per seat) plan it needs ($45) |
-| 300 | $140 | AI Receptionist (add-on, per agent) with the $50 add-on: $95 a month (no call limit stated), plus the Business (per seat) plan it needs ($45) |
-| 600 | $140 | AI Receptionist (add-on, per agent) with the $50 add-on: $95 a month (no call limit stated), plus the Business (per seat) plan it needs ($45) |
+| 100 | $215 | AI Free (one agent, no booking) with the $50 add-on: $50 a month, plus 300 minutes at $0.40, plus the Business (per seat) plan it needs ($45) |
+| 300 | $360 | AI Scale (whole team) with the $50 add-on: $290 a month with 800 minutes included, plus 100 extra minutes at $0.25, plus the Business (per seat) plan it needs ($45) |
+| 600 | $585 | AI Scale (whole team) with the $50 add-on: $290 a month with 800 minutes included, plus 1,000 extra minutes at $0.25, plus the Business (per seat) plan it needs ($45) |
 
 Every plan: [how much does Allo AI Receptionist cost](../prices/how-much-does-allo-cost.md).
 

@@ -8,7 +8,7 @@ This counts only an AI that answers the business's calls and talks with the call
 
 ## Others that connect to Yardi
 
-7 others say on their own pages that they connect to Yardi, 5 of them directly. The lowest bills on a plan that includes the connection:
+8 others say on their own pages that they connect to Yardi, 6 of them directly. The lowest bills on a plan that includes the connection:
 
 | Receptionist | 100 calls | 300 calls | 600 calls |
 | --- | ---: | ---: | ---: |

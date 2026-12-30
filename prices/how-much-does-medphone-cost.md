@@ -36,13 +36,21 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ## More about MedPhone
 
+### What is MedPhone?
+
+MedPhone is an AI front desk that answers calls and books appointments for medical practices. MedPhone AI is an AI front desk for medical practices, made by PhonesAI LLC. It answers inbound calls, books, moves and cancels appointments in athenaOne, sends refill requests to the clinical inbox, and transfers clinical or urgent calls to the practice's staff.
+
 ### How much does MedPhone cost a year?
 
 MedPhone's lowest published plan, Starter, is $150 a month, or $1,800 a year. For 300 calls a month of 3 minutes each, Starter costs $270 a month, or $3,240 for twelve months at the same usage. Prices from medphone.ai, read Dec 27, 2026. Renewal prices can change.
 
+### Is MedPhone legit, and is it any good?
+
+It is based in Cary, United States. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Is MedPhone cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of MedPhone that costs least at that volume comes to $270 a month on its published prices. Of the 82 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 52 cost less (the lowest, Caddy, $19.99) and 30 cost more. Across every kind of product for the same trades, 78 of 128 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MedPhone](https://aireceptionists.cc/receptionists/medphone/alternatives).
+At 300 calls a month of about 3 minutes, the plan of MedPhone that costs least at that volume comes to $270 a month on its published prices. Of the 84 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 54 cost less (the lowest, Caddy, $19.99) and 30 cost more. Across every kind of product for the same trades, 79 of 141 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MedPhone](https://aireceptionists.cc/receptionists/medphone/alternatives).
 
 ### Is MedPhone or Ask Benny cheaper?
 
@@ -50,11 +58,11 @@ At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month agai
 
 ### Is MedPhone or Convocore cheaper?
 
-At 300 calls a month of about 3 minutes, Convocore costs less: $182.04 a month against $270 for MedPhone, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Convocore vs MedPhone, side by side](https://aireceptionists.cc/compare/convocore-vs-medphone).
+At 300 calls a month of about 3 minutes, Convocore costs less: $182.04 a month against $270 for MedPhone, on their published prices (read Dec 27, 2026 and Dec 30, 2026). At another volume the order can change. [Convocore vs MedPhone, side by side](https://aireceptionists.cc/compare/convocore-vs-medphone).
 
 ### Does MedPhone have a free trial?
 
-The pages of MedPhone we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of MedPhone we read do not mention a free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is MedPhone HIPAA compliant?
 
@@ -70,7 +78,7 @@ MedPhone names 3 trades on its own pages: medical practices, optometrists and ho
 
 ### What are the alternatives to MedPhone?
 
-217 other AI receptionists and answering services serve the same trades. MedPhone alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+264 other AI receptionists and answering services serve the same trades. MedPhone alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

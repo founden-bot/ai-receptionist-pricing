@@ -1,6 +1,6 @@
 # How much does Gail cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Gail is an AI receptionist. Its lowest published plan is $425 a month with 3,000 minutes. 300 calls a month of about 3 minutes each come to $425 a month on Gail Agent. Read on meetgail.com, Dec 27, 2026.
+**Short answer.** Gail is an AI receptionist. Its lowest published plan is $425 a month with 3,000 minutes. 300 calls a month of about 3 minutes each come to $425 a month on Gail Agent. Read on meetgail.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -8,7 +8,7 @@
 | --- | ---: | --- | --- |
 | Gail Agent | $425 | 3,000 minutes | Not stated |
 
-Prices read on [its own page](https://www.meetgail.com/en/pricing), 2026-12-27.
+Prices read on [its own page](https://www.meetgail.com/en/pricing), 2026-12-30.
 
 ## What a real month comes to
 
@@ -34,9 +34,21 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ## More about Gail
 
+### What is Gail?
+
+Gail is an AI that handles calls and messages for insurance, banking and lending companies. Gail is a conversational AI platform for insurance, banking and lending companies, covering voice, text, chat, WhatsApp and email. Its voice agent takes inbound and outbound calls, qualifies leads, books appointments and hands off to a licensed agent when a question needs one.
+
 ### How much does Gail cost a year?
 
-Gail's lowest published plan, Gail Agent, is $425 a month, or $5,100 a year. For 300 calls a month of 3 minutes each, Gail Agent costs $425 a month, or $5,100 for twelve months at the same usage. Prices from meetgail.com, read Dec 27, 2026. Renewal prices can change.
+Gail's lowest published plan, Gail Agent, is $425 a month, or $5,100 a year. For 300 calls a month of 3 minutes each, Gail Agent costs $425 a month, or $5,100 for twelve months at the same usage. Prices from meetgail.com, read Dec 30, 2026. Renewal prices can change.
+
+### Is Gail legit, and is it any good?
+
+Gail is run by Nothing Technologies, Inc., a Delaware corporation that trades as Gail, and its terms are governed by Florida law. It has 4.6 of 5 from 27 Trustpilot reviews. On an order form, Gail's fees cannot be cancelled and are not refunded, unless the form says otherwise. Its self-serve plans follow its pricing page.
+
+### What do customers say about Gail?
+
+It has 4.6 of 5 from 27 reviews on Trustpilot (Dec 30, 2026).
 
 ### Can I cancel Gail?
 
@@ -44,19 +56,19 @@ On an order form, Gail's fees cannot be cancelled and are not refunded, unless t
 
 ### Is Gail cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Gail that costs least at that volume comes to $425 a month on its published prices. Of the 78 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 68 cost less (the lowest, Caddy, $19.99) and 10 cost more. Across every kind of product for the same trades, 99 of 123 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Gail](https://aireceptionists.cc/receptionists/gail/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Gail that costs least at that volume comes to $425 a month on its published prices. Of the 80 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 70 cost less (the lowest, Caddy, $19.99) and 10 cost more. Across every kind of product for the same trades, 104 of 136 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Gail](https://aireceptionists.cc/receptionists/gail/alternatives).
 
 ### Is Gail or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Gail costs less: $425 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Gail, side by side](https://aireceptionists.cc/compare/agentzap-vs-gail).
+At 300 calls a month of about 3 minutes, Gail costs less: $425 a month against $632.50 for AgentZap, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [AgentZap vs Gail, side by side](https://aireceptionists.cc/compare/agentzap-vs-gail).
 
 ### Is Gail or Aira cheaper?
 
-At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $425 for Gail, on their published prices (read Dec 27, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs Gail, side by side](https://aireceptionists.cc/compare/aira-vs-gail).
+At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $425 for Gail, on their published prices (read Dec 30, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs Gail, side by side](https://aireceptionists.cc/compare/aira-vs-gail).
 
 ### Does Gail have a free trial?
 
-Gail's pages state no free trial of a set length. What they say about trying it: "60 min of call time (one-time)". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Gail's pages state no free trial of a set length. What they say about trying it: "60 min of call time (one-time)". [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Gail HIPAA compliant?
 
@@ -72,7 +84,7 @@ Gail names one trade on its own pages: insurance agencies.
 
 ### What are the alternatives to Gail?
 
-186 other AI receptionists and answering services serve the same trades. Gail alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+229 other AI receptionists and answering services serve the same trades. Gail alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

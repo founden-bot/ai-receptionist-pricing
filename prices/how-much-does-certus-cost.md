@@ -16,9 +16,17 @@ What 300 calls a month cost at Certus AI cannot be worked out from its pages. Th
 
 ## More about Certus AI
 
-### What do Certus AI reviews say?
+### What is Certus AI?
 
-Certus shows 4.5 out of 5 on Trustpilot, without the number of reviews behind it.
+Certus AI is an AI that answers restaurant calls, takes food orders and books tables. Certus is an AI phone agent for restaurants. It answers the restaurant's calls, takes phone orders for pickup and delivery, books reservations and passes the order to the restaurant's point-of-sale system.
+
+### Is Certus AI legit, and is it any good?
+
+It has 4.1 of 5 from 27 Trustpilot reviews. Certus shows 4.5 out of 5 on Trustpilot, without the number of reviews behind it.
+
+### What do customers say about Certus AI?
+
+It has 4.1 of 5 from 27 reviews on Trustpilot (Dec 30, 2026). Certus shows 4.5 out of 5 on Trustpilot, without the number of reviews behind it.
 
 ### How long does Certus AI take to set up?
 
@@ -26,7 +34,7 @@ Setup takes under 15 minutes: you forward your phone line to a Certus number and
 
 ### Does Certus AI have a free trial?
 
-The pages of Certus AI we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Certus AI we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear Certus AI before I buy?
 
@@ -46,7 +54,7 @@ Certus AI names one trade on its own pages: restaurants.
 
 ### What are the alternatives to Certus AI?
 
-197 other AI receptionists and answering services serve the same trades. Certus AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+241 other AI receptionists and answering services serve the same trades. Certus AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -33,13 +33,17 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
+| [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar |
 | [Virtual Reception](https://aireceptionists.cc/receptionists/virtual-reception-ai) | $149 | Google Calendar |
 
 ## More about Ringzy AI
+
+### What is Ringzy AI?
+
+Ringzy AI is an AI receptionist that answers phone calls for US and Canadian small businesses. Ringzy AI is a 24/7 AI phone receptionist for US and Canada small businesses with transparent monthly plans starting at $39/mo (Basic, 200 minutes), $99/mo (Pro, 500 minutes, 12 languages, Google Calendar, Zapier and Missed Call SMS Recovery), and $299/mo (Enterprise, 2,000 minutes, call transfers with backups and on-call rotation), all backed by a 7-day free trial and $0 setup fee.
 
 ### How much does Ringzy AI cost a year?
 
@@ -51,19 +55,19 @@ No. Its lowest price is $39 a month (200 minutes), as on a copy of its pricing p
 
 ### Is Ringzy AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Ringzy AI that costs least at that volume comes to $179 a month on its published prices. Of the 99 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 32 cost less (the lowest, Caddy, $19.99) 2 the same, and 65 cost more. Across every kind of product for the same trades, 47 of 147 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Ringzy AI](https://aireceptionists.cc/receptionists/ringzy-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Ringzy AI that costs least at that volume comes to $179 a month on its published prices. Of the 100 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 33 cost less (the lowest, Caddy, $19.99) 2 the same, and 65 cost more. Across every kind of product for the same trades, 48 of 160 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Ringzy AI](https://aireceptionists.cc/receptionists/ringzy-ai/alternatives).
 
 ### Is Ringzy AI or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Ringzy AI costs less: $179 a month against $632.50 for AgentZap, on their published prices (read Dec 23, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Ringzy AI, side by side](https://aireceptionists.cc/compare/agentzap-vs-ringzy-ai).
+At 300 calls a month of about 3 minutes, Ringzy AI costs less: $179 a month against $632.50 for AgentZap, on their published prices (read Dec 23, 2026 and Dec 30, 2026). At another volume the order can change. [AgentZap vs Ringzy AI, side by side](https://aireceptionists.cc/compare/agentzap-vs-ringzy-ai).
 
 ### Is Ringzy AI or Call Agent AI cheaper?
 
-At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $179 for Ringzy AI, on their published prices (read Dec 23, 2026 and Dec 27, 2026). At another volume the order can change. [Call Agent AI vs Ringzy AI, side by side](https://aireceptionists.cc/compare/callagentai-vs-ringzy-ai).
+At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $179 for Ringzy AI, on their published prices (read Dec 23, 2026 and Dec 30, 2026). At another volume the order can change. [Call Agent AI vs Ringzy AI, side by side](https://aireceptionists.cc/compare/callagentai-vs-ringzy-ai).
 
 ### Does Ringzy AI have a promo code or discount?
 
-We found no promo code. Ringzy AI lists a 7-day free trial. 7-day free trial on every plan (card required at signup, not charged until trial ends, cancel any time) (ringzy.ai, checked Dec 23, 2026). [Ringzy AI promo code and 7-day free trial](https://aireceptionists.cc/receptionists/ringzy-ai/promo-code).
+Ringzy AI gives a new customer 2 months free on Basic or Pro with code HOLIDAY2026, until January 31, 2027, typed at checkout, as its own page states. We do not test offers at checkout, so check that it shows before you pay. [Ringzy AI discount: the terms, and what you pay after it](https://aireceptionists.cc/receptionists/ringzy-ai/promo-code).
 
 ### Does Ringzy AI have a free trial?
 
@@ -91,7 +95,7 @@ Ringzy AI names 7 trades on its own pages: dental offices, HVAC contractors, plu
 
 ### What are the alternatives to Ringzy AI?
 
-262 other AI receptionists and answering services serve the same trades or any small business. Ringzy AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+312 other AI receptionists and answering services serve the same trades or any small business. Ringzy AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

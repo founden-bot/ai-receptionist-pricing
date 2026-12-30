@@ -1,6 +1,6 @@
 # How much does PickMyCall (Alex) cost? Every published plan (December 2026)
 
-**Short answer.** PickMyCall (Alex) is an AI receptionist. Its lowest published plan is $19.99 a month. Read on apps.apple.com, Dec 27, 2026.
+**Short answer.** PickMyCall (Alex) is an AI receptionist. Its lowest published plan is $19.99 a month. Read on apps.apple.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -9,7 +9,7 @@
 | Solo | $19.99 | Not stated | Not stated |
 | Pro | $49.99 | Not stated | Not stated |
 
-Prices read on [its own page](https://apps.apple.com/us/app/pickmycall-ai-receptionist/id6778047368), 2026-12-27.
+Prices read on [its own page](https://apps.apple.com/us/app/pickmycall-ai-receptionist/id6778047368), 2026-12-30.
 
 ## Closest ones with a price you can work out
 
@@ -20,14 +20,22 @@ What 300 calls a month cost at PickMyCall (Alex) cannot be worked out from its p
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | None of the same |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | None of the same |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | None of the same |
 | [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | None of the same |
+| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | None of the same |
 
 ## More about PickMyCall (Alex)
 
+### What is PickMyCall (Alex)?
+
+PickMyCall (Alex) is an AI that answers calls and books jobs for people who work alone. PickMyCall's Alex answers the phone for people who work alone: it takes the call, books the job, texts the customer back and can ring a supplier for you, all from an iPhone or Android app.
+
 ### How much does PickMyCall (Alex) cost a year?
 
-PickMyCall (Alex)'s lowest published plan, Solo, is $19.99 a month, or $239.88 a year. Prices from apps.apple.com, read Dec 27, 2026. Renewal prices can change.
+PickMyCall (Alex)'s lowest published plan, Solo, is $19.99 a month, or $239.88 a year. Prices from apps.apple.com, read Dec 30, 2026. Renewal prices can change.
+
+### Is PickMyCall (Alex) legit, and is it any good?
+
+The app is published by Roojoom, Web Experiences Ltd., which its App Store listing names as the copyright holder. It is based in Tel Aviv, Israel. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call. You can try it for 7 days before you pay. If you stop early, you pay up to the day you cancel.
 
 ### Can I cancel PickMyCall (Alex)?
 
@@ -35,7 +43,7 @@ If you stop early, you pay up to the day you cancel. If you bought it in the App
 
 ### Does PickMyCall (Alex) have a free trial?
 
-Yes: PickMyCall (Alex) states a 7-day free trial, and its plans then start at $19.99 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+PickMyCall (Alex) states a 7-day free trial, and its plans then start at $19.99 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is PickMyCall (Alex) HIPAA compliant?
 
@@ -51,7 +59,7 @@ PickMyCall (Alex) names 4 trades on its own pages: home service businesses, salo
 
 ### What are the alternatives to PickMyCall (Alex)?
 
-226 other AI receptionists and answering services serve the same trades or any small business. PickMyCall (Alex) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+271 other AI receptionists and answering services serve the same trades or any small business. PickMyCall (Alex) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

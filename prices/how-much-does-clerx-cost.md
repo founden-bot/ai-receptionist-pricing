@@ -9,16 +9,28 @@ What 300 calls a month cost at Clerx cannot be worked out from its pages. The 5 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, Calendly, Cal.com |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Clio, Google Calendar, Microsoft Outlook, Calendly |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, Clio, HubSpot, Zapier |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $310 | Clio, Google Calendar, Microsoft Outlook, Calendly |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | HubSpot, GoHighLevel, Salesforce, monday.com |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Google Calendar, Microsoft Outlook, Calendly, MyCase |
 
 ## More about Clerx
 
+### What is Clerx?
+
+Clerx is an AI that takes calls and messages from new clients for law firms and books consultations. AI intake for law firms (calls, website chat, SMS, social) that qualifies leads, books consultations and syncs into legal practice-management systems; quote-based pricing.
+
+### Is Clerx legit, and is it any good?
+
+It has 4.2 of 5 from 6 reviews on Trustpilot (Dec 30, 2026).
+
+### What do customers say about Clerx?
+
+It has 4.2 of 5 from 6 reviews on Trustpilot (Dec 30, 2026).
+
 ### Does Clerx have a free trial?
 
-The pages of Clerx we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Clerx we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Clerx HIPAA compliant?
 
@@ -38,7 +50,7 @@ Clerx names one trade on its own pages: law firms.
 
 ### What are the alternatives to Clerx?
 
-197 other AI receptionists and answering services serve the same trades. Clerx alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+242 other AI receptionists and answering services serve the same trades. Clerx alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

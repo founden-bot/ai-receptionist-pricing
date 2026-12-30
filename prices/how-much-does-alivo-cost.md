@@ -16,9 +16,13 @@ What 300 calls a month cost at Alivo cannot be worked out from its pages. The 5 
 
 ## More about Alivo
 
+### What is Alivo?
+
+Alivo is a set of AI agents for roofers; one answers calls and books inspections. Alivo is a roofing-only suite of AI agents, and its phone agent Lilly answers calls 24/7 and books inspections into the roofer's CRM; pricing is demo-only.
+
 ### Does Alivo have a free trial?
 
-The pages of Alivo we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Alivo we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Alivo HIPAA compliant?
 
@@ -34,7 +38,7 @@ Alivo names 2 trades on its own pages: roofers and fence companies.
 
 ### What are the alternatives to Alivo?
 
-205 other AI receptionists and answering services serve the same trades. Alivo alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+249 other AI receptionists and answering services serve the same trades. Alivo alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

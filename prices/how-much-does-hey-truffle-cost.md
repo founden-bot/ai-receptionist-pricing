@@ -1,6 +1,6 @@
 # How much does Hey Truffle cost? Every published plan (December 2026)
 
-**Short answer.** Hey Truffle is an AI receptionist. Its lowest published plan is $199 a month. Read on heytruffle.ai, Dec 27, 2026.
+**Short answer.** Hey Truffle is an AI receptionist. Its lowest published plan is $199 a month. Read on heytruffle.ai, Dec 30, 2026.
 
 ## Every plan
 
@@ -8,7 +8,7 @@
 | --- | ---: | --- | --- |
 | Starting price | $199 | Not stated | Not stated |
 
-Prices read on [its own page](https://heytruffle.ai/pricing/), 2026-12-27.
+Prices read on [its own page](https://heytruffle.ai/pricing/), 2026-12-30.
 
 ## Closest ones with a price you can work out
 
@@ -24,13 +24,17 @@ What 300 calls a month cost at Hey Truffle cannot be worked out from its pages. 
 
 ## More about Hey Truffle
 
+### What is Hey Truffle?
+
+Hey Truffle is an AI phone host that answers restaurant calls, books tables and takes takeout orders. heytruffle is an AI phone host for restaurants: it answers the restaurant's line day and night, books reservations into the reservation book, sends takeout orders to the point-of-sale system, and passes a call to the restaurant's team when a guest asks for a person. Its own account team builds and tunes each host, starting at $199 per location per month.
+
 ### How much does Hey Truffle cost a year?
 
-Hey Truffle's lowest published plan, Starting price, is $199 a month, or $2,388 a year. Prices from heytruffle.ai, read Dec 27, 2026. Renewal prices can change.
+Hey Truffle's lowest published plan, Starting price, is $199 a month, or $2,388 a year. Prices from heytruffle.ai, read Dec 30, 2026. Renewal prices can change.
 
 ### Does Hey Truffle have a free trial?
 
-Hey Truffle's pages state no free trial of a set length. What they say about trying it: "90 day pilot. If heytruffle isn’t working for you, you leave at day 90 at no cost". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Hey Truffle's pages state no free trial of a set length. What they say about trying it: "90 day pilot. If heytruffle isn’t working for you, you leave at day 90 at no cost". [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call Hey Truffle's AI receptionist before I buy?
 
@@ -50,7 +54,7 @@ Hey Truffle names one trade on its own pages: restaurants.
 
 ### What are the alternatives to Hey Truffle?
 
-197 other AI receptionists and answering services serve the same trades. Hey Truffle alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+241 other AI receptionists and answering services serve the same trades. Hey Truffle alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

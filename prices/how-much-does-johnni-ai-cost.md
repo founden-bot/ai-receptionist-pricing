@@ -37,17 +37,25 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ## More about Johnni AI
 
+### What is Johnni AI?
+
+Johnni AI is an AI receptionist that answers calls and books jobs for trades and service businesses. Johnni AI is an Australian AI receptionist for trades and service businesses such as plumbers, electricians and HVAC companies. It answers calls around the clock, books jobs into a calendar or job system, transfers urgent calls to the owner, and is sold on monthly plans with included minutes and a per-minute overage.
+
 ### How much does Johnni AI cost a year?
 
 Johnni AI's lowest published plan, Starter (A$139), is $91 a month, or $1,092 a year. With annual billing it is $81 a month, or $972 a year. For 300 calls a month of 3 minutes each, Solo (A$249) costs $365 a month, or $4,380 for twelve months at the same usage before extras. Prices from johnni.ai, read Dec 27, 2026. Renewal prices can change.
 
+### Is Johnni AI legit, and is it any good?
+
+It is based in Brisbane, Australia. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call. You can try it for 7 days before you pay.
+
 ### Is Johnni AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Johnni AI that costs least at that volume comes to $365 a month on its published prices. Of the 93 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 71 cost less (the lowest, Caddy, $19.99) and 22 cost more. Across every kind of product for the same trades, 102 of 140 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Johnni AI](https://aireceptionists.cc/receptionists/johnni-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Johnni AI that costs least at that volume comes to $365 a month on its published prices. Of the 94 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 73 cost less (the lowest, Caddy, $19.99) and 21 cost more. Across every kind of product for the same trades, 106 of 153 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Johnni AI](https://aireceptionists.cc/receptionists/johnni-ai/alternatives).
 
 ### Is Johnni AI or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Johnni AI costs less: $365 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Johnni AI, side by side](https://aireceptionists.cc/compare/agentzap-vs-johnni-ai).
+At 300 calls a month of about 3 minutes, Johnni AI costs less: $365 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 30, 2026). At another volume the order can change. [AgentZap vs Johnni AI, side by side](https://aireceptionists.cc/compare/agentzap-vs-johnni-ai).
 
 ### Is Johnni AI or Ask Benny cheaper?
 
@@ -55,7 +63,7 @@ At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month agai
 
 ### Does Johnni AI have a free trial?
 
-Yes: Johnni AI states a 7-day free trial, and its plans then start at $91 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Johnni AI states a 7-day free trial, and its plans then start at $91 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call Johnni AI's AI receptionist before I buy?
 
@@ -75,7 +83,7 @@ Johnni AI names 8 trades on its own pages: HVAC contractors, plumbers, electrici
 
 ### What are the alternatives to Johnni AI?
 
-240 other AI receptionists and answering services serve the same trades or any small business. Johnni AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+288 other AI receptionists and answering services serve the same trades or any small business. Johnni AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

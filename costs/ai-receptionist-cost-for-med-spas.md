@@ -1,17 +1,17 @@
 # What does an AI receptionist cost a med spa? (December 2026)
 
-An AI receptionist costs a med spa from $79 a month (Balaay) for 300 calls of about 3 minutes, and the middle of 22 published bills is $287. For 100 calls it starts at $37 (Balaay), for 500 calls at $129 (Balaay) and for 1,000 calls at $140 (Allo AI Receptionist). For 300 calls on a plan that connects directly to Boulevard it starts at $150 (CallPad), to Zenoti at $150 (CallPad) and to Mindbody at $150 (CallPad). Every one of these is for a plan that comes with a signed HIPAA agreement (BAA).
+An AI receptionist costs a med spa from $79 a month (Balaay) for 300 calls of about 3 minutes, and the middle of 22 published bills is $297. For 100 calls it starts at $37 (Balaay), for 500 calls at $129 (Balaay) and for 1,000 calls at $150 (CallPad). For 300 calls on a plan that connects directly to Boulevard it starts at $150 (CallPad), to Zenoti at $150 (CallPad) and to Mindbody at $150 (CallPad). Every one of these is for a plan that comes with a signed HIPAA agreement (BAA).
 
 ## By number of calls
 
 | Calls a month | Lowest bill | At | Middle bill | Bills published |
 | ---: | ---: | --- | ---: | ---: |
 | 100 | $37 | [Balaay](https://aireceptionists.cc/receptionists/balaay) | $199 | 23 |
-| 200 | $79 | [Balaay](https://aireceptionists.cc/receptionists/balaay) | $239 | 23 |
-| 300 | $79 | [Balaay](https://aireceptionists.cc/receptionists/balaay) | $287 | 22 |
-| 500 | $129 | [Balaay](https://aireceptionists.cc/receptionists/balaay) | $430 | 22 |
-| 1,000 | $140* | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $485 | 22 |
-| 2,000 | $140* | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $1,019 | 22 |
+| 200 | $79 | [Balaay](https://aireceptionists.cc/receptionists/balaay) | $250 | 23 |
+| 300 | $79 | [Balaay](https://aireceptionists.cc/receptionists/balaay) | $297 | 22 |
+| 500 | $129 | [Balaay](https://aireceptionists.cc/receptionists/balaay) | $447 | 22 |
+| 1,000 | $150* | [CallPad](https://aireceptionists.cc/receptionists/callpad) | $645 | 22 |
+| 2,000 | $150* | [CallPad](https://aireceptionists.cc/receptionists/callpad) | $1,329 | 22 |
 
 A plan marked * prints no number of calls it stops at; its terms may still limit unusual use.
 
@@ -19,12 +19,12 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 
 | The plan | Lowest at 300 calls | Lowest at 1,000 calls | To choose from |
 | --- | --- | --- | ---: |
-| Books the appointment | $79 (Balaay) | $140 (Allo AI Receptionist) | 22 |
-| Puts urgent calls through to you | $79 (Balaay) | $140 (Allo AI Receptionist) | 20 |
-| Texts the caller | $79 (Balaay) | $140 (Allo AI Receptionist) | 21 |
-| All three on one plan | $79 (Balaay) | $140 (Allo AI Receptionist) | 17 |
-| Answers in Spanish | $140 (Allo AI Receptionist) | $140 (Allo AI Receptionist) | 16 |
-| Prints how much use is included | $79 (Balaay) | $229 (Balaay) | 18 |
+| Books the appointment | $79 (Balaay) | $150 (CallPad) | 22 |
+| Puts urgent calls through to you | $79 (Balaay) | $150 (CallPad) | 20 |
+| Texts the caller | $79 (Balaay) | $150 (CallPad) | 21 |
+| All three on one plan | $79 (Balaay) | $150 (CallPad) | 17 |
+| Answers in Spanish | $150 (CallPad) | $150 (CallPad) | 16 |
+| Prints how much use is included | $79 (Balaay) | $229 (Balaay) | 19 |
 
 ## The software med spas use
 
@@ -41,7 +41,6 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | Receptionist | 100 calls | 300 calls | 500 calls | 1,000 calls |
 | --- | ---: | ---: | ---: | ---: |
 | [Balaay](https://aireceptionists.cc/receptionists/balaay) | $37 | $79 | $129 | $229 |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $140 | $140 | $140 | $140 |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $120 | $144 | $225 | $390 |
 | [CallPad](https://aireceptionists.cc/receptionists/callpad) | $150 | $150 | $150 | $150 |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $64 | $154 | $244 | $469 |
@@ -55,6 +54,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $100 | $298 | $496 | $991 |
 | [Hailey](https://aireceptionists.cc/receptionists/hailey) | $199 | $299 | $449 | $824 |
 | [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $135 | $349 | $524 | $1,049 |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $215 | $360 | $510 | $885 |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $289 | at most $389 | ask | ask |
 | [SEEB AI](https://aireceptionists.cc/receptionists/seeb-ai) | $195 | $395 | $595 | $995 |
 | [Aida](https://aireceptionists.cc/receptionists/aida) | $450 | $450 | $450 | $450 |
@@ -68,7 +68,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 
 **What is the cheapest AI receptionist for med spas?**
 
-For 100 calls a month $37 (Balaay), for 300 calls a month $79 (Balaay), for 1,000 calls a month $140 (Allo AI Receptionist). Allo AI Receptionist prints no number of calls its plan stops at, so ask before you send it a busy line. On a plan that says how much use is included, 300 calls start at $79 (Balaay) and 1,000 at $229 (Balaay).
+For 100 calls a month $37 (Balaay), for 300 calls a month $79 (Balaay), for 1,000 calls a month $150 (CallPad). CallPad prints no number of calls its plan stops at, so ask before you send it a busy line. On a plan that says how much use is included, 300 calls start at $79 (Balaay) and 1,000 at $229 (Balaay).
 
 **Which AI receptionists connect to Boulevard, Zenoti or Mindbody?**
 
@@ -76,7 +76,7 @@ Boulevard: 3 with a published bill, from $150 (CallPad) for 300 calls. Zenoti: 2
 
 **Does the price include a signed HIPAA agreement?**
 
-Yes, in every figure on this page. Callers tell a med spa about their health, so the vendor has to sign a business associate agreement (BAA). Of the 94 AI receptionists that name med spas, 23 say they sign one and publish a price for a plan that has it.
+Yes, in every figure on this page. Callers tell a med spa about their health, so the vendor has to sign a business associate agreement (BAA). Of the 95 AI receptionists that name med spas, 23 say they sign one and publish a price for a plan that has it.
 
 **Do I pay for every call or only for the missed ones?**
 
@@ -88,7 +88,7 @@ Most vendors bill the extra minutes or calls at a rate they print, and that is i
 
 **Is an AI receptionist cheaper than an answering service?**
 
-Usually. Where people answer, 300 calls of 3 minutes start at $1,175 (Go Answer) a month across 9 services that do the whole job, against $287 for the middle AI receptionist here. A person is still the better choice where callers are upset or no two conversations are alike.
+Usually. Where people answer, 300 calls of 3 minutes start at $340 (Answering Specialists) a month across 12 services that do the whole job, against $297 for the middle AI receptionist here. A person is still the better choice where callers are upset or no two conversations are alike.
 
 ---
 

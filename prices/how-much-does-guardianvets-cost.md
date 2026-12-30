@@ -4,20 +4,29 @@
 
 ## Closest ones with a price you can work out
 
-What 300 calls a month cost at GuardianVets cannot be worked out from its pages. The 4 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
+What 300 calls a month cost at GuardianVets cannot be worked out from its pages. The 5 that serve the most of the same trades and connect to the most of the same software, at 300 calls a month.
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
+| [Answering Specialists](https://aireceptionists.cc/receptionists/answering-specialists) | $340 | None of the same |
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | None of the same |
 | [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) | $530 | None of the same |
-| [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) | $1,161 | None of the same |
-| [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) | $1,185 | None of the same |
+| [Ambs Call Center](https://aireceptionists.cc/receptionists/ambs-call-center) | $638 | None of the same |
+| [AnswerHero](https://aireceptionists.cc/receptionists/answerhero) | $949 | None of the same |
 
 ## More about GuardianVets
 
+### What is GuardianVets?
+
+GuardianVets answers vet practices' calls with AI during opening hours and live technicians after close. GuardianVets is a veterinary answering service with two parts: Sarah, an AI receptionist that answers calls, books visits in the practice's PIMS and collects refill requests while the practice is open, and live Credentialed Veterinary Technicians who answer and triage every call after close. It is written for small animal, mixed animal, equine and urgent care practices.
+
+### Is GuardianVets legit, and is it any good?
+
+The people who answer at night are licensed veterinary technicians in the US, who judge how urgent a case is and book it. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Does GuardianVets have a free trial?
 
-The pages of GuardianVets we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of GuardianVets we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is GuardianVets HIPAA compliant?
 
@@ -33,7 +42,7 @@ GuardianVets names one trade on its own pages: veterinary clinics.
 
 ### What are the alternatives to GuardianVets?
 
-195 other AI receptionists and answering services serve the same trades. GuardianVets alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+241 other AI receptionists and answering services serve the same trades. GuardianVets alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

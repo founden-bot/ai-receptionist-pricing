@@ -1,6 +1,6 @@
 # What is cheaper than Dialzara? Alternatives by real monthly bill (December 2026)
 
-**Short answer.** 300 calls a month cost $349 at Dialzara. 98 AI receptionists cost less for the same month, the lowest being [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40).
+**Short answer.** 300 calls a month cost $349 at Dialzara. 100 AI receptionists cost less for the same month, the lowest being [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40).
 
 ## The closest ones that cost less
 
@@ -11,13 +11,13 @@ The 10 that connect directly to the most of the same software as Dialzara.
 | [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $135 | $349 | $629 | |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | $49 | $49 | HubSpot, Zoho CRM, Pipedrive, Google Calendar |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $30 | $50 | $281 | Google Calendar, Microsoft Outlook, HubSpot, Salesforce |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | $90 | $90 | Google Calendar, Microsoft Outlook, HubSpot, Salesforce |
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $68 | $146 | $218 | HubSpot, Salesforce, Zapier, Zoho CRM |
 | [800.com](https://aireceptionists.cc/receptionists/800-com) | $89 | $149 | $629 | Google Calendar, Microsoft Outlook, Zapier, Make |
 | [Zeeg](https://aireceptionists.cc/receptionists/zeeg) | $72 | $157 | $302 | Google Calendar, Microsoft Outlook, HubSpot, Pipedrive |
 | [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $60 | $180 | $360 | Google Calendar, Microsoft Outlook, HubSpot, Salesforce |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | $199 | $199 | Google Calendar, HubSpot, Zapier, Microsoft Outlook |
 | [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | $200 | $200 | Google Calendar, Microsoft Outlook, Salesforce, HubSpot |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $114 | $264 | $489 | HubSpot, Google Calendar, Microsoft Outlook, Slack |
 | [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $145 | $345 | $550 | Google Calendar, HubSpot, Pipedrive, Zoho CRM |
 
 A bill is the plan plus the extra minutes or calls it would charge, at 3 minutes a call, on the cheapest plan for that month. Taxes and setup fees are not in it. Nobody pays for a place: the order is the bill.

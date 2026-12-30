@@ -1,6 +1,6 @@
 # Does Marblism have a promo code or a discount? (December 2026)
 
-Yes. These were the offers available on December 28, 2026.
+Yes. These were the offers available on December 30, 2026.
 
 60% off the yearly plan for new users until 30 Dec (applied automatically at checkout). The last day is December 30, 2026. [See the discount and terms](https://aireceptionists.cc/deals#deal-vendor-marblism).
 

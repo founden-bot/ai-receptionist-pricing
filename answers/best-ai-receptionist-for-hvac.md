@@ -1,6 +1,6 @@
 # Best AI receptionist for HVAC contractors: real monthly bills compared (December 2026)
 
-**Short answer.** 161 AI receptionists and answering services say on their own pages that they serve HVAC contractors. For 300 calls a month, the lowest bills are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40). If your bookings live in ServiceTitan, start with the ones that connect to it directly: [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($184). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, QuickVOC scored 98, OrangeChat scored 95 and VoiceFleet scored 95 of 100.
+**Short answer.** 192 AI receptionists and answering services say on their own pages that they serve HVAC contractors. For 300 calls a month, the lowest bills are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40). If your bookings live in ServiceTitan, start with the ones that connect to it directly: [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($184) and [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Virtual Headquarters](https://aireceptionists.cc/receptionists/virtual-headquarters) ($391). On our identical test call, QuickVOC scored 98, OrangeChat scored 95 and VoiceFleet scored 95 of 100.
 
 An HVAC shop's phone rings hardest when the weather turns: no heat on a January night, no cooling in a July heat wave. Those callers book whoever picks up first, and many call after hours, when the office is closed and the techs are on the road.
 
@@ -14,25 +14,25 @@ An HVAC shop's phone rings hardest when the weather turns: no heat on a January 
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | $40 | $40 | Yes |  |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | $49 | $49 | Yes |  |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $30 | $50 | $281 | Yes | Housecall Pro, Jobber |
-| [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $69 | $69 |  | Yes |  |
+| [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $34 | $69 | $159 | Yes |  |
 | [Balaay](https://aireceptionists.cc/receptionists/balaay) | $37 | $79 | $149 | Yes |  |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $49 | $89 | $179 | Yes |  |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | $90 | $90 | Yes | ServiceTitan, Jobber |
 | [EverAnswer](https://aireceptionists.cc/receptionists/everanswer) | $49 | $99 | $173 | Yes |  |
 | [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | $99 | $99 | Yes |  |
 | [CallFluent AI](https://aireceptionists.cc/receptionists/callfluent-ai) | $67 | $121 | $141 | A wider trade |  |
 | [Zinng](https://aireceptionists.cc/receptionists/zinng) | $49 | $133 | $249 | Yes |  |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $120 | $144 | $234 | Yes | Jobber |
+| [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $68 | $146 | $218 | Yes | Housecall Pro |
 
-87 more have a published price. 59 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/hvac](https://aireceptionists.cc/for/hvac).
+95 more have a published price. 82 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/hvac](https://aireceptionists.cc/for/hvac).
 
 ## By the software you already use
 
 The bill for 300 calls a month on the cheapest plan with that connection, direct connections only.
 
-- **ServiceTitan:** [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($184) and [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200), and 8 more.
+- **ServiceTitan:** [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($184), [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200) and [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), and 7 more.
 - **Housecall Pro:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146), [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149) and [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), and 15 more.
-- **Jobber:** [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90) and [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), and 22 more.
+- **Jobber:** [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149) and [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) ($164), and 22 more.
 - **Workiz:** [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149), [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299) and [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) ($345), and 5 more.
 - **FieldEdge:** [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149), [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200) and [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633).
 - **Service Fusion:** [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), [FixCall AI](https://aireceptionists.cc/receptionists/fixcall-ai) ($449) and [Call Crew](https://aireceptionists.cc/receptionists/call-crew) ($497), and 3 more.
@@ -46,7 +46,7 @@ The bill for 300 calls a month on the cheapest plan with that connection, direct
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-28. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-30. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

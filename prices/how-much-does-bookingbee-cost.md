@@ -1,6 +1,6 @@
 # How much does BookingBee cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** BookingBee is an AI receptionist. It charges from $0.99 per minute. 300 calls a month of about 3 minutes each come to $766 a month on Standard. Read on bookingbee.ai, Dec 27, 2026.
+**Short answer.** BookingBee is an AI receptionist. It charges from $0.99 per minute. 300 calls a month of about 3 minutes each come to $766 a month on Standard. Read on bookingbee.ai, Dec 30, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Standard | $499 | 600 minutes | $0.89 a minute |
 | Enterprise | On request | 50+ staff calendars or 5+ locations; minutes and messages tailored to your volume | Not stated |
 
-Prices read on [its own page](https://www.bookingbee.ai/pricing), 2026-12-27.
+Prices read on [its own page](https://www.bookingbee.ai/pricing), 2026-12-30.
 
 ## What a real month comes to
 
@@ -36,17 +36,25 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ## More about BookingBee
 
+### What is BookingBee?
+
+BookingBee is an AI receptionist for salons, spas and barbershops that books into salon software. Voice AI receptionist for salons, spas, med spas and barbershops that books straight into salon software, free on pay-as-you-go for smaller salons and $499 a month for busy ones.
+
+### Is BookingBee legit, and is it any good?
+
+It is based in Wilmington, DE, US (registered address only). We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Is BookingBee cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of BookingBee that costs least at that volume comes to $766 a month on its published prices. Of the 85 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 83 cost less (the lowest, Caddy, $19.99) and 2 cost more. Across every kind of product for the same trades, 121 of 130 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than BookingBee](https://aireceptionists.cc/receptionists/bookingbee/alternatives).
+At 300 calls a month of about 3 minutes, the plan of BookingBee that costs least at that volume comes to $766 a month on its published prices. Of the 87 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 85 cost less (the lowest, Caddy, $19.99) and 2 cost more. Across every kind of product for the same trades, 127 of 143 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than BookingBee](https://aireceptionists.cc/receptionists/bookingbee/alternatives).
 
 ### Is BookingBee or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, AgentZap costs less: $632.50 a month against $766 for BookingBee, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs BookingBee, side by side](https://aireceptionists.cc/compare/agentzap-vs-bookingbee).
+At 300 calls a month of about 3 minutes, AgentZap costs less: $632.50 a month against $766 for BookingBee, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [AgentZap vs BookingBee, side by side](https://aireceptionists.cc/compare/agentzap-vs-bookingbee).
 
 ### Is BookingBee or Zendiva cheaper?
 
-At 300 calls a month of about 3 minutes, Zendiva costs less: $329 a month against $766 for BookingBee, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Zendiva vs BookingBee, side by side](https://aireceptionists.cc/compare/booking-pro-ai-vs-bookingbee).
+At 300 calls a month of about 3 minutes, Zendiva costs less: $329 a month against $766 for BookingBee, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [Zendiva vs BookingBee, side by side](https://aireceptionists.cc/compare/booking-pro-ai-vs-bookingbee).
 
 ### Does BookingBee have a free trial?
 
@@ -70,7 +78,7 @@ BookingBee names 4 trades on its own pages: med spas, salons and spas, barbersho
 
 ### What are the alternatives to BookingBee?
 
-209 other AI receptionists and answering services serve the same trades. BookingBee alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+252 other AI receptionists and answering services serve the same trades. BookingBee alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

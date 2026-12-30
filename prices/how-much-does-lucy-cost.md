@@ -13,13 +13,25 @@ Prices read on [its own page](https://curiousthing.io/pricing/lucy-ai-phone-answ
 
 ## More about Lucy
 
+### What is Lucy?
+
+Lucy is an AI phone agent that answers a small business's missed calls and takes caller details. Lucy is an AI phone agent from Curious Thing, now part of MaxContact, that answers a small business's missed calls, collects caller details, sends call summaries and can transfer calls to other numbers. It is sold on two monthly plans, $24 and $99, and the vendor says it is available in the US and Australia.
+
 ### How much does Lucy cost a year?
 
 Lucy's lowest published plan, Lucy professional, is $24 a month, or $288 a year. Prices from curiousthing.io, read Dec 28, 2026. Renewal prices can change.
 
+### Is Lucy legit, and is it any good?
+
+It has 3.9 of 5 from 73 Trustpilot reviews.
+
+### What do customers say about Lucy?
+
+It has 3.9 of 5 from 73 reviews on Trustpilot (Dec 30, 2026).
+
 ### Does Lucy have a free trial?
 
-The pages of Lucy we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Lucy we read do not mention a free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Lucy HIPAA compliant?
 
@@ -35,7 +47,7 @@ Lucy sells to any small business and names no trade in particular.
 
 ### What are the alternatives to Lucy?
 
-180 other AI receptionists and answering services serve the same trades or any small business. Lucy alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+223 other AI receptionists and answering services serve the same trades or any small business. Lucy alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

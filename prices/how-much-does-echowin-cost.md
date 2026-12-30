@@ -1,6 +1,6 @@
 # How much does echowin cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** echowin is a platform for building your own AI voice agent. Its lowest published plan is $45 a month with 250 minutes. An extra minute costs $0.18. 300 calls a month of about 3 minutes each come to $144 a month on Steady. Read on echo.win, Dec 27, 2026.
+**Short answer.** echowin is a platform for building your own AI voice agent. Its lowest published plan is $45 a month with 250 minutes. An extra minute costs $0.18. 300 calls a month of about 3 minutes each come to $144 a month on Steady. Read on echo.win, Dec 30, 2026.
 
 ## Every plan
 
@@ -11,7 +11,7 @@
 | Busy | $150 | 1,000 minutes | $0.15 a minute |
 | Volume | $350 | 2,500 minutes | $0.14 a minute |
 
-Prices read on [its own page](https://echo.win/pricing), 2026-12-27.
+Prices read on [its own page](https://echo.win/pricing), 2026-12-30.
 
 ## What a real month comes to
 
@@ -30,32 +30,36 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $20 | Google Calendar, Microsoft Outlook |
+| [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar, Microsoft Outlook |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, Square |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Microsoft Outlook |
 
 ## More about echowin
 
+### What is echowin?
+
+echowin is a tool for businesses or agencies to build their own AI phone answering agent. echowin is a self-serve platform where a business, or an agency for its clients, builds an AI phone agent that answers calls, books on a calendar and transfers to a person, from $45 a month.
+
 ### How much does echowin cost a year?
 
-echowin's lowest published plan, Launch, is $45 a month, or $540 a year. For 300 calls a month of 3 minutes each, Steady costs $144 a month, or $1,728 for twelve months at the same usage. Prices from echo.win, read Dec 27, 2026. Renewal prices can change.
+echowin's lowest published plan, Launch, is $45 a month, or $540 a year. For 300 calls a month of 3 minutes each, Steady costs $144 a month, or $1,728 for twelve months at the same usage. Prices from echo.win, read Dec 30, 2026. Renewal prices can change.
 
 ### Has echowin raised its prices?
 
-No, it got cheaper. Its lowest price was $49.99 a month (100 minutes) on Mar 13, 2026 and is $45 a month (250 minutes) today. A month of 300 calls of three minutes came to $178 then and comes to $144 now. A page that says echowin starts at $49.99 gives an earlier price, last seen on its own page on Mar 13, 2026. From dated copies of echo.win/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No, it got cheaper. Its lowest price was $49.99 a month (100 minutes) on Mar 13, 2026 and is $45 a month (250 minutes) today. A month of 300 calls of three minutes came to $178 then and comes to $144 now. A page that says echowin starts at $49.99 gives an earlier price, last seen on its own page on Mar 13, 2026. From dated copies of echo.win/pricing in the Common Crawl web archive and its prices as we read them on Dec 30, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is echowin cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of echowin that costs least at that volume comes to $144 a month on its published prices. Of the 15 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 7 cost less (the lowest, Retell AI, $63) 1 the same, and 7 cost more. Across every kind of product for the same trades, 28 of 139 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than echowin](https://aireceptionists.cc/receptionists/echowin/alternatives).
+At 300 calls a month of about 3 minutes, the plan of echowin that costs least at that volume comes to $144 a month on its published prices. Of the 16 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 8 cost less (the lowest, Telnyx AI, $45) 1 the same, and 7 cost more. Across every kind of product for the same trades, 28 of 152 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than echowin](https://aireceptionists.cc/receptionists/echowin/alternatives).
 
 ### Is echowin or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, echowin costs less: $144 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs echowin, side by side](https://aireceptionists.cc/compare/agentzap-vs-echowin).
+At 300 calls a month of about 3 minutes, echowin costs less: $144 a month against $632.50 for AgentZap, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [AgentZap vs echowin, side by side](https://aireceptionists.cc/compare/agentzap-vs-echowin).
 
 ### Is echowin or Call Agent AI cheaper?
 
-At 300 calls a month of about 3 minutes, both come to $144 a month on their published prices (read Dec 27, 2026 and Dec 27, 2026). [Call Agent AI vs echowin, side by side](https://aireceptionists.cc/compare/callagentai-vs-echowin).
+At 300 calls a month of about 3 minutes, both come to $144 a month on their published prices (read Dec 30, 2026 and Dec 30, 2026). [Call Agent AI vs echowin, side by side](https://aireceptionists.cc/compare/callagentai-vs-echowin).
 
 ### Does echowin have a free trial?
 
@@ -83,7 +87,7 @@ echowin names 5 trades on its own pages: roofers, home service businesses, law f
 
 ### What are the alternatives to echowin?
 
-230 other AI receptionists and answering services serve the same trades or any small business. echowin alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+277 other AI receptionists and answering services serve the same trades or any small business. echowin alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

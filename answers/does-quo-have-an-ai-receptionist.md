@@ -2,7 +2,7 @@
 
 **Short answer.** Yes: Sona. Sona answers calls and texts back leads at any hour, inside the Quo app you already use. Price: every plan includes enough free credits for 10 calls. More start at $25 a month for 40 calls.
 
-Read on [its own page](https://www.quo.com/pricing), December 27, 2026.
+Read on [its own page](https://www.quo.com/pricing), December 30, 2026.
 
 This counts only an AI that answers the business's calls and talks with the caller. A phone menu, voicemail transcripts, a text after a missed call or a website chatbot is not one.
 

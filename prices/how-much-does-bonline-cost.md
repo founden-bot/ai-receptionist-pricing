@@ -1,6 +1,6 @@
 # How much does bOnline cost? Every published plan (December 2026)
 
-**Short answer.** bOnline is a business phone system with an AI receptionist add-on. Its lowest published plan is $21.72 a month. Billed on top: Billed in pounds, before VAT. The US dollar figures use the European Central Bank rate of December 24, 2026. Phone plans run for 12 or 24 months, and no page says how many calls the receptionist answers for the £10: ask before you sign. Read on bonline.com, Dec 28, 2026.
+**Short answer.** bOnline is a business phone system with an AI receptionist add-on. Its lowest published plan is $21.72 a month. Billed in pounds, before VAT. The US dollar figures use the European Central Bank rate of December 24, 2026. Phone plans run for 12 or 24 months, and no page says how many calls the receptionist answers for the £10: ask before you sign. Read on bonline.com, Dec 28, 2026.
 
 ## Every plan
 
@@ -27,13 +27,25 @@ What 300 calls a month cost at bOnline cannot be worked out from its pages. The 
 
 ## More about bOnline
 
+### What is bOnline?
+
+bOnline sells small businesses phone plans, with an AI that can answer all or just missed calls. bOnline is a British business phone company with more than 50,000 small-business customers. Its AI Receptionist costs £10 a month on top of any phone plan, or comes inside the AI Hero plan, and it answers every call, only the ones you miss, or only the ones outside your hours.
+
 ### How much does bOnline cost a year?
 
 bOnline's lowest published plan, AI Receptionist (add-on, £10), is $21.72 a month, or $260.64 a year. Prices from bonline.com, read Dec 28, 2026. Renewal prices can change.
 
+### Is bOnline legit, and is it any good?
+
+It is based in London, United Kingdom. It has 4.5 of 5 from 16,142 Trustpilot reviews of bOnline. You can try it for 7 days before you pay.
+
+### What do customers say about bOnline?
+
+It has 4.5 of 5 from 16,142 reviews on Trustpilot (Dec 30, 2026). They are about all of bOnline, not its AI receptionist alone.
+
 ### Does bOnline have a free trial?
 
-Yes: bOnline states a 7-day free trial with no card needed, and its plans then start at $21.72 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+bOnline states a 7-day free trial with no card needed, and its plans then start at $21.72 a month. [Every AI receptionist you can start without a card](https://aireceptionists.cc/free-trial/no-credit-card).
 
 ### Can I hear bOnline before I buy?
 
@@ -53,7 +65,7 @@ bOnline sells to any small business and names no trade in particular.
 
 ### What are the alternatives to bOnline?
 
-180 other AI receptionists and answering services serve the same trades or any small business. bOnline alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+223 other AI receptionists and answering services serve the same trades or any small business. bOnline alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

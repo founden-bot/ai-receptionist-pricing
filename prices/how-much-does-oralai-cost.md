@@ -16,9 +16,13 @@ What 300 calls a month cost at OralAI cannot be worked out from its pages. The 5
 
 ## More about OralAI
 
+### What is OralAI?
+
+OralAI is an AI receptionist that answers dental office calls and books patients. OralAI is an AI receptionist for dental offices. It answers the calls a front desk cannot reach, after hours, at lunch and when every line is busy, books patients into the practice system, and follows the office's emergency protocol.
+
 ### Does OralAI have a free trial?
 
-Yes: OralAI states a 30-day free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+OralAI states a 30-day free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call OralAI's AI receptionist before I buy?
 
@@ -38,7 +42,7 @@ OralAI names one trade on its own pages: dental offices.
 
 ### What are the alternatives to OralAI?
 
-211 other AI receptionists and answering services serve the same trades. OralAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+257 other AI receptionists and answering services serve the same trades. OralAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

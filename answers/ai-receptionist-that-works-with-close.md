@@ -1,17 +1,17 @@
 # AI receptionists that work with Close: 19 compared by monthly bill (December 2026)
 
-**Short answer.** 19 AI receptionists and answering services say on their own pages that they connect to Close, 16 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [Bigly Sales](https://aireceptionists.cc/receptionists/bigly-sales) ($179) and [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199), each on a plan that includes the connection.
+**Short answer.** 19 AI receptionists and answering services say on their own pages that they connect to Close, 16 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Bigly Sales](https://aireceptionists.cc/receptionists/bigly-sales) ($179), [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199) and [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200), each on a plan that includes the connection.
 
 ## What each says about Close
 
 | Receptionist | 300 calls a month | Connection | In its own words |
 | --- | ---: | --- | --- |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Direct | "Log every call and text on the right Close lead as a native activity, with the AI summary, the tags and a link to the call" ([source](https://www.withallo.com/integrations)) |
 | [Bigly Sales](https://aireceptionists.cc/receptionists/bigly-sales) | $179 | Direct | "Works with the CRM you already run HubSpot Salesforce Zoho CRM Pipedrive GoHighLevel monday CRM Close Follow Up Boss" ([source](https://biglysales.com/crm-integrations/)) |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Direct | "Auto-create Close Leads and Activities for high-velocity inside sales teams" ([source](https://www.marlie.ai/integrations)) |
 | [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | Direct | "Close.com" ([source](https://www.futurocorp.com/about/futuro-agent-tools-and-integrations)) |
-| [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) | $239 | Direct | "Connect Close CRM for seamless calls and SMS. Sync data, track performance, and boost sales efficiency." ([source](https://www.cloudtalk.io/integrations/)) |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Direct | "Inside sales teams use it with NEXT and XBert AI to find leads, log calls, check busy times, and create follow-up tasks." ([source](https://www.nextiva.com/integrations)) |
+| [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) | $299 | Direct | "Connect Close CRM for seamless calls and SMS. Sync data, track performance, and boost sales efficiency." ([source](https://www.cloudtalk.io/integrations/)) |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $310 | Direct | "Log every call and text on the right Close lead as a native activity, with the AI summary, the tags and a link to the call" ([source](https://www.withallo.com/integrations)) |
 | [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | Direct | "When a call comes in, your AI agent instantly references your Close records, recognizing exactly who is calling before the conversation even starts." ([source](https://www.callrail.com/integrations/close)) |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Direct | "ZC Zoho CRM C Copper C Close F Freshsales" ([source](https://buzzwisely.com/integrations)) |
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | Direct | "Smith.ai Integrates with Close CRM" ([source](https://smith.ai/integrates-with/close-crm)) |
@@ -33,7 +33,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/close](https:
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-28. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-30. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

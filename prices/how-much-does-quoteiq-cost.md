@@ -1,6 +1,6 @@
 # How much does QuoteIQ cost? Every published plan (December 2026)
 
-**Short answer.** QuoteIQ is AI phone answering built into practice or business software. Its lowest published plan is $29.99 a month. Read on myquoteiq.com, Dec 27, 2026.
+**Short answer.** QuoteIQ is AI phone answering built into practice or business software. Its lowest published plan is $29.99 a month. Read on myquoteiq.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -12,7 +12,7 @@
 | Elite | $299.99 | Terms section 05 table: Elite, $299.99 monthly, $2,999.99/yr, up to 10 users, 5,000 IQ Cre | Not stated |
 | Max | $699.99 | Terms section 05 table: Max, $699.99 monthly, $6,999.99/yr, up to 20 users, 8,000 IQ Credi | Not stated |
 
-Prices read on [its own page](https://myquoteiq.com/pricing/), 2026-12-27.
+Prices read on [its own page](https://myquoteiq.com/pricing/), 2026-12-30.
 
 ## What costs more
 
@@ -33,17 +33,25 @@ What 300 calls a month cost at QuoteIQ cannot be worked out from its pages. The 
 
 ## More about QuoteIQ
 
+### What is QuoteIQ?
+
+QuoteIQ is job software for home-service contractors that includes an AI to answer calls. Field-service software for home-service contractors (estimates, scheduling, invoicing, CRM) that includes an AI call answering agent, the AI Virtual Call Team, on every plan.
+
 ### Does QuoteIQ have an AI receptionist?
 
 Yes: AI Virtual Call Team. It answers calls for home service contractors inside the software that runs their estimates and schedule. Price: included in every plan, from $29.99 a month. [The same answer for 151 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does QuoteIQ cost a year?
 
-QuoteIQ's lowest published plan, Essentials, is $29.99 a month, or $359.88 a year. Prices from myquoteiq.com, read Dec 27, 2026. Renewal prices can change.
+QuoteIQ's lowest published plan, Essentials, is $29.99 a month, or $359.88 a year. Prices from myquoteiq.com, read Dec 30, 2026. Renewal prices can change.
+
+### Is QuoteIQ legit, and is it any good?
+
+It is based in Savannah, GA, United States. It has 5.0 of 5 from 6 reviews on Software Advice (Dec 30, 2026). They are about all of QuoteIQ, not its AI receptionist alone. Its app has 4.7 of 5 from 3,533 ratings on Apple's App Store and 4.3 of 5 from 1,232 ratings on Google Play. You can try it for 14 days before you pay. A subscription renews unless you cancel before the renewal date.
 
 ### What do customers say about QuoteIQ?
 
-Its app has 4.7 of 5 from 3,533 ratings on Apple's App Store and 4.3 of 5 from 1,232 ratings on Google Play. Of the 200 written App Store reviews we read (Jul 2025 to Dec 2026), the praise that comes back: easy to use for running and organizing jobs (11); support team helps when customers need it (7); price is affordable or competitive (4). The complaints that come back: app has glitches, freezes or crashes (9). The reviews are of the whole app, not of its AI receptionist alone.
+It has 5.0 of 5 from 6 reviews on Software Advice (Dec 30, 2026). They are about all of QuoteIQ, not its AI receptionist alone. Its app has 4.7 of 5 from 3,533 ratings on Apple's App Store and 4.3 of 5 from 1,232 ratings on Google Play. Of the 200 written App Store reviews we read (Jul 2025 to Dec 2026), the praise that comes back: easy to use for running and organizing jobs (11); support team helps when customers need it (7); price is affordable or competitive (4). The complaints that come back: app has glitches, freezes or crashes (9). The app's reviews are of the whole app, not of its AI receptionist alone.
 
 ### Can I cancel QuoteIQ?
 
@@ -55,7 +63,7 @@ Signing up takes under two minutes, QuoteIQ says. You then download the app and 
 
 ### Does QuoteIQ have a promo code or discount?
 
-We found no promo code. QuoteIQ lists a 14-day free trial. Every plan has a 14-day free trial. (myquoteiq.com, checked Dec 27, 2026). [QuoteIQ promo code and 14-day free trial](https://aireceptionists.cc/receptionists/quoteiq/promo-code).
+We found no promo code. QuoteIQ lists a 14-day free trial. Every plan has a 14-day free trial. (myquoteiq.com, checked Dec 30, 2026). [QuoteIQ promo code and 14-day free trial](https://aireceptionists.cc/receptionists/quoteiq/promo-code).
 
 ### Does QuoteIQ have a free trial?
 
@@ -79,7 +87,7 @@ QuoteIQ names 23 trades on its own pages: HVAC contractors, plumbers, electricia
 
 ### What are the alternatives to QuoteIQ?
 
-222 other AI receptionists and answering services serve the same trades or any small business. QuoteIQ alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+267 other AI receptionists and answering services serve the same trades or any small business. QuoteIQ alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

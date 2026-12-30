@@ -1,6 +1,6 @@
 # How much does GlobCall cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** GlobCall is a business phone system with an AI receptionist add-on. Its lowest published plan is $99 a month. 300 calls a month of about 3 minutes each come to $99 a month on AI receptionist. Read on globcall.com, Dec 27, 2026.
+**Short answer.** GlobCall is a business phone system with an AI receptionist add-on. Its lowest published plan is $99 a month. 300 calls a month of about 3 minutes each come to $99 a month on AI receptionist. Read on globcall.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -8,7 +8,7 @@
 | --- | ---: | --- | --- |
 | AI receptionist | $99 | No limit | None |
 
-Prices read on [its own page](https://globcall.com/ai-receptionist), 2026-12-27.
+Prices read on [its own page](https://globcall.com/ai-receptionist), 2026-12-30.
 
 ## What a real month comes to
 
@@ -30,29 +30,41 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | HubSpot, Google Calendar |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Calendly, HubSpot, Slack |
 | [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $69 | Google Sheets |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Calendly, HubSpot, Google Sheets |
+| [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | Google Calendar, HubSpot |
 
 ## More about GlobCall
 
+### What is GlobCall?
+
+GlobCall is a browser calling and business phone service that also offers AI voice receptionists. GlobCall is a browser calling service and business phone line that also offers AI voice agents for businesses. Its AI receptionist answers a business's calls, books appointments, checks orders and transfers callers to the team.
+
 ### How much does GlobCall cost a year?
 
-GlobCall's lowest published plan, AI receptionist, is $99 a month, or $1,188 a year. For 300 calls a month of 3 minutes each, AI receptionist costs $99 a month, or $1,188 for twelve months at the same usage. Prices from globcall.com, read Dec 27, 2026. Renewal prices can change.
+GlobCall's lowest published plan, AI receptionist, is $99 a month, or $1,188 a year. For 300 calls a month of 3 minutes each, AI receptionist costs $99 a month, or $1,188 for twelve months at the same usage. Prices from globcall.com, read Dec 30, 2026. Renewal prices can change.
+
+### Is GlobCall legit, and is it any good?
+
+It has 4.5 of 5 from 50 Trustpilot reviews of GlobCall.
+
+### What do customers say about GlobCall?
+
+It has 4.5 of 5 from 50 reviews on Trustpilot and 4.3 of 5 from 25 reviews on Capterra (Dec 30, 2026). They are about all of GlobCall, not its AI receptionist alone.
 
 ### Is GlobCall cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of GlobCall that costs least at that volume comes to $99 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Allo AI Receptionist, $90) 1 the same, and 12 cost more. Across every kind of product for the same trades, 13 of 158 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than GlobCall](https://aireceptionists.cc/receptionists/globcall/alternatives).
+At 300 calls a month of about 3 minutes, the plan of GlobCall that costs least at that volume comes to $99 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 0 cost less 1 the same, and 13 cost more. Across every kind of product for the same trades, 13 of 170 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than GlobCall](https://aireceptionists.cc/receptionists/globcall/alternatives).
 
 ### Is GlobCall or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, GlobCall costs less: $99 a month against $409 for Frontivo.io, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Frontivo.io vs GlobCall, side by side](https://aireceptionists.cc/compare/frontivo-vs-globcall).
+At 300 calls a month of about 3 minutes, GlobCall costs less: $99 a month against $409 for Frontivo.io, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [Frontivo.io vs GlobCall, side by side](https://aireceptionists.cc/compare/frontivo-vs-globcall).
 
 ### Is GlobCall or Allo AI Receptionist cheaper?
 
-At 300 calls a month of about 3 minutes, Allo AI Receptionist costs less: $90 a month against $99 for GlobCall, on their published prices (read Dec 27, 2026 and Dec 23, 2026). At another volume the order can change. [Allo AI Receptionist vs GlobCall, side by side](https://aireceptionists.cc/compare/allo-vs-globcall).
+At 300 calls a month of about 3 minutes, GlobCall costs less: $99 a month against $310 for Allo AI Receptionist, on their published prices (read Dec 30, 2026 and Dec 29, 2026). At another volume the order can change. [Allo AI Receptionist vs GlobCall, side by side](https://aireceptionists.cc/compare/allo-vs-globcall).
 
 ### Does GlobCall have a free trial?
 
-The pages of GlobCall we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of GlobCall we read do not mention a free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear GlobCall before I buy?
 
@@ -72,7 +84,7 @@ GlobCall names 12 trades on its own pages: dental offices, medical practices, HV
 
 ### What are the alternatives to GlobCall?
 
-288 other AI receptionists and answering services serve the same trades or any small business. GlobCall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+340 other AI receptionists and answering services serve the same trades or any small business. GlobCall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

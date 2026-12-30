@@ -16,9 +16,17 @@ What 300 calls a month cost at Matador AI cannot be worked out from its pages. T
 
 ## More about Matador AI
 
+### What is Matador AI?
+
+Matador AI sells AI that answers calls and follows up on leads for car dealerships. Matador AI sells AI agents for car dealerships: Call AI answers sales, service and voicemail calls, and chat and text agents follow up on leads. It sits beside the CRM a store already runs and is aimed at dealerships and dealer groups.
+
+### Is Matador AI legit, and is it any good?
+
+It is based in Montreal (Laval also named), Canada. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Does Matador AI have a free trial?
 
-The pages of Matador AI we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Matador AI we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Matador AI HIPAA compliant?
 
@@ -34,7 +42,7 @@ Matador AI names one trade on its own pages: car dealerships.
 
 ### What are the alternatives to Matador AI?
 
-186 other AI receptionists and answering services serve the same trades. Matador AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+229 other AI receptionists and answering services serve the same trades. Matador AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

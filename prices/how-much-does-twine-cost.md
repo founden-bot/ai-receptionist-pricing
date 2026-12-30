@@ -16,9 +16,17 @@ What 300 calls a month cost at Twine cannot be worked out from its pages. The 5 
 
 ## More about Twine
 
+### What is Twine?
+
+Twine is an AI receptionist that replies by text to missed calls for small service businesses. Twine is an AI text-message receptionist and lead inbox for small service businesses that replies to missed calls, forms and chats by SMS and books appointments into a calendar.
+
+### Is Twine legit, and is it any good?
+
+Twine is made by Twine Labs, Inc., which Y Combinator, a well-known investor in young companies, has backed. It is based in San Francisco, US. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Does Twine have a free trial?
 
-Twine's pages state no free trial of a set length. What they say about trying it: "Set up your AI assistant for free". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Twine's pages state no free trial of a set length. What they say about trying it: "Set up your AI assistant for free". [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Twine HIPAA compliant?
 
@@ -38,7 +46,7 @@ Twine names 4 trades on its own pages: home service businesses, law firms, salon
 
 ### What are the alternatives to Twine?
 
-230 other AI receptionists and answering services serve the same trades or any small business. Twine alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+277 other AI receptionists and answering services serve the same trades or any small business. Twine alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

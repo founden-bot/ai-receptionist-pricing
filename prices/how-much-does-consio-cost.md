@@ -47,21 +47,33 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Zendesk, Shopify |
 | [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | Shopify |
+| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Shopify |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $154 | Zendesk, Shopify |
 | [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | Zendesk, Shopify |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Zendesk, Shopify |
 
 ## More about Consio
 
+### What is Consio?
+
+Consio is an AI phone agent and phone system for Shopify stores that answers customer calls. An AI voice agent and ecommerce phone platform built for Shopify brands that answers inbound calls 24/7 in 70+ languages, looks up live orders and policies, sends SMS follow-ups, and hands off calls to your team with a summary. Plans start at $30/month (all usage, about 107 AI voice minutes; the $300 plan covers about 1,176 minutes), with no overage fees and automatic upgrades to lower-rate plans when your balance runs out.
+
 ### How much does Consio cost a year?
 
 Consio's lowest published plan, $30 Plan, is $30 a month, or $360 a year. For 300 calls a month of 3 minutes each, $250 Plan costs $250 a month, or $3,000 for twelve months at the same usage. Prices from consio.ai, read Dec 28, 2026. Renewal prices can change.
 
+### Is Consio legit, and is it any good?
+
+It is based in Dover, Delaware, United States. It has 5.0 of 5 from 45 Shopify App Store reviews.
+
+### What do customers say about Consio?
+
+It has 5.0 of 5 from 45 reviews on Shopify App Store and 4.8 of 5 from 9 reviews on Capterra (Dec 30, 2026).
+
 ### Is Consio cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Consio that costs least at that volume comes to $250 a month on its published prices. Of the 77 other AI receptionists that serve any small business whose prices can be worked out at that volume, 48 cost less (the lowest, Caddy, $19.99) 1 the same, and 28 cost more. Across every kind of product for the same trades, 71 of 121 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Consio](https://aireceptionists.cc/receptionists/consio/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Consio that costs least at that volume comes to $250 a month on its published prices. Of the 79 other AI receptionists that serve any small business whose prices can be worked out at that volume, 50 cost less (the lowest, Caddy, $19.99) 1 the same, and 28 cost more. Across every kind of product for the same trades, 72 of 134 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Consio](https://aireceptionists.cc/receptionists/consio/alternatives).
 
 ### Is Consio or 800.com cheaper?
 
@@ -73,7 +85,7 @@ At 300 calls a month of about 3 minutes, Consio costs less: $250 a month against
 
 ### Does Consio have a free trial?
 
-Consio's pages state no free trial of a set length. What they say about trying it: "Yes. You can set up your account and campaigns for free. We only ask for a credit card once you get a phone number and start making live calls". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Consio's pages state no free trial of a set length. What they say about trying it: "Yes. You can set up your account and campaigns for free. We only ask for a credit card once you get a phone number and start making live calls". [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Consio HIPAA compliant?
 
@@ -89,7 +101,7 @@ Consio's pages name no trade.
 
 ### What are the alternatives to Consio?
 
-181 other AI receptionists and answering services serve the same trades. Consio alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+224 other AI receptionists and answering services serve the same trades. Consio alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

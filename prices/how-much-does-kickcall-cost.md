@@ -8,7 +8,7 @@ What 300 calls a month cost at KickCall cannot be worked out from its pages. The
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Dentrix, athenahealth, eClinicalWorks, ModMed |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $310 | Dentrix, athenahealth, eClinicalWorks, ModMed |
 | [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | Google Calendar, athenahealth, Denticon, Dentrix |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Google Calendar, Dentrix, Eaglesoft, Dolphin Management |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | ModMed, GoHighLevel, Google Calendar, eClinicalWorks |
@@ -16,9 +16,17 @@ What 300 calls a month cost at KickCall cannot be worked out from its pages. The
 
 ## More about KickCall
 
+### What is KickCall?
+
+KickCall is an AI that answers calls and books appointments for healthcare and beauty businesses. AI receptionist for healthcare and beauty businesses that answers calls, books appointments and connects to EHR, practice and CRM systems, sold after a demo.
+
+### Is KickCall legit, and is it any good?
+
+It is based in Brampton, Ontario (legal notice address; site footer says 'Built with ❤️ in Toronto'), Canada. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Does KickCall have a free trial?
 
-The pages of KickCall we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of KickCall we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear KickCall before I buy?
 
@@ -42,7 +50,7 @@ KickCall names 6 trades on its own pages: dental offices, medical practices, med
 
 ### What are the alternatives to KickCall?
 
-253 other AI receptionists and answering services serve the same trades. KickCall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+303 other AI receptionists and answering services serve the same trades. KickCall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

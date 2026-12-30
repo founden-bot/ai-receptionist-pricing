@@ -29,24 +29,32 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $154 | None of the same |
+| [Dialora AI](https://aireceptionists.cc/receptionists/dialora) | $154 | None of the same |
 | [Aira](https://aireceptionists.cc/receptionists/aira) | $160 | None of the same |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | None of the same |
 | [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | None of the same |
-| [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | None of the same |
 
 ## More about Alayic
+
+### What is Alayic?
+
+Alayic is an AI receptionist that answers business phone calls around the clock. Alayic is a UK-based 24/7 AI phone receptionist with pay-as-you-go (35p/min plus £2.40/mo number, ~$0.45/min + $3/mo USD) and monthly plans starting at £89.99/mo (~$114/mo, 300 minutes included, 17p/min extra) and £199.99/mo (~$254/mo, 700 minutes included, 10p/min extra), with no fixed contract and no credit card required to start a free trial.
 
 ### How much does Alayic cost a year?
 
 Alayic's lowest published plan, Pay As You Go, is $3 a month, or $36 a year. For 300 calls a month of 3 minutes each, Growth costs $246 a month, or $2,952 for twelve months at the same usage. Prices from alayic.com, read Dec 27, 2026. Renewal prices can change.
 
+### Is Alayic legit, and is it any good?
+
+It is based in United Kingdom, UK. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Is Alayic cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Alayic that costs least at that volume comes to $246 a month on its published prices. Of the 77 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 47 cost less (the lowest, Caddy, $19.99) and 30 cost more. Across every kind of product for the same trades, 69 of 121 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Alayic](https://aireceptionists.cc/receptionists/alayic/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Alayic that costs least at that volume comes to $246 a month on its published prices. Of the 79 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 49 cost less (the lowest, Caddy, $19.99) and 30 cost more. Across every kind of product for the same trades, 70 of 134 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Alayic](https://aireceptionists.cc/receptionists/alayic/alternatives).
 
 ### Is Alayic or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Alayic costs less: $246 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Alayic, side by side](https://aireceptionists.cc/compare/agentzap-vs-alayic).
+At 300 calls a month of about 3 minutes, Alayic costs less: $246 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 30, 2026). At another volume the order can change. [AgentZap vs Alayic, side by side](https://aireceptionists.cc/compare/agentzap-vs-alayic).
 
 ### Is Alayic or Aira cheaper?
 
@@ -54,7 +62,7 @@ At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month agains
 
 ### Does Alayic have a free trial?
 
-Alayic offers a free trial, but the pages we read do not state how long it runs. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Alayic offers a free trial, but the pages we read do not state how long it runs. [Every AI receptionist you can start without a card](https://aireceptionists.cc/free-trial/no-credit-card).
 
 ### Is Alayic HIPAA compliant?
 
@@ -66,7 +74,7 @@ Alayic names one trade on its own pages: hotels and inns. It also sells to any s
 
 ### What are the alternatives to Alayic?
 
-188 other AI receptionists and answering services serve the same trades or any small business. Alayic alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+231 other AI receptionists and answering services serve the same trades or any small business. Alayic alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

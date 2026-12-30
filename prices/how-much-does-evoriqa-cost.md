@@ -1,6 +1,6 @@
 # How much does Evoriqa cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Evoriqa is an AI receptionist. Its lowest published plan is $29 a month with 120 minutes. 300 calls a month of about 3 minutes each come to $399 a month on Business. Read on evoriqa.com, Dec 27, 2026.
+**Short answer.** Evoriqa is an AI receptionist. Its lowest published plan is $29 a month with 120 minutes. 300 calls a month of about 3 minutes each come to $399 a month on Business. Read on evoriqa.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Pro | $99 | 520 minutes | Not stated |
 | Business | $399 | 2,100 minutes | Not stated |
 
-Prices read on [its own page](https://www.evoriqa.com/pricing), 2026-12-27.
+Prices read on [its own page](https://www.evoriqa.com/pricing), 2026-12-30.
 
 ## What a real month comes to
 
@@ -36,25 +36,29 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ## More about Evoriqa
 
+### What is Evoriqa?
+
+Evoriqa is a tool that builds an AI agent to answer a business's calls, chats and messages. Evoriqa is a platform that builds an AI customer-service agent from a business's own website, documents and FAQs. The agent answers website chat, messaging apps, SMS and the phone, books appointments and captures leads, and passes a caller to a person on request. Agencies can resell it under their own brand.
+
 ### How much does Evoriqa cost a year?
 
-Evoriqa's lowest published plan, Starter, is $29 a month, or $348 a year. For 300 calls a month of 3 minutes each, Business costs $399 a month, or $4,788 for twelve months at the same usage. Prices from evoriqa.com, read Dec 27, 2026. Renewal prices can change.
+Evoriqa's lowest published plan, Starter, is $29 a month, or $348 a year. For 300 calls a month of 3 minutes each, Business costs $399 a month, or $4,788 for twelve months at the same usage. Prices from evoriqa.com, read Dec 30, 2026. Renewal prices can change.
 
 ### Is Evoriqa cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Evoriqa that costs least at that volume comes to $399 a month on its published prices. Of the 106 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 81 cost less (the lowest, Caddy, $19.99) and 25 cost more. Across every kind of product for the same trades, 115 of 155 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Evoriqa](https://aireceptionists.cc/receptionists/evoriqa/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Evoriqa that costs least at that volume comes to $399 a month on its published prices. Of the 107 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 83 cost less (the lowest, Caddy, $19.99) and 24 cost more. Across every kind of product for the same trades, 120 of 168 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Evoriqa](https://aireceptionists.cc/receptionists/evoriqa/alternatives).
 
 ### Is Evoriqa or Bland AI cheaper?
 
-At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $399 for Evoriqa, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Bland AI vs Evoriqa, side by side](https://aireceptionists.cc/compare/bland-ai-vs-evoriqa).
+At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $399 for Evoriqa, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [Bland AI vs Evoriqa, side by side](https://aireceptionists.cc/compare/bland-ai-vs-evoriqa).
 
 ### Is Evoriqa or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Evoriqa costs less: $399 a month against $409 for Frontivo.io, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Evoriqa vs Frontivo.io, side by side](https://aireceptionists.cc/compare/evoriqa-vs-frontivo).
+At 300 calls a month of about 3 minutes, Evoriqa costs less: $399 a month against $409 for Frontivo.io, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [Evoriqa vs Frontivo.io, side by side](https://aireceptionists.cc/compare/evoriqa-vs-frontivo).
 
 ### Does Evoriqa have a free trial?
 
-The pages of Evoriqa we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Evoriqa we read do not mention a free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear Evoriqa before I buy?
 
@@ -74,7 +78,7 @@ Evoriqa names 15 trades on its own pages: medical practices, HVAC contractors, p
 
 ### What are the alternatives to Evoriqa?
 
-292 other AI receptionists and answering services serve the same trades or any small business. Evoriqa alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+346 other AI receptionists and answering services serve the same trades or any small business. Evoriqa alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

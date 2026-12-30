@@ -37,7 +37,7 @@ Bei 300 Anrufen kosten 11 Anbieter weniger als CloudTalk, hier die sechs günsti
 | [Famulor](https://aireceptionists.cc/de/anbieter/famulor) | 30 € | 81 € | 129 € | 800 Credits zum Start, ohne Kreditkarte |
 | [IONOS](https://aireceptionists.cc/de/anbieter/ionos) | 58 € | 83 € | 83 € | 1 Monat kostenlos |
 | [Placetel AI](https://aireceptionists.cc/de/anbieter/placetel) | 88 € | 88 € | 158 € | 30 Tage mit 50 Freiminuten, ohne Zahlungsdaten |
-| Allo | 90 € | 90 € | 90 € | 3 Tage kostenlos |
+| [EchoCall](https://aireceptionists.cc/de/anbieter/echocall) | 36 € | 108 € | 180 € | 30 Minuten, 14 Tage gültig, ohne Kreditkarte |
 
 - **CloudTalk passt, wenn** Ihr Team schon mit CloudTalk telefoniert und der Assistent die Anrufe übernehmen soll, die liegen bleiben.
 - **Nehmen Sie einen anderen, wenn** Sie nur einen Assistenten suchen und keine Telefonanlage für ein Vertriebs- oder Serviceteam. Bei 300 Anrufen im Monat zahlen Sie hier mindestens das Doppelte der meisten reinen Telefonassistenten.

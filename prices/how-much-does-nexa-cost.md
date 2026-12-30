@@ -18,17 +18,29 @@ What 300 calls a month cost at Nexa Receptionists cannot be worked out from its 
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | None of the same |
+| [AnswerHero](https://aireceptionists.cc/receptionists/answerhero) | $949 | None of the same |
+| [AnswerMTI](https://aireceptionists.cc/receptionists/answermti) | $1,160 | None of the same |
 | [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) | $1,161 | None of the same |
 | [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) | $1,185 | None of the same |
-| [PATLive](https://aireceptionists.cc/receptionists/patlive) | $1,475 | Calendly |
 | [Posh Virtual Receptionists](https://aireceptionists.cc/receptionists/posh) | $1,755 | None of the same |
 
 ## More about Nexa Receptionists
 
+### What is Nexa Receptionists?
+
+Nexa Receptionists answers calls with live people and AI for home service, medical and legal firms. A Phoenix-based virtual receptionist and answering service that pairs live people with AI-driven call answering, for small businesses in home services, healthcare, legal and real estate.
+
+### Is Nexa Receptionists legit, and is it any good?
+
+It is based in Phoenix, United States. It has 4.7 of 5 from 243 ConsumerAffairs reviews.
+
+### What do customers say about Nexa Receptionists?
+
+It has 4.7 of 5 from 243 reviews on ConsumerAffairs (Dec 30, 2026).
+
 ### Does Nexa Receptionists have a free trial?
 
-The pages of Nexa Receptionists we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Nexa Receptionists we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Nexa Receptionists HIPAA compliant?
 
@@ -48,7 +60,7 @@ Nexa Receptionists names 20 trades on its own pages: dental offices, medical pra
 
 ### What are the alternatives to Nexa Receptionists?
 
-305 other AI receptionists and answering services serve the same trades or any small business. Nexa Receptionists alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+359 other AI receptionists and answering services serve the same trades or any small business. Nexa Receptionists alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

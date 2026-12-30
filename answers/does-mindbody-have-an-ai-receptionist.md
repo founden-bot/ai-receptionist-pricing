@@ -16,9 +16,9 @@ This counts only an AI that answers the business's calls and talks with the call
 | [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | $200 | $200 |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $299 | $299 | $299 |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $289 | $389 | Not stated |
-| [Rexpt](https://aireceptionists.cc/receptionists/rexpt) | $119 | $435 | $885 |
 | [Merrows](https://aireceptionists.cc/receptionists/merrows) | $171 | $441 | $676 |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $185 | $450 | Not stated |
+| [Rexpt](https://aireceptionists.cc/receptionists/rexpt) | $119 | $460 | $910 |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $237 | $633 | $1,109 |
 
 A bill is the plan plus the extra minutes or calls it would charge, at 3 minutes a call, on the cheapest plan for that month. Taxes and setup fees are not in it. Nobody pays for a place: the order is the bill. All of them, in their own words: [AI receptionists that work with Mindbody](ai-receptionist-that-works-with-mindbody.md).

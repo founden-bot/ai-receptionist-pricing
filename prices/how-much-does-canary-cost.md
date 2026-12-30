@@ -9,12 +9,20 @@ What 300 calls a month cost at Canary Technologies cannot be worked out from its
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $154 | None of the same |
+| [Dialora AI](https://aireceptionists.cc/receptionists/dialora) | $154 | None of the same |
 | [Aira](https://aireceptionists.cc/receptionists/aira) | $160 | None of the same |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | None of the same |
 | [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | None of the same |
-| [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | None of the same |
 
 ## More about Canary Technologies
+
+### What is Canary Technologies?
+
+Canary Technologies sells hotel management software, including an AI that answers calls and books rooms. Canary Technologies sells a hotel management system to hotels, resorts and hotel groups, with AI tools in it, including an AI voice agent that answers calls and books reservations. Other parts cover check-in, guest messaging, upsells, digital payments and group sales.
+
+### Is Canary Technologies legit, and is it any good?
+
+It is based in San Francisco, United States. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call. The agreement renews by the year, unless you write at least 30 days before the first term ends.
 
 ### Can I cancel Canary Technologies?
 
@@ -22,7 +30,7 @@ The agreement renews by the year, unless you write at least 30 days before the f
 
 ### Does Canary Technologies have a free trial?
 
-The pages of Canary Technologies we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Canary Technologies we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Canary Technologies HIPAA compliant?
 
@@ -38,7 +46,7 @@ Canary Technologies names one trade on its own pages: hotels and inns.
 
 ### What are the alternatives to Canary Technologies?
 
-188 other AI receptionists and answering services serve the same trades. Canary Technologies alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+231 other AI receptionists and answering services serve the same trades. Canary Technologies alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

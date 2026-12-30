@@ -1,6 +1,6 @@
 # How much does MasalaVoice cost? Every published plan (December 2026)
 
-**Short answer.** MasalaVoice is an AI receptionist. Its lowest published plan is $99 a month. Read on masalavoice.com, Dec 27, 2026.
+**Short answer.** MasalaVoice is an AI receptionist. Its lowest published plan is $99 a month. Read on masalavoice.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -8,7 +8,7 @@
 | --- | ---: | --- | --- |
 | Starting plan (no published tiers) | $99 | Not stated | Not stated |
 
-Prices read on [its own page](https://www.masalavoice.com/pricing), 2026-12-27.
+Prices read on [its own page](https://www.masalavoice.com/pricing), 2026-12-30.
 
 ## Closest ones with a price you can work out
 
@@ -24,13 +24,17 @@ What 300 calls a month cost at MasalaVoice cannot be worked out from its pages. 
 
 ## More about MasalaVoice
 
+### What is MasalaVoice?
+
+MasalaVoice is an AI that answers restaurant phones, takes orders and books tables. MasalaVoice is an AI phone agent for restaurants that answers the restaurant's existing number, takes orders with their modifiers, books tables and catering inquiries, and sends orders to the restaurant's point-of-sale system. Its starting price is $99 a month, and the exact price is quoted from call volume and integrations.
+
 ### How much does MasalaVoice cost a year?
 
-MasalaVoice's lowest published plan, Starting plan (no published tiers), is $99 a month, or $1,188 a year. Prices from masalavoice.com, read Dec 27, 2026. Renewal prices can change.
+MasalaVoice's lowest published plan, Starting plan (no published tiers), is $99 a month, or $1,188 a year. Prices from masalavoice.com, read Dec 30, 2026. Renewal prices can change.
 
 ### Does MasalaVoice have a free trial?
 
-The pages of MasalaVoice we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of MasalaVoice we read do not mention a free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear MasalaVoice before I buy?
 
@@ -50,7 +54,7 @@ MasalaVoice names one trade on its own pages: restaurants.
 
 ### What are the alternatives to MasalaVoice?
 
-197 other AI receptionists and answering services serve the same trades. MasalaVoice alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+241 other AI receptionists and answering services serve the same trades. MasalaVoice alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

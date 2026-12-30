@@ -18,18 +18,18 @@ Every plan: [Jobber Receptionist](https://aireceptionists.cc/receptionists/jobbe
 
 ## Others that connect to Jobber
 
-63 others say on their own pages that they connect to Jobber, 43 of them directly. The lowest bills on a plan that includes the connection:
+64 others say on their own pages that they connect to Jobber, 43 of them directly. The lowest bills on a plan that includes the connection:
 
 | Receptionist | 100 calls | 300 calls | 600 calls |
 | --- | ---: | ---: | ---: |
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | $39 | $39 |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | $50 | $281 |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | $90 | $90 |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | $149 | $299 |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $140 | $164 | $254 |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $67 | $199 | $399 |
 | [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | $200 | $200 |
 | [Aircall AI Receptionist](https://aireceptionists.cc/receptionists/aircall) | $99 | $250 | $522 |
+| [Leadlock](https://aireceptionists.cc/receptionists/leadlock) | $151 | $259 | $421 |
 
 A bill is the plan plus the extra minutes or calls it would charge, at 3 minutes a call, on the cheapest plan for that month. Taxes and setup fees are not in it. Nobody pays for a place: the order is the bill. All of them, in their own words: [AI receptionists that work with Jobber](ai-receptionist-that-works-with-jobber.md).
 

@@ -21,21 +21,29 @@ Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fe
 
 ## More about Caddy
 
+### What is Caddy?
+
+Caddy is a phone app giving solo owners a business number and AI answering for missed calls. Caddy is a phone app from 800.com, LLC that gives a one-person business a local business number on the owner's own phone, with an AI receptionist that answers missed calls, books into a calendar and records and summarises each call. It is aimed at solo owners in home services, real estate and health and wellness rather than at teams.
+
 ### How much does Caddy cost a year?
 
 Caddy's lowest published plan, Unlimited + AI, is $19.99 a month, or $239.88 a year. With annual billing it is $16.67 a month, or $200.04 a year. For 300 calls a month of 3 minutes each, Unlimited + AI costs $19.99 a month, or $239.88 for twelve months at the same usage before extras. Prices from caddy.com, read Dec 27, 2026. Renewal prices can change.
 
+### Is Caddy legit, and is it any good?
+
+It is based in Longboat Key, Florida, United States. Its app has 4.8 of 5 from 1,652 ratings on Apple's App Store and 4.5 of 5 from 1,730 ratings on Google Play. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. You can try it for 7 days before you pay.
+
 ### What do customers say about Caddy?
 
-Its app has 4.8 of 5 from 1,652 ratings on Apple's App Store and 4.5 of 5 from 1,730 ratings on Google Play. The reviews are of the whole app, not of its AI receptionist alone.
+Its app has 4.8 of 5 from 1,652 ratings on Apple's App Store and 4.5 of 5 from 1,730 ratings on Google Play. The app's reviews are of the whole app, not of its AI receptionist alone.
 
 ### Is Caddy cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Caddy that costs least at that volume comes to $19.99 a month on its published prices. Of the 85 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 0 cost less and 85 cost more. Across every kind of product for the same trades, 0 of 132 cost less. Each month is worked out from the vendor's own pricing page, with its base plan and overage included.
+At 300 calls a month of about 3 minutes, the plan of Caddy that costs least at that volume comes to $19.99 a month on its published prices. Of the 86 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 0 cost less and 86 cost more. Across every kind of product for the same trades, 0 of 144 cost less. Each month is worked out from the vendor's own pricing page, with its base plan and overage included.
 
 ### Is Caddy or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Caddy costs less: $19.99 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Caddy, side by side](https://aireceptionists.cc/compare/agentzap-vs-caddy).
+At 300 calls a month of about 3 minutes, Caddy costs less: $19.99 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 30, 2026). At another volume the order can change. [AgentZap vs Caddy, side by side](https://aireceptionists.cc/compare/agentzap-vs-caddy).
 
 ### Is Caddy or Aira cheaper?
 
@@ -43,7 +51,7 @@ At 300 calls a month of about 3 minutes, Caddy costs less: $19.99 a month agains
 
 ### Does Caddy have a free trial?
 
-Yes: Caddy states a 7-day free trial, and its plans then start at $19.99 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Caddy states a 7-day free trial, and its plans then start at $19.99 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Caddy HIPAA compliant?
 
@@ -59,7 +67,7 @@ Caddy names 2 trades on its own pages: home service businesses and real estate a
 
 ### What are the alternatives to Caddy?
 
-209 other AI receptionists and answering services serve the same trades or any small business. Caddy alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+254 other AI receptionists and answering services serve the same trades or any small business. Caddy alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -34,24 +34,32 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Square, Shopmonkey |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Zendesk, Shopify |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $154 | Square, Zendesk, Shopify |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Shopmonkey, Square, Zendesk, Shopify |
+| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Mindbody, Toast |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Square, Zendesk, Shopify |
 
 ## More about Merrows
+
+### What is Merrows?
+
+Merrows is an AI that answers calls and messages for restaurants, auto shops and online stores. AI rep that answers phone calls, web chat, SMS and email for restaurants, auto shops and online stores, taking orders into Square or Toast and booking into Tekmetric, Shopmonkey or Mindbody, with voice sold as a $49 monthly add-on to its credit-based plans.
 
 ### How much does Merrows cost a year?
 
 Merrows' lowest published plan, Starter with Voice add-on, is $148 a month, or $1,776 a year. With annual billing it is $128 a month, or $1,536 a year. For 300 calls a month of 3 minutes each, Starter with Voice add-on costs $440.95 a month, or $5,291.40 for twelve months at the same usage. Prices from merrows.ai, read Dec 7, 2026. Renewal prices can change.
 
+### Is Merrows legit, and is it any good?
+
+It is based in Sacramento, California (201 Creations LLC), United States. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call. You can try it for 14 days before you pay.
+
 ### Is Merrows cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Merrows that costs least at that volume comes to $440.95 a month on its published prices. Of the 84 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 75 cost less (the lowest, Caddy, $19.99) and 9 cost more. Across every kind of product for the same trades, 107 of 130 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Merrows](https://aireceptionists.cc/receptionists/merrows/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Merrows that costs least at that volume comes to $440.95 a month on its published prices. Of the 86 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 77 cost less (the lowest, Caddy, $19.99) and 9 cost more. Across every kind of product for the same trades, 112 of 143 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Merrows](https://aireceptionists.cc/receptionists/merrows/alternatives).
 
 ### Is Merrows or AI Phone 360 cheaper?
 
-At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266.24 a month against $440.95 for Merrows, on their published prices (read Dec 7, 2026 and Dec 27, 2026). At another volume the order can change. [AI Phone 360 vs Merrows, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-merrows).
+At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266.24 a month against $440.95 for Merrows, on their published prices (read Dec 7, 2026 and Dec 30, 2026). At another volume the order can change. [AI Phone 360 vs Merrows, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-merrows).
 
 ### Is Merrows or Ask Benny cheaper?
 
@@ -83,7 +91,7 @@ Merrows names 2 trades on its own pages: auto repair shops and restaurants.
 
 ### What are the alternatives to Merrows?
 
-203 other AI receptionists and answering services serve the same trades. Merrows alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+247 other AI receptionists and answering services serve the same trades. Merrows alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

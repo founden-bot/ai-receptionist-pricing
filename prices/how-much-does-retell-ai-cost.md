@@ -35,13 +35,25 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ## More about Retell AI
 
+### What is Retell AI?
+
+Retell AI is a platform where businesses or agencies build their own AI phone receptionist. Pay-as-you-go voice agent platform where a business, developer or agency builds its own AI phone receptionist, billed per minute with no platform fee.
+
+### Is Retell AI legit, and is it any good?
+
+It is based in Redwood City, California (mailing address in privacy policy; Revelio says Saratoga, California), United States. It has 4.8 of 5 from 2,662 G2 reviews. To stop, delete your workspace or remove your phone numbers before the period ends. Otherwise it renews and you owe the fees.
+
+### What do customers say about Retell AI?
+
+It has 4.8 of 5 from 2,662 reviews on G2, 4.9 of 5 from 806 reviews on Trustpilot and 4.8 of 5 from 11 reviews on Product Hunt (Dec 30, 2026).
+
 ### Can I cancel Retell AI?
 
 To stop, delete your workspace or remove your phone numbers before the period ends. Otherwise it renews and you owe the fees.
 
 ### Is Retell AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Retell AI that costs least at that volume comes to $63 a month on its published prices. Of the 15 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 0 cost less and 15 cost more. Across every kind of product for the same trades, 6 of 144 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Retell AI](https://aireceptionists.cc/receptionists/retell-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Retell AI that costs least at that volume comes to $63 a month on its published prices. Of the 16 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Telnyx AI, $45) and 15 cost more. Across every kind of product for the same trades, 7 of 157 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Retell AI](https://aireceptionists.cc/receptionists/retell-ai/alternatives).
 
 ### Is Retell AI or Aira cheaper?
 
@@ -77,7 +89,7 @@ Retell AI names 9 trades on its own pages: dental offices, medical practices, ho
 
 ### What are the alternatives to Retell AI?
 
-271 other AI receptionists and answering services serve the same trades or any small business. Retell AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+323 other AI receptionists and answering services serve the same trades or any small business. Retell AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

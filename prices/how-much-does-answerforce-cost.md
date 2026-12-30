@@ -9,20 +9,28 @@ What 300 calls a month cost at AnswerForce cannot be worked out from its pages. 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | Jobber, Zapier, Thryv, Setmore |
+| [AnswerMTI](https://aireceptionists.cc/receptionists/answermti) | $1,160 | None of the same |
 | [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) | $1,161 | None of the same |
 | [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) | $1,185 | None of the same |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | ServiceTitan, Jobber, Housecall Pro, Workiz |
-| [PATLive](https://aireceptionists.cc/receptionists/patlive) | $1,475 | Google Calendar, Setmore, Jobber |
 
 ## More about AnswerForce
 
+### What is AnswerForce?
+
+AnswerForce answers calls with human receptionists, mainly for home and field service contractors. A US live answering service (24/7 human receptionists working remotely) aimed mainly at home and field service contractors, with call-data integrations into field service software; it pledges no bots or AI on calls.
+
+### Is AnswerForce legit, and is it any good?
+
+It is based in Portland, OR, US. It has 4.9 of 5 from 985 Trustpilot reviews. Its app has 4.6 of 5 from 659 ratings on Apple's App Store.
+
 ### What do customers say about AnswerForce?
 
-Its app has 4.6 of 5 from 659 ratings on Apple's App Store.
+It has 4.9 of 5 from 985 reviews on Trustpilot and 4.4 of 5 from 18 reviews on Clutch (Dec 30, 2026). Its app has 4.6 of 5 from 659 ratings on Apple's App Store.
 
 ### Does AnswerForce have a free trial?
 
-The pages of AnswerForce we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of AnswerForce we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is AnswerForce HIPAA compliant?
 
@@ -42,7 +50,7 @@ AnswerForce names 22 trades on its own pages: dental offices, medical practices,
 
 ### What are the alternatives to AnswerForce?
 
-273 other AI receptionists and answering services serve the same trades or any small business. AnswerForce alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+325 other AI receptionists and answering services serve the same trades or any small business. AnswerForce alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

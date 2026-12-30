@@ -1,6 +1,6 @@
 # How much does Sameday AI cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Sameday AI is an AI receptionist. Its lowest published plan is $449 a month with 500 minutes. 300 calls a month of about 3 minutes each come to up to $789 a month on Scale. Read on sameday.ai, Dec 27, 2026.
+**Short answer.** Sameday AI is an AI receptionist. Its lowest published plan is $449 a month with 500 minutes. 300 calls a month of about 3 minutes each come to up to $789 a month on Scale. Read on sameday.ai, Dec 30, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Scale | $789 | 1,000 minutes | Not stated |
 | Enterprise | On request | Not stated | Not stated |
 
-Prices read on [its own page](https://sameday.ai/pricing), 2026-12-27.
+Prices read on [its own page](https://sameday.ai/pricing), 2026-12-30.
 
 ## What a real month comes to
 
@@ -35,13 +35,21 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ## More about Sameday AI
 
+### What is Sameday AI?
+
+Sameday AI is an AI that answers home-service contractors' calls around the clock and books jobs. AI phone agent (AI CSR) for home-service contractors that answers calls 24/7 and books jobs into field-service software, on monthly plans with included minutes.
+
 ### How much does Sameday AI cost a year?
 
-Sameday AI's lowest published plan, Launch, is $449 a month, or $5,388 a year. For 300 calls a month of 3 minutes each, Scale costs $789 a month, or $9,468 for twelve months at the same usage. A lower tier may cost less, depending on its unpublished overage rate. Prices from sameday.ai, read Dec 27, 2026. Renewal prices can change.
+Sameday AI's lowest published plan, Launch, is $449 a month, or $5,388 a year. For 300 calls a month of 3 minutes each, Scale costs $789 a month, or $9,468 for twelve months at the same usage. A lower tier may cost less, depending on its unpublished overage rate. Prices from sameday.ai, read Dec 30, 2026. Renewal prices can change.
+
+### Is Sameday AI legit, and is it any good?
+
+It is based in Pleasant Grove, Utah, United States. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
 
 ### Does Sameday AI have a free trial?
 
-The pages of Sameday AI we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Sameday AI we read do not mention a free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Sameday AI HIPAA compliant?
 
@@ -61,7 +69,7 @@ Sameday AI names 12 trades on its own pages: HVAC contractors, plumbers, electri
 
 ### What are the alternatives to Sameday AI?
 
-214 other AI receptionists and answering services serve the same trades. Sameday AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+259 other AI receptionists and answering services serve the same trades. Sameday AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

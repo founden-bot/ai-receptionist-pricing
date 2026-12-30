@@ -16,9 +16,13 @@ What 300 calls a month cost at Shape cannot be worked out from its pages. The 5 
 
 ## More about Shape
 
+### What is Shape?
+
+Shape is a CRM with a phone system and an AI that answers calls and books appointments. Shape (Shape Software) is an all-in-one CRM with a phone system and an AI calling agent. The agent answers inbound calls, qualifies leads, books appointments and warm-transfers conversations to the company's own reps. It is sold to small and mid-size teams in mortgage, insurance, solar, education and medical spa, among others.
+
 ### Does Shape have a free trial?
 
-The pages of Shape we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Shape we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Shape HIPAA compliant?
 
@@ -30,7 +34,7 @@ Shape names 5 trades on its own pages: med spas, solar installers, mortgage brok
 
 ### What are the alternatives to Shape?
 
-213 other AI receptionists and answering services serve the same trades or any small business. Shape alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+256 other AI receptionists and answering services serve the same trades or any small business. Shape alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

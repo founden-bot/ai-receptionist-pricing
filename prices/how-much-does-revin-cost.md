@@ -9,16 +9,20 @@ What 300 calls a month cost at Revin cannot be worked out from its pages. The 5 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Salesforce |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Salesforce, ServiceTitan, AccuLynx |
+| [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $146 | Salesforce |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Salesforce, AccuLynx |
 | [Call Crew](https://aireceptionists.cc/receptionists/call-crew) | $497 | ServiceTitan, Salesforce |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | AccuLynx, Salesforce |
 
 ## More about Revin
 
+### What is Revin?
+
+Revin is an AI that answers calls and books jobs for HVAC, plumbing, electrical and roofing firms. Revin is an AI platform for HVAC, plumbing, electrical, home improvement and roofing operators. Its agents answer calls and texts, qualify the caller and book jobs into the customer's field-service or CRM software, with a Revin engineer configuring each agent for the business.
+
 ### Does Revin have a free trial?
 
-The pages of Revin we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Revin we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Revin HIPAA compliant?
 
@@ -34,7 +38,7 @@ Revin names 5 trades on its own pages: HVAC contractors, plumbers, electricians,
 
 ### What are the alternatives to Revin?
 
-212 other AI receptionists and answering services serve the same trades. Revin alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+257 other AI receptionists and answering services serve the same trades. Revin alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

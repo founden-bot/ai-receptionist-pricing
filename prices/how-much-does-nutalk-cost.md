@@ -1,6 +1,6 @@
 # How much does NuTalk cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** NuTalk is an AI receptionist. It has a free plan with 40 minutes. An extra minute costs $0.25. 300 calls a month of about 3 minutes each come to $215 a month on Pay as you go. Read on nutalk.ai, Dec 27, 2026.
+**Short answer.** NuTalk is an AI receptionist. It has a free plan with 40 minutes. An extra minute costs $0.25. 300 calls a month of about 3 minutes each come to $215 a month on Pay as you go. Read on nutalk.ai, Dec 30, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | NuTalk SMB | $299 | No limit | None |
 | NuTalk Call Center | $599 | Unlimited AI calls for campaigns, outbound and inbound; fair-use review above 5,000 min/mo | Not stated |
 
-Prices read on [its own page](https://www.nutalk.ai/en/pricing), 2026-12-27.
+Prices read on [its own page](https://www.nutalk.ai/en/pricing), 2026-12-30.
 
 ## What a real month comes to
 
@@ -36,27 +36,35 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | --- | ---: | --- |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | HubSpot, Google Calendar, Microsoft Outlook |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, Cal.com, HubSpot |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Microsoft Outlook, Cal.com, HubSpot |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | HubSpot, Cal.com |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, HubSpot |
+| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Microsoft Outlook |
 
 ## More about NuTalk
 
+### What is NuTalk?
+
+NuTalk is an AI that answers calls in English and Spanish and books appointments for businesses. NuTalk is a Mexican AI voice and WhatsApp agent platform for businesses in the US and Mexico that answers calls in English and Spanish, books appointments and runs call campaigns, with a flat monthly plan for unlimited AI calls.
+
+### Is NuTalk legit, and is it any good?
+
+It is based in San Pedro Garza García, Nuevo León, MX. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Is NuTalk cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of NuTalk that costs least at that volume comes to $215 a month on its published prices. Of the 105 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 48 cost less (the lowest, Caddy, $19.99) and 57 cost more. Across every kind of product for the same trades, 69 of 151 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than NuTalk](https://aireceptionists.cc/receptionists/nutalk/alternatives).
+At 300 calls a month of about 3 minutes, the plan of NuTalk that costs least at that volume comes to $215 a month on its published prices. Of the 106 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 49 cost less (the lowest, Caddy, $19.99) and 57 cost more. Across every kind of product for the same trades, 70 of 164 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than NuTalk](https://aireceptionists.cc/receptionists/nutalk/alternatives).
 
 ### Is NuTalk or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $215 for NuTalk, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs NuTalk, side by side](https://aireceptionists.cc/compare/ask-benny-vs-nutalk).
+At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $215 for NuTalk, on their published prices (read Dec 30, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs NuTalk, side by side](https://aireceptionists.cc/compare/ask-benny-vs-nutalk).
 
 ### Is NuTalk or Call Agent AI cheaper?
 
-At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $215 for NuTalk, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Call Agent AI vs NuTalk, side by side](https://aireceptionists.cc/compare/callagentai-vs-nutalk).
+At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $215 for NuTalk, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [Call Agent AI vs NuTalk, side by side](https://aireceptionists.cc/compare/callagentai-vs-nutalk).
 
 ### Does NuTalk have a free trial?
 
-NuTalk has a plan that costs nothing a month or starts you with free credits, capped at what its pricing page states. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+NuTalk has a plan that costs nothing a month or starts you with free credits, capped at what its pricing page states. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is NuTalk HIPAA compliant?
 
@@ -76,7 +84,7 @@ NuTalk names 9 trades on its own pages: dental offices, medical practices, HVAC 
 
 ### What are the alternatives to NuTalk?
 
-287 other AI receptionists and answering services serve the same trades or any small business. NuTalk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+341 other AI receptionists and answering services serve the same trades or any small business. NuTalk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

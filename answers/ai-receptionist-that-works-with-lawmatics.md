@@ -1,13 +1,13 @@
 # AI receptionists that work with Lawmatics: 25 compared by monthly bill (December 2026)
 
-**Short answer.** 25 AI receptionists and answering services say on their own pages that they connect to Lawmatics, 13 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90), [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299) and [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) ($345), each on a plan that includes the connection. Lawmatics has announced an AI receptionist of its own, not out yet. Merlin Voice will answer the firm's calls and book the consultation. Lawmatics marks it as coming soon.
+**Short answer.** 25 AI receptionists and answering services say on their own pages that they connect to Lawmatics, 13 of them directly. For 300 calls a month, the lowest bills among the direct ones are [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($310) and [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) ($345), each on a plan that includes the connection. Lawmatics has announced an AI receptionist of its own, not out yet. Merlin Voice will answer the firm's calls and book the consultation. Lawmatics marks it as coming soon.
 
 ## What each says about Lawmatics
 
 | Receptionist | 300 calls a month | Connection | In its own words |
 | --- | ---: | --- | --- |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Direct | "Lawmatics CRM" ([source](https://www.withallo.com/partners/connect)) |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $299 | Direct | "Answering Service With Lawmatics Integration: 24/7 Intake" ([source](https://www.getnextphone.com/integrations/lawmatics)) |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $310 | Direct | "Lawmatics CRM" ([source](https://www.withallo.com/partners/connect)) |
 | [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | Direct | "When a call comes in, your AI agent instantly references your Lawmatics records, recognizing exactly who is calling and personalizing the conversation before it even star" ([source](https://www.callrail.com/integrations/lawmatics)) |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Direct | "Lawmatics Legal intake CRM workflows for Lawmatics." ([source](https://www.lippy.ai/integrations)) |
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | Direct | "Can you integrate with my practice management system? Yes. We integrate natively with Clio, MyCase, Lawmatics, Filevine" ([source](https://smith.ai/)) |
@@ -30,7 +30,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/lawmatics](ht
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-28. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-30. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

@@ -16,9 +16,17 @@ What 300 calls a month cost at CallSara cannot be worked out from its pages. The
 
 ## More about CallSara
 
+### What is CallSara?
+
+CallSara is an AI receptionist for healthcare practices that answers patient calls and books visits. CallSara is a voice AI receptionist for healthcare practices that answers patient calls, books and reschedules appointments, and writes the result into the practice's EHR or practice-management system. It is sold to multi-location clinics, dental groups and similar practices after a demo.
+
+### Is CallSara legit, and is it any good?
+
+The company behind it is CallSara, Inc. It is based in New York, NY, United States. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Does CallSara have a free trial?
 
-The pages of CallSara we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of CallSara we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is CallSara HIPAA compliant?
 
@@ -34,7 +42,7 @@ CallSara names 6 trades on its own pages: dental offices, medical practices, med
 
 ### What are the alternatives to CallSara?
 
-243 other AI receptionists and answering services serve the same trades. CallSara alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+292 other AI receptionists and answering services serve the same trades. CallSara alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -31,18 +31,30 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $20 | Google Calendar, Microsoft Outlook |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar, Microsoft Outlook |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Microsoft Outlook |
 | [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) | $99 | Google Calendar, Microsoft Outlook |
+| [SpeechSage](https://aireceptionists.cc/receptionists/speechsage) | $111 | Google Calendar, Microsoft Outlook |
 
 ## More about Fasthosts
+
+### What is Fasthosts?
+
+Fasthosts is a web host that also sells an AI receptionist to UK small businesses. Fasthosts is a web host from Gloucester that sells an AI Receptionist to UK small businesses. You keep your number and forward your calls to it, all of them or only after hours; it is billed by the call, or £99 a month for unlimited calls, and the first month is free.
 
 ### How much does Fasthosts cost a year?
 
 Fasthosts' lowest published plan, Lite (£39), is $49.82 a month, or $597.84 a year. For 300 calls a month of 3 minutes each, Unlimited (£99) costs $126.47 a month, or $1,517.64 for twelve months at the same usage before extras. Prices from fasthosts.co.uk, read Dec 28, 2026. Renewal prices can change.
 
+### Is Fasthosts legit, and is it any good?
+
+It is based in Gloucester, United Kingdom. It has 4.8 of 5 from 23,757 Trustpilot reviews of Fasthosts. You can try it for 30 days before you pay.
+
+### What do customers say about Fasthosts?
+
+It has 4.8 of 5 from 23,757 reviews on Trustpilot (Dec 30, 2026). They are about all of Fasthosts, not its AI receptionist alone.
+
 ### Is Fasthosts cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Fasthosts that costs least at that volume comes to $126.47 a month on its published prices. Of the 76 other AI receptionists that serve any small business whose prices can be worked out at that volume, 12 cost less (the lowest, Caddy, $19.99) and 64 cost more. Across every kind of product for the same trades, 21 of 120 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Fasthosts](https://aireceptionists.cc/receptionists/fasthosts/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Fasthosts that costs least at that volume comes to $126.47 a month on its published prices. Of the 78 other AI receptionists that serve any small business whose prices can be worked out at that volume, 12 cost less (the lowest, Caddy, $19.99) and 66 cost more. Across every kind of product for the same trades, 21 of 133 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Fasthosts](https://aireceptionists.cc/receptionists/fasthosts/alternatives).
 
 ### Is Fasthosts or 800.com cheaper?
 
@@ -54,7 +66,7 @@ At 300 calls a month of about 3 minutes, Fasthosts costs less: $126.47 a month a
 
 ### Does Fasthosts have a free trial?
 
-Yes: Fasthosts states a 30-day free trial, and its plans then start at $49.82 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Fasthosts states a 30-day free trial, and its plans then start at $49.82 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call Fasthosts' AI receptionist before I buy?
 
@@ -74,7 +86,7 @@ Fasthosts sells to any small business and names no trade in particular.
 
 ### What are the alternatives to Fasthosts?
 
-180 other AI receptionists and answering services serve the same trades or any small business. Fasthosts alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+223 other AI receptionists and answering services serve the same trades or any small business. Fasthosts alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

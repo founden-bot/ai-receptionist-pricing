@@ -35,25 +35,37 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ## More about VetRec
 
+### What is VetRec?
+
+VetRec is an AI receptionist that answers phone calls, texts and web chats for veterinary clinics. Phone, text and web-chat AI receptionist for veterinary clinics from the VetRec scribe company, with published monthly plans and veterinary PIMS booking.
+
 ### How much does VetRec cost a year?
 
 VetRec's lowest published plan, Starter, is $299 a month, or $3,588 a year. For 300 calls a month of 3 minutes each, Starter costs $299 a month, or $3,588 for twelve months at the same usage. Prices from vetrec.io, read Dec 27, 2026. Renewal prices can change.
 
+### Is VetRec legit, and is it any good?
+
+It has 4.8 of 5 from 45 Trustpilot reviews of VetRec. You can try it for 7 days before you pay.
+
+### What do customers say about VetRec?
+
+It has 4.8 of 5 from 45 reviews on Trustpilot (Dec 30, 2026). They are about all of VetRec, not its AI receptionist alone.
+
 ### Is VetRec cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of VetRec that costs least at that volume comes to $299 a month on its published prices. Of the 80 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 52 cost less (the lowest, Caddy, $19.99) 3 the same, and 25 cost more. Across every kind of product for the same trades, 80 of 124 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VetRec](https://aireceptionists.cc/receptionists/vetrec/alternatives).
+At 300 calls a month of about 3 minutes, the plan of VetRec that costs least at that volume comes to $299 a month on its published prices. Of the 82 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 54 cost less (the lowest, Caddy, $19.99) 3 the same, and 25 cost more. Across every kind of product for the same trades, 81 of 137 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VetRec](https://aireceptionists.cc/receptionists/vetrec/alternatives).
 
 ### Is VetRec or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, VetRec costs less: $299 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs VetRec, side by side](https://aireceptionists.cc/compare/agentzap-vs-vetrec).
+At 300 calls a month of about 3 minutes, VetRec costs less: $299 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 30, 2026). At another volume the order can change. [AgentZap vs VetRec, side by side](https://aireceptionists.cc/compare/agentzap-vs-vetrec).
 
 ### Is VetRec or AI Phone 360 cheaper?
 
-At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266.24 a month against $299 for VetRec, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AI Phone 360 vs VetRec, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-vetrec).
+At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266.24 a month against $299 for VetRec, on their published prices (read Dec 27, 2026 and Dec 30, 2026). At another volume the order can change. [AI Phone 360 vs VetRec, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-vetrec).
 
 ### Does VetRec have a free trial?
 
-Yes: VetRec states a 7-day free trial, and its plans then start at $299 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+VetRec states a 7-day free trial, and its plans then start at $299 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call VetRec's AI receptionist before I buy?
 
@@ -77,7 +89,7 @@ VetRec names one trade on its own pages: veterinary clinics.
 
 ### What are the alternatives to VetRec?
 
-195 other AI receptionists and answering services serve the same trades. VetRec alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+241 other AI receptionists and answering services serve the same trades. VetRec alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

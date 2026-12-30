@@ -9,16 +9,28 @@ What 300 calls a month cost at AnswerNet cannot be worked out from its pages. Th
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | $299 | HubSpot, Zoho CRM, Zendesk |
-| [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | Jobber |
+| [AnswerMTI](https://aireceptionists.cc/receptionists/answermti) | $1,160 | None of the same |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Acuity Scheduling, ServiceTitan, Jobber, Housecall Pro |
 | [PATLive](https://aireceptionists.cc/receptionists/patlive) | $1,475 | Calendly, Google Calendar, Jobber |
 | [Posh Virtual Receptionists](https://aireceptionists.cc/receptionists/posh) | $1,755 | HubSpot |
 
 ## More about AnswerNet
 
+### What is AnswerNet?
+
+AnswerNet is a live answering service with an AI option, for small businesses, law firms and clinics. A US and Canada contact center company whose main product is live telephone answering and virtual receptionists for small businesses, contractors, law firms, healthcare practices and property managers, with an AI chatbot and AI voice option alongside.
+
+### Is AnswerNet legit, and is it any good?
+
+It is based in Horsham, PA, US. It has 4.5 of 5 from 129 Trustpilot reviews. You can try it for 14 days before you pay.
+
+### What do customers say about AnswerNet?
+
+It has 4.5 of 5 from 129 reviews on Trustpilot (Dec 30, 2026).
+
 ### Does AnswerNet have a free trial?
 
-Yes: AnswerNet states a 14-day free trial with no card needed. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+AnswerNet states a 14-day free trial with no card needed. [Every AI receptionist you can start without a card](https://aireceptionists.cc/free-trial/no-credit-card).
 
 ### Is AnswerNet HIPAA compliant?
 
@@ -38,7 +50,7 @@ AnswerNet names 10 trades on its own pages: medical practices, HVAC contractors,
 
 ### What are the alternatives to AnswerNet?
 
-263 other AI receptionists and answering services serve the same trades or any small business. AnswerNet alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+315 other AI receptionists and answering services serve the same trades or any small business. AnswerNet alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

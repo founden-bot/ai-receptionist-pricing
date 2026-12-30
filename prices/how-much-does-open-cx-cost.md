@@ -8,17 +8,29 @@ What 300 calls a month cost at Open.cx cannot be worked out from its pages. The 
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Dentrix, Open Dental, Jobber, ServiceTitan |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Jobber, Housecall Pro |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $310 | Dentrix, Open Dental, Jobber, ServiceTitan |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Dentrix, Eaglesoft, Open Dental, ServiceTitan |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Open Dental, Jobber, Housecall Pro |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Dentrix, Eaglesoft, Open Dental, Housecall Pro |
 
 ## More about Open.cx
 
+### What is Open.cx?
+
+Open.cx is customer support software whose AI answers chats, emails and phone calls for companies. Open is an AI customer support platform. Its AI agent answers chat, email, WhatsApp and phone conversations inside the helpdesk a company already runs, including booking into dispatch and scheduling systems on voice calls, and the company pays per conversation the agent resolves.
+
+### Is Open.cx legit, and is it any good?
+
+It has 4.9 of 5 from 5 reviews on G2 (Dec 30, 2026). They are about all of Open.cx, not its AI receptionist alone.
+
+### What do customers say about Open.cx?
+
+It has 4.9 of 5 from 5 reviews on G2 (Dec 30, 2026). They are about all of Open.cx, not its AI receptionist alone.
+
 ### Does Open.cx have a free trial?
 
-The pages of Open.cx we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Open.cx we read do not mention a free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Open.cx HIPAA compliant?
 
@@ -34,7 +46,7 @@ Open.cx names 9 trades on its own pages: dental offices, medical practices, HVAC
 
 ### What are the alternatives to Open.cx?
 
-277 other AI receptionists and answering services serve the same trades or any small business. Open.cx alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+329 other AI receptionists and answering services serve the same trades or any small business. Open.cx alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

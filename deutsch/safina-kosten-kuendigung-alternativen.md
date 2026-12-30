@@ -28,7 +28,7 @@ Der günstigste Tarif mit Grundgebühr. Zusatzminuten kosten in allen Tarifen gl
 
 ## Was andere für dieselben Anrufe kosten
 
-Bei 300 Anrufen kosten 7 Anbieter weniger als Safina, hier die sechs günstigsten. Preise im Monat ohne MwSt., 2 Minuten je Anruf.
+Bei 300 Anrufen kosten 6 Anbieter weniger als Safina. Preise im Monat ohne MwSt., 2 Minuten je Anruf.
 
 | Anbieter | 100 Anrufe | 300 Anrufe | 500 Anrufe | Kostenlos testen |
 | --- | ---: | ---: | ---: | --- |
@@ -37,7 +37,7 @@ Bei 300 Anrufen kosten 7 Anbieter weniger als Safina, hier die sechs günstigste
 | [Famulor](https://aireceptionists.cc/de/anbieter/famulor) | 30 € | 81 € | 129 € | 800 Credits zum Start, ohne Kreditkarte |
 | [IONOS](https://aireceptionists.cc/de/anbieter/ionos) | 58 € | 83 € | 83 € | 1 Monat kostenlos |
 | [Placetel AI](https://aireceptionists.cc/de/anbieter/placetel) | 88 € | 88 € | 158 € | 30 Tage mit 50 Freiminuten, ohne Zahlungsdaten |
-| Allo | 90 € | 90 € | 90 € | 3 Tage kostenlos |
+| [EchoCall](https://aireceptionists.cc/de/anbieter/echocall) | 36 € | 108 € | 180 € | 30 Minuten, 14 Tage gültig, ohne Kreditkarte |
 
 - **Safina passt, wenn** Sie allein arbeiten und im Monat weniger als 50 Anrufe weitergeben wollen, am liebsten über eine App auf dem Handy.
 - **Nehmen Sie einen anderen, wenn** mehr als 100 Anrufe im Monat eingehen. Dann zahlen Sie fast nur noch Zusatzminuten, und die sind bei anderen Anbietern günstiger.

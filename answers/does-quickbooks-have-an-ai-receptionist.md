@@ -12,9 +12,10 @@ This counts only an AI that answers the business's calls and talks with the call
 
 | Receptionist | 100 calls | 300 calls | 600 calls |
 | --- | ---: | ---: | ---: |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | $90 | $90 |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $100 | $298 | $595 |
 | [QuickVOC](https://aireceptionists.cc/receptionists/quickvoc) | $149 | $299 | $475 |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $165 | $310 | $535 |
+| [FenceWorks](https://aireceptionists.cc/receptionists/fenceworks) | $202 | $352 | $577 |
 | [Callbook](https://aireceptionists.cc/receptionists/callbook) | $149 | $359 | $604 |
 | [Groomify](https://aireceptionists.cc/receptionists/groomify) | $276 | $786 | $1,551 |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $492 | $1,348 | $2,484 |

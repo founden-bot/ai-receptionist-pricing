@@ -1,6 +1,6 @@
 # Best AI receptionist for car dealerships: real monthly bills compared (December 2026)
 
-**Short answer.** 84 AI receptionists and answering services say on their own pages that they serve car dealerships. For 300 calls a month, the lowest bills are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Clara](https://aireceptionists.cc/receptionists/clara) ($40) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49). If your bookings live in CDK Global, start with the ones that connect to it directly: [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450). If a caller must be able to reach a person outside your team, look at [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500), [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) ($530) and [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) ($1,161). On our identical test call, ElevenLabs Agents scored 98, QuickVOC scored 98 and VoiceFleet scored 95 of 100.
+**Short answer.** 88 AI receptionists and answering services say on their own pages that they serve car dealerships. For 300 calls a month, the lowest bills are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Clara](https://aireceptionists.cc/receptionists/clara) ($40) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49). If your bookings live in CDK Global, start with the ones that connect to it directly: [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450). If a caller must be able to reach a person outside your team, look at [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500), [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) ($530) and [Ambs Call Center](https://aireceptionists.cc/receptionists/ambs-call-center) ($638). On our identical test call, ElevenLabs Agents scored 98, QuickVOC scored 98 and VoiceFleet scored 95 of 100.
 
 A dealership's phones carry service-lane bookings, questions about a car on the lot, and status calls about a car in for service, split across sales, service and parts. A service booking or a sales lead that rings out at lunch or after hours usually calls the next dealer.
 
@@ -13,7 +13,6 @@ A dealership's phones carry service-lane bookings, questions about a car on the 
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | $49 | $49 | A wider trade |  |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $30 | $50 | $281 | A wider trade |  |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $49 | $89 | $179 | Yes |  |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | $90 | $90 | A wider trade |  |
 | [EverAnswer](https://aireceptionists.cc/receptionists/everanswer) | $49 | $99 | $173 | A wider trade |  |
 | [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | $99 | $99 | A wider trade |  |
 | [Answrr](https://aireceptionists.cc/receptionists/answrr) | $62 | $139 | $229 | Yes |  |
@@ -23,8 +22,9 @@ A dealership's phones carry service-lane bookings, questions about a car on the 
 | [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $69 | $160 | $278 | Yes |  |
 | [While You Work](https://aireceptionists.cc/receptionists/while-you-work) | $88 | $165 | $267 | A wider trade |  |
 | [AutoLeap AIR](https://aireceptionists.cc/receptionists/autoleap-air) | $99 | $174 | $274 | A wider trade |  |
+| [Bigly Sales](https://aireceptionists.cc/receptionists/bigly-sales) | $99 | $179 | $359 | Yes |  |
 
-41 more have a published price. 28 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/car-dealerships](https://aireceptionists.cc/for/car-dealerships).
+43 more have a published price. 30 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/car-dealerships](https://aireceptionists.cc/for/car-dealerships).
 
 ## By the software you already use
 
@@ -41,7 +41,7 @@ The bill for 300 calls a month on the cheapest plan with that connection, direct
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-28. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-30. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

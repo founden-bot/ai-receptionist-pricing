@@ -12,13 +12,21 @@ What 300 calls a month cost at EliseAI cannot be worked out from its pages. The 
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | None of the same |
 | [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $69 | None of the same |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | None of the same |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | None of the same |
+| [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | None of the same |
 
 ## More about EliseAI
 
+### What is EliseAI?
+
+EliseAI sells AI that answers calls and messages for housing providers and healthcare practices. EliseAI sells AI for housing providers (leasing, resident maintenance, renewals, delinquency) and for healthcare practices (scheduling, intake and billing). Its VoiceAI answers inbound and outbound calls around the clock, and the same assistant answers text, email and website chat.
+
+### Is EliseAI legit, and is it any good?
+
+EliseAI says it has raised $350M at a $4B valuation. Its address is in New York. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Does EliseAI have a free trial?
 
-The pages of EliseAI we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of EliseAI we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is EliseAI HIPAA compliant?
 
@@ -34,7 +42,7 @@ EliseAI names 2 trades on its own pages: medical practices and property managers
 
 ### What are the alternatives to EliseAI?
 
-224 other AI receptionists and answering services serve the same trades. EliseAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+272 other AI receptionists and answering services serve the same trades. EliseAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

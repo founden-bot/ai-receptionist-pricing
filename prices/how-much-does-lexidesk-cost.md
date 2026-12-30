@@ -16,9 +16,21 @@ What 300 calls a month cost at Lexidesk cannot be worked out from its pages. The
 
 ## More about Lexidesk
 
+### What is Lexidesk?
+
+Lexidesk is an AI that answers law firms' calls and web chats, screens callers and books consultations. Lexidesk is an AI intake and reception service built only for law firms: it answers calls and web chats around the clock, screens callers, books consultations, signs retainers and pushes the lead into the firm's CRM, for one flat monthly fee quoted after a fit assessment.
+
+### Is Lexidesk legit, and is it any good?
+
+It is based in Glasgow, Scotland, United Kingdom. It has 4.0 of 5 from 4 reviews on Trustpilot (Dec 30, 2026).
+
+### What do customers say about Lexidesk?
+
+It has 4.0 of 5 from 4 reviews on Trustpilot (Dec 30, 2026).
+
 ### Does Lexidesk have a free trial?
 
-The pages of Lexidesk we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Lexidesk we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call Lexidesk's AI receptionist before I buy?
 
@@ -42,7 +54,7 @@ Lexidesk names one trade on its own pages: law firms.
 
 ### What are the alternatives to Lexidesk?
 
-197 other AI receptionists and answering services serve the same trades. Lexidesk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+242 other AI receptionists and answering services serve the same trades. Lexidesk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

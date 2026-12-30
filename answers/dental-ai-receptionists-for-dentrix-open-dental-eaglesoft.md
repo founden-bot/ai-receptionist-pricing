@@ -1,6 +1,6 @@
 # Which HIPAA-BAA AI receptionists connect to Dentrix, Open Dental or Eaglesoft, and what do they cost? (2027)
 
-**Short answer.** 10 HIPAA-BAA AI receptionists state on their own pages that they book directly into Dentrix, Open Dental, Eaglesoft, Dentrix Ascend, Curve Dental or Denticon. At 300 calls of 3 minutes a month on BAA-eligible plans, published monthly prices start with Allo AI Receptionist ($140), NeverClosed.AI ($250), Dentina ($299) and Hailey ($299).
+**Short answer.** 10 HIPAA-BAA AI receptionists state on their own pages that they book directly into Dentrix, Open Dental, Eaglesoft, Dentrix Ascend, Curve Dental or Denticon. At 300 calls of 3 minutes a month on BAA-eligible plans, published monthly prices start with NeverClosed.AI ($250), Dentina ($299), Hailey ($299) and Allo AI Receptionist ($360).
 
 Pages read on December 28, 2026. Every bill below is priced on a plan eligible for a signed HIPAA Business Associate Agreement.
 
@@ -8,9 +8,9 @@ Pages read on December 28, 2026. Every bill below is priced on a plan eligible f
 
 | Receptionist | Dental PMS named | What it does | 100 calls | 300 calls | 600 calls |
 | --- | --- | --- | --- | --- | --- |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | Dentrix, Open Dental, Curve Dental | Books into your PMS schedule; Recognizes existing patients; Handles cancellations or moves; Signs a HIPAA BAA | $140 | $140 | $140 |
 | [NeverClosed.AI](https://aireceptionists.cc/receptionists/neverclosed-ai) | Dentrix, Open Dental, Eaglesoft | Books into your PMS schedule; Fills recalls or cancellations; Signs a HIPAA BAA | $250 | $250 | $250 |
 | [Newo.ai](https://aireceptionists.cc/receptionists/newo-ai) | Dentrix, Open Dental, Eaglesoft, Dentrix Ascend, Denticon | Books into your PMS schedule; Signs a HIPAA BAA | $175 | $449 | $899 |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | Dentrix, Open Dental, Curve Dental | Books into your PMS schedule; Recognizes existing patients; Handles cancellations or moves; Signs a HIPAA BAA | $215 | $360 | $585 |
 | [Dentina](https://aireceptionists.cc/receptionists/dentina) | Dentrix, Open Dental, Eaglesoft, Dentrix Ascend, Curve Dental, Denticon | Books into your PMS schedule; Fills recalls or cancellations; Signs a HIPAA BAA | $299 | $299 | $299 |
 | [Hailey](https://aireceptionists.cc/receptionists/hailey) | Dentrix, Open Dental, Eaglesoft, Curve Dental, Denticon | Books into your PMS schedule; Handles cancellations or moves; Fills recalls or cancellations; Triages or routes emergencies; Signs a HIPAA BAA | $199 | $299 | $524 |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | Open Dental, Dentrix Ascend | Books into your PMS schedule; Triages or routes emergencies; Signs a HIPAA BAA | $492 | $1,348 | $2,484 |
@@ -22,11 +22,11 @@ Pages read on December 28, 2026. Every bill below is priced on a plan eligible f
 
 ## By dental practice management software
 
-- **Dentrix (10):** Allo AI Receptionist ($140), NeverClosed.AI ($250), Newo.ai ($449), Dentina ($299), Hailey ($299), Adit (quote), Arini (quote), Rondah (quote), Weave (quote), CallRail Voice Assist (quote).
-- **Open Dental (11):** Allo AI Receptionist ($140), NeverClosed.AI ($250), Newo.ai ($449), Dentina ($299), Hailey ($299), Abby Connect ($1,348), Adit (quote), Arini (quote), Rondah (quote), Weave (quote), CallRail Voice Assist (quote).
+- **Dentrix (10):** NeverClosed.AI ($250), Newo.ai ($449), Allo AI Receptionist ($360), Dentina ($299), Hailey ($299), Adit (quote), Arini (quote), Rondah (quote), Weave (quote), CallRail Voice Assist (quote).
+- **Open Dental (11):** NeverClosed.AI ($250), Newo.ai ($449), Allo AI Receptionist ($360), Dentina ($299), Hailey ($299), Abby Connect ($1,348), Adit (quote), Arini (quote), Rondah (quote), Weave (quote), CallRail Voice Assist (quote).
 - **Eaglesoft (9):** NeverClosed.AI ($250), Newo.ai ($449), Dentina ($299), Hailey ($299), Adit (quote), Arini (quote), Rondah (quote), Weave (quote), CallRail Voice Assist (quote).
 - **Dentrix Ascend (7):** Newo.ai ($449), Dentina ($299), Abby Connect ($1,348), Adit (quote), Arini (quote), Rondah (quote), CallRail Voice Assist (quote).
-- **Curve Dental (7):** Allo AI Receptionist ($140), Dentina ($299), Hailey ($299), Adit (quote), Arini (quote), Rondah (quote), CallRail Voice Assist (quote).
+- **Curve Dental (7):** Allo AI Receptionist ($360), Dentina ($299), Hailey ($299), Adit (quote), Arini (quote), Rondah (quote), CallRail Voice Assist (quote).
 - **Denticon (8):** Newo.ai ($449), Dentina ($299), Hailey ($299), Adit (quote), Arini (quote), Rondah (quote), Weave (quote), CallRail Voice Assist (quote).
 
 ## Mentioned for dental, but check the HIPAA BAA first
@@ -37,9 +37,9 @@ Pages read on December 28, 2026. Every bill below is priced on a plan eligible f
 
 ## Notes on each dental PMS receptionist
 
-- **Allo AI Receptionist:** Native in-house connectors for Dentrix, Open Dental and Curve Dental. Recognizes existing patients by phone number, books or cancels appointments directly in your schedule and saves each call summary onto the patient's record. Lowest published flat bill among BAA-signing PMS options; confirm whether your operatory/chair rules and insurance checks need manual setup.
 - **NeverClosed.AI:** Books appointments directly into Dentrix, Eaglesoft and Open Dental while respecting operatory schedules, provider hours and appointment types. Flat published starter price of $250/month with a signed HIPAA BAA.
 - **Newo.ai:** Voice, text and web chat AI receptionist offered under an executed HIPAA BAA for dental and orthodontic clinics. Lists integrations with Dentrix, Dentrix Ascend, Open Dental, Eaglesoft and Denticon and books into existing practice schedules; verify during onboarding whether your PMS syncs natively or through a bridge.
+- **Allo AI Receptionist:** Native in-house connectors for Dentrix, Open Dental and Curve Dental. Recognizes existing patients by phone number, books or cancels appointments directly in your schedule and saves each call summary onto the patient's record. Lowest published flat bill among BAA-signing PMS options; confirm whether your operatory/chair rules and insurance checks need manual setup.
 - **Dentina:** Dental-specific AI receptionist built by a dentist. Covers Dentrix, Dentrix Ascend, Open Dental, Eaglesoft, Curve Dental and Denticon, answers missed calls and places outbound patient recall and confirmation calls. Published $299/month inbound plan with a 30-day free trial and no setup fee.
 - **Hailey:** Answers dental calls 24/7, schedules hygiene visits and new-patient consults, handles cancellations and lapsed recall patients, captures insurance type and routes dental emergencies to on-call staff with call context. Published plans from $199/month ($299 at 300 calls).
 - **Abby Connect:** HIPAA-compliant dedicated human receptionists with AI coverage and outbound confirmation calls. Lists native Calendar and Scheduling integrations for Open Dental and Dentrix Ascend. Higher monthly bill than pure AI receptionists because real receptionists handle complex patient calls and transfers.

@@ -1,6 +1,6 @@
 # How much does HiFi by Hiya cost? Every published plan (December 2026)
 
-**Short answer.** HiFi by Hiya is an AI receptionist. Its lowest published plan is $20 a month. Read on hiya.com, Dec 27, 2026.
+**Short answer.** HiFi by Hiya is an AI receptionist. Its lowest published plan is $20 a month. Read on hiya.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -8,7 +8,7 @@
 | --- | ---: | --- | --- |
 | HiFi Pro | $20 | Not stated | Not stated |
 
-Prices read on [its own page](https://www.hiya.com/products/apps/hifi), 2026-12-27.
+Prices read on [its own page](https://www.hiya.com/products/apps/hifi), 2026-12-30.
 
 ## Closest ones with a price you can work out
 
@@ -18,19 +18,31 @@ What 300 calls a month cost at HiFi by Hiya cannot be worked out from its pages.
 | --- | ---: | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | None of the same |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | None of the same |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | None of the same |
 | [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | None of the same |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | None of the same |
+| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | None of the same |
 
 ## More about HiFi by Hiya
 
+### What is HiFi by Hiya?
+
+HiFi by Hiya is a phone app whose AI answers missed calls for people with no front desk. HiFi is a phone app for people who earn their living on calls and have no front desk. When you cannot answer, it picks up under your business name, answers common questions, takes a message and sends you a recap. It is made by Hiya, the Seattle caller-ID and spam-blocking company.
+
 ### How much does HiFi by Hiya cost a year?
 
-HiFi by Hiya's lowest published plan, HiFi Pro, is $20 a month, or $240 a year. With annual billing it is $15 a month, or $180 a year. Prices from hiya.com, read Dec 27, 2026. Renewal prices can change.
+HiFi by Hiya's lowest published plan, HiFi Pro, is $20 a month, or $240 a year. With annual billing it is $15 a month, or $180 a year. Prices from hiya.com, read Dec 30, 2026. Renewal prices can change.
+
+### Is HiFi by Hiya legit, and is it any good?
+
+It is based in Seattle, Washington, United States. It has 1.9 of 5 from 21 Trustpilot reviews of Hiya. You can try it for 7 days before you pay.
+
+### What do customers say about HiFi by Hiya?
+
+It has 1.9 of 5 from 21 reviews on Trustpilot (Dec 30, 2026). They are about all of Hiya, not its AI receptionist alone.
 
 ### Does HiFi by Hiya have a free trial?
 
-Yes: HiFi by Hiya states a 7-day free trial, and its plans then start at $20 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+HiFi by Hiya states a 7-day free trial, and its plans then start at $20 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is HiFi by Hiya HIPAA compliant?
 
@@ -42,7 +54,7 @@ HiFi by Hiya names 4 trades on its own pages: dental offices, plumbers, real est
 
 ### What are the alternatives to HiFi by Hiya?
 
-254 other AI receptionists and answering services serve the same trades or any small business. HiFi by Hiya alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+303 other AI receptionists and answering services serve the same trades or any small business. HiFi by Hiya alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

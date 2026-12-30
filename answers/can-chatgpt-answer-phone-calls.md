@@ -24,8 +24,8 @@ Each takes calls forwarded from the number you have. A month of 300 calls of 3 m
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 |
 | [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $69 |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 |
 | [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) | $99 |
+| [Aira](https://aireceptionists.cc/receptionists/aira) | $160 |
 
 All of them, for your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost).
 

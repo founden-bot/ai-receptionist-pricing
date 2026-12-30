@@ -16,9 +16,17 @@ What 300 calls a month cost at Dextr AI cannot be worked out from its pages. The
 
 ## More about Dextr AI
 
+### What is Dextr AI?
+
+Dextr AI is an AI that answers calls and books rooms for hotels, resorts and RV parks. Dextr AI builds AI agents for hotels, resorts, RV parks and other hospitality businesses. Its voice agent Daisy answers calls 24/7, books rooms in the property's PMS and texts a payment link, and passes calls that need a person to staff.
+
+### Is Dextr AI legit, and is it any good?
+
+It is based in Sunnyvale, United States. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Does Dextr AI have a free trial?
 
-The pages of Dextr AI we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Dextr AI we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear Dextr AI before I buy?
 
@@ -38,7 +46,7 @@ Dextr AI names 3 trades on its own pages: salons and spas, hotels and inns and p
 
 ### What are the alternatives to Dextr AI?
 
-209 other AI receptionists and answering services serve the same trades. Dextr AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+253 other AI receptionists and answering services serve the same trades. Dextr AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

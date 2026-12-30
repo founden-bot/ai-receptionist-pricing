@@ -1,6 +1,6 @@
 # Does OrangeChat have a promo code or a discount? (December 2026)
 
-Yes. These were the offers available on December 28, 2026.
+Yes. These were the offers available on December 30, 2026.
 
 30% off your first payment with code CHRISTIE, after a 14-day free trial. [See the discount and terms](https://aireceptionists.cc/deals#deal-vendor-orangechat).
 

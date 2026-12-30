@@ -1,6 +1,6 @@
 # How much does Rondah cost? Every published plan (December 2026)
 
-**Short answer.** Rondah is an AI receptionist. Its lowest published plan is $600 a month. Read on rondah.ai, Dec 27, 2026.
+**Short answer.** Rondah is an AI receptionist. Its lowest published plan is $600 a month. Read on rondah.ai, Dec 30, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Single Location (AI receptionist + Online scheduling) | $750 | Answers and books 24/7. Takes every call at once. | Not stated |
 | Multi Location/DSOs | On request | Not stated | Not stated |
 
-Prices read on [its own page](https://www.rondah.ai/pricing), 2026-12-27.
+Prices read on [its own page](https://www.rondah.ai/pricing), 2026-12-30.
 
 ## Closest ones with a price you can work out
 
@@ -26,13 +26,17 @@ What 300 calls a month cost at Rondah cannot be worked out from its pages. The 5
 
 ## More about Rondah
 
+### What is Rondah?
+
+Rondah is an AI receptionist that answers and books calls for dental practices and groups. AI phone receptionist built only for dental practices and dental groups (DSOs): answers and books calls into the practice management system 24/7, with a console and optional online scheduling.
+
 ### How much does Rondah cost a year?
 
-Rondah's lowest published plan, Single Location (AI receptionist only), is $600 a month, or $7,200 a year. Prices from rondah.ai, read Dec 27, 2026. Renewal prices can change.
+Rondah's lowest published plan, Single Location (AI receptionist only), is $600 a month, or $7,200 a year. Prices from rondah.ai, read Dec 30, 2026. Renewal prices can change.
 
 ### Does Rondah have a free trial?
 
-Yes: Rondah states a 30-day free trial, and its plans then start at $600 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Rondah states a 30-day free trial, and its plans then start at $600 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear Rondah before I buy?
 
@@ -52,7 +56,7 @@ Rondah names one trade on its own pages: dental offices.
 
 ### What are the alternatives to Rondah?
 
-211 other AI receptionists and answering services serve the same trades. Rondah alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+257 other AI receptionists and answering services serve the same trades. Rondah alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

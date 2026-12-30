@@ -1,6 +1,6 @@
 # How much does BarkReply cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** BarkReply is an AI receptionist. Its lowest published plan is $99 a month. 300 calls a month of about 3 minutes each come to $99 a month on Starter. Read on barkreply.com, Dec 27, 2026.
+**Short answer.** BarkReply is an AI receptionist. Its lowest published plan is $99 a month. 300 calls a month of about 3 minutes each come to $99 a month on Starter. Read on barkreply.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -9,7 +9,7 @@
 | Starter | $99 | No limit | $0 a minute |
 | Pro | $250 | No limit | $0 a minute |
 
-Prices read on [its own page](https://barkreply.com/), 2026-12-27.
+Prices read on [its own page](https://barkreply.com/), 2026-12-30.
 
 ## What a real month comes to
 
@@ -34,9 +34,17 @@ The 4 that serve the most of the same trades and connect to the most of the same
 
 ## More about BarkReply
 
+### What is BarkReply?
+
+BarkReply is an AI receptionist that answers calls and texts for pet groomers and boarding businesses. BarkReply is a done-for-you 24/7 AI receptionist for pet grooming salons, boarding and daycare facilities, and mobile groomers. It answers phone calls, SMS and WhatsApp messages, books directly into MoeGo and FranPOS (or sends confirmation requests for Gingr and Square), and costs $99 a month per location with no setup fee and no per-minute pricing. A $250 plan adds text campaigns and review requests.
+
 ### How much does BarkReply cost a year?
 
-BarkReply's lowest published plan, Starter, is $99 a month, or $1,188 a year. For 300 calls a month of 3 minutes each, Starter costs $99 a month, or $1,188 for twelve months at the same usage. Prices from barkreply.com, read Dec 27, 2026. Renewal prices can change.
+BarkReply's lowest published plan, Starter, is $99 a month, or $1,188 a year. For 300 calls a month of 3 minutes each, Starter costs $99 a month, or $1,188 for twelve months at the same usage. Prices from barkreply.com, read Dec 30, 2026. Renewal prices can change.
+
+### Is BarkReply legit, and is it any good?
+
+BarkReply is a trade name of Ipanema Holdings LLC, a Florida company founded in 2026 and based in Miami. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call. You cancel by emailing sales@barkreply.com, and the plan ends when the current billing period closes.
 
 ### Can I cancel BarkReply?
 
@@ -48,19 +56,19 @@ You are live in two to five business days, and BarkReply builds and connects the
 
 ### Is BarkReply cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of BarkReply that costs least at that volume comes to $99 a month on its published prices. Of the 80 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 9 cost less (the lowest, Caddy, $19.99) 2 the same, and 69 cost more. Across every kind of product for the same trades, 13 of 125 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than BarkReply](https://aireceptionists.cc/receptionists/barkreply/alternatives).
+At 300 calls a month of about 3 minutes, the plan of BarkReply that costs least at that volume comes to $99 a month on its published prices. Of the 82 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 9 cost less (the lowest, Caddy, $19.99) 2 the same, and 71 cost more. Across every kind of product for the same trades, 13 of 138 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than BarkReply](https://aireceptionists.cc/receptionists/barkreply/alternatives).
 
 ### Is BarkReply or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, BarkReply costs less: $99 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs BarkReply, side by side](https://aireceptionists.cc/compare/agentzap-vs-barkreply).
+At 300 calls a month of about 3 minutes, BarkReply costs less: $99 a month against $632.50 for AgentZap, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [AgentZap vs BarkReply, side by side](https://aireceptionists.cc/compare/agentzap-vs-barkreply).
 
 ### Is BarkReply or AI-Receptionist.com cheaper?
 
-At 300 calls a month of about 3 minutes, BarkReply costs less: $99 a month against $199 for AI-Receptionist.com, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AI-Receptionist.com vs BarkReply, side by side](https://aireceptionists.cc/compare/ai-receptionist-com-vs-barkreply).
+At 300 calls a month of about 3 minutes, BarkReply costs less: $99 a month against $199 for AI-Receptionist.com, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [AI-Receptionist.com vs BarkReply, side by side](https://aireceptionists.cc/compare/ai-receptionist-com-vs-barkreply).
 
 ### Does BarkReply have a free trial?
 
-The pages of BarkReply we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of BarkReply we read do not mention a free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call BarkReply's AI receptionist before I buy?
 
@@ -80,7 +88,7 @@ BarkReply names one trade on its own pages: pet groomers.
 
 ### What are the alternatives to BarkReply?
 
-187 other AI receptionists and answering services serve the same trades. BarkReply alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+230 other AI receptionists and answering services serve the same trades. BarkReply alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -2,7 +2,7 @@
 
 **Short answer.** Yes: AI Virtual Call Team. It answers calls for home service contractors inside the software that runs their estimates and schedule. Price: included in every plan, from $29.99 a month.
 
-Read on [its own page](https://myquoteiq.com/pricing/), December 27, 2026.
+Read on [its own page](https://myquoteiq.com/pricing/), December 30, 2026.
 
 This counts only an AI that answers the business's calls and talks with the caller. A phone menu, voicemail transcripts, a text after a missed call or a website chatbot is not one.
 

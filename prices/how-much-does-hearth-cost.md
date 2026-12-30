@@ -16,9 +16,21 @@ What 300 calls a month cost at Hearth (Harper) cannot be worked out from its pag
 
 ## More about Hearth (Harper)
 
+### What is Hearth (Harper)?
+
+Hearth (Harper) is a contractors' sales app whose AI add-on, Harper, answers the business phone. Hearth is a sales and financing app for home improvement contractors, including roofers, HVAC, plumbing and fence builders. Its add-on Harper is an AI assistant that answers the contractor's business phone, texts leads and books appointments, sold alongside customer financing, quotes and invoices.
+
+### Is Hearth (Harper) legit, and is it any good?
+
+It has 4.7 of 5 from 1,924 Trustpilot reviews of Hearth.
+
+### What do customers say about Hearth (Harper)?
+
+It has 4.7 of 5 from 1,924 reviews on Trustpilot (Dec 30, 2026). They are about all of Hearth, not its AI receptionist alone.
+
 ### Does Hearth (Harper) have a free trial?
 
-The pages of Hearth (Harper) we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Hearth (Harper) we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Hearth (Harper) HIPAA compliant?
 
@@ -30,7 +42,7 @@ Hearth (Harper) names 4 trades on its own pages: HVAC contractors, plumbers, roo
 
 ### What are the alternatives to Hearth (Harper)?
 
-212 other AI receptionists and answering services serve the same trades. Hearth (Harper) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+257 other AI receptionists and answering services serve the same trades. Hearth (Harper) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

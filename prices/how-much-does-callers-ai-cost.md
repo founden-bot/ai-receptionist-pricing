@@ -35,25 +35,29 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ## More about Callers AI
 
+### What is Callers AI?
+
+Callers AI is a platform for teams building AI agents that answer and place phone calls. Callers AI is an AI agent platform that answers and places calls and also handles chat, email and text, with the same customer history on each channel. It sells per minute on a self-serve plan and by custom contract for contact centres, so it is a platform for teams that build agents, not a receptionist for a trade out of the box.
+
 ### How long does Callers AI take to set up?
 
 Callers says a first agent is built in minutes and usually goes live within one to two days.
 
 ### Is Callers AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Callers AI that costs least at that volume comes to $144 a month on its published prices. Of the 15 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 7 cost less (the lowest, Retell AI, $63) 1 the same, and 7 cost more. Across every kind of product for the same trades, 26 of 123 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Callers AI](https://aireceptionists.cc/receptionists/callers-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Callers AI that costs least at that volume comes to $144 a month on its published prices. Of the 16 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 8 cost less (the lowest, Telnyx AI, $45) 1 the same, and 7 cost more. Across every kind of product for the same trades, 26 of 136 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Callers AI](https://aireceptionists.cc/receptionists/callers-ai/alternatives).
 
 ### Is Callers AI or Bland AI cheaper?
 
-At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $144 for Callers AI, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Bland AI vs Callers AI, side by side](https://aireceptionists.cc/compare/bland-ai-vs-callers-ai).
+At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $144 for Callers AI, on their published prices (read Dec 27, 2026 and Dec 30, 2026). At another volume the order can change. [Bland AI vs Callers AI, side by side](https://aireceptionists.cc/compare/bland-ai-vs-callers-ai).
 
 ### Is Callers AI or Convocore cheaper?
 
-At 300 calls a month of about 3 minutes, Callers AI costs less: $144 a month against $182.04 for Convocore, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Callers AI vs Convocore, side by side](https://aireceptionists.cc/compare/callers-ai-vs-convocore).
+At 300 calls a month of about 3 minutes, Callers AI costs less: $144 a month against $182.04 for Convocore, on their published prices (read Dec 27, 2026 and Dec 30, 2026). At another volume the order can change. [Callers AI vs Convocore, side by side](https://aireceptionists.cc/compare/callers-ai-vs-convocore).
 
 ### Does Callers AI have a free trial?
 
-Callers AI's pages state no free trial of a set length. What they say about trying it: "Explore Callers with your first AI agent". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Callers AI's pages state no free trial of a set length. What they say about trying it: "Explore Callers with your first AI agent". [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Callers AI HIPAA compliant?
 
@@ -65,7 +69,7 @@ Callers AI names one trade on its own pages: insurance agencies. It also sells t
 
 ### What are the alternatives to Callers AI?
 
-186 other AI receptionists and answering services serve the same trades or any small business. Callers AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+229 other AI receptionists and answering services serve the same trades or any small business. Callers AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

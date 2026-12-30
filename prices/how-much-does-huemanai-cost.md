@@ -9,16 +9,24 @@ What 300 calls a month cost at HuemanAI cannot be worked out from its pages. The
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $154 | None of the same |
+| [Dialora AI](https://aireceptionists.cc/receptionists/dialora) | $154 | None of the same |
 | [Aira](https://aireceptionists.cc/receptionists/aira) | $160 | None of the same |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | None of the same |
 | [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | None of the same |
-| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | None of the same |
 
 ## More about HuemanAI
 
+### What is HuemanAI?
+
+HuemanAI is hotel and restaurant software whose AI answers calls and messages and takes bookings. HuemanAI is an AI operating system for hotels, restaurants and hospitality venues. Its voice and text agents answer calls and messages, take direct bookings and reservations, and connect to hotel PMS and restaurant POS systems.
+
+### Is HuemanAI legit, and is it any good?
+
+It is based in London, United Kingdom. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Does HuemanAI have a free trial?
 
-The pages of HuemanAI we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of HuemanAI we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call HuemanAI's AI receptionist before I buy?
 
@@ -38,7 +46,7 @@ HuemanAI names 3 trades on its own pages: salons and spas, hotels and inns and r
 
 ### What are the alternatives to HuemanAI?
 
-215 other AI receptionists and answering services serve the same trades. HuemanAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+259 other AI receptionists and answering services serve the same trades. HuemanAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

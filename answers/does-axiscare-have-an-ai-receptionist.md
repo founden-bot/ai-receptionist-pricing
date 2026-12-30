@@ -12,8 +12,8 @@ This counts only an AI that answers the business's calls and talks with the call
 
 | Receptionist | 100 calls | 300 calls | 600 calls |
 | --- | ---: | ---: | ---: |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | $90 | $90 |
 | [Hailey](https://aireceptionists.cc/receptionists/hailey) | $199 | $299 | $524 |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $165 | $310 | $535 |
 
 A bill is the plan plus the extra minutes or calls it would charge, at 3 minutes a call, on the cheapest plan for that month. Taxes and setup fees are not in it. Nobody pays for a place: the order is the bill. All of them: [aireceptionists.cc/integrations/axiscare](https://aireceptionists.cc/integrations/axiscare).
 

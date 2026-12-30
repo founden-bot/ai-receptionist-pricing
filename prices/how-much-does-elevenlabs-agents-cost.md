@@ -1,6 +1,6 @@
 # How much does ElevenLabs Agents cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** ElevenLabs Agents is a platform for building your own AI voice agent. It has a free plan with 15 minutes. An extra minute costs $0.08. 300 calls a month of about 3 minutes each come to $72 a month on Starter before extras. Billed on top: Plus the language model you choose and the phone line, both billed at cost. Read on elevenlabs.io, Dec 27, 2026. On our identical test call it scored 98 of 100.
+**Short answer.** ElevenLabs Agents is a platform for building your own AI voice agent. It has a free plan with 15 minutes. An extra minute costs $0.08. 300 calls a month of about 3 minutes each come to $72 a month on Starter before extras. Billed on top: Plus the language model you choose and the phone line, both billed at cost. Read on elevenlabs.io, Dec 30, 2026. On our identical test call it scored 98 of 100.
 
 ## Every plan
 
@@ -13,7 +13,7 @@
 | Scale | $299 | 3,738 minutes | $0.08 a minute |
 | Business | $990 | 12,375 minutes | $0.08 a minute |
 
-Prices read on [its own page](https://elevenlabs.io/pricing/agents), 2026-12-27.
+Prices read on [its own page](https://elevenlabs.io/pricing/agents), 2026-12-30.
 
 ## What a real month comes to
 
@@ -43,6 +43,18 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ## More about ElevenLabs Agents
 
+### What is ElevenLabs Agents?
+
+ElevenLabs Agents is a product from ElevenLabs for building AI agents that talk by voice. ElevenLabs' conversational voice agent product with subscription tiers that include call minutes, then $0.08 a minute, with the language model and telephony billed at cost on top.
+
+### Is ElevenLabs Agents legit, and is it any good?
+
+It is based in New York, NY, United States. It has 2.7 of 5 from 1,383 Trustpilot reviews of ElevenLabs. On our own test calls its receptionist scored 98 of 100. You can cancel at any time. What you paid is not refunded, and it works to the end of the period. [How each receptionist did on the same calls](https://aireceptionists.cc/call-test).
+
+### What do customers say about ElevenLabs Agents?
+
+It has 2.7 of 5 from 1,383 reviews on Trustpilot and 4.5 of 5 from 1,350 reviews on G2 (Dec 30, 2026). They are about all of ElevenLabs, not its AI receptionist alone.
+
 ### Can I cancel ElevenLabs Agents?
 
 You can cancel at any time. What you paid is not refunded, and it works to the end of the period.
@@ -53,23 +65,23 @@ ElevenLabs says a large company's first agent takes two to three months with its
 
 ### Has ElevenLabs Agents raised its prices?
 
-No. Its lowest price is $6 a month (75 minutes), as on a copy of its pricing page from Jun 7, 2026. Its plans cost the same today. From dated copies of elevenlabs.io/pricing/agents in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No. Its lowest price is $6 a month (75 minutes), as on a copy of its pricing page from Jun 7, 2026. Its plans cost the same today. From dated copies of elevenlabs.io/pricing/agents in the Common Crawl web archive and its prices as we read them on Dec 30, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is ElevenLabs Agents cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of ElevenLabs Agents that costs least at that volume comes to $72 a month on its published prices. Of the 15 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Retell AI, $63) and 14 cost more. Across every kind of product for the same trades, 8 of 143 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than ElevenLabs Agents](https://aireceptionists.cc/receptionists/elevenlabs-agents/alternatives).
+At 300 calls a month of about 3 minutes, the plan of ElevenLabs Agents that costs least at that volume comes to $72 a month on its published prices. Of the 16 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 2 cost less (the lowest, Telnyx AI, $45) and 14 cost more. Across every kind of product for the same trades, 9 of 156 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than ElevenLabs Agents](https://aireceptionists.cc/receptionists/elevenlabs-agents/alternatives).
 
 ### Is ElevenLabs Agents or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, ElevenLabs Agents costs less: $72 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs ElevenLabs Agents, side by side](https://aireceptionists.cc/compare/agentzap-vs-elevenlabs-agents).
+At 300 calls a month of about 3 minutes, ElevenLabs Agents costs less: $72 a month against $632.50 for AgentZap, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [AgentZap vs ElevenLabs Agents, side by side](https://aireceptionists.cc/compare/agentzap-vs-elevenlabs-agents).
 
 ### Is ElevenLabs Agents or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, ElevenLabs Agents costs less: $72 a month against $160 for Ask Benny, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs ElevenLabs Agents, side by side](https://aireceptionists.cc/compare/ask-benny-vs-elevenlabs-agents).
+At 300 calls a month of about 3 minutes, ElevenLabs Agents costs less: $72 a month against $160 for Ask Benny, on their published prices (read Dec 30, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs ElevenLabs Agents, side by side](https://aireceptionists.cc/compare/ask-benny-vs-elevenlabs-agents).
 
 ### Does ElevenLabs Agents have a free trial?
 
-ElevenLabs Agents has a plan that costs nothing a month or starts you with free credits, capped at what its pricing page states. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+ElevenLabs Agents has a plan that costs nothing a month or starts you with free credits, capped at what its pricing page states. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear ElevenLabs Agents before I buy?
 
@@ -93,7 +105,7 @@ ElevenLabs Agents names 7 trades on its own pages: medical practices, plumbers, 
 
 ### What are the alternatives to ElevenLabs Agents?
 
-262 other AI receptionists and answering services serve the same trades or any small business. ElevenLabs Agents alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+314 other AI receptionists and answering services serve the same trades or any small business. ElevenLabs Agents alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -25,6 +25,21 @@ abby-connect,chiropractic,Chiropractic Answering Service: HIPAA-Compliant | Abby
 abby-connect,accounting,Accounting Answering Service for CPA and Bookkeeping Firms,https://www.abby.com/industries/accounting/
 abby-connect,financial_advisors,Answering Service for Financial Advisors & Insurance,https://www.abby.com/industries/financial-services/
 abby-connect,home_services,Answering Service for Contractors & Home Services,https://www.abby.com/industries/home-services/
+absent-answer,medical,from medical practices to service contractors,https://www.absentanswer.com/
+absent-answer,home_services,Contractor Answering Service,https://www.absentanswer.com/
+absent-answer,home_care,Home Health & Hospice,https://www.absentanswer.com/
+absent-answer,property_management,Property Management,https://www.absentanswer.com/
+absent-answer,legal,Attorney Answering Service,https://www.absentanswer.com/about/
+absent-answer,electrical,Electrician Answering Service,https://www.absentanswer.com/about/
+absent-answer,funeral_homes,Funeral Home Answering Service,https://www.absentanswer.com/about/
+absent-answer,hvac,HVAC Answering Service,https://www.absentanswer.com/about/
+absent-answer,it_services,IT Company Answering Service,https://www.absentanswer.com/about/
+absent-answer,locksmith,Locksmith Answering Service,https://www.absentanswer.com/about/
+absent-answer,mental_health,Mental Health Answering Service,https://www.absentanswer.com/about/
+absent-answer,plumbing,Plumber Answering Service,https://www.absentanswer.com/about/
+absent-answer,real_estate,Real Estate Answering Service,https://www.absentanswer.com/about/
+absent-answer,roofing,Roofing Answering Service,https://www.absentanswer.com/about/
+absent-answer,veterinary,Veterinary Answering Service,https://www.absentanswer.com/about/
 adit,dental,Industry Dental Optometry Chiropractic Orthodontics,https://adit.com/ai-front-desk
 adit,chiropractic,Industry Dental Optometry Chiropractic Orthodontics,https://adit.com/ai-front-desk
 adit,chiropractic,AI-Powered Chiropractic Patient Communication Software,https://adit.com/chiropractic
@@ -152,6 +167,7 @@ alayic,hotels,"AI Receptionist for Hotels, Guest Houses & Airbnbs",https://www.a
 alert-communications,legal,24/7 Legal Lead Management & Intake Solutions for Law Firms,https://www.alertcommunications.com/
 alivo,roofing,It's built only for roofing contractors.,https://www.alivo.ai/
 alivo,fencing,Stop Missing Calls. Start Building Fences.,https://www.alivo.ai/fencing
+alliance-virtual-offices,legal,“My Live Receptionist answers under my firm name and transfers calls exactly how I need.,https://www.alliancevirtualoffices.com/
 allo,restaurants,Restaurant phone system that never misses a call | Allo,https://www.withallo.com/industries/restaurant
 allo,real_estate,Real estate phone system that never misses a lead | Allo,https://www.withallo.com/industries/real-estate
 allo,legal,Virtual receptionist for law firms and attorneys | Allo,https://www.withallo.com/industries/law-firms
@@ -181,7 +197,75 @@ aloware,restaurants,AI voice agent support for restaurants and hospitality busin
 aloware,hotels,"AI voice agent workflows for hospitality businesses, with native Guesty integration.",https://aloware.com/ai-voice-agent/features
 aloware,schools,AI voice agents for education teams handling inbound inquiries and appointment booking.,https://aloware.com/ai-voice-agent/features
 aloware,solar,Solar services contact center solutions,https://aloware.com/solutions/solar
+always-answer,legal,Law Firms,https://alwaysanswer.com/industry/
+always-answer,medical,,https://alwaysanswer.com/industry/
+always-answer,property_management,Property Management,https://alwaysanswer.com/industry/
+always-answer,insurance,"Regardless of the size of your insurance company, Always Answer provides packages to meet your business goals.",https://alwaysanswer.com/
+always-answer,real_estate,"apartment, commercial, or real estate answering service",https://alwaysanswer.com/
+always-answer,it_services,"Whether you are a web hosting service, software developer or support consultant",https://alwaysanswer.com/
+always-answer,home_services,Trade Services,https://alwaysanswer.com/ai-receptionist/
+always-answer,hvac,"Repair/Service (HVAC, plumbing, etc.)",https://alwaysanswer.com/7-day-free-trial-offer/
+always-answer,plumbing,"Repair/Service (HVAC, plumbing, etc.)",https://alwaysanswer.com/7-day-free-trial-offer/
+always-answer,veterinary,,https://alwaysanswer.com/7-day-free-trial-offer/
+always-answer,funeral_homes,"Funeral, Government",https://alwaysanswer.com/7-day-free-trial-offer/
+always-answer,home_care,Home Health Care,https://alwaysanswer.com/7-day-free-trial-offer/
+always-answer,construction,,https://alwaysanswer.com/7-day-free-trial-offer/
+always-answer,cleaning,Carpet Cleaning,https://alwaysanswer.com/7-day-free-trial-offer/
+always-answer,moving,Moving & Storage,https://alwaysanswer.com/7-day-free-trial-offer/
+always-answer,nonprofits,,https://alwaysanswer.com/7-day-free-trial-offer/
+ambs-call-center,medical,,https://www.ambscallcenter.com/company/story/
+ambs-call-center,veterinary,,https://www.ambscallcenter.com/company/story/
+ambs-call-center,legal,Law Firms,https://www.ambscallcenter.com/company/story/
+ambs-call-center,real_estate,Real Estate,https://www.ambscallcenter.com/company/story/
+ambs-call-center,property_management,Property Management,https://www.ambscallcenter.com/company/story/
+ambs-call-center,hvac,"Home & Field Services, HVAC",https://www.ambscallcenter.com/company/story/
+ambs-call-center,plumbing,,https://www.ambscallcenter.com/company/story/
+ambs-call-center,electrical,,https://www.ambscallcenter.com/company/story/
+ambs-call-center,home_services,Home Services,https://www.ambscallcenter.com/company/story/
+ambs-call-center,auto,,https://www.ambscallcenter.com/company/story/
+ambs-call-center,it_services,Tech Firms & MSPs,https://www.ambscallcenter.com/company/story/
+ambs-call-center,schools,Educational Institutions,https://www.ambscallcenter.com/
+ambs-call-center,restaurants,Restaurants & Food Service,https://www.ambscallcenter.com/company/story/
 anima-health,medical,Andi is an AI receptionist for GP practices. It gathers patient information and routes structured requests to the right team in Anima.,https://www.animahealth.com/products/primary/receptionist
+ansafone,dental,Dental Office,https://ansafone.com/
+ansafone,legal,Law Firms,https://ansafone.com/smb-answering-service-support/
+ansafone,property_management,Property Management,https://ansafone.com/smb-answering-service-support/
+ansafone,auto,,https://ansafone.com/smb-answering-service-support/
+ansafone,medical,"Medical, Project Management",https://ansafone.com/smb-answering-service-support/
+ansafone,hvac,Heating and Air,https://ansafone.com/smb-answering-service-support/
+ansafone,auto,,https://ansafone.com/about-us/
+ansafone,funeral_homes,Funeral Homes,https://ansafone.com/about-us/
+ansafone,schools,Education Call Centers,https://ansafone.com/about-us/
+anserve,hvac,HVAC-R Answering,https://www.anserve.com/pricing/
+anserve,electrical,Electrician Answering,https://www.anserve.com/pricing/
+anserve,plumbing,Plumbing Answering,https://www.anserve.com/pricing/
+anserve,dental,Dental Answering,https://www.anserve.com/pricing/
+anserve,veterinary,Veterinary Answering,https://www.anserve.com/pricing/
+anserve,property_management,Property Management,https://www.anserve.com/pricing/
+anserve,medical,From the medical field to contractor answering,https://www.anserve.com/
+anserve,home_services,From the medical field to contractor answering,https://www.anserve.com/
+anserve,restoration,Emergency Restoration Answering Services,https://www.anserve.com/
+anserve,home_care,Home Health Care Answering Services,https://www.anserve.com/
+anserve,it_services,MSP & IT Answering Services,https://www.anserve.com/
+anserve,roofing,"As a roofing company, having a reliable after-hours service is extremely important",https://www.anserve.com/
+answer-excellence,plumbing,,https://www.answerexcellence.com/industries/plumbing/
+answer-excellence,real_estate,Real estate,https://www.answerexcellence.com/industries/real-estate/
+answer-excellence,medical,"We specialize in serving doctors' offices, law firms, property managers, lodging facilities, HVAC companies, and more.",https://www.answerexcellence.com/about-us/
+answer-excellence,legal,Law Firms & Attorneys,https://www.answerexcellence.com/about-us/
+answer-excellence,property_management,"law firms, property managers, lodging facilities",https://www.answerexcellence.com/about-us/
+answer-excellence,hotels,"property managers, lodging facilities, HVAC companies",https://www.answerexcellence.com/about-us/
+answer-excellence,hvac,"lodging facilities, HVAC companies, and more.",https://www.answerexcellence.com/about-us/
+answer-excellence,dental,,https://www.answerexcellence.com/about-us/
+answer-excellence,salon_spa,Salons & Spas,https://www.answerexcellence.com/about-us/
+answer-excellence,home_care,Home Health & DME,https://www.answerexcellence.com/about-us/
+answer-midwest,plumbing,"Service industries – plumbers, tow trucks, electricians, trash companies, etc.",https://answermidwest.com/who-we-help/
+answer-midwest,towing,"Service industries – plumbers, tow trucks, electricians, trash companies, etc.",https://answermidwest.com/who-we-help/
+answer-midwest,electrical,"Service industries – plumbers, tow trucks, electricians, trash companies, etc.",https://answermidwest.com/who-we-help/
+answer-midwest,insurance,"Large insurance companies, recycling, equipment repair & maintenance",https://answermidwest.com/who-we-help/
+answer-midwest,medical,Medical offices / Home Health / Funeral Homes,https://answermidwest.com/who-we-help/
+answer-midwest,home_care,Medical offices / Home Health / Funeral Homes,https://answermidwest.com/who-we-help/
+answer-midwest,funeral_homes,Medical offices / Home Health / Funeral Homes,https://answermidwest.com/who-we-help/
+answer-midwest,legal,LEARN MORE ABOUT OUR LEGAL PRACTICE SERVICES,https://answermidwest.com/
 answerconnect,legal,"Lead conversion, call-routing, legal intake",https://www.answerconnect.com/industries/legal-answering-service
 answerconnect,dental,"Healthcare | 24-hr call answering for medical, dental, and clinics.",https://www.answerconnect.com
 answerconnect,medical,"Healthcare | 24-hr call answering for medical, dental, and clinics.",https://www.answerconnect.com
@@ -228,6 +312,31 @@ answerforce,flooring,Expert answering services for flooring businesses,https://w
 answerforce,restoration,24/7 Restoration Answering Service,https://www.answerforce.com/restoration-answering-service
 answerforce,roofing,24/7 Roofing Answering Service,https://www.answerforce.com/industries/roofing
 answerforce,solar,24/7 Answering Service for Solar Companies,https://www.answerforce.com/industries/solar
+answerhero,medical,AnswerHero supports medical practices  and  dental offices,https://answerhero.com/about/faq/
+answerhero,dental,AnswerHero supports medical practices  and  dental offices,https://answerhero.com/about/faq/
+answerhero,property_management,AnswerHero’s 24/7 answering service can help property managers,https://answerhero.com/about/faq/
+answerhero,legal,Legal Intake Services for Law Firms,https://answerhero.com/about-us/
+answerhero,veterinary,,https://answerhero.com/about-us/
+answerhero,home_care,Home Health and Hospice,https://answerhero.com/about-us/
+answerhero,accounting,,https://answerhero.com/about-us/
+answerhero,insurance,"Accountants, Insurance",https://answerhero.com/about-us/
+answerhero,financial_advisors,Financial Advisors,https://answerhero.com/about-us/
+answerhero,it_services,Managed IT,https://answerhero.com/about-us/
+answerhero,hvac,HVAC Providers,https://answerhero.com/about-us/
+answerhero,construction,,https://answerhero.com/about-us/
+answerhero,roofing,"Construction, Roofing",https://answerhero.com/about-us/
+answerhero,plumbing,"Roofing, Plumbing",https://answerhero.com/about-us/
+answerhero,electrical,,https://answerhero.com/about-us/
+answerhero,landscaping,,https://answerhero.com/about-us/
+answerhero,cleaning,"Landscapers, Cleaners",https://answerhero.com/about-us/
+answerhero,pest_control,Pest Control,https://answerhero.com/about-us/
+answerhero,real_estate,Real Estate Agents,https://answerhero.com/about-us/
+answerhero,nonprofits,Non-Profit Organizations,https://answerhero.com/about-us/
+answering-advantage,legal,"Flexible Pricing For:, Legal",https://www.answeringadvantage.com/
+answering-advantage,medical,Medical Call Center,https://www.answeringadvantage.com/
+answering-advantage,real_estate,"Medical, Real Estate",https://www.answeringadvantage.com/
+answering-advantage,home_services,Service Companies/Contractors,https://www.answeringadvantage.com/
+answering-advantage,property_management,H M Heckle & Co. has been in the multi family management business for over twenty three years in the Memphis area.,https://www.answeringadvantage.com/
 answering-agent,auto,AI Phone Answering for Quick Lube & Oil Change Shops,https://answeringagent.com/industries/quick-lube
 answering-agent,fitness,AI Phone Answering for Gyms & Health Clubs,https://answeringagent.com/industries/gyms
 answering-agent,massage,AI Phone Answering for Massage & Spa Studios | Answering Agent,https://answeringagent.com/industries/massage-spa
@@ -236,6 +345,36 @@ answering-machine-ai,home_services,Contractors and home services,https://tryansw
 answering-machine-ai,salon_spa,Beauty and wellness pros,https://tryansweringmachine.com/
 answering-machine-ai,legal,"A single unanswered lead in home services, legal, or medical is worth far more than a month of Answering Machine.",https://tryansweringmachine.com/
 answering-machine-ai,medical,"A single unanswered lead in home services, legal, or medical is worth far more than a month of Answering Machine.",https://tryansweringmachine.com/
+answering-specialists,mental_health,"Therapists, dentists, vets, family attorneys, plumbers, electricians, and more trust Answering Specialists",https://answeringspecialists.com/
+answering-specialists,dental,"Therapists, dentists, vets, family attorneys, plumbers, electricians, and more trust Answering Specialists",https://answeringspecialists.com/
+answering-specialists,veterinary,"Therapists, dentists, vets, family attorneys, plumbers, electricians, and more trust Answering Specialists",https://answeringspecialists.com/
+answering-specialists,legal,"Therapists, dentists, vets, family attorneys, plumbers, electricians, and more trust Answering Specialists",https://answeringspecialists.com/
+answering-specialists,plumbing,"Therapists, dentists, vets, family attorneys, plumbers, electricians, and more trust Answering Specialists",https://answeringspecialists.com/
+answering-specialists,electrical,"Therapists, dentists, vets, family attorneys, plumbers, electricians, and more trust Answering Specialists",https://answeringspecialists.com/
+answermti,legal,take calls for attorneys,https://www.answermti.com/pricing/
+answermti,medical,"take calls for attorneys, doctors",https://www.answermti.com/pricing/
+answermti,real_estate,real estate firms,https://www.answermti.com/pricing/
+answermti,hvac,HVAC companies,https://www.answermti.com/pricing/
+answermti,home_services,,https://www.answermti.com/pricing/
+answermti,dental,"Chiropractic, Dental",https://www.answermti.com/about-us/
+answermti,chiropractic,,https://www.answermti.com/about-us/
+answermti,mental_health,Mental Health,https://www.answermti.com/about-us/
+answermti,optometry,,https://www.answermti.com/about-us/
+answermti,veterinary,,https://www.answermti.com/about-us/
+answermti,insurance,,https://www.answermti.com/about-us/
+answermti,construction,,https://www.answermti.com/about-us/
+answermti,landscaping,,https://www.answermti.com/about-us/
+answermti,pest_control,Pest Control,https://www.answermti.com/about-us/
+answermti,plumbing,,https://www.answermti.com/about-us/
+answermti,roofing,"Plumbing, Roofing",https://www.answermti.com/about-us/
+answermti,restoration,Emergency Restoration,https://www.answermti.com/about-us/
+answermti,property_management,Property Management,https://www.answermti.com/about-us/
+answermti,mortgage,Mortgage Brokers,https://www.answermti.com/about-us/
+answermti,schools,Higher Education,https://www.answermti.com/about-us/
+answermti,hotels,,https://www.answermti.com/about-us/
+answermti,funeral_homes,"Hospitality, Funeral",https://www.answermti.com/about-us/
+answermti,accounting,Accounting & Financial Advising,https://www.answermti.com/about-us/
+answermti,financial_advisors,Accounting & Financial Advising,https://www.answermti.com/about-us/
 answernet,hvac,"A 24/7 HVAC answering service that books the job, even at 2 a.m.",https://answernet.com/industries/hvac/
 answernet,plumbing,"Our US-based team has been trained specifically for plumbing companies to handle emergency dispatches, appointment scheduling, and customer inquiries with professionalism.",https://answernet.com/industries/plumbing/
 answernet,roofing,From HVAC and plumbing answering service plans to roofing and remodeling coverage,https://answernet.com/industries/contractors/
@@ -246,10 +385,38 @@ answernet,insurance,Maximize your business’s reach with AnswerNet’s comprehe
 answernet,property_management,Agents enter maintenance requests directly in the property management platform you already use.,https://answernet.com/industries/property-management-solutions/
 answernet,construction,Contractors - AnswerNet,https://answernet.com/industries/contractors/
 answernet,financial_advisors,24/7 Financial Call Center & Answering Services,https://answernet.com/industries/financial-services/
+answerone-of-texas,legal,Attorney Answering Service,https://answerone.us/
+answerone-of-texas,home_services,Contractor Answering Service,https://answerone.us/
+answerone-of-texas,medical,Medical Answering Service,https://answerone.us/
+answerone-of-texas,property_management,Property Management Answering Service,https://answerone.us/
+answerplus,hvac,Skilled trades,https://answerplus.ca/industry/skilled-trades/
+answerplus,plumbing,"Whether you provide HVAC or plumbing services, roofing, disaster restoration, landscaping or another skilled trade",https://answerplus.ca/industry/skilled-trades/
+answerplus,roofing,"HVAC or plumbing services, roofing, disaster restoration, landscaping",https://answerplus.ca/industry/skilled-trades/
+answerplus,restoration,"roofing, disaster restoration, landscaping or another skilled trade",https://answerplus.ca/industry/skilled-trades/
+answerplus,landscaping,"disaster restoration, landscaping or another skilled trade",https://answerplus.ca/industry/skilled-trades/
+answerplus,home_services,Growing your business in the home service industry can involve a lot of moving parts.,https://answerplus.ca/industry/skilled-trades/
+answerplus,medical,,https://answerplus.ca/about/
+answerplus,property_management,Property + Facilities,https://answerplus.ca/about/
+answerpro,medical,Medical Answering,https://answerpro.com/
+answerpro,home_services,,https://answerpro.com/
+answerpro,dental,"Chiropractor, Dentist",https://answerpro.com/
+answerpro,chiropractic,our chiropractor answering service,https://answerpro.com/pricing/
+answerpro,mental_health,Mental Health Clinics,https://answerpro.com/about/
+answerpro,veterinary,,https://answerpro.com/about/
+answerpro,electrical,,https://answerpro.com/about/
+answerpro,hvac,"HVAC, Landscapers",https://answerpro.com/about/
+answerpro,landscaping,,https://answerpro.com/about/
+answerpro,legal,"Legal, Plumbers",https://answerpro.com/about/
+answerpro,plumbing,,https://answerpro.com/about/
+answerpro,property_management,Property Management,https://answerpro.com/about/
+answerpro,real_estate,Real Estate,https://answerpro.com/about/
+answerpro,restoration,,https://answerpro.com/about/
+answerpro,roofing,"Restoration, Roofers",https://answerpro.com/about/
 answrr,restoration,AI Receptionist for Restoration Services (Fire/Water),https://www.tryanswrr.com/services/home-services/restoration-services-firewater
 answrr,legal,AI Receptionist for Elder Law Attorneys,https://www.tryanswrr.com/services/legal-services/elder-law-attorneys
 answrr,car_dealerships,AI Receptionist for Luxury/Exotic Car Dealers | Automotive | Answrr,https://www.tryanswrr.com/services/automotive/luxuryexotic-car-dealers
 arini,dental,Arini | The leading AI receptionist for dentists,https://www.arini.ai/
+asd,funeral_homes,Funeral Exclusive Answering Service & Technology for Directors,https://www.myasd.com/
 ask-benny,legal,,https://askbenny.ca/industries
 ask-benny,accounting,,https://askbenny.ca/industries
 ask-benny,landscaping,,https://askbenny.ca/industries
@@ -353,6 +520,7 @@ avoca,pest_control,The Leading AI CSR for Pest Control Companies | Avoca AI,http
 avoca,restoration,AI CSR for Restoration & Emergency Services | Avoca AI,https://www.avoca.ai/industries/restoration-services
 avoca,car_dealerships,Dealerships | Avoca | Avoca AI,https://www.avoca.ai/industries/dealership-service
 avoca,pool_service,Pools | Avoca AI | Avoca AI,https://www.avoca.ai/industries/pools
+back-office-betties,legal,Legal Answering Service,https://backofficebetties.com/legal-answering-service/
 balaay,dental,Balaay is the AI voice receptionist built for dental practices.,https://balaay.com/dental
 balaay,salon_spa,"Home services, dental, beauty and wellness, legal, property and veterinary have purpose-built configurations",https://balaay.com/pricing
 balaay,legal,"Home services, dental, beauty and wellness, legal, property and veterinary have purpose-built configurations",https://balaay.com/pricing
@@ -455,6 +623,7 @@ buzzwisely,hvac,,https://buzzwisely.com/industries/hvac/
 buzzwisely,real_estate,Real Estate,https://buzzwisely.com/industries/real-estate/
 caddy,home_services,Home Services & Trade Pros,https://www.caddy.com/
 caddy,real_estate,Real Estate Agents,https://www.caddy.com/
+call-4-health,medical,Your Trusted Partner For Medical Answering Services.,https://www.call4health.com/
 callagentai,dental,AI Receptionist for Medical & Dental Clinics,https://callagentai.com/medical-clinics
 callagentai,medical,AI Receptionist for Medical & Dental Clinics,https://callagentai.com/medical-clinics
 callagentai,med_spa,Med Spas,https://callagentai.com/salons-spas
@@ -473,6 +642,10 @@ callagentai,insurance,Answering Service for Insurance Agents: 24/7 AI Lead Intak
 callagentai,property_management,AI Receptionist for Property Management: 24/7 Tenant Calls,https://callagentai.com/blog/ai-receptionist-property-management
 callagentai,accounting,AI Receptionist for Accounting Firms,https://callagentai.com/blog/ai-receptionist-accounting-firm
 callagentai,landscaping,AI Receptionist for Landscapers,https://callagentai.com/landscaping
+call-center-sales-pro,legal,,https://www.callcentersalespro.com/
+call-center-sales-pro,medical,MEDICAL ANSWERING SERVICES,https://www.callcentersalespro.com/
+call-center-sales-pro,property_management,Property Management,https://www.callcentersalespro.com/
+call-center-sales-pro,home_services,Service Industry,https://www.callcentersalespro.com/
 call-crew,plumbing,"For plumbers, roofers, HVAC and more. Call Crew is the AI receptionist for trades.",https://callcrewhq.com/
 call-crew,roofing,"For plumbers, roofers, HVAC and more. Call Crew is the AI receptionist for trades.",https://callcrewhq.com/
 call-crew,hvac,"For plumbers, roofers, HVAC and more. Call Crew is the AI receptionist for trades.",https://callcrewhq.com/
@@ -487,6 +660,14 @@ call-crew,pest_control,Pest Control Answering Service,https://callcrewhq.com/pes
 call-crew,restoration,Restoration Answering Service,https://callcrewhq.com/restoration
 call-crew,towing,Towing and Roadside Answering Service,https://callcrewhq.com/towing
 call-crew,tree_service,Tree Service Answering Service,https://callcrewhq.com/tree-service
+call-experts,hvac,HVAC answering service,https://callexperts.com/hvac-ai-demo/
+call-experts,plumbing,,https://callexperts.com/plumbing-ai-demo/
+call-experts,home_services,Home services,https://callexperts.com/industry-solutions/home-services/
+call-experts,electrical,"An answering service for Plumbers, Electricians, HVAC, Heating and Air",https://callexperts.com/industry-solutions/home-services/
+call-experts,medical,medical call center services,https://callexperts.com/
+call-experts,legal,legal call center services,https://callexperts.com/
+call-experts,property_management,property management call center services,https://callexperts.com/
+call-experts,restaurants,our agents can handle all incoming reservation phone calls for you.,https://callexperts.com/services/all-services/
 callbook,plumbing,Callbook answers while you are under a sink or asleep.,https://getcallbook.com/industries/plumbing
 callbook,hvac,Your calls handled while you fix the AC,https://getcallbook.com/
 callbook,electrical,Keep your focus on the wiring,https://getcallbook.com/
@@ -592,7 +773,17 @@ carly,mental_health,Mental health,https://www.usecarly.com/
 casegen-ai,legal,"CaseGen's AI receptionists and intake agents are built specifically for law firms, delivering 24/7 coverage with no breaks or missed opportunities.",https://www.casegen.ai/
 central,home_services,Central answers every call 24/7 while your technicians are working on job sites.,https://trycentral.com/industry/home-services
 central,veterinary,"Answer every call, day or night. Central follows your triage protocol, sends emergencies like toxin ingestion or breathing trouble to your on-call vet, and books everything else.",https://trycentral.com/industry/vet
+centratel,restoration,Disaster Restoration,https://www.centratel.com/
+centratel,plumbing,Plumbing 24/7,https://www.centratel.com/plumbing-answering-service/
+centratel,electrical,"plumbers, electricians",https://www.centratel.com/
+centratel,hvac,HVACR business,https://www.centratel.com/
+centratel,veterinary,servicing the veterinary industry,https://www.centratel.com/
+centratel,property_management,Property Management,https://www.centratel.com/
+centratel,home_care,Home Health and Hospice,https://www.centratel.com/
+centratel,medical,HIPAA-compliant call coverage for emergencies,https://www.centratel.com/faq/
+centratel,funeral_homes,Is your business one of our specialties Medical Home Health/Hospice Veterinary 24/7 Business HVAC Trade Service Property Management Disaster Restoration Funeral Home,https://www.centratel.com/plumbing-answering-service/
 certus,restaurants,AI phone agent for restaurants,https://www.certus-ai.com/
+chronos-vet,veterinary,Virtual Veterinary Receptionists,https://chronosvet.com/
 clara,plumbing,,https://heyitsclara.com/us/industries/plumbers/
 clara,electrical,,https://heyitsclara.com/us/industries/electricians/
 clara,hvac,,https://heyitsclara.com/us/industries/hvac/
@@ -635,6 +826,17 @@ cloudtalk,hotels,AI Customer Service for Hotels That Speaks Every Guest’s Lang
 cloudtalk,schools,The Phone System for Schools and Education Providers,https://www.cloudtalk.io/voip-school-phone-system/
 conduit-ai,hotels,Built for hotels and vacation rentals,https://www.conduit.ai/pricing
 conduit-ai,property_management,Conduit Overwatch is a 24/7 virtual operations service for vacation rental managers and hotels.,https://www.conduit.ai/overwatch
+continental-message-solution,legal,Attorney Answering Service,https://www.continentalmessage.com/industries/attorney-legal-answering-service/
+continental-message-solution,property_management,Property Management,https://www.continentalmessage.com/property-management-answering-service/
+continental-message-solution,hvac,"CMS handles after-hours calls, emergency dispatch, and peak-season overflow for HVAC contractors",https://www.continentalmessage.com/industries/hvac/
+continental-message-solution,medical,"We can provide a live operator medical answering service to your practice, no matter its size",https://www.continentalmessage.com/after-hours-answering-service/
+continental-message-solution,it_services,CMS helps IT companies and support departments extend their availability by providing 24/7 live answering services,https://www.continentalmessage.com/after-hours-answering-service/
+continental-message-solution,plumbing,From solo law offices to Fortune 500 IT departments and emergency plumbing companies to orthopedic surgeons,https://www.continentalmessage.com/after-hours-answering-service/
+continental-message-solution,real_estate,Real Estate Answering Service,https://www.continentalmessage.com/about/
+contractor-in-charge,hvac,HVAC Contractors,https://contractorincharge.com/
+contractor-in-charge,plumbing,Plumbing Contractors,https://contractorincharge.com/
+contractor-in-charge,electrical,Electrical Contractors,https://contractorincharge.com/
+contractor-in-charge,home_services,Contractor In Charge supports the operations behind home-service businesses,https://contractorincharge.com/faqs
 conversenow,restaurants,Built for Restaurants.,https://www.conversenow.ai/
 conversenow,restaurants,Handle phone orders 24/7 with our advanced voice AI order taker.,https://www.conversenow.ai/products.html
 convocore,dental,"AI receptionist for dental offices answers calls 24/7, books appointments into your calendar",https://convocore.app/ai-receptionist
@@ -676,7 +878,17 @@ davinci-virtual,hotels,Virtual and Live Hospitality Answering Service,https://ww
 davinci-virtual,it_services,Virtual Receptionist for IT Support Companies,https://www.davincivirtual.com/about-us/industries-we-serve/consultants/it-services-and-technical-support
 davinci-virtual,insurance,Insurance Answering Services for Brokers,https://www.davincivirtual.com/about-us/industries-we-serve/financial-real-estate/insurance-brokers
 davinci-virtual,property_management,Real Estate & Property Management Live Virtual Receptionist,https://www.davincivirtual.com/about-us/industries-we-serve/financial-real-estate/property-management
+dental-support-specialties,dental,"Answering, Scheduling & Billing Service for Dentists",https://www.dentalsupportspecialties.com/
 dentina,dental,the leading AI dental receptionist built by a dentist,https://dentina.ai/
+dexcomm,medical,Medical Read More,https://www.dexcomm.com/
+dexcomm,hvac,HVAC Read More,https://www.dexcomm.com/
+dexcomm,plumbing,Plumbing Read More,https://www.dexcomm.com/
+dexcomm,electrical,"Heating, Cooling, Plumbing, and Electrical",https://www.dexcomm.com/
+dexcomm,med_spa,Aesthetic Read More,https://www.dexcomm.com/
+dexcomm,property_management,Property Management Read More,https://www.dexcomm.com/
+dexcomm,funeral_homes,Funeral Homes Read More,https://www.dexcomm.com/
+dexcomm,legal,Legal Read More,https://www.dexcomm.com/
+dexcomm,garage_door,Garage Doors Read More,https://www.dexcomm.com/
 dextr,hotels,,https://dextr.ai/
 dextr,property_management,property management companies,https://dextr.ai/
 dextr,salon_spa,Spas & Resorts,https://dextr.ai/
@@ -684,6 +896,18 @@ dialbox,plumbing,,https://dialbox.ca/pricing
 dialbox,medical,"We focus on trades, clinics, salons, and professional service firms across Canada.",https://dialbox.ca/about
 dialbox,salon_spa,"We focus on trades, clinics, salons, and professional service firms across Canada.",https://dialbox.ca/about
 dialbox,legal,Law Firms,https://dialbox.ca/pricing
+dialora,home_services,Home Services,https://www.dialora.ai/
+dialora,dental,,https://www.dialora.ai/
+dialora,legal,,https://www.dialora.ai/
+dialora,chiropractic,,https://www.dialora.ai/
+dialora,medical,,https://www.dialora.ai/
+dialora,real_estate,Real Estate,https://www.dialora.ai/
+dialora,insurance,,https://www.dialora.ai/affiliate-marketing
+dialora,hotels,,https://www.dialora.ai/
+dialora,restaurants,Restaurant Booking,https://www.dialora.ai/
+dialora,salon_spa,Salon Booking Assistant,https://www.dialora.ai/
+dialora,physical_therapy,Physiotherapy Booking,https://www.dialora.ai/
+dialora,schools,,https://www.dialora.ai/
 dialpad,medical,"AI receptionist for medical offices: ... appointment scheduling, prescription inquiries, or referrals.",https://www.dialpad.com/solutions/ai-receptionist/
 dialpad,dental,"Dialpad AI Agents can answer routine calls such as appointment requests, office hours, or insurance questions, and can schedule or reschedule appointments directly where configured.",https://www.dialpad.com/solutions/ai-receptionist/
 dialpad,legal,"Dialpad AI Agents can gather basic intake information, such as the nature of the legal matter and contact details, before routing the call to the right attorney or paralegal",https://www.dialpad.com/solutions/ai-receptionist/
@@ -783,6 +1007,16 @@ elevenlabs-agents,hotels,AI Agents For Hospitality - Guest Experience Automation
 eliseai,property_management,For Housing Providers,https://eliseai.com/
 eliseai,medical,For Healthcare Providers,https://eliseai.com/
 elva-ai,dental,Dental Practices,https://www.elva.ai
+emitrr,medical,Primary Care,https://emitrr.com/
+emitrr,dental,Recall hygiene visits automatically,https://emitrr.com/
+emitrr,veterinary,Keep every pet visit on calendar,https://emitrr.com/
+emitrr,physical_therapy,Fill more PT slots effortlessly,https://emitrr.com/
+emitrr,chiropractic,Fill last-minute cancellations,https://emitrr.com/
+emitrr,home_services,"Home services, and restoration businesses",https://emitrr.com/products/ai-agent/
+emitrr,restoration,"Home services, and restoration businesses",https://emitrr.com/products/ai-agent/
+emitrr,insurance,Insurance agencies and prospecting-heavy sales,https://emitrr.com/products/ai-agent/
+emitrr,mental_health,Behavioral health and community clinics,https://emitrr.com/products/ai-agent/
+emitrr,hvac,"across the healthcare, HVAC, and many more ecosystems",https://emitrr.com/partner-with-emitrr/
 everanswer,hvac,,https://www.everanswer.io/industries
 everanswer,plumbing,,https://www.everanswer.io/industries
 everanswer,electrical,,https://www.everanswer.io/industries
@@ -810,6 +1044,9 @@ everanswer,nail_salons,nail salon,https://www.everanswer.io/industries
 everanswer,salon_spa,hair salon,https://www.everanswer.io/industries
 everanswer,massage,massage therapy,https://www.everanswer.io/industries
 everanswer,home_services,Home Service Businesses,https://www.everanswer.io/industries
+evoice,legal,"Our trained receptionists are trained in various fields, such as Legal, Medical, and Real Estate.",https://www.evoice.com/live-receptionist/
+evoice,medical,"Our trained receptionists are trained in various fields, such as Legal, Medical, and Real Estate.",https://www.evoice.com/live-receptionist/
+evoice,real_estate,"Our trained receptionists are trained in various fields, such as Legal, Medical, and Real Estate.",https://www.evoice.com/live-receptionist/
 evoriqa,medical,Clinics & healthcare,https://www.evoriqa.com/solutions
 evoriqa,restaurants,,https://www.evoriqa.com/solutions
 evoriqa,hotels,Hotels & hospitality,https://www.evoriqa.com/solutions
@@ -825,6 +1062,16 @@ evoriqa,property_management,Property management,https://www.evoriqa.com/solution
 evoriqa,funeral_homes,Funeral homes,https://www.evoriqa.com/solutions
 evoriqa,legal,Law firms,https://www.evoriqa.com/solutions
 evoriqa,car_dealerships,Dealers & service centres,https://www.evoriqa.com/solutions
+face-for-business,legal,"Trained legal PAs handle conveyancing, family, LPA and probate enquiries",https://ffb.co.uk/
+face-for-business,medical,Medical practices,https://ffb.co.uk/
+face-for-business,dental,"Dentists, Opticians",https://ffb.co.uk/
+face-for-business,optometry,"Dentists, Opticians",https://ffb.co.uk/
+face-for-business,accounting,"Accountants, IFAs",https://ffb.co.uk/
+face-for-business,financial_advisors,"Accountants, IFAs",https://ffb.co.uk/
+face-for-business,it_services,IT & software companies,https://ffb.co.uk/
+face-for-business,construction,Construction firms,https://ffb.co.uk/
+face-for-business,real_estate,"We capture viewing requests, vendor enquiries and tenant maintenance",https://ffb.co.uk/
+face-for-business,property_management,"We capture viewing requests, vendor enquiries and tenant maintenance",https://ffb.co.uk/
 fenceworks,fencing,An AI receptionist for fence companies,https://fenceworks.ai/ai-receptionist-for-fence-companies/
 fetchdesk,pet_grooming,AI receptionist for groomers,https://fetchdeskai.com/
 fetchdesk,veterinary,"Built for doggy daycares, boarding kennels, pet resorts, groomers, mobile groomers and vet clinics.",https://fetchdeskai.com/
@@ -841,6 +1088,8 @@ flossy,med_spa,"Consult booking, membership follow-up, and reactivation for sing
 flowhealth,medical,AI receptionist for specialty medical practices.,https://flowhealth.ai/
 flowhealth,med_spa,Medical Spas,https://flowhealth.ai/
 flowhealth,mental_health,Mental Health,https://flowhealth.ai/
+frontiq,pet_grooming,FrontIQ for pet groomers,https://www.frontiq.ai/pet-groomers
+frontiq,hvac,FrontIQ for HVAC contractors,https://www.frontiq.ai/hvac
 frontivo,dental,"24/7 AI answering service for dental offices: books cleanings and new patients, answers insurance questions. No HIPAA BAA. From $99/mo. 14-day free trial.",https://frontivo.io/industries
 frontivo,medical,"24/7 AI answering service for medical offices: books appointments, answers hours and insurance questions. No HIPAA BAA. From $99/mo. 14-day free trial.",https://frontivo.io/industries
 frontivo,med_spa,"24/7 AI receptionist for med spas: books consultations and treatments, shares prices and prep from your menu, never gives medical advice. From $99/mo.",https://frontivo.io/industries
@@ -898,6 +1147,10 @@ futuro,hvac,,https://www.futurocorp.com/
 futuro,dental,,https://www.futurocorp.com/
 futuro,fitness,Gym & Fitness,https://www.futurocorp.com/
 gabbi,legal,Meet Gabbi was built specifically for law firms.,https://meetgabbi.com/
+gabbyville,legal,"New-client intake, qualification, and consultation scheduling for solo and small firms.",https://www.gabbyville.com/
+gabbyville,real_estate,Never lose a lead while you’re showing,https://www.gabbyville.com/
+gabbyville,home_services,"Service-area and urgency capture, job details, and estimate scheduling",https://www.gabbyville.com/
+gabbyville,medical,"Patient-friendly scheduling and admin, with clear limits around clinical questions.",https://www.gabbyville.com/
 gail,insurance,,https://www.meetgail.com/en
 gethelpdesk-ai,dental,dental practices,https://gethelpdesk.ai/about/
 globcall,medical,Medical clinics,https://globcall.com/ai-receptionist
@@ -1019,6 +1272,11 @@ hello-patient,medical,"AI agents for primary care that answer every call, bring 
 hello-patient,med_spa,AI Scheduling & Communication for MedSpas,https://www.hellopatient.com/specialties/medspa
 hello-patient,mental_health,Mental Health,https://www.hellopatient.com/specialties/mental-health
 hello-patient,optometry,Helping busy optometry practices get more patients in the door,https://www.hellopatient.com/specialties/optometry
+hello-rache,dental,Dental Virtual Assistant,https://hellorache.com/
+hello-rache,veterinary,Veterinary Virtual Assistant,https://hellorache.com/
+hello-rache,medical,Virtual Medical Receptionist,https://hellorache.com/
+hello-rache,optometry,Optometry Virtual Assistant,https://hellorache.com/
+hello-rache,mental_health,HVA for Mental Health Practices,https://hellorache.com/
 hellocounsel,legal,Personal Injury,https://www.hellocounsel.ai/practice-area/social-security-disability
 hellosetter,roofing,Roofing answering service and appointment setter for storm weeks,https://www.hellosetter.com/industries/roofing
 hellosetter,hvac,"HVAC answering service that books the visit, day or night",https://www.hellosetter.com/industries/hvac
@@ -1203,6 +1461,7 @@ krispcall,restaurants,Phone System for Restaurant Professionals,https://krispcal
 lace-ai,home_services,Trusted by the nation's top home services companies,https://lace.ai/
 lace-ai,hvac,Air Docs Heating & Cooling,https://landing.lace.ai/customers
 lace-ai,plumbing,"T-Mark Plumbing, Heating & Cooling",https://landing.lace.ai/customers
+latchel,property_management,Frontline 24/7: property management answering service,https://latchel.com/
 leadlock,hvac,"The same setup already books jobs for Northern One Hour Heating & Air, Ben Franklin Plumbing and Mister Sparky.",https://www.leadlock.ai/pricing
 leadlock,plumbing,"The same setup already books jobs for Northern One Hour Heating & Air, Ben Franklin Plumbing and Mister Sparky.",https://www.leadlock.ai/pricing
 leadlock,electrical,"The same setup already books jobs for Northern One Hour Heating & Air, Ben Franklin Plumbing and Mister Sparky.",https://www.leadlock.ai/pricing
@@ -1222,6 +1481,7 @@ leadtruffle,pressure_washing,AI Lead Capture for Pressure Washing Companies,http
 leadtruffle,roofing,AI Lead Capture for Roofers,https://www.leadtruffle.co/industries/roofing/
 leadtruffle,tree_service,AI Lead Capture for Tree Service Companies,https://www.leadtruffle.co/industries/tree-service/
 leadtruffle,landscaping,Landscaping Answering Service,https://www.leadtruffle.co/landscaping-answering-service/
+legal-conversion-center,legal,Personal injury firms are our primary focus,https://legalconversioncenter.com/faqs/
 legalclerk-ai,legal,"24/7 AI legal answering service and law firm virtual receptionist that closes clients even when you're in court, off the clock, or busy winning cases.",https://legalclerk.ai/
 lex-reception,legal,The human legal answering service trusted by thousands of attorneys. Call answering and legal intake by real people 24/7.,https://www.lexreception.com/services/legal-answering-service
 lexidesk,legal,"Yes, Lexidesk is built only for law firms.",https://lexidesk.ai/pricing
@@ -1464,6 +1724,14 @@ medreception-ai,optometry,"Phone workflows mapped to how an eye care practice ac
 medreception-ai,home_care,"An AI receptionist built for home health: instant answering, referral intake, visit scheduling, and caregiver coordination",https://www.medreception.ai/ai-receptionist-for/ai-receptionist-for-home-health
 merrows,auto,"An AI-powered rep that answers your phone: Merrows books appointments, answers status calls, and reschedules no-shows over phone, chat, and SMS, wired into your shop management calendar.",https://www.merrows.ai/en/automotive
 merrows,restaurants,"Merrows picks up with the menu, modifiers, hours, and store-specific upsells already loaded. It hands the order straight into Square so the kitchen ticket prints in real time.",https://www.merrows.ai/en/restaurants
+message-direct,dental,"Virtual reception and appointment booking services for Clinics, Dentists and Vets.",https://www.messagedirect.co.uk/
+message-direct,veterinary,"Virtual reception and appointment booking services for Clinics, Dentists and Vets.",https://www.messagedirect.co.uk/
+message-direct,medical,"Virtual reception and appointment booking services for Clinics, Dentists and Vets.",https://www.messagedirect.co.uk/
+message-direct,home_services,"Supporting Tradesmen, Construction and Home service industries with an affordable 24/7 telephone answering service.",https://www.messagedirect.co.uk/
+message-direct,construction,"Supporting Tradesmen, Construction and Home service industries with an affordable 24/7 telephone answering service.",https://www.messagedirect.co.uk/
+message-direct,property_management,"Supporting Estate & Letting Agents, Property Management, Facilities Management, and Property Investors",https://www.messagedirect.co.uk/
+message-direct,real_estate,"Supporting Estate & Letting Agents, Property Management, Facilities Management, and Property Investors",https://www.messagedirect.co.uk/
+message-direct,it_services,"IT & tech support First-line helpdesk, ticket triage and out-of-hours escalation.",https://www.message-direct.co.uk/about/
 missional-agents,churches,PURPOSE-BUILT AI FOR CHURCHES,https://www.missionalagents.com/
 mitra,hvac,HVAC companies,https://www.getmitra.com/ai-receptionist
 mitra,plumbing,,https://www.getmitra.com/ai-receptionist
@@ -1564,6 +1832,13 @@ my-ai-front-desk,moving,AI Receptionist for Moving,https://www.myaifrontdesk.com
 my-ai-front-desk,pool_service,AI Receptionist for Pool Maintenance,https://www.myaifrontdesk.com/other-industries/pool-maintenance
 my-ai-front-desk,optometry,My AI Front Desk gives optometry practices a 24/7 front desk that answers every incoming call,https://www.myaifrontdesk.com/industries-we-serve/optometry
 my-ai-front-desk,home_care,"Home Healthcare Agencies AI receptionist for automated scheduling, 24/7 call handling, and customer communication.",https://www.myaifrontdesk.com/industries-we-serve/home-healthcare
+my-mountain-mover,medical,Virtual Medical Receptionist,https://mymountainmover.com/
+my-mountain-mover,dental,Virtual Dental Receptionist,https://mymountainmover.com/
+my-mountain-mover,veterinary,Veterinary Practices,https://mymountainmover.com/
+my-mountain-mover,mental_health,Behavioral Health Providers,https://mymountainmover.com/
+my-mountain-mover,chiropractic,,https://mymountainmover.com/
+my-mountain-mover,optometry,,https://mymountainmover.com/
+my-mountain-mover,home_care,Home Care,https://mymountainmover.com/
 netic,hvac,"Cybernetic Labs, Inc. (dba as “Netic”) provides an agentic AI communication platform to essential services businesses, such as HVAC, plumbing, and electrical contractors.",https://www.netic.ai/terms-of-service
 netic,plumbing,"Cybernetic Labs, Inc. (dba as “Netic”) provides an agentic AI communication platform to essential services businesses, such as HVAC, plumbing, and electrical contractors.",https://www.netic.ai/terms-of-service
 netic,electrical,"Cybernetic Labs, Inc. (dba as “Netic”) provides an agentic AI communication platform to essential services businesses, such as HVAC, plumbing, and electrical contractors.",https://www.netic.ai/terms-of-service
@@ -1680,6 +1955,26 @@ nutalk,plumbing,Answering Service for Plumbers & Electricians,https://www.nutalk
 nutalk,legal,Legal Answering Service: AI Intake for Law Firms,https://www.nutalk.ai/en/legal-answering-service
 nutalk,property_management,"Property Management Answering Service, Day & Night",https://www.nutalk.ai/en/property-management-answering-service
 nutalk,hvac,HVAC Answering Service for Heat Waves & Cold Snaps,https://www.nutalk.ai/en/hvac-answering-service
+officehq,medical,Allied Healthcare,https://www.officehq.com.au/
+officehq,legal,,https://www.officehq.com.au/
+officehq,home_services,Home Services,https://www.officehq.com.au/
+officehq,real_estate,Real Estate & Property Management,https://www.officehq.com.au/
+officehq,dental,Medical & Dental Answering Service,https://www.officehq.com.au/
+officehq,construction,Trades & Construction Answering Service,https://www.officehq.com.au/
+officehq,plumbing,"such as plumbers , electricians , air conditioning and roofers",https://www.officehq.com.au/
+officehq,electrical,"such as plumbers , electricians , air conditioning and roofers",https://www.officehq.com.au/
+officehq,hvac,"such as plumbers , electricians , air conditioning and roofers",https://www.officehq.com.au/
+officehq,roofing,"such as plumbers , electricians , air conditioning and roofers",https://www.officehq.com.au/
+officehq,accounting,lawyers and accountants who need every call handled professionally,https://www.officehq.com.au/
+officehq,mental_health,"psychologists, physiotherapists and chiropractors managing bookings",https://www.officehq.com.au/
+officehq,physical_therapy,"psychologists, physiotherapists and chiropractors managing bookings",https://www.officehq.com.au/
+officehq,chiropractic,"psychologists, physiotherapists and chiropractors managing bookings",https://www.officehq.com.au/
+officehq,it_services,Information Technology Answering Service,https://www.officehq.com.au/
+onbrand24,auto,,https://www.onbrand24.com/
+onbrand24,schools,,https://www.onbrand24.com/
+onbrand24,medical,,https://www.onbrand24.com/
+onbrand24,insurance,,https://www.onbrand24.com/
+onbrand24,hotels,Travel & Hospitality,https://www.onbrand24.com/
 oncehub,financial_advisors,financial advisors,https://www.oncehub.com/partners/cetera1
 oncehub,medical,Healthcare Providers,https://www.oncehub.com/product/phone-agents
 oncrew,hvac,"24/7 AI Receptionist for HVAC, Plumbing, Electrical & Roofing",https://oncrew.ai/
@@ -1728,6 +2023,9 @@ orangechat,roofing,AI Receptionist for Roofers - 24/7 Storm Calls,https://orange
 orangechat,medical,AI Receptionist for Clinics - 24/7 Patient Booking,https://orangechat.ai/ai-receptionist-for-clinic
 outboundcalls-ai,medical,Never Miss a Patient Call Again,https://outboundcalls.ai/industries/healthcare
 pam-ai,car_dealerships,Pam is the AI Workforce dealerships hire to book more service and sell more cars.,https://www.pam.ai/
+parakeet-health,medical,"Parakeet works with multi-location practices, specialty groups, and enterprise healthcare organizations",https://parakeethealth.com/faqs
+parakeet-health,optometry,,https://parakeethealth.com/sitemap.xml
+parakeet-health,physical_therapy,,https://parakeethealth.com/sitemap.xml
 patlive,legal,24/7 call answering for your law firm.,https://www.patlive.com/industries/legal/
 patlive,medical,24/7 call answering for your medical and wellness practice.,https://www.patlive.com/industries/medical-wellness/
 patlive,home_services,24/7 call answering for home services pros.,https://www.patlive.com/industries/home-services-trades/
@@ -1777,6 +2075,13 @@ pickmycall,home_services,"Home Services & Contractors: Plumbers, electricians, r
 pickmycall,auto,Auto repair: a new customer calls,https://www.pickmycall.ai/
 pickmycall,salon_spa,"Local Shops & Salons: Hair stylists, wellness practitioners, mechanics, and boutique owners managing busy schedules.",https://apps.apple.com/us/app/pickmycall-ai-receptionist/id6778047368
 pickmycall,real_estate,Real Estate Agents: Never miss a hot property inquiry while you are hosting an open house or driving.,https://apps.apple.com/us/app/pickmycall-ai-receptionist/id6778047368
+pink-callers,hvac,HVAC Appointment Scheduling,https://www.pinkcallers.com/
+pink-callers,plumbing,Plumbing Appointment Scheduling,https://www.pinkcallers.com/
+pink-callers,electrical,Electrical Companies,https://www.pinkcallers.com/
+pink-callers,roofing,Roofing Appointment Scheduling,https://www.pinkcallers.com/
+pink-callers,home_services,Home Service Businesses,https://www.pinkcallers.com/
+pink-callers,garage_door,Garage Door Companies,https://www.pinkcallers.com/about
+pink-callers,construction,General Contractors,https://www.pinkcallers.com/about
 plmbr,plumbing,PLMBR answers your plumbing company's phone and does what your best CSR would.,https://plmbr.app/home-services/csr/plumbers
 plmbr,hvac,Answering service for HVAC companies,https://plmbr.app/home-services/csr/hvac
 plmbr,electrical,Answering service for electricians,https://plmbr.app/ai-receptionist
@@ -1897,6 +2202,25 @@ receptionhq,electrical,24/7 Electrician Answering Service,https://www.receptionh
 receptionhq,hvac,Professional 24/7 HVAC Answering Service,https://www.receptionhq.com/industry/contractors-home-services/hvac-answering-service/
 receptionhq,roofing,Roofing Answering Service,https://www.receptionhq.com/industry/contractors-home-services/roofing-answering-service/
 receptionhq,funeral_homes,Funeral Home Answering Service 24/7,https://www.receptionhq.com/industry/funeral-home-answering-services/
+responsive-answering-service,medical,24/7 Medical Answering Service,https://responsiveanswering.com/about-us/
+responsive-answering-service,dental,Answering Service for Dental Offices,https://responsiveanswering.com/about-us/
+responsive-answering-service,funeral_homes,Funeral Home Answering Service,https://responsiveanswering.com/about-us/
+responsive-answering-service,legal,Legal Answering Service,https://responsiveanswering.com/about-us/
+responsive-answering-service,it_services,IT Answering Service,https://responsiveanswering.com/about-us/
+responsive-answering-service,accounting,Accountant Answering Service,https://responsiveanswering.com/about-us/
+responsive-answering-service,insurance,Answering Service for Insurance Agencies,https://responsiveanswering.com/about-us/
+responsive-answering-service,nonprofits,Charity & Non-Profit Answering Service,https://responsiveanswering.com/about-us/
+responsive-answering-service,real_estate,Real Estate Answering Service,https://responsiveanswering.com/about-us/
+responsive-answering-service,property_management,Property Management Answering Service,https://responsiveanswering.com/about-us/
+responsive-answering-service,landscaping,Landscaping Answering Service,https://responsiveanswering.com/about-us/
+responsive-answering-service,roofing,Roofer Answering Service,https://responsiveanswering.com/about-us/
+responsive-answering-service,cleaning,Cleaning & Janitorial Answering Service,https://responsiveanswering.com/about-us/
+responsive-answering-service,restoration,Emergency Restoration Answering Service,https://responsiveanswering.com/about-us/
+responsive-answering-service,construction,Construction & Contractors Answering Service,https://responsiveanswering.com/about-us/
+responsive-answering-service,auto,Automotive Answering Service,https://responsiveanswering.com/about-us/
+responsive-answering-service,hvac,HVAC Answering Service,https://responsiveanswering.com/about-us/
+responsive-answering-service,electrical,Electrician Answering Service,https://responsiveanswering.com/about-us/
+responsive-answering-service,plumbing,Plumbing Answering Service,https://responsiveanswering.com/about-us/
 retell-ai,dental,"Retell is a HIPAA-compliant AI receptionist, safe for healthcare and dental practices.",https://www.retellai.com/ai-receptionist
 retell-ai,medical,Medical Receptionist,https://www.retellai.com/template-marketplace
 retell-ai,legal,Multilingual Law Firm Receptionist with After-Hours Support,https://www.retellai.com/template-marketplace
@@ -1924,6 +2248,13 @@ rexpt,salon_spa,AI Receptionist for Salons,https://www.rxpt.ai/salons
 ring-jenny,plumbing,AI answering service for plumbers in Australia,https://ringjenny.com/industries/plumbing
 ring-jenny,salon_spa,AI receptionist for hair and beauty salons in Australia,https://ringjenny.com/industries/salons
 ring-jenny,home_services,Trades & Home Services,https://ringjenny.com/about-us
+ring-savvy,plumbing,We answer for the trades,https://www.ringsavvy.com/
+ring-savvy,hvac,We answer for the trades,https://www.ringsavvy.com/
+ring-savvy,roofing,We answer for the trades,https://www.ringsavvy.com/
+ring-savvy,electrical,We answer for the trades,https://www.ringsavvy.com/
+ring-savvy,home_services,We answer for the trades,https://www.ringsavvy.com/
+ring-savvy,landscaping,,https://www.ringsavvy.com/
+ring-savvy,construction,,https://www.ringsavvy.com/
 ringcentral,medical,"It can handle patient intake questions, route legal inquiries to the right attorney, or capture buyer leads and schedule property showings",https://www.ringcentral.com/pricing/ai-receptionist
 ringcentral,legal,route legal inquiries to the right attorney,https://www.ringcentral.com/pricing/ai-receptionist
 ringcentral,real_estate,capture buyer leads and schedule property showings,https://www.ringcentral.com/pricing/ai-receptionist
@@ -2256,10 +2587,28 @@ sophiie,home_services,The AI Operating System for Tradies & Trades,https://www.s
 sophiie,flooring,AI Receptionist for Flooring Specialists,https://www.sophiie.ai/trade/flooring
 sophiie,junk_removal,Junk Removal Phone Answering,https://www.sophiie.ai/trade/junk-removal-phone
 sophiie,pressure_washing,Pressure Washing Software,https://www.sophiie.ai/trade/pressure-washing-software
+sound-telecom,hvac,,https://sound-tele.com/
+sound-telecom,plumbing,,https://sound-tele.com/
+sound-telecom,real_estate,Real Estate – Realtors,https://sound-tele.com/
+sound-telecom,legal,Our law firm constantly relies on Sound Telecom to handle our answering service.,https://sound-tele.com/
+sound-telecom,medical,I am very pleased with the service to my patients and my needs.,https://sound-tele.com/
+sound-telecom,home_care,Home Health Answering Service & Hospice Call Center,https://sound-tele.com/faqs/
+sound-telecom,construction,,https://sound-tele.com/faqs/
+sound-telecom,landscaping,,https://sound-tele.com/faqs/
+sound-telecom,towing,Towing Dispatch,https://sound-tele.com/faqs/
+sound-telecom,veterinary,,https://sound-tele.com/faqs/
+sound-telecom,funeral_homes,Funeral Homes,https://sound-tele.com/faqs/
 soundhound,restaurants,all restaurants on ChowNow will now have the option to add a new capability that lets them handle inbound customer queries via a voice assistant or SMS,https://www.soundhound.com/newsroom/soundhound-joins-forces-with-chownow-to-ensure-restaurants-never-miss-a-call
 soundhound,restaurants,"Meet hungry customers wherever they are with voice-enabled ordering for pickup and delivery over the phone, SMS, apps, drive-thru, and in-car voice assistants",https://www.soundhound.com/industries/restaurants
 soundhound,medical,AI for Healthcare & Patient Access,https://www.soundhound.com/industries/healthcare
 soundhound,insurance,Agentic AI for Insurance,https://www.soundhound.com/industries/insurance
+southwest-answering-service,legal,,https://southwestansweringservice.com/
+southwest-answering-service,real_estate,Real Estate & Property Mgmt,https://southwestansweringservice.com/
+southwest-answering-service,medical,Nevada Medical,https://southwestansweringservice.com/
+southwest-answering-service,dental,"including medical, dental, legal, finance and more.",https://southwestansweringservice.com/about/
+southwest-answering-service,property_management,Real Estate & Property Mgmt,https://southwestansweringservice.com/about/
+southwest-answering-service,hotels,Hospitality & Travel,https://southwestansweringservice.com/about/
+southwest-answering-service,construction,Contractor Services,https://southwestansweringservice.com/about/
 specialty-answering-service,hvac,HVAC Answering Service | Specialty Answering Service,https://www.specialtyansweringservice.net/industries/construction/hvac-answering-service/
 specialty-answering-service,medical,Medical Answering Service | Specialty Answering Service,https://www.specialtyansweringservice.net/industries/healthcare/medical-answering-service/
 specialty-answering-service,dental,Dental Answering Service | Specialty Answering Service,https://www.specialtyansweringservice.net/industries/healthcare/dental-answering-service/
@@ -2301,6 +2650,10 @@ squaretalk,financial_advisors,Financial Services,https://squaretalk.com/pricing/
 squaretalk,real_estate,Real Estate,https://squaretalk.com/pricing/
 stable,mental_health,BUILT FOR BEHAVIORAL HEALTH,https://stablehealth.io/
 stammer-ai,home_services,Do you offer emergency plumbing? I have a burst pipe.,https://stammer.ai
+stat-communications,medical,"Professional 24/7/365 live answering for healthcare practices, dental offices, businesses, service companies, property managers, and churches.",https://statcall.com/about/
+stat-communications,dental,"Professional 24/7/365 live answering for healthcare practices, dental offices, businesses, service companies, property managers, and churches.",https://statcall.com/about/
+stat-communications,property_management,"Professional 24/7/365 live answering for healthcare practices, dental offices, businesses, service companies, property managers, and churches.",https://statcall.com/about/
+stat-communications,churches,"Professional 24/7/365 live answering for healthcare practices, dental offices, businesses, service companies, property managers, and churches.",https://statcall.com/about/
 stella-automotive,car_dealerships,Built exclusively for automotive retail,https://stellaautomotive.com/about/
 strello,medical,"EMR-integrated front-desk AI for modern clinics, designed by physicians and trusted by health systems.",https://strello.health/en-ca
 sully,medical,health systems,https://www.sully.ai/
@@ -2350,11 +2703,27 @@ talkroute,construction,Contractor Phone System & Answering Service,https://talkr
 talkroute,plumbing,Plumber Phone System & Answering Service,https://talkroute.com/industries/home-services/phone-system-for-plumbers/
 talkroute,electrical,Electrician Phone System & Answering Service,https://talkroute.com/industries/home-services/phone-system-for-electricians/
 talopet,pet_grooming,"Run grooming, daycare, and boarding from one place",https://talopet.com/
+tas-united,medical,"As a US-based call center, we support medical practices and hospitals of all sizes",https://www.tasunited.com/
+tas-united,home_care,Home Health & Hospice,https://www.tasunited.com/faq/
+tas-united,mental_health,Dr. Shiree Flume Flume Psychiatry,https://www.tasunited.com/pricing/
+teledirect,medical,Healthcare Call Center,https://www.teledirect.com/about-us/
+teledirect,legal,Legal Call Center,https://www.teledirect.com/about-us/
+teledirect,insurance,Insurance Call Center,https://www.teledirect.com/about-us/
+teledirect,hvac,HVAC Call Center,https://www.teledirect.com/about-us/
+teledirect,property_management,Property Management Call Center,https://www.teledirect.com/about-us/
+teledirect,schools,Education Call Center,https://www.teledirect.com/about-us/
+teledirect,mortgage,,https://www.teledirect.com/
+teledirect,accounting,,https://www.teledirect.com/
+teledirect,nonprofits,"including logistics, nonprofits, staffing, and more.",https://www.teledirect.com/
+teledirect,plumbing,We are a plumbing company where reliable professional support 24/7 is a must.,https://www.teledirect.com/
 telewizard,legal,Law firms and legal services,https://telewizard.ai/en/
 telewizard,medical,Healthcare and clinics,https://telewizard.ai/en/
 telewizard,hotels,Hotels and hospitality,https://telewizard.ai/en/
 telewizard,real_estate,Real estate,https://telewizard.ai/en/
 telewizard,property_management,property management,https://telewizard.ai/en/
+telnyx-ai,dental,"clinics, dental offices, and healthcare practices",https://telnyx.com/templates/medical-receptionist-voice-ai
+telnyx-ai,medical,The Medical Receptionist template creates an AI-powered front desk for clinics,https://telnyx.com/templates/medical-receptionist-voice-ai
+telnyx-ai,hotels,,https://telnyx.com/sitemap.xml
 tensorlinks-ai,dental,The AI front desk for dental practices,https://www.tensorlinks.com/
 thoughtly,home_services,"HVAC, plumbing, electrical, roofing, restoration, cleaning, landscaping, and other appointment-based service inquiries",https://thoughtly.com/solutions/home-services
 thread,it_services,AI service management platform for MSPs,https://www.getthread.com/
@@ -2525,6 +2894,20 @@ vida,hotels,"AI Agents for Hotels, Restaurants, Resorts, and Venues",https://vid
 vida,it_services,Enterprise AI Agents for Modern MSPs,https://vida.io/solutions/msps
 vida,financial_advisors,AI Agents for Financial Services,https://vida.io/solutions/financial-services
 vida,property_management,"AI Agents for Property Management: Fill Vacancies, Raise NOI",https://vida.io/solutions/property-management
+virtual-headquarters,accounting,"Accounting, Allied Health",https://virtualheadquarters.com.au/about-us/
+virtual-headquarters,chiropractic,,https://virtualheadquarters.com.au/about-us/
+virtual-headquarters,construction,,https://virtualheadquarters.com.au/about-us/
+virtual-headquarters,dental,Dental Industry,https://virtualheadquarters.com.au/about-us/
+virtual-headquarters,electrical,,https://virtualheadquarters.com.au/about-us/
+virtual-headquarters,hvac,"Franchises, HVAC, Insurance",https://virtualheadquarters.com.au/about-us/
+virtual-headquarters,insurance,"Insurance, Legal",https://virtualheadquarters.com.au/about-us/
+virtual-headquarters,legal,Legal Firms Industry,https://virtualheadquarters.com.au/about-us/
+virtual-headquarters,medical,"Medical, Physio",https://virtualheadquarters.com.au/about-us/
+virtual-headquarters,physical_therapy,"Physio, Plumbing",https://virtualheadquarters.com.au/about-us/
+virtual-headquarters,plumbing,,https://virtualheadquarters.com.au/about-us/
+virtual-headquarters,property_management,Property Management Industry,https://virtualheadquarters.com.au/about-us/
+virtual-headquarters,mental_health,,https://virtualheadquarters.com.au/about-us/
+virtual-headquarters,real_estate,Real Estate Industry,https://virtualheadquarters.com.au/about-us/
 virtual-reception-ai,dental,"Answers every patient call, day or night, books cleanings and new-patient exams, answers insurance questions and sends your team a summary, so your front desk can focus on the patients in the chair.",https://virtualreception.ai/ai-reception/book-appointments-for-dentists
 virtual-reception-ai,hvac,"HVAC calls come in waves, and whoever answers first gets the job.",https://virtualreception.ai/ai-reception/book-appointments-for-hvac
 virtual-reception-ai,plumbing,Plumbing Emergencies Don't Leave Voicemails,https://virtualreception.ai/ai-reception/book-appointments-for-plumbers
@@ -2574,6 +2957,7 @@ voicefleet,hotels,AI Receptionist for Hotels,https://voicefleet.ai/ai-receptioni
 voicefleet,home_services,AI Phone Answering for Home Services,https://voicefleet.ai/home-services
 voicefleet,car_dealerships,AI Phone Receptionist for Car Dealerships,https://voicefleet.ai/for/car-dealerships
 voicefleet,fitness,AI Phone Receptionist for Gyms & Fitness Centers,https://voicefleet.ai/for/gyms
+voiceplug,restaurants,Restaurants and pizzerias with 1 to 4 locations get Plus.,https://voiceplug.ai/pricing/
 voicevalet,plumbing,,https://voicevalet.ai/
 voicevalet,hvac,,https://voicevalet.ai/
 voicevalet,appliance_repair,Appliance Repair,https://voicevalet.ai/
@@ -2647,6 +3031,14 @@ wellreceived,med_spa,Provide exceptional client service and fill your schedule w
 wellreceived,optometry,24/7 medical answering for optometrists,https://www.wellreceived.com/specialties/optometrists
 wellreceived,home_care,24/7 Homecare Answering Service,https://www.wellreceived.com/specialties/homecare-answering-service
 welovejoe,home_services,"Saturday morning, nobody in the office. Joe answers on the first ring, prices the job and books it before the caller tries the next number.",https://welovejoe.com/channels/phone
+westpark-communications,medical,Why Medical Answering Services with IVR Matter for Cosmetic Surgery Clinics,https://westparkcom.net/
+westpark-communications,legal,Legal Answering Service Calculator,https://westparkcom.net/
+westpark-communications,dental,Dental Answering Service,https://westparkcom.net/
+westpark-communications,hvac,HVAC and Plumbing Answering Service,https://westparkcom.net/
+westpark-communications,plumbing,HVAC and Plumbing Answering Service,https://westparkcom.net/
+westpark-communications,home_services,Home Services Call Center,https://westparkcom.net/
+westpark-communications,property_management,Property Management Answering Services for Tenant Complaints,https://westparkcom.net/
+westpark-communications,funeral_homes,Funeral Services,https://westparkcom.net/
 while-you-work,plumbing,Plumbers and heating engineers,https://whileyouwork.ai/en-gb/integrations/
 while-you-work,hvac,Air conditioning and refrigeration engineers,https://whileyouwork.ai/en-gb/integrations/
 while-you-work,electrical,,https://whileyouwork.ai/en-gb/integrations/

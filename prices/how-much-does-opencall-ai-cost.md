@@ -8,7 +8,7 @@ What 300 calls a month cost at OpenCall.ai cannot be worked out from its pages. 
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Dentrix, Open Dental, athenahealth, eClinicalWorks |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $310 | Dentrix, Open Dental, athenahealth, eClinicalWorks |
 | [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | athenahealth, Denticon, Dentrix Ascend, Dentrix |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Dentrix, Dentrix Ascend, Eaglesoft, Open Dental |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Open Dental, ModMed, eClinicalWorks, Zendesk |
@@ -16,9 +16,17 @@ What 300 calls a month cost at OpenCall.ai cannot be worked out from its pages. 
 
 ## More about OpenCall.ai
 
+### What is OpenCall.ai?
+
+OpenCall.ai is an AI that answers calls and texts for medical, dental and other healthcare practices. OpenCall is an AI phone, text and fax agent for medical, dental and other healthcare practices that books into the practice system, verifies insurance and escalates to humans, sold through a demo.
+
+### Is OpenCall.ai legit, and is it any good?
+
+It is based in San Francisco, US. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Does OpenCall.ai have a free trial?
 
-The pages of OpenCall.ai we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of OpenCall.ai we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call OpenCall.ai's AI receptionist before I buy?
 
@@ -42,7 +50,7 @@ OpenCall.ai names 4 trades on its own pages: dental offices, medical practices, 
 
 ### What are the alternatives to OpenCall.ai?
 
-231 other AI receptionists and answering services serve the same trades. OpenCall.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+279 other AI receptionists and answering services serve the same trades. OpenCall.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

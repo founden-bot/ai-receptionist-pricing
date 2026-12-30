@@ -11,14 +11,22 @@ What 300 calls a month cost at AnswerConnect cannot be worked out from its pages
 | [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | $299 | HubSpot, Zoho CRM, Pipedrive, Zendesk |
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | Clio, Zapier, Thryv, PracticePanther |
 | [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) | $530 | Microsoft Outlook, Zoho CRM, Pipedrive, Keap |
+| [AnswerMTI](https://aireceptionists.cc/receptionists/answermti) | $1,160 | None of the same |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Clio, PracticePanther, HubSpot, Salesforce |
-| [Davinci Virtual](https://aireceptionists.cc/receptionists/davinci-virtual) | $1,617 | None of the same |
 
 ## More about AnswerConnect
 
+### What is AnswerConnect?
+
+AnswerConnect answers calls with real people, not AI, for small businesses and law firms. Human-only 24/7 live answering service (no AI) for small businesses, law firms and others, sold on monthly minute plans whose prices are only shown after a form.
+
+### Is AnswerConnect legit, and is it any good?
+
+It is based in unknown (legal entity AnywhereWorks, Inc.; governing law North Carolina), US. It has 4.9 of 5 from 1,621 Trustpilot reviews. Its app has 4.7 of 5 from 1,083 ratings on Apple's App Store and 4.4 of 5 from 223 ratings on Google Play. You sign for at least 90 days. After that you can end it at any time, in writing.
+
 ### What do customers say about AnswerConnect?
 
-Its app has 4.7 of 5 from 1,083 ratings on Apple's App Store and 4.4 of 5 from 223 ratings on Google Play.
+It has 4.9 of 5 from 1,621 reviews on Trustpilot, 4.6 of 5 from 33 reviews on Clutch and 4.5 of 5 from 24 reviews on G2 (Dec 30, 2026). Its app has 4.7 of 5 from 1,083 ratings on Apple's App Store and 4.4 of 5 from 223 ratings on Google Play.
 
 ### Can I cancel AnswerConnect?
 
@@ -26,7 +34,7 @@ You sign for at least 90 days. After that you can end it at any time, in writing
 
 ### Does AnswerConnect have a free trial?
 
-AnswerConnect says it offers no free trial: "There is no trial period available for new clients. However, with AnswerConnect you're never tied into a contract". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+AnswerConnect says it offers no free trial: "There is no trial period available for new clients. However, with AnswerConnect you're never tied into a contract". [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call AnswerConnect before I buy?
 
@@ -50,7 +58,7 @@ AnswerConnect names 12 trades on its own pages: dental offices, medical practice
 
 ### What are the alternatives to AnswerConnect?
 
-277 other AI receptionists and answering services serve the same trades or any small business. AnswerConnect alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+331 other AI receptionists and answering services serve the same trades or any small business. AnswerConnect alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -16,9 +16,17 @@ What 300 calls a month cost at Elva AI cannot be worked out from its pages. The 
 
 ## More about Elva AI
 
+### What is Elva AI?
+
+Elva AI is an AI workspace for dental practices, with a receptionist that answers patient calls. Elva is an AI workspace for dental practices. Its AI receptionist answers patient calls, books appointments into the practice's practice management system, checks insurance during the call and transfers hard calls to staff with a summary. It also runs recall, texting, insurance claims and reports for dental offices and groups.
+
+### Is Elva AI legit, and is it any good?
+
+It is based in New York, United States. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Does Elva AI have a free trial?
 
-The pages of Elva AI we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Elva AI we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Elva AI HIPAA compliant?
 
@@ -34,7 +42,7 @@ Elva AI names one trade on its own pages: dental offices.
 
 ### What are the alternatives to Elva AI?
 
-211 other AI receptionists and answering services serve the same trades. Elva AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+257 other AI receptionists and answering services serve the same trades. Elva AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

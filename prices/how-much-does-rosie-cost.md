@@ -1,6 +1,6 @@
 # How much does Rosie cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Rosie is an AI receptionist. Its lowest published plan is $49 a month with 250 minutes. 300 calls a month of about 3 minutes each come to $149 a month on Scale. Read on heyrosie.com, Dec 27, 2026.
+**Short answer.** Rosie is an AI receptionist. Its lowest published plan is $49 a month with 250 minutes. 300 calls a month of about 3 minutes each come to $149 a month on Scale. Read on heyrosie.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Scale | $149 | 1,000 minutes | Not stated |
 | Growth | $299 | 2,000 minutes | Not stated |
 
-Prices read on [its own page](https://heyrosie.com/pricing), 2026-12-27.
+Prices read on [its own page](https://heyrosie.com/pricing), 2026-12-30.
 
 ## What a real month comes to
 
@@ -36,14 +36,22 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | Zapier, Jobber |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | ServiceM8, HubSpot, Zoho CRM, Pipedrive |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Calendly, Jobber, Housecall Pro |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | JobNimbus, AgencyZoom, Jobber, Follow Up Boss |
+| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | Zoho CRM, HubSpot, Jobber |
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $146 | HubSpot, Zapier, Housecall Pro, JobTread |
 
 ## More about Rosie
 
+### What is Rosie?
+
+Rosie is an AI that answers calls for small businesses and home services around the clock. Rosie is an AI phone answering service for small businesses and home services that answers 24/7 in English and Spanish, takes messages, books on Google Calendar or Calendly, and transfers calls, sold in minute-bucket plans from $49 a month.
+
 ### How much does Rosie cost a year?
 
-Rosie's lowest published plan, Professional, is $49 a month, or $588 a year. With annual billing it is $41 a month, or $492 a year. For 300 calls a month of 3 minutes each, Scale costs $149 a month, or $1,788 for twelve months at the same usage. Prices from heyrosie.com, read Dec 27, 2026. Renewal prices can change.
+Rosie's lowest published plan, Professional, is $49 a month, or $588 a year. With annual billing it is $41 a month, or $492 a year. For 300 calls a month of 3 minutes each, Scale costs $149 a month, or $1,788 for twelve months at the same usage. Prices from heyrosie.com, read Dec 30, 2026. Renewal prices can change.
+
+### Is Rosie legit, and is it any good?
+
+Its app has 3.5 of 5 from 11 ratings on Apple's App Store and 4.6 of 5 from 13 ratings on Google Play. You can try it for 7 days before you pay. You cancel in the dashboard, and the plan runs to the end of the month you paid for.
 
 ### What do customers say about Rosie?
 
@@ -55,19 +63,19 @@ You cancel in the dashboard, and the plan runs to the end of the month you paid 
 
 ### Has Rosie raised its prices?
 
-No. Its lowest price is $49 a month, as on 6 dated copies of its pricing page from Jan 23 to Aug 12, 2026. Its plans cost the same today. From dated copies of heyrosie.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No. Its lowest price is $49 a month, as on 6 dated copies of its pricing page from Jan 23 to Aug 12, 2026. Its plans cost the same today. From dated copies of heyrosie.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 30, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is Rosie cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Rosie that costs least at that volume comes to $149 a month on its published prices. Of the 115 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 18 cost less (the lowest, Caddy, $19.99) 5 the same, and 92 cost more. Across every kind of product for the same trades, 33 of 168 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Rosie](https://aireceptionists.cc/receptionists/rosie/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Rosie that costs least at that volume comes to $149 a month on its published prices. Of the 116 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 18 cost less (the lowest, Caddy, $19.99) 5 the same, and 93 cost more. Across every kind of product for the same trades, 33 of 181 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Rosie](https://aireceptionists.cc/receptionists/rosie/alternatives).
 
 ### Is Rosie or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Rosie costs less: $149 a month against $409 for Frontivo.io, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Frontivo.io vs Rosie, side by side](https://aireceptionists.cc/compare/frontivo-vs-rosie).
+At 300 calls a month of about 3 minutes, Rosie costs less: $149 a month against $409 for Frontivo.io, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [Frontivo.io vs Rosie, side by side](https://aireceptionists.cc/compare/frontivo-vs-rosie).
 
 ### Is Rosie or Ask Benny cheaper?
 
-At 300 calls a month of about 3 minutes, Rosie costs less: $149 a month against $160 for Ask Benny, on their published prices (read Dec 27, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Rosie, side by side](https://aireceptionists.cc/compare/ask-benny-vs-rosie).
+At 300 calls a month of about 3 minutes, Rosie costs less: $149 a month against $160 for Ask Benny, on their published prices (read Dec 30, 2026 and Dec 24, 2026). At another volume the order can change. [Ask Benny vs Rosie, side by side](https://aireceptionists.cc/compare/ask-benny-vs-rosie).
 
 ### Does Rosie have a promo code or discount?
 
@@ -75,7 +83,7 @@ Rosie gives a new customer who signs up through our link 50% off the first month
 
 ### Does Rosie have a free trial?
 
-Yes: Rosie states a 7-day free trial, and its plans then start at $49 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Rosie states a 7-day free trial, and its plans then start at $49 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Rosie HIPAA compliant?
 
@@ -95,7 +103,7 @@ Rosie names 25 trades on its own pages: dental offices, medical practices, HVAC 
 
 ### What are the alternatives to Rosie?
 
-314 other AI receptionists and answering services serve the same trades or any small business. Rosie alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+370 other AI receptionists and answering services serve the same trades or any small business. Rosie alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

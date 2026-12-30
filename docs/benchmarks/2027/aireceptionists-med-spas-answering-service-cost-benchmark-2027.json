@@ -15,16 +15,16 @@
     ]
   },
   "phrase": "med spa answering service",
-  "generatedOn": "2026-12-29",
+  "generatedOn": "2026-12-30",
   "readSpan": {
     "first": "2026-11-30",
-    "last": "2026-12-29"
+    "last": "2026-12-30"
   },
   "minutesPerCall": 3,
   "clinic": true,
-  "baaCount": 66,
-  "servingCount": 189,
-  "namedCount": 48,
+  "baaCount": 68,
+  "servingCount": 231,
+  "namedCount": 49,
   "groups": [
     {
       "key": "ai",
@@ -32,7 +32,7 @@
       "short": "AI receptionist",
       "basis": "named",
       "count": 16,
-      "servingCount": 38,
+      "servingCount": 39,
       "namedCount": 16,
       "at": [
         {
@@ -120,8 +120,8 @@
       "label": "AI + human receptionist services",
       "short": "AI + human",
       "basis": "serving",
-      "count": 5,
-      "servingCount": 5,
+      "count": 6,
+      "servingCount": 6,
       "namedCount": 1,
       "at": [
         {
@@ -319,15 +319,9 @@
         {
           "calls": 300,
           "priced": 9,
-          "median": 295.5,
-          "perCall": 0.99,
+          "median": 299,
+          "perCall": 1,
           "lowest": [
-            {
-              "slug": "allo",
-              "name": "Allo AI Receptionist",
-              "usd": 140,
-              "plan": "AI Receptionist (add-on, per agent) with the $50 add-on"
-            },
             {
               "slug": "quo",
               "name": "Quo Sona",
@@ -335,25 +329,25 @@
               "plan": "Sona credits Tier 4"
             },
             {
-              "slug": "cloudtalk",
-              "name": "CloudTalk AI Receptionist",
-              "usd": 239,
-              "plan": "AI Receptionist: 1,000 minutes"
+              "slug": "zoom-ai-receptionist",
+              "name": "Zoom AI Receptionist",
+              "usd": 288,
+              "plan": "Receptionist for Zoom Phone (bundle add-on, per minute)"
+            },
+            {
+              "slug": "talkroute",
+              "name": "Talkroute AI Receptionist",
+              "usd": 295.5,
+              "plan": "AI Receptionist Scale"
             }
           ]
         },
         {
           "calls": 1000,
           "priced": 9,
-          "median": 918,
-          "perCall": 0.92,
+          "median": 885,
+          "perCall": 0.89,
           "lowest": [
-            {
-              "slug": "allo",
-              "name": "Allo AI Receptionist",
-              "usd": 140,
-              "plan": "AI Receptionist (add-on, per agent) with the $50 add-on"
-            },
             {
               "slug": "quo",
               "name": "Quo Sona",
@@ -365,6 +359,12 @@
               "name": "Mangomint Mira",
               "usd": 500,
               "plan": "Mira AI Receptionist, single location"
+            },
+            {
+              "slug": "talkroute",
+              "name": "Talkroute AI Receptionist",
+              "usd": 820.5,
+              "plan": "AI Receptionist Scale"
             }
           ]
         }
@@ -456,22 +456,6 @@
   "emergency": null,
   "cheapestNamed": [
     {
-      "slug": "allo",
-      "name": "Allo AI Receptionist",
-      "kind": "Phone system with AI add-on",
-      "namesTrade": true,
-      "cost": {
-        "100": 140,
-        "300": 140,
-        "1000": 140
-      },
-      "plan300": "AI Receptionist (add-on, per agent) with the $50 add-on",
-      "trial": "3 days free",
-      "books": true,
-      "liveTransfer": true,
-      "checked": "2026-12-23"
-    },
-    {
       "slug": "callagentai",
       "name": "Call Agent AI",
       "kind": "AI receptionist",
@@ -485,7 +469,7 @@
       "trial": "7 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-27"
+      "checked": "2026-12-30"
     },
     {
       "slug": "callpad",
@@ -501,7 +485,7 @@
       "trial": "30 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-27"
+      "checked": "2026-12-30"
     },
     {
       "slug": "my-ai-front-desk",
@@ -517,7 +501,7 @@
       "trial": "7 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-27"
+      "checked": "2026-12-30"
     },
     {
       "slug": "ask-benny",
@@ -549,7 +533,23 @@
       "trial": null,
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-27"
+      "checked": "2026-12-30"
+    },
+    {
+      "slug": "allo",
+      "name": "Allo AI Receptionist",
+      "kind": "Phone system with AI add-on",
+      "namesTrade": true,
+      "cost": {
+        "100": 215,
+        "300": 360,
+        "1000": 885
+      },
+      "plan300": "AI Scale (whole team) with the $50 add-on",
+      "trial": "3 days free",
+      "books": true,
+      "liveTransfer": true,
+      "checked": "2026-12-29"
     },
     {
       "slug": "seeb-ai",
@@ -565,7 +565,7 @@
       "trial": null,
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-27"
+      "checked": "2026-12-30"
     },
     {
       "slug": "aida",
@@ -581,7 +581,7 @@
       "trial": "30 days free",
       "books": true,
       "liveTransfer": null,
-      "checked": "2026-12-27"
+      "checked": "2026-12-30"
     },
     {
       "slug": "mangomint",
@@ -597,7 +597,7 @@
       "trial": null,
       "books": true,
       "liveTransfer": null,
-      "checked": "2026-12-27"
+      "checked": "2026-12-30"
     },
     {
       "slug": "callsetter-ai",
@@ -613,7 +613,7 @@
       "trial": null,
       "books": true,
       "liveTransfer": null,
-      "checked": "2026-12-27"
+      "checked": "2026-12-30"
     },
     {
       "slug": "agentzap",
@@ -629,7 +629,7 @@
       "trial": null,
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-27"
+      "checked": "2026-12-30"
     },
     {
       "slug": "medreception-ai",
@@ -645,7 +645,7 @@
       "trial": null,
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-27"
+      "checked": "2026-12-30"
     }
   ],
   "live": [
@@ -679,7 +679,7 @@
       "trial": null,
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-27"
+      "checked": "2026-12-30"
     },
     {
       "slug": "answering-service-care",
@@ -711,7 +711,7 @@
       "trial": "14 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-27"
+      "checked": "2026-12-30"
     },
     {
       "slug": "abby-connect",
@@ -727,7 +727,7 @@
       "trial": "14 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-27"
+      "checked": "2026-12-30"
     },
     {
       "slug": "patlive",
@@ -743,7 +743,7 @@
       "trial": "14 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-27"
+      "checked": "2026-12-30"
     },
     {
       "slug": "ruby",
@@ -759,7 +759,7 @@
       "trial": null,
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-27"
+      "checked": "2026-12-30"
     }
   ],
   "onRequest": [
@@ -767,6 +767,11 @@
       "slug": "answerfirst",
       "name": "AnswerFirst",
       "kind": "Live answering service"
+    },
+    {
+      "slug": "call-experts",
+      "name": "Call Experts",
+      "kind": "AI + human receptionists"
     },
     {
       "slug": "answernet",

@@ -1,6 +1,6 @@
 # How much does YourAtlas (Atlas) cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** YourAtlas (Atlas) is an AI receptionist. Its lowest published plan is $99 a month with 333 minutes. 300 calls a month of about 3 minutes each come to $499 a month on Atlas All-In Monthly. Read on youratlas.com, Dec 27, 2026.
+**Short answer.** YourAtlas (Atlas) is an AI receptionist. Its lowest published plan is $99 a month with 333 minutes. 300 calls a month of about 3 minutes each come to $499 a month on Atlas All-In Monthly. Read on youratlas.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -9,7 +9,7 @@
 | Atlas All-In Monthly | $499 | 50,000 credits per month and two phone numbers. Inbound calls use 30 credits per minute. | Not stated |
 | AI Sales Department (self-serve) | $99 | 333 minutes | Not stated |
 
-Prices read on [its own page](https://www.youratlas.com/all-in?plan=monthly), 2026-12-27.
+Prices read on [its own page](https://www.youratlas.com/all-in?plan=monthly), 2026-12-30.
 
 ## What a real month comes to
 
@@ -35,9 +35,17 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ## More about YourAtlas (Atlas)
 
+### What is YourAtlas (Atlas)?
+
+YourAtlas (Atlas) is an AI receptionist for home service firms that answers calls and books visits. Atlas answers calls around the clock, books appointments and follows up with callers. You can try a conversation with Emma in the live demo.
+
 ### How much does YourAtlas (Atlas) cost a year?
 
-YourAtlas (Atlas)'s lowest published plan, AI Sales Department (self-serve), is $99 a month, or $1,188 a year. For 300 calls a month of 3 minutes each, Atlas All-In Monthly costs $499 a month, or $5,988 for twelve months at the same usage. Prices from youratlas.com, read Dec 27, 2026. Renewal prices can change.
+YourAtlas (Atlas)'s lowest published plan, AI Sales Department (self-serve), is $99 a month, or $1,188 a year. For 300 calls a month of 3 minutes each, Atlas All-In Monthly costs $499 a month, or $5,988 for twelve months at the same usage. Prices from youratlas.com, read Dec 30, 2026. Renewal prices can change.
+
+### Is YourAtlas (Atlas) legit, and is it any good?
+
+It is based in New York, New York, US. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call. You cancel by email, at least 48 hours before your term ends.
 
 ### Can I cancel YourAtlas (Atlas)?
 
@@ -49,19 +57,19 @@ The Atlas team sets it up and connects it to your tools, so you need no develope
 
 ### Is YourAtlas (Atlas) cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of YourAtlas (Atlas) that costs least at that volume comes to $499 a month on its published prices. Of the 82 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 74 cost less (the lowest, Caddy, $19.99) and 8 cost more. Across every kind of product for the same trades, 110 of 129 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than YourAtlas (Atlas)](https://aireceptionists.cc/receptionists/youratlas/alternatives).
+At 300 calls a month of about 3 minutes, the plan of YourAtlas (Atlas) that costs least at that volume comes to $499 a month on its published prices. Of the 83 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 76 cost less (the lowest, Caddy, $19.99) and 7 cost more. Across every kind of product for the same trades, 115 of 141 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than YourAtlas (Atlas)](https://aireceptionists.cc/receptionists/youratlas/alternatives).
 
 ### Is YourAtlas (Atlas) or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, YourAtlas (Atlas) costs less: $499 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs YourAtlas (Atlas), side by side](https://aireceptionists.cc/compare/agentzap-vs-youratlas).
+At 300 calls a month of about 3 minutes, YourAtlas (Atlas) costs less: $499 a month against $632.50 for AgentZap, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [AgentZap vs YourAtlas (Atlas), side by side](https://aireceptionists.cc/compare/agentzap-vs-youratlas).
 
 ### Is YourAtlas (Atlas) or Aira cheaper?
 
-At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $499 for YourAtlas (Atlas), on their published prices (read Dec 27, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs YourAtlas (Atlas), side by side](https://aireceptionists.cc/compare/aira-vs-youratlas).
+At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $499 for YourAtlas (Atlas), on their published prices (read Dec 30, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs YourAtlas (Atlas), side by side](https://aireceptionists.cc/compare/aira-vs-youratlas).
 
 ### Does YourAtlas (Atlas) have a free trial?
 
-The pages of YourAtlas (Atlas) we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of YourAtlas (Atlas) we read do not mention a free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear YourAtlas (Atlas) before I buy?
 
@@ -81,7 +89,7 @@ YourAtlas (Atlas) names one trade on its own pages: home service businesses. It 
 
 ### What are the alternatives to YourAtlas (Atlas)?
 
-205 other AI receptionists and answering services serve the same trades or any small business. YourAtlas (Atlas) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+250 other AI receptionists and answering services serve the same trades or any small business. YourAtlas (Atlas) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

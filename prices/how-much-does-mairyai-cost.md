@@ -1,6 +1,6 @@
 # How much does MairyAI cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** MairyAI is an AI receptionist. Its lowest published plan is $199 a month with 500 minutes. An extra minute costs $0.45. 300 calls a month of about 3 minutes each come to $379 a month on Starter. Read on mairyai.com, Dec 27, 2026.
+**Short answer.** MairyAI is an AI receptionist. Its lowest published plan is $199 a month with 500 minutes. An extra minute costs $0.45. 300 calls a month of about 3 minutes each come to $379 a month on Starter. Read on mairyai.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Premium | $499 | 1,500 minutes | $0.40 a minute |
 | Pro | $1,499 | 5,000 minutes | $0.35 a minute |
 
-Prices read on [its own page](https://mairyai.com/pricing), 2026-12-27.
+Prices read on [its own page](https://mairyai.com/pricing), 2026-12-30.
 
 ## What a real month comes to
 
@@ -36,9 +36,21 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ## More about MairyAI
 
+### What is MairyAI?
+
+MairyAI is an AI receptionist that answers calls around the clock for home service and property firms. MairyAI is a turnkey 24/7 AI phone receptionist for home services, property management, real estate brokerages, and professional services. Every plan includes inbound answering, calendar appointment booking, call routing, callback requests, recordings and transcripts, and a 14-day free trial (50 minutes included, ends automatically unless continued), starting at $199/month for 500 minutes.
+
 ### How much does MairyAI cost a year?
 
-MairyAI's lowest published plan, Starter, is $199 a month, or $2,388 a year. For 300 calls a month of 3 minutes each, Starter costs $379 a month, or $4,548 for twelve months at the same usage. Prices from mairyai.com, read Dec 27, 2026. Renewal prices can change.
+MairyAI's lowest published plan, Starter, is $199 a month, or $2,388 a year. For 300 calls a month of 3 minutes each, Starter costs $379 a month, or $4,548 for twelve months at the same usage. Prices from mairyai.com, read Dec 30, 2026. Renewal prices can change.
+
+### Is MairyAI legit, and is it any good?
+
+It is based in Miami, Florida, US. It has 4.1 of 5 from 5 reviews on Trustpilot (Dec 30, 2026). You can try it for 14 days before you pay. You cancel from your dashboard at any time, with no minimum term and no setup fee.
+
+### What do customers say about MairyAI?
+
+It has 4.1 of 5 from 5 reviews on Trustpilot (Dec 30, 2026).
 
 ### Can I cancel MairyAI?
 
@@ -50,15 +62,15 @@ MairyAI says setup takes about 15 minutes: services, hours, calendar and a voice
 
 ### Is MairyAI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of MairyAI that costs least at that volume comes to $379 a month on its published prices. Of the 90 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 69 cost less (the lowest, Caddy, $19.99) and 21 cost more. Across every kind of product for the same trades, 104 of 140 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MairyAI](https://aireceptionists.cc/receptionists/mairyai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of MairyAI that costs least at that volume comes to $379 a month on its published prices. Of the 91 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 71 cost less (the lowest, Caddy, $19.99) and 20 cost more. Across every kind of product for the same trades, 108 of 152 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MairyAI](https://aireceptionists.cc/receptionists/mairyai/alternatives).
 
 ### Is MairyAI or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, MairyAI costs less: $379 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs MairyAI, side by side](https://aireceptionists.cc/compare/agentzap-vs-mairyai).
+At 300 calls a month of about 3 minutes, MairyAI costs less: $379 a month against $632.50 for AgentZap, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [AgentZap vs MairyAI, side by side](https://aireceptionists.cc/compare/agentzap-vs-mairyai).
 
 ### Is MairyAI or dolfyn cheaper?
 
-At 300 calls a month of about 3 minutes, dolfyn costs less: $179 a month against $379 for MairyAI, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [dolfyn vs MairyAI, side by side](https://aireceptionists.cc/compare/dolfyn-vs-mairyai).
+At 300 calls a month of about 3 minutes, dolfyn costs less: $179 a month against $379 for MairyAI, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [dolfyn vs MairyAI, side by side](https://aireceptionists.cc/compare/dolfyn-vs-mairyai).
 
 ### Does MairyAI have a promo code or discount?
 
@@ -66,7 +78,7 @@ MairyAI gives a new customer who signs up through our link 10% off your first 3 
 
 ### Does MairyAI have a free trial?
 
-Yes: MairyAI states a 14-day free trial, and its plans then start at $199 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+MairyAI states a 14-day free trial, and its plans then start at $199 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is MairyAI HIPAA compliant?
 
@@ -86,7 +98,7 @@ MairyAI names 11 trades on its own pages: HVAC contractors, plumbers, electricia
 
 ### What are the alternatives to MairyAI?
 
-225 other AI receptionists and answering services serve the same trades or any small business. MairyAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+271 other AI receptionists and answering services serve the same trades or any small business. MairyAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

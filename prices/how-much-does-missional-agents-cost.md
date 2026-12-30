@@ -1,6 +1,6 @@
 # How much does Missional Agents cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Missional Agents is an AI receptionist. Its lowest published plan is $249 a month with 150 minutes. Read on missionalagents.com, Dec 27, 2026.
+**Short answer.** Missional Agents is an AI receptionist. Its lowest published plan is $249 a month with 150 minutes. Read on missionalagents.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -9,7 +9,7 @@
 | Starter | $249 | 150 minutes | Not stated |
 | Growth | $699 | 700 minutes | Not stated |
 
-Prices read on [its own page](https://www.missionalagents.com/ai-receptionist-agent), 2026-12-27.
+Prices read on [its own page](https://www.missionalagents.com/ai-receptionist-agent), 2026-12-30.
 
 ## What a real month comes to
 
@@ -33,13 +33,17 @@ What 300 calls a month cost at Missional Agents cannot be worked out from its pa
 
 ## More about Missional Agents
 
+### What is Missional Agents?
+
+Missional Agents sells an AI receptionist that answers church phones at any hour. Missional Agents sells an AI receptionist for churches. It answers church phone calls at any hour, detects crisis calls and texts the on-duty pastor, routes benevolence and prayer requests, and transfers callers when appropriate.
+
 ### How much does Missional Agents cost a year?
 
-Missional Agents' lowest published plan, Starter, is $249 a month, or $2,988 a year. Prices from missionalagents.com, read Dec 27, 2026. Renewal prices can change.
+Missional Agents' lowest published plan, Starter, is $249 a month, or $2,988 a year. Prices from missionalagents.com, read Dec 30, 2026. Renewal prices can change.
 
 ### Does Missional Agents have a free trial?
 
-Yes: Missional Agents states a 14-day free trial, and its plans then start at $249 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Missional Agents states a 14-day free trial, and its plans then start at $249 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear Missional Agents before I buy?
 
@@ -55,7 +59,7 @@ Missional Agents names one trade on its own pages: churches.
 
 ### What are the alternatives to Missional Agents?
 
-181 other AI receptionists and answering services serve the same trades. Missional Agents alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+224 other AI receptionists and answering services serve the same trades. Missional Agents alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

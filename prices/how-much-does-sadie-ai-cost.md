@@ -1,6 +1,6 @@
 # How much does Sadie AI cost? Every published plan (December 2026)
 
-**Short answer.** Sadie AI is an AI receptionist. Its lowest published plan is $149 a month. Read on heysadie.ai, Dec 27, 2026.
+**Short answer.** Sadie AI is an AI receptionist. Its lowest published plan is $149 a month. Read on heysadie.ai, Dec 30, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Reserves | $349 | Reservation management (book, cancel, modify, confirm) | Not stated |
 | Orders | $349 | Take-away order handling | Not stated |
 
-Prices read on [its own page](https://www.heysadie.ai/pricing-restaurants), 2026-12-27.
+Prices read on [its own page](https://www.heysadie.ai/pricing-restaurants), 2026-12-30.
 
 ## Closest ones with a price you can work out
 
@@ -20,19 +20,27 @@ What 300 calls a month cost at Sadie AI cannot be worked out from its pages. The
 | --- | ---: | --- |
 | [Maple](https://aireceptionists.cc/receptionists/maple) | $150 | OpenTable |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $154 | None of the same |
+| [Dialora AI](https://aireceptionists.cc/receptionists/dialora) | $154 | None of the same |
 | [Aira](https://aireceptionists.cc/receptionists/aira) | $160 | None of the same |
-| [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | None of the same |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | OpenTable |
 
 ## More about Sadie AI
 
+### What is Sadie AI?
+
+Sadie AI is an AI voice that answers restaurant and hotel phones and handles reservations. Sadie is a voice AI host that answers phone calls for restaurants and hotels, takes and changes reservations, and takes takeaway orders on the higher plans. It sells to restaurant groups and venues that take bookings by phone, and it plugs into reservation and POS systems such as OpenTable and Libro.
+
 ### How much does Sadie AI cost a year?
 
-Sadie AI's lowest published plan, Answers, is $149 a month, or $1,788 a year. Prices from heysadie.ai, read Dec 27, 2026. Renewal prices can change.
+Sadie AI's lowest published plan, Answers, is $149 a month, or $1,788 a year. Prices from heysadie.ai, read Dec 30, 2026. Renewal prices can change.
+
+### Is Sadie AI legit, and is it any good?
+
+It is based in Dublin, Ireland. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
 
 ### Does Sadie AI have a free trial?
 
-The pages of Sadie AI we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Sadie AI we read do not mention a free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call Sadie AI's AI receptionist before I buy?
 
@@ -52,7 +60,7 @@ Sadie AI names 2 trades on its own pages: hotels and inns and restaurants.
 
 ### What are the alternatives to Sadie AI?
 
-202 other AI receptionists and answering services serve the same trades. Sadie AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+246 other AI receptionists and answering services serve the same trades. Sadie AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

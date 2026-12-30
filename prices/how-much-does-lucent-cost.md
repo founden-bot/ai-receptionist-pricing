@@ -8,17 +8,25 @@ What 300 calls a month cost at Lucent cannot be worked out from its pages. The 5
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | HubSpot, GoHighLevel |
 | [CallPad](https://aireceptionists.cc/receptionists/callpad) | $150 | Zenoti, Vagaro, Boulevard |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | HubSpot, Boulevard, Vagaro, GoHighLevel |
+| [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | Vagaro, Boulevard, HubSpot, GoHighLevel |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | HubSpot, GoHighLevel, Boulevard, Aesthetic Record |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Jane, Zenoti, Mangomint, HubSpot |
 
 ## More about Lucent
 
+### What is Lucent?
+
+Lucent is an AI receptionist that answers calls and messages for med spas in the US and Canada. Lucent is a done-for-you AI receptionist for US and Canadian med spas that answers calls, Instagram DMs and comments, Messenger, WhatsApp and texts around the clock from the clinic's own menu and prices, books routine consults into its booking platform and hands medical questions to staff; the same team can run the spa's Meta and Google ads.
+
+### Is Lucent legit, and is it any good?
+
+It is based in San Francisco, California, US. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Does Lucent have a free trial?
 
-The pages of Lucent we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Lucent we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Lucent HIPAA compliant?
 
@@ -38,7 +46,7 @@ Lucent names 2 trades on its own pages: medical practices and med spas.
 
 ### What are the alternatives to Lucent?
 
-225 other AI receptionists and answering services serve the same trades. Lucent alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+272 other AI receptionists and answering services serve the same trades. Lucent alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

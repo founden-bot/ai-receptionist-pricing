@@ -10,15 +10,23 @@ What 300 calls a month cost at ConverseNow cannot be worked out from its pages. 
 | --- | ---: | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | None of the same |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | None of the same |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | None of the same |
 | [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | None of the same |
 | [VirtualPBX](https://aireceptionists.cc/receptionists/virtualpbx) | $99 | None of the same |
+| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | None of the same |
 
 ## More about ConverseNow
 
+### What is ConverseNow?
+
+ConverseNow is an AI that takes phone orders for restaurant chains and franchises. ConverseNow is an AI voice order taker for restaurant chains and franchises, answering phone calls 24/7 to take pickup and delivery orders, with drive-thru and text ordering sold as separate products.
+
+### Is ConverseNow legit, and is it any good?
+
+ConverseNow was founded in 2018 in Austin, Texas, by Vinay Shukla and Rahul Aggarwal, who had earlier built and sold Endeavor Software Technologies. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Does ConverseNow have a free trial?
 
-The pages of ConverseNow we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of ConverseNow we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear ConverseNow before I buy?
 
@@ -34,7 +42,7 @@ ConverseNow names one trade on its own pages: restaurants.
 
 ### What are the alternatives to ConverseNow?
 
-197 other AI receptionists and answering services serve the same trades. ConverseNow alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+241 other AI receptionists and answering services serve the same trades. ConverseNow alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

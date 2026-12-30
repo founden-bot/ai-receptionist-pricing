@@ -9,9 +9,9 @@ An AI receptionist costs an electrical contractor from $20 a month (Caddy) for 3
 | 100 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $122 | 82 |
 | 200 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $199 | 81 |
 | 300 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $200 | 79 |
-| 500 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $317 | 74 |
-| 1,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $579 | 69 |
-| 2,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $1,164 | 68 |
+| 500 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $309 | 75 |
+| 1,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $566 | 70 |
+| 2,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $1,150 | 69 |
 
 A plan marked * prints no number of calls it stops at; its terms may still limit unusual use.
 
@@ -20,17 +20,17 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | The plan | Lowest at 300 calls | Lowest at 1,000 calls | To choose from |
 | --- | --- | --- | ---: |
 | Books the appointment | $20 (Caddy) | $40 (Clara) | 76 |
-| Puts urgent calls through to you | $40 (Answering Machine) | $40 (Answering Machine) | 75 |
-| Texts the caller | $39 (RingReady) | $39 (RingReady) | 72 |
+| Puts urgent calls through to you | $40 (Answering Machine) | $40 (Answering Machine) | 76 |
+| Texts the caller | $39 (RingReady) | $39 (RingReady) | 71 |
 | All three on one plan | $50 (SkipCalls) | $70 (Clara) | 65 |
-| Answers in Spanish | $39 (RingReady) | $39 (RingReady) | 52 |
-| Prints how much use is included | $20 (Caddy) | $49 (Jodie) | 71 |
+| Answers in Spanish | $39 (RingReady) | $39 (RingReady) | 53 |
+| Prints how much use is included | $20 (Caddy) | $49 (Jodie) | 72 |
 
 ## The software electricians use
 
 | Connects directly to | Lowest at 300 calls | Lowest at 1,000 calls | To choose from |
 | --- | --- | --- | ---: |
-| ServiceTitan | $39 (RingReady) | $39 (RingReady) | 10 |
+| ServiceTitan | $39 (RingReady) | $39 (RingReady) | 9 |
 | Housecall Pro | $50 (SkipCalls) | $200 (Futuro AI) | 17 |
 | Jobber | $39 (RingReady) | $39 (RingReady) | 19 |
 | Workiz | $149 (OnCrew) | $299 (NextPhone) | 7 |
@@ -47,10 +47,9 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | $40 | $40 | $40 |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | $49 | $49 | $49 |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $30 | $50 | $224 | $509 |
-| [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $69 | $69 | ask | ask |
+| [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $34 | $69 | $129 | $279 |
 | [Balaay](https://aireceptionists.cc/receptionists/balaay) | $37 | $79 | $129 | $229 |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $49 | $89 | $149 | $297 |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | $90 | $90 | $90 |
 | [EverAnswer](https://aireceptionists.cc/receptionists/everanswer) | $49 | $99 | $149 | $269 |
 | [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | $99 | $99 | $99 |
 | [SpeechSage](https://aireceptionists.cc/receptionists/speechsage) | $39 | $111 | $183 | $363 |
@@ -62,6 +61,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | $149 | $299 | ask |
 | [Virtual Reception](https://aireceptionists.cc/receptionists/virtual-reception-ai) | $149 | $149 | $299 | ask |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $64 | $154 | $244 | $469 |
+| [Dialora AI](https://aireceptionists.cc/receptionists/dialora) | $64 | $154 | $244 | $437 |
 | [Zeeg](https://aireceptionists.cc/receptionists/zeeg) | $72 | $157 | $239 | $484 |
 | [Aira](https://aireceptionists.cc/receptionists/aira) | $70 | $160 | $299 | $579 |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $70 | $160 | $299 | $579 |
@@ -92,8 +92,9 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [QuickVOC](https://aireceptionists.cc/receptionists/quickvoc) | $149 | $299 | $409 | $649 |
 | [VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet) | $99 | $299 | $599 | ask |
 | [Mitra](https://aireceptionists.cc/receptionists/mitra) | at most $90 | at most $300 | at most $300 | ask |
-| [Ringmere](https://aireceptionists.cc/receptionists/ringmere) | $111 | $303 | $495 | $916 |
+| [Ringmere](https://aireceptionists.cc/receptionists/ringmere) | $110 | $302 | $494 | $914 |
 | [Jobber Receptionist](https://aireceptionists.cc/receptionists/jobber-receptionist) | $148 | $306 | $464 | $499 |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $165 | $310 | $460 | $835 |
 | [iZee AI](https://aireceptionists.cc/receptionists/izee-ai) | $124 | $324 | $549 | $1,149 |
 | [Captivite](https://aireceptionists.cc/receptionists/captivite) | $159 | $339 | $449 | $674 |
 | [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $145 | $345 | $545 | $550 |
@@ -120,7 +121,6 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $237 | $633 | $899 | $1,949 |
 | [MapleVoice](https://aireceptionists.cc/receptionists/maplevoice) | $376 | $730 | $984 | $1,569 |
 | [Sameday AI](https://aireceptionists.cc/receptionists/sameday-ai) | $449 | at most $789 | ask | ask |
-| [Lace AI](https://aireceptionists.cc/receptionists/lace-ai) | $297 | $891 | $1,485 | $2,970 |
 | [InstantResponse.AI](https://aireceptionists.cc/receptionists/instantresponse-ai) | $396 | $990 | $1,584 | $3,069 |
 | [Trillet Juney](https://aireceptionists.cc/receptionists/trillet) | $99 | ask | ask | ask |
 | [Unmanually](https://aireceptionists.cc/receptionists/unmanually) | $399 | ask | ask | ask |
@@ -133,7 +133,7 @@ For 100 calls a month $20 (Caddy), for 300 calls a month $20 (Caddy), for 1,000 
 
 **Which AI receptionists connect to ServiceTitan, Housecall Pro or Jobber?**
 
-ServiceTitan: 10 with a published bill, from $39 (RingReady) for 300 calls. Housecall Pro: 17 with a published bill, from $50 (SkipCalls) for 300 calls. Jobber: 19 with a published bill, from $39 (RingReady) for 300 calls. Workiz: 7 with a published bill, from $149 (OnCrew) for 300 calls. FieldEdge: 3 with a published bill, from $149 (OnCrew) for 300 calls. Service Fusion: 5 with a published bill, from $149 (OnCrew) for 300 calls. Each price is for the plan that has the connection.
+ServiceTitan: 9 with a published bill, from $39 (RingReady) for 300 calls. Housecall Pro: 17 with a published bill, from $50 (SkipCalls) for 300 calls. Jobber: 19 with a published bill, from $39 (RingReady) for 300 calls. Workiz: 7 with a published bill, from $149 (OnCrew) for 300 calls. FieldEdge: 3 with a published bill, from $149 (OnCrew) for 300 calls. Service Fusion: 5 with a published bill, from $149 (OnCrew) for 300 calls. Each price is for the plan that has the connection.
 
 **Do I pay for every call or only for the missed ones?**
 
@@ -141,11 +141,11 @@ For the calls you forward. Set your phone to forward only when nobody answers an
 
 **What happens when a month is busier than the plan?**
 
-Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. 13 of the 82 priced here have no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
+Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. 12 of the 82 priced here have no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
 
 **Is an AI receptionist cheaper than an answering service?**
 
-Usually. Where people answer, 300 calls of 3 minutes start at $1,175 (Go Answer) a month across 9 services that do the whole job, against $200 for the middle AI receptionist here. A person is still the better choice where callers are upset or no two conversations are alike.
+Usually. Where people answer, 300 calls of 3 minutes start at $340 (Answering Specialists) a month across 12 services that do the whole job, against $200 for the middle AI receptionist here. A person is still the better choice where callers are upset or no two conversations are alike.
 
 ---
 

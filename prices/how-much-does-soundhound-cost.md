@@ -16,9 +16,17 @@ What 300 calls a month cost at SoundHound Smart Answering cannot be worked out f
 
 ## More about SoundHound Smart Answering
 
+### What is SoundHound Smart Answering?
+
+SoundHound Smart Answering is an AI that answers small businesses' calls and takes bookings. SoundHound's voice AI agent (Smart Answering, now sold as the OASYS Front Desk agent) answers a small business's or franchise's calls around the clock, takes orders and bookings, and texts callers links, but it is sold through a sales conversation with no published price.
+
+### Is SoundHound Smart Answering legit, and is it any good?
+
+It is based in Santa Clara, CA, US. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Does SoundHound Smart Answering have a free trial?
 
-The pages of SoundHound Smart Answering we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of SoundHound Smart Answering we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is SoundHound Smart Answering HIPAA compliant?
 
@@ -34,7 +42,7 @@ SoundHound Smart Answering names 3 trades on its own pages: medical practices, r
 
 ### What are the alternatives to SoundHound Smart Answering?
 
-237 other AI receptionists and answering services serve the same trades or any small business. SoundHound Smart Answering alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+285 other AI receptionists and answering services serve the same trades or any small business. SoundHound Smart Answering alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

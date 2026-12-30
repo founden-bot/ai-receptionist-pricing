@@ -26,7 +26,7 @@ Jede angefangene Minute zählt voll: 61 Sekunden kosten zwei Minuten. Eine Rufnu
 
 ## Was andere für dieselben Anrufe kosten
 
-Bei 300 Anrufen kosten 6 Anbieter weniger als EchoCall. Preise im Monat ohne MwSt., 2 Minuten je Anruf.
+Bei 300 Anrufen kosten 5 Anbieter weniger als EchoCall. Preise im Monat ohne MwSt., 2 Minuten je Anruf.
 
 | Anbieter | 100 Anrufe | 300 Anrufe | 500 Anrufe | Kostenlos testen |
 | --- | ---: | ---: | ---: | --- |
@@ -35,7 +35,6 @@ Bei 300 Anrufen kosten 6 Anbieter weniger als EchoCall. Preise im Monat ohne MwS
 | [Famulor](https://aireceptionists.cc/de/anbieter/famulor) | 30 € | 81 € | 129 € | 800 Credits zum Start, ohne Kreditkarte |
 | [IONOS](https://aireceptionists.cc/de/anbieter/ionos) | 58 € | 83 € | 83 € | 1 Monat kostenlos |
 | [Placetel AI](https://aireceptionists.cc/de/anbieter/placetel) | 88 € | 88 € | 158 € | 30 Tage mit 50 Freiminuten, ohne Zahlungsdaten |
-| Allo | 90 € | 90 € | 90 € | 3 Tage kostenlos |
 
 - **EchoCall passt, wenn** Sie nicht wissen, wie viele Anrufe kommen. In einem ruhigen Monat zahlen Sie wenig, in einem Monat ohne Anrufe nichts.
 - **Nehmen Sie einen anderen, wenn** Sie über 250 Anrufe im Monat haben. Ab dort ist ein fester Preis günstiger, und jede angefangene Minute zählt bei EchoCall als ganze.

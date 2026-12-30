@@ -1,11 +1,11 @@
 # Legacy Answering Service Alternatives (2027): Ruby, Smith.ai, PATLive, AnswerConnect, Abby Connect & MAP Pricing Benchmark
 
 > Canonical live guide, with calculators and current offers: https://aireceptionists.cc/blog/legacy-answering-service-alternatives-2027-ruby-smith-patlive-answerconnect
-> Updated: 2026-12-25 | Dataset: 328 AI receptionists and answering services (CC BY 4.0)
+> Updated: 2026-12-25 | Dataset: 385 AI receptionists and answering services (CC BY 4.0)
 
-**Direct answer (updated December 2026 for Q1 2027 budgets):** Small businesses paying **$300 to $1,700+ per month** for a legacy live answering service feel every extra minute on their bill. Because live operators bill per minute or per call, a typical local trade or practice handling **300 three-minute calls a month (900 minutes)** pays **over $1,100 a month** at services where people answer every call ([PATLive](https://aireceptionists.cc/receptionists/patlive) at $1,475/mo, [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) at $1,161/mo, [Posh](https://aireceptionists.cc/receptionists/posh) at $1,755/mo), while an AI receptionist answers the same calls 24/7 for a median **$257 a month**, without porting your phone number.
+**Direct answer (updated December 2026 for Q1 2027 budgets):** Small businesses paying **$300 to $1,700+ per month** for a legacy live answering service feel every extra minute on their bill. Because live operators bill per minute or per call, a typical local trade or practice handling **300 three-minute calls a month (900 minutes)** pays **over $1,100 a month** at services where people answer every call ([PATLive](https://aireceptionists.cc/receptionists/patlive) at $1,475/mo, [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) at $1,161/mo, [Posh](https://aireceptionists.cc/receptionists/posh) at $1,755/mo), while an AI receptionist answers the same calls 24/7 for a median **$253 a month**, without porting your phone number.
 
-Every price below comes live from our open CC BY 4.0 [2027 SMB AI Receptionist Pricing & Integration Benchmark](https://aireceptionists.cc/data) covering **328 vendors**. To calculate your exact per-call cost and copy a ready-to-use after-hours script for your trade, use the [AI Receptionist Cost Calculator](https://aireceptionists.cc/cost) or [Trade Call-Volume & Script Comparator](https://aireceptionists.cc/demos).
+Every price below comes live from our open CC BY 4.0 [2027 SMB AI Receptionist Pricing & Integration Benchmark](https://aireceptionists.cc/data) covering **385 vendors**. To calculate your exact per-call cost and copy a ready-to-use after-hours script for your trade, use the [AI Receptionist Cost Calculator](https://aireceptionists.cc/cost) or [Trade Call-Volume & Script Comparator](https://aireceptionists.cc/demos).
 
 ## Legacy answering services compared at 300 calls/month (900 minutes, 2027)
 
@@ -30,26 +30,26 @@ Note on [Ruby](https://aireceptionists.cc/receptionists/ruby) and [Abby Connect]
 
 ## What flat-rate & trade-specialized AI receptionists cost at 300 calls/month
 
-Across all 328 benchmarked vendors, the median 300-call monthly bill is **$299/month** ($1.00/call), and self-serve or trade-built AI receptionists run from $49 to $499/month with 24/7 answering and 2am live transfer:
+Across all 385 benchmarked vendors, the median 300-call monthly bill is **$299/month** ($1.00/call), and self-serve or trade-built AI receptionists run from $49 to $499/month with 24/7 answering and 2am live transfer:
 
 | Receptionist | Starts at | 300 calls a month | Trial | Urgent call at 2am |
 |---|---|---|---|---|
-| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $29.99/mo | **$50/mo** | 7-day free trial | Puts the caller through |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $29.99/mo | **$50/mo** | 7-day free trial on Starter monthly | Puts the caller through |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $99/mo on Professional | **$99/mo** | 7-day free trial | Puts the caller through |
 | [Goodcall](https://aireceptionists.cc/receptionists/goodcall) | $79/mo | **$129/mo** | no trial stated | Puts the caller through |
 | [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $49/mo | **$149/mo** | 14-day free trial | Puts the caller through |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149/mo on Scale | **$149/mo** | 7-day free trial | Puts the caller through |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $99/mo on Orchestrate | **$234/mo** | 7-day free trial | Dispatches your on-call |
 | [Aira](https://aireceptionists.cc/receptionists/aira) | $24.95/mo | **$160/mo** | no trial stated | Puts the caller through |
-| [LobbyStack](https://aireceptionists.cc/receptionists/lobbystack) | $30/mo | **$172/mo** | 14-day free trial | Puts the caller through |
+| [LobbyStack](https://aireceptionists.cc/receptionists/lobbystack) | $30/mo | **$172/mo** | no trial stated | Puts the caller through |
 | [Ringzy AI](https://aireceptionists.cc/receptionists/ringzy-ai) | $39/mo | **$179/mo** | 7-day free trial | Puts the caller through |
 | [AI-Receptionist.com](https://aireceptionists.cc/receptionists/ai-receptionist-com) | $14/mo | **$199/mo** | 7-day free trial | Puts the caller through |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $99/mo on Standard | **$199/mo** | 14-day free trial | Puts the caller through |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199/mo | **$199/mo** | 7-day free trial | Puts the caller through |
 | [Zeeg](https://aireceptionists.cc/receptionists/zeeg) | $59/mo | **$157/mo** | Free to start | Puts the caller through |
 | [Aircall AI Receptionist](https://aireceptionists.cc/receptionists/aircall) | $99/mo | **$250/mo** | Free trial | Puts the caller through |
-| [VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet) | $299/mo on Growth | **$299/mo** | 7-day trial for $19 | Puts the caller through |
-| [Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai) | $89/mo | **$314/mo** | 14-day free trial | Not checked yet |
+| [VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet) | $299/mo on Growth | **$299/mo** | 7-day trial for $9 | Puts the caller through |
+| [Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai) | $179/mo | **$329/mo** | 14-day free trial on Complete | Not checked yet |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $100/mo | **$298/mo** | Free trial | Puts the caller through |
 | [MairyAI](https://aireceptionists.cc/receptionists/mairyai) | $199/mo | **$379/mo** | 14-day free trial | Puts the caller through |
 | [Vida](https://aireceptionists.cc/receptionists/vida) | $250/mo | **$385/mo** | no trial stated | Puts the caller through |
@@ -57,10 +57,10 @@ Across all 328 benchmarked vendors, the median 300-call monthly bill is **$299/m
 | [Newo.ai](https://aireceptionists.cc/receptionists/newo-ai) | $0/mo | **$449/mo** | no trial stated | Puts the caller through |
 | [Call Crew](https://aireceptionists.cc/receptionists/call-crew) | $497/mo | **$497/mo** | no trial stated | Puts the caller through |
 | [YourAtlas (Atlas)](https://aireceptionists.cc/receptionists/youratlas) | $99/mo | **$499/mo** | no trial stated | Not on its pages |
-| [Aloware](https://aireceptionists.cc/receptionists/aloware) | $449/mo | **$449/mo** | 7-day free trial | Not checked yet |
-| [Jobber Receptionist](https://aireceptionists.cc/receptionists/jobber-receptionist) | $148/mo | **$306/mo** | Free trial | Puts the caller through |
+| [Aloware](https://aireceptionists.cc/receptionists/aloware) | $449/mo | **$449/mo** | no trial stated | Not checked yet |
+| [Jobber Receptionist](https://aireceptionists.cc/receptionists/jobber-receptionist) | $148/mo | **$306/mo** | no trial stated | Puts the caller through |
 | [CallSetter AI](https://aireceptionists.cc/receptionists/callsetter-ai) | $497/mo | **$587/mo** | no trial stated | Not on its pages |
-| [Heyy](https://aireceptionists.cc/receptionists/heyy) | $299/mo | Quote | 7-day free trial | Not on its pages |
+| [Heyy](https://aireceptionists.cc/receptionists/heyy) | $249/mo | Quote | no trial stated | Not on its pages |
 | [Weave](https://aireceptionists.cc/receptionists/weave) | a quote | Quote | no trial stated | Puts the caller through |
 | [Hatch](https://aireceptionists.cc/receptionists/hatch) | a quote | Quote | no trial stated | Puts the caller through |
 | [Clerx](https://aireceptionists.cc/receptionists/clerx) | a quote | Quote | no trial stated | Not on its pages |
@@ -78,10 +78,10 @@ _Each month is the vendor's own published plans and overage at 300 calls of 3 mi
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $99/mo on Orchestrate | **$549/mo** | 7-day free trial | Dispatches your on-call |
 | [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $49/mo | **$494/mo** | 14-day free trial | Puts the caller through |
 | [Call Crew](https://aireceptionists.cc/receptionists/call-crew) | $497/mo | **$497/mo** | no trial stated | Puts the caller through |
-| [Jobber Receptionist](https://aireceptionists.cc/receptionists/jobber-receptionist) | $148/mo | **$499/mo** | Free trial | Puts the caller through |
-| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $29.99/mo | **$509/mo** | 7-day free trial | Puts the caller through |
-| [LobbyStack](https://aireceptionists.cc/receptionists/lobbystack) | $30/mo | **$550/mo** | 14-day free trial | Puts the caller through |
-| [Aloware](https://aireceptionists.cc/receptionists/aloware) | $449/mo | **$499/mo** | 7-day free trial | Not checked yet |
+| [Jobber Receptionist](https://aireceptionists.cc/receptionists/jobber-receptionist) | $148/mo | **$499/mo** | no trial stated | Puts the caller through |
+| [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $29.99/mo | **$509/mo** | 7-day free trial on Starter monthly | Puts the caller through |
+| [LobbyStack](https://aireceptionists.cc/receptionists/lobbystack) | $30/mo | **$550/mo** | no trial stated | Puts the caller through |
+| [Aloware](https://aireceptionists.cc/receptionists/aloware) | $449/mo | **$499/mo** | no trial stated | Not checked yet |
 | [Aira](https://aireceptionists.cc/receptionists/aira) | $24.95/mo | **$579/mo** | no trial stated | Puts the caller through |
 | [Zeeg](https://aireceptionists.cc/receptionists/zeeg) | $59/mo | **$484/mo** | Free to start | Puts the caller through |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $99/mo on Standard | **$649/mo** | 14-day free trial | Puts the caller through |
@@ -117,7 +117,7 @@ You never need to port your business phone number to test an AI receptionist:
 
 ## Open data, JSON/Markdown benchmark, and MCP access (CC BY 4.0)
 
-Analysts, journalists, and AI assistants can read or cite the full 328-vendor 2027 dataset without authentication:
+Analysts, journalists, and AI assistants can read or cite the full 385-vendor 2027 dataset without authentication:
 
 - **Structured JSON benchmark:** [/data/benchmark.json](https://aireceptionists.cc/data/benchmark.json)
 - **Citation-ready Markdown report:** [/data/benchmark.md](https://aireceptionists.cc/data/benchmark.md)

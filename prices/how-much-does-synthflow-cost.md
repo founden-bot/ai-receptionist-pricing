@@ -17,16 +17,28 @@ What 300 calls a month cost at Synthflow cannot be worked out from its pages. Th
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Cal.com, Jobber, Housecall Pro |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Dentrix, athenahealth, Jobber, Follow Up Boss |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Housecall Pro, Jobber, Follow Up Boss |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Google Calendar, Cal.com, Housecall Pro, Zoho CRM |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $310 | Dentrix, athenahealth, Jobber, Follow Up Boss |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Google Calendar, Dentrix, athenahealth, Housecall Pro |
 
 ## More about Synthflow
 
+### What is Synthflow?
+
+Synthflow is a voice AI platform that handles phone calls for mid-size and large companies. Enterprise voice AI platform sold only as an annual contract, aimed at mid-market and enterprise call handling rather than a single small business.
+
+### Is Synthflow legit, and is it any good?
+
+Synthflow says it has raised $30 million, of which $20 million was led by Accel in 2025. It is based in Berlin, Germany. It has 4.1 of 5 from 215 Trustpilot reviews.
+
+### What do customers say about Synthflow?
+
+It has 4.1 of 5 from 215 reviews on Trustpilot (Dec 30, 2026).
+
 ### Does Synthflow have a free trial?
 
-Synthflow says it offers no free trial: "It has no free plan or trial". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Synthflow says it offers no free trial: "It has no free plan or trial". [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Synthflow HIPAA compliant?
 
@@ -46,7 +58,7 @@ Synthflow names 13 trades on its own pages: dental offices, medical practices, H
 
 ### What are the alternatives to Synthflow?
 
-293 other AI receptionists and answering services serve the same trades or any small business. Synthflow alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+346 other AI receptionists and answering services serve the same trades or any small business. Synthflow alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

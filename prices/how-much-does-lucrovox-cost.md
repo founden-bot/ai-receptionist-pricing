@@ -36,25 +36,33 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ## More about LucroVox
 
+### What is LucroVox?
+
+LucroVox is an AI that answers phones for roofers, plumbers, med spas and other local services. LucroVox is an AI phone receptionist for local service businesses (roofing, HVAC, plumbing, electrical and med spas) that answers 24/7, qualifies callers, books jobs into the calendar or field software and texts follow-ups, from $139 a month for up to 250 calls.
+
 ### How much does LucroVox cost a year?
 
 LucroVox's lowest published plan, Starter, is $139 a month, or $1,668 a year. For 300 calls a month of 3 minutes each, Professional costs $349 a month, or $4,188 for twelve months at the same usage. Prices from lucrovox.com, read Dec 27, 2026. Renewal prices can change.
 
+### Is LucroVox legit, and is it any good?
+
+It is based in Houston, US. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call. You can try it for 14 days before you pay.
+
 ### Is LucroVox cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of LucroVox that costs least at that volume comes to $349 a month on its published prices. Of the 91 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 64 cost less (the lowest, Caddy, $19.99) 1 the same, and 26 cost more. Across every kind of product for the same trades, 95 of 140 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than LucroVox](https://aireceptionists.cc/receptionists/lucrovox/alternatives).
+At 300 calls a month of about 3 minutes, the plan of LucroVox that costs least at that volume comes to $349 a month on its published prices. Of the 92 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 66 cost less (the lowest, Caddy, $19.99) 1 the same, and 25 cost more. Across every kind of product for the same trades, 99 of 152 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than LucroVox](https://aireceptionists.cc/receptionists/lucrovox/alternatives).
 
 ### Is LucroVox or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, LucroVox costs less: $349 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs LucroVox, side by side](https://aireceptionists.cc/compare/agentzap-vs-lucrovox).
+At 300 calls a month of about 3 minutes, LucroVox costs less: $349 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 30, 2026). At another volume the order can change. [AgentZap vs LucroVox, side by side](https://aireceptionists.cc/compare/agentzap-vs-lucrovox).
 
 ### Is LucroVox or Call Agent AI cheaper?
 
-At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $349 for LucroVox, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Call Agent AI vs LucroVox, side by side](https://aireceptionists.cc/compare/callagentai-vs-lucrovox).
+At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $349 for LucroVox, on their published prices (read Dec 27, 2026 and Dec 30, 2026). At another volume the order can change. [Call Agent AI vs LucroVox, side by side](https://aireceptionists.cc/compare/callagentai-vs-lucrovox).
 
 ### Does LucroVox have a free trial?
 
-Yes: LucroVox states a 14-day free trial, and its plans then start at $139 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+LucroVox states a 14-day free trial, and its plans then start at $139 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call LucroVox's AI receptionist before I buy?
 
@@ -78,7 +86,7 @@ LucroVox names 6 trades on its own pages: med spas, HVAC contractors, plumbers, 
 
 ### What are the alternatives to LucroVox?
 
-232 other AI receptionists and answering services serve the same trades or any small business. LucroVox alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+277 other AI receptionists and answering services serve the same trades or any small business. LucroVox alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

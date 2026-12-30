@@ -1,6 +1,6 @@
 # How much does Zanus AI cost? Every published plan (December 2026)
 
-**Short answer.** Zanus AI is an AI receptionist. Zanus AI answers calls, takes messages and books appointments. AI Phone starts at $99/mo for about 100 minutes. For 300 calls of 3 minutes each, 900 minutes use about 35,100 credits. Allow about $410/mo for calls alone ($99 plan plus $311 in extra credits). AI Phone can be bought separately. On Front Office plans, calls share credits with chat, email and other tasks. Read on zanusai.com, Dec 29, 2026.
+**Short answer.** Zanus AI is an AI receptionist. Zanus AI costs from $99 a month for about 100 minutes, on its AI Phone plan. For 300 calls of 3 minutes each, 900 minutes use about 35,100 credits. Allow about $410/mo for calls alone ($99 plan plus $311 in extra credits). AI Phone can be bought separately. On Front Office plans, calls share credits with chat, email and other tasks. Read on zanusai.com, Dec 29, 2026.
 
 ## Every plan
 
@@ -28,9 +28,17 @@ What 300 calls a month cost at Zanus AI cannot be worked out from its pages. The
 
 ## More about Zanus AI
 
+### What is Zanus AI?
+
+Zanus AI sells AI software that answers business calls, takes messages and books appointments. Zanus AI sells software that answers calls, takes messages and books appointments using information you provide. You can forward an existing line to AI Phone. Its Front Office bundles also answer website chats, email and web forms.
+
 ### How much does Zanus AI cost a year?
 
 Zanus AI's lowest published plan, AI Phone, is $99 a month, or $1,188 a year. With annual billing it is $90.75 a month, or $1,089 a year. Prices from zanusai.com, read Dec 29, 2026. Renewal prices can change.
+
+### Is Zanus AI legit, and is it any good?
+
+Zanus AI Corporation is a private American company in Pompano Beach, Florida. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call. You can try it for 7 days before you pay. Fees are not refunded, and that includes the rest of a year paid up front.
 
 ### Can I cancel Zanus AI?
 
@@ -42,7 +50,7 @@ Zanus says it is running within days: you add a line to your site, forward your 
 
 ### Does Zanus AI have a free trial?
 
-Zanus AI states a 7-day free trial with no card needed, and its plans then start at $99 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
+Zanus AI states a 7-day free trial with no card needed, and its plans then start at $99 a month. [Every AI receptionist you can start without a card](https://aireceptionists.cc/free-trial/no-credit-card).
 
 ### Is Zanus AI HIPAA compliant?
 
@@ -58,7 +66,7 @@ Zanus AI names 17 trades on its own pages: medical practices, home service busin
 
 ### What are the alternatives to Zanus AI?
 
-282 other AI receptionists and answering services serve the same trades or any small business. Zanus AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+335 other AI receptionists and answering services serve the same trades or any small business. Zanus AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

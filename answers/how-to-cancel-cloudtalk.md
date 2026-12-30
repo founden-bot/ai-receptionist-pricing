@@ -12,7 +12,7 @@
 
 In its own words: "Depending on your plan, you may be prompted to book an offboarding call before your cancellation can proceed. The offboarding call is a required step, but it does not cancel your account on its own." ([source](https://help.cloudtalk.io/en/articles/5591721-how-to-change-or-cancel-your-subscription), read December 23, 2026).
 
-If you leave for the price: 300 calls a month cost $239 at CloudTalk AI Receptionist. What the same month costs elsewhere, with no contract, starts at [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40).
+If you leave for the price: 300 calls a month cost $299 at CloudTalk AI Receptionist. What the same month costs elsewhere, with no contract, starts at [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40).
 
 The steps with the way to switch: [aireceptionists.cc/receptionists/cloudtalk/cancel](https://aireceptionists.cc/receptionists/cloudtalk/cancel).
 

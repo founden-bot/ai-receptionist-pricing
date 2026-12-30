@@ -18,17 +18,29 @@ What 300 calls a month cost at Thoughtly cannot be worked out from its pages. Th
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Calendly, Cal.com, HubSpot, Salesforce |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Calendly, Acuity Scheduling, HubSpot, GoHighLevel |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | HubSpot, Mindbody, Calendly, Cal.com |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $310 | Calendly, Cal.com, HubSpot, Salesforce |
 | [Aloware](https://aireceptionists.cc/receptionists/aloware) | $449 | HubSpot, Salesforce, Pipedrive, GoHighLevel |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Calendly, Mindbody, Cal.com, Acuity Scheduling |
 
 ## More about Thoughtly
 
+### What is Thoughtly?
+
+Thoughtly sells AI voice agents that follow up leads for sales teams and home services companies. Thoughtly sells AI voice agents, SMS and email follow-up for sales and revenue teams, and home services companies that want every inbound lead called. Its plans are priced by sales conversation, not on the public pages, and it names CRMs and schedulers it connects to.
+
+### Is Thoughtly legit, and is it any good?
+
+It is based in New York, United States. It has 4.6 of 5 from 47 G2 reviews.
+
+### What do customers say about Thoughtly?
+
+It has 4.6 of 5 from 47 reviews on G2 and 4.0 of 5 from 7 reviews on Trustpilot (Dec 30, 2026).
+
 ### Does Thoughtly have a free trial?
 
-The pages of Thoughtly we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Thoughtly we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Thoughtly HIPAA compliant?
 
@@ -44,7 +56,7 @@ Thoughtly names one trade on its own pages: home service businesses. It also sel
 
 ### What are the alternatives to Thoughtly?
 
-205 other AI receptionists and answering services serve the same trades or any small business. Thoughtly alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+250 other AI receptionists and answering services serve the same trades or any small business. Thoughtly alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

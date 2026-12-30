@@ -16,13 +16,21 @@ What 300 calls a month cost at Numa cannot be worked out from its pages. The 5 t
 
 ## More about Numa
 
+### What is Numa?
+
+Numa is software for car dealerships whose AI answers calls and books service visits. An AI operating system for car dealerships whose Operator agent answers dealership calls, books service appointments into the scheduler, and writes call activity back to the CRM.
+
+### Is Numa legit, and is it any good?
+
+It is based in Oakland, United States. Its app has 4.0 of 5 from 21 ratings on Apple's App Store.
+
 ### What do customers say about Numa?
 
-Its app has 4.0 of 5 from 21 ratings on Apple's App Store. The reviews are of the whole app, not of its AI receptionist alone.
+Its app has 4.0 of 5 from 21 ratings on Apple's App Store. The app's reviews are of the whole app, not of its AI receptionist alone.
 
 ### Does Numa have a free trial?
 
-The pages of Numa we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Numa we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Numa HIPAA compliant?
 
@@ -38,7 +46,7 @@ Numa names one trade on its own pages: car dealerships.
 
 ### What are the alternatives to Numa?
 
-186 other AI receptionists and answering services serve the same trades. Numa alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+229 other AI receptionists and answering services serve the same trades. Numa alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -1,6 +1,6 @@
 # How much does OrangeChat cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** OrangeChat is an AI receptionist. Its lowest published plan is $49 a month with 250 minutes. An extra minute costs $0.50. 300 calls a month of about 3 minutes each come to $149 a month on Growth. Read on orangechat.ai, Dec 27, 2026. On our identical test call it scored 95 of 100.
+**Short answer.** OrangeChat is an AI receptionist. Its lowest published plan is $49 a month with 250 minutes. An extra minute costs $0.50. 300 calls a month of about 3 minutes each come to $149 a month on Growth. Read on orangechat.ai, Dec 30, 2026. On our identical test call it scored 95 of 100.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Growth | $149 | 1,100 minutes | $0.50 a minute |
 | Pro | $299 | 2,300 minutes | $0.50 a minute |
 
-Prices read on [its own page](https://orangechat.ai/pricing), 2026-12-27.
+Prices read on [its own page](https://orangechat.ai/pricing), 2026-12-30.
 
 ## What a real month comes to
 
@@ -37,14 +37,22 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | Google Calendar |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar |
 | [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | Google Calendar |
+| [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | None of the same |
 
 ## More about OrangeChat
 
+### What is OrangeChat?
+
+OrangeChat is an AI receptionist that answers phone calls and books appointments for service businesses. OrangeChat is a 24/7 AI phone receptionist and unified inbox for service businesses. Plans start at $49/month for 250 voice minutes with a 14-day free trial, appointment booking, call transfers, spam filtering, recordings and transcripts, plus English and Chinese bilingual answering and Google Calendar booking on Growth ($149/month) and Pro ($299/month).
+
 ### How much does OrangeChat cost a year?
 
-OrangeChat's lowest published plan, Starter, is $49 a month, or $588 a year. For 300 calls a month of 3 minutes each, Growth costs $149 a month, or $1,788 for twelve months at the same usage. Prices from orangechat.ai, read Dec 27, 2026. Renewal prices can change.
+OrangeChat's lowest published plan, Starter, is $49 a month, or $588 a year. For 300 calls a month of 3 minutes each, Growth costs $149 a month, or $1,788 for twelve months at the same usage. Prices from orangechat.ai, read Dec 30, 2026. Renewal prices can change.
+
+### Is OrangeChat legit, and is it any good?
+
+It is based in British Columbia, Canada, CA. On our own test calls its receptionist scored 95 of 100. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. You can try it for 14 days before you pay. You cancel in your account settings, and the service runs until the end of the billing period. [How each receptionist did on the same calls](https://aireceptionists.cc/call-test).
 
 ### Can I cancel OrangeChat?
 
@@ -52,15 +60,15 @@ You cancel in your account settings, and the service runs until the end of the b
 
 ### Is OrangeChat cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of OrangeChat that costs least at that volume comes to $149 a month on its published prices. Of the 94 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 17 cost less (the lowest, Caddy, $19.99) 4 the same, and 73 cost more. Across every kind of product for the same trades, 32 of 143 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than OrangeChat](https://aireceptionists.cc/receptionists/orangechat/alternatives).
+At 300 calls a month of about 3 minutes, the plan of OrangeChat that costs least at that volume comes to $149 a month on its published prices. Of the 95 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 17 cost less (the lowest, Caddy, $19.99) 4 the same, and 74 cost more. Across every kind of product for the same trades, 32 of 155 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than OrangeChat](https://aireceptionists.cc/receptionists/orangechat/alternatives).
 
 ### Is OrangeChat or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, OrangeChat costs less: $149 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs OrangeChat, side by side](https://aireceptionists.cc/compare/agentzap-vs-orangechat).
+At 300 calls a month of about 3 minutes, OrangeChat costs less: $149 a month against $632.50 for AgentZap, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [AgentZap vs OrangeChat, side by side](https://aireceptionists.cc/compare/agentzap-vs-orangechat).
 
 ### Is OrangeChat or Call Agent AI cheaper?
 
-At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $149 for OrangeChat, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Call Agent AI vs OrangeChat, side by side](https://aireceptionists.cc/compare/callagentai-vs-orangechat).
+At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $149 for OrangeChat, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [Call Agent AI vs OrangeChat, side by side](https://aireceptionists.cc/compare/callagentai-vs-orangechat).
 
 ### Does OrangeChat have a promo code or discount?
 
@@ -68,7 +76,7 @@ OrangeChat gives a new customer 30% off your first payment with code CHRISTIE, a
 
 ### Does OrangeChat have a free trial?
 
-Yes: OrangeChat states a 14-day free trial, and its plans then start at $49 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+OrangeChat states a 14-day free trial, and its plans then start at $49 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call OrangeChat's AI receptionist before I buy?
 
@@ -92,7 +100,7 @@ OrangeChat names 6 trades on its own pages: dental offices, medical practices, H
 
 ### What are the alternatives to OrangeChat?
 
-257 other AI receptionists and answering services serve the same trades or any small business. OrangeChat alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+307 other AI receptionists and answering services serve the same trades or any small business. OrangeChat alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

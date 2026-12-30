@@ -1,6 +1,6 @@
 # How much does CallFluent AI cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** CallFluent AI is an AI receptionist. Its lowest published plan is $37 a month with 100 minutes. An extra minute costs $0.37. 300 calls a month of about 3 minutes each come to $121 a month on Business before extras. Billed on top: It connects to a Twilio number of your own, which Twilio bills separately. Read on callfluent.com, Dec 27, 2026.
+**Short answer.** CallFluent AI is an AI receptionist. Its lowest published plan is $37 a month with 100 minutes. An extra minute costs $0.37. 300 calls a month of about 3 minutes each come to $121 a month on Business before extras. Billed on top: It connects to a Twilio number of your own, which Twilio bills separately. Read on callfluent.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Business | $67 | 360 minutes | $0.10 a minute |
 | Agency | $127 | 1,600 minutes | $0.069 a minute |
 
-Prices read on [its own page](https://callfluent.com/), 2026-12-27.
+Prices read on [its own page](https://callfluent.com/), 2026-12-30.
 
 ## What a real month comes to
 
@@ -28,33 +28,45 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
+| [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | GoHighLevel, Google Calendar |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, GoHighLevel |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | Google Calendar, GoHighLevel |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, GoHighLevel |
 | [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | Google Calendar |
 
 ## More about CallFluent AI
 
+### What is CallFluent AI?
+
+CallFluent AI is a no-code tool for building AI agents that answer and make business calls. CallFluent AI is a no-code builder for AI voice agents that answer inbound calls and make outbound ones for service businesses and agencies. Monthly plans sit on a discounted launch price, and calls run on a Twilio number the customer connects. A white-label version is sold to agencies.
+
 ### How much does CallFluent AI cost a year?
 
-CallFluent AI's lowest published plan, Starter, is $37 a month, or $444 a year. With annual billing it is $29.58 a month, or $354.96 a year. For 300 calls a month of 3 minutes each, Business costs $121 a month, or $1,452 for twelve months at the same usage before extras. Prices from callfluent.com, read Dec 27, 2026. Renewal prices can change.
+CallFluent AI's lowest published plan, Starter, is $37 a month, or $444 a year. With annual billing it is $29.58 a month, or $354.96 a year. For 300 calls a month of 3 minutes each, Business costs $121 a month, or $1,452 for twelve months at the same usage before extras. Prices from callfluent.com, read Dec 30, 2026. Renewal prices can change.
+
+### Is CallFluent AI legit, and is it any good?
+
+It has 2.9 of 5 from 17 Trustpilot reviews.
+
+### What do customers say about CallFluent AI?
+
+It has 2.9 of 5 from 17 reviews on Trustpilot (Dec 30, 2026).
 
 ### Is CallFluent AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of CallFluent AI that costs least at that volume comes to $121 a month on its published prices. Of the 96 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 12 cost less (the lowest, Caddy, $19.99) and 84 cost more. Across every kind of product for the same trades, 19 of 144 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CallFluent AI](https://aireceptionists.cc/receptionists/callfluent-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of CallFluent AI that costs least at that volume comes to $121 a month on its published prices. Of the 97 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 12 cost less (the lowest, Caddy, $19.99) and 85 cost more. Across every kind of product for the same trades, 19 of 156 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CallFluent AI](https://aireceptionists.cc/receptionists/callfluent-ai/alternatives).
 
 ### Is CallFluent AI or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, CallFluent AI costs less: $121 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs CallFluent AI, side by side](https://aireceptionists.cc/compare/agentzap-vs-callfluent-ai).
+At 300 calls a month of about 3 minutes, CallFluent AI costs less: $121 a month against $632.50 for AgentZap, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [AgentZap vs CallFluent AI, side by side](https://aireceptionists.cc/compare/agentzap-vs-callfluent-ai).
 
 ### Is CallFluent AI or Aira cheaper?
 
-At 300 calls a month of about 3 minutes, CallFluent AI costs less: $121 a month against $159.95 for Aira, on their published prices (read Dec 27, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs CallFluent AI, side by side](https://aireceptionists.cc/compare/aira-vs-callfluent-ai).
+At 300 calls a month of about 3 minutes, CallFluent AI costs less: $121 a month against $159.95 for Aira, on their published prices (read Dec 30, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs CallFluent AI, side by side](https://aireceptionists.cc/compare/aira-vs-callfluent-ai).
 
 ### Does CallFluent AI have a free trial?
 
-The pages of CallFluent AI we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of CallFluent AI we read do not mention a free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call CallFluent AI's AI receptionist before I buy?
 
@@ -74,7 +86,7 @@ CallFluent AI names 4 trades on its own pages: dental offices, home service busi
 
 ### What are the alternatives to CallFluent AI?
 
-249 other AI receptionists and answering services serve the same trades or any small business. CallFluent AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+297 other AI receptionists and answering services serve the same trades or any small business. CallFluent AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

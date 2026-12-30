@@ -26,13 +26,25 @@ What 300 calls a month cost at Hatch cannot be worked out from its pages. The 5 
 
 ## More about Hatch
 
+### What is Hatch?
+
+Hatch is an AI platform that handles calls, texts and emails and books jobs for trade businesses. AI communications platform for the trades (voice CSR, texting, email, campaigns) that books jobs into ServiceTitan and other CRMs, priced by quote as a platform fee plus usage.
+
+### Is Hatch legit, and is it any good?
+
+It has 3.4 of 5 from 43 Capterra reviews of Hatch. Fees are due when the invoice comes, and cannot be cancelled or refunded.
+
+### What do customers say about Hatch?
+
+It has 3.4 of 5 from 43 reviews on Capterra (Dec 30, 2026). They are about all of Hatch, not its AI receptionist alone.
+
 ### Can I cancel Hatch?
 
 Fees are due when the invoice comes, and cannot be cancelled or refunded. You can end the agreement early only when Hatch seriously breaks it and does not put that right within 30 days.
 
 ### Does Hatch have a free trial?
 
-The pages of Hatch we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Hatch we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call Hatch's AI receptionist before I buy?
 
@@ -56,7 +68,7 @@ Hatch names 8 trades on its own pages: HVAC contractors, roofers, home service b
 
 ### What are the alternatives to Hatch?
 
-213 other AI receptionists and answering services serve the same trades. Hatch alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+258 other AI receptionists and answering services serve the same trades. Hatch alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -16,9 +16,17 @@ What 300 calls a month cost at LumiTalk cannot be worked out from its pages. The
 
 ## More about LumiTalk
 
+### What is LumiTalk?
+
+LumiTalk is an AI receptionist that answers calls and books for dental, legal and home service firms. LumiTalk (a product of LuminousTec LLC) is an omnichannel AI customer-conversation platform (voice, chat, SMS, email, avatar) whose AI receptionist product answers calls and books into dental, home-services, legal and other practice systems; pricing is scoped per customer.
+
+### Is LumiTalk legit, and is it any good?
+
+It is based in Irvine, CA, United States. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call. You can try it for 14 days before you pay.
+
 ### Does LumiTalk have a free trial?
 
-Yes: LumiTalk states a 14-day free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+LumiTalk states a 14-day free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call LumiTalk's AI receptionist before I buy?
 
@@ -38,7 +46,7 @@ LumiTalk names 18 trades on its own pages: dental offices, HVAC contractors, plu
 
 ### What are the alternatives to LumiTalk?
 
-268 other AI receptionists and answering services serve the same trades or any small business. LumiTalk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+319 other AI receptionists and answering services serve the same trades or any small business. LumiTalk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

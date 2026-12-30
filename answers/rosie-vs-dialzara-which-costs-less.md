@@ -13,7 +13,7 @@ How the month of 300 calls comes about:
 - **Rosie:** Scale: $149 a month (1,000 minutes included).
 - **Dialzara:** Business Elite: $349 a month (1,000 minutes included).
 
-Calls of 3 minutes, on the cheapest plan for the month, without tax and setup fees. Rosie's pages were read December 27, 2026, Dialzara's December 27, 2026.
+Calls of 3 minutes, on the cheapest plan for the month, without tax and setup fees. Rosie's pages were read December 30, 2026, Dialzara's December 30, 2026.
 
 ## What else differs
 

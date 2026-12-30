@@ -13,12 +13,12 @@ The 10 that connect directly to the most of the same software as Upfirst.
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | $49 | $49 | Google Calendar, Microsoft Outlook, Zapier |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $30 | $50 | $281 | Google Calendar, Microsoft Outlook, Calendly, Zapier |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $49 | $89 | $179 | Google Calendar, Zapier, Make |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | $90 | $90 | Clio, Google Calendar, Microsoft Outlook, Calendly |
 | [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) | $69 | $99 | $99 | Google Calendar, Microsoft Outlook, Calendly |
 | [SpeechSage](https://aireceptionists.cc/receptionists/speechsage) | $39 | $111 | $219 | Google Calendar, Microsoft Outlook, Calendly |
 | [800.com](https://aireceptionists.cc/receptionists/800-com) | $89 | $149 | $629 | Google Calendar, Calendly, Microsoft Outlook, Zapier |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | $149 | $299 | Google Calendar, Calendly, Acuity Scheduling, Zapier |
 | [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $74 | $149 | $349 | Google Calendar, Zapier, Microsoft Outlook |
+| [CallPad](https://aireceptionists.cc/receptionists/callpad) | $150 | $150 | $150 | Square Appointments, Google Calendar, Acuity Scheduling |
 
 A bill is the plan plus the extra minutes or calls it would charge, at 3 minutes a call, on the cheapest plan for that month. Taxes and setup fees are not in it. Nobody pays for a place: the order is the bill.
 

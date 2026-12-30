@@ -26,7 +26,7 @@ Die günstigsten in unserem Vergleich. Preise im Monat ohne MwSt., 2 Minuten je 
 | [Famulor](https://aireceptionists.cc/de/anbieter/famulor) | 30 € | 81 € | 129 € | 800 Credits zum Start, ohne Kreditkarte |
 | [IONOS](https://aireceptionists.cc/de/anbieter/ionos) | 58 € | 83 € | 83 € | 1 Monat kostenlos |
 | [Placetel AI](https://aireceptionists.cc/de/anbieter/placetel) | 88 € | 88 € | 158 € | 30 Tage mit 50 Freiminuten, ohne Zahlungsdaten |
-| Allo | 90 € | 90 € | 90 € | 3 Tage kostenlos |
+| [EchoCall](https://aireceptionists.cc/de/anbieter/echocall) | 36 € | 108 € | 180 € | 30 Minuten, 14 Tage gültig, ohne Kreditkarte |
 
 - **fonio über die Telekom passt, wenn** Sie Geschäftskunde der Telekom sind, bis zu 1.000 Minuten im Monat brauchen und sich für ein Jahr festlegen. Im ersten Jahr kostet der Tarif die Hälfte.
 - **Nehmen Sie einen anderen, wenn** Sie weniger als etwa 100 Anrufe im Monat haben, zwei Anrufe zugleich annehmen müssen oder keinen Jahrestarif wollen. Bei 100 Anrufen rechnen Anbieter nach Minuten schon ab 30 € ab.

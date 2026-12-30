@@ -21,20 +21,28 @@ What 300 calls a month cost at Boulevard AI Receptionist cannot be worked out fr
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Apple Calendar, Zapier |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, QuickBooks |
+| [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Google Calendar, Zapier |
 | [Voka AI](https://aireceptionists.cc/receptionists/voka-ai) | $203 | Google Calendar, Zapier |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | Google Calendar, Zapier |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Google Calendar, Apple Calendar, Zapier |
 
 ## More about Boulevard AI Receptionist
 
+### What is Boulevard AI Receptionist?
+
+Boulevard AI Receptionist is a paid AI add-on to booking software for salons, spas and barbers. Booking, payments and client-management software for salons, spas, med spas and barbers, with an AI receptionist (Beau) sold as a paid add-on.
+
 ### Does Boulevard have an AI receptionist?
 
 Yes: Beau. Beau answers the number your clients already call, books them over the phone and takes a message after hours. Price: $149 a month per location with 100 minutes, then $0.50 a minute. [The same answer for 151 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
+### Is Boulevard AI Receptionist legit, and is it any good?
+
+It has existed since 2016, and was made after months of talks with salon managers. It has 4.6 of 5 from 405 Capterra reviews of Boulevard. Its app has 4.6 of 5 from 603 ratings on Apple's App Store.
+
 ### What do customers say about Boulevard AI Receptionist?
 
-Its app has 4.6 of 5 from 603 ratings on Apple's App Store. Of the 14 written App Store reviews we read (Jan 2025 to Nov 2026), the complaints that come back: app glitches, fails to load or locks users out (9); support is hard to reach or slow to respond (4); features such as reports or booking limits are missing (3). The reviews are of the whole app, not of its AI receptionist alone.
+It has 4.6 of 5 from 405 reviews on Capterra, 4.5 of 5 from 148 reviews on G2 and 2.2 of 5 from 10 reviews on Trustpilot (Dec 30, 2026). They are about all of Boulevard, not its AI receptionist alone. Its app has 4.6 of 5 from 603 ratings on Apple's App Store. Of the 14 written App Store reviews we read (Jan 2025 to Nov 2026), the complaints that come back: app glitches, fails to load or locks users out (9); support is hard to reach or slow to respond (4); features such as reports or booking limits are missing (3). The app's reviews are of the whole app, not of its AI receptionist alone.
 
 ### How long does Boulevard AI Receptionist take to set up?
 
@@ -42,7 +50,7 @@ Boulevard says setup takes three to four weeks and about 15 hours of one person'
 
 ### Does Boulevard AI Receptionist have a free trial?
 
-The pages of Boulevard AI Receptionist we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Boulevard AI Receptionist we read do not mention a free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Boulevard AI Receptionist HIPAA compliant?
 
@@ -58,7 +66,7 @@ Boulevard AI Receptionist names 3 trades on its own pages: med spas, salons and 
 
 ### What are the alternatives to Boulevard AI Receptionist?
 
-209 other AI receptionists and answering services serve the same trades. Boulevard AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+252 other AI receptionists and answering services serve the same trades. Boulevard AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

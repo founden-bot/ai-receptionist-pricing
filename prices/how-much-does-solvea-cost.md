@@ -16,17 +16,25 @@ What 300 calls a month cost at Solvea cannot be worked out from its pages. The 5
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, HubSpot, Zendesk, Google Sheets |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Zendesk, Slack, Google Sheets |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $310 | Google Calendar, HubSpot, Zendesk, Google Sheets |
 | [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $409 | Google Calendar, HubSpot, Slack, Google Sheets |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | HubSpot, Google Calendar, Zendesk, Slack |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Google Calendar, HubSpot, Zendesk, Slack |
 
 ## More about Solvea
 
+### What is Solvea?
+
+Solvea is customer service software for online sellers, with AI answering for missed calls. Solvea (VOC AI Inc.) is mainly an AI customer-service agent and helpdesk platform for e-commerce and global brands, with a business-phone app and AI answering for missed or after-hours calls for small teams; it is not a dedicated phone-receptionist product.
+
+### Is Solvea legit, and is it any good?
+
+It is based in San Jose, CA, United States. We hold no customer reviews of it, so ask it for two customers in your own trade you can call. You can try it for 7 days before you pay.
+
 ### Does Solvea have a free trial?
 
-Yes: Solvea states a 7-day free trial with no card needed. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Solvea states a 7-day free trial with no card needed. [Every AI receptionist you can start without a card](https://aireceptionists.cc/free-trial/no-credit-card).
 
 ### Can I hear Solvea before I buy?
 
@@ -46,7 +54,7 @@ Solvea names 7 trades on its own pages: dental offices, medical practices, HVAC 
 
 ### What are the alternatives to Solvea?
 
-273 other AI receptionists and answering services serve the same trades or any small business. Solvea alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+326 other AI receptionists and answering services serve the same trades or any small business. Solvea alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

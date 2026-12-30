@@ -1,6 +1,6 @@
 # How much does Captivite cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Captivite is an AI receptionist. Its lowest published plan is $159 a month with 300 minutes. An extra minute costs $0.30. 300 calls a month of about 3 minutes each come to $339 a month on Starter. Read on captivite.com, Dec 27, 2026.
+**Short answer.** Captivite is an AI receptionist. Its lowest published plan is $159 a month with 300 minutes. An extra minute costs $0.30. 300 calls a month of about 3 minutes each come to $339 a month on Starter. Read on captivite.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Growth | $349 | 1,000 minutes | $0.20 a minute |
 | Pro | $599 | 2,500 minutes | $0.15 a minute |
 
-Prices read on [its own page](https://captivite.com/pricing), 2026-12-27.
+Prices read on [its own page](https://captivite.com/pricing), 2026-12-30.
 
 ## What a real month comes to
 
@@ -43,25 +43,33 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ## More about Captivite
 
+### What is Captivite?
+
+Captivite is an AI receptionist that rings your team first, then answers when nobody picks up. AI receptionist that rings your own team first, answers when nobody picks up, books the visit in its own calendar and texts back callers who hung up. Agencies can resell it under their own name.
+
 ### How much does Captivite cost a year?
 
-Captivite's lowest published plan, Starter, is $159 a month, or $1,908 a year. With annual billing it is $132.50 a month, or $1,590 a year. For 300 calls a month of 3 minutes each, Starter costs $339 a month, or $4,068 for twelve months at the same usage. Prices from captivite.com, read Dec 27, 2026. Renewal prices can change.
+Captivite's lowest published plan, Starter, is $159 a month, or $1,908 a year. With annual billing it is $132.50 a month, or $1,590 a year. For 300 calls a month of 3 minutes each, Starter costs $339 a month, or $4,068 for twelve months at the same usage. Prices from captivite.com, read Dec 30, 2026. Renewal prices can change.
+
+### Is Captivite legit, and is it any good?
+
+It is based in New York, NY, US. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
 
 ### Is Captivite cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Captivite that costs least at that volume comes to $339 a month on its published prices. Of the 99 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 69 cost less (the lowest, Caddy, $19.99) and 30 cost more. Across every kind of product for the same trades, 101 of 150 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Captivite](https://aireceptionists.cc/receptionists/captivite/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Captivite that costs least at that volume comes to $339 a month on its published prices. Of the 100 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 71 cost less (the lowest, Caddy, $19.99) and 29 cost more. Across every kind of product for the same trades, 104 of 163 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Captivite](https://aireceptionists.cc/receptionists/captivite/alternatives).
 
 ### Is Captivite or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Captivite costs less: $339 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Captivite, side by side](https://aireceptionists.cc/compare/agentzap-vs-captivite).
+At 300 calls a month of about 3 minutes, Captivite costs less: $339 a month against $632.50 for AgentZap, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [AgentZap vs Captivite, side by side](https://aireceptionists.cc/compare/agentzap-vs-captivite).
 
 ### Is Captivite or Dialzara cheaper?
 
-At 300 calls a month of about 3 minutes, Captivite costs less: $339 a month against $349 for Dialzara, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Captivite vs Dialzara, side by side](https://aireceptionists.cc/compare/captivite-vs-dialzara).
+At 300 calls a month of about 3 minutes, Captivite costs less: $339 a month against $349 for Dialzara, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [Captivite vs Dialzara, side by side](https://aireceptionists.cc/compare/captivite-vs-dialzara).
 
 ### Does Captivite have a free trial?
 
-The pages of Captivite we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Captivite we read do not mention a free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear Captivite before I buy?
 
@@ -81,7 +89,7 @@ Captivite names 11 trades on its own pages: HVAC contractors, plumbers, home ser
 
 ### What are the alternatives to Captivite?
 
-257 other AI receptionists and answering services serve the same trades or any small business. Captivite alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+305 other AI receptionists and answering services serve the same trades or any small business. Captivite alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

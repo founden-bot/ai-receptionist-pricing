@@ -29,30 +29,38 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | HubSpot, GoHighLevel, Google Calendar |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, HubSpot, Salesforce, GoHighLevel |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | Google Calendar, HubSpot, Salesforce, GoHighLevel |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, HubSpot, Salesforce, GoHighLevel |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $310 | Google Calendar, HubSpot, Salesforce, GoHighLevel |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | HubSpot, GoHighLevel, Salesforce, Google Calendar |
 
 ## More about smrtPhone
+
+### What is smrtPhone?
+
+smrtPhone is a phone system with an AI receptionist, mainly for property investors and managers. smrtPhone is a business phone system (calls, texts, dialer, CRM sync) whose AI Phone Receptionist agent answers your line in your name and puts each caller through to the right person, built mostly for real estate investors and property managers: the agent is $127 a month plus $0.50 a minute, on top of a phone seat from $29 a month.
 
 ### How much does smrtPhone cost a year?
 
 smrtPhone's lowest published plan, Phone Receptionist + Standard seat, is $156 a month, or $1,872 a year. With annual billing it is $151 a month, or $1,812 a year. For 300 calls a month of 3 minutes each, Phone Receptionist + Standard seat costs $606 a month, or $7,272 for twelve months at the same usage. Prices from smrtphone.io, read Dec 24, 2026. Renewal prices can change.
 
+### Is smrtPhone legit, and is it any good?
+
+It is based in Newark, Delaware (registered address), US. It has 4.7 of 5 from 67 Capterra reviews of smrtPhone. Its app has 4.6 of 5 from 1,400 ratings on Apple's App Store and 3.8 of 5 from 372 ratings on Google Play.
+
 ### What do customers say about smrtPhone?
 
-Its app has 4.6 of 5 from 1,400 ratings on Apple's App Store and 3.8 of 5 from 372 ratings on Google Play. The reviews are of the whole app, not of its AI receptionist alone.
+It has 4.7 of 5 from 67 reviews on Capterra and 2.2 of 5 from 22 reviews on Trustpilot (Dec 30, 2026). They are about all of smrtPhone, not its AI receptionist alone. Its app has 4.6 of 5 from 1,400 ratings on Apple's App Store and 3.8 of 5 from 372 ratings on Google Play. The app's reviews are of the whole app, not of its AI receptionist alone.
 
 ### Is smrtPhone cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of smrtPhone that costs least at that volume comes to $606 a month on its published prices. Of the 86 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 82 cost less (the lowest, Caddy, $19.99) and 4 cost more. Across every kind of product for the same trades, 122 of 133 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than smrtPhone](https://aireceptionists.cc/receptionists/smrtphone/alternatives).
+At 300 calls a month of about 3 minutes, the plan of smrtPhone that costs least at that volume comes to $606 a month on its published prices. Of the 87 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 84 cost less (the lowest, Caddy, $19.99) and 3 cost more. Across every kind of product for the same trades, 127 of 145 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than smrtPhone](https://aireceptionists.cc/receptionists/smrtphone/alternatives).
 
 ### Is smrtPhone or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, smrtPhone costs less: $606 a month against $632.50 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs smrtPhone, side by side](https://aireceptionists.cc/compare/agentzap-vs-smrtphone).
+At 300 calls a month of about 3 minutes, smrtPhone costs less: $606 a month against $632.50 for AgentZap, on their published prices (read Dec 24, 2026 and Dec 30, 2026). At another volume the order can change. [AgentZap vs smrtPhone, side by side](https://aireceptionists.cc/compare/agentzap-vs-smrtphone).
 
 ### Is smrtPhone or CallSetter AI cheaper?
 
-At 300 calls a month of about 3 minutes, CallSetter AI costs less: $587 a month against $606 for smrtPhone, on their published prices (read Dec 24, 2026 and Dec 27, 2026). At another volume the order can change. [CallSetter AI vs smrtPhone, side by side](https://aireceptionists.cc/compare/callsetter-ai-vs-smrtphone).
+At 300 calls a month of about 3 minutes, CallSetter AI costs less: $587 a month against $606 for smrtPhone, on their published prices (read Dec 24, 2026 and Dec 30, 2026). At another volume the order can change. [CallSetter AI vs smrtPhone, side by side](https://aireceptionists.cc/compare/callsetter-ai-vs-smrtphone).
 
 ### Does smrtPhone have a promo code or discount?
 
@@ -84,7 +92,7 @@ smrtPhone names 4 trades on its own pages: home service businesses, solar instal
 
 ### What are the alternatives to smrtPhone?
 
-215 other AI receptionists and answering services serve the same trades. smrtPhone alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+261 other AI receptionists and answering services serve the same trades. smrtPhone alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

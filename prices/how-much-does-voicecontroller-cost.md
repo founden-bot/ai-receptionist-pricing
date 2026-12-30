@@ -41,25 +41,33 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ## More about VoiceController
 
+### What is VoiceController?
+
+VoiceController is an AI phone agent that answers calls around the clock for auto and towing shops. VoiceController is an AI phone agent for auto repair and towing shops, with pages for plumbing, pool service and food service too. It answers calls around the clock, books appointments into shop-management and calendar systems, and texts callers after a call.
+
 ### How much does VoiceController cost a year?
 
 VoiceController's lowest published plan, Starter, is $89 a month on an annual plan, or $1,068 a year. For 300 calls a month of 3 minutes each, Grow costs $359 a month, or $4,308 for twelve months at the same usage. Prices from voicecontroller.ai, read Dec 27, 2026. Renewal prices can change.
 
+### Is VoiceController legit, and is it any good?
+
+It is based in Chandler, United States. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Is VoiceController cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of VoiceController that costs least at that volume comes to $359 a month on its published prices. Of the 90 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 68 cost less (the lowest, Caddy, $19.99) 1 the same, and 21 cost more. Across every kind of product for the same trades, 100 of 137 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VoiceController](https://aireceptionists.cc/receptionists/voicecontroller/alternatives).
+At 300 calls a month of about 3 minutes, the plan of VoiceController that costs least at that volume comes to $359 a month on its published prices. Of the 91 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 70 cost less (the lowest, Caddy, $19.99) 1 the same, and 20 cost more. Across every kind of product for the same trades, 104 of 149 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VoiceController](https://aireceptionists.cc/receptionists/voicecontroller/alternatives).
 
 ### Is VoiceController or Dialzara cheaper?
 
-At 300 calls a month of about 3 minutes, Dialzara costs less: $349 a month against $359 for VoiceController, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Dialzara vs VoiceController, side by side](https://aireceptionists.cc/compare/dialzara-vs-voicecontroller).
+At 300 calls a month of about 3 minutes, Dialzara costs less: $349 a month against $359 for VoiceController, on their published prices (read Dec 27, 2026 and Dec 30, 2026). At another volume the order can change. [Dialzara vs VoiceController, side by side](https://aireceptionists.cc/compare/dialzara-vs-voicecontroller).
 
 ### Is VoiceController or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, VoiceController costs less: $359 a month against $409 for Frontivo.io, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Frontivo.io vs VoiceController, side by side](https://aireceptionists.cc/compare/frontivo-vs-voicecontroller).
+At 300 calls a month of about 3 minutes, VoiceController costs less: $359 a month against $409 for Frontivo.io, on their published prices (read Dec 27, 2026 and Dec 30, 2026). At another volume the order can change. [Frontivo.io vs VoiceController, side by side](https://aireceptionists.cc/compare/frontivo-vs-voicecontroller).
 
 ### Does VoiceController have a free trial?
 
-VoiceController offers a free trial, but the pages we read do not state how long it runs. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+VoiceController offers a free trial, but the pages we read do not state how long it runs. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear VoiceController before I buy?
 
@@ -79,7 +87,7 @@ VoiceController names 6 trades on its own pages: HVAC contractors, plumbers, tow
 
 ### What are the alternatives to VoiceController?
 
-225 other AI receptionists and answering services serve the same trades. VoiceController alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+271 other AI receptionists and answering services serve the same trades. VoiceController alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

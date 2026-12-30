@@ -1,6 +1,6 @@
 # How much does TensorLinks AI cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** TensorLinks AI is an AI receptionist. Its lowest published plan is $399 a month with 1,000 minutes. An extra minute costs $0.29. 300 calls a month of about 3 minutes each come to $399 a month on AI Front Desk. Read on tensorlinks.com, Dec 27, 2026.
+**Short answer.** TensorLinks AI is an AI receptionist. Its lowest published plan is $399 a month with 1,000 minutes. An extra minute costs $0.29. 300 calls a month of about 3 minutes each come to $399 a month on AI Front Desk. Read on tensorlinks.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -8,7 +8,7 @@
 | --- | ---: | --- | --- |
 | AI Front Desk | $399 | 1,000 minutes | $0.29 a minute |
 
-Prices read on [its own page](https://www.tensorlinks.com/pricing/), 2026-12-27.
+Prices read on [its own page](https://www.tensorlinks.com/pricing/), 2026-12-30.
 
 ## What a real month comes to
 
@@ -38,29 +38,37 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ## More about TensorLinks AI
 
+### What is TensorLinks AI?
+
+TensorLinks AI sells an AI front desk that answers dental offices' calls around the clock. TensorLinks AI sells AI Front Desk, which answers a dental office's calls around the clock and books into the practice software, and AI Outreach, which runs staff-approved patient follow-up. When a caller needs a person, the call is transferred to the office's staff or a note is left for them.
+
 ### How much does TensorLinks AI cost a year?
 
-TensorLinks AI's lowest published plan, AI Front Desk, is $399 a month, or $4,788 a year. For 300 calls a month of 3 minutes each, AI Front Desk costs $399 a month, or $4,788 for twelve months at the same usage. Prices from tensorlinks.com, read Dec 27, 2026. Renewal prices can change.
+TensorLinks AI's lowest published plan, AI Front Desk, is $399 a month, or $4,788 a year. For 300 calls a month of 3 minutes each, AI Front Desk costs $399 a month, or $4,788 for twelve months at the same usage. Prices from tensorlinks.com, read Dec 30, 2026. Renewal prices can change.
+
+### Is TensorLinks AI legit, and is it any good?
+
+It is based in Austin, United States. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
 
 ### Has TensorLinks AI raised its prices?
 
-Its plans changed. Its $399 plan has not moved. The larger plans above it are gone. Its lowest price is still $399 a month (1,000 minutes). From dated copies of tensorlinks.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+Its plans changed. Its $399 plan has not moved. The larger plans above it are gone. Its lowest price is still $399 a month (1,000 minutes). From dated copies of tensorlinks.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 30, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is TensorLinks AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of TensorLinks AI that costs least at that volume comes to $399 a month on its published prices. Of the 84 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 66 cost less (the lowest, Caddy, $19.99) 2 the same, and 16 cost more. Across every kind of product for the same trades, 96 of 128 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than TensorLinks AI](https://aireceptionists.cc/receptionists/tensorlinks-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of TensorLinks AI that costs least at that volume comes to $399 a month on its published prices. Of the 86 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 68 cost less (the lowest, Caddy, $19.99) 2 the same, and 16 cost more. Across every kind of product for the same trades, 101 of 141 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than TensorLinks AI](https://aireceptionists.cc/receptionists/tensorlinks-ai/alternatives).
 
 ### Is TensorLinks AI or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, TensorLinks AI costs less: $399 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs TensorLinks AI, side by side](https://aireceptionists.cc/compare/agentzap-vs-tensorlinks-ai).
+At 300 calls a month of about 3 minutes, TensorLinks AI costs less: $399 a month against $632.50 for AgentZap, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [AgentZap vs TensorLinks AI, side by side](https://aireceptionists.cc/compare/agentzap-vs-tensorlinks-ai).
 
 ### Is TensorLinks AI or AI Phone 360 cheaper?
 
-At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266.24 a month against $399 for TensorLinks AI, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AI Phone 360 vs TensorLinks AI, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-tensorlinks-ai).
+At 300 calls a month of about 3 minutes, AI Phone 360 costs less: $266.24 a month against $399 for TensorLinks AI, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [AI Phone 360 vs TensorLinks AI, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-tensorlinks-ai).
 
 ### Does TensorLinks AI have a free trial?
 
-TensorLinks AI says it offers no free trial: "The standard plan has no free trial". [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+TensorLinks AI says it offers no free trial: "The standard plan has no free trial". [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear TensorLinks AI before I buy?
 
@@ -80,7 +88,7 @@ TensorLinks AI names one trade on its own pages: dental offices.
 
 ### What are the alternatives to TensorLinks AI?
 
-211 other AI receptionists and answering services serve the same trades. TensorLinks AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+257 other AI receptionists and answering services serve the same trades. TensorLinks AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

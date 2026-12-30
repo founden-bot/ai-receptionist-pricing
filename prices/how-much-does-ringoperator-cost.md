@@ -1,6 +1,6 @@
 # How much does RingOperator cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** RingOperator is an AI receptionist. Its lowest published plan is $25 a month with 100 minutes. An extra minute costs $0.25. 300 calls a month of about 3 minutes each come to $180 a month on Growth. Read on ringoperator.com, Dec 27, 2026.
+**Short answer.** RingOperator is an AI receptionist. Its lowest published plan is $25 a month with 100 minutes. An extra minute costs $0.25. 300 calls a month of about 3 minutes each come to $180 a month on Growth. Read on ringoperator.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Growth | $100 | 500 minutes | $0.20 a minute |
 | Scale | $300 | 2,000 minutes | $0.15 a minute |
 
-Prices read on [its own page](https://www.ringoperator.com/#pricing), 2026-12-27.
+Prices read on [its own page](https://www.ringoperator.com/#pricing), 2026-12-30.
 
 ## What a real month comes to
 
@@ -29,36 +29,44 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
+| [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar |
 
 ## More about RingOperator
 
+### What is RingOperator?
+
+RingOperator is an AI receptionist that answers calls and books for small service businesses. RingOperator is a 24/7 AI receptionist for small service businesses (salons, clinics, trades, auto shops, law and accounting offices, real estate) that answers in 30+ languages, books into Google Calendar, texts confirmations and transfers to a person, from $25 a month with 100 minutes and a 30-day free trial.
+
 ### How much does RingOperator cost a year?
 
-RingOperator's lowest published plan, Starter, is $25 a month, or $300 a year. For 300 calls a month of 3 minutes each, Growth costs $180 a month, or $2,160 for twelve months at the same usage. Prices from ringoperator.com, read Dec 27, 2026. Renewal prices can change.
+RingOperator's lowest published plan, Starter, is $25 a month, or $300 a year. For 300 calls a month of 3 minutes each, Growth costs $180 a month, or $2,160 for twelve months at the same usage. Prices from ringoperator.com, read Dec 30, 2026. Renewal prices can change.
+
+### Is RingOperator legit, and is it any good?
+
+It is based in British Columbia, Canada, CA. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call. You can try it for 30 days before you pay.
 
 ### Has RingOperator raised its prices?
 
-No. Its lowest price is $25 a month (100 minutes), as on a copy of its pricing page from May 10, 2026. Its plans cost the same today. From dated copies of ringoperator.com in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+No. Its lowest price is $25 a month (100 minutes), as on a copy of its pricing page from May 10, 2026. Its plans cost the same today. From dated copies of ringoperator.com in the Common Crawl web archive and its prices as we read them on Dec 30, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is RingOperator cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of RingOperator that costs least at that volume comes to $180 a month on its published prices. Of the 98 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 35 cost less (the lowest, Caddy, $19.99) 1 the same, and 62 cost more. Across every kind of product for the same trades, 51 of 149 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than RingOperator](https://aireceptionists.cc/receptionists/ringoperator/alternatives).
+At 300 calls a month of about 3 minutes, the plan of RingOperator that costs least at that volume comes to $180 a month on its published prices. Of the 99 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 36 cost less (the lowest, Caddy, $19.99) 1 the same, and 62 cost more. Across every kind of product for the same trades, 52 of 162 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than RingOperator](https://aireceptionists.cc/receptionists/ringoperator/alternatives).
 
 ### Is RingOperator or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, RingOperator costs less: $180 a month against $632.50 for AgentZap, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs RingOperator, side by side](https://aireceptionists.cc/compare/agentzap-vs-ringoperator).
+At 300 calls a month of about 3 minutes, RingOperator costs less: $180 a month against $632.50 for AgentZap, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [AgentZap vs RingOperator, side by side](https://aireceptionists.cc/compare/agentzap-vs-ringoperator).
 
 ### Is RingOperator or Allo AI Receptionist cheaper?
 
-At 300 calls a month of about 3 minutes, Allo AI Receptionist costs less: $90 a month against $180 for RingOperator, on their published prices (read Dec 27, 2026 and Dec 23, 2026). At another volume the order can change. [Allo AI Receptionist vs RingOperator, side by side](https://aireceptionists.cc/compare/allo-vs-ringoperator).
+At 300 calls a month of about 3 minutes, RingOperator costs less: $180 a month against $310 for Allo AI Receptionist, on their published prices (read Dec 30, 2026 and Dec 29, 2026). At another volume the order can change. [Allo AI Receptionist vs RingOperator, side by side](https://aireceptionists.cc/compare/allo-vs-ringoperator).
 
 ### Does RingOperator have a free trial?
 
-Yes: RingOperator states a 30-day free trial, and its plans then start at $25 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+RingOperator states a 30-day free trial, and its plans then start at $25 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is RingOperator HIPAA compliant?
 
@@ -78,7 +86,7 @@ RingOperator names 10 trades on its own pages: medical practices, HVAC contracto
 
 ### What are the alternatives to RingOperator?
 
-269 other AI receptionists and answering services serve the same trades or any small business. RingOperator alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+320 other AI receptionists and answering services serve the same trades or any small business. RingOperator alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

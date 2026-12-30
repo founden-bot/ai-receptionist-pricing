@@ -9,16 +9,28 @@ What 300 calls a month cost at SignpostAI cannot be worked out from its pages. T
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | $500 | Jobber, Zapier |
+| [AnswerMTI](https://aireceptionists.cc/receptionists/answermti) | $1,160 | None of the same |
 | [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) | $1,161 | None of the same |
 | [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) | $1,185 | None of the same |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Jobber, Zapier, JobNimbus, QuickBooks |
-| [PATLive](https://aireceptionists.cc/receptionists/patlive) | $1,475 | Jobber |
 
 ## More about SignpostAI
 
+### What is SignpostAI?
+
+SignpostAI is software for home service trades, with AI or live receptionists answering calls. SignpostAI is a back-office and communication platform for home service trades whose AI voice receptionist answers and books calls, with a separate live-receptionist tier, sold inside bundles that also include listings, reviews and invoicing.
+
+### Is SignpostAI legit, and is it any good?
+
+It is based in Austin, Texas, United States. It has 3.1 of 5 from 111 Trustpilot reviews of Signpost.
+
+### What do customers say about SignpostAI?
+
+It has 3.1 of 5 from 111 reviews on Trustpilot and 4.1 of 5 from 58 reviews on Capterra (Dec 30, 2026). They are about all of Signpost, not its AI receptionist alone.
+
 ### Does SignpostAI have a free trial?
 
-The pages of SignpostAI we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of SignpostAI we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call SignpostAI's AI receptionist before I buy?
 
@@ -38,7 +50,7 @@ SignpostAI names 7 trades on its own pages: HVAC contractors, plumbers, electric
 
 ### What are the alternatives to SignpostAI?
 
-214 other AI receptionists and answering services serve the same trades or any small business. SignpostAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+259 other AI receptionists and answering services serve the same trades or any small business. SignpostAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

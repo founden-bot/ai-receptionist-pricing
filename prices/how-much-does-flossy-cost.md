@@ -9,16 +9,28 @@ What 300 calls a month cost at Flossy (Fiona) cannot be worked out from its page
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | None of the same |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | None of the same |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | None of the same |
 | [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | None of the same |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | None of the same |
+| [AI Phone 360](https://aireceptionists.cc/receptionists/ai-phone-360) | $266 | None of the same |
 
 ## More about Flossy (Fiona)
 
+### What is Flossy (Fiona)?
+
+Flossy (Fiona) sells an AI that answers patient calls, texts and web chat, mainly for dentists. Flossy is a company that sells Fiona, an AI agent that answers patient calls, texts and web chat, books and reschedules appointments, and follows up with lapsed patients. Its pages aim it mainly at dental practices and dental groups, with medspas and veterinary clinics named as other uses.
+
+### Is Flossy (Fiona) legit, and is it any good?
+
+It is based in West Hollywood, California, United States. It has 4.0 of 5 from 25 Trustpilot reviews.
+
+### What do customers say about Flossy (Fiona)?
+
+It has 4.0 of 5 from 25 reviews on Trustpilot (Dec 30, 2026).
+
 ### Does Flossy (Fiona) have a free trial?
 
-The pages of Flossy (Fiona) we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Flossy (Fiona) we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call Flossy (Fiona)'s AI receptionist before I buy?
 
@@ -34,7 +46,7 @@ Flossy (Fiona) names 3 trades on its own pages: dental offices, med spas and vet
 
 ### What are the alternatives to Flossy (Fiona)?
 
-224 other AI receptionists and answering services serve the same trades. Flossy (Fiona) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+271 other AI receptionists and answering services serve the same trades. Flossy (Fiona) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

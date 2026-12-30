@@ -1,15 +1,16 @@
 # How much does Zoom AI Receptionist cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Zoom AI Receptionist is a business phone system with an AI receptionist add-on. Its lowest published plan is $18 a month. An extra minute costs $0.30. 300 calls a month of about 3 minutes each come to $288 a month on Receptionist for Zoom Phone (bundle add-on, per minute). Read on zoom.us, Dec 21, 2026.
+**Short answer.** Zoom AI Receptionist is a business phone system with an AI receptionist add-on. Its lowest published plan is $18 a month. An extra minute costs $0.30. 300 calls a month of about 3 minutes each come to $288 a month on Receptionist for Zoom Phone (bundle add-on, per minute). Read on zoom.us, Dec 29, 2026.
 
 ## Every plan
 
 | Plan | A month | Included | Each extra |
 | --- | ---: | --- | --- |
+| Receptionist for Any Phone (standalone, 100 minutes) | $25 | 100 minutes | Not stated |
 | Receptionist for Zoom Phone (bundle add-on, per minute) | $0 | No monthly fee: billed per minute on top of a Zoom Phone plan | $0.30 a minute |
 | Base plan required: Zoom Phone US & CA Unlimited (the phone or software plan it needs) | $18 | /user/month | Not stated |
 
-Prices read on [its own page](https://zoom.us/pricing/receptionist), 2026-12-21.
+Prices read on [its own page](https://zoom.us/pricing/receptionist), 2026-12-29.
 
 ## What a real month comes to
 
@@ -28,12 +29,16 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, Calendly |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Microsoft Outlook, Calendly |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $154 | Google Calendar, Calendly |
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Calendly, Google Calendar, Microsoft Outlook |
+| [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | Google Calendar, Microsoft Outlook, Calendly |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, Microsoft Outlook, Calendly |
 
 ## More about Zoom AI Receptionist
+
+### What is Zoom AI Receptionist?
+
+Zoom AI Receptionist is an AI from phone system maker Zoom that answers, books and routes calls. Zoom's AI receptionist that greets callers, answers questions, books appointments and routes calls to staff; sold standalone for any phone system or as an add-on to Zoom Phone.
 
 ### Does Zoom Phone have an AI receptionist?
 
@@ -41,27 +46,35 @@ Yes: Zoom AI Receptionist. It greets callers, answers questions, books appointme
 
 ### How much does Zoom AI Receptionist cost a year?
 
-Zoom AI Receptionist's lowest published plan, Receptionist for Zoom Phone (bundle add-on, per minute), is $18 a month, or $216 a year. For 300 calls a month of 3 minutes each, Receptionist for Zoom Phone (bundle add-on, per minute) costs $288 a month, or $3,456 for twelve months at the same usage. Prices from zoom.us, read Dec 21, 2026. Renewal prices can change.
+Zoom AI Receptionist's lowest published plan, Receptionist for Zoom Phone (bundle add-on, per minute), is $18 a month, or $216 a year. For 300 calls a month of 3 minutes each, Receptionist for Zoom Phone (bundle add-on, per minute) costs $288 a month, or $3,456 for twelve months at the same usage. Prices from zoom.us, read Dec 29, 2026. Renewal prices can change.
+
+### Is Zoom AI Receptionist legit, and is it any good?
+
+It is based in San Jose, California, United States. It has 4.6 of 5 from 2,708 G2 reviews of Zoom Phone.
+
+### What do customers say about Zoom AI Receptionist?
+
+It has 4.6 of 5 from 2,708 reviews on G2 (Dec 30, 2026). They are about all of Zoom Phone, not its AI receptionist alone.
 
 ### Is Zoom AI Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Zoom AI Receptionist that costs least at that volume comes to $288 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 10 cost less (the lowest, Allo AI Receptionist, $90) and 4 cost more. Across every kind of product for the same trades, 79 of 122 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Zoom AI Receptionist](https://aireceptionists.cc/receptionists/zoom-ai-receptionist/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Zoom AI Receptionist that costs least at that volume comes to $288 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 8 cost less (the lowest, GlobCall, $99) and 6 cost more. Across every kind of product for the same trades, 80 of 135 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Zoom AI Receptionist](https://aireceptionists.cc/receptionists/zoom-ai-receptionist/alternatives).
 
 ### Is Zoom AI Receptionist or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Zoom AI Receptionist costs less: $288 a month against $632.50 for AgentZap, on their published prices (read Dec 21, 2026 and Dec 27, 2026). At another volume the order can change. [AgentZap vs Zoom AI Receptionist, side by side](https://aireceptionists.cc/compare/agentzap-vs-zoom-ai-receptionist).
+At 300 calls a month of about 3 minutes, Zoom AI Receptionist costs less: $288 a month against $632.50 for AgentZap, on their published prices (read Dec 29, 2026 and Dec 30, 2026). At another volume the order can change. [AgentZap vs Zoom AI Receptionist, side by side](https://aireceptionists.cc/compare/agentzap-vs-zoom-ai-receptionist).
 
 ### Is Zoom AI Receptionist or Aira cheaper?
 
-At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $288 for Zoom AI Receptionist, on their published prices (read Dec 21, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs Zoom AI Receptionist, side by side](https://aireceptionists.cc/compare/aira-vs-zoom-ai-receptionist).
+At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $288 for Zoom AI Receptionist, on their published prices (read Dec 29, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs Zoom AI Receptionist, side by side](https://aireceptionists.cc/compare/aira-vs-zoom-ai-receptionist).
 
 ### Does Zoom AI Receptionist have a free trial?
 
-Zoom AI Receptionist offers a free trial, but the pages we read do not state how long it runs. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Zoom AI Receptionist offers a free trial, but the pages we read do not state how long it runs. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear Zoom AI Receptionist before I buy?
 
-Zoom AI Receptionist's site has a demo you can listen to or talk to (zoom.com/en/products/voip-phone/features/ai-receptionist, read Dec 21, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
+Zoom AI Receptionist's site has a demo you can listen to or talk to (zoom.com/en/products/voip-phone/features/ai-receptionist, read Dec 29, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
 
 ### Is Zoom AI Receptionist HIPAA compliant?
 
@@ -73,7 +86,7 @@ Zoom AI Receptionist's own pages say it dispatches the on-call tech when a call 
 
 ### What does Zoom AI Receptionist integrate with?
 
-Zoom AI Receptionist says it connects to Google Calendar, Microsoft Outlook, Calendly, Zoom Scheduler, according to its own pages (read Dec 21, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
+Zoom AI Receptionist says it connects to Google Calendar, Microsoft Outlook, Calendly, Zoom Scheduler, according to its own pages (read Dec 29, 2026). A connection through Zapier or an API takes some setup; a built-in one does not.
 
 ### What kinds of business is Zoom AI Receptionist for?
 
@@ -81,7 +94,7 @@ Zoom AI Receptionist names 2 trades on its own pages: hotels and inns and financ
 
 ### What are the alternatives to Zoom AI Receptionist?
 
-189 other AI receptionists and answering services serve the same trades or any small business. Zoom AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+232 other AI receptionists and answering services serve the same trades or any small business. Zoom AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

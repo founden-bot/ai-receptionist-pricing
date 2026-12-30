@@ -16,9 +16,17 @@ What 300 calls a month cost at Sully cannot be worked out from its pages. The 5 
 
 ## More about Sully
 
+### What is Sully?
+
+Sully is an AI platform for hospitals and clinics; its AI receptionist answers patient calls. Sully is an AI platform for hospitals, health systems and clinics, run by Odiggo, Inc. (d/b/a Sully.ai). Its AI Receptionist answers patient calls, answers questions about hours and visit prep, confirms insurance and books appointments in the EHR, and makes recall and reminder calls; it also sells AI scribe, coder and clinical agents.
+
+### Is Sully legit, and is it any good?
+
+Sully was founded in 2023. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Does Sully have a free trial?
 
-The pages of Sully we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Sully we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Sully HIPAA compliant?
 
@@ -34,7 +42,7 @@ Sully names one trade on its own pages: medical practices.
 
 ### What are the alternatives to Sully?
 
-216 other AI receptionists and answering services serve the same trades. Sully alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+263 other AI receptionists and answering services serve the same trades. Sully alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

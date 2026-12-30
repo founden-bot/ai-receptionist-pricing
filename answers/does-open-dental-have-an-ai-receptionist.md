@@ -8,12 +8,12 @@ This counts only an AI that answers the business's calls and talks with the call
 
 ## Others that connect to Open Dental
 
-35 others say on their own pages that they connect to Open Dental, 17 of them directly. The lowest bills on a plan that includes the connection:
+36 others say on their own pages that they connect to Open Dental, 18 of them directly. The lowest bills on a plan that includes the connection:
 
 | Receptionist | 100 calls | 300 calls | 600 calls |
 | --- | ---: | ---: | ---: |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | $90 | $90 |
 | [Dentina](https://aireceptionists.cc/receptionists/dentina) | $299 | $299 | $299 |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $165 | $310 | $535 |
 | [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $145 | $345 | $550 |
 | [Viva AI](https://aireceptionists.cc/receptionists/viva-ai) | $349 | $350 | $350 |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $289 | $389 | Not stated |

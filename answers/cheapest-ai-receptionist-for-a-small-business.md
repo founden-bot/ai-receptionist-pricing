@@ -1,15 +1,15 @@
 # What is the cheapest AI receptionist for a small business? (December 2026)
 
-**Short answer.** It depends on your calls, because the lowest starting price is seldom the lowest bill. For 100 calls a month of 3 minutes the lowest bills are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($30) and [Balaay](https://aireceptionists.cc/receptionists/balaay) ($37). For 300 calls they are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39*) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40*), where the middle of 146 published bills is $250.
+**Short answer.** It depends on your calls, because the lowest starting price is seldom the lowest bill. For 100 calls a month of 3 minutes the lowest bills are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($30) and [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) ($34). For 300 calls they are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39*) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40*), where the middle of 148 published bills is $253.
 
 ## The five lowest bills by number of calls
 
 | Calls a month | Lowest | Second | Third | Fourth | Fifth |
 | ---: | --- | --- | --- | --- | --- |
-| 30 | [NuTalk](https://aireceptionists.cc/receptionists/nutalk) ($13) | [Squaretalk](https://aireceptionists.cc/receptionists/squaretalk) ($13) | [SpeechSage](https://aireceptionists.cc/receptionists/speechsage) ($14) | [AI-Receptionist.com](https://aireceptionists.cc/receptionists/ai-receptionist-com) ($18) | [EchoCall](https://aireceptionists.cc/receptionists/echocall) ($18) |
-| 100 | [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20) | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($30) | [Balaay](https://aireceptionists.cc/receptionists/balaay) ($37) | [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39*) | [SpeechSage](https://aireceptionists.cc/receptionists/speechsage) ($39) |
+| 30 | [NuTalk](https://aireceptionists.cc/receptionists/nutalk) ($13) | [Squaretalk](https://aireceptionists.cc/receptionists/squaretalk) ($13) | [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) ($13) | [SpeechSage](https://aireceptionists.cc/receptionists/speechsage) ($14) | [AI-Receptionist.com](https://aireceptionists.cc/receptionists/ai-receptionist-com) ($18) |
+| 100 | [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20) | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($30) | [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) ($34) | [Balaay](https://aireceptionists.cc/receptionists/balaay) ($37) | [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39*) |
 | 300 | [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20) | [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39*) | [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40*) | [Clara](https://aireceptionists.cc/receptionists/clara) ($40*) | [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49) |
-| 1,000 | [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39*) | [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40*) | [Clara](https://aireceptionists.cc/receptionists/clara) ($40*) | [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49) | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($90*) |
+| 1,000 | [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39*) | [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40*) | [Clara](https://aireceptionists.cc/receptionists/clara) ($40*) | [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49) | [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99*) |
 
 A price marked * is of a plan that prints no number of calls it stops at; its terms may still limit unusual use.
 
@@ -17,12 +17,12 @@ A price marked * is of a plan that prints no number of calls it stops at; its te
 
 | The plan | Lowest at 300 calls a month | To choose from |
 | --- | --- | ---: |
-| Prints how much use is included | [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20) | 101 |
-| Books the appointment | [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20) | 109 |
-| Puts urgent calls through to you | [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40*) | 104 |
+| Prints how much use is included | [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20) | 103 |
+| Books the appointment | [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20) | 110 |
+| Puts urgent calls through to you | [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40*) | 106 |
 | Texts the caller | [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39*) | 97 |
-| Those three on one plan | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50) | 83 |
-| Answers in Spanish | [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39*) | 73 |
+| Those three on one plan | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50) | 84 |
+| Answers in Spanish | [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39*) | 74 |
 | Signs a HIPAA agreement (BAA) | [Balaay](https://aireceptionists.cc/receptionists/balaay) ($79) | 34 |
 
 ## Why the starting price misleads

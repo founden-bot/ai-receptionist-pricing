@@ -1,6 +1,6 @@
 # Which AI receptionists book jobs into ServiceTitan, Housecall Pro, Jobber or Workiz, and what do they cost? (2027)
 
-**Short answer.** 8 AI receptionists state on their own pages that they write a booked job directly onto ServiceTitan, Housecall Pro, Jobber or Workiz schedules, starting at Jobber Receptionist ($306) and CallRail Voice Assist ($345) for 300 calls of 3 minutes. 5 more log the call summary or open a lead for your dispatcher to assign, from Allo AI Receptionist ($90) to NextPhone ($299).
+**Short answer.** 8 AI receptionists state on their own pages that they write a booked job directly onto ServiceTitan, Housecall Pro, Jobber or Workiz schedules, starting at Jobber Receptionist ($306) and CallRail Voice Assist ($345) for 300 calls of 3 minutes. 5 more log the call summary or open a lead for your dispatcher to assign, from OnCrew ($149) to Allo AI Receptionist ($310).
 
 Pages read on December 28, 2026. Every bill below is worked out on the published plan that includes the integration.
 
@@ -21,17 +21,17 @@ Pages read on December 28, 2026. Every bill below is worked out on the published
 
 | Receptionist | Field software named | What it does | 100 calls | 300 calls | 600 calls |
 | --- | --- | --- | --- | --- | --- |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | ServiceTitan, Jobber | Matches or creates the customer; Logs call summary in the CRM | $90 | $90 | $90 |
 | [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | ServiceTitan, Housecall Pro, Jobber, Workiz | Matches or creates the customer; Routes 2am emergencies to on-call; Logs call summary in the CRM | $74 | $149 | $349 |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | Housecall Pro, Jobber, Workiz | Matches or creates the customer; Logs call summary in the CRM | $149 | $149 | $299 |
-| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | Housecall Pro, Jobber | Matches or creates the customer; Logs call summary in the CRM | $67 | $199 | $399 |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | ServiceTitan, Housecall Pro, Jobber, Workiz | Matches or creates the customer; Logs call summary in the CRM | $299 | $299 | $299 |
+| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | Housecall Pro, Jobber | Matches or creates the customer; Logs call summary in the CRM | $67 | $199 | $399 |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | ServiceTitan, Jobber | Matches or creates the customer; Logs call summary in the CRM | $165 | $310 | $535 |
 
 ## By field-service software
 
-- **ServiceTitan (10):** Call Crew ($497), CallRail Voice Assist ($345), Sameday AI (up to $789), Avoca (quote), Hatch (quote), LeadTruffle (quote), ServiceTitan Virtual Agent (quote), Allo AI Receptionist ($90), OnCrew ($149), NextPhone ($299).
-- **Housecall Pro (9):** Call Crew ($497), CallRail Voice Assist ($345), Sameday AI (up to $789), Hatch (quote), LeadTruffle (quote), OnCrew ($149), Rosie ($149), Marlie AI ($199), NextPhone ($299).
-- **Jobber (12):** Jobber Receptionist ($306), Call Crew ($497), CallRail Voice Assist ($345), Sameday AI (up to $789), Avoca (quote), Hatch (quote), LeadTruffle (quote), Allo AI Receptionist ($90), OnCrew ($149), Rosie ($149), Marlie AI ($199), NextPhone ($299).
+- **ServiceTitan (10):** Call Crew ($497), CallRail Voice Assist ($345), Sameday AI (up to $789), Avoca (quote), Hatch (quote), LeadTruffle (quote), ServiceTitan Virtual Agent (quote), OnCrew ($149), NextPhone ($299), Allo AI Receptionist ($310).
+- **Housecall Pro (9):** Call Crew ($497), CallRail Voice Assist ($345), Sameday AI (up to $789), Hatch (quote), LeadTruffle (quote), OnCrew ($149), Rosie ($149), NextPhone ($299), Marlie AI ($199).
+- **Jobber (12):** Jobber Receptionist ($306), Call Crew ($497), CallRail Voice Assist ($345), Sameday AI (up to $789), Avoca (quote), Hatch (quote), LeadTruffle (quote), OnCrew ($149), Rosie ($149), NextPhone ($299), Marlie AI ($199), Allo AI Receptionist ($310).
 - **Workiz (7):** Call Crew ($497), CallRail Voice Assist ($345), Avoca (quote), LeadTruffle (quote), OnCrew ($149), Rosie ($149), NextPhone ($299).
 
 ## Notes on each field-service receptionist
@@ -44,11 +44,11 @@ Pages read on December 28, 2026. Every bill below is worked out on the published
 - **Hatch:** Certified app in the ServiceTitan App Marketplace that syncs customer and job records both ways and books appointments straight into ServiceTitan or Housecall Pro. Also handles SMS, email and estimate follow-up across the same board. Pricing is quoted per plan.
 - **LeadTruffle:** Combines AI voice answering, automatic callbacks and paid-lead response (Google LSA, Thumbtack, Yelp, Meta, Angi) with direct CRM booking into ServiceTitan, Housecall Pro, Jobber and Workiz using your availability, job types and optional team assignment. Pricing is quoted on a call.
 - **ServiceTitan Virtual Agent:** ServiceTitan's own AI Voice Agent for Basic Phones and Phones Pro. Uses live ServiceTitan customer records, addresses, job types and technician availability to book new jobs (including after hours) and confirm or reschedule appointments. Works inside ServiceTitan only; priced by quote.
-- **Allo AI Receptionist:** Shows the existing Jobber client on every incoming call and saves a call note with the summary and recording afterward, and lists a ServiceTitan CRM connector. Lowest flat monthly price on this page ($90/month), suited to shops where a dispatcher still assigns slots.
 - **OnCrew:** Transparent about exact plan limits: native Housecall Pro requires Housecall Pro's MAX plan and opens a tagged lead rather than dispatching a tech directly; native Workiz connects via API key to send new clients and leads; ServiceTitan and Jobber receive structured caller fields and urgency via Zapier or Make.
 - **Rosie:** Native CRM connections for Jobber, Housecall Pro and Workiz log every call, text and chat automatically on the matching customer record. At $149/month for 300 calls (Scale), it is one of the lowest-cost ways to keep every call logged without paying enterprise dispatch-board pricing.
-- **Marlie AI:** Honest on its own Housecall Pro page: Marlie captures the caller and request, and your dispatcher or Housecall Pro's scheduling tools handle final technician assignment based on availability. Jobber integration is available in early marketplace state.
 - **NextPhone:** Answers calls 24/7 and sends the call summary straight into Jobber, ServiceTitan, Housecall Pro or Workiz at $199/month for 300 calls.
+- **Marlie AI:** Honest on its own Housecall Pro page: Marlie captures the caller and request, and your dispatcher or Housecall Pro's scheduling tools handle final technician assignment based on availability. Jobber integration is available in early marketplace state.
+- **Allo AI Receptionist:** Shows the existing Jobber client on every incoming call and saves a call note with the summary and recording afterward, and lists a ServiceTitan CRM connector. Its AI takes messages and transfers for $0.40 a minute on top of a $45 seat, suited to shops where a dispatcher still assigns slots.
 
 ## Five test calls to run before connecting your live board
 

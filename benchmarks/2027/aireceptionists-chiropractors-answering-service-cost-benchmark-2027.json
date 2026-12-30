@@ -15,25 +15,25 @@
     ]
   },
   "phrase": "chiropractic answering service",
-  "generatedOn": "2026-12-29",
+  "generatedOn": "2026-12-30",
   "readSpan": {
     "first": "2026-11-30",
-    "last": "2026-12-29"
+    "last": "2026-12-30"
   },
   "minutesPerCall": 3,
   "clinic": true,
-  "baaCount": 74,
-  "servingCount": 199,
-  "namedCount": 39,
+  "baaCount": 77,
+  "servingCount": 245,
+  "namedCount": 46,
   "groups": [
     {
       "key": "ai",
       "label": "AI receptionists",
       "short": "AI receptionist",
       "basis": "named",
-      "count": 12,
-      "servingCount": 46,
-      "namedCount": 12,
+      "count": 13,
+      "servingCount": 47,
+      "namedCount": 13,
       "at": [
         {
           "calls": 100,
@@ -120,8 +120,8 @@
       "label": "AI + human receptionist services",
       "short": "AI + human",
       "basis": "serving",
-      "count": 5,
-      "servingCount": 5,
+      "count": 6,
+      "servingCount": 6,
       "namedCount": 1,
       "at": [
         {
@@ -209,9 +209,9 @@
       "label": "Live answering services",
       "short": "Live answering",
       "basis": "serving",
-      "count": 4,
-      "servingCount": 4,
-      "namedCount": 2,
+      "count": 5,
+      "servingCount": 5,
+      "namedCount": 3,
       "at": [
         {
           "calls": 100,
@@ -293,8 +293,8 @@
         {
           "calls": 100,
           "priced": 9,
-          "median": 140,
-          "perCall": 1.4,
+          "median": 149,
+          "perCall": 1.49,
           "lowest": [
             {
               "slug": "quo",
@@ -319,15 +319,9 @@
         {
           "calls": 300,
           "priced": 9,
-          "median": 288,
-          "perCall": 0.96,
+          "median": 298,
+          "perCall": 0.99,
           "lowest": [
-            {
-              "slug": "allo",
-              "name": "Allo AI Receptionist",
-              "usd": 140,
-              "plan": "AI Receptionist (add-on, per agent) with the $50 add-on"
-            },
             {
               "slug": "quo",
               "name": "Quo Sona",
@@ -339,21 +333,21 @@
               "name": "HealOS",
               "usd": 199,
               "plan": "Business"
+            },
+            {
+              "slug": "zoom-ai-receptionist",
+              "name": "Zoom AI Receptionist",
+              "usd": 288,
+              "plan": "Receptionist for Zoom Phone (bundle add-on, per minute)"
             }
           ]
         },
         {
           "calls": 1000,
           "priced": 9,
-          "median": 918,
-          "perCall": 0.92,
+          "median": 885,
+          "perCall": 0.89,
           "lowest": [
-            {
-              "slug": "allo",
-              "name": "Allo AI Receptionist",
-              "usd": 140,
-              "plan": "AI Receptionist (add-on, per agent) with the $50 add-on"
-            },
             {
               "slug": "quo",
               "name": "Quo Sona",
@@ -365,6 +359,12 @@
               "name": "HealOS",
               "usd": 464,
               "plan": "Pro"
+            },
+            {
+              "slug": "talkroute",
+              "name": "Talkroute AI Receptionist",
+              "usd": 820.5,
+              "plan": "AI Receptionist Scale"
             }
           ]
         }
@@ -375,44 +375,44 @@
   "features": [
     {
       "label": "State they book appointments",
-      "n": 24,
-      "of": 25,
+      "n": 26,
+      "of": 27,
       "pct": 96
     },
     {
       "label": "State they transfer a caller to a person live",
-      "n": 22,
-      "of": 25,
-      "pct": 88
+      "n": 24,
+      "of": 27,
+      "pct": 89
     },
     {
       "label": "State they text the caller",
-      "n": 25,
-      "of": 25,
-      "pct": 100
+      "n": 26,
+      "of": 27,
+      "pct": 96
     },
     {
       "label": "Let you keep your current number",
-      "n": 24,
-      "of": 25,
+      "n": 26,
+      "of": 27,
       "pct": 96
     },
     {
       "label": "Offer a free trial",
-      "n": 18,
-      "of": 25,
-      "pct": 72
+      "n": 19,
+      "of": 27,
+      "pct": 70
     },
     {
       "label": "State no setup fee",
       "n": 13,
-      "of": 25,
-      "pct": 52
+      "of": 27,
+      "pct": 48
     },
     {
       "label": "Sign a HIPAA business associate agreement",
-      "n": 12,
-      "of": 25,
+      "n": 13,
+      "of": 27,
       "pct": 48
     }
   ],
@@ -420,7 +420,12 @@
     {
       "slug": "athenahealth",
       "name": "athenahealth",
-      "vendors": 31
+      "vendors": 34
+    },
+    {
+      "slug": "drchrono",
+      "name": "DrChrono",
+      "vendors": 12
     },
     {
       "slug": "jane-app",
@@ -428,14 +433,9 @@
       "vendors": 11
     },
     {
-      "slug": "drchrono",
-      "name": "DrChrono",
-      "vendors": 11
-    },
-    {
       "slug": "tebra",
       "name": "Tebra",
-      "vendors": 9
+      "vendors": 10
     },
     {
       "slug": "advancedmd",
@@ -451,22 +451,6 @@
   "emergency": null,
   "cheapestNamed": [
     {
-      "slug": "allo",
-      "name": "Allo AI Receptionist",
-      "kind": "Phone system with AI add-on",
-      "namesTrade": true,
-      "cost": {
-        "100": 140,
-        "300": 140,
-        "1000": 140
-      },
-      "plan300": "AI Receptionist (add-on, per agent) with the $50 add-on",
-      "trial": "3 days free",
-      "books": true,
-      "liveTransfer": true,
-      "checked": "2026-12-23"
-    },
-    {
       "slug": "callpad",
       "name": "CallPad",
       "kind": "AI receptionist",
@@ -480,7 +464,7 @@
       "trial": "30 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-27"
+      "checked": "2026-12-30"
     },
     {
       "slug": "quo",
@@ -496,7 +480,7 @@
       "trial": "7 days free",
       "books": null,
       "liveTransfer": true,
-      "checked": "2026-12-27"
+      "checked": "2026-12-30"
     },
     {
       "slug": "my-ai-front-desk",
@@ -512,7 +496,7 @@
       "trial": "7 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-27"
+      "checked": "2026-12-30"
     },
     {
       "slug": "ask-benny",
@@ -544,7 +528,7 @@
       "trial": null,
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-27"
+      "checked": "2026-12-30"
     },
     {
       "slug": "dialzara",
@@ -560,7 +544,23 @@
       "trial": "7 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-27"
+      "checked": "2026-12-30"
+    },
+    {
+      "slug": "allo",
+      "name": "Allo AI Receptionist",
+      "kind": "Phone system with AI add-on",
+      "namesTrade": true,
+      "cost": {
+        "100": 215,
+        "300": 360,
+        "1000": 885
+      },
+      "plan300": "AI Scale (whole team) with the $50 add-on",
+      "trial": "3 days free",
+      "books": true,
+      "liveTransfer": true,
+      "checked": "2026-12-29"
     },
     {
       "slug": "buzzwisely",
@@ -576,7 +576,7 @@
       "trial": "10 days, $5",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-27"
+      "checked": "2026-12-30"
     },
     {
       "slug": "callsetter-ai",
@@ -592,7 +592,7 @@
       "trial": null,
       "books": true,
       "liveTransfer": null,
-      "checked": "2026-12-27"
+      "checked": "2026-12-30"
     },
     {
       "slug": "agentzap",
@@ -608,7 +608,7 @@
       "trial": null,
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-27"
+      "checked": "2026-12-30"
     },
     {
       "slug": "medreception-ai",
@@ -624,7 +624,7 @@
       "trial": null,
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-27"
+      "checked": "2026-12-30"
     },
     {
       "slug": "abby-connect",
@@ -640,7 +640,7 @@
       "trial": "14 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-27"
+      "checked": "2026-12-30"
     }
   ],
   "live": [
@@ -674,7 +674,7 @@
       "trial": null,
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-27"
+      "checked": "2026-12-30"
     },
     {
       "slug": "answering-service-care",
@@ -706,7 +706,7 @@
       "trial": "14 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-27"
+      "checked": "2026-12-30"
     },
     {
       "slug": "abby-connect",
@@ -722,7 +722,7 @@
       "trial": "14 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-27"
+      "checked": "2026-12-30"
     },
     {
       "slug": "patlive",
@@ -738,7 +738,7 @@
       "trial": "14 days free",
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-27"
+      "checked": "2026-12-30"
     },
     {
       "slug": "ruby",
@@ -754,14 +754,24 @@
       "trial": null,
       "books": true,
       "liveTransfer": true,
-      "checked": "2026-12-27"
+      "checked": "2026-12-30"
     }
   ],
   "onRequest": [
     {
+      "slug": "my-mountain-mover",
+      "name": "My Mountain Mover",
+      "kind": "Live answering service"
+    },
+    {
       "slug": "answerfirst",
       "name": "AnswerFirst",
       "kind": "Live answering service"
+    },
+    {
+      "slug": "call-experts",
+      "name": "Call Experts",
+      "kind": "AI + human receptionists"
     },
     {
       "slug": "answernet",
@@ -788,8 +798,8 @@
     "At 300 calls a month (about 900 minutes), the median AI receptionist that names chiropractors on its own pages and signs a HIPAA agreement (BAA) costs $349 ($1.16 a call); the median live answering service that serves chiropractors and signs a HIPAA agreement (BAA) costs $1,330 ($4.43 a call), 3.8 times as much.",
     "AI receptionists backed by human receptionists sit between the two: a median of $557 at 300 calls (4 priced).",
     "The lowest AI receptionist prices at 300 calls, on a plan with a signed HIPAA agreement (BAA), which a clinic needs before a service may take a patient's call: CallPad $150, My AI Front Desk $264, Ask Benny $278.",
-    "96% of the 25 AI receptionists naming chiropractors state they book appointments, and 88% state they can put a caller through to a person live. 48% state they sign a HIPAA business associate agreement.",
-    "The systems the trade books into that the most services state they connect to: athenahealth (31), Jane (11), DrChrono (11).",
+    "96% of the 27 AI receptionists naming chiropractors state they book appointments, and 89% state they can put a caller through to a person live. 48% state they sign a HIPAA business associate agreement.",
+    "The systems the trade books into that the most services state they connect to: athenahealth (34), DrChrono (12), Jane (11).",
     "With the calculator's starting assumptions (a $450 new patient care plan, 8 missed calls a week), missed calls carry about $6,300 a month; the median AI receptionist at 300 calls costs less than one new patient care plan a month."
   ]
 }

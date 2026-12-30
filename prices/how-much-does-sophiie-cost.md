@@ -24,13 +24,21 @@ What 300 calls a month cost at Sophiie cannot be worked out from its pages. The 
 
 ## More about Sophiie
 
+### What is Sophiie?
+
+Sophiie is an AI receptionist that answers calls and books jobs for trade and service businesses. AI receptionist and office manager for trade and service businesses that answers calls, books jobs, sends quotes and invoices, and follows up with customers.
+
+### Is Sophiie legit, and is it any good?
+
+People from the trades founded it on Australia's Gold Coast in 2024. Australian investors put $5 million into its first round. It is based in Surfers Paradise, QLD (Gold Coast), AU. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call. You can try it for 14 days before you pay. You can end it at any time with 30 days' written notice.
+
 ### Can I cancel Sophiie?
 
 You can end it at any time with 30 days' written notice. What you paid is not refunded, also when you stop halfway through a period.
 
 ### Does Sophiie have a free trial?
 
-Yes: Sophiie states a 14-day free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Sophiie states a 14-day free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Sophiie HIPAA compliant?
 
@@ -50,7 +58,7 @@ Sophiie names 23 trades on its own pages: medical practices, HVAC contractors, p
 
 ### What are the alternatives to Sophiie?
 
-261 other AI receptionists and answering services serve the same trades or any small business. Sophiie alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+312 other AI receptionists and answering services serve the same trades or any small business. Sophiie alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

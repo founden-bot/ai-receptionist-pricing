@@ -1,6 +1,6 @@
 # How much does Call Agent AI cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Call Agent AI is an AI receptionist. Its lowest published plan is $45 a month with 90 minutes. An extra minute costs $0.45. 300 calls a month of about 3 minutes each come to $144 a month on Phone Growth. Read on callagentai.com, Dec 27, 2026. On our identical test call it scored 66 of 100.
+**Short answer.** Call Agent AI is an AI receptionist. Its lowest published plan is $45 a month with 90 minutes. An extra minute costs $0.45. 300 calls a month of about 3 minutes each come to $144 a month on Phone Growth. Read on callagentai.com, Dec 30, 2026. On our identical test call it scored 66 of 100.
 
 ## Every plan
 
@@ -11,7 +11,7 @@
 | Phone Pro | $225 | 1,730 minutes | $0.13 a minute |
 | Phone Elite | $1,399 | 13,990 minutes | $0.10 a minute |
 
-Prices read on [its own page](https://callagentai.com/pricing), 2026-12-27.
+Prices read on [its own page](https://callagentai.com/pricing), 2026-12-30.
 
 ## What a real month comes to
 
@@ -39,33 +39,41 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | None of the same |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | HubSpot, Zoho CRM |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Cal.com, Jobber, HubSpot, Google Sheets |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Jobber, Cal.com, HubSpot, Zoho CRM |
+| [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $69 | Google Sheets |
 
 ## More about Call Agent AI
 
+### What is Call Agent AI?
+
+Call Agent AI is an AI phone receptionist for small businesses, such as clinics, salons and trades. An AI phone receptionist (with website chat and WhatsApp add-ons) for small businesses in the US and Canada, sold month to month from $45.
+
 ### How much does Call Agent AI cost a year?
 
-Call Agent AI's lowest published plan, Phone Starter, is $45 a month, or $540 a year. For 300 calls a month of 3 minutes each, Phone Growth costs $144 a month, or $1,728 for twelve months at the same usage. Prices from callagentai.com, read Dec 27, 2026. Renewal prices can change.
+Call Agent AI's lowest published plan, Phone Starter, is $45 a month, or $540 a year. For 300 calls a month of 3 minutes each, Phone Growth costs $144 a month, or $1,728 for twelve months at the same usage. Prices from callagentai.com, read Dec 30, 2026. Renewal prices can change.
+
+### Is Call Agent AI legit, and is it any good?
+
+It is based in Oakville, Ontario, Canada. On our own test calls its receptionist scored 66 of 100. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. You can try it for 7 days before you pay. [How each receptionist did on the same calls](https://aireceptionists.cc/call-test).
 
 ### Has Call Agent AI raised its prices?
 
-Yes. The lowest price of its phone plans is still $45 a month (90 minutes). A month of 300 calls of three minutes came to $108 then and comes to $144 now. From dated copies of callagentai.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 27, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
+Yes. The lowest price of its phone plans is still $45 a month (90 minutes). A month of 300 calls of three minutes came to $108 then and comes to $144 now. From dated copies of callagentai.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 30, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is Call Agent AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Call Agent AI that costs least at that volume comes to $144 a month on its published prices. Of the 112 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 16 cost less (the lowest, Caddy, $19.99) and 96 cost more. Across every kind of product for the same trades, 28 of 164 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Call Agent AI](https://aireceptionists.cc/receptionists/callagentai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Call Agent AI that costs least at that volume comes to $144 a month on its published prices. Of the 113 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 16 cost less (the lowest, Caddy, $19.99) and 97 cost more. Across every kind of product for the same trades, 28 of 177 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Call Agent AI](https://aireceptionists.cc/receptionists/callagentai/alternatives).
 
 ### Is Call Agent AI or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $409 for Frontivo.io, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Call Agent AI vs Frontivo.io, side by side](https://aireceptionists.cc/compare/callagentai-vs-frontivo).
+At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $409 for Frontivo.io, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [Call Agent AI vs Frontivo.io, side by side](https://aireceptionists.cc/compare/callagentai-vs-frontivo).
 
 ### Is Call Agent AI or My AI Front Desk cheaper?
 
-At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $264 for My AI Front Desk, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Call Agent AI vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/callagentai-vs-my-ai-front-desk).
+At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $264 for My AI Front Desk, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [Call Agent AI vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/callagentai-vs-my-ai-front-desk).
 
 ### Does Call Agent AI have a free trial?
 
-Yes: Call Agent AI states a 7-day free trial with no card needed, and its plans then start at $45 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Call Agent AI states a 7-day free trial with no card needed, and its plans then start at $45 a month. [Every AI receptionist you can start without a card](https://aireceptionists.cc/free-trial/no-credit-card).
 
 ### Can I call Call Agent AI's AI receptionist before I buy?
 
@@ -89,7 +97,7 @@ Call Agent AI names 18 trades on its own pages: dental offices, medical practice
 
 ### What are the alternatives to Call Agent AI?
 
-308 other AI receptionists and answering services serve the same trades or any small business. Call Agent AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+363 other AI receptionists and answering services serve the same trades or any small business. Call Agent AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -6,7 +6,7 @@
 
 | Receptionist | 300 calls a month | Connection | In its own words |
 | --- | ---: | --- | --- |
-| [Leadlock](https://aireceptionists.cc/receptionists/leadlock) | $259 | Direct | "NexHealth ... work out of the box." ([source](https://www.leadlock.ai/about)) |
+| [Leadlock](https://aireceptionists.cc/receptionists/leadlock) | $259 | Direct | "Leadlock answers your calls and books the patient into your NexHealth schedule while they are still on the line." ([source](https://www.leadlock.ai/integrations/nexhealth/)) |
 | [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | Direct | "NexHealth / Calendar & Scheduling" ([source](https://www.abby.com/integrations/)) |
 | [KickCall](https://aireceptionists.cc/receptionists/kickcall) | Quote only | Direct | "NexHealth AI Voice Receptionist for NexHealth Users Healthcare Software Live" ([source](https://www.kickcall.ai/integrations)) |
 | [OpenCall.ai](https://aireceptionists.cc/receptionists/opencall-ai) | Quote only | Direct | "Cloud9 EndoVision NexHealth Zendesk Google Sheets Google Calendar Gmail Slack" ([source](https://opencall.ai/)) |
@@ -22,7 +22,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/nexhealth](ht
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-28. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-30. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

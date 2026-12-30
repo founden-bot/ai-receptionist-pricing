@@ -26,9 +26,21 @@ What 300 calls a month cost at Slang AI cannot be worked out from its pages. The
 
 ## More about Slang AI
 
+### What is Slang AI?
+
+Slang AI is an AI that answers full-service restaurants' phones and books reservations. AI phone concierge built for full-service restaurants that answers guest calls 24/7, books and changes reservations in the restaurant's reservation system, and captures private-event leads.
+
 ### How much does Slang AI cost a year?
 
 Slang AI's lowest published plan, Core, is $399 a month, or $4,788 a year. With annual billing it is $379 a month, or $4,548 a year. Prices from slang.ai, read Dec 27, 2026. Renewal prices can change.
+
+### Is Slang AI legit, and is it any good?
+
+Alex and Gabe, who worked together at Spotify, founded it. It is based in New York, NY, US. It has 4.4 of 5 from 57 G2 reviews. Your order renews for the same length again, unless you write at least 30 days before it ends.
+
+### What do customers say about Slang AI?
+
+It has 4.4 of 5 from 57 reviews on G2 (Dec 30, 2026).
 
 ### Can I cancel Slang AI?
 
@@ -40,7 +52,7 @@ Slang says setup takes under 30 minutes of your time, and a restaurant can be li
 
 ### Does Slang AI have a free trial?
 
-Slang AI offers a free trial, but the pages we read do not state how long it runs. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Slang AI offers a free trial, but the pages we read do not state how long it runs. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is Slang AI HIPAA compliant?
 
@@ -56,7 +68,7 @@ Slang AI names one trade on its own pages: restaurants.
 
 ### What are the alternatives to Slang AI?
 
-197 other AI receptionists and answering services serve the same trades. Slang AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+241 other AI receptionists and answering services serve the same trades. Slang AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

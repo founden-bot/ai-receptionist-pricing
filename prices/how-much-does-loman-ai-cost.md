@@ -31,15 +31,23 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | --- | ---: | --- |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Square |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $89 | None of the same |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | None of the same |
+| [BarkReply](https://aireceptionists.cc/receptionists/barkreply) | $99 | Square |
 | [Maple](https://aireceptionists.cc/receptionists/maple) | $150 | Toast, Square, Clover, SpotOn |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $154 | Square |
 
 ## More about Loman AI
 
+### What is Loman AI?
+
+Loman AI is an AI that answers restaurant phones, taking orders and reservations around the clock. 24/7 AI phone agent built for restaurants that takes phone orders and reservations, answers menu and hours questions, and syncs tickets and bookings into the restaurant's POS and reservation systems, billed per location.
+
 ### How much does Loman AI cost a year?
 
 Loman AI's lowest published plan, Starting price, order taking included, is $199 a month, or $2,388 a year. For 300 calls a month of 3 minutes each, Starting price, order taking included costs $199 a month, or $2,388 for twelve months at the same usage. Prices from loman.ai, read Dec 28, 2026. Renewal prices can change.
+
+### Is Loman AI legit, and is it any good?
+
+It is based in Austin, TX, US. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
 
 ### How long does Loman AI take to set up?
 
@@ -47,19 +55,19 @@ Loman says setup takes 24 to 48 hours.
 
 ### Is Loman AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Loman AI that costs least at that volume comes to $199 a month on its published prices. Of the 82 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 36 cost less (the lowest, Caddy, $19.99) 5 the same, and 41 cost more. Across every kind of product for the same trades, 54 of 126 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Loman AI](https://aireceptionists.cc/receptionists/loman-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Loman AI that costs least at that volume comes to $199 a month on its published prices. Of the 84 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 37 cost less (the lowest, Caddy, $19.99) 5 the same, and 42 cost more. Across every kind of product for the same trades, 55 of 139 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Loman AI](https://aireceptionists.cc/receptionists/loman-ai/alternatives).
 
 ### Is Loman AI or AI Phone 360 cheaper?
 
-At 300 calls a month of about 3 minutes, Loman AI costs less: $199 a month against $266.24 for AI Phone 360, on their published prices (read Dec 28, 2026 and Dec 27, 2026). At another volume the order can change. [AI Phone 360 vs Loman AI, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-loman-ai).
+At 300 calls a month of about 3 minutes, Loman AI costs less: $199 a month against $266.24 for AI Phone 360, on their published prices (read Dec 28, 2026 and Dec 30, 2026). At another volume the order can change. [AI Phone 360 vs Loman AI, side by side](https://aireceptionists.cc/compare/ai-phone-360-vs-loman-ai).
 
 ### Is Loman AI or AI Recepts cheaper?
 
-At 300 calls a month of about 3 minutes, Loman AI costs less: $199 a month against $219 for AI Recepts, on their published prices (read Dec 28, 2026 and Dec 27, 2026). At another volume the order can change. [AI Recepts vs Loman AI, side by side](https://aireceptionists.cc/compare/ai-recepts-vs-loman-ai).
+At 300 calls a month of about 3 minutes, Loman AI costs less: $199 a month against $219 for AI Recepts, on their published prices (read Dec 28, 2026 and Dec 30, 2026). At another volume the order can change. [AI Recepts vs Loman AI, side by side](https://aireceptionists.cc/compare/ai-recepts-vs-loman-ai).
 
 ### Does Loman AI have a free trial?
 
-The pages of Loman AI we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Loman AI we read do not mention a free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear Loman AI before I buy?
 
@@ -79,7 +87,7 @@ Loman AI names one trade on its own pages: restaurants.
 
 ### What are the alternatives to Loman AI?
 
-197 other AI receptionists and answering services serve the same trades. Loman AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+241 other AI receptionists and answering services serve the same trades. Loman AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

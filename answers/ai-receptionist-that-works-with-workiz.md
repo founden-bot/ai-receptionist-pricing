@@ -1,6 +1,6 @@
-# AI receptionists that work with Workiz: 23 compared by monthly bill (December 2026)
+# AI receptionists that work with Workiz: 24 compared by monthly bill (December 2026)
 
-**Short answer.** 23 AI receptionists and answering services say on their own pages that they connect to Workiz, 17 of them directly. For 300 calls a month, the lowest bills among the direct ones are [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149), [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149) and [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), each on a plan that includes the connection. Workiz sells an AI receptionist of its own, Genius Answering. Quoted by its sales team, on top of a Workiz plan. It answers calls, emails and texts and books, moves and dispatches jobs in Workiz.
+**Short answer.** 24 AI receptionists and answering services say on their own pages that they connect to Workiz, 17 of them directly. For 300 calls a month, the lowest bills among the direct ones are [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149), [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149) and [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299), each on a plan that includes the connection. Workiz sells an AI receptionist of its own, Genius Answering. Quoted by its sales team, on top of a Workiz plan. It answers calls, emails and texts and books, moves and dispatches jobs in Workiz.
 
 ## What each says about Workiz
 
@@ -24,7 +24,7 @@
 | [VoiceValet](https://aireceptionists.cc/receptionists/voicevalet) | Quote only | Direct | "Workiz Field service How it works with Workiz" ([source](https://voicevalet.ai/integrations)) |
 | [Workiz Genius Answering](https://aireceptionists.cc/receptionists/workiz-genius-answering) | Quote only | Direct | "Embedded into your CRM & dispatching system. ... Book, reschedule, or cancel jobs ... Let clients schedule or reschedule on their own with smart dispatching that knows yo" ([source](https://www.workiz.com/features/genius-answering/)) |
 
-Also: Tinylawn (Zapier), AnswerFirst, Ask Benny, Go Answer, Hailey and Local Call AI.
+Also: Tinylawn (Zapier), AnswerFirst, Ask Benny, Contractor In Charge, Go Answer, Hailey and Local Call AI.
 
 ## Before you pay
 
@@ -34,7 +34,7 @@ Every one of them with its plans: [aireceptionists.cc/integrations/workiz](https
 
 ## How the bills are worked out
 
-A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-28. Nobody pays for a place: the order is the bill.
+A bill is the plan plus the extra minutes or calls it would charge for 100, 300 and 600 calls a month of 3 minutes each, on the company's cheapest plan for that month. Taxes and setup fees are not in it. Prices come from each company's own pages, the newest read on 2026-12-30. Nobody pays for a place: the order is the bill.
 
 Your own number of calls: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every price as a table: [monthly_cost.csv](../monthly_cost.csv).
 

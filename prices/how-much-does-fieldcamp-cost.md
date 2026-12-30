@@ -24,9 +24,17 @@ What 300 calls a month cost at FieldCamp cannot be worked out from its pages. Th
 
 ## More about FieldCamp
 
+### What is FieldCamp?
+
+FieldCamp is job software for field service shops that also sells an AI voice receptionist. Field service management software (scheduling, dispatch, jobs, invoicing) that also sells an AI voice receptionist for after-hours and overflow calls, aimed at HVAC, plumbing, electrical, cleaning and similar field-service shops.
+
+### Is FieldCamp legit, and is it any good?
+
+It is based in Brampton, Ontario, Canada. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call. You can try it for 7 days before you pay.
+
 ### Does FieldCamp have a free trial?
 
-Yes: FieldCamp states a 7-day free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+FieldCamp states a 7-day free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is FieldCamp HIPAA compliant?
 
@@ -42,7 +50,7 @@ FieldCamp names 6 trades on its own pages: HVAC contractors, plumbers, electrici
 
 ### What are the alternatives to FieldCamp?
 
-220 other AI receptionists and answering services serve the same trades. FieldCamp alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+266 other AI receptionists and answering services serve the same trades. FieldCamp alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

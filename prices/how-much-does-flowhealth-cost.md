@@ -8,17 +8,29 @@ What 300 calls a month cost at FlowHealth cannot be worked out from its pages. T
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | athenahealth, eClinicalWorks, ModMed |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | athenahealth, eClinicalWorks, ModMed |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $310 | athenahealth, eClinicalWorks, ModMed |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | ModMed, eClinicalWorks, athenahealth, DrChrono |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | athenahealth, DrChrono, eClinicalWorks, ModMed |
 | [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $679 | ModMed, eClinicalWorks, athenahealth |
 
 ## More about FlowHealth
 
+### What is FlowHealth?
+
+FlowHealth sells Emma, an AI receptionist that answers patient calls for specialty medical practices. FlowHealth sells Emma, an AI receptionist for specialty medical practices. Emma answers patient calls, books appointments and handles routine questions, writing into the practice's EHR (electronic health record) system, and routes calls that need a person to the practice's staff.
+
+### Is FlowHealth legit, and is it any good?
+
+It is based in Los Angeles, United States. It has 4.9 of 5 from 4 reviews on Capterra (Dec 30, 2026).
+
+### What do customers say about FlowHealth?
+
+It has 4.9 of 5 from 4 reviews on Capterra (Dec 30, 2026).
+
 ### Does FlowHealth have a free trial?
 
-The pages of FlowHealth we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of FlowHealth we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is FlowHealth HIPAA compliant?
 
@@ -34,7 +46,7 @@ FlowHealth names 3 trades on its own pages: medical practices, med spas and ther
 
 ### What are the alternatives to FlowHealth?
 
-226 other AI receptionists and answering services serve the same trades. FlowHealth alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+273 other AI receptionists and answering services serve the same trades. FlowHealth alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

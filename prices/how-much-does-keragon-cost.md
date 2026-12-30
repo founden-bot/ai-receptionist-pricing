@@ -8,7 +8,7 @@ What 300 calls a month cost at Keragon cannot be worked out from its pages. The 
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Open Dental, athenahealth, eClinicalWorks, ModMed |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $310 | Open Dental, athenahealth, eClinicalWorks, ModMed |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Open Dental, athenahealth, Tebra, DrChrono |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Open Dental, ModMed, GoHighLevel, Salesforce |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Open Dental, athenahealth, Tebra, DrChrono |
@@ -16,9 +16,21 @@ What 300 calls a month cost at Keragon cannot be worked out from its pages. The 
 
 ## More about Keragon
 
+### What is Keragon?
+
+Keragon is a healthcare automation tool whose AI receptionist answers practice calls and books visits. Keragon is a HIPAA-compliant automation and AI-agent platform for healthcare practices, built without code and connected to their EHR and other tools. Its AI receptionist answers the practice's calls through a voice AI tool the practice connects, books the visit into the EHR, and hands urgent calls to a person.
+
+### Is Keragon legit, and is it any good?
+
+It is based in New York, United States. It has 4.8 of 5 from 28 G2 reviews of Keragon. You can try it for 14 days before you pay.
+
+### What do customers say about Keragon?
+
+It has 4.8 of 5 from 28 reviews on G2 (Dec 30, 2026). They are about all of Keragon, not its AI receptionist alone.
+
 ### Does Keragon have a free trial?
 
-Yes: Keragon states a 14-day free trial with no card needed. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+Keragon states a 14-day free trial with no card needed. [Every AI receptionist you can start without a card](https://aireceptionists.cc/free-trial/no-credit-card).
 
 ### Is Keragon HIPAA compliant?
 
@@ -34,7 +46,7 @@ Keragon names 5 trades on its own pages: dental offices, medical practices, med 
 
 ### What are the alternatives to Keragon?
 
-238 other AI receptionists and answering services serve the same trades. Keragon alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+286 other AI receptionists and answering services serve the same trades. Keragon alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

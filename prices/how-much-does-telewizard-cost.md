@@ -8,13 +8,21 @@ What 300 calls a month cost at TeleWizard cannot be worked out from its pages. T
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Clio |
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $146 | Clio |
 | [Aira](https://aireceptionists.cc/receptionists/aira) | $160 | None of the same |
+| [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Clio |
 | [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $160 | Clio |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Clio |
 
 ## More about TeleWizard
+
+### What is TeleWizard?
+
+TeleWizard sells AI agents that answer calls and book appointments for law firms and healthcare clinics. TeleWizard sells AI phone agents and messaging agents for businesses that take many enquiries, for businesses such as law firms and healthcare clinics. Its agents answer calls, collect caller details, book appointments in connected calendars and practice software, and route calls by warm or blind transfer.
+
+### Is TeleWizard legit, and is it any good?
+
+TeleWizard is a product of NextGen AI Tech, LLC, the company its terms of service name as the operator of the site and the software. It is based in San Francisco, United States. TeleWizard's site shows six reviews of five stars each. We found no outside review page to check them against. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website.
 
 ### What do TeleWizard reviews say?
 
@@ -22,7 +30,7 @@ TeleWizard's site shows six reviews of five stars each. We found no outside revi
 
 ### Does TeleWizard have a free trial?
 
-The pages of TeleWizard we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of TeleWizard we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call TeleWizard's AI receptionist before I buy?
 
@@ -42,7 +50,7 @@ TeleWizard names 5 trades on its own pages: medical practices, law firms, hotels
 
 ### What are the alternatives to TeleWizard?
 
-241 other AI receptionists and answering services serve the same trades. TeleWizard alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+291 other AI receptionists and answering services serve the same trades. TeleWizard alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

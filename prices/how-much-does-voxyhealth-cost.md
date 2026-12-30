@@ -8,13 +8,17 @@ What 300 calls a month cost at VoxyHealth cannot be worked out from its pages. T
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | athenahealth, eClinicalWorks |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | athenahealth, eClinicalWorks |
+| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $310 | athenahealth, eClinicalWorks |
 | [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | athenahealth, eClinicalWorks, NextGen |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | athenahealth, eClinicalWorks, NextGen |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | athenahealth, eClinicalWorks, NextGen |
 
 ## More about VoxyHealth
+
+### What is VoxyHealth?
+
+VoxyHealth sells AI voice agents that answer patient calls for clinics, health systems and insurers. VoxyHealth sells AI voice agents to clinics, physician groups, health systems and health plans. The agents answer patient calls, book appointments into the EHR, and make outbound care gap calls, handing a call to staff when it needs a person.
 
 ### How long does VoxyHealth take to set up?
 
@@ -22,7 +26,7 @@ Voxy says a new use takes days to set up, and that it connects to the systems yo
 
 ### Does VoxyHealth have a free trial?
 
-The pages of VoxyHealth we read do not mention a free trial; it sells through a demo or a quote. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of VoxyHealth we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is VoxyHealth HIPAA compliant?
 
@@ -38,7 +42,7 @@ VoxyHealth names 2 trades on its own pages: medical practices and insurance agen
 
 ### What are the alternatives to VoxyHealth?
 
-220 other AI receptionists and answering services serve the same trades. VoxyHealth alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+267 other AI receptionists and answering services serve the same trades. VoxyHealth alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

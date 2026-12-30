@@ -1,6 +1,6 @@
 # How much does TTYL cost? Every published plan (December 2026)
 
-**Short answer.** TTYL is an AI receptionist. Its lowest published plan is $14.99 a month. Billed on top: Its App Store page lists subscriptions from $14.99 to $49.99 a month. The app shows which one you are offered. Read on apps.apple.com, Dec 27, 2026.
+**Short answer.** TTYL is an AI receptionist. Its lowest published plan is $14.99 a month. Billed on top: Its App Store page lists subscriptions from $14.99 to $49.99 a month. The app shows which one you are offered. Read on apps.apple.com, Dec 30, 2026.
 
 ## Every plan
 
@@ -9,13 +9,21 @@
 | Monthly subscription (lowest price on the App Store) | $14.99 | Not stated | Not stated |
 | Monthly subscription (highest price on the App Store) | $49.99 | Not stated | Not stated |
 
-Prices read on [its own page](https://apps.apple.com/us/app/ai-phone-receptionist-ttyl/id6739326986), 2026-12-27.
+Prices read on [its own page](https://apps.apple.com/us/app/ai-phone-receptionist-ttyl/id6739326986), 2026-12-30.
 
 ## More about TTYL
 
+### What is TTYL?
+
+TTYL is a phone app whose AI answers calls you miss, for professionals and small business owners. TTYL is an iPhone and iPad app from Pure Labs Inc. that answers calls on the user's own number when they are busy or do not pick up, screens spam, and sends a summary. It is aimed at individual professionals and small business owners, and it is sold through the App Store subscriptions.
+
 ### How much does TTYL cost a year?
 
-TTYL's lowest published plan, Monthly subscription (lowest price on the App Store), is $14.99 a month, or $179.88 a year. With annual billing it is $9.17 a month, or $110.04 a year. Prices from apps.apple.com, read Dec 27, 2026. Renewal prices can change.
+TTYL's lowest published plan, Monthly subscription (lowest price on the App Store), is $14.99 a month, or $179.88 a year. With annual billing it is $9.17 a month, or $110.04 a year. Prices from apps.apple.com, read Dec 30, 2026. Renewal prices can change.
+
+### Is TTYL legit, and is it any good?
+
+Its app has 4.7 of 5 from 382 ratings on Apple's App Store. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. You can try it for 7 days before you pay.
 
 ### What do customers say about TTYL?
 
@@ -23,7 +31,7 @@ Its app has 4.7 of 5 from 382 ratings on Apple's App Store. Of the 50 written Ap
 
 ### Does TTYL have a free trial?
 
-Yes: TTYL states a 7-day free trial, and its plans then start at $14.99 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+TTYL states a 7-day free trial, and its plans then start at $14.99 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Is TTYL HIPAA compliant?
 
@@ -35,7 +43,7 @@ TTYL sells to any small business and names no trade in particular.
 
 ### What are the alternatives to TTYL?
 
-180 other AI receptionists and answering services serve the same trades or any small business. TTYL alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+223 other AI receptionists and answering services serve the same trades or any small business. TTYL alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

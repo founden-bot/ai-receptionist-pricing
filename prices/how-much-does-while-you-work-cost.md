@@ -36,25 +36,37 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ## More about While You Work
 
+### What is While You Work?
+
+While You Work is an AI receptionist that answers missed calls for UK trades and small businesses. While You Work is an AI receptionist for UK trades and small businesses that answers the calls a business misses in its own name, takes the caller's details and emails them within a minute. Calls are counted per call on monthly plans from £39 plus VAT, with the US and UK sites listed separately.
+
 ### How much does While You Work cost a year?
 
 While You Work's lowest published plan, Starter (£39 + VAT), is $50 a month, or $600 a year. For 300 calls a month of 3 minutes each, Business (£129 + VAT) costs $165 a month, or $1,980 for twelve months at the same usage before extras. Prices from whileyouwork.ai, read Dec 24, 2026. Renewal prices can change.
 
+### Is While You Work legit, and is it any good?
+
+It is based in Broadstone, United Kingdom. It has 4.0 of 5 from 3 reviews on Trustpilot (Dec 30, 2026). You can try it for 7 days before you pay.
+
+### What do customers say about While You Work?
+
+It has 4.0 of 5 from 3 reviews on Trustpilot (Dec 30, 2026).
+
 ### Is While You Work cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of While You Work that costs least at that volume comes to $165 a month on its published prices. Of the 96 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 30 cost less (the lowest, Caddy, $19.99) and 66 cost more. Across every kind of product for the same trades, 46 of 146 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than While You Work](https://aireceptionists.cc/receptionists/while-you-work/alternatives).
+At 300 calls a month of about 3 minutes, the plan of While You Work that costs least at that volume comes to $165 a month on its published prices. Of the 97 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 31 cost less (the lowest, Caddy, $19.99) and 66 cost more. Across every kind of product for the same trades, 47 of 159 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than While You Work](https://aireceptionists.cc/receptionists/while-you-work/alternatives).
 
 ### Is While You Work or Upfirst cheaper?
 
-At 300 calls a month of about 3 minutes, Upfirst costs less: $159.95 a month against $165 for While You Work, on their published prices (read Dec 24, 2026 and Dec 27, 2026). At another volume the order can change. [Upfirst vs While You Work, side by side](https://aireceptionists.cc/compare/upfirst-vs-while-you-work).
+At 300 calls a month of about 3 minutes, Upfirst costs less: $159.95 a month against $165 for While You Work, on their published prices (read Dec 24, 2026 and Dec 30, 2026). At another volume the order can change. [Upfirst vs While You Work, side by side](https://aireceptionists.cc/compare/upfirst-vs-while-you-work).
 
 ### Is While You Work or Dialzara cheaper?
 
-At 300 calls a month of about 3 minutes, While You Work costs less: $165 a month against $349 for Dialzara, on their published prices (read Dec 24, 2026 and Dec 27, 2026). At another volume the order can change. [Dialzara vs While You Work, side by side](https://aireceptionists.cc/compare/dialzara-vs-while-you-work).
+At 300 calls a month of about 3 minutes, While You Work costs less: $165 a month against $349 for Dialzara, on their published prices (read Dec 24, 2026 and Dec 30, 2026). At another volume the order can change. [Dialzara vs While You Work, side by side](https://aireceptionists.cc/compare/dialzara-vs-while-you-work).
 
 ### Does While You Work have a free trial?
 
-Yes: While You Work states a 7-day free trial with no card needed, and its plans then start at $50 a month. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+While You Work states a 7-day free trial with no card needed, and its plans then start at $50 a month. [Every AI receptionist you can start without a card](https://aireceptionists.cc/free-trial/no-credit-card).
 
 ### Is While You Work HIPAA compliant?
 
@@ -70,7 +82,7 @@ While You Work names 25 trades on its own pages: HVAC contractors, plumbers, ele
 
 ### What are the alternatives to While You Work?
 
-236 other AI receptionists and answering services serve the same trades or any small business. While You Work alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+281 other AI receptionists and answering services serve the same trades or any small business. While You Work alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

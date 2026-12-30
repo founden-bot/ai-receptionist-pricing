@@ -1,6 +1,6 @@
 # How much does Autocalls cost? Every plan and the real monthly bill (December 2026)
 
-**Short answer.** Autocalls is a platform for building your own AI voice agent. Its lowest published plan is $34 a month with 120 minutes. An extra minute costs $0.20. 300 calls a month of about 3 minutes each come to $161 a month on Pro before extras. Billed on top: Plus a phone number from $3.99 a month, or your own number at no charge. Read on autocalls.ai, Dec 27, 2026.
+**Short answer.** Autocalls is a platform for building your own AI voice agent. Its lowest published plan is $34 a month with 120 minutes. An extra minute costs $0.20. 300 calls a month of about 3 minutes each come to $161 a month on Pro before extras. Billed on top: Plus a phone number from $3.99 a month, or your own number at no charge. Read on autocalls.ai, Dec 30, 2026.
 
 ## Every plan
 
@@ -10,7 +10,7 @@
 | Pro | $129 | 700 minutes | $0.16 a minute |
 | Agency | $249 | 1,700 minutes | $0.09 a minute |
 
-Prices read on [its own page](https://autocalls.ai/pricing), 2026-12-27.
+Prices read on [its own page](https://autocalls.ai/pricing), 2026-12-30.
 
 ## What a real month comes to
 
@@ -34,31 +34,39 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | --- | ---: | --- |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | GoHighLevel, Google Calendar, Microsoft Outlook |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, Calendly, Cal.com |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $90 | Google Calendar, Microsoft Outlook, Calendly, Cal.com |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $144 | Cal.com |
 | [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Calendly, GoHighLevel |
+| [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Calendly, Google Calendar, Microsoft Outlook |
 
 ## More about Autocalls
 
+### What is Autocalls?
+
+Autocalls is a platform for AI phone agents that answer and make calls, also resold by agencies. Autocalls is a platform for AI phone agents that answer and make calls. Every plan includes the model, the voice and the transcription in one price per minute, and agencies can run it under their own brand for unlimited clients.
+
 ### How much does Autocalls cost a year?
 
-Autocalls' lowest published plan, Starter, is $34 a month, or $408 a year. For 300 calls a month of 3 minutes each, Pro costs $161 a month, or $1,932 for twelve months at the same usage before extras. Prices from autocalls.ai, read Dec 27, 2026. Renewal prices can change.
+Autocalls' lowest published plan, Starter, is $34 a month, or $408 a year. For 300 calls a month of 3 minutes each, Pro costs $161 a month, or $1,932 for twelve months at the same usage before extras. Prices from autocalls.ai, read Dec 30, 2026. Renewal prices can change.
+
+### Is Autocalls legit, and is it any good?
+
+It is based in Iasi, Romania. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
 
 ### Is Autocalls cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Autocalls that costs least at that volume comes to $161 a month on its published prices. Of the 15 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 9 cost less (the lowest, Retell AI, $63) and 6 cost more. Across every kind of product for the same trades, 44 of 150 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Autocalls](https://aireceptionists.cc/receptionists/autocalls/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Autocalls that costs least at that volume comes to $161 a month on its published prices. Of the 16 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 10 cost less (the lowest, Telnyx AI, $45) and 6 cost more. Across every kind of product for the same trades, 45 of 163 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Autocalls](https://aireceptionists.cc/receptionists/autocalls/alternatives).
 
 ### Is Autocalls or Bland AI cheaper?
 
-At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $161 for Autocalls, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Autocalls vs Bland AI, side by side](https://aireceptionists.cc/compare/autocalls-vs-bland-ai).
+At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $161 for Autocalls, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [Autocalls vs Bland AI, side by side](https://aireceptionists.cc/compare/autocalls-vs-bland-ai).
 
 ### Is Autocalls or Call Agent AI cheaper?
 
-At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $161 for Autocalls, on their published prices (read Dec 27, 2026 and Dec 27, 2026). At another volume the order can change. [Autocalls vs Call Agent AI, side by side](https://aireceptionists.cc/compare/autocalls-vs-callagentai).
+At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month against $161 for Autocalls, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [Autocalls vs Call Agent AI, side by side](https://aireceptionists.cc/compare/autocalls-vs-callagentai).
 
 ### Does Autocalls have a free trial?
 
-The pages of Autocalls we read do not mention a free trial. [Every AI receptionist's free trial](https://aireceptionists.cc/free-trial).
+The pages of Autocalls we read do not mention a free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear Autocalls before I buy?
 
@@ -78,7 +86,7 @@ Autocalls names 9 trades on its own pages: medical practices, HVAC contractors, 
 
 ### What are the alternatives to Autocalls?
 
-279 other AI receptionists and answering services serve the same trades or any small business. Autocalls alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+331 other AI receptionists and answering services serve the same trades or any small business. Autocalls alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 
