@@ -11,7 +11,7 @@ With an AI receptionist, 100 calls of about 3 minutes cost from $20 a month (Cad
 | Puts urgent calls through to you | $30 (SkipCalls) | 109 |
 | Texts the caller | $30 (SkipCalls) | 99 |
 | Those three on one plan | $30 (SkipCalls) | 85 |
-| Answers in Spanish | $30 (SkipCalls) | 76 |
+| Answers in Spanish | $30 (SkipCalls) | 68 |
 | Signs a HIPAA agreement (BAA) | $37 (Balaay) | 34 |
 
 ## 100 calls a month, by business

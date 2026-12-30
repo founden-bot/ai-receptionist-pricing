@@ -23,7 +23,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | Puts urgent calls through to you | $50 (SkipCalls) | $99 (GlobCall) | 46 |
 | Texts the caller | $39 (RingReady) | $39 (RingReady) | 48 |
 | All three on one plan | $50 (SkipCalls) | $99 (GlobCall) | 43 |
-| Answers in Spanish | $39 (RingReady) | $39 (RingReady) | 36 |
+| Answers in Spanish | $49 (Jodie) | $49 (Jodie) | 33 |
 | Prints how much use is included | $49 (Jodie) | $49 (Jodie) | 44 |
 
 ## The software property managers use

@@ -4,7 +4,7 @@ Yes. These were the offers available on December 30, 2026.
 
 50% off every phone plan user for 3 months with code HALFOFF. [See the discount and terms](https://aireceptionists.cc/deals#deal-vendor-phone-com).
 
-Limited-time offer: the AI Receptionist add-on at $24.99 a month for the first year, then $49.99. The add-on needs a Phone.com phone plan, from $18 a month. It includes 100 minutes, then costs $0.50 a minute. Phone.com states no end date. Its code HALFOFF takes 50% off the phone plan's users for 3 months; its pages do not say whether the two apply together. [See the sale](https://aireceptionists.cc/deals#deal-sale-first-year-phone-com) (checked December 26, 2026).
+Limited-time offer: the AI Receptionist add-on at $24.99 a month for the first year, then $49.99. The add-on needs a Phone.com phone plan, from $18 a month. It includes 100 minutes, then costs $0.50 a minute. Phone.com states no end date. Its code HALFOFF takes 50% off the phone plan's users for 3 months; its pages do not say whether the two apply together. [See the sale](https://aireceptionists.cc/deals#deal-sale-first-year-phone-com) (checked December 30, 2026).
 
 At 300 calls a month and three minutes per call, the regular monthly bill at [Phone.com AI Receptionist](https://aireceptionists.cc/receptionists/phone-com) is $467.99.
 

@@ -22,7 +22,7 @@ A price marked * is of a plan that prints no number of calls it stops at; its te
 | Puts urgent calls through to you | [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40*) | 107 |
 | Texts the caller | [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39*) | 97 |
 | Those three on one plan | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50) | 84 |
-| Answers in Spanish | [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39*) | 74 |
+| Answers in Spanish | [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40*) | 66 |
 | Signs a HIPAA agreement (BAA) | [Balaay](https://aireceptionists.cc/receptionists/balaay) ($79) | 34 |
 
 ## Why the starting price misleads

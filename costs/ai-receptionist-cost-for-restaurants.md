@@ -23,7 +23,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | Puts urgent calls through to you | $50 (SkipCalls) | $99 (GlobCall) | 43 |
 | Texts the caller | $50 (SkipCalls) | $99 (GlobCall) | 40 |
 | All three on one plan | $50 (SkipCalls) | $99 (GlobCall) | 37 |
-| Answers in Spanish | $50 (SkipCalls) | $150 (Maple) | 34 |
+| Answers in Spanish | $50 (SkipCalls) | $150 (Maple) | 33 |
 | Prints how much use is included | $50 (SkipCalls) | $250 (NeverClosed.AI) | 40 |
 
 ## The software restaurants use

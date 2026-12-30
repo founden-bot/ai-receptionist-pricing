@@ -1,13 +1,13 @@
 # 2027 Dental & Medspa Missed-Call ROI Benchmark: Patient Value, HIPAA BAAs & Verified 300-Call Pricing
 
 > Canonical live guide, with calculators and current offers: https://aireceptionists.cc/blog/dental-medspa-missed-call-roi-benchmark-2027
-> Updated: 2026-12-27 | Dataset: 385 AI receptionists and answering services (CC BY 4.0)
+> Updated: 2026-12-27 | Dataset: 386 AI receptionists and answering services (CC BY 4.0)
 
-**Direct answer (updated December 2026 for Q1 2027 dental & medspa budgets):** In our editable starting scenarios, a single-location dental office missing **12 calls/week at $500 initial patient value and 40% booking conversion** leaves **$10,392/month ($124,704/year)** on the table. A med spa missing **10 calls/week at $225 a visit ([the median is $216](https://aireceptionists.cc/average-job-value#med-spas)) and 40% conversion** leaves **$3,897/month ($46,764/year)** unbooked. A single missed Invisalign, dental implant, or laser package worth $2,500 to $5,500 pays for most of a year of AI reception or more. Across 139 vendors naming dental offices and 49 naming med spas in our 385-vendor open dataset, published 300-call monthly bills on a plan that comes with a HIPAA BAA start from [Balaay](https://aireceptionists.cc/receptionists/balaay) ($79/mo) for dental offices and [Balaay](https://aireceptionists.cc/receptionists/balaay) ($79/mo) for med spas, with **107 vendors stating on their own pages that they sign a HIPAA Business Associate Agreement (BAA)**.
+**Direct answer (updated December 2026 for Q1 2027 dental & medspa budgets):** In our editable starting scenarios, a single-location dental office missing **12 calls/week at $500 initial patient value and 40% booking conversion** leaves **$10,392/month ($124,704/year)** on the table. A med spa missing **10 calls/week at $225 a visit ([the median is $216](https://aireceptionists.cc/average-job-value#med-spas)) and 40% conversion** leaves **$3,897/month ($46,764/year)** unbooked. A single missed Invisalign, dental implant, or laser package worth $2,500 to $5,500 pays for most of a year of AI reception or more. Across 139 vendors naming dental offices and 49 naming med spas in our 386-vendor open dataset, published 300-call monthly bills on a plan that comes with a HIPAA BAA start from [Balaay](https://aireceptionists.cc/receptionists/balaay) ($79/mo) for dental offices and [Balaay](https://aireceptionists.cc/receptionists/balaay) ($79/mo) for med spas, with **107 vendors stating on their own pages that they sign a HIPAA Business Associate Agreement (BAA)**.
 
 Front-desk coordinators at dental clinics and aesthetic practices check patients in, verify PPO benefits, collect copays, and turn over operatories at the exact hours prospective new patients call. When line two rolls to voicemail during lunch or after 5pm, callers rarely wait for a next-day callback.
 
-Every price, HIPAA BAA statement, free trial, and practice-management integration below is generated live from our 385-vendor CC BY 4.0 open dataset on [/data](https://aireceptionists.cc/data).
+Every price, HIPAA BAA statement, free trial, and practice-management integration below is generated live from our 386-vendor CC BY 4.0 open dataset on [/data](https://aireceptionists.cc/data).
 
 ## 2027 dental & medspa missed-call math (editable worked scenarios)
 

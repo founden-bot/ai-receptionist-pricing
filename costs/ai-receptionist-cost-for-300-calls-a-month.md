@@ -11,7 +11,7 @@ With an AI receptionist, 300 calls of about 3 minutes cost from $20 a month (Cad
 | Puts urgent calls through to you | $40 (Answering Machine) | 107 |
 | Texts the caller | $39 (RingReady) | 97 |
 | Those three on one plan | $50 (SkipCalls) | 84 |
-| Answers in Spanish | $39 (RingReady) | 74 |
+| Answers in Spanish | $40 (Answering Machine) | 66 |
 | Signs a HIPAA agreement (BAA) | $79 (Balaay) | 34 |
 
 ## 300 calls a month, by business

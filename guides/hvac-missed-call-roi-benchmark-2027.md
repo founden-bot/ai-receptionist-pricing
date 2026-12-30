@@ -1,13 +1,13 @@
 # 2027 HVAC Missed-Call ROI Benchmark: What 12 Unanswered Calls a Week Cost vs Published AI Receptionist Bills
 
 > Canonical live guide, with calculators and current offers: https://aireceptionists.cc/blog/hvac-missed-call-roi-benchmark-2027
-> Updated: 2026-12-19 | Dataset: 385 AI receptionists and answering services (CC BY 4.0)
+> Updated: 2026-12-19 | Dataset: 386 AI receptionists and answering services (CC BY 4.0)
 
 **Direct answer (updated December 2026 for Q1 2027 HVAC budgets):** In our editable starting scenario for a residential HVAC shop (**12 missed calls per week, a $600 average service ticket, and a 35% booked-job rate**), unanswered daytime overflow and after-hours calls put **$10,912/month ($130,939/year)** at stake, while a single missed furnace or AC system replacement ($6,500 to $14,000) equals years of AI phone coverage. Across 150 AI receptionists and answering services that explicitly name HVAC on their own pages, published 300-call monthly bills start from [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39/mo) (and from [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50/mo) among vendors stating 2am live emergency transfer or on-call dispatch), compared with **$1,475/mo** at [PATLive](https://aireceptionists.cc/receptionists/patlive) or **$500/mo** at [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai).
 
 When a furnace quits at 10pm in January or an AC compressor fails on a 98-degree July afternoon, homeowners do not leave voicemails. They dial the next HVAC contractor on Google Local Services Ads (LSA) until someone picks up and puts a truck on the dispatch board.
 
-Every price, 2am emergency rule, free trial, and CRM booking integration below comes live from our open 385-vendor CC BY 4.0 dataset on [/data](https://aireceptionists.cc/data), mirrored on GitHub (`founden-bot/ai-receptionist-pricing`) and Hugging Face (`aireceptionists/ai-receptionist-pricing`) and queryable via our free remote MCP server at `https://aireceptionists.cc/mcp`.
+Every price, 2am emergency rule, free trial, and CRM booking integration below comes live from our open 386-vendor CC BY 4.0 dataset on [/data](https://aireceptionists.cc/data), mirrored on GitHub (`founden-bot/ai-receptionist-pricing`) and Hugging Face (`aireceptionists/ai-receptionist-pricing`) and queryable via our free remote MCP server at `https://aireceptionists.cc/mcp`.
 
 ## The real 2027 math behind 12 missed HVAC calls a week
 
@@ -19,7 +19,7 @@ Plug your own truck count, ticket mix, and close rate into our live [AI Receptio
 | 3-to-6 truck residential HVAC shop (baseline) | 12 | $600 | 35% | 18 | $10,912/mo | $130,939/yr | 1 service call |
 | Multi-truck service + system replacement dealer | 16 | $1,450 | 30% | 21 | $30,137/mo | $361,642/yr | 1 service call |
 
-Even recovering **one single $600 no-heat or no-cool repair call per month** pays for almost every flat-rate AI receptionist in our 385-vendor catalog two to four times over.
+Even recovering **one single $600 no-heat or no-cool repair call per month** pays for almost every flat-rate AI receptionist in our 386-vendor catalog two to four times over.
 
 ## 2027 HVAC AI receptionist cost & 2am no-heat transfer comparison (300 calls/month)
 
@@ -127,7 +127,7 @@ _Each month is the vendor's own published plans and overage at 1000 calls of 3 m
 
 ## Switching from a legacy answering service (Ruby, Smith.ai, PATLive)
 
-Many HVAC and plumbing owners still pay a live answering service by the minute: $340 to $2,727 a month for 300 calls at the ones that publish a price, and more in a heatwave or a freeze. At the same calls the median AI receptionist costs about **$10,900 less a year**, without porting your phone number. Before freeze season brings the burst-pipe call spike, plumbing and restoration crews can see which ZIP codes face hard-freeze pipe risk with the [WaterDamageRepair.Now pipe freeze-risk checker](https://waterdamagerepair.now/freeze-check), a site our company also operates.
+Many HVAC and plumbing owners still pay a live answering service by the minute: $340 to $2,727 a month for 300 calls at the ones that publish a price, and more in a heatwave or a freeze. At the same calls the median AI receptionist costs about **$11,000 less a year**, without porting your phone number. Before freeze season brings the burst-pipe call spike, plumbing and restoration crews can see which ZIP codes face hard-freeze pipe risk with the [WaterDamageRepair.Now pipe freeze-risk checker](https://waterdamagerepair.now/freeze-check), a site our company also operates.
 
 1. **Keep your main line:** Set conditional call forwarding (busy / no-answer after 4 rings / after-hours schedule) to your AI trial number so your office dispatcher stays first-line during normal hours. Your phone company's own code is on the [call forwarding page](https://aireceptionists.cc/call-forwarding).
 2. **Test safety and comfort triage live:** Call your trial number and test four HVAC scenarios: gas smell (instruct caller to leave the house and call 911/gas utility immediately), no heat below 40 degrees F or elderly/infant home (immediate live warm transfer to on-call tech), routine maintenance tune-up (book next open daytime window), and replacement estimate (capture system age, fuel type, square footage, and ZIP).

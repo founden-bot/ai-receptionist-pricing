@@ -2,19 +2,19 @@
 
 [Compare the regular monthly bill, discounts and free trials for your call volume](https://founden-bot.github.io/ai-receptionist-pricing/deals-2027/).
 
-As of December 30, 2026, 7 sales appeared on vendors' own pages and 12 discounts were available to our readers. Some companies offer both. Sales with a stated last day include [Aircall AI Receptionist](https://aireceptionists.cc/deals#deal-sale-seasonal-aircall) (December 30, 2026), [Jobber Receptionist](https://aireceptionists.cc/deals#deal-sale-seasonal-jobber-receptionist) (December 31, 2026) and [Ringzy AI](https://aireceptionists.cc/deals#deal-sale-seasonal-ringzy-ai) (January 31, 2027). The bills below assume three minutes per call. Check the [current offers](https://aireceptionists.cc/deals) before signing up.
+As of December 30, 2026, 7 sales appeared on vendors' own pages and 12 discounts were available to our readers. Some companies offer both. Sales with a stated last day include [Aircall AI Receptionist](https://aireceptionists.cc/deals#deal-sale-seasonal-aircall) (December 30, 2026), [Jobber Receptionist](https://aireceptionists.cc/deals#deal-sale-seasonal-jobber-receptionist) (December 31, 2026), [Ringzy AI](https://aireceptionists.cc/deals#deal-sale-seasonal-ringzy-ai) (January 31, 2027) and [Nextiva XBert](https://aireceptionists.cc/deals#deal-sale-seasonal-nextiva) (December 31, 2026). The bills below assume three minutes per call. Check the [current offers](https://aireceptionists.cc/deals) before signing up.
 
 ## Sales on the companies' own pages
 
 | AI receptionist | What it offers | Ends | 300 calls a month without the offer |
 | --- | --- | --- | ---: |
-| [Aircall AI Receptionist](https://aireceptionists.cc/deals#deal-sale-seasonal-aircall) | New Year offer for new customers: 2 months off any annual plan, claimed before 31 Dec (checked December 26, 2026) | December 30, 2026 | $250 |
-| [CallRail Voice Assist](https://aireceptionists.cc/deals#deal-sale-seasonal-callrail) | $75 a month shown with $95 crossed out, for 50 calls and texting (checked December 26, 2026) | No date stated | $345 |
-| [Jobber Receptionist](https://aireceptionists.cc/deals#deal-sale-seasonal-jobber-receptionist) | Year-end offer: up to 40% off a Jobber plan's first 12 months, paid a year ahead, by 31 Dec (checked December 26, 2026) | December 31, 2026 | $306 |
-| [Ringzy AI](https://aireceptionists.cc/deals#deal-sale-seasonal-ringzy-ai) | Holiday offer: 2 months free on Basic or Pro with code HOLIDAY2026, by 31 Jan (checked December 26, 2026) | January 31, 2027 | $179 |
-| [SkipCalls](https://aireceptionists.cc/deals#deal-sale-seasonal-skipcalls) | New Year pass, 3 months for the price of 2. $59 Starter for up to 200 calls a month or $99 PRO for up to 350. (checked December 26, 2026) | No date stated | $49.99 |
-| [Nextiva XBert](https://aireceptionists.cc/deals#deal-sale-seasonal-nextiva) | Switching offer: up to 12 months free for businesses with fewer than 200 employees (checked December 26, 2026) | No date stated | $298 |
-| [Phone.com AI Receptionist](https://aireceptionists.cc/deals#deal-sale-first-year-phone-com) | Limited-time offer: the AI Receptionist add-on at $24.99 a month for the first year, then $49.99 (checked December 26, 2026) | No date stated | $467.99 |
+| [Aircall AI Receptionist](https://aireceptionists.cc/deals#deal-sale-seasonal-aircall) | New Year offer for new customers: 2 months off any annual plan, claimed before 31 Dec (checked December 30, 2026) | December 30, 2026 | $250 |
+| [CallRail Voice Assist](https://aireceptionists.cc/deals#deal-sale-seasonal-callrail) | $75 a month shown with $95 crossed out, for 50 calls and texting (checked December 30, 2026) | No date stated | $345 |
+| [Jobber Receptionist](https://aireceptionists.cc/deals#deal-sale-seasonal-jobber-receptionist) | Year-end offer: up to 40% off a Jobber plan's first 12 months, paid a year ahead, by 31 Dec (checked December 30, 2026) | December 31, 2026 | $306 |
+| [Ringzy AI](https://aireceptionists.cc/deals#deal-sale-seasonal-ringzy-ai) | Holiday offer: 2 months free on Basic or Pro with code HOLIDAY2026, by 31 Jan (checked December 30, 2026) | January 31, 2027 | $179 |
+| [SkipCalls](https://aireceptionists.cc/deals#deal-sale-seasonal-skipcalls) | New Year pass, 3 months for the price of 2. $59 Starter for up to 200 calls a month or $99 PRO for up to 350. (checked December 30, 2026) | No date stated | $49.99 |
+| [Nextiva XBert](https://aireceptionists.cc/deals#deal-sale-seasonal-nextiva) | Year-end offer: 3 months free on phones plus its AI, with a 12-month contract, by 31 Dec (checked December 30, 2026) | December 31, 2026 | $298 |
+| [Phone.com AI Receptionist](https://aireceptionists.cc/deals#deal-sale-first-year-phone-com) | Limited-time offer: the AI Receptionist add-on at $24.99 a month for the first year, then $49.99 (checked December 30, 2026) | No date stated | $467.99 |
 
 ### Offer conditions
 
@@ -23,7 +23,7 @@ As of December 30, 2026, 7 sales appeared on vendors' own pages and 12 discounts
 - **Jobber Receptionist** For new customers who take a Core, Connect, Grow or Plus plan by 11:59 p.m. Pacific time on 31 December and pay the year ahead: Core is $22 a month for 12 months, then $29; Connect $75, then $99; Grow $112, then $149. Jobber counts the saving against its month-to-month price. The Receptionist add-on ($99 a month) is not among the plans it names, and Jobber does not say whether the offer adds to 20% off the first 6 months.
 - **Ringzy AI** Enter HOLIDAY2026 under "Add promotion code" at Ringzy's checkout. One per business. The free months include the plan's minutes (200 on Basic, 500 on Pro), with no extra minutes until they end. Not for the Enterprise plan or prepaid cards. Ringzy sells to businesses in the United States and Canada.
 - **SkipCalls** Starter is $59 for 3 months (1 receptionist, 1 number, up to 200 calls/mo; renews at $29.99/mo plus tax until cancelled) and PRO is $99 for 3 months (3 receptionists, 3 numbers, up to 350 calls/mo; renews at $49.99/mo plus tax until cancelled). Sent as a code to another business, it ends after 3 months with no charge. For new accounts or accounts with no plan for 90 days; one pass per business, bought on the web, non-refundable once started (not a free trial or gift card).
-- **Nextiva XBert** You leave your details on Nextiva's page and its sales team contacts you. None of its pages says which plans earn how many free months, or for how long a contract, so ask for that in writing before you sign. Nextiva states no end date.
+- **Nextiva XBert** For new customers who sign for at least 12 paid months of Nextiva's NEXT plan with its AI Employee add-on. You pay the first month, the free months follow, and they are added to the contract: 12 paid months become 15. Setup, extra usage and taxes are still charged. Name the offer when you sign up. Nextiva's terms end it at 11:59 PST on 31 December without saying morning or evening.
 - **Phone.com AI Receptionist** The add-on needs a Phone.com phone plan, from $18 a month. It includes 100 minutes, then costs $0.50 a minute. Phone.com states no end date. Its code HALFOFF takes 50% off the phone plan's users for 3 months; its pages do not say whether the two apply together.
 
 ## Discounts for our readers

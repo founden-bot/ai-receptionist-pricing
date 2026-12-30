@@ -24,6 +24,7 @@ Calls of 3 minutes each, on the cheapest plan for that month. Taxes and setup fe
 
 ## What costs more
 
+- Other languages: from the Pro plan ("Language is a per-business setting on the Pro ($99/month) and Enterprise plans, with no bilingual surcharge.", [source](https://ringzy.ai/spanish-answering-service)).
 - Connecting to Google Calendar: from the Pro plan ("Google Calendar integration included on Pro and Enterprise plans.", [source](https://ringzy.ai/pricing)).
 - Connecting to Zapier: from the Pro plan ("Zapier and Outbound Webhooks included on Pro and Enterprise plans.", [source](https://ringzy.ai/pricing)).
 

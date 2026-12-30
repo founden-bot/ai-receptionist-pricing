@@ -23,7 +23,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | Puts urgent calls through to you | $40 (Answering Machine) | $40 (Answering Machine) | 60 |
 | Texts the caller | $39 (RingReady) | $39 (RingReady) | 56 |
 | All three on one plan | $50 (SkipCalls) | $70 (Clara) | 49 |
-| Answers in Spanish | $39 (RingReady) | $39 (RingReady) | 44 |
+| Answers in Spanish | $40 (Answering Machine) | $40 (Answering Machine) | 41 |
 | Prints how much use is included | $49 (Jodie) | $49 (Jodie) | 56 |
 
 ## The software law firms use

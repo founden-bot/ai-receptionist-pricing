@@ -23,7 +23,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | Puts urgent calls through to you | $79 (Balaay) | $150 (CallPad) | 20 |
 | Texts the caller | $79 (Balaay) | $150 (CallPad) | 21 |
 | All three on one plan | $79 (Balaay) | $150 (CallPad) | 17 |
-| Answers in Spanish | $150 (CallPad) | $150 (CallPad) | 16 |
+| Answers in Spanish | $150 (CallPad) | $150 (CallPad) | 15 |
 | Prints how much use is included | $79 (Balaay) | $229 (Balaay) | 19 |
 
 ## The software med spas use

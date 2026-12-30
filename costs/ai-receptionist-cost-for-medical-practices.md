@@ -23,7 +23,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | Puts urgent calls through to you | $89 (AutomateNexus Voice) | $179 (dolfyn) | 26 |
 | Texts the caller | $89 (AutomateNexus Voice) | $179 (dolfyn) | 27 |
 | All three on one plan | $89 (AutomateNexus Voice) | $179 (dolfyn) | 23 |
-| Answers in Spanish | $154 (CallSphere) | $179 (dolfyn) | 21 |
+| Answers in Spanish | $154 (CallSphere) | $179 (dolfyn) | 20 |
 | Prints how much use is included | $89 (AutomateNexus Voice) | $250 (NeverClosed.AI) | 27 |
 
 ## The software medical practices use

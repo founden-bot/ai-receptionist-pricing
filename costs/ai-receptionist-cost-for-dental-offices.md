@@ -23,7 +23,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | Puts urgent calls through to you | $79 (Balaay) | $179 (dolfyn) | 32 |
 | Texts the caller | $79 (Balaay) | $179 (dolfyn) | 32 |
 | All three on one plan | $79 (Balaay) | $179 (dolfyn) | 28 |
-| Answers in Spanish | $154 (CallSphere) | $179 (dolfyn) | 26 |
+| Answers in Spanish | $154 (CallSphere) | $179 (dolfyn) | 24 |
 | Prints how much use is included | $79 (Balaay) | $229 (Balaay) | 30 |
 
 ## The software dental offices use

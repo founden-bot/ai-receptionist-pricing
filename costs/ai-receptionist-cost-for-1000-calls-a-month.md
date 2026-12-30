@@ -11,7 +11,7 @@ With an AI receptionist, 1,000 calls of about 3 minutes cost from $39 a month (R
 | Puts urgent calls through to you | $40 (Answering Machine) | 96 |
 | Texts the caller | $39 (RingReady) | 87 |
 | Those three on one plan | $70 (Clara) | 74 |
-| Answers in Spanish | $39 (RingReady) | 66 |
+| Answers in Spanish | $40 (Answering Machine) | 59 |
 | Signs a HIPAA agreement (BAA) | $150 (CallPad) | 33 |
 
 ## 1,000 calls a month, by business
