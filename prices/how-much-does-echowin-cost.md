@@ -45,13 +45,17 @@ echowin is a tool for businesses or agencies to build their own AI phone answeri
 
 echowin's lowest published plan, Launch, is $45 a month, or $540 a year. For 300 calls a month of 3 minutes each, Steady costs $144 a month, or $1,728 for twelve months at the same usage. Prices from echo.win, read Dec 30, 2026. Renewal prices can change.
 
+### Is echowin legit, and is it any good?
+
+We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Has echowin raised its prices?
 
 No, it got cheaper. Its lowest price was $49.99 a month (100 minutes) on Mar 13, 2026 and is $45 a month (250 minutes) today. A month of 300 calls of three minutes came to $178 then and comes to $144 now. A page that says echowin starts at $49.99 gives an earlier price, last seen on its own page on Mar 13, 2026. From dated copies of echo.win/pricing in the Common Crawl web archive and its prices as we read them on Dec 30, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is echowin cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of echowin that costs least at that volume comes to $144 a month on its published prices. Of the 16 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 8 cost less (the lowest, Telnyx AI, $45) 1 the same, and 7 cost more. Across every kind of product for the same trades, 28 of 152 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than echowin](https://aireceptionists.cc/receptionists/echowin/alternatives).
+At 300 calls a month of about 3 minutes, the plan of echowin that costs least at that volume comes to $144 a month on its published prices. Of the 16 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 8 cost less (the lowest, Telnyx AI, $45) 1 the same, and 7 cost more. Across every kind of product for the same trades, 29 of 153 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than echowin](https://aireceptionists.cc/receptionists/echowin/alternatives).
 
 ### Is echowin or AgentZap cheaper?
 
@@ -87,7 +91,7 @@ echowin names 5 trades on its own pages: roofers, home service businesses, law f
 
 ### What are the alternatives to echowin?
 
-277 other AI receptionists and answering services serve the same trades or any small business. echowin alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+278 other AI receptionists and answering services serve the same trades or any small business. echowin alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -23,7 +23,7 @@
   "minutesPerCall": 3,
   "clinic": false,
   "baaCount": null,
-  "servingCount": 234,
+  "servingCount": 235,
   "namedCount": 150,
   "groups": [
     {
@@ -32,7 +32,7 @@
       "short": "AI receptionist",
       "basis": "named",
       "count": 83,
-      "servingCount": 130,
+      "servingCount": 131,
       "namedCount": 83,
       "at": [
         {

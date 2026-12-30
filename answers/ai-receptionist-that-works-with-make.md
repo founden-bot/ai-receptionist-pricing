@@ -33,7 +33,7 @@ Also: Call Agent AI (API), Captivite (API), Fasthosts (API), Frontivo.io (API), 
 
 A connection can mean very different things: some receptionists book the visit in Make while the caller is on the line, others only save the caller or the call summary afterwards. Ask to see a booking from a test call land in your own Make account, and ask which plan that needs.
 
-Every one of them with its plans: [aireceptionists.cc/integrations/make](https://aireceptionists.cc/integrations/make). As a table: [integrations.csv](../integrations.csv).
+Every one of them with its plans: [aireceptionists.cc/integrations/make](https://aireceptionists.cc/integrations/make). Does Make sell one itself? [The answer](does-make-have-an-ai-receptionist.md). As a table: [integrations.csv](../integrations.csv).
 
 ## How the bills are worked out
 

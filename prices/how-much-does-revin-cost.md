@@ -20,6 +20,10 @@ What 300 calls a month cost at Revin cannot be worked out from its pages. The 5 
 
 Revin is an AI that answers calls and books jobs for HVAC, plumbing, electrical and roofing firms. Revin is an AI platform for HVAC, plumbing, electrical, home improvement and roofing operators. Its agents answer calls and texts, qualify the caller and book jobs into the customer's field-service or CRM software, with a Revin engineer configuring each agent for the business.
 
+### Is Revin legit, and is it any good?
+
+We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Does Revin have a free trial?
 
 The pages of Revin we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
@@ -38,7 +42,7 @@ Revin names 5 trades on its own pages: HVAC contractors, plumbers, electricians,
 
 ### What are the alternatives to Revin?
 
-257 other AI receptionists and answering services serve the same trades. Revin alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+258 other AI receptionists and answering services serve the same trades. Revin alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

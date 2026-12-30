@@ -38,7 +38,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### What is Alayic?
 
-Alayic is an AI receptionist that answers business phone calls around the clock. Alayic is a UK-based 24/7 AI phone receptionist with pay-as-you-go (35p/min plus £2.40/mo number, ~$0.45/min + $3/mo USD) and monthly plans starting at £89.99/mo (~$114/mo, 300 minutes included, 17p/min extra) and £199.99/mo (~$254/mo, 700 minutes included, 10p/min extra), with no fixed contract and no credit card required to start a free trial.
+Alayic is an AI receptionist that answers business phone calls around the clock. Alayic is a UK-based 24/7 AI phone receptionist with pay-as-you-go (35p/min plus £2.40/mo number, ~$0.45/min + $3/mo USD) and monthly plans starting at £89.99/mo (~$114/mo, 300 minutes included, 17p/min extra) and £199.99/mo (~$254/mo, 700 minutes included, 10p/min extra), with no fixed contract. You can make free test calls on its website. A phone number costs extra on pay as you go.
 
 ### How much does Alayic cost a year?
 
@@ -50,7 +50,7 @@ It is based in United Kingdom, UK. We looked on Dec 30, 2026 and found fewer tha
 
 ### Is Alayic cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Alayic that costs least at that volume comes to $246 a month on its published prices. Of the 79 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 49 cost less (the lowest, Caddy, $19.99) and 30 cost more. Across every kind of product for the same trades, 70 of 134 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Alayic](https://aireceptionists.cc/receptionists/alayic/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Alayic that costs least at that volume comes to $246 a month on its published prices. Of the 80 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 50 cost less (the lowest, Caddy, $19.99) and 30 cost more. Across every kind of product for the same trades, 71 of 135 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Alayic](https://aireceptionists.cc/receptionists/alayic/alternatives).
 
 ### Is Alayic or AgentZap cheaper?
 
@@ -62,7 +62,11 @@ At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month agains
 
 ### Does Alayic have a free trial?
 
-Alayic offers a free trial, but the pages we read do not state how long it runs. [Every AI receptionist you can start without a card](https://aireceptionists.cc/free-trial/no-credit-card).
+Alayic's pages state no free trial of a set length. What they say about trying it: "Free test calls on our website before you sign up. Phone number rental £2.40 per month". [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
+
+### Can I hear Alayic before I buy?
+
+Alayic's site has a demo you can listen to or talk to (alayic.com/pricing-for-ai-voice-agents, read Dec 12, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
 
 ### Is Alayic HIPAA compliant?
 
@@ -74,7 +78,7 @@ Alayic names one trade on its own pages: hotels and inns. It also sells to any s
 
 ### What are the alternatives to Alayic?
 
-231 other AI receptionists and answering services serve the same trades or any small business. Alayic alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+232 other AI receptionists and answering services serve the same trades or any small business. Alayic alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

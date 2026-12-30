@@ -33,6 +33,10 @@ Roof AI Lead Recovery is a voice AI that answers roofers' missed and after-hours
 
 Roof AI Lead Recovery's lowest published plan, Founding Rate (first 10 customers, locked 12 months), is $199 a month, or $2,388 a year. Prices from roofaileadrecovery.com, read Dec 30, 2026. Renewal prices can change.
 
+### Is Roof AI Lead Recovery legit, and is it any good?
+
+We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call. You can try it for 14 days before you pay. If you do not cancel within the 14 days, monthly billing starts at the rate you authorized.
+
 ### Can I cancel Roof AI Lead Recovery?
 
 If you do not cancel within the 14 days, monthly billing starts at the rate you authorized.
@@ -63,7 +67,7 @@ Roof AI Lead Recovery names one trade on its own pages: roofers.
 
 ### What are the alternatives to Roof AI Lead Recovery?
 
-248 other AI receptionists and answering services serve the same trades. Roof AI Lead Recovery alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+249 other AI receptionists and answering services serve the same trades. Roof AI Lead Recovery alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

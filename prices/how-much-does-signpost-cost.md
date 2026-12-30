@@ -50,7 +50,7 @@ SignpostAI names 7 trades on its own pages: HVAC contractors, plumbers, electric
 
 ### What are the alternatives to SignpostAI?
 
-259 other AI receptionists and answering services serve the same trades or any small business. SignpostAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+260 other AI receptionists and answering services serve the same trades or any small business. SignpostAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

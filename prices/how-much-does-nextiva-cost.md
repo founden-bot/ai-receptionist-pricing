@@ -45,7 +45,7 @@ Nextiva XBert is a phone system company's AI that answers calls, texts and chats
 
 ### Does Nextiva have an AI receptionist?
 
-Yes: XBert. XBert answers calls, texts and chats, books appointments and hands off to your staff. Price: on a Nextiva phone plan, the first 10 conversations are free, then $1.50 each. Standalone XBert starts at $100 a month for 100 conversations on an annual plan, then $0.99 each up to 1,000. [The same answer for 151 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: XBert. XBert answers calls, texts and chats, books appointments and hands off to your staff. Price: on a Nextiva phone plan, the first 10 conversations are free, then $1.50 each. Standalone XBert starts at $100 a month for 100 conversations on an annual plan, then $0.99 each up to 1,000. [The same answer for 189 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Nextiva XBert cost a year?
 
@@ -69,7 +69,7 @@ Nextiva says most businesses are running within days. Premium includes three hou
 
 ### Is Nextiva XBert cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Nextiva XBert that costs least at that volume comes to $298 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 9 cost less (the lowest, GlobCall, $99) and 5 cost more. Across every kind of product for the same trades, 95 of 176 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Nextiva XBert that costs least at that volume comes to $298 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 9 cost less (the lowest, GlobCall, $99) and 5 cost more. Across every kind of product for the same trades, 96 of 177 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva/alternatives).
 
 ### Is Nextiva XBert or Ask Benny cheaper?
 
@@ -105,7 +105,7 @@ Nextiva XBert names 21 trades on its own pages: dental offices, medical practice
 
 ### What are the alternatives to Nextiva XBert?
 
-361 other AI receptionists and answering services serve the same trades or any small business. Nextiva XBert alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+362 other AI receptionists and answering services serve the same trades or any small business. Nextiva XBert alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

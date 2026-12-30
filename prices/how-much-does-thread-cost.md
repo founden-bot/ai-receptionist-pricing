@@ -20,6 +20,10 @@ What 300 calls a month cost at Thread cannot be worked out from its pages. The 5
 
 Thread is a service desk for IT providers, with AI that answers client calls and messages. Thread is an AI service desk for managed service providers (MSPs). Its AI agents answer client requests in Teams, Slack, email, chat, SMS and phone, resolve routine ones, and write each conversation into the MSP's PSA ticketing system such as ConnectWise, Autotask or HaloPSA.
 
+### Is Thread legit, and is it any good?
+
+We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Does Thread have a free trial?
 
 The pages of Thread we read do not mention a free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
@@ -38,7 +42,7 @@ Thread names one trade on its own pages: IT companies and MSPs.
 
 ### What are the alternatives to Thread?
 
-225 other AI receptionists and answering services serve the same trades. Thread alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+226 other AI receptionists and answering services serve the same trades. Thread alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

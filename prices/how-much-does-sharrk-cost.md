@@ -56,7 +56,7 @@ Sharrk names 15 trades on its own pages: med spas, HVAC contractors, plumbers, e
 
 ### What are the alternatives to Sharrk?
 
-296 other AI receptionists and answering services serve the same trades or any small business. Sharrk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+297 other AI receptionists and answering services serve the same trades or any small business. Sharrk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

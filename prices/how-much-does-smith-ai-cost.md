@@ -70,7 +70,7 @@ No, it got cheaper. The lowest price of its AI receptionist was $95 a month (50 
 
 ### Is Smith.ai cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Smith.ai that costs least at that volume comes to $500 a month on its published prices. Of the 9 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, ReceptionHQ, $270) and 6 cost more. Across every kind of product for the same trades, 134 of 164 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Smith.ai](https://aireceptionists.cc/receptionists/smith-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Smith.ai that costs least at that volume comes to $500 a month on its published prices. Of the 9 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, ReceptionHQ, $270) and 6 cost more. Across every kind of product for the same trades, 135 of 165 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Smith.ai](https://aireceptionists.cc/receptionists/smith-ai/alternatives).
 
 ### Is Smith.ai or AgentZap cheaper?
 
@@ -110,7 +110,7 @@ Smith.ai names 21 trades on its own pages: medical practices, HVAC contractors, 
 
 ### What are the alternatives to Smith.ai?
 
-329 other AI receptionists and answering services serve the same trades or any small business. Smith.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+330 other AI receptionists and answering services serve the same trades or any small business. Smith.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

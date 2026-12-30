@@ -50,7 +50,7 @@ Netic names 8 trades on its own pages: HVAC contractors, plumbers, electricians,
 
 ### What are the alternatives to Netic?
 
-277 other AI receptionists and answering services serve the same trades. Netic alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+278 other AI receptionists and answering services serve the same trades. Netic alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

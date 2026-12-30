@@ -1,6 +1,6 @@
 # Which AI receptionists have unlimited minutes or calls at a flat price? (December 2026)
 
-**Short answer.** 14 sell a plan they call unlimited or flat. The lowest priced are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($19.99 a month), [Nucleus](https://aireceptionists.cc/receptionists/nucleus) ($20 a month) and [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($29.99 a month). Most "unlimited" plans still have a fair-use limit in their terms, so read the line on what stops it before you buy.
+**Short answer.** 15 sell a plan they call unlimited or flat. The lowest priced are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($19.99 a month), [Nucleus](https://aireceptionists.cc/receptionists/nucleus) ($20 a month) and [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($29.99 a month). Most "unlimited" plans still have a fair-use limit in their terms, so read the line on what stops it before you buy.
 
 ## Caddy: $19.99 a month
 
@@ -43,6 +43,12 @@
 **What is unlimited:** Unlimited minutes.
 
 **What stops it:** Terms of Service Section 22 caps the Unlimited Minutes Plan at a fair-use threshold of 1,000 Call Events per 30-day billing period, counting every connected incoming call uniformly (including IVR, voicemail, spam, wrong-number, silent, and abandoned calls). Exceeding 1,000 Call Events can trigger temporary metering or rate-limiting, and repeated overages may require moving to an Enterprise Plan ($500+/mo). ([source](https://heyjodie.com/en-us/terms/), read December 24, 2026). Its plans: [Jodie](https://aireceptionists.cc/receptionists/jodie).
+
+## Reception Genies: $63.86 a month
+
+**What is unlimited:** Unlimited calls.
+
+**What stops it:** Only its two Plus plans, for businesses in the UK: £49.99 a month before VAT for someone who works alone, £99.99 with bookings and urgent calls put through. The smaller plans count 20 or 50 calls. Its page names no limit on the length of a call: ask before you rely on it. ([source](https://receptiongenies.com/), read December 30, 2026). Its plans: [Reception Genies](https://aireceptionists.cc/receptionists/reception-genies).
 
 ## Goodcall: $79 a month
 

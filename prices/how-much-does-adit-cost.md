@@ -22,7 +22,7 @@ Adit is practice software for dental, eye and chiropractic offices; its AI answe
 
 ### Does Adit have an AI receptionist?
 
-Yes: AI Front Desk. It answers after-hours and missed calls for dental, eye care and chiropractic offices and books the appointment. Price: quoted by its sales team. [The same answer for 151 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: AI Front Desk. It answers after-hours and missed calls for dental, eye care and chiropractic offices and books the appointment. Price: quoted by its sales team. [The same answer for 189 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### Is Adit legit, and is it any good?
 
@@ -62,7 +62,7 @@ Adit names 3 trades on its own pages: dental offices, chiropractors and optometr
 
 ### What are the alternatives to Adit?
 
-263 other AI receptionists and answering services serve the same trades. Adit alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+264 other AI receptionists and answering services serve the same trades. Adit alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

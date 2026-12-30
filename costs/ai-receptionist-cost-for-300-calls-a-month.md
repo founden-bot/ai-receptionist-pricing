@@ -1,14 +1,14 @@
 # What do 300 calls a month cost with an AI receptionist? (December 2026)
 
-With an AI receptionist, 300 calls of about 3 minutes cost from $20 a month (Caddy), and the middle of 148 published bills is $253. With booking, urgent calls put through and texts on one plan it starts at $50 (SkipCalls), and with a signed HIPAA agreement at $79 (Balaay). Where people answer, the same calls start at $340 (Answering Specialists).
+With an AI receptionist, 300 calls of about 3 minutes cost from $20 a month (Caddy), and the middle of 149 published bills is $250. With booking, urgent calls put through and texts on one plan it starts at $50 (SkipCalls), and with a signed HIPAA agreement at $79 (Balaay). Where people answer, the same calls start at $340 (Answering Specialists).
 
 ## What the plan has to do, and what that costs
 
 | The plan | Lowest at 300 calls | To choose from |
 | --- | --- | ---: |
 | Prints how much use is included | $20 (Caddy) | 103 |
-| Books the appointment | $20 (Caddy) | 110 |
-| Puts urgent calls through to you | $40 (Answering Machine) | 106 |
+| Books the appointment | $20 (Caddy) | 111 |
+| Puts urgent calls through to you | $40 (Answering Machine) | 107 |
 | Texts the caller | $39 (RingReady) | 97 |
 | Those three on one plan | $50 (SkipCalls) | 84 |
 | Answers in Spanish | $39 (RingReady) | 74 |
@@ -39,11 +39,11 @@ With an AI receptionist, 300 calls of about 3 minutes cost from $20 a month (Cad
 
 | Minutes a call | Lowest bill | At | Middle bill |
 | ---: | ---: | --- | ---: |
-| 1 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $155 |
-| 2 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $212 |
-| 3 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $253 |
-| 5 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $345 |
-| 8 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $427 |
+| 1 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $151 |
+| 2 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $206 |
+| 3 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $250 |
+| 5 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $344 |
+| 8 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $425 |
 
 ## Every published bill, lowest first
 
@@ -55,6 +55,7 @@ With an AI receptionist, 300 calls of about 3 minutes cost from $20 a month (Cad
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | $40 | $40 | $40 |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | $49 | $49 | $49 |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $30 | $50 | $224 | $509 |
+| [Reception Genies](https://aireceptionists.cc/receptionists/reception-genies) | $64 | $64 | $64 | $64 |
 | [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $34 | $69 | $129 | $279 |
 | [Balaay](https://aireceptionists.cc/receptionists/balaay) | $37 | $79 | $129 | $229 |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $49 | $89 | $149 | $297 |
@@ -206,7 +207,7 @@ It is about 14 calls on each of 22 working days, and 15 hours of talking at 3 mi
 
 **Does the length of a call change the price?**
 
-Yes, because most plans include minutes. For 300 calls the middle bill is $155 at 1 minute a call, $253 at 3 and $345 at 5.
+Yes, because most plans include minutes. For 300 calls the middle bill is $151 at 1 minute a call, $250 at 3 and $344 at 5.
 
 **What is the cheapest AI receptionist for 300 calls a month?**
 

@@ -50,7 +50,7 @@ TeleWizard names 5 trades on its own pages: medical practices, law firms, hotels
 
 ### What are the alternatives to TeleWizard?
 
-291 other AI receptionists and answering services serve the same trades. TeleWizard alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+292 other AI receptionists and answering services serve the same trades. TeleWizard alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

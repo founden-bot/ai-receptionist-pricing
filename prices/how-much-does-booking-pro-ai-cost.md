@@ -54,7 +54,7 @@ You cancel in your account settings. It then runs to the end of the period you p
 
 ### Is Zendiva cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Zendiva that costs least at that volume comes to $329 a month on its published prices. Of the 89 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 63 cost less (the lowest, Caddy, $19.99) and 26 cost more. Across every kind of product for the same trades, 93 of 146 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Zendiva that costs least at that volume comes to $329 a month on its published prices. Of the 90 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 64 cost less (the lowest, Caddy, $19.99) and 26 cost more. Across every kind of product for the same trades, 94 of 147 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Zendiva](https://aireceptionists.cc/receptionists/booking-pro-ai/alternatives).
 
 ### Is Zendiva or My AI Front Desk cheaper?
 
@@ -66,11 +66,11 @@ At 300 calls a month of about 3 minutes, Voka AI costs less: $203 a month agains
 
 ### Does Zendiva have a promo code or discount?
 
-We found no promo code. Zendiva lists a 14-day free trial on Complete. Try Complete free for 14 days, no credit card required. (zendiva.com, checked Dec 29, 2026). [Zendiva promo code and 14-day free trial](https://aireceptionists.cc/receptionists/booking-pro-ai/promo-code).
+We found no promo code. Zendiva lists a 14-day free trial on Complete. Try Complete free for 14 days, no credit card required. (zendiva.com, checked Dec 30, 2026). [Zendiva promo code and 14-day free trial](https://aireceptionists.cc/receptionists/booking-pro-ai/promo-code).
 
 ### Does Zendiva have a free trial?
 
-Zendiva states a 14-day free trial on Complete with no card needed, and its plans then start at $179 a month. [Every AI receptionist you can start without a card](https://aireceptionists.cc/free-trial/no-credit-card).
+Zendiva states a 14-day free trial on Complete with no card needed, and its plans then start at $179 a month. You can call an included number before forwarding. [Compare no-card trials that include a number](https://aireceptionists.cc/free-trial/no-credit-card#trial-numbers).
 
 ### Is Zendiva HIPAA compliant?
 
@@ -86,7 +86,7 @@ Zendiva names 7 trades on its own pages: med spas, salons and spas, gyms and fit
 
 ### What are the alternatives to Zendiva?
 
-256 other AI receptionists and answering services serve the same trades. Zendiva alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+257 other AI receptionists and answering services serve the same trades. Zendiva alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

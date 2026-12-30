@@ -1,14 +1,14 @@
 # What do 500 calls a month cost with an AI receptionist? (December 2026)
 
-With an AI receptionist, 500 calls of about 3 minutes cost from $39 a month (RingReady), and the middle of 142 published bills is $350. That lowest plan prints no number of calls it stops at. On one that says how much use is included it starts at $49 (Jodie). With booking, urgent calls put through and texts on one plan it starts at $70 (Clara), and with a signed HIPAA agreement at $129 (Balaay). Where people answer, the same calls start at $690 (Answering Specialists).
+With an AI receptionist, 500 calls of about 3 minutes cost from $39 a month (RingReady), and the middle of 143 published bills is $349. That lowest plan prints no number of calls it stops at. On one that says how much use is included it starts at $49 (Jodie). With booking, urgent calls put through and texts on one plan it starts at $70 (Clara), and with a signed HIPAA agreement at $129 (Balaay). Where people answer, the same calls start at $690 (Answering Specialists).
 
 ## What the plan has to do, and what that costs
 
 | The plan | Lowest at 500 calls | To choose from |
 | --- | --- | ---: |
 | Prints how much use is included | $49 (Jodie) | 97 |
-| Books the appointment | $40 (Clara) | 104 |
-| Puts urgent calls through to you | $40 (Answering Machine) | 101 |
+| Books the appointment | $40 (Clara) | 105 |
+| Puts urgent calls through to you | $40 (Answering Machine) | 102 |
 | Texts the caller | $39 (RingReady) | 92 |
 | Those three on one plan | $70 (Clara) | 79 |
 | Answers in Spanish | $39 (RingReady) | 69 |
@@ -40,9 +40,9 @@ With an AI receptionist, 500 calls of about 3 minutes cost from $39 a month (Rin
 | Minutes a call | Lowest bill | At | Middle bill |
 | ---: | ---: | --- | ---: |
 | 1 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $199 |
-| 2 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $294 |
-| 3 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $350 |
-| 5 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $472 |
+| 2 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $291 |
+| 3 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $349 |
+| 5 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $464 |
 | 8 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $599 |
 
 ## Every published bill, lowest first
@@ -53,6 +53,7 @@ With an AI receptionist, 500 calls of about 3 minutes cost from $39 a month (Rin
 | [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) | $40 | $40 | $40 | $40 |
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | $40 | $40 | $40 |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | $49 | $49 | $49 |
+| [Reception Genies](https://aireceptionists.cc/receptionists/reception-genies) | $64 | $64 | $64 | $64 |
 | [BarkReply](https://aireceptionists.cc/receptionists/barkreply) (for pet groomers) | $99 | $99 | $99 | $99 |
 | [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | $99 | $99 | $99 |
 | [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) | $69 | $99 | $99 | $99 |
@@ -200,7 +201,7 @@ It is about 23 calls on each of 22 working days, and 25 hours of talking at 3 mi
 
 **Does the length of a call change the price?**
 
-Yes, because most plans include minutes. For 500 calls the middle bill is $199 at 1 minute a call, $350 at 3 and $472 at 5.
+Yes, because most plans include minutes. For 500 calls the middle bill is $199 at 1 minute a call, $349 at 3 and $464 at 5.
 
 **What is the cheapest AI receptionist for 500 calls a month?**
 

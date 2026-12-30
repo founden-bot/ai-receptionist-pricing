@@ -54,7 +54,7 @@ StatCall has been in business for over 30 years and answers around the clock. St
 
 ### Is StatCall cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of StatCall that costs least at that volume comes to $1,163 a month on its published prices. Of the 11 other live answering services that serve the same trades whose prices can be worked out at that volume, 6 cost less (the lowest, Answering Specialists, $340) and 5 cost more. Across every kind of product for the same trades, 141 of 150 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than StatCall](https://aireceptionists.cc/receptionists/stat-communications/alternatives).
+At 300 calls a month of about 3 minutes, the plan of StatCall that costs least at that volume comes to $1,163 a month on its published prices. Of the 11 other live answering services that serve the same trades whose prices can be worked out at that volume, 6 cost less (the lowest, Answering Specialists, $340) and 5 cost more. Across every kind of product for the same trades, 142 of 151 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than StatCall](https://aireceptionists.cc/receptionists/stat-communications/alternatives).
 
 ### Is StatCall or Aira cheaper?
 
@@ -78,7 +78,7 @@ StatCall names 4 trades on its own pages: dental offices, medical practices, chu
 
 ### What are the alternatives to StatCall?
 
-288 other AI receptionists and answering services serve the same trades or any small business. StatCall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+289 other AI receptionists and answering services serve the same trades or any small business. StatCall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

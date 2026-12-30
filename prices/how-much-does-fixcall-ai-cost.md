@@ -47,9 +47,13 @@ FixCall AI is an AI receptionist that answers missed and after-hours calls for a
 
 FixCall AI's lowest published plan, 120 calls, is $279 a month, or $3,348 a year. For 300 calls a month of 3 minutes each, 350 calls costs $449 a month, or $5,388 for twelve months at the same usage. Prices from fixcall.ai, read Dec 24, 2026. Renewal prices can change.
 
+### Is FixCall AI legit, and is it any good?
+
+We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call. You can try it for 14 days before you pay.
+
 ### Is FixCall AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of FixCall AI that costs least at that volume comes to $449 a month on its published prices. Of the 85 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 74 cost less (the lowest, Caddy, $19.99) 1 the same, and 10 cost more. Across every kind of product for the same trades, 107 of 140 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than FixCall AI](https://aireceptionists.cc/receptionists/fixcall-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of FixCall AI that costs least at that volume comes to $449 a month on its published prices. Of the 86 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 75 cost less (the lowest, Caddy, $19.99) 1 the same, and 10 cost more. Across every kind of product for the same trades, 108 of 141 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than FixCall AI](https://aireceptionists.cc/receptionists/fixcall-ai/alternatives).
 
 ### Is FixCall AI or Ask Benny cheaper?
 
@@ -77,7 +81,7 @@ FixCall AI names one trade on its own pages: appliance repair companies.
 
 ### What are the alternatives to FixCall AI?
 
-233 other AI receptionists and answering services serve the same trades. FixCall AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+234 other AI receptionists and answering services serve the same trades. FixCall AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

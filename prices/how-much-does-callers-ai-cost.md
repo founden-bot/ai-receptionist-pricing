@@ -39,13 +39,17 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 Callers AI is a platform for teams building AI agents that answer and place phone calls. Callers AI is an AI agent platform that answers and places calls and also handles chat, email and text, with the same customer history on each channel. It sells per minute on a self-serve plan and by custom contract for contact centres, so it is a platform for teams that build agents, not a receptionist for a trade out of the box.
 
+### Is Callers AI legit, and is it any good?
+
+We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### How long does Callers AI take to set up?
 
 Callers says a first agent is built in minutes and usually goes live within one to two days.
 
 ### Is Callers AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Callers AI that costs least at that volume comes to $144 a month on its published prices. Of the 16 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 8 cost less (the lowest, Telnyx AI, $45) 1 the same, and 7 cost more. Across every kind of product for the same trades, 26 of 136 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Callers AI](https://aireceptionists.cc/receptionists/callers-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Callers AI that costs least at that volume comes to $144 a month on its published prices. Of the 16 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 8 cost less (the lowest, Telnyx AI, $45) 1 the same, and 7 cost more. Across every kind of product for the same trades, 27 of 137 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Callers AI](https://aireceptionists.cc/receptionists/callers-ai/alternatives).
 
 ### Is Callers AI or Bland AI cheaper?
 
@@ -69,7 +73,7 @@ Callers AI names one trade on its own pages: insurance agencies. It also sells t
 
 ### What are the alternatives to Callers AI?
 
-229 other AI receptionists and answering services serve the same trades or any small business. Callers AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+230 other AI receptionists and answering services serve the same trades or any small business. Callers AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

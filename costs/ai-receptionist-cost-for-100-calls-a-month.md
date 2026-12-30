@@ -1,14 +1,14 @@
 # What do 100 calls a month cost with an AI receptionist? (December 2026)
 
-With an AI receptionist, 100 calls of about 3 minutes cost from $20 a month (Caddy), and the middle of 155 published bills is $149. With booking, urgent calls put through and texts on one plan it starts at $30 (SkipCalls), and with a signed HIPAA agreement at $37 (Balaay). Where people answer, the same calls start at $168 (Answering Specialists).
+With an AI receptionist, 100 calls of about 3 minutes cost from $20 a month (Caddy), and the middle of 156 published bills is $149. With booking, urgent calls put through and texts on one plan it starts at $30 (SkipCalls), and with a signed HIPAA agreement at $37 (Balaay). Where people answer, the same calls start at $168 (Answering Specialists).
 
 ## What the plan has to do, and what that costs
 
 | The plan | Lowest at 100 calls | To choose from |
 | --- | --- | ---: |
 | Prints how much use is included | $20 (Caddy) | 106 |
-| Books the appointment | $20 (Caddy) | 113 |
-| Puts urgent calls through to you | $30 (SkipCalls) | 108 |
+| Books the appointment | $20 (Caddy) | 114 |
+| Puts urgent calls through to you | $30 (SkipCalls) | 109 |
 | Texts the caller | $30 (SkipCalls) | 99 |
 | Those three on one plan | $30 (SkipCalls) | 85 |
 | Answers in Spanish | $30 (SkipCalls) | 76 |
@@ -40,9 +40,9 @@ With an AI receptionist, 100 calls of about 3 minutes cost from $20 a month (Cad
 | Minutes a call | Lowest bill | At | Middle bill |
 | ---: | ---: | --- | ---: |
 | 1 | $14 | [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $99 |
-| 2 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $122 |
+| 2 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $119 |
 | 3 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $149 |
-| 5 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $172 |
+| 5 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $171 |
 | 8 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $199 |
 
 ## Every published bill, lowest first
@@ -65,6 +65,7 @@ With an AI receptionist, 100 calls of about 3 minutes cost from $20 a month (Cad
 | [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $60 | $180 | $300 | $600 |
 | [LobbyStack](https://aireceptionists.cc/receptionists/lobbystack) | $60 | $172 | $280 | $550 |
 | [Answrr](https://aireceptionists.cc/receptionists/answrr) | $62 | $139 | $199 | $409 |
+| [Reception Genies](https://aireceptionists.cc/receptionists/reception-genies) | $64 | $64 | $64 | $64 |
 | [AI-Receptionist.com](https://aireceptionists.cc/receptionists/ai-receptionist-com) | $64 | $199 | $324 | $699 |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $64 | $154 | $244 | $469 |
 | [Dialora AI](https://aireceptionists.cc/receptionists/dialora) | $64 | $154 | $244 | $437 |
@@ -213,7 +214,7 @@ It is about 4.5 calls on each of 22 working days, and 5 hours of talking at 3 mi
 
 **Does the length of a call change the price?**
 
-Yes, because most plans include minutes. For 100 calls the middle bill is $99 at 1 minute a call, $149 at 3 and $172 at 5.
+Yes, because most plans include minutes. For 100 calls the middle bill is $99 at 1 minute a call, $149 at 3 and $171 at 5.
 
 **What is the cheapest AI receptionist for 100 calls a month?**
 

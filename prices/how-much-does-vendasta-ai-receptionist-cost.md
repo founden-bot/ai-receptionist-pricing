@@ -30,7 +30,7 @@ Vendasta AI Receptionist is AI that answers local businesses' calls, chats and t
 
 ### Is Vendasta AI Receptionist legit, and is it any good?
 
-It is based in Saskatoon, Canada. It has 4.5 of 5 from 585 G2 reviews of Vendasta. You can try it for 14 days before you pay.
+It is based in Saskatoon, Canada. It has 4.5 of 5 from 585 G2 reviews of Vendasta.
 
 ### What do customers say about Vendasta AI Receptionist?
 
@@ -38,7 +38,7 @@ It has 4.5 of 5 from 585 reviews on G2 and 3.3 of 5 from 102 reviews on Trustpil
 
 ### Does Vendasta AI Receptionist have a free trial?
 
-Vendasta AI Receptionist states a 14-day free trial with no card needed. [Every AI receptionist you can start without a card](https://aireceptionists.cc/free-trial/no-credit-card).
+Vendasta AI Receptionist's pages state no free trial of a set length. What they say about trying it: "To explore the full platform, including AI employees and Marketplace tools, you can request a demo with our team". [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call Vendasta AI Receptionist's AI receptionist before I buy?
 
@@ -58,7 +58,7 @@ Vendasta AI Receptionist sells to any small business and names no trade in parti
 
 ### What are the alternatives to Vendasta AI Receptionist?
 
-223 other AI receptionists and answering services serve the same trades or any small business. Vendasta AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+224 other AI receptionists and answering services serve the same trades or any small business. Vendasta AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

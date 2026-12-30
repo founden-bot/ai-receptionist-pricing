@@ -46,7 +46,7 @@ CloudTalk AI Receptionist is a business phone system's AI that answers calls and
 
 ### Does CloudTalk have an AI receptionist?
 
-Yes: CloudTalk AI Receptionist. It answers at any hour, books appointments and hands callers to your team. Price: $99 a month with 200 minutes, after 50 free minutes. [The same answer for 151 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: CloudTalk AI Receptionist. It answers at any hour, books appointments and hands callers to your team. Price: $99 a month with 200 minutes, after 50 free minutes. [The same answer for 189 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does CloudTalk AI Receptionist cost a year?
 
@@ -66,7 +66,7 @@ Its plans changed. Its AI Receptionist has not moved. Its AI Specialist, for wor
 
 ### Is CloudTalk AI Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of CloudTalk AI Receptionist that costs least at that volume comes to $299 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 10 cost less (the lowest, GlobCall, $99) and 4 cost more. Across every kind of product for the same trades, 92 of 166 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk/alternatives).
+At 300 calls a month of about 3 minutes, the plan of CloudTalk AI Receptionist that costs least at that volume comes to $299 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 10 cost less (the lowest, GlobCall, $99) and 4 cost more. Across every kind of product for the same trades, 93 of 167 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk/alternatives).
 
 ### Is CloudTalk AI Receptionist or MapleVoice cheaper?
 
@@ -106,7 +106,7 @@ CloudTalk AI Receptionist names 12 trades on its own pages: dental offices, medi
 
 ### What are the alternatives to CloudTalk AI Receptionist?
 
-347 other AI receptionists and answering services serve the same trades or any small business. CloudTalk AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+348 other AI receptionists and answering services serve the same trades or any small business. CloudTalk AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

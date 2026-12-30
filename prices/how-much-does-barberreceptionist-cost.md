@@ -33,6 +33,10 @@ BarberReceptionist is an AI that answers the phone and books appointments for ba
 
 BarberReceptionist's lowest published plan, Starter, is $39 a month, or $468 a year. Prices from barberreceptionist.com, read Dec 30, 2026. Renewal prices can change.
 
+### Is BarberReceptionist legit, and is it any good?
+
+We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Does BarberReceptionist have a free trial?
 
 BarberReceptionist gives new accounts 15 minutes to try calls without a payment card. [Every AI receptionist you can start without a card](https://aireceptionists.cc/free-trial/no-credit-card).
@@ -55,7 +59,7 @@ BarberReceptionist names 2 trades on its own pages: salons and spas and barbersh
 
 ### What are the alternatives to BarberReceptionist?
 
-238 other AI receptionists and answering services serve the same trades. BarberReceptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+239 other AI receptionists and answering services serve the same trades. BarberReceptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

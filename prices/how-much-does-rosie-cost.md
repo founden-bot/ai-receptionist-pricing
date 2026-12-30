@@ -51,11 +51,11 @@ Rosie's lowest published plan, Professional, is $49 a month, or $588 a year. Wit
 
 ### Is Rosie legit, and is it any good?
 
-Its app has 3.5 of 5 from 11 ratings on Apple's App Store and 4.6 of 5 from 13 ratings on Google Play. You can try it for 7 days before you pay. You cancel in the dashboard, and the plan runs to the end of the month you paid for.
+It has 5.0 of 5 from 4 reviews on the Shopify App Store (Dec 30, 2026). Its app has 3.5 of 5 from 11 ratings on Apple's App Store and 4.6 of 5 from 13 ratings on Google Play. You can try it for 7 days before you pay. You cancel in the dashboard, and the plan runs to the end of the month you paid for.
 
 ### What do customers say about Rosie?
 
-Its app has 3.5 of 5 from 11 ratings on Apple's App Store and 4.6 of 5 from 13 ratings on Google Play.
+It has 5.0 of 5 from 4 reviews on the Shopify App Store (Dec 30, 2026). Its app has 3.5 of 5 from 11 ratings on Apple's App Store and 4.6 of 5 from 13 ratings on Google Play.
 
 ### Can I cancel Rosie?
 
@@ -67,7 +67,7 @@ No. Its lowest price is $49 a month, as on 6 dated copies of its pricing page fr
 
 ### Is Rosie cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Rosie that costs least at that volume comes to $149 a month on its published prices. Of the 116 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 18 cost less (the lowest, Caddy, $19.99) 5 the same, and 93 cost more. Across every kind of product for the same trades, 33 of 181 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Rosie](https://aireceptionists.cc/receptionists/rosie/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Rosie that costs least at that volume comes to $149 a month on its published prices. Of the 117 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 19 cost less (the lowest, Caddy, $19.99) 5 the same, and 93 cost more. Across every kind of product for the same trades, 34 of 182 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Rosie](https://aireceptionists.cc/receptionists/rosie/alternatives).
 
 ### Is Rosie or Frontivo.io cheaper?
 
@@ -103,7 +103,7 @@ Rosie names 25 trades on its own pages: dental offices, medical practices, HVAC 
 
 ### What are the alternatives to Rosie?
 
-370 other AI receptionists and answering services serve the same trades or any small business. Rosie alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+371 other AI receptionists and answering services serve the same trades or any small business. Rosie alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

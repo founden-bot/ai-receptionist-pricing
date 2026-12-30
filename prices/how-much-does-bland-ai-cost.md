@@ -53,7 +53,7 @@ Bland says it has raised more than $50 million. It is based in San Francisco, Un
 
 ### Is Bland AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Bland AI that costs least at that volume comes to $126 a month on its published prices. Of the 16 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 5 cost less (the lowest, Telnyx AI, $45) and 11 cost more. Across every kind of product for the same trades, 21 of 180 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Bland AI](https://aireceptionists.cc/receptionists/bland-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Bland AI that costs least at that volume comes to $126 a month on its published prices. Of the 16 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 5 cost less (the lowest, Telnyx AI, $45) and 11 cost more. Across every kind of product for the same trades, 22 of 181 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Bland AI](https://aireceptionists.cc/receptionists/bland-ai/alternatives).
 
 ### Is Bland AI or Ask Benny cheaper?
 
@@ -85,7 +85,7 @@ Bland AI names 34 trades on its own pages: dental offices, medical practices, HV
 
 ### What are the alternatives to Bland AI?
 
-373 other AI receptionists and answering services serve the same trades or any small business. Bland AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+374 other AI receptionists and answering services serve the same trades or any small business. Bland AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

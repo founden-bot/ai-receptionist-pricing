@@ -43,9 +43,13 @@ Super is an AI receptionist that answers calls, texts and emails for property ma
 
 Super's lowest published plan, After hours, is $250 a month, or $3,000 a year. For 300 calls a month of 3 minutes each, 24/7 costs $415 a month, or $4,980 for twelve months at the same usage. Prices from hiresuper.com, read Dec 30, 2026. Renewal prices can change.
 
+### Is Super legit, and is it any good?
+
+We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Is Super cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Super that costs least at that volume comes to $415 a month on its published prices. Of the 84 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 72 cost less (the lowest, Caddy, $19.99) and 12 cost more. Across every kind of product for the same trades, 106 of 140 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Super](https://aireceptionists.cc/receptionists/super/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Super that costs least at that volume comes to $415 a month on its published prices. Of the 85 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 73 cost less (the lowest, Caddy, $19.99) and 12 cost more. Across every kind of product for the same trades, 107 of 141 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Super](https://aireceptionists.cc/receptionists/super/alternatives).
 
 ### Is Super or 800.com cheaper?
 
@@ -77,7 +81,7 @@ Super names 2 trades on its own pages: real estate agents and property managers.
 
 ### What are the alternatives to Super?
 
-238 other AI receptionists and answering services serve the same trades. Super alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+239 other AI receptionists and answering services serve the same trades. Super alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

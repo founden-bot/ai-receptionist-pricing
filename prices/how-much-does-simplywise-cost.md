@@ -58,7 +58,7 @@ SimplyWise names one trade on its own pages: home service businesses. It also se
 
 ### What are the alternatives to SimplyWise?
 
-250 other AI receptionists and answering services serve the same trades or any small business. SimplyWise alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+251 other AI receptionists and answering services serve the same trades or any small business. SimplyWise alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -33,6 +33,10 @@ Peerlogic is a phone system for dental and vet practices, with AI answering on i
 
 Peerlogic's lowest published plan, Premium, is $699 a month, or $8,388 a year. Prices from peerlogic.com, read Dec 30, 2026. Renewal prices can change.
 
+### Is Peerlogic legit, and is it any good?
+
+We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Does Peerlogic have a free trial?
 
 The pages of Peerlogic we read do not mention a free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
@@ -51,7 +55,7 @@ Peerlogic names 2 trades on its own pages: dental offices and veterinary clinics
 
 ### What are the alternatives to Peerlogic?
 
-263 other AI receptionists and answering services serve the same trades. Peerlogic alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+264 other AI receptionists and answering services serve the same trades. Peerlogic alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

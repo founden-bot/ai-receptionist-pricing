@@ -22,7 +22,7 @@ ASD Answering Service for Directors answers funeral homes' phones with people, a
 
 ### Is ASD Answering Service for Directors legit, and is it any good?
 
-ASD has been family-owned since 1972 and has worked only with the funeral profession since the mid-1990s. ASD's southern team has more than 100 employees based in South Carolina, North Carolina, Tennessee, Georgia or Alabama. It is based in Media, PA, US. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call. You can try it for 30 days before you pay.
+ASD has been family-owned since 1972 and has worked only with the funeral profession since the mid-1990s. ASD's southern team has more than 100 employees based in South Carolina, North Carolina, Tennessee, Georgia or Alabama. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call. You can try it for 30 days before you pay.
 
 ### Does ASD Answering Service for Directors have a free trial?
 
@@ -38,7 +38,7 @@ ASD Answering Service for Directors names one trade on its own pages: funeral ho
 
 ### What are the alternatives to ASD Answering Service for Directors?
 
-225 other AI receptionists and answering services serve the same trades. ASD Answering Service for Directors alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+226 other AI receptionists and answering services serve the same trades. ASD Answering Service for Directors alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

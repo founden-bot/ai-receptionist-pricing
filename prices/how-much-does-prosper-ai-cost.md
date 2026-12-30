@@ -20,6 +20,10 @@ What 300 calls a month cost at Prosper AI cannot be worked out from its pages. T
 
 Prosper AI sells AI voice agents that handle scheduling and billing calls for specialty medical groups. Prosper AI sells voice agents to multi-location specialty medical groups and health systems. The agents take scheduling calls, check insurance benefits and handle patient billing, and they book into the EHR. Pricing is quoted after a demo and depends on usage.
 
+### Is Prosper AI legit, and is it any good?
+
+We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Does Prosper AI have a free trial?
 
 The pages of Prosper AI we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
@@ -42,7 +46,7 @@ Prosper AI names 2 trades on its own pages: medical practices and optometrists.
 
 ### What are the alternatives to Prosper AI?
 
-264 other AI receptionists and answering services serve the same trades. Prosper AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+265 other AI receptionists and answering services serve the same trades. Prosper AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

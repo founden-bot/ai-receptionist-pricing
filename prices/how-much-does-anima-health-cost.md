@@ -42,7 +42,7 @@ Andi by Anima names one trade on its own pages: medical practices.
 
 ### What are the alternatives to Andi by Anima?
 
-263 other AI receptionists and answering services serve the same trades. Andi by Anima alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+264 other AI receptionists and answering services serve the same trades. Andi by Anima alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -58,7 +58,7 @@ Your plan renews every month until you cancel in your account.
 
 ### Is VoiceFleet cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of VoiceFleet that costs least at that volume comes to $299 a month on its published prices. Of the 113 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 65 cost less (the lowest, Caddy, $19.99) 5 the same, and 43 cost more. Across every kind of product for the same trades, 95 of 176 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet/alternatives).
+At 300 calls a month of about 3 minutes, the plan of VoiceFleet that costs least at that volume comes to $299 a month on its published prices. Of the 114 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 66 cost less (the lowest, Caddy, $19.99) 5 the same, and 43 cost more. Across every kind of product for the same trades, 96 of 177 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet/alternatives).
 
 ### Is VoiceFleet or Frontivo.io cheaper?
 
@@ -98,7 +98,7 @@ VoiceFleet names 18 trades on its own pages: dental offices, medical practices, 
 
 ### What are the alternatives to VoiceFleet?
 
-365 other AI receptionists and answering services serve the same trades or any small business. VoiceFleet alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+366 other AI receptionists and answering services serve the same trades or any small business. VoiceFleet alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

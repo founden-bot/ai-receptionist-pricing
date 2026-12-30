@@ -45,9 +45,13 @@ NLPearl sells a platform for building AI agents that handle calls and texts for 
 
 NLPearl's lowest published plan, Starter, is $50 a month, or $600 a year. For 300 calls a month of 3 minutes each, Starter costs $187.16 a month, or $2,245.92 for twelve months at the same usage before extras. Prices from nlpearl.ai, read Dec 27, 2026. Renewal prices can change.
 
+### Is NLPearl legit, and is it any good?
+
+We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Is NLPearl cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of NLPearl that costs least at that volume comes to $187.16 a month on its published prices. Of the 16 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 12 cost less (the lowest, Telnyx AI, $45) and 4 cost more. Across every kind of product for the same trades, 51 of 136 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than NLPearl](https://aireceptionists.cc/receptionists/nlpearl/alternatives).
+At 300 calls a month of about 3 minutes, the plan of NLPearl that costs least at that volume comes to $187.16 a month on its published prices. Of the 16 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 12 cost less (the lowest, Telnyx AI, $45) and 4 cost more. Across every kind of product for the same trades, 52 of 137 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than NLPearl](https://aireceptionists.cc/receptionists/nlpearl/alternatives).
 
 ### Is NLPearl or Bland AI cheaper?
 
@@ -75,7 +79,7 @@ NLPearl names one trade on its own pages: insurance agencies. It also sells to a
 
 ### What are the alternatives to NLPearl?
 
-229 other AI receptionists and answering services serve the same trades or any small business. NLPearl alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+230 other AI receptionists and answering services serve the same trades or any small business. NLPearl alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

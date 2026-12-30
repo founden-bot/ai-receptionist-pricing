@@ -51,7 +51,7 @@ It is based in Brooklyn, New York, United States. We looked on Dec 30, 2026 and 
 
 ### Is HealOS cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of HealOS that costs least at that volume comes to $199 a month on its published prices. Of the 2 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 0 cost less and 2 cost more. Across every kind of product for the same trades, 54 of 141 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than HealOS](https://aireceptionists.cc/receptionists/healos/alternatives).
+At 300 calls a month of about 3 minutes, the plan of HealOS that costs least at that volume comes to $199 a month on its published prices. Of the 2 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 0 cost less and 2 cost more. Across every kind of product for the same trades, 55 of 142 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than HealOS](https://aireceptionists.cc/receptionists/healos/alternatives).
 
 ### Is HealOS or ServiceAgent cheaper?
 
@@ -75,7 +75,7 @@ HealOS names one trade on its own pages: medical practices.
 
 ### What are the alternatives to HealOS?
 
-263 other AI receptionists and answering services serve the same trades. HealOS alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+264 other AI receptionists and answering services serve the same trades. HealOS alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

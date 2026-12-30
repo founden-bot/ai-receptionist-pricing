@@ -38,7 +38,7 @@ Also: AnswerForce, AnswerNet, Botpress Voice, Dialpad, ElevenLabs Agents, JustCa
 
 A connection can mean very different things: some receptionists book the visit in Zoho CRM while the caller is on the line, others only save the caller or the call summary afterwards. Ask to see a booking from a test call land in your own Zoho CRM account, and ask which plan that needs.
 
-Every one of them with its plans: [aireceptionists.cc/integrations/zoho-crm](https://aireceptionists.cc/integrations/zoho-crm). As a table: [integrations.csv](../integrations.csv).
+Every one of them with its plans: [aireceptionists.cc/integrations/zoho-crm](https://aireceptionists.cc/integrations/zoho-crm). Does Zoho CRM sell one itself? [The answer](does-zoho-crm-have-an-ai-receptionist.md). As a table: [integrations.csv](../integrations.csv).
 
 ## How the bills are worked out
 

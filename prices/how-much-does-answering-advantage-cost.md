@@ -38,7 +38,7 @@ Answering Advantage names 5 trades on its own pages: medical practices, home ser
 
 ### What are the alternatives to Answering Advantage?
 
-306 other AI receptionists and answering services serve the same trades or any small business. Answering Advantage alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+307 other AI receptionists and answering services serve the same trades or any small business. Answering Advantage alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

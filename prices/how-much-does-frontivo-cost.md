@@ -64,7 +64,7 @@ In the US and Canada your number works seconds after you subscribe. Most other c
 
 ### Is Frontivo.io cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Frontivo.io that costs least at that volume comes to $409 a month on its published prices. Of the 119 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 93 cost less (the lowest, Caddy, $19.99) and 26 cost more. Across every kind of product for the same trades, 133 of 184 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Frontivo.io](https://aireceptionists.cc/receptionists/frontivo/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Frontivo.io that costs least at that volume comes to $409 a month on its published prices. Of the 120 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 94 cost less (the lowest, Caddy, $19.99) and 26 cost more. Across every kind of product for the same trades, 134 of 185 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Frontivo.io](https://aireceptionists.cc/receptionists/frontivo/alternatives).
 
 ### Is Frontivo.io or Ask Benny cheaper?
 
@@ -80,7 +80,7 @@ We found no promo code. Frontivo.io lists a 14-day free trial. 14-day free trial
 
 ### Does Frontivo.io have a free trial?
 
-Frontivo.io states a 14-day free trial with no card needed, and its plans then start at $99 a month. [Every AI receptionist you can start without a card](https://aireceptionists.cc/free-trial/no-credit-card).
+Frontivo.io states a 14-day free trial with no card needed, and its plans then start at $99 a month. You can call an included number before forwarding. [Compare no-card trials that include a number](https://aireceptionists.cc/free-trial/no-credit-card#trial-numbers).
 
 ### Can I hear Frontivo.io before I buy?
 
@@ -104,7 +104,7 @@ Frontivo.io names 45 trades on its own pages: dental offices, medical practices,
 
 ### What are the alternatives to Frontivo.io?
 
-378 other AI receptionists and answering services serve the same trades or any small business. Frontivo.io alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+379 other AI receptionists and answering services serve the same trades or any small business. Frontivo.io alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

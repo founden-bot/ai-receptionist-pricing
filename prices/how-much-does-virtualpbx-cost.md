@@ -46,7 +46,7 @@ VirtualPBX is a business phone system whose AI answers after-hours calls for sma
 
 ### Does VirtualPBX have an AI receptionist?
 
-Yes: AI Employee. It answers after hours, screens calls and sends them to the right person. Price: $99 a month with the phone service for up to 5 people. [The same answer for 151 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: AI Employee. It answers after hours, screens calls and sends them to the right person. Price: $99 a month with the phone service for up to 5 people. [The same answer for 189 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does VirtualPBX cost a year?
 
@@ -62,7 +62,7 @@ It has 4.5 of 5 from 66 reviews on Trustpilot, 4.7 of 5 from 38 reviews on Capte
 
 ### Is VirtualPBX cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of VirtualPBX that costs least at that volume comes to $99 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 0 cost less 1 the same, and 13 cost more. Across every kind of product for the same trades, 13 of 153 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VirtualPBX](https://aireceptionists.cc/receptionists/virtualpbx/alternatives).
+At 300 calls a month of about 3 minutes, the plan of VirtualPBX that costs least at that volume comes to $99 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 0 cost less 1 the same, and 13 cost more. Across every kind of product for the same trades, 14 of 154 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VirtualPBX](https://aireceptionists.cc/receptionists/virtualpbx/alternatives).
 
 ### Is VirtualPBX or Aira cheaper?
 
@@ -94,7 +94,7 @@ VirtualPBX names 6 trades on its own pages: medical practices, contractors and r
 
 ### What are the alternatives to VirtualPBX?
 
-301 other AI receptionists and answering services serve the same trades or any small business. VirtualPBX alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+302 other AI receptionists and answering services serve the same trades or any small business. VirtualPBX alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

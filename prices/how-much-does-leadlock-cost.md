@@ -62,7 +62,7 @@ About 5 minutes once the agent is built. You need a phone number from Twilio fir
 
 ### Is Leadlock cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Leadlock that costs least at that volume comes to $259 a month on its published prices. Of the 95 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 52 cost less (the lowest, Caddy, $19.99) and 43 cost more. Across every kind of product for the same trades, 77 of 155 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Leadlock](https://aireceptionists.cc/receptionists/leadlock/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Leadlock that costs least at that volume comes to $259 a month on its published prices. Of the 96 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 53 cost less (the lowest, Caddy, $19.99) and 43 cost more. Across every kind of product for the same trades, 78 of 156 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Leadlock](https://aireceptionists.cc/receptionists/leadlock/alternatives).
 
 ### Is Leadlock or AgentZap cheaper?
 
@@ -102,7 +102,7 @@ Leadlock names 9 trades on its own pages: dental offices, HVAC contractors, plum
 
 ### What are the alternatives to Leadlock?
 
-303 other AI receptionists and answering services serve the same trades or any small business. Leadlock alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+304 other AI receptionists and answering services serve the same trades or any small business. Leadlock alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

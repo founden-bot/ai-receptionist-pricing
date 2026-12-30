@@ -54,7 +54,7 @@ No. Its lowest price is $45 a month (plus $1.35 a minute), as on 4 dated copies 
 
 ### Is Signius Communications cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Signius Communications that costs least at that volume comes to $1,123.75 a month on its published prices. Of the 12 other live answering services that serve the same trades whose prices can be worked out at that volume, 2 cost less (the lowest, Answering Specialists, $340) and 10 cost more. Across every kind of product for the same trades, 143 of 157 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Signius Communications](https://aireceptionists.cc/receptionists/signius/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Signius Communications that costs least at that volume comes to $1,123.75 a month on its published prices. Of the 12 other live answering services that serve the same trades whose prices can be worked out at that volume, 2 cost less (the lowest, Answering Specialists, $340) and 10 cost more. Across every kind of product for the same trades, 144 of 158 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Signius Communications](https://aireceptionists.cc/receptionists/signius/alternatives).
 
 ### Is Signius Communications or AgentZap cheaper?
 
@@ -86,7 +86,7 @@ Signius Communications names 7 trades on its own pages: dental offices, medical 
 
 ### What are the alternatives to Signius Communications?
 
-320 other AI receptionists and answering services serve the same trades or any small business. Signius Communications alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+321 other AI receptionists and answering services serve the same trades or any small business. Signius Communications alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

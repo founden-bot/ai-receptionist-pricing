@@ -48,7 +48,7 @@ It is based in Lewes, Delaware, United States. We looked on Dec 30, 2026 and fou
 
 ### Is Talkie.ai cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Talkie.ai that costs least at that volume comes to $1,200 a month on its published prices. Of the 84 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 84 cost less (the lowest, Caddy, $19.99) and 0 cost more. Across every kind of product for the same trades, 135 of 141 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Talkie.ai](https://aireceptionists.cc/receptionists/talkie-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Talkie.ai that costs least at that volume comes to $1,200 a month on its published prices. Of the 85 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 85 cost less (the lowest, Caddy, $19.99) and 0 cost more. Across every kind of product for the same trades, 136 of 142 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Talkie.ai](https://aireceptionists.cc/receptionists/talkie-ai/alternatives).
 
 ### Is Talkie.ai or AgentZap cheaper?
 
@@ -76,7 +76,7 @@ Talkie.ai names one trade on its own pages: medical practices.
 
 ### What are the alternatives to Talkie.ai?
 
-263 other AI receptionists and answering services serve the same trades. Talkie.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+264 other AI receptionists and answering services serve the same trades. Talkie.ai alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

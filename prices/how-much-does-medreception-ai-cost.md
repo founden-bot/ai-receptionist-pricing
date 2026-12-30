@@ -65,7 +65,7 @@ No, it got cheaper. Its lowest price was $495 a month (500 minutes) on May 12, 2
 
 ### Is MedReception AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of MedReception AI that costs least at that volume comes to $679 a month on its published prices. Of the 94 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 89 cost less (the lowest, Caddy, $19.99) and 5 cost more. Across every kind of product for the same trades, 133 of 152 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of MedReception AI that costs least at that volume comes to $679 a month on its published prices. Of the 95 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 90 cost less (the lowest, Caddy, $19.99) and 5 cost more. Across every kind of product for the same trades, 134 of 153 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai/alternatives).
 
 ### Is MedReception AI or Ask Benny cheaper?
 
@@ -97,7 +97,7 @@ MedReception AI names 8 trades on its own pages: dental offices, medical practic
 
 ### What are the alternatives to MedReception AI?
 
-286 other AI receptionists and answering services serve the same trades. MedReception AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+287 other AI receptionists and answering services serve the same trades. MedReception AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

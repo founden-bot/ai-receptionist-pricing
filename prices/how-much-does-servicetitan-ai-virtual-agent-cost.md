@@ -30,7 +30,7 @@ ServiceTitan Virtual Agent is an AI inside ServiceTitan's job software that answ
 
 ### Does ServiceTitan have an AI receptionist?
 
-Yes: Virtual Agent. It answers incoming calls and books and moves jobs against your live ServiceTitan schedule. Price: from $2.75 a call, less at higher volume. [The same answer for 151 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Virtual Agent. It answers incoming calls and books and moves jobs against your live ServiceTitan schedule. Price: from $2.75 a call, less at higher volume. [The same answer for 189 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### Is ServiceTitan Virtual Agent legit, and is it any good?
 
@@ -74,7 +74,7 @@ ServiceTitan Virtual Agent names 5 trades on its own pages: HVAC contractors, pl
 
 ### What are the alternatives to ServiceTitan Virtual Agent?
 
-257 other AI receptionists and answering services serve the same trades. ServiceTitan Virtual Agent alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+258 other AI receptionists and answering services serve the same trades. ServiceTitan Virtual Agent alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -20,6 +20,10 @@ What 300 calls a month cost at VoxHealth cannot be worked out from its pages. Th
 
 VoxHealth is an AI receptionist that answers patient calls and books visits for healthcare practices. VoxHealth is an AI receptionist and front-office agent for healthcare practices, including dental, dermatology, veterinary and primary care offices. It answers patient calls, books visits into the practice's practice management system or EHR, and passes calls to the practice's own staff when a person is needed.
 
+### Is VoxHealth legit, and is it any good?
+
+We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Does VoxHealth have a free trial?
 
 The pages of VoxHealth we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
@@ -42,7 +46,7 @@ VoxHealth names 6 trades on its own pages: dental offices, medical practices, th
 
 ### What are the alternatives to VoxHealth?
 
-287 other AI receptionists and answering services serve the same trades. VoxHealth alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+288 other AI receptionists and answering services serve the same trades. VoxHealth alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

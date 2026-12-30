@@ -41,9 +41,13 @@ HelloSetter sells an AI receptionist that answers calls and books visits for hom
 
 HelloSetter's lowest published plan, AI Receptionist, is $297 a month, or $3,564 a year. For 300 calls a month of 3 minutes each, AI Receptionist costs $297 a month, or $3,564 for twelve months at the same usage. Prices from hellosetter.com, read Dec 30, 2026. Renewal prices can change.
 
+### Is HelloSetter legit, and is it any good?
+
+We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call. You can try it for 14 days before you pay.
+
 ### Is HelloSetter cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of HelloSetter that costs least at that volume comes to $297 a month on its published prices. Of the 88 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 55 cost less (the lowest, Caddy, $19.99) and 33 cost more. Across every kind of product for the same trades, 82 of 148 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than HelloSetter](https://aireceptionists.cc/receptionists/hellosetter/alternatives).
+At 300 calls a month of about 3 minutes, the plan of HelloSetter that costs least at that volume comes to $297 a month on its published prices. Of the 89 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 56 cost less (the lowest, Caddy, $19.99) and 33 cost more. Across every kind of product for the same trades, 83 of 149 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than HelloSetter](https://aireceptionists.cc/receptionists/hellosetter/alternatives).
 
 ### Is HelloSetter or CallSetter AI cheaper?
 
@@ -75,7 +79,7 @@ HelloSetter names 20 trades on its own pages: HVAC contractors, plumbers, electr
 
 ### What are the alternatives to HelloSetter?
 
-262 other AI receptionists and answering services serve the same trades. HelloSetter alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+263 other AI receptionists and answering services serve the same trades. HelloSetter alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

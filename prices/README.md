@@ -269,6 +269,7 @@
 - [How much does Quo Sona cost?](how-much-does-quo-cost.md)
 - [How much does QuoteIQ cost?](how-much-does-quoteiq-cost.md)
 - [How much does Reception cost?](how-much-does-reception-ai-cost.md)
+- [How much does Reception Genies cost?](how-much-does-reception-genies-cost.md)
 - [How much does ReceptionHQ cost?](how-much-does-receptionhq-cost.md)
 - [How much does Responsive Answering Service cost?](how-much-does-responsive-answering-service-cost.md)
 - [How much does Retell AI cost?](how-much-does-retell-ai-cost.md)

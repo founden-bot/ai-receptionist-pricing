@@ -31,7 +31,7 @@ Weave is a phone and patient messaging system for medical practices, with an AI 
 
 ### Does Weave have an AI receptionist?
 
-Yes: Weave AI Receptionist. It answers calls and texts and books appointments for dental, medical and optometry offices. Weave calls it early access, and veterinary offices join a waitlist. Price: quoted by its sales team, on top of a Weave plan. [The same answer for 151 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Weave AI Receptionist. It answers calls and texts and books appointments for dental, medical and optometry offices. Weave calls it early access, and veterinary offices join a waitlist. Price: quoted by its sales team, on top of a Weave plan. [The same answer for 189 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### Is Weave legit, and is it any good?
 
@@ -67,7 +67,7 @@ Weave names 7 trades on its own pages: dental offices, medical practices, med sp
 
 ### What are the alternatives to Weave?
 
-292 other AI receptionists and answering services serve the same trades. Weave alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+293 other AI receptionists and answering services serve the same trades. Weave alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

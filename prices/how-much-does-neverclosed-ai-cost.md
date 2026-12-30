@@ -54,7 +54,7 @@ No. Its lowest price is $250 a month (1,000 calls), as on a copy of its pricing 
 
 ### Is NeverClosed.AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of NeverClosed.AI that costs least at that volume comes to $250 a month on its published prices. Of the 109 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 58 cost less (the lowest, Caddy, $19.99) and 51 cost more. Across every kind of product for the same trades, 82 of 169 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than NeverClosed.AI](https://aireceptionists.cc/receptionists/neverclosed-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of NeverClosed.AI that costs least at that volume comes to $250 a month on its published prices. Of the 110 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 59 cost less (the lowest, Caddy, $19.99) and 51 cost more. Across every kind of product for the same trades, 83 of 170 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than NeverClosed.AI](https://aireceptionists.cc/receptionists/neverclosed-ai/alternatives).
 
 ### Is NeverClosed.AI or Ask Benny cheaper?
 
@@ -86,7 +86,7 @@ NeverClosed.AI names 10 trades on its own pages: dental offices, medical practic
 
 ### What are the alternatives to NeverClosed.AI?
 
-341 other AI receptionists and answering services serve the same trades or any small business. NeverClosed.AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+342 other AI receptionists and answering services serve the same trades or any small business. NeverClosed.AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

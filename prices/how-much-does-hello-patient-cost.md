@@ -20,6 +20,10 @@ What 300 calls a month cost at Hello Patient cannot be worked out from its pages
 
 Hello Patient sells an AI that answers calls and texts for medical, dental and vet practices. Hello Patient sells an AI agent named Mia that answers calls, texts and chats for medical, dental, veterinary and urgent care practices, books into the EHR and runs recall outreach, priced by usage on request.
 
+### Is Hello Patient legit, and is it any good?
+
+We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Does Hello Patient have a free trial?
 
 The pages of Hello Patient we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
@@ -46,7 +50,7 @@ Hello Patient names 6 trades on its own pages: dental offices, medical practices
 
 ### What are the alternatives to Hello Patient?
 
-291 other AI receptionists and answering services serve the same trades. Hello Patient alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+292 other AI receptionists and answering services serve the same trades. Hello Patient alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

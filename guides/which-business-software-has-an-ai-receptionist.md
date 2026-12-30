@@ -1,6 +1,6 @@
-# Which phone systems and business software have an AI receptionist of their own? (151 checked)
+# Which phone systems and business software have an AI receptionist of their own? (189 checked)
 
-Of 151 phone companies and programs small businesses use, 84 have an AI that answers the business's calls and talks with the caller, 17 offer a partner's, 8 have announced one and 42 have none. A phone menu, voicemail transcripts or a website chatbot does not count. Read on each company's own pages by 2026-12-28.
+Of 189 phone companies and programs small businesses use, 104 have an AI that answers the business's calls and talks with the caller, 19 offer a partner's, 9 have announced one and 57 have none. A phone menu, voicemail transcripts or a website chatbot does not count. Read on each company's own pages by 2026-12-30.
 
 Type the one you use, and see which receptionists connect to it: [aireceptionists.cc/does-it-have-an-ai-receptionist](https://aireceptionists.cc/does-it-have-an-ai-receptionist). The same facts as a table: [built_in_receptionists.csv](../built_in_receptionists.csv).
 
@@ -184,11 +184,99 @@ No. FreePBX comes with none. Its maker Sangoma sells one, Sonella, for its cloud
 
 ### [Does TELUS Business Connect have an AI receptionist?](../answers/does-telus-have-an-ai-receptionist.md)
 
-Yes, AI Receptionist. For Canadian businesses on Business Connect. It answers common questions, books appointments and transfers callers. ([source](https://www.ringcentral.com/whyringcentral/company/pressreleases/telus-and-ringcentral-expand-business-connect-with-ai-powered-features-for-canadian-businesses.html))
+Yes, AI Receptionist. Not published. For Canadian businesses on Business Connect. It answers common questions, books appointments and transfers callers. ([source](https://www.ringcentral.com/whyringcentral/company/pressreleases/telus-and-ringcentral-expand-business-connect-with-ai-powered-features-for-canadian-businesses.html))
 
 ### [Does Voiceflow have an AI receptionist?](../answers/does-voiceflow-have-an-ai-receptionist.md)
 
 Yes, AI virtual receptionist. A tool to build one yourself. You design the conversation, connect a phone number and test it. ([source](https://www.voiceflow.com/solutions/virtual-receptionist))
+
+### [Does T-Mobile for Business have an AI receptionist?](../answers/does-t-mobile-have-an-ai-receptionist.md)
+
+No. T-Mobile sells Dialpad to businesses, whose AI writes up calls your team has taken. A code on the phone sends the calls you miss to another company's AI. ([source](https://www.t-mobile.com/business/solutions))
+
+### [Does Xfinity Voice and Mobile have an AI receptionist?](../answers/does-xfinity-have-an-ai-receptionist.md)
+
+No. Xfinity writes out voicemails, blocks spam and can forward your calls to another number. ([source](https://www.xfinity.com/learn/home-phone-services))
+
+### [Does Lumen (formerly CenturyLink) have an AI receptionist?](../answers/does-lumen-have-an-ai-receptionist.md)
+
+No. Its Receptionist Console is a screen for a person who answers calls. Lumen says it is moving toward the end of sale of its voice services. ([source](https://docs.lumen.com/voip/receptionist-console/))
+
+### [Does VoIP.ms have an AI receptionist?](../answers/does-voip-ms-have-an-ai-receptionist.md)
+
+Yes, AI Voice Agent (beta). A monthly fee for each agent plus usage, shown in its portal. You build it in the customer portal. It answers common questions and routes callers, and VoIP.ms calls it an open beta. ([source](https://community.voip.ms/t/good-news-you-can-now-create-ai-voice-agents-with-voip-ms/3732/6))
+
+### [Does Zadarma have an AI receptionist?](../answers/does-zadarma-have-an-ai-receptionist.md)
+
+Yes, AI voice agent. By the minute. The rate depends on the language and AI model, and your account shows it. It answers calls on Zadarma's cloud phone system in more than 20 languages and passes hard questions to a person. ([source](https://zadarma.com/en/services/ai-voice-agent/))
+
+### [Does Broadvoice have an AI receptionist?](../answers/does-broadvoice-have-an-ai-receptionist.md)
+
+Yes, GoEngage. Quoted by its sales team. It answers calls on GoContact, Broadvoice's contact center. Its b-hive phone plans for small offices have a menu and call forwarding. ([source](https://www.broadvoice.com/resources/blog/broadvoice-launches-new-ai-products))
+
+### [Does CallHippo have an AI receptionist?](../answers/does-callhippo-have-an-ai-receptionist.md)
+
+Yes, AI Voice Agent. A fee for each user plus $0.29 a minute, on top of a phone plan. It answers day and night in more than 25 languages and passes calls to your team. CallHippo forbids forwarding its numbers to a system that takes several calls at once. ([source](https://callhippo.com/ai-voice-agent/))
+
+### [Does Mitel have an AI receptionist?](../answers/does-mitel-have-an-ai-receptionist.md)
+
+Yes, Mitel Virtual Agent. Quoted by its dealers. It is for contact centers on MiContact Center Business. Offices get Voice Assist, a menu that understands names. ([source](https://www.mitel.com/solutions/business-need/call-center-customer-experience/ai-contact-center-new))
+
+### [Does netsapiens have an AI receptionist?](../answers/does-netsapiens-have-an-ai-receptionist.md)
+
+Yes, CAIRO. Set by the phone company that sells it. Your phone company sells it under its own name. It answers at any hour, books and passes callers on. ([source](https://www.netsapiens.com/))
+
+### [Does Gamma (Horizon, PhoneLine+) have an AI receptionist?](../answers/does-gamma-have-an-ai-receptionist.md)
+
+No. Gamma sells AI Concierge for questions and bookings, but doesn't say it picks up the phone. Horizon and PhoneLine+ ring your team, play a menu or forward. ([source](https://gammagroup.co/products/phoneline-plus/))
+
+### [Does Dstny have an AI receptionist?](../answers/does-dstny-have-an-ai-receptionist.md)
+
+Yes, AI voice assistant. Given after a demo. In Belgium it takes the calls you can't, and in Sweden it handles support calls. Both pass a caller to a person. ([source](https://www.dstny.be/en/products/dstny-digital-assistant))
+
+### [Does Yealink phones have an AI receptionist?](../answers/does-yealink-have-an-ai-receptionist.md)
+
+No. Yealink makes desk phones. Its AI removes noise and helps in meetings. The receptionist comes from your phone service. ([source](https://www.yealink.com/en/onepage/ai-frontiers))
+
+### [Does Asterisk have an AI receptionist?](../answers/does-asterisk-have-an-ai-receptionist.md)
+
+No. It has the connections for developers. AVA, a free project by someone else, puts an AI voice agent on it. ([source](https://docs.asterisk.org/Configuration/Channel-Drivers/AudioSocket/))
+
+### [Does AudioCodes Voca CIC have an AI receptionist?](../answers/does-audiocodes-have-an-ai-receptionist.md)
+
+Yes, Voca CIC AI Receptionist. From $30 for each named agent, plus what Azure charges. It answers calls for companies on Microsoft Teams, Cisco, Zoom or Avaya, books and passes calls on. You bring your own Azure OpenAI account. ([source](https://techdocs.audiocodes.com/ac-voca/release-notes/version-12-2/Content/Voca-RN/AI-Receptionist.htm))
+
+### [Does Genesys Cloud have an AI receptionist?](../answers/does-genesys-have-an-ai-receptionist.md)
+
+Yes, Agentic Virtual Agent. From $75 a user a month, billed yearly, plus units for the newer AI. For contact centers. Every plan has a voicebot, and a stronger AI uses paid units on top. ([source](https://www.genesys.com/en-gb/company/newsroom/announcements/genesys-enhances-agentic-virtual-agent-amid-growing-enterprise-adoption))
+
+### [Does Talkdesk have an AI receptionist?](../answers/does-talkdesk-have-an-ai-receptionist.md)
+
+Yes, Autopilot. Quoted on top of the voice plan, $105 a user a month. An add-on to Talkdesk's contact center that talks with callers and finishes requests. ([source](https://www.talkdesk.com/pricing/))
+
+### [Does Amazon Connect (AWS) have an AI receptionist?](../answers/does-amazon-connect-have-an-ai-receptionist.md)
+
+Yes, Amazon Connect AI agents. $0.038 a minute plus the phone line. A contact center whose AI agents answer calls. Someone has to build the conversation and connect your systems. ([source](https://aws.amazon.com/products/connect/customer/ai-agents/))
+
+### [Does SignalWire have an AI receptionist?](../answers/does-signalwire-have-an-ai-receptionist.md)
+
+Yes, SignalWire AI Agent. $0.16 a minute for the AI, plus the phone line. You build it, in its dashboard or in code, from SignalWire's own guide. ([source](https://signalwire.com/blog/create-a-serverless-receptionist-with-signalwire-ai-agent))
+
+### [Does Sinch have an AI receptionist?](../answers/does-sinch-have-an-ai-receptionist.md)
+
+No. Sinch sells the number and the line for an AI you build or buy elsewhere. ([source](https://sinch.com/voice/capabilities/connect-ai-agents/))
+
+### [Does Bandwidth have an AI receptionist?](../answers/does-bandwidth-have-an-ai-receptionist.md)
+
+Not its own: through a partner, AIBridge. Quoted by its sales team. For large contact centers. Bandwidth's AIBridge sends calls to an AI by Cognigy or Google before a person takes them. ([source](https://www.bandwidth.com/newsroom/bandwidth-partners-with-google-and-cognigy-to-launch-aibridge-integrating-artificial-intelligence-with-contact-centers-using-maestro/))
+
+### [Does Zoho Voice have an AI receptionist?](../answers/does-zoho-voice-have-an-ai-receptionist.md)
+
+No. Zoho Voice has menus and voicemail. On every plan but Solo it can send a number's calls to an outside AI. ([source](https://www.zoho.com/voice/help/external-voice-ai.html))
+
+### [Does WhatsApp Business have an AI receptionist?](../answers/does-whatsapp-have-an-ai-receptionist.md)
+
+No. Meta's own AI answers chats, not calls. Other companies' voice AI can answer WhatsApp calls. ([source](https://whatsappbusiness.com/products/business-app-ai-agent/))
 
 ## Salon, spa and health software
 
@@ -262,7 +350,7 @@ No. Open Dental's eServices send texts, reminders and confirmations. Its pages d
 
 ### [Does SQUIRE have an AI receptionist?](../answers/does-squire-have-an-ai-receptionist.md)
 
-Yes, Operator. It answers the barbershop's calls at any hour, books from the live calendar, handles common questions and leaves your staff a summary. ([source](https://getsquire.com/business-edge/barbershop-software))
+Yes, Operator. $99 a month on top of a SQUIRE plan. It answers the barbershop's calls at any hour, books from the live calendar, handles common questions and leaves your staff a summary. ([source](https://getsquire.com/features/operator))
 
 ### [Does WellnessLiving have an AI receptionist?](../answers/does-wellnessliving-have-an-ai-receptionist.md)
 
@@ -376,6 +464,34 @@ Yes, MeevoIQ AI Receptionist. Quoted by its sales team. For salons and spas. It 
 
 No. A health record system. Its pages name nothing that answers your patients' calls. ([source](https://www.practicefusion.com/pricing/))
 
+### [Does Phreesia have an AI receptionist?](../answers/does-phreesia-have-an-ai-receptionist.md)
+
+Yes, VoiceAI. Quoted for each organization. It answers patients, books, takes refill and billing questions and sends urgent calls to the provider on call. ([source](https://www.phreesia.com/voiceai/))
+
+### [Does Relatient have an AI receptionist?](../answers/does-relatient-have-an-ai-receptionist.md)
+
+Yes, Dash Voice AI. Quoted by its sales team. Part of its Dash Schedule software for medical groups. It books, moves and cancels appointments by your rules. ([source](https://www.relatient.com/dash-agentic-voice-ai/))
+
+### [Does Zocdoc have an AI receptionist?](../answers/does-zocdoc-have-an-ai-receptionist.md)
+
+Yes, Zo. $2 for each appointment it books by itself, by its launch announcement. It answers scheduling calls to a medical practice and books them in the practice's own system. ([source](https://hitconsultant.net/2025/05/01/zocdoc-launches-ai-phone-assistant-to-automate-appointment-scheduling/))
+
+### [Does Pearl (dental AI) have an AI receptionist?](../answers/does-pearl-have-an-ai-receptionist.md)
+
+No. Pearl reads X-rays and checks insurance. Pearl Voice writes notes during a visit and doesn't take calls. ([source](https://hellopearl.com/products/voice))
+
+### [Does Accurx have an AI receptionist?](../answers/does-accurx-have-an-ai-receptionist.md)
+
+Not yet: one is announced. Accurx Bell, an AI phone assistant for GP practices, is announced without a date. It is meant to send each call to the triage inbox. ([source](https://www.accurx.com/primary-care))
+
+### [Does Best Practice (Bp Premier) have an AI receptionist?](../answers/does-best-practice-have-an-ai-receptionist.md)
+
+Not its own: through a partner, Cliniva. Best Practice's blog names Cliniva, which answers calls and books into Bp Premier. ([source](https://bestpracticesoftware.com/blog/managing-patient-call-volumes-in-modern-medical-practice/))
+
+### [Does SalonIQ have an AI receptionist?](../answers/does-saloniq-have-an-ai-receptionist.md)
+
+Yes, IQ Connect. £297 once, then £100 a month plus VAT alone or £150 for 2 to 10 people. It answers when you are with a client and books into the SalonIQ diary, for every call or only the ones you miss. ([source](https://www.saloniq.com/features/ai-receptionist/))
+
 ## Home service, auto and property software
 
 ### [Does Jobber have an AI receptionist?](../answers/does-jobber-have-an-ai-receptionist.md)
@@ -432,7 +548,7 @@ Yes, Realm-X Receptionist Performer. It answers a property manager's calls at an
 
 ### [Does Shop-Ware have an AI receptionist?](../answers/does-shop-ware-have-an-ai-receptionist.md)
 
-Yes, Shop-Ware AI Receptionist. Quoted by its sales team. It helps an auto repair shop answer calls, take questions and book appointments, and passes the call to a person when needed. ([source](https://shop-ware.com/ai-receptionist/))
+Yes, Shop-Ware AI Receptionist. Quoted by its sales team. It helps an auto repair shop answer calls, take questions and book appointments, and passes the call to a person when needed. ([source](https://shop-ware.com/features/ai-receptionist/))
 
 ### [Does Tekmetric have an AI receptionist?](../answers/does-tekmetric-have-an-ai-receptionist.md)
 
@@ -497,6 +613,18 @@ Not its own: through a partner, H3llo. Fergus lists H3llo, which answers the cal
 ### [Does Tradify have an AI receptionist?](../answers/does-tradify-have-an-ai-receptionist.md)
 
 No. Tradify keeps the enquiries you type in and turns them into quotes and jobs. It does not answer the phone. ([source](https://www.tradifyhq.com/au))
+
+### [Does simPRO have an AI receptionist?](../answers/does-simpro-have-an-ai-receptionist.md)
+
+Yes, Pulse. A paid add-on, with plans by the minutes you use. Simpro's own receptionist answers calls and puts a provisional booking in the schedule. It never confirms a job by itself: your team does. It works only for businesses on Simpro. ([source](https://www.simprogroup.com/features/pulse-ai-receptionist-field-service))
+
+### [Does Tekion have an AI receptionist?](../answers/does-tekion-have-an-ai-receptionist.md)
+
+Yes, Scheduler AI. Quoted by its sales team. It answers a dealership's service calls at any hour and books, moves or cancels the visit. It knows the caller's car from Tekion's own records, so it can say whether the car is ready or has a recall. It works only inside Tekion's dealership system. ([source](https://tekion.com/service-ai))
+
+### [Does Powered Now have an AI receptionist?](../answers/does-powered-now-have-an-ai-receptionist.md)
+
+Yes, PN Receptionist. £29 a month, or £39 with texts. It answers a UK trade's calls day and night and sends the caller's name, number and job to your phone. ([source](https://powerednow.com/))
 
 ## Restaurants, law firms and sales tools
 
@@ -615,5 +743,29 @@ No. Its AI helps you run your own website and account. It does not pick up a pho
 ### [Does Shipday have an AI receptionist?](../answers/does-shipday-have-an-ai-receptionist.md)
 
 Yes, AI Receptionist. In the Business AI plan, from $399 a month with 1,500 orders. The first 14 days are free. It answers a restaurant's calls in English and Spanish, takes orders and reservations and answers questions about hours, menus and delivery times. ([source](https://www.shipday.com/ai-receptionist))
+
+### [Does Google Workspace have an AI receptionist?](../answers/does-google-workspace-have-an-ai-receptionist.md)
+
+No. Google Voice has a menu where callers press a number, and AI that writes notes and blocks spam. ([source](https://support.google.com/a/answer/9204988?hl=en))
+
+### [Does Bluehost have an AI receptionist?](../answers/does-bluehost-have-an-ai-receptionist.md)
+
+No. Its AI Receptionist is a chat on your website for $24.99 a month. It doesn't answer the phone. ([source](https://www.bluehost.com/ai-receptionist))
+
+### [Does Ylopo have an AI receptionist?](../answers/does-ylopo-have-an-ai-receptionist.md)
+
+No. Ylopo's AI Voice calls the leads in an agent's database. It doesn't answer calls that come in. ([source](https://www.ylopo.com/raiya))
+
+### [Does Scorpion have an AI receptionist?](../answers/does-scorpion-have-an-ai-receptionist.md)
+
+Yes, Convert Voice Assistant. Quoted by its sales team. It takes missed calls, after-hours calls or all of them for a local business, asks what is needed and sets the appointment. ([source](https://www.scorpion.co/marketing-solutions/convert/))
+
+### [Does Make have an AI receptionist?](../answers/does-make-have-an-ai-receptionist.md)
+
+No. Make connects a voice platform such as Vapi or Retell AI to your other software. The answering is done by those. ([source](https://www.make.com/integrations/twilio/vapi))
+
+### [Does Zoho CRM have an AI receptionist?](../answers/does-zoho-crm-have-an-ai-receptionist.md)
+
+No. Zoho makes none. Zoho Voice can pass a number's calls to an outside AI, and several receptionists write calls into Zoho CRM. ([source](https://www.zoho.com/voice/help/external-voice-ai.html))
 
 License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

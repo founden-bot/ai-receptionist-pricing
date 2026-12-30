@@ -38,7 +38,7 @@ Dental Support Specialties names one trade on its own pages: dental offices.
 
 ### What are the alternatives to Dental Support Specialties?
 
-257 other AI receptionists and answering services serve the same trades. Dental Support Specialties alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+258 other AI receptionists and answering services serve the same trades. Dental Support Specialties alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

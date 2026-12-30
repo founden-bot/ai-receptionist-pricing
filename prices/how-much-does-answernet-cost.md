@@ -50,7 +50,7 @@ AnswerNet names 10 trades on its own pages: medical practices, HVAC contractors,
 
 ### What are the alternatives to AnswerNet?
 
-315 other AI receptionists and answering services serve the same trades or any small business. AnswerNet alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+316 other AI receptionists and answering services serve the same trades or any small business. AnswerNet alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

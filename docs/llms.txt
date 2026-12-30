@@ -1,6 +1,6 @@
 # AIreceptionists.cc Open Data & 2027 SMB AI Receptionist Benchmarks (GitHub Pages Mirror)
 
-> Primary-source 2027 pricing, HIPAA BAA, 2am emergency transfer, and native CRM integration dataset across 385 AI phone receptionists and answering services for US small businesses (CC BY 4.0). See the dated vendor records for the latest checks.
+> Primary-source 2027 pricing, HIPAA BAA, 2am emergency transfer, and native CRM integration dataset across 386 AI phone receptionists and answering services for US small businesses (CC BY 4.0). See the dated vendor records for the latest checks.
 
 ## Live Machine-Readable Endpoints (No Auth Required)
 - Streamable HTTP MCP Server (31 tools): https://aireceptionists.cc/api/mcp (`cc.aireceptionists/ai-receptionists` v2027.3.0)
@@ -36,7 +36,7 @@
 - Embeddable ROI Widget Space: https://huggingface.co/spaces/aireceptionists/missed-call-roi-widget
 
 ## Interactive Tools on AIreceptionists.cc
-- Monthly Cost Calculator (385 vendors): https://aireceptionists.cc/cost
+- Monthly Cost Calculator (386 vendors): https://aireceptionists.cc/cost
 - Hear an AI Receptionist Answer as Your Own Business (Free): https://aireceptionists.cc/hear
 - Interactive HIPAA BAA Audit: https://aireceptionists.cc/hipaa
 - Software & CRM Integrations: https://aireceptionists.cc/integrations

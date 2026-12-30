@@ -1,14 +1,14 @@
 # What do 200 calls a month cost with an AI receptionist? (December 2026)
 
-With an AI receptionist, 200 calls of about 3 minutes cost from $20 a month (Caddy), and the middle of 152 published bills is $200. With booking, urgent calls put through and texts on one plan it starts at $30 (SkipCalls), and with a signed HIPAA agreement at $59 (AutomateNexus Voice). Where people answer, the same calls start at $340 (Answering Specialists).
+With an AI receptionist, 200 calls of about 3 minutes cost from $20 a month (Caddy), and the middle of 153 published bills is $200. With booking, urgent calls put through and texts on one plan it starts at $30 (SkipCalls), and with a signed HIPAA agreement at $59 (AutomateNexus Voice). Where people answer, the same calls start at $340 (Answering Specialists).
 
 ## What the plan has to do, and what that costs
 
 | The plan | Lowest at 200 calls | To choose from |
 | --- | --- | ---: |
 | Prints how much use is included | $20 (Caddy) | 105 |
-| Books the appointment | $20 (Caddy) | 112 |
-| Puts urgent calls through to you | $30 (SkipCalls) | 107 |
+| Books the appointment | $20 (Caddy) | 113 |
+| Puts urgent calls through to you | $30 (SkipCalls) | 108 |
 | Texts the caller | $30 (SkipCalls) | 99 |
 | Those three on one plan | $30 (SkipCalls) | 85 |
 | Answers in Spanish | $30 (SkipCalls) | 75 |
@@ -39,11 +39,11 @@ With an AI receptionist, 200 calls of about 3 minutes cost from $20 a month (Cad
 
 | Minutes a call | Lowest bill | At | Middle bill |
 | ---: | ---: | --- | ---: |
-| 1 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $137 |
+| 1 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $136 |
 | 2 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $180 |
 | 3 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $200 |
 | 5 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $250 |
-| 8 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $320 |
+| 8 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $319 |
 
 ## Every published bill, lowest first
 
@@ -56,6 +56,7 @@ With an AI receptionist, 200 calls of about 3 minutes cost from $20 a month (Cad
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | $40 | $40 | $40 |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | $49 | $49 | $49 |
 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $49 | $89 | $149 | $297 |
+| [Reception Genies](https://aireceptionists.cc/receptionists/reception-genies) | $64 | $64 | $64 | $64 |
 | [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) | $34 | $69 | $129 | $279 |
 | [SpeechSage](https://aireceptionists.cc/receptionists/speechsage) | $39 | $111 | $183 | $363 |
 | [Balaay](https://aireceptionists.cc/receptionists/balaay) | $37 | $79 | $129 | $229 |
@@ -210,7 +211,7 @@ It is about 9.1 calls on each of 22 working days, and 10 hours of talking at 3 m
 
 **Does the length of a call change the price?**
 
-Yes, because most plans include minutes. For 200 calls the middle bill is $137 at 1 minute a call, $200 at 3 and $250 at 5.
+Yes, because most plans include minutes. For 200 calls the middle bill is $136 at 1 minute a call, $200 at 3 and $250 at 5.
 
 **What is the cheapest AI receptionist for 200 calls a month?**
 

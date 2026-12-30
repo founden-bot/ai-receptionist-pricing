@@ -22,7 +22,7 @@ Westpark Communications is a call center whose own agents answer business calls 
 
 ### Is Westpark Communications legit, and is it any good?
 
-Westpark Communications says it was established in 1968 and is a US-based call center. It says all its agents and data centers are based in the US. Westpark is now part of AnswerNet. It is based in Houston, TX, US. It has 4.8 of 5 from 4 reviews on Clutch (Dec 30, 2026).
+Westpark Communications says it was established in 1968 and is a US-based call center. It says all its agents and data centers are based in the US. Westpark is now part of AnswerNet. It has 4.8 of 5 from 4 reviews on Clutch (Dec 30, 2026).
 
 ### What do customers say about Westpark Communications?
 
@@ -46,7 +46,7 @@ Westpark Communications names 8 trades on its own pages: dental offices, medical
 
 ### What are the alternatives to Westpark Communications?
 
-325 other AI receptionists and answering services serve the same trades or any small business. Westpark Communications alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+326 other AI receptionists and answering services serve the same trades or any small business. Westpark Communications alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

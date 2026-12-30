@@ -20,6 +20,10 @@ What 300 calls a month cost at VoxyHealth cannot be worked out from its pages. T
 
 VoxyHealth sells AI voice agents that answer patient calls for clinics, health systems and insurers. VoxyHealth sells AI voice agents to clinics, physician groups, health systems and health plans. The agents answer patient calls, book appointments into the EHR, and make outbound care gap calls, handing a call to staff when it needs a person.
 
+### Is VoxyHealth legit, and is it any good?
+
+We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### How long does VoxyHealth take to set up?
 
 Voxy says a new use takes days to set up, and that it connects to the systems you already have.
@@ -42,7 +46,7 @@ VoxyHealth names 2 trades on its own pages: medical practices and insurance agen
 
 ### What are the alternatives to VoxyHealth?
 
-267 other AI receptionists and answering services serve the same trades. VoxyHealth alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+268 other AI receptionists and answering services serve the same trades. VoxyHealth alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

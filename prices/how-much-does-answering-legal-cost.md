@@ -46,7 +46,7 @@ Answering Legal names one trade on its own pages: law firms.
 
 ### What are the alternatives to Answering Legal?
 
-242 other AI receptionists and answering services serve the same trades. Answering Legal alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+243 other AI receptionists and answering services serve the same trades. Answering Legal alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

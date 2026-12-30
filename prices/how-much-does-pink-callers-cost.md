@@ -42,7 +42,7 @@ Pink Callers names 7 trades on its own pages: HVAC contractors, plumbers, electr
 
 ### What are the alternatives to Pink Callers?
 
-258 other AI receptionists and answering services serve the same trades. Pink Callers alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+259 other AI receptionists and answering services serve the same trades. Pink Callers alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

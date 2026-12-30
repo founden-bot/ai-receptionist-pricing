@@ -44,11 +44,11 @@ Ringly's lowest published plan, Pay per call, is $99 a month, or $1,188 a year. 
 
 ### Is Ringly legit, and is it any good?
 
-It is based in Rotterdam, Netherlands. It has 4.6 of 5 from 3 reviews on Shopify App Store (Dec 30, 2026). The Shopify App Store shows 4.6 out of 5 from 3 reviews (28 Dec 2026). One store left because cancelling was unclear in the app; Ringly answered that it had fixed that. You can cancel any time in its settings, with no contract. Paid by card it stops at once; paid through Shopify it keeps answering to the end of the month.
+It is based in Rotterdam, Netherlands. It has 4.6 of 5 from 3 reviews on the Shopify App Store (Dec 30, 2026). The Shopify App Store shows 4.6 out of 5 from 3 reviews (28 Dec 2026). One store left because cancelling was unclear in the app; Ringly answered that it had fixed that. You can cancel any time in its settings, with no contract. Paid by card it stops at once; paid through Shopify it keeps answering to the end of the month.
 
 ### What do customers say about Ringly?
 
-It has 4.6 of 5 from 3 reviews on Shopify App Store (Dec 30, 2026). The Shopify App Store shows 4.6 out of 5 from 3 reviews (28 Dec 2026). One store left because cancelling was unclear in the app; Ringly answered that it had fixed that.
+It has 4.6 of 5 from 3 reviews on the Shopify App Store (Dec 30, 2026). The Shopify App Store shows 4.6 out of 5 from 3 reviews (28 Dec 2026). One store left because cancelling was unclear in the app; Ringly answered that it had fixed that.
 
 ### Can I cancel Ringly?
 
@@ -64,7 +64,7 @@ Its plans changed. It charges by the conversation now, not by the minute: cheape
 
 ### Is Ringly cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Ringly that costs least at that volume comes to $596.50 a month on its published prices. Of the 79 other AI receptionists that serve any small business whose prices can be worked out at that volume, 75 cost less (the lowest, Caddy, $19.99) and 4 cost more. Across every kind of product for the same trades, 115 of 134 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Ringly](https://aireceptionists.cc/receptionists/ringly/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Ringly that costs least at that volume comes to $596.50 a month on its published prices. Of the 80 other AI receptionists that serve any small business whose prices can be worked out at that volume, 76 cost less (the lowest, Caddy, $19.99) and 4 cost more. Across every kind of product for the same trades, 116 of 135 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Ringly](https://aireceptionists.cc/receptionists/ringly/alternatives).
 
 ### Is Ringly or 800.com cheaper?
 
@@ -96,7 +96,7 @@ Ringly's pages name no trade.
 
 ### What are the alternatives to Ringly?
 
-224 other AI receptionists and answering services serve the same trades. Ringly alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+225 other AI receptionists and answering services serve the same trades. Ringly alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

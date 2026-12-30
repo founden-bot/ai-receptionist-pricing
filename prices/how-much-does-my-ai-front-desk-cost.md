@@ -60,7 +60,7 @@ Its plans changed. There were two plans, $99 and $149. The $99 one is the one th
 
 ### Is My AI Front Desk cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of My AI Front Desk that costs least at that volume comes to $264 a month on its published prices. Of the 118 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 63 cost less (the lowest, Caddy, $19.99) and 55 cost more. Across every kind of product for the same trades, 90 of 184 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk/alternatives).
+At 300 calls a month of about 3 minutes, the plan of My AI Front Desk that costs least at that volume comes to $264 a month on its published prices. Of the 119 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 64 cost less (the lowest, Caddy, $19.99) and 55 cost more. Across every kind of product for the same trades, 91 of 185 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk/alternatives).
 
 ### Is My AI Front Desk or Frontivo.io cheaper?
 
@@ -92,7 +92,7 @@ My AI Front Desk names 44 trades on its own pages: dental offices, medical pract
 
 ### What are the alternatives to My AI Front Desk?
 
-374 other AI receptionists and answering services serve the same trades or any small business. My AI Front Desk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+375 other AI receptionists and answering services serve the same trades or any small business. My AI Front Desk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

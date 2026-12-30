@@ -55,7 +55,7 @@ It is based in Chandler, United States. We looked on Dec 30, 2026 and found fewe
 
 ### Is VoiceController cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of VoiceController that costs least at that volume comes to $359 a month on its published prices. Of the 91 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 70 cost less (the lowest, Caddy, $19.99) 1 the same, and 20 cost more. Across every kind of product for the same trades, 104 of 149 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VoiceController](https://aireceptionists.cc/receptionists/voicecontroller/alternatives).
+At 300 calls a month of about 3 minutes, the plan of VoiceController that costs least at that volume comes to $359 a month on its published prices. Of the 92 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 71 cost less (the lowest, Caddy, $19.99) 1 the same, and 20 cost more. Across every kind of product for the same trades, 105 of 150 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than VoiceController](https://aireceptionists.cc/receptionists/voicecontroller/alternatives).
 
 ### Is VoiceController or Dialzara cheaper?
 
@@ -87,7 +87,7 @@ VoiceController names 6 trades on its own pages: HVAC contractors, plumbers, tow
 
 ### What are the alternatives to VoiceController?
 
-271 other AI receptionists and answering services serve the same trades. VoiceController alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+272 other AI receptionists and answering services serve the same trades. VoiceController alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

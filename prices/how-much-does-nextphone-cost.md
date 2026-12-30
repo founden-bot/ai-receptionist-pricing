@@ -70,7 +70,7 @@ No. Its lowest price is $199 a month, as on 3 dated copies of its pricing page f
 
 ### Is NextPhone cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of NextPhone that costs least at that volume comes to $199 a month on its published prices. Of the 107 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 42 cost less (the lowest, Caddy, $19.99) 6 the same, and 59 cost more. Across every kind of product for the same trades, 62 of 169 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than NextPhone](https://aireceptionists.cc/receptionists/nextphone/alternatives).
+At 300 calls a month of about 3 minutes, the plan of NextPhone that costs least at that volume comes to $199 a month on its published prices. Of the 108 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 43 cost less (the lowest, Caddy, $19.99) 6 the same, and 59 cost more. Across every kind of product for the same trades, 63 of 170 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than NextPhone](https://aireceptionists.cc/receptionists/nextphone/alternatives).
 
 ### Is NextPhone or Upfirst cheaper?
 
@@ -102,7 +102,7 @@ NextPhone names 34 trades on its own pages: HVAC contractors, plumbers, electric
 
 ### What are the alternatives to NextPhone?
 
-323 other AI receptionists and answering services serve the same trades or any small business. NextPhone alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+324 other AI receptionists and answering services serve the same trades or any small business. NextPhone alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

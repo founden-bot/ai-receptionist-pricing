@@ -46,7 +46,7 @@ Mangomint Mira is the AI receptionist in salon and spa booking software, answeri
 
 ### Does Mangomint have an AI receptionist?
 
-Yes: Mira. Mira answers calls and texts and books, moves and cancels appointments in your Mangomint calendar. Price: $300 a month for one location with no cap on calls, on top of Mangomint itself ($120 a location plus $10 a user) and its phone line ($70). [The same answer for 151 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Mira. Mira answers calls and texts and books, moves and cancels appointments in your Mangomint calendar. Price: $300 a month for one location with no cap on calls, on top of Mangomint itself ($120 a location plus $10 a user) and its phone line ($70). [The same answer for 189 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Mangomint Mira cost a year?
 
@@ -62,7 +62,7 @@ It has 4.5 of 5 from 111 reviews on Trustpilot (Dec 30, 2026). They are about al
 
 ### Is Mangomint Mira cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Mangomint Mira that costs least at that volume comes to $500 a month on its published prices. Of the 1 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Crevio, $225) and 0 cost more. Across every kind of product for the same trades, 116 of 143 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Mangomint Mira](https://aireceptionists.cc/receptionists/mangomint/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Mangomint Mira that costs least at that volume comes to $500 a month on its published prices. Of the 1 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Crevio, $225) and 0 cost more. Across every kind of product for the same trades, 117 of 144 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Mangomint Mira](https://aireceptionists.cc/receptionists/mangomint/alternatives).
 
 ### Is Mangomint Mira or Zendiva cheaper?
 
@@ -90,7 +90,7 @@ Mangomint Mira names 5 trades on its own pages: med spas, salons and spas, massa
 
 ### What are the alternatives to Mangomint Mira?
 
-252 other AI receptionists and answering services serve the same trades. Mangomint Mira alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+253 other AI receptionists and answering services serve the same trades. Mangomint Mira alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

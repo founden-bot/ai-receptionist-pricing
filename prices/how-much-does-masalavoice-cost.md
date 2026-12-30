@@ -32,6 +32,10 @@ MasalaVoice is an AI that answers restaurant phones, takes orders and books tabl
 
 MasalaVoice's lowest published plan, Starting plan (no published tiers), is $99 a month, or $1,188 a year. Prices from masalavoice.com, read Dec 30, 2026. Renewal prices can change.
 
+### Is MasalaVoice legit, and is it any good?
+
+We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Does MasalaVoice have a free trial?
 
 The pages of MasalaVoice we read do not mention a free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
@@ -54,7 +58,7 @@ MasalaVoice names one trade on its own pages: restaurants.
 
 ### What are the alternatives to MasalaVoice?
 
-241 other AI receptionists and answering services serve the same trades. MasalaVoice alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+242 other AI receptionists and answering services serve the same trades. MasalaVoice alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

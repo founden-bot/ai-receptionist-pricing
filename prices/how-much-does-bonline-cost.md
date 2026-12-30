@@ -65,7 +65,7 @@ bOnline sells to any small business and names no trade in particular.
 
 ### What are the alternatives to bOnline?
 
-223 other AI receptionists and answering services serve the same trades or any small business. bOnline alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+224 other AI receptionists and answering services serve the same trades or any small business. bOnline alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -51,7 +51,7 @@ Responsive Answering Service's lowest published plan, Basic, is $29 a month, or 
 
 ### Is Responsive Answering Service legit, and is it any good?
 
-The company launched its answering service in 2012. The company says all of its call agents are based in the US. It is based in Coral Gables, FL, US. It has 4.1 of 5 from 5 reviews on Trustpilot (Dec 30, 2026).
+The company launched its answering service in 2012. The company says all of its call agents are based in the US. It has 4.1 of 5 from 5 reviews on Trustpilot (Dec 30, 2026).
 
 ### What do customers say about Responsive Answering Service?
 
@@ -59,7 +59,7 @@ It has 4.1 of 5 from 5 reviews on Trustpilot (Dec 30, 2026).
 
 ### Is Responsive Answering Service cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Responsive Answering Service that costs least at that volume comes to $1,009 a month on its published prices. Of the 12 other live answering services that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Answering Specialists, $340) and 11 cost more. Across every kind of product for the same trades, 150 of 165 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Responsive Answering Service](https://aireceptionists.cc/receptionists/responsive-answering-service/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Responsive Answering Service that costs least at that volume comes to $1,009 a month on its published prices. Of the 12 other live answering services that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Answering Specialists, $340) and 11 cost more. Across every kind of product for the same trades, 151 of 166 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Responsive Answering Service](https://aireceptionists.cc/receptionists/responsive-answering-service/alternatives).
 
 ### Is Responsive Answering Service or Ask Benny cheaper?
 
@@ -83,7 +83,7 @@ Responsive Answering Service names 19 trades on its own pages: dental offices, m
 
 ### What are the alternatives to Responsive Answering Service?
 
-335 other AI receptionists and answering services serve the same trades or any small business. Responsive Answering Service alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+336 other AI receptionists and answering services serve the same trades or any small business. Responsive Answering Service alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

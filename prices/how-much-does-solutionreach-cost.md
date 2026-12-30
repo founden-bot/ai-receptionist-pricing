@@ -1,6 +1,6 @@
 # How much does Solutionreach cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Solutionreach is AI phone answering built into practice or business software. Ask the vendor for a quote at your call volume. Billed on top: Its price page starts at $199 for Patient Connect, the package without the AI receptionist. The price with Stella, its AI receptionist, is quoted by its sales team. Read on solutionreach.com, Dec 27, 2026.
+**Short answer.** Solutionreach is AI phone answering built into practice or business software. It publishes no price. Its starting package is listed from $199, and the two above it are priced on request. Billed on top: Its price page starts at $199 for Patient Connect, the package without the AI receptionist. The price with Stella, its AI receptionist, is quoted by its sales team. Read on solutionreach.com, Dec 27, 2026.
 
 ## Every plan
 
@@ -56,7 +56,7 @@ Solutionreach names 3 trades on its own pages: dental offices, medical practices
 
 ### What are the alternatives to Solutionreach?
 
-278 other AI receptionists and answering services serve the same trades. Solutionreach alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+279 other AI receptionists and answering services serve the same trades. Solutionreach alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

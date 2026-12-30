@@ -46,7 +46,7 @@ Flossy (Fiona) names 3 trades on its own pages: dental offices, med spas and vet
 
 ### What are the alternatives to Flossy (Fiona)?
 
-271 other AI receptionists and answering services serve the same trades. Flossy (Fiona) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+272 other AI receptionists and answering services serve the same trades. Flossy (Fiona) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

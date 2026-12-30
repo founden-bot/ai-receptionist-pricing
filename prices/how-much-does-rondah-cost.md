@@ -34,6 +34,10 @@ Rondah is an AI receptionist that answers and books calls for dental practices a
 
 Rondah's lowest published plan, Single Location (AI receptionist only), is $600 a month, or $7,200 a year. Prices from rondah.ai, read Dec 30, 2026. Renewal prices can change.
 
+### Is Rondah legit, and is it any good?
+
+We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call. You can try it for 30 days before you pay.
+
 ### Does Rondah have a free trial?
 
 Rondah states a 30-day free trial, and its plans then start at $600 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
@@ -56,7 +60,7 @@ Rondah names one trade on its own pages: dental offices.
 
 ### What are the alternatives to Rondah?
 
-257 other AI receptionists and answering services serve the same trades. Rondah alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+258 other AI receptionists and answering services serve the same trades. Rondah alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -41,7 +41,7 @@ Phone.com AI Receptionist is an AI add-on to a business phone plan that answers 
 
 ### Does Phone.com have an AI receptionist?
 
-Yes: Phone.com AI Receptionist. It answers without a busy signal, books in Google Calendar or Outlook and transfers calls to your team. Price: $49.99 a month with 100 minutes, on top of a phone plan. New customers pay $24.99 in their first year. [The same answer for 151 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Phone.com AI Receptionist. It answers without a busy signal, books in Google Calendar or Outlook and transfers calls to your team. Price: $49.99 a month with 100 minutes, on top of a phone plan. New customers pay $24.99 in their first year. [The same answer for 189 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Phone.com AI Receptionist cost a year?
 
@@ -61,7 +61,7 @@ You enter your website and it drafts the greeting, hours and common questions. Y
 
 ### Is Phone.com AI Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Phone.com AI Receptionist that costs least at that volume comes to $467.99 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 14 cost less (the lowest, GlobCall, $99) and 0 cost more. Across every kind of product for the same trades, 112 of 141 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Phone.com AI Receptionist](https://aireceptionists.cc/receptionists/phone-com/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Phone.com AI Receptionist that costs least at that volume comes to $467.99 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 14 cost less (the lowest, GlobCall, $99) and 0 cost more. Across every kind of product for the same trades, 113 of 142 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Phone.com AI Receptionist](https://aireceptionists.cc/receptionists/phone-com/alternatives).
 
 ### Is Phone.com AI Receptionist or Aircall AI Receptionist cheaper?
 
@@ -93,7 +93,7 @@ Phone.com AI Receptionist names one trade on its own pages: medical practices. I
 
 ### What are the alternatives to Phone.com AI Receptionist?
 
-263 other AI receptionists and answering services serve the same trades or any small business. Phone.com AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+264 other AI receptionists and answering services serve the same trades or any small business. Phone.com AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

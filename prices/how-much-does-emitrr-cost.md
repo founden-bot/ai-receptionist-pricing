@@ -46,7 +46,7 @@ Emitrr names 10 trades on its own pages: dental offices, medical practices, HVAC
 
 ### What are the alternatives to Emitrr?
 
-316 other AI receptionists and answering services serve the same trades or any small business. Emitrr alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+317 other AI receptionists and answering services serve the same trades or any small business. Emitrr alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

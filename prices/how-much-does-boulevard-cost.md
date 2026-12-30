@@ -34,7 +34,7 @@ Boulevard AI Receptionist is a paid AI add-on to booking software for salons, sp
 
 ### Does Boulevard have an AI receptionist?
 
-Yes: Beau. Beau answers the number your clients already call, books them over the phone and takes a message after hours. Price: $149 a month per location with 100 minutes, then $0.50 a minute. [The same answer for 151 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Beau. Beau answers the number your clients already call, books them over the phone and takes a message after hours. Price: $149 a month per location with 100 minutes, then $0.50 a minute. [The same answer for 189 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### Is Boulevard AI Receptionist legit, and is it any good?
 
@@ -66,7 +66,7 @@ Boulevard AI Receptionist names 3 trades on its own pages: med spas, salons and 
 
 ### What are the alternatives to Boulevard AI Receptionist?
 
-252 other AI receptionists and answering services serve the same trades. Boulevard AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+253 other AI receptionists and answering services serve the same trades. Boulevard AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

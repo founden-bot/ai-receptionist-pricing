@@ -30,7 +30,7 @@ Solvea is customer service software for online sellers, with AI answering for mi
 
 ### Is Solvea legit, and is it any good?
 
-It is based in San Jose, CA, United States. We hold no customer reviews of it, so ask it for two customers in your own trade you can call. You can try it for 7 days before you pay.
+It is based in San Jose, CA, United States. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call. You can try it for 7 days before you pay.
 
 ### Does Solvea have a free trial?
 
@@ -54,7 +54,7 @@ Solvea names 7 trades on its own pages: dental offices, medical practices, HVAC 
 
 ### What are the alternatives to Solvea?
 
-326 other AI receptionists and answering services serve the same trades or any small business. Solvea alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+327 other AI receptionists and answering services serve the same trades or any small business. Solvea alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

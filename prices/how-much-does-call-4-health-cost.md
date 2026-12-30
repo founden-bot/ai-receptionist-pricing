@@ -38,7 +38,7 @@ Call 4 Health names one trade on its own pages: medical practices.
 
 ### What are the alternatives to Call 4 Health?
 
-263 other AI receptionists and answering services serve the same trades. Call 4 Health alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+264 other AI receptionists and answering services serve the same trades. Call 4 Health alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

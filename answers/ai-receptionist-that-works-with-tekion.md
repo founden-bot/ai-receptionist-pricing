@@ -1,6 +1,6 @@
 # AI receptionists that work with Tekion: 3 compared by monthly bill (December 2026)
 
-**Short answer.** 3 AI receptionists and answering services say on their own pages that they connect to Tekion, 2 of them directly.
+**Short answer.** 3 AI receptionists and answering services say on their own pages that they connect to Tekion, 2 of them directly. Tekion sells an AI receptionist of its own, Scheduler AI. Quoted by its sales team. It answers a dealership's service calls at any hour and books, moves or cancels the visit. It knows the caller's car from Tekion's own records, so it can say whether the car is ready or has a recall. It works only inside Tekion's dealership system.
 
 ## What each says about Tekion
 
@@ -15,7 +15,7 @@ Also: Numa.
 
 A connection can mean very different things: some receptionists book the visit in Tekion while the caller is on the line, others only save the caller or the call summary afterwards. Ask to see a booking from a test call land in your own Tekion account, and ask which plan that needs.
 
-Every one of them with its plans: [aireceptionists.cc/integrations/tekion](https://aireceptionists.cc/integrations/tekion). As a table: [integrations.csv](../integrations.csv).
+Every one of them with its plans: [aireceptionists.cc/integrations/tekion](https://aireceptionists.cc/integrations/tekion). Does Tekion sell one itself? [The answer](does-tekion-have-an-ai-receptionist.md). As a table: [integrations.csv](../integrations.csv).
 
 ## How the bills are worked out
 

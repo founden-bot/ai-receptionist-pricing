@@ -38,7 +38,7 @@ eVoice names 3 trades on its own pages: medical practices, law firms and real es
 
 ### What are the alternatives to eVoice?
 
-280 other AI receptionists and answering services serve the same trades or any small business. eVoice alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+281 other AI receptionists and answering services serve the same trades or any small business. eVoice alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

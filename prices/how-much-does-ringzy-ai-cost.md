@@ -49,13 +49,17 @@ Ringzy AI is an AI receptionist that answers phone calls for US and Canadian sma
 
 Ringzy AI's lowest published plan, Basic, is $39 a month, or $468 a year. For 300 calls a month of 3 minutes each, Pro costs $179 a month, or $2,148 for twelve months at the same usage. Prices from ringzy.ai, read Dec 23, 2026. Renewal prices can change.
 
+### Is Ringzy AI legit, and is it any good?
+
+We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call. You can try it for 7 days before you pay.
+
 ### Has Ringzy AI raised its prices?
 
 No. Its lowest price is $39 a month (200 minutes), as on a copy of its pricing page from Jun 10, 2026. Its plans cost the same today. From dated copies of ringzy.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 23, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is Ringzy AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Ringzy AI that costs least at that volume comes to $179 a month on its published prices. Of the 100 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 33 cost less (the lowest, Caddy, $19.99) 2 the same, and 65 cost more. Across every kind of product for the same trades, 48 of 160 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Ringzy AI](https://aireceptionists.cc/receptionists/ringzy-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Ringzy AI that costs least at that volume comes to $179 a month on its published prices. Of the 101 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 34 cost less (the lowest, Caddy, $19.99) 2 the same, and 65 cost more. Across every kind of product for the same trades, 49 of 161 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Ringzy AI](https://aireceptionists.cc/receptionists/ringzy-ai/alternatives).
 
 ### Is Ringzy AI or AgentZap cheaper?
 
@@ -95,7 +99,7 @@ Ringzy AI names 7 trades on its own pages: dental offices, HVAC contractors, plu
 
 ### What are the alternatives to Ringzy AI?
 
-312 other AI receptionists and answering services serve the same trades or any small business. Ringzy AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+313 other AI receptionists and answering services serve the same trades or any small business. Ringzy AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

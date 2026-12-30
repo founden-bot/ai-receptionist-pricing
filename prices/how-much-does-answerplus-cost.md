@@ -38,7 +38,7 @@ AnswerPlus names 8 trades on its own pages: medical practices, HVAC contractors,
 
 ### What are the alternatives to AnswerPlus?
 
-302 other AI receptionists and answering services serve the same trades or any small business. AnswerPlus alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+303 other AI receptionists and answering services serve the same trades or any small business. AnswerPlus alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

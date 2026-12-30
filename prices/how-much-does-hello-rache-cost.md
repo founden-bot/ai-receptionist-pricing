@@ -38,7 +38,7 @@ Hello Rache names 5 trades on its own pages: dental offices, medical practices, 
 
 ### What are the alternatives to Hello Rache?
 
-285 other AI receptionists and answering services serve the same trades. Hello Rache alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+286 other AI receptionists and answering services serve the same trades. Hello Rache alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

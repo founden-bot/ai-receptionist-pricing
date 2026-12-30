@@ -50,7 +50,7 @@ It is based in Cary, United States. We looked on Dec 30, 2026 and found fewer th
 
 ### Is MedPhone cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of MedPhone that costs least at that volume comes to $270 a month on its published prices. Of the 84 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 54 cost less (the lowest, Caddy, $19.99) and 30 cost more. Across every kind of product for the same trades, 79 of 141 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MedPhone](https://aireceptionists.cc/receptionists/medphone/alternatives).
+At 300 calls a month of about 3 minutes, the plan of MedPhone that costs least at that volume comes to $270 a month on its published prices. Of the 85 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 55 cost less (the lowest, Caddy, $19.99) and 30 cost more. Across every kind of product for the same trades, 80 of 142 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MedPhone](https://aireceptionists.cc/receptionists/medphone/alternatives).
 
 ### Is MedPhone or Ask Benny cheaper?
 
@@ -78,7 +78,7 @@ MedPhone names 3 trades on its own pages: medical practices, optometrists and ho
 
 ### What are the alternatives to MedPhone?
 
-264 other AI receptionists and answering services serve the same trades. MedPhone alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+265 other AI receptionists and answering services serve the same trades. MedPhone alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

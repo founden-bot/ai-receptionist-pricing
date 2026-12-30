@@ -22,7 +22,7 @@ Dexcomm is an answering service where businesses choose trained people, an AI ca
 
 ### Is Dexcomm legit, and is it any good?
 
-Dexcomm says it has been answering calls since 1954. Dexcomm also sells Lanyap AI, an AI agent it built, alongside its trained people. Dexcomm says the agents answering your calls are based in the United States. It is based in Carencro, LA, US. It has 2.6 of 5 from 4 reviews on Trustpilot (Dec 30, 2026).
+Dexcomm says it has been answering calls since 1954. Dexcomm also sells Lanyap AI, an AI agent it built, alongside its trained people. Dexcomm says the agents answering your calls are based in the United States. It has 2.6 of 5 from 4 reviews on Trustpilot (Dec 30, 2026).
 
 ### What do customers say about Dexcomm?
 
@@ -46,7 +46,7 @@ Dexcomm names 9 trades on its own pages: medical practices, med spas, HVAC contr
 
 ### What are the alternatives to Dexcomm?
 
-317 other AI receptionists and answering services serve the same trades or any small business. Dexcomm alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+318 other AI receptionists and answering services serve the same trades or any small business. Dexcomm alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

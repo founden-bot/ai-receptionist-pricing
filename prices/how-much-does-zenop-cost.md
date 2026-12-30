@@ -54,7 +54,7 @@ Yes. Its lowest price was $97 a month (50 minutes) on Jun 9, 2026 and is $150 a 
 
 ### Is ZenOp cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of ZenOp that costs least at that volume comes to $550 a month on its published prices. Of the 110 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 100 cost less (the lowest, Caddy, $19.99) and 10 cost more. Across every kind of product for the same trades, 144 of 170 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than ZenOp](https://aireceptionists.cc/receptionists/zenop/alternatives).
+At 300 calls a month of about 3 minutes, the plan of ZenOp that costs least at that volume comes to $550 a month on its published prices. Of the 111 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 101 cost less (the lowest, Caddy, $19.99) and 10 cost more. Across every kind of product for the same trades, 145 of 171 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than ZenOp](https://aireceptionists.cc/receptionists/zenop/alternatives).
 
 ### Is ZenOp or Ask Benny cheaper?
 
@@ -86,7 +86,7 @@ ZenOp names 15 trades on its own pages: dental offices, med spas, HVAC contracto
 
 ### What are the alternatives to ZenOp?
 
-332 other AI receptionists and answering services serve the same trades or any small business. ZenOp alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+333 other AI receptionists and answering services serve the same trades or any small business. ZenOp alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

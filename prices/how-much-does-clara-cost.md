@@ -47,7 +47,7 @@ Clara's lowest published plan, Clara, is $39.99 a month, or $479.88 a year. With
 
 ### Is Clara legit, and is it any good?
 
-It is based in London, UK. Its app has 4.6 of 5 from 1,276 ratings on Apple's App Store and 4.4 of 5 from 3,955 ratings on Google Play. You can try it for 7 days before you pay.
+It is based in London, UK. Its app has 4.6 of 5 from 1,276 ratings on Apple's App Store and 4.4 of 5 from 3,955 ratings on Google Play. We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. You can try it for 7 days before you pay.
 
 ### What do customers say about Clara?
 
@@ -55,7 +55,7 @@ Its app has 4.6 of 5 from 1,276 ratings on Apple's App Store and 4.4 of 5 from 3
 
 ### Is Clara cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Clara that costs least at that volume comes to $39.99 a month on its published prices. Of the 108 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 2 cost less (the lowest, Caddy, $19.99) 1 the same, and 105 cost more. Across every kind of product for the same trades, 2 of 172 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Clara](https://aireceptionists.cc/receptionists/clara/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Clara that costs least at that volume comes to $39.99 a month on its published prices. Of the 109 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 2 cost less (the lowest, Caddy, $19.99) 1 the same, and 106 cost more. Across every kind of product for the same trades, 2 of 173 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Clara](https://aireceptionists.cc/receptionists/clara/alternatives).
 
 ### Is Clara or Frontivo.io cheaper?
 
@@ -87,7 +87,7 @@ Clara names 27 trades on its own pages: dental offices, HVAC contractors, plumbe
 
 ### What are the alternatives to Clara?
 
-334 other AI receptionists and answering services serve the same trades or any small business. Clara alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+335 other AI receptionists and answering services serve the same trades or any small business. Clara alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

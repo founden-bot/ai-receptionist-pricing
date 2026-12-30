@@ -36,7 +36,7 @@ Dialpad is a business phone system whose AI agents can answer, route and schedul
 
 ### Does Dialpad have an AI receptionist?
 
-Yes: Dialpad AI Agents. Its AI Agents answer, schedule and hand off calls. You buy a pool of credits, and a call counts when the AI finds an answer or does something. Price: quoted by its sales team, on top of a phone plan. [The same answer for 151 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Dialpad AI Agents. Its AI Agents answer, schedule and hand off calls. You buy a pool of credits, and a call counts when the AI finds an answer or does something. Price: quoted by its sales team, on top of a phone plan. [The same answer for 189 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### Is Dialpad legit, and is it any good?
 
@@ -72,7 +72,7 @@ Dialpad names 12 trades on its own pages: dental offices, medical practices, HVA
 
 ### What are the alternatives to Dialpad?
 
-347 other AI receptionists and answering services serve the same trades or any small business. Dialpad alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+348 other AI receptionists and answering services serve the same trades or any small business. Dialpad alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

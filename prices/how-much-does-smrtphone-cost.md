@@ -52,7 +52,7 @@ It has 4.7 of 5 from 67 reviews on Capterra and 2.2 of 5 from 22 reviews on Trus
 
 ### Is smrtPhone cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of smrtPhone that costs least at that volume comes to $606 a month on its published prices. Of the 87 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 84 cost less (the lowest, Caddy, $19.99) and 3 cost more. Across every kind of product for the same trades, 127 of 145 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than smrtPhone](https://aireceptionists.cc/receptionists/smrtphone/alternatives).
+At 300 calls a month of about 3 minutes, the plan of smrtPhone that costs least at that volume comes to $606 a month on its published prices. Of the 88 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 85 cost less (the lowest, Caddy, $19.99) and 3 cost more. Across every kind of product for the same trades, 128 of 146 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than smrtPhone](https://aireceptionists.cc/receptionists/smrtphone/alternatives).
 
 ### Is smrtPhone or AgentZap cheaper?
 
@@ -92,7 +92,7 @@ smrtPhone names 4 trades on its own pages: home service businesses, solar instal
 
 ### What are the alternatives to smrtPhone?
 
-261 other AI receptionists and answering services serve the same trades. smrtPhone alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+262 other AI receptionists and answering services serve the same trades. smrtPhone alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

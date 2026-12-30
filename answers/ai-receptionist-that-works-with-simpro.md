@@ -1,6 +1,6 @@
 # AI receptionists that work with simPRO: 5 compared by monthly bill (December 2026)
 
-**Short answer.** 5 AI receptionists and answering services say on their own pages that they connect to simPRO, 2 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Call Crew](https://aireceptionists.cc/receptionists/call-crew) ($497), each on a plan that includes the connection.
+**Short answer.** 5 AI receptionists and answering services say on their own pages that they connect to simPRO, 2 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Call Crew](https://aireceptionists.cc/receptionists/call-crew) ($497), each on a plan that includes the connection. simPRO sells an AI receptionist of its own, Pulse. A paid add-on, with plans by the minutes you use. Simpro's own receptionist answers calls and puts a provisional booking in the schedule. It never confirms a job by itself: your team does. It works only for businesses on Simpro.
 
 ## What each says about simPRO
 
@@ -15,7 +15,7 @@ Also: OnCrew (Zapier), Johnni AI and LumiTalk.
 
 A connection can mean very different things: some receptionists book the visit in simPRO while the caller is on the line, others only save the caller or the call summary afterwards. Ask to see a booking from a test call land in your own simPRO account, and ask which plan that needs.
 
-Every one of them with its plans: [aireceptionists.cc/integrations/simpro](https://aireceptionists.cc/integrations/simpro). As a table: [integrations.csv](../integrations.csv).
+Every one of them with its plans: [aireceptionists.cc/integrations/simpro](https://aireceptionists.cc/integrations/simpro). Does simPRO sell one itself? [The answer](does-simpro-have-an-ai-receptionist.md). As a table: [integrations.csv](../integrations.csv).
 
 ## How the bills are worked out
 

@@ -22,11 +22,11 @@ Numa is software for car dealerships whose AI answers calls and books service vi
 
 ### Is Numa legit, and is it any good?
 
-It is based in Oakland, United States. Its app has 4.0 of 5 from 21 ratings on Apple's App Store.
+It is based in Oakland, United States. It has 5.0 of 5 from 12 Capterra reviews. Its app has 4.0 of 5 from 21 ratings on Apple's App Store.
 
 ### What do customers say about Numa?
 
-Its app has 4.0 of 5 from 21 ratings on Apple's App Store. The app's reviews are of the whole app, not of its AI receptionist alone.
+It has 5.0 of 5 from 12 reviews on Capterra (Dec 30, 2026). Its app has 4.0 of 5 from 21 ratings on Apple's App Store. The app's reviews are of the whole app, not of its AI receptionist alone.
 
 ### Does Numa have a free trial?
 
@@ -46,7 +46,7 @@ Numa names one trade on its own pages: car dealerships.
 
 ### What are the alternatives to Numa?
 
-229 other AI receptionists and answering services serve the same trades. Numa alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+230 other AI receptionists and answering services serve the same trades. Numa alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

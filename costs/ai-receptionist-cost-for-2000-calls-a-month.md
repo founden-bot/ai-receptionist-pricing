@@ -1,14 +1,14 @@
 # What do 2,000 calls a month cost with an AI receptionist? (December 2026)
 
-With an AI receptionist, 2,000 calls of about 3 minutes cost from $39 a month (RingReady), and the middle of 132 published bills is $1,164. That lowest plan prints no number of calls it stops at. On one that says how much use is included it starts at $431 (CallFluent AI). With booking, urgent calls put through and texts on one plan it starts at $70 (Clara), and with a signed HIPAA agreement at $150 (CallPad). Where people answer, the same calls start at $2,765 (Answering Specialists).
+With an AI receptionist, 2,000 calls of about 3 minutes cost from $39 a month (RingReady), and the middle of 133 published bills is $1,150. That lowest plan prints no number of calls it stops at. On one that says how much use is included it starts at $431 (CallFluent AI). With booking, urgent calls put through and texts on one plan it starts at $70 (Clara), and with a signed HIPAA agreement at $150 (CallPad). Where people answer, the same calls start at $2,765 (Answering Specialists).
 
 ## What the plan has to do, and what that costs
 
 | The plan | Lowest at 2,000 calls | To choose from |
 | --- | --- | ---: |
 | Prints how much use is included | $431 (CallFluent AI) | 89 |
-| Books the appointment | $40 (Clara) | 96 |
-| Puts urgent calls through to you | $40 (Answering Machine) | 94 |
+| Books the appointment | $40 (Clara) | 97 |
+| Puts urgent calls through to you | $40 (Answering Machine) | 95 |
 | Texts the caller | $39 (RingReady) | 86 |
 | Those three on one plan | $70 (Clara) | 73 |
 | Answers in Spanish | $39 (RingReady) | 65 |
@@ -40,10 +40,10 @@ With an AI receptionist, 2,000 calls of about 3 minutes cost from $39 a month (R
 | Minutes a call | Lowest bill | At | Middle bill |
 | ---: | ---: | --- | ---: |
 | 1 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $450 |
-| 2 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $849 |
-| 3 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $1,164 |
-| 5 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $1,711 |
-| 8 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $2,500 |
+| 2 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $848 |
+| 3 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $1,150 |
+| 5 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $1,697 |
+| 8 | $39 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $2,419 |
 
 ## Every published bill, lowest first
 
@@ -52,6 +52,7 @@ With an AI receptionist, 2,000 calls of about 3 minutes cost from $39 a month (R
 | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $39 | $39 | $39 | $39 |
 | [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) | $40 | $40 | $40 | $40 |
 | [Clara](https://aireceptionists.cc/receptionists/clara) | $40 | $40 | $40 | $40 |
+| [Reception Genies](https://aireceptionists.cc/receptionists/reception-genies) | $64 | $64 | $64 | $64 |
 | [BarkReply](https://aireceptionists.cc/receptionists/barkreply) (for pet groomers) | $99 | $99 | $99 | $99 |
 | [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $99 | $99 | $99 | $99 |
 | [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) | $69 | $99 | $99 | $99 |
@@ -190,11 +191,11 @@ It is about 91 calls on each of 22 working days, and 100 hours of talking at 3 m
 
 **Does the length of a call change the price?**
 
-Yes, because most plans include minutes. For 2,000 calls the middle bill is $450 at 1 minute a call, $1,164 at 3 and $1,711 at 5.
+Yes, because most plans include minutes. For 2,000 calls the middle bill is $450 at 1 minute a call, $1,150 at 3 and $1,697 at 5.
 
 **What is the cheapest AI receptionist for 2,000 calls a month?**
 
-$39 (RingReady), then $40 (Answering Machine), $40 (Clara) and $99 (BarkReply). RingReady prints no number of calls its plan stops at, so ask about yours first.
+$39 (RingReady), then $40 (Answering Machine), $40 (Clara) and $64 (Reception Genies). RingReady prints no number of calls its plan stops at, so ask about yours first.
 
 **Why are some receptionists missing at 2,000 calls?**
 

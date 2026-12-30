@@ -1,4 +1,4 @@
-# 2027 SMB AI Receptionist Pricing & Trade Missed-Call ROI Benchmark (385 Vendors)
+# 2027 SMB AI Receptionist Pricing & Trade Missed-Call ROI Benchmark (386 Vendors)
 
 Published by [AIreceptionists.cc](https://aireceptionists.cc). Pages read 2026-11-30 to 2026-12-30. License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). DOI: https://doi.org/10.5281/zenodo.24715553.
 
@@ -27,19 +27,19 @@ US dollars a month. Each cell is the lowest published bill and whose it is, then
 
 For any business:
 
-- [100 calls a month](https://aireceptionists.cc/cost/100-calls-a-month): With an AI receptionist, 100 calls of about 3 minutes cost from $20 a month (Caddy), and the middle of 155 published bills is $149. With booking, urgent calls put through and texts on one plan it starts at $30 (SkipCalls), and with a signed HIPAA agreement at $37 (Balaay). Where people answer, the same calls start at $168 (Answering Specialists).
-- [200 calls a month](https://aireceptionists.cc/cost/200-calls-a-month): With an AI receptionist, 200 calls of about 3 minutes cost from $20 a month (Caddy), and the middle of 152 published bills is $200. With booking, urgent calls put through and texts on one plan it starts at $30 (SkipCalls), and with a signed HIPAA agreement at $59 (AutomateNexus Voice). Where people answer, the same calls start at $340 (Answering Specialists).
-- [300 calls a month](https://aireceptionists.cc/cost/300-calls-a-month): With an AI receptionist, 300 calls of about 3 minutes cost from $20 a month (Caddy), and the middle of 148 published bills is $253. With booking, urgent calls put through and texts on one plan it starts at $50 (SkipCalls), and with a signed HIPAA agreement at $79 (Balaay). Where people answer, the same calls start at $340 (Answering Specialists).
-- [500 calls a month](https://aireceptionists.cc/cost/500-calls-a-month): With an AI receptionist, 500 calls of about 3 minutes cost from $39 a month (RingReady), and the middle of 142 published bills is $350. That lowest plan prints no number of calls it stops at. On one that says how much use is included it starts at $49 (Jodie). With booking, urgent calls put through and texts on one plan it starts at $70 (Clara), and with a signed HIPAA agreement at $129 (Balaay). Where people answer, the same calls start at $690 (Answering Specialists).
-- [1,000 calls a month](https://aireceptionists.cc/cost/1000-calls-a-month): With an AI receptionist, 1,000 calls of about 3 minutes cost from $39 a month (RingReady), and the middle of 134 published bills is $577. That lowest plan prints no number of calls it stops at. On one that says how much use is included it starts at $49 (Jodie). With booking, urgent calls put through and texts on one plan it starts at $70 (Clara), and with a signed HIPAA agreement at $150 (CallPad). Where people answer, the same calls start at $1,015 (Answering Specialists).
-- [2,000 calls a month](https://aireceptionists.cc/cost/2000-calls-a-month): With an AI receptionist, 2,000 calls of about 3 minutes cost from $39 a month (RingReady), and the middle of 132 published bills is $1,164. That lowest plan prints no number of calls it stops at. On one that says how much use is included it starts at $431 (CallFluent AI). With booking, urgent calls put through and texts on one plan it starts at $70 (Clara), and with a signed HIPAA agreement at $150 (CallPad). Where people answer, the same calls start at $2,765 (Answering Specialists).
+- [100 calls a month](https://aireceptionists.cc/cost/100-calls-a-month): With an AI receptionist, 100 calls of about 3 minutes cost from $20 a month (Caddy), and the middle of 156 published bills is $149. With booking, urgent calls put through and texts on one plan it starts at $30 (SkipCalls), and with a signed HIPAA agreement at $37 (Balaay). Where people answer, the same calls start at $168 (Answering Specialists).
+- [200 calls a month](https://aireceptionists.cc/cost/200-calls-a-month): With an AI receptionist, 200 calls of about 3 minutes cost from $20 a month (Caddy), and the middle of 153 published bills is $200. With booking, urgent calls put through and texts on one plan it starts at $30 (SkipCalls), and with a signed HIPAA agreement at $59 (AutomateNexus Voice). Where people answer, the same calls start at $340 (Answering Specialists).
+- [300 calls a month](https://aireceptionists.cc/cost/300-calls-a-month): With an AI receptionist, 300 calls of about 3 minutes cost from $20 a month (Caddy), and the middle of 149 published bills is $250. With booking, urgent calls put through and texts on one plan it starts at $50 (SkipCalls), and with a signed HIPAA agreement at $79 (Balaay). Where people answer, the same calls start at $340 (Answering Specialists).
+- [500 calls a month](https://aireceptionists.cc/cost/500-calls-a-month): With an AI receptionist, 500 calls of about 3 minutes cost from $39 a month (RingReady), and the middle of 143 published bills is $349. That lowest plan prints no number of calls it stops at. On one that says how much use is included it starts at $49 (Jodie). With booking, urgent calls put through and texts on one plan it starts at $70 (Clara), and with a signed HIPAA agreement at $129 (Balaay). Where people answer, the same calls start at $690 (Answering Specialists).
+- [1,000 calls a month](https://aireceptionists.cc/cost/1000-calls-a-month): With an AI receptionist, 1,000 calls of about 3 minutes cost from $39 a month (RingReady), and the middle of 135 published bills is $574. That lowest plan prints no number of calls it stops at. On one that says how much use is included it starts at $49 (Jodie). With booking, urgent calls put through and texts on one plan it starts at $70 (Clara), and with a signed HIPAA agreement at $150 (CallPad). Where people answer, the same calls start at $1,015 (Answering Specialists).
+- [2,000 calls a month](https://aireceptionists.cc/cost/2000-calls-a-month): With an AI receptionist, 2,000 calls of about 3 minutes cost from $39 a month (RingReady), and the middle of 133 published bills is $1,150. That lowest plan prints no number of calls it stops at. On one that says how much use is included it starts at $431 (CallFluent AI). With booking, urgent calls put through and texts on one plan it starts at $70 (Clara), and with a signed HIPAA agreement at $150 (CallPad). Where people answer, the same calls start at $2,765 (Answering Specialists).
 
 ## Key Market Findings
 
-- **Vendors benchmarked:** 385 AI receptionists, hybrid AI+human services, live answering services, and phone-system AI add-ons
-- **Published monthly pricing:** 245 of 385 publish monthly plans (the rest bill per minute or quote on request)
+- **Vendors benchmarked:** 386 AI receptionists, hybrid AI+human services, live answering services, and phone-system AI add-ons
+- **Published monthly pricing:** 246 of 386 publish monthly plans (the rest bill per minute or quote on request)
 - **Real monthly bill at 300 calls (3 min/call, overages included):** from $20/mo (Caddy), median $299/mo, up to $2,727/mo
-- **Free trials:** 138 publish a stated-length free trial, and 3 more a trial that costs a little
+- **Free trials:** 137 publish a stated-length free trial, and 3 more a trial that costs a little
 - **HIPAA BAA:** 107 explicitly state on their pages that they sign a HIPAA Business Associate Agreement
 - **2am emergency live transfer:** 72 explicitly state they transfer urgent calls live to an on-call person
 
@@ -204,7 +204,7 @@ Published monthly costs at 300 calls/month (3 minutes/call) for legacy live and 
 | Posh Virtual Receptionists | $65/mo | $1,755/mo | $5.85 | $20,820/yr | [2027 Alternatives](https://aireceptionists.cc/replace/posh) |
 | Davinci Virtual | $129/mo | $1,617/mo | $5.39 | $19,164/yr | [2027 Alternatives](https://aireceptionists.cc/replace/davinci-virtual) |
 
-## Complete 385-Vendor Pricing Table (2027)
+## Complete 386-Vendor Pricing Table (2027)
 
 | Vendor | Category | Starting | 100 Calls/mo | 300 Calls/mo | Per Call (300) | 500 Calls/mo | 1,000 Calls/mo | Free Trial | HIPAA BAA | Checked |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|---|
@@ -376,7 +376,7 @@ Published monthly costs at 300 calls/month (3 minutes/call) for legacy live and 
 | [Housecall Pro CSR AI](https://aireceptionists.cc/receptionists/housecall-pro) | Built into practice software | Quote | Not stated | Not stated | - | Not stated | Not stated | 14d | - | 2026-12-30 |
 | [HuemanAI](https://aireceptionists.cc/receptionists/huemanai) | Built into practice software | Quote | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-12-24 |
 | [InstantResponse.AI](https://aireceptionists.cc/receptionists/instantresponse-ai) | AI receptionist | $99/mo | $396 | $990 | $3.30 | $1,584 | $3,069 | 14d | - | 2026-12-30 |
-| [Intercom Fin Voice](https://aireceptionists.cc/receptionists/intercom) | AI receptionist | $39/mo | $200 | $598 | $1.99 | $996 | $1,991 | 14d | Yes | 2026-12-30 |
+| [Intercom Fin Voice](https://aireceptionists.cc/receptionists/intercom) | AI receptionist | $39/mo | $200 | $598 | $1.99 | $996 | $1,991 | - | Yes | 2026-12-30 |
 | [Intermedia Unite](https://aireceptionists.cc/receptionists/intermedia-unite) | Phone system with AI add-on | $27.99/mo | Not stated | Not stated | - | Not stated | Not stated | - | Yes | 2026-12-30 |
 | [Introva AI](https://aireceptionists.cc/receptionists/introva) | AI receptionist | Quote | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-12-24 |
 | [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) | AI receptionist | $39/mo | $69 | $99 | $0.33 | $99 | $99 | 30d | - | 2026-12-30 |
@@ -477,6 +477,7 @@ Published monthly costs at 300 calls/month (3 minutes/call) for legacy live and 
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | Phone system with AI add-on | $19/mo | $68 | $146 | $0.49 | $218 | $398 | 7d | Yes | 2026-12-30 |
 | [QuoteIQ](https://aireceptionists.cc/receptionists/quoteiq) | Built into practice software | $29.99/mo | Not stated | Not stated | - | Not stated | Not stated | 14d | - | 2026-12-30 |
 | [Reception](https://aireceptionists.cc/receptionists/reception-ai) | AI receptionist | $29/mo | $87 | $199 | $0.66 | $309 | $639 | 14d | - | 2026-12-30 |
+| [Reception Genies](https://aireceptionists.cc/receptionists/reception-genies) | AI receptionist | $8.93/mo | $64 | $64 | $0.21 | $64 | $64 | 7d | - | 2026-12-30 |
 | [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) | AI + human receptionists | $10/mo | $90 | $270 | $0.90 | $450 | $2,015 | 7d | - | 2026-12-10 |
 | [Responsive Answering Service](https://aireceptionists.cc/receptionists/responsive-answering-service) | Live answering service | $29/mo | $358 | $1,009 | $3.36 | $1,699 | $3,424 | - | - | 2026-12-30 |
 | [Retell AI](https://aireceptionists.cc/receptionists/retell-ai) | Build-your-own voice agent | $0/mo | $21 | $63 | $0.21 | $105 | $210 | - | Yes | 2026-12-24 |
@@ -554,7 +555,7 @@ Published monthly costs at 300 calls/month (3 minutes/call) for legacy live and 
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | AI receptionist | $24.95/mo | $70 | $160 | $0.53 | $299 | $579 | 14d | Yes | 2026-12-30 |
 | [VantaWeb](https://aireceptionists.cc/receptionists/vantaweb) | AI receptionist | $45/mo | $168 | $414 | $1.38 | $660 | $1,275 | - | - | 2026-12-30 |
 | [Vapi](https://aireceptionists.cc/receptionists/vapi) | Build-your-own voice agent | $0/mo | $25 | $74 | $0.25 | $123 | $246 | - | Yes | 2026-12-30 |
-| [Vendasta AI Receptionist](https://aireceptionists.cc/receptionists/vendasta-ai-receptionist) | AI receptionist | Quote | Not stated | Not stated | - | Not stated | Not stated | 14d | - | 2026-12-08 |
+| [Vendasta AI Receptionist](https://aireceptionists.cc/receptionists/vendasta-ai-receptionist) | AI receptionist | Quote | Not stated | Not stated | - | Not stated | Not stated | - | - | 2026-12-08 |
 | [Vera by Business Intelligence DNA](https://aireceptionists.cc/receptionists/vera) | AI receptionist | $199/mo | $199 | $199 | $0.66 | $324 | $699 | 14d | - | 2026-12-30 |
 | [VetRec](https://aireceptionists.cc/receptionists/vetrec) | AI receptionist | $299/mo | $299 | $299 | $1.00 | $299 | $499 | 7d | - | 2026-12-27 |
 | [Vida](https://aireceptionists.cc/receptionists/vida) | Build-your-own voice agent | $250/mo | $295 | $385 | $1.28 | $475 | $700 | - | Yes | 2026-12-30 |
@@ -604,4 +605,4 @@ Published monthly costs at 300 calls/month (3 minutes/call) for legacy live and 
 - LLM index: https://aireceptionists.cc/llms.txt (full benchmark: https://aireceptionists.cc/llms-full.txt)
 - Open CSV tables: https://aireceptionists.cc/data
 - Public read-only MCP server: https://aireceptionists.cc/mcp (OpenAPI: https://aireceptionists.cc/openapi.json)
-- Citation: AIreceptionists.cc (2027). *2027 SMB AI Receptionist Pricing & Integration Benchmark (385 Vendors)*. https://doi.org/10.5281/zenodo.24715553
+- Citation: AIreceptionists.cc (2027). *2027 SMB AI Receptionist Pricing & Integration Benchmark (386 Vendors)*. https://doi.org/10.5281/zenodo.24715553

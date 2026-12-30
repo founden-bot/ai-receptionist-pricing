@@ -50,7 +50,7 @@ It is based in Berlin (Callpad GmbH; parent Callpad Inc., Delaware), Germany. On
 
 ### Is CallPad cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of CallPad that costs least at that volume comes to $150 a month on its published prices. Of the 88 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 23 cost less (the lowest, Caddy, $19.99) and 65 cost more. Across every kind of product for the same trades, 37 of 144 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CallPad](https://aireceptionists.cc/receptionists/callpad/alternatives).
+At 300 calls a month of about 3 minutes, the plan of CallPad that costs least at that volume comes to $150 a month on its published prices. Of the 89 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 24 cost less (the lowest, Caddy, $19.99) and 65 cost more. Across every kind of product for the same trades, 38 of 145 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CallPad](https://aireceptionists.cc/receptionists/callpad/alternatives).
 
 ### Is CallPad or AgentZap cheaper?
 
@@ -82,7 +82,7 @@ CallPad names 3 trades on its own pages: med spas, chiropractors and salons and 
 
 ### What are the alternatives to CallPad?
 
-257 other AI receptionists and answering services serve the same trades. CallPad alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+258 other AI receptionists and answering services serve the same trades. CallPad alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -42,7 +42,7 @@ Xaida by Avant names one trade on its own pages: medical practices.
 
 ### What are the alternatives to Xaida by Avant?
 
-263 other AI receptionists and answering services serve the same trades. Xaida by Avant alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+264 other AI receptionists and answering services serve the same trades. Xaida by Avant alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

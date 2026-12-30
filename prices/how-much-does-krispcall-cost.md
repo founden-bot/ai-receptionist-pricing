@@ -22,7 +22,7 @@ KrispCall is a cloud business phone system; its AI voice agent is still listed a
 
 ### Does KrispCall have an AI receptionist?
 
-Not yet. KrispCall marks its AI Voice Agent as coming soon and states no price for it. Its phone plans work with a receptionist you forward calls to. [The same answer for 151 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Not yet. KrispCall marks its AI Voice Agent as coming soon and states no price for it. Its phone plans work with a receptionist you forward calls to. [The same answer for 189 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### Is KrispCall legit, and is it any good?
 
@@ -58,7 +58,7 @@ KrispCall names 8 trades on its own pages: medical practices, home service busin
 
 ### What are the alternatives to KrispCall?
 
-311 other AI receptionists and answering services serve the same trades or any small business. KrispCall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+312 other AI receptionists and answering services serve the same trades or any small business. KrispCall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

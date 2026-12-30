@@ -70,7 +70,7 @@ It has 4.6 of 5 from 23 reviews on Trustpilot and 4.9 of 5 from 19 reviews on Cl
 
 ### Is Ambs Call Center cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Ambs Call Center that costs least at that volume comes to $638 a month on its published prices. Of the 9 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 6 cost less (the lowest, ReceptionHQ, $270) and 3 cost more. Across every kind of product for the same trades, 144 of 163 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Ambs Call Center](https://aireceptionists.cc/receptionists/ambs-call-center/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Ambs Call Center that costs least at that volume comes to $638 a month on its published prices. Of the 9 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 6 cost less (the lowest, ReceptionHQ, $270) and 3 cost more. Across every kind of product for the same trades, 145 of 164 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Ambs Call Center](https://aireceptionists.cc/receptionists/ambs-call-center/alternatives).
 
 ### Is Ambs Call Center or AgentZap cheaper?
 
@@ -98,7 +98,7 @@ Ambs Call Center names 13 trades on its own pages: medical practices, HVAC contr
 
 ### What are the alternatives to Ambs Call Center?
 
-337 other AI receptionists and answering services serve the same trades or any small business. Ambs Call Center alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+338 other AI receptionists and answering services serve the same trades or any small business. Ambs Call Center alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

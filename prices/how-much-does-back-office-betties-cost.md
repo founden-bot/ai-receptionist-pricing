@@ -55,7 +55,7 @@ Your calls are answered by receptionists located in the United States. Emily LaR
 
 ### Is Back Office Betties cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Back Office Betties that costs least at that volume comes to $2,727 a month on its published prices. Of the 12 other live answering services that serve the same trades whose prices can be worked out at that volume, 12 cost less (the lowest, Answering Specialists, $340) and 0 cost more. Across every kind of product for the same trades, 137 of 137 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Back Office Betties](https://aireceptionists.cc/receptionists/back-office-betties/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Back Office Betties that costs least at that volume comes to $2,727 a month on its published prices. Of the 12 other live answering services that serve the same trades whose prices can be worked out at that volume, 12 cost less (the lowest, Answering Specialists, $340) and 0 cost more. Across every kind of product for the same trades, 138 of 138 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Back Office Betties](https://aireceptionists.cc/receptionists/back-office-betties/alternatives).
 
 ### Is Back Office Betties or Alliance Virtual Offices cheaper?
 
@@ -79,7 +79,7 @@ Back Office Betties names one trade on its own pages: law firms.
 
 ### What are the alternatives to Back Office Betties?
 
-242 other AI receptionists and answering services serve the same trades. Back Office Betties alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+243 other AI receptionists and answering services serve the same trades. Back Office Betties alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

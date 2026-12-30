@@ -42,7 +42,7 @@ Dodo names 4 trades on its own pages: dental offices, medical practices, med spa
 
 ### What are the alternatives to Dodo?
 
-290 other AI receptionists and answering services serve the same trades. Dodo alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+291 other AI receptionists and answering services serve the same trades. Dodo alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -47,7 +47,7 @@ It has 3.5 of 5 from 713 reviews on Trustpilot and 4.7 of 5 from 196 reviews on 
 
 ### Is Telnyx AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Telnyx AI that costs least at that volume comes to $45 a month on its published prices. Of the 16 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 0 cost less and 16 cost more. Across every kind of product for the same trades, 4 of 147 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Telnyx AI](https://aireceptionists.cc/receptionists/telnyx-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Telnyx AI that costs least at that volume comes to $45 a month on its published prices. Of the 16 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 0 cost less and 16 cost more. Across every kind of product for the same trades, 4 of 148 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Telnyx AI](https://aireceptionists.cc/receptionists/telnyx-ai/alternatives).
 
 ### Is Telnyx AI or AgentZap cheaper?
 
@@ -79,7 +79,7 @@ Telnyx AI names 3 trades on its own pages: dental offices, medical practices and
 
 ### What are the alternatives to Telnyx AI?
 
-285 other AI receptionists and answering services serve the same trades or any small business. Telnyx AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+286 other AI receptionists and answering services serve the same trades or any small business. Telnyx AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

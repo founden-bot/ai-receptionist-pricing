@@ -32,6 +32,10 @@ Carly is an AI assistant for business phone, email and calendar that answers cal
 
 Carly's lowest published plan, Organization (per seat), is $35 a month, or $420 a year. Prices from usecarly.com, read Dec 30, 2026. Renewal prices can change.
 
+### Is Carly legit, and is it any good?
+
+We hold no customer reviews of it, so ask it for two customers in your own trade you can call.
+
 ### Does Carly have a free trial?
 
 The pages of Carly we read do not mention a free trial. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
@@ -54,7 +58,7 @@ Carly names 4 trades on its own pages: dental offices, medical practices, therap
 
 ### What are the alternatives to Carly?
 
-280 other AI receptionists and answering services serve the same trades or any small business. Carly alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+281 other AI receptionists and answering services serve the same trades or any small business. Carly alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -69,7 +69,7 @@ No, it got cheaper. Its lowest price is still $29 a month (60 minutes). A month 
 
 ### Is Dialzara cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Dialzara that costs least at that volume comes to $349 a month on its published prices. Of the 118 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 79 cost less (the lowest, Caddy, $19.99) 1 the same, and 38 cost more. Across every kind of product for the same trades, 114 of 181 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Dialzara](https://aireceptionists.cc/receptionists/dialzara/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Dialzara that costs least at that volume comes to $349 a month on its published prices. Of the 119 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 80 cost less (the lowest, Caddy, $19.99) 1 the same, and 38 cost more. Across every kind of product for the same trades, 115 of 182 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Dialzara](https://aireceptionists.cc/receptionists/dialzara/alternatives).
 
 ### Is Dialzara or Upfirst cheaper?
 
@@ -105,7 +105,7 @@ Dialzara names 42 trades on its own pages: dental offices, medical practices, HV
 
 ### What are the alternatives to Dialzara?
 
-373 other AI receptionists and answering services serve the same trades or any small business. Dialzara alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+374 other AI receptionists and answering services serve the same trades or any small business. Dialzara alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

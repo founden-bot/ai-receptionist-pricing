@@ -22,7 +22,7 @@ Workiz Genius Answering is an add-on to Workiz job software, with AI that answer
 
 ### Does Workiz have an AI receptionist?
 
-Yes: Genius Answering. It answers calls, emails and texts and books, moves and dispatches jobs in Workiz. Price: quoted by its sales team, on top of a Workiz plan. [The same answer for 151 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Genius Answering. It answers calls, emails and texts and books, moves and dispatches jobs in Workiz. Price: quoted by its sales team, on top of a Workiz plan. [The same answer for 189 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### Is Workiz Genius Answering legit, and is it any good?
 
@@ -62,7 +62,7 @@ Workiz Genius Answering names 18 trades on its own pages: HVAC contractors, plum
 
 ### What are the alternatives to Workiz Genius Answering?
 
-259 other AI receptionists and answering services serve the same trades. Workiz Genius Answering alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+260 other AI receptionists and answering services serve the same trades. Workiz Genius Answering alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -50,7 +50,7 @@ Yobi names 5 trades on its own pages: dental offices, home service businesses, l
 
 ### What are the alternatives to Yobi?
 
-305 other AI receptionists and answering services serve the same trades or any small business. Yobi alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+306 other AI receptionists and answering services serve the same trades or any small business. Yobi alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

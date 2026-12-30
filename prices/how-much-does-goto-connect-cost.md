@@ -32,7 +32,7 @@ GoTo Connect AI Receptionist is an AI that answers calls and messages, books and
 
 ### Does GoTo Connect have an AI receptionist?
 
-Yes: GoTo Connect AI Receptionist. It answers calls, books appointments, takes down leads and transfers to your staff. Price: quoted by its sales team, on top of a phone plan. [The same answer for 151 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: GoTo Connect AI Receptionist. It answers calls, books appointments, takes down leads and transfers to your staff. Price: quoted by its sales team, on top of a phone plan. [The same answer for 189 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### Is GoTo Connect AI Receptionist legit, and is it any good?
 
@@ -68,7 +68,7 @@ GoTo Connect AI Receptionist sells to any small business and names no trade in p
 
 ### What are the alternatives to GoTo Connect AI Receptionist?
 
-223 other AI receptionists and answering services serve the same trades or any small business. GoTo Connect AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+224 other AI receptionists and answering services serve the same trades or any small business. GoTo Connect AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

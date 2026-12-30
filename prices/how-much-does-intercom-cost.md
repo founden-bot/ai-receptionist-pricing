@@ -43,7 +43,7 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 ### What is Intercom Fin Voice?
 
-Intercom Fin Voice is an AI that answers incoming calls, books appointments and hands off to staff. Intercom Fin Voice is Intercom's AI phone agent powered by Apex Flash 2.0: it answers inbound calls 24/7 with natural interruption handling, books appointments and executes multi-step actions through Procedures and APIs, hands off to human agents with full transcript context, connects via call forwarding or SIP trunking to existing phone systems, and bills $1.99 per resolved voice outcome.
+Intercom Fin Voice is an AI that answers incoming calls, books appointments and hands off to staff. Intercom Fin Voice is Intercom's AI phone agent: it answers inbound calls 24/7 with natural interruption handling, books appointments and executes multi-step actions through Procedures and APIs, hands off to human agents with full transcript context, connects via call forwarding or SIP trunking to existing phone systems, and bills $1.99 per resolved voice outcome.
 
 ### How much does Intercom Fin Voice cost a year?
 
@@ -51,7 +51,7 @@ Intercom Fin Voice's lowest published plan, Essential + Fin Voice, is $39 a mont
 
 ### Is Intercom Fin Voice legit, and is it any good?
 
-It is based in San Francisco, CA (with offices in Dublin, London, Chicago, Sydney, and Berlin), US. It has 4.5 of 5 from 4,033 G2 reviews of Intercom. You can try it for 14 days before you pay. A monthly plan you cancel yourself in the settings. It then runs to the end of that month.
+It is based in San Francisco, CA (with offices in Dublin, London, Chicago, Sydney, and Berlin), US. It has 4.5 of 5 from 4,033 G2 reviews of Intercom. A monthly plan you cancel yourself in the settings. It then runs to the end of that month.
 
 ### What do customers say about Intercom Fin Voice?
 
@@ -63,7 +63,7 @@ A monthly plan you cancel yourself in the settings. It then runs to the end of t
 
 ### Is Intercom Fin Voice cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Intercom Fin Voice that costs least at that volume comes to $598.24 a month on its published prices. Of the 78 other AI receptionists that serve any small business whose prices can be worked out at that volume, 75 cost less (the lowest, Caddy, $19.99) and 3 cost more. Across every kind of product for the same trades, 115 of 133 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Intercom Fin Voice](https://aireceptionists.cc/receptionists/intercom/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Intercom Fin Voice that costs least at that volume comes to $598.24 a month on its published prices. Of the 79 other AI receptionists that serve any small business whose prices can be worked out at that volume, 76 cost less (the lowest, Caddy, $19.99) and 3 cost more. Across every kind of product for the same trades, 116 of 134 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Intercom Fin Voice](https://aireceptionists.cc/receptionists/intercom/alternatives).
 
 ### Is Intercom Fin Voice or 800.com cheaper?
 
@@ -75,7 +75,7 @@ At 300 calls a month of about 3 minutes, Aeva AI costs less: $384 a month agains
 
 ### Does Intercom Fin Voice have a free trial?
 
-Intercom Fin Voice states a 14-day free trial with no card needed, and its plans then start at $39 a month. [Every AI receptionist you can start without a card](https://aireceptionists.cc/free-trial/no-credit-card).
+Intercom Fin Voice's pages state no free trial of a set length. What they say about trying it: "You can't buy a phone number or deploy Fin Voice during your trial". [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I hear Intercom Fin Voice before I buy?
 
@@ -95,7 +95,7 @@ Intercom Fin Voice sells to any small business and names no trade in particular.
 
 ### What are the alternatives to Intercom Fin Voice?
 
-223 other AI receptionists and answering services serve the same trades or any small business. Intercom Fin Voice alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+224 other AI receptionists and answering services serve the same trades or any small business. Intercom Fin Voice alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

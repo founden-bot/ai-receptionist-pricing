@@ -45,6 +45,10 @@ FetchDesk is an AI receptionist that answers calls for groomers, vets, kennels a
 
 FetchDesk's lowest published plan, Up to 500 calls, is $500 a month, or $6,000 a year. For 300 calls a month of 3 minutes each, Up to 500 calls costs $500 a month, or $6,000 for twelve months at the same usage. Prices from fetchdeskai.com, read Dec 30, 2026. Renewal prices can change.
 
+### Is FetchDesk legit, and is it any good?
+
+We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### How long does FetchDesk take to set up?
 
 FetchDesk says setup is free and takes about two hours.
@@ -55,7 +59,7 @@ No. Its lowest price is $500 a month (500 calls), as on a copy of its pricing pa
 
 ### Is FetchDesk cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of FetchDesk that costs least at that volume comes to $500 a month on its published prices. Of the 85 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 78 cost less (the lowest, Caddy, $19.99) and 7 cost more. Across every kind of product for the same trades, 115 of 141 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than FetchDesk](https://aireceptionists.cc/receptionists/fetchdesk/alternatives).
+At 300 calls a month of about 3 minutes, the plan of FetchDesk that costs least at that volume comes to $500 a month on its published prices. Of the 86 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 79 cost less (the lowest, Caddy, $19.99) and 7 cost more. Across every kind of product for the same trades, 116 of 142 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than FetchDesk](https://aireceptionists.cc/receptionists/fetchdesk/alternatives).
 
 ### Is FetchDesk or AgentZap cheaper?
 
@@ -87,7 +91,7 @@ FetchDesk names 2 trades on its own pages: veterinary clinics and pet groomers.
 
 ### What are the alternatives to FetchDesk?
 
-247 other AI receptionists and answering services serve the same trades. FetchDesk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+248 other AI receptionists and answering services serve the same trades. FetchDesk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -42,7 +42,7 @@ Message Direct names 8 trades on its own pages: dental offices, medical practice
 
 ### What are the alternatives to Message Direct?
 
-314 other AI receptionists and answering services serve the same trades or any small business. Message Direct alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+315 other AI receptionists and answering services serve the same trades or any small business. Message Direct alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

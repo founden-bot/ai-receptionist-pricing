@@ -68,7 +68,7 @@ No. Its lowest price is $24.95 a month (30 calls), as on 5 dated copies of its p
 
 ### Is Upfirst cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Upfirst that costs least at that volume comes to $159.95 a month on its published prices. Of the 117 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 29 cost less (the lowest, Caddy, $19.99) 1 the same, and 87 cost more. Across every kind of product for the same trades, 44 of 180 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Upfirst](https://aireceptionists.cc/receptionists/upfirst/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Upfirst that costs least at that volume comes to $159.95 a month on its published prices. Of the 118 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 30 cost less (the lowest, Caddy, $19.99) 1 the same, and 87 cost more. Across every kind of product for the same trades, 45 of 181 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Upfirst](https://aireceptionists.cc/receptionists/upfirst/alternatives).
 
 ### Is Upfirst or Dialzara cheaper?
 
@@ -84,7 +84,7 @@ We found no public promo code on Upfirst's own pages. Paying by the year takes 2
 
 ### Does Upfirst have a free trial?
 
-Upfirst states a 14-day free trial with no card needed, and its plans then start at $24.95 a month. [Every AI receptionist you can start without a card](https://aireceptionists.cc/free-trial/no-credit-card).
+Upfirst states a 14-day free trial with no card needed, and its plans then start at $24.95 a month. You can call an included number before forwarding. [Compare no-card trials that include a number](https://aireceptionists.cc/free-trial/no-credit-card#trial-numbers).
 
 ### Can I call Upfirst's AI receptionist before I buy?
 
@@ -108,7 +108,7 @@ Upfirst names 44 trades on its own pages: dental offices, HVAC contractors, plum
 
 ### What are the alternatives to Upfirst?
 
-363 other AI receptionists and answering services serve the same trades or any small business. Upfirst alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+364 other AI receptionists and answering services serve the same trades or any small business. Upfirst alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -52,7 +52,7 @@ EchoCall says a first assistant is ready in a few minutes: you sign up and have 
 
 ### Is EchoCall cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of EchoCall that costs least at that volume comes to $180 a month on its published prices. Of the 92 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 34 cost less (the lowest, Caddy, $19.99) 1 the same, and 57 cost more. Across every kind of product for the same trades, 49 of 151 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than EchoCall](https://aireceptionists.cc/receptionists/echocall/alternatives).
+At 300 calls a month of about 3 minutes, the plan of EchoCall that costs least at that volume comes to $180 a month on its published prices. Of the 93 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 35 cost less (the lowest, Caddy, $19.99) 1 the same, and 57 cost more. Across every kind of product for the same trades, 50 of 152 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than EchoCall](https://aireceptionists.cc/receptionists/echocall/alternatives).
 
 ### Is EchoCall or AgentZap cheaper?
 
@@ -64,7 +64,7 @@ At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month agains
 
 ### Does EchoCall have a promo code or discount?
 
-We found no promo code. EchoCall lists a 14-day free trial. 30 voice minutes and 30 chats free for 14 days, no card required. (echocall.de, checked Dec 23, 2026). [EchoCall promo code and 14-day free trial](https://aireceptionists.cc/receptionists/echocall/promo-code).
+We found no promo code. EchoCall lists a 14-day free trial. 30 voice minutes and 30 chats free for 14 days, no card required. (echocall.de, checked Dec 30, 2026). [EchoCall promo code and 14-day free trial](https://aireceptionists.cc/receptionists/echocall/promo-code).
 
 ### Does EchoCall have a free trial?
 
@@ -84,7 +84,7 @@ EchoCall names 5 trades on its own pages: medical practices, home service busine
 
 ### What are the alternatives to EchoCall?
 
-299 other AI receptionists and answering services serve the same trades or any small business. EchoCall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+300 other AI receptionists and answering services serve the same trades or any small business. EchoCall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

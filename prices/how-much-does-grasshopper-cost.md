@@ -20,7 +20,7 @@ Grasshopper is a small business phone system that partners with Smith.ai for vir
 
 ### Does Grasshopper have an AI receptionist?
 
-Through a partner, Smith.ai. Grasshopper has none of its own. It offers its customers Smith.ai's, answered by AI or by people, which you pay for apart from your phone plan. [The same answer for 151 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Through a partner, Smith.ai. Grasshopper has none of its own. It offers its customers Smith.ai's, answered by AI or by people, which you pay for apart from your phone plan. [The same answer for 189 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Grasshopper cost a year?
 
@@ -52,7 +52,7 @@ Grasshopper sells to any small business and names no trade in particular.
 
 ### What are the alternatives to Grasshopper?
 
-223 other AI receptionists and answering services serve the same trades or any small business. Grasshopper alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+224 other AI receptionists and answering services serve the same trades or any small business. Grasshopper alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

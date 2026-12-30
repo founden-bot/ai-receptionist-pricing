@@ -52,7 +52,7 @@ It is based in San Pedro Garza García, Nuevo León, MX. We looked on Dec 30, 20
 
 ### Is NuTalk cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of NuTalk that costs least at that volume comes to $215 a month on its published prices. Of the 106 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 49 cost less (the lowest, Caddy, $19.99) and 57 cost more. Across every kind of product for the same trades, 70 of 164 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than NuTalk](https://aireceptionists.cc/receptionists/nutalk/alternatives).
+At 300 calls a month of about 3 minutes, the plan of NuTalk that costs least at that volume comes to $215 a month on its published prices. Of the 107 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 50 cost less (the lowest, Caddy, $19.99) and 57 cost more. Across every kind of product for the same trades, 71 of 165 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than NuTalk](https://aireceptionists.cc/receptionists/nutalk/alternatives).
 
 ### Is NuTalk or Ask Benny cheaper?
 
@@ -84,7 +84,7 @@ NuTalk names 9 trades on its own pages: dental offices, medical practices, HVAC 
 
 ### What are the alternatives to NuTalk?
 
-341 other AI receptionists and answering services serve the same trades or any small business. NuTalk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+342 other AI receptionists and answering services serve the same trades or any small business. NuTalk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

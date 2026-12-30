@@ -42,7 +42,7 @@ Legal Conversion Center names one trade on its own pages: law firms.
 
 ### What are the alternatives to Legal Conversion Center?
 
-242 other AI receptionists and answering services serve the same trades. Legal Conversion Center alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+243 other AI receptionists and answering services serve the same trades. Legal Conversion Center alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -56,7 +56,7 @@ It has 4.0 of 5 from 1,763 reviews on Trustpilot and 4.4 of 5 from 623 reviews o
 
 ### Is Alliance Virtual Offices cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Alliance Virtual Offices that costs least at that volume comes to $1,250 a month on its published prices. Of the 12 other live answering services that serve the same trades whose prices can be worked out at that volume, 8 cost less (the lowest, Answering Specialists, $340) and 4 cost more. Across every kind of product for the same trades, 131 of 137 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Alliance Virtual Offices](https://aireceptionists.cc/receptionists/alliance-virtual-offices/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Alliance Virtual Offices that costs least at that volume comes to $1,250 a month on its published prices. Of the 12 other live answering services that serve the same trades whose prices can be worked out at that volume, 8 cost less (the lowest, Answering Specialists, $340) and 4 cost more. Across every kind of product for the same trades, 132 of 138 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Alliance Virtual Offices](https://aireceptionists.cc/receptionists/alliance-virtual-offices/alternatives).
 
 ### Is Alliance Virtual Offices or Back Office Betties cheaper?
 
@@ -76,7 +76,7 @@ Alliance Virtual Offices names one trade on its own pages: law firms. It also se
 
 ### What are the alternatives to Alliance Virtual Offices?
 
-242 other AI receptionists and answering services serve the same trades or any small business. Alliance Virtual Offices alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+243 other AI receptionists and answering services serve the same trades or any small business. Alliance Virtual Offices alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

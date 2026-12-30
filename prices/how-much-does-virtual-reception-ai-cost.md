@@ -50,13 +50,17 @@ Virtual Reception is an AI receptionist that answers calls around the clock for 
 
 Virtual Reception's lowest published plan, Answering Service, is $49 a month, or $588 a year. With annual billing it is $41 a month, or $492 a year. For 300 calls a month of 3 minutes each, Business costs $149 a month, or $1,788 for twelve months at the same usage. Prices from virtualreception.ai, read Dec 30, 2026. Renewal prices can change.
 
+### Is Virtual Reception legit, and is it any good?
+
+We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call. You can try it for 7 days before you pay.
+
 ### Has Virtual Reception raised its prices?
 
 Its plans changed. The $14 plan for 50 minutes is gone. Its lowest price was $14 a month (50 minutes) on Feb 17, 2026 and is $49 a month (250 minutes) today. A page that says Virtual Reception starts at $14 gives an earlier price, last seen on its own page on Feb 17, 2026. From dated copies of virtualreception.ai/pricing in the Common Crawl web archive and its prices as we read them on Dec 30, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is Virtual Reception cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Virtual Reception that costs least at that volume comes to $149 a month on its published prices. Of the 105 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 17 cost less (the lowest, Caddy, $19.99) 5 the same, and 83 cost more. Across every kind of product for the same trades, 32 of 167 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Virtual Reception](https://aireceptionists.cc/receptionists/virtual-reception-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Virtual Reception that costs least at that volume comes to $149 a month on its published prices. Of the 106 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 18 cost less (the lowest, Caddy, $19.99) 5 the same, and 83 cost more. Across every kind of product for the same trades, 33 of 168 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Virtual Reception](https://aireceptionists.cc/receptionists/virtual-reception-ai/alternatives).
 
 ### Is Virtual Reception or AgentZap cheaper?
 
@@ -68,7 +72,7 @@ At 300 calls a month of about 3 minutes, Call Agent AI costs less: $144 a month 
 
 ### Does Virtual Reception have a free trial?
 
-Virtual Reception states a 7-day free trial with no card needed, and its plans then start at $49 a month. [Every AI receptionist you can start without a card](https://aireceptionists.cc/free-trial/no-credit-card).
+Virtual Reception states a 7-day free trial with no card needed, and its plans then start at $49 a month. You can call an included number before forwarding. [Compare no-card trials that include a number](https://aireceptionists.cc/free-trial/no-credit-card#trial-numbers).
 
 ### Can I hear Virtual Reception before I buy?
 
@@ -92,7 +96,7 @@ Virtual Reception names 12 trades on its own pages: dental offices, medical prac
 
 ### What are the alternatives to Virtual Reception?
 
-341 other AI receptionists and answering services serve the same trades or any small business. Virtual Reception alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+342 other AI receptionists and answering services serve the same trades or any small business. Virtual Reception alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -38,6 +38,10 @@ WeLoveJoe (Joe) is an AI agent that answers a business's calls and messages and 
 
 WeLoveJoe (Joe)'s lowest published plan, Starter, is $69 a month, or $828 a year. Prices from welovejoe.com, read Dec 8, 2026. Renewal prices can change.
 
+### Is WeLoveJoe (Joe) legit, and is it any good?
+
+We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call. You can try it for 7 days before you pay.
+
 ### Does WeLoveJoe (Joe) have a free trial?
 
 WeLoveJoe (Joe) states a 7-day free trial, and its plans then start at $69 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
@@ -60,7 +64,7 @@ WeLoveJoe (Joe) names one trade on its own pages: home service businesses. It al
 
 ### What are the alternatives to WeLoveJoe (Joe)?
 
-250 other AI receptionists and answering services serve the same trades or any small business. WeLoveJoe (Joe) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+251 other AI receptionists and answering services serve the same trades or any small business. WeLoveJoe (Joe) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -38,7 +38,7 @@ OnBrand24 names 5 trades on its own pages: medical practices, auto repair shops,
 
 ### What are the alternatives to OnBrand24?
 
-282 other AI receptionists and answering services serve the same trades or any small business. OnBrand24 alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+283 other AI receptionists and answering services serve the same trades or any small business. OnBrand24 alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

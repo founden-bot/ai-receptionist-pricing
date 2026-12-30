@@ -38,7 +38,7 @@ Southwest Answering Service names 7 trades on its own pages: dental offices, med
 
 ### What are the alternatives to Southwest Answering Service?
 
-308 other AI receptionists and answering services serve the same trades or any small business. Southwest Answering Service alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+309 other AI receptionists and answering services serve the same trades or any small business. Southwest Answering Service alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

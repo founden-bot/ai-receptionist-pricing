@@ -42,7 +42,7 @@ Zoom AI Receptionist is an AI from phone system maker Zoom that answers, books a
 
 ### Does Zoom Phone have an AI receptionist?
 
-Yes: Zoom AI Receptionist. It greets callers, answers questions, books appointments and routes calls. The version for other phone systems is marked coming soon. Price: $0.30 a minute on top of a Zoom Phone plan. [The same answer for 151 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Zoom AI Receptionist. It greets callers, answers questions, books appointments and routes calls. The version for other phone systems is marked coming soon. Price: $0.30 a minute on top of a Zoom Phone plan. [The same answer for 189 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does Zoom AI Receptionist cost a year?
 
@@ -58,7 +58,7 @@ It has 4.6 of 5 from 2,708 reviews on G2 (Dec 30, 2026). They are about all of Z
 
 ### Is Zoom AI Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Zoom AI Receptionist that costs least at that volume comes to $288 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 8 cost less (the lowest, GlobCall, $99) and 6 cost more. Across every kind of product for the same trades, 80 of 135 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Zoom AI Receptionist](https://aireceptionists.cc/receptionists/zoom-ai-receptionist/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Zoom AI Receptionist that costs least at that volume comes to $288 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 8 cost less (the lowest, GlobCall, $99) and 6 cost more. Across every kind of product for the same trades, 81 of 136 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Zoom AI Receptionist](https://aireceptionists.cc/receptionists/zoom-ai-receptionist/alternatives).
 
 ### Is Zoom AI Receptionist or AgentZap cheaper?
 
@@ -94,7 +94,7 @@ Zoom AI Receptionist names 2 trades on its own pages: hotels and inns and financ
 
 ### What are the alternatives to Zoom AI Receptionist?
 
-232 other AI receptionists and answering services serve the same trades or any small business. Zoom AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+233 other AI receptionists and answering services serve the same trades or any small business. Zoom AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

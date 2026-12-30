@@ -62,7 +62,7 @@ To cancel, write to them at least one full month before you want to stop. Fees p
 
 ### Is Answering Service Care cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Answering Service Care that costs least at that volume comes to $585 a month on its published prices. Of the 9 other AI + human receptionist services that serve any small business whose prices can be worked out at that volume, 5 cost less (the lowest, ReceptionHQ, $270) and 4 cost more. Across every kind of product for the same trades, 113 of 133 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Answering Service Care](https://aireceptionists.cc/receptionists/answering-service-care/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Answering Service Care that costs least at that volume comes to $585 a month on its published prices. Of the 9 other AI + human receptionist services that serve any small business whose prices can be worked out at that volume, 5 cost less (the lowest, ReceptionHQ, $270) and 4 cost more. Across every kind of product for the same trades, 114 of 134 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Answering Service Care](https://aireceptionists.cc/receptionists/answering-service-care/alternatives).
 
 ### Is Answering Service Care or Abby Connect cheaper?
 
@@ -98,7 +98,7 @@ Answering Service Care sells to any small business and names no trade in particu
 
 ### What are the alternatives to Answering Service Care?
 
-223 other AI receptionists and answering services serve the same trades or any small business. Answering Service Care alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+224 other AI receptionists and answering services serve the same trades or any small business. Answering Service Care alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

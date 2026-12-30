@@ -50,13 +50,17 @@ AI Recepts is an AI receptionist for small businesses such as dentists, law firm
 
 AI Recepts' lowest published plan, Starter, is $69 a month, or $828 a year. For 300 calls a month of 3 minutes each, Starter costs $219 a month, or $2,628 for twelve months at the same usage. Prices from airecepts.com, read Dec 30, 2026. Renewal prices can change.
 
+### Is AI Recepts legit, and is it any good?
+
+We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call. You can try it for 7 days before you pay.
+
 ### Has AI Recepts raised its prices?
 
 No, it got cheaper. Its lowest price was $100 a month (150 minutes) on Jul 14, 2026 and is $69 a month (150 minutes) today. A month of 300 calls of three minutes came to $250 then and comes to $219 now. A page that says AI Recepts starts at $100 gives an earlier price, last seen on its own page on Jul 14, 2026. From dated copies of airecepts.com/pricing in the Common Crawl web archive and its prices as we read them on Dec 30, 2026. [Every AI receptionist's price changes](https://aireceptionists.cc/price-changes).
 
 ### Is AI Recepts cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of AI Recepts that costs least at that volume comes to $219 a month on its published prices. Of the 107 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 51 cost less (the lowest, Caddy, $19.99) and 56 cost more. Across every kind of product for the same trades, 72 of 166 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AI Recepts](https://aireceptionists.cc/receptionists/ai-recepts/alternatives).
+At 300 calls a month of about 3 minutes, the plan of AI Recepts that costs least at that volume comes to $219 a month on its published prices. Of the 108 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 52 cost less (the lowest, Caddy, $19.99) and 56 cost more. Across every kind of product for the same trades, 73 of 167 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AI Recepts](https://aireceptionists.cc/receptionists/ai-recepts/alternatives).
 
 ### Is AI Recepts or Ask Benny cheaper?
 
@@ -88,7 +92,7 @@ AI Recepts names 9 trades on its own pages: dental offices, medical practices, H
 
 ### What are the alternatives to AI Recepts?
 
-343 other AI receptionists and answering services serve the same trades or any small business. AI Recepts alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+344 other AI receptionists and answering services serve the same trades or any small business. AI Recepts alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -56,7 +56,7 @@ Its plans changed. Its $399 plan has not moved. The larger plans above it are go
 
 ### Is TensorLinks AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of TensorLinks AI that costs least at that volume comes to $399 a month on its published prices. Of the 86 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 68 cost less (the lowest, Caddy, $19.99) 2 the same, and 16 cost more. Across every kind of product for the same trades, 101 of 141 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than TensorLinks AI](https://aireceptionists.cc/receptionists/tensorlinks-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of TensorLinks AI that costs least at that volume comes to $399 a month on its published prices. Of the 87 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 69 cost less (the lowest, Caddy, $19.99) 2 the same, and 16 cost more. Across every kind of product for the same trades, 102 of 142 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than TensorLinks AI](https://aireceptionists.cc/receptionists/tensorlinks-ai/alternatives).
 
 ### Is TensorLinks AI or AgentZap cheaper?
 
@@ -88,7 +88,7 @@ TensorLinks AI names one trade on its own pages: dental offices.
 
 ### What are the alternatives to TensorLinks AI?
 
-257 other AI receptionists and answering services serve the same trades. TensorLinks AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+258 other AI receptionists and answering services serve the same trades. TensorLinks AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

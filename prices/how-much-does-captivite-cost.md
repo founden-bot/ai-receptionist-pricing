@@ -57,7 +57,7 @@ It is based in New York, NY, US. We looked on Dec 30, 2026 and found fewer than 
 
 ### Is Captivite cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Captivite that costs least at that volume comes to $339 a month on its published prices. Of the 100 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 71 cost less (the lowest, Caddy, $19.99) and 29 cost more. Across every kind of product for the same trades, 104 of 163 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Captivite](https://aireceptionists.cc/receptionists/captivite/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Captivite that costs least at that volume comes to $339 a month on its published prices. Of the 101 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 72 cost less (the lowest, Caddy, $19.99) and 29 cost more. Across every kind of product for the same trades, 105 of 164 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Captivite](https://aireceptionists.cc/receptionists/captivite/alternatives).
 
 ### Is Captivite or AgentZap cheaper?
 
@@ -89,7 +89,7 @@ Captivite names 11 trades on its own pages: HVAC contractors, plumbers, home ser
 
 ### What are the alternatives to Captivite?
 
-305 other AI receptionists and answering services serve the same trades or any small business. Captivite alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+306 other AI receptionists and answering services serve the same trades or any small business. Captivite alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

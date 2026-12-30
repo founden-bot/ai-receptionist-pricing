@@ -42,7 +42,7 @@ Savvy Agents names one trade on its own pages: dental offices.
 
 ### What are the alternatives to Savvy Agents?
 
-257 other AI receptionists and answering services serve the same trades. Savvy Agents alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+258 other AI receptionists and answering services serve the same trades. Savvy Agents alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

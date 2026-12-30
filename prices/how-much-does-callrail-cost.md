@@ -46,7 +46,7 @@ CallRail Voice Assist is call tracking company CallRail's AI that answers calls 
 
 ### Does CallRail have an AI receptionist?
 
-Yes: Voice Assist. Voice Assist answers calls and texts, books appointments and takes down leads beside CallRail's call tracking. Price: from $95 a month, plus Lead Tracking from $55. After 50 calls, $1 a call. [The same answer for 151 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: Voice Assist. Voice Assist answers calls and texts, books appointments and takes down leads beside CallRail's call tracking. Price: from $95 a month, plus Lead Tracking from $55. After 50 calls, $1 a call. [The same answer for 189 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### How much does CallRail Voice Assist cost a year?
 
@@ -66,7 +66,7 @@ No. The lowest price of Voice Assist is $95 a month (50 calls), as on 4 dated co
 
 ### Is CallRail Voice Assist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of CallRail Voice Assist that costs least at that volume comes to $345 a month on its published prices. Of the 91 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 65 cost less (the lowest, Caddy, $19.99) and 26 cost more. Across every kind of product for the same trades, 98 of 150 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail/alternatives).
+At 300 calls a month of about 3 minutes, the plan of CallRail Voice Assist that costs least at that volume comes to $345 a month on its published prices. Of the 92 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 66 cost less (the lowest, Caddy, $19.99) and 26 cost more. Across every kind of product for the same trades, 99 of 151 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail/alternatives).
 
 ### Is CallRail Voice Assist or AgentZap cheaper?
 
@@ -78,7 +78,7 @@ At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month agains
 
 ### Does CallRail Voice Assist have a promo code or discount?
 
-We found no promo code. Its own page has an offer now, no code needed: $75 a month instead of $95. CallRail Voice Assist lists a 14-day free trial. Every account starts with a 14-day free trial. We don’t require a credit card to get started, and we won’t bill you until your trial is over. (voiceassist.callrail.com, checked Dec 25, 2026). [CallRail Voice Assist promo code and 14-day free trial](https://aireceptionists.cc/receptionists/callrail/promo-code).
+We found no promo code. Its own page has an offer now, no code needed: $75 a month instead of $95. CallRail Voice Assist lists a 14-day free trial. Every account starts with a 14-day free trial. We don’t require a credit card to get started, and we won’t bill you until your trial is over. (voiceassist.callrail.com, checked Dec 30, 2026). [CallRail Voice Assist promo code and 14-day free trial](https://aireceptionists.cc/receptionists/callrail/promo-code).
 
 ### Does CallRail Voice Assist have a free trial?
 
@@ -106,7 +106,7 @@ CallRail Voice Assist names 3 trades on its own pages: medical practices, home s
 
 ### What are the alternatives to CallRail Voice Assist?
 
-294 other AI receptionists and answering services serve the same trades or any small business. CallRail Voice Assist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+295 other AI receptionists and answering services serve the same trades or any small business. CallRail Voice Assist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

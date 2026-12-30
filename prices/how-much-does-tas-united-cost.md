@@ -26,7 +26,11 @@ TAS United answers calls around the clock with live agents and AI, mainly for he
 
 ### Is TAS United legit, and is it any good?
 
-The company's United States headquarters are in the state of Texas. It is based in Lubbock, TX, US. We hold no customer reviews of it, so ask it for two customers in your own trade you can call.
+The company's United States headquarters are in the state of Texas. It has 3.4 of 5 from 20 Birdeye reviews.
+
+### What do customers say about TAS United?
+
+It has 3.4 of 5 from 20 reviews on Birdeye (Dec 30, 2026).
 
 ### Does TAS United have a free trial?
 
@@ -42,7 +46,7 @@ TAS United names 3 trades on its own pages: medical practices, therapists and co
 
 ### What are the alternatives to TAS United?
 
-264 other AI receptionists and answering services serve the same trades or any small business. TAS United alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+265 other AI receptionists and answering services serve the same trades or any small business. TAS United alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

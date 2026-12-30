@@ -58,7 +58,7 @@ It is based in Sioux Falls, SD, US. We looked on Dec 30, 2026 and found fewer th
 
 ### Is SpeechSage cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of SpeechSage that costs least at that volume comes to $111 a month on its published prices. Of the 101 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 11 cost less (the lowest, Caddy, $19.99) and 90 cost more. Across every kind of product for the same trades, 17 of 160 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than SpeechSage](https://aireceptionists.cc/receptionists/speechsage/alternatives).
+At 300 calls a month of about 3 minutes, the plan of SpeechSage that costs least at that volume comes to $111 a month on its published prices. Of the 102 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 12 cost less (the lowest, Caddy, $19.99) and 90 cost more. Across every kind of product for the same trades, 18 of 161 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than SpeechSage](https://aireceptionists.cc/receptionists/speechsage/alternatives).
 
 ### Is SpeechSage or Ask Benny cheaper?
 
@@ -90,7 +90,7 @@ SpeechSage names 10 trades on its own pages: dental offices, medical practices, 
 
 ### What are the alternatives to SpeechSage?
 
-325 other AI receptionists and answering services serve the same trades or any small business. SpeechSage alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+326 other AI receptionists and answering services serve the same trades or any small business. SpeechSage alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

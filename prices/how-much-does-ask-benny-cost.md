@@ -54,7 +54,7 @@ It is based in Toronto, Canada. We looked on Dec 30, 2026 and found fewer than t
 
 ### Is Ask Benny cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Ask Benny that costs least at that volume comes to $160 a month on its published prices. Of the 118 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 30 cost less (the lowest, Caddy, $19.99) and 88 cost more. Across every kind of product for the same trades, 45 of 181 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Ask Benny](https://aireceptionists.cc/receptionists/ask-benny/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Ask Benny that costs least at that volume comes to $160 a month on its published prices. Of the 119 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 31 cost less (the lowest, Caddy, $19.99) and 88 cost more. Across every kind of product for the same trades, 46 of 182 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Ask Benny](https://aireceptionists.cc/receptionists/ask-benny/alternatives).
 
 ### Is Ask Benny or Frontivo.io cheaper?
 
@@ -86,7 +86,7 @@ Ask Benny names 46 trades on its own pages: dental offices, medical practices, m
 
 ### What are the alternatives to Ask Benny?
 
-375 other AI receptionists and answering services serve the same trades or any small business. Ask Benny alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+376 other AI receptionists and answering services serve the same trades or any small business. Ask Benny alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

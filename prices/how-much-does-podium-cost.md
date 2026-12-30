@@ -22,7 +22,7 @@ Podium is messaging software for local businesses whose AI answers and books by 
 
 ### Does Podium have an AI receptionist?
 
-Yes: AI Employee. It answers and books by phone, text and chat for local businesses. Price: quoted by its sales team, as an add-on to any plan. [The same answer for 151 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
+Yes: AI Employee. It answers and books by phone, text and chat for local businesses. Price: quoted by its sales team, as an add-on to any plan. [The same answer for 189 phone systems and apps](https://aireceptionists.cc/does-it-have-an-ai-receptionist).
 
 ### Is Podium legit, and is it any good?
 
@@ -58,7 +58,7 @@ Podium names 5 trades on its own pages: dental offices, medical practices, med s
 
 ### What are the alternatives to Podium?
 
-312 other AI receptionists and answering services serve the same trades or any small business. Podium alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+313 other AI receptionists and answering services serve the same trades or any small business. Podium alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

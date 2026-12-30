@@ -20,6 +20,10 @@ What 300 calls a month cost at Gabbi cannot be worked out from its pages. The 5 
 
 Gabbi is an AI receptionist that answers calls and texts and takes in new clients for law firms. Meet Gabbi is a voice AI receptionist and client-intake system built for law firms. It answers calls and texts, qualifies potential clients, captures case details in real time and can sync with case management software. It is sold to law firms through a demo.
 
+### Is Gabbi legit, and is it any good?
+
+We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot, G2, Capterra, Clutch or another review website. Ask it for two customers in your own trade you can call.
+
 ### Does Gabbi have a free trial?
 
 The pages of Gabbi we read do not mention a free trial; it sells through a demo or a quote. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
@@ -34,7 +38,7 @@ Gabbi names one trade on its own pages: law firms.
 
 ### What are the alternatives to Gabbi?
 
-242 other AI receptionists and answering services serve the same trades. Gabbi alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+243 other AI receptionists and answering services serve the same trades. Gabbi alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

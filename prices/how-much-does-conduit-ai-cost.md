@@ -1,6 +1,6 @@
 # How much does Conduit AI cost? What it publishes, and who shows a price (December 2026)
 
-**Short answer.** Conduit AI is an AI receptionist. Ask the vendor for a quote at your call volume. Billed on top: Priced for each room or rental: from $18, $30 or $48 a month a unit, with lower rates past 50 listings. Read on conduit.ai, Dec 27, 2026.
+**Short answer.** Conduit AI is an AI receptionist. It publishes no price. Plans start at $18, $30 or $48 a month per rental unit. The $18 plan already has voice AI for calls in and out. Overwatch, a team that answers around the clock, is priced on request. Billed on top: Priced for each room or rental: from $18, $30 or $48 a month a unit, with lower rates past 50 listings. Read on conduit.ai, Dec 27, 2026.
 
 ## Every plan
 
@@ -57,7 +57,7 @@ Conduit AI names 2 trades on its own pages: hotels and inns and property manager
 
 ### What are the alternatives to Conduit AI?
 
-241 other AI receptionists and answering services serve the same trades. Conduit AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+242 other AI receptionists and answering services serve the same trades. Conduit AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

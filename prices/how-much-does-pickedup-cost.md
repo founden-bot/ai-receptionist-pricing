@@ -50,7 +50,7 @@ PickedUp names 10 trades on its own pages: dental offices, plumbers, electrician
 
 ### What are the alternatives to PickedUp?
 
-321 other AI receptionists and answering services serve the same trades or any small business. PickedUp alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+322 other AI receptionists and answering services serve the same trades or any small business. PickedUp alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 
