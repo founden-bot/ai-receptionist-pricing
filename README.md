@@ -4,6 +4,25 @@ What 386 AI receptionists and answering services charge, which trades they serve
 
 With an AI receptionist, 300 calls of about 3 minutes cost from $20 a month (Caddy), and the middle of 149 published bills is $250.
 
+## Jan 2-15, 2027 Quick-Start Buyer Tables (Verified Dec 30, 2026)
+
+| Buyer setup need | Verified live page |
+|---|---|
+| **39 AI receptionist & phone trials with NO credit card** (plus which include a live test phone number) | [Compare no-card trials ->](https://aireceptionists.cc/free-trial/no-credit-card?utm_source=github&utm_medium=readme&utm_campaign=jan2_switch_2027) |
+| **Bilingual English + Spanish free trials without a card** | [English guide](https://aireceptionists.cc/free-trial/bilingual?utm_source=github&utm_medium=readme&utm_campaign=jan2_switch_2027) · [Guia en espanol](https://aireceptionists.cc/es/recepcionista-ia-gratis?utm_source=github&utm_medium=readme&utm_campaign=jan2_switch_2027) |
+| **Dental offices & MedSpas (HIPAA BAA + 100/300-call bills)** | [Dental offices](https://aireceptionists.cc/for/dental-offices?utm_source=github&utm_medium=readme&utm_campaign=jan2_switch_2027) · [Med spas](https://aireceptionists.cc/for/med-spas?utm_source=github&utm_medium=readme&utm_campaign=jan2_switch_2027) |
+| **HVAC & plumbing 24/7 after-hours dispatch** | [HVAC answering](https://aireceptionists.cc/for/hvac?utm_source=github&utm_medium=readme&utm_campaign=jan2_switch_2027) · [Plumbers](https://aireceptionists.cc/for/plumbers?utm_source=github&utm_medium=readme&utm_campaign=jan2_switch_2027) |
+| **Law firm 24/7 client intake & Clio/Lawmatics pricing** | [Law firms](https://aireceptionists.cc/for/law-firms?utm_source=github&utm_medium=readme&utm_campaign=jan2_switch_2027) |
+| **Verified New Year 2027 promo codes, free months & trials** | [2027 Deals page](https://aireceptionists.cc/deals?utm_source=github&utm_medium=readme&utm_campaign=jan2_switch_2027) |
+
+### Visual 2027 Comparison Cheat Sheets (CC BY 4.0)
+
+- [39 AI Receptionist Free Trials Without a Credit Card (PNG)](charts/2027-no-credit-card-ai-receptionist-trials.png)
+- [Dental & MedSpa AI Receptionists: 2027 Monthly Bills & HIPAA (PNG)](charts/2027-dental-medspa-ai-receptionist-pricing.png)
+- [HVAC & Plumbing Answering Service Cost Comparison (PNG)](charts/2027-hvac-plumbing-answering-costs.png)
+- [Law Firm 24/7 AI Receptionist Pricing Comparison (PNG)](charts/2027-law-firm-ai-receptionist-pricing.png)
+- [Bilingual English & Spanish AI Receptionists (PNG)](charts/2027-bilingual-spanish-english-ai-receptionists.png)
+
 ## Find yours
 
 | Your question | Where it is answered |
