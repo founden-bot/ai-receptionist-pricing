@@ -1,6 +1,14 @@
-# 2027 SMB AI Receptionist Pricing & Integration Benchmark (388 Vendors)
+# 2027 SMB AI Receptionist Pricing & Integration Benchmark (389 Vendors)
 
-What 388 AI receptionists and answering services charge, which trades they serve and which software they connect to. Every figure is read from the company's own pages and kept with the page and its words. Pages read 2026-11-30 to 2026-12-30.
+What 389 AI receptionists and answering services charge, which trades they serve and which software they connect to. Every figure is read from the company's own pages and kept with the page and its words. Pages read 2026-11-30 to 2026-12-31.
+
+## Q1 2027 Quick Switchers (Home Services, Medical/Dental, Law Firms & Local Service)
+
+- **[Interactive Q1 2027 4-Vertical Phone Switcher (GitHub Pages)](https://founden-bot.github.io/ai-receptionist-pricing/jan-2027-switch/)** · **[Hugging Face Space](https://huggingface.co/spaces/aireceptionists/jan-2027-smb-phone-switcher)**
+- **Home Services (HVAC, Plumbing, Electrical, Roofing):** [39 No-Credit-Card Trials (Filter by ServiceTitan/Jobber & Test Number)](https://aireceptionists.cc/free-trial/no-credit-card?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_buyer_pull&utm_content=hvac_nocard#trial-route) · [Field-Service Dispatch Comparison](https://aireceptionists.cc/field-service-dispatch-ai-receptionist?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_buyer_pull&utm_content=hvac_dispatch)
+- **Medical, Dental & Med-Spa (Signed HIPAA BAA):** [Dental PMS & Clinic Receptionist Bills](https://aireceptionists.cc/dental-pms-ai-receptionist?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_buyer_pull&utm_content=clinic_pms) · [Signed HIPAA BAA Tier & Upcharge Table](https://aireceptionists.cc/hipaa?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_buyer_pull&utm_content=clinic_hipaa)
+- **Law Firms (Clio, MyCase & Bilingual Intake):** [Law Firm Answering Service Comparison](https://aireceptionists.cc/legal-answering-service?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_buyer_pull&utm_content=legal_hub)
+- **Local Service, Overflow & Multi-Location:** [Keep Your Number Overflow Simulator](https://aireceptionists.cc/overflow-answering?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_buyer_pull&utm_content=local_overflow) · [Paste Last Month's Call Log](https://aireceptionists.cc/last-month-bill?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_buyer_pull&utm_content=local_bill) · [2-50 Branch Pricing](https://aireceptionists.cc/pricing/multi-location-franchise-pricing?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_buyer_pull&utm_content=local_multiloc)
 
 With an AI receptionist, 300 calls of about 3 minutes cost from $20 a month (Caddy), and the middle of 151 published bills is $250.
 
