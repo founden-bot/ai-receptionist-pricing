@@ -62,7 +62,7 @@ Adit names 3 trades on its own pages: dental offices, chiropractors and optometr
 
 ### What are the alternatives to Adit?
 
-264 other AI receptionists and answering services serve the same trades. Adit alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+265 other AI receptionists and answering services serve the same trades. Adit alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

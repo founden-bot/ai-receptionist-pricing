@@ -1,6 +1,6 @@
 # Best AI receptionist for restaurants: real monthly bills compared (December 2026)
 
-**Short answer.** 80 AI receptionists and answering services say on their own pages that they serve restaurants. For 300 calls a month, the lowest bills are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99). If your bookings live in OpenTable, start with the ones that connect to it directly: [Loman AI](https://aireceptionists.cc/receptionists/loman-ai) ($199), [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200) and [Yelp Host](https://aireceptionists.cc/receptionists/yelp-host) ($249). If a caller must be able to reach a person outside your team, look at [Ambs Call Center](https://aireceptionists.cc/receptionists/ambs-call-center) ($638), [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) ($1,161) and [Posh Virtual Receptionists](https://aireceptionists.cc/receptionists/posh) ($1,755). On our identical test call, VoiceFleet scored 95, CallSphere scored 75 and Call Agent AI scored 66 of 100.
+**Short answer.** 82 AI receptionists and answering services say on their own pages that they serve restaurants. For 300 calls a month, the lowest bills are [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99). If your bookings live in OpenTable, start with the ones that connect to it directly: [Loman AI](https://aireceptionists.cc/receptionists/loman-ai) ($199), [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200) and [Yelp Host](https://aireceptionists.cc/receptionists/yelp-host) ($249). If a caller must be able to reach a person outside your team, look at [Ambs Call Center](https://aireceptionists.cc/receptionists/ambs-call-center) ($638), [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) ($1,161) and [Posh Virtual Receptionists](https://aireceptionists.cc/receptionists/posh) ($1,755). On our identical test call, VoiceFleet scored 95, CallSphere scored 75 and Call Agent AI scored 66 of 100.
 
 Restaurant calls are reservations, takeout orders and the same questions over and over (hours, parking, the menu), most of them during service when nobody can pick up.
 
@@ -24,7 +24,7 @@ Restaurant calls are reservations, takeout orders and the same questions over an
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $67 | $199 | $399 | Yes | Square |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | $199 | $199 | Yes | OpenTable, Resy, Toast |
 
-35 more have a published price. 30 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/restaurants](https://aireceptionists.cc/for/restaurants).
+37 more have a published price. 30 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/restaurants](https://aireceptionists.cc/for/restaurants).
 
 ## By the software you already use
 

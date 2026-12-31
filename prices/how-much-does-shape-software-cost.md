@@ -38,7 +38,7 @@ Shape names 5 trades on its own pages: med spas, solar installers, mortgage brok
 
 ### What are the alternatives to Shape?
 
-257 other AI receptionists and answering services serve the same trades or any small business. Shape alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+258 other AI receptionists and answering services serve the same trades or any small business. Shape alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

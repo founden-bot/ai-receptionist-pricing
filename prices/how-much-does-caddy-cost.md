@@ -39,7 +39,7 @@ Its app has 4.8 of 5 from 1,652 ratings on Apple's App Store and 4.5 of 5 from 1
 
 ### Is Caddy cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Caddy that costs least at that volume comes to $19.99 a month on its published prices. Of the 87 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 0 cost less and 87 cost more. Across every kind of product for the same trades, 0 of 145 cost less. Each month is worked out from the vendor's own pricing page, with its base plan and overage included.
+At 300 calls a month of about 3 minutes, the plan of Caddy that costs least at that volume comes to $19.99 a month on its published prices. Of the 88 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 0 cost less and 88 cost more. Across every kind of product for the same trades, 0 of 147 cost less. Each month is worked out from the vendor's own pricing page, with its base plan and overage included.
 
 ### Is Caddy or AgentZap cheaper?
 
@@ -67,7 +67,7 @@ Caddy names 2 trades on its own pages: home service businesses and real estate a
 
 ### What are the alternatives to Caddy?
 
-255 other AI receptionists and answering services serve the same trades or any small business. Caddy alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+257 other AI receptionists and answering services serve the same trades or any small business. Caddy alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -49,7 +49,7 @@ Callers says a first agent is built in minutes and usually goes live within one 
 
 ### Is Callers AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Callers AI that costs least at that volume comes to $144 a month on its published prices. Of the 16 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 8 cost less (the lowest, Telnyx AI, $45) 1 the same, and 7 cost more. Across every kind of product for the same trades, 27 of 137 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Callers AI](https://aireceptionists.cc/receptionists/callers-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Callers AI that costs least at that volume comes to $144 a month on its published prices. Of the 16 other build-your-own voice agent platforms that serve the same trades whose prices can be worked out at that volume, 8 cost less (the lowest, Telnyx AI, $45) 1 the same, and 7 cost more. Across every kind of product for the same trades, 27 of 138 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Callers AI](https://aireceptionists.cc/receptionists/callers-ai/alternatives).
 
 ### Is Callers AI or Bland AI cheaper?
 
@@ -73,7 +73,7 @@ Callers AI names one trade on its own pages: insurance agencies. It also sells t
 
 ### What are the alternatives to Callers AI?
 
-230 other AI receptionists and answering services serve the same trades or any small business. Callers AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+231 other AI receptionists and answering services serve the same trades or any small business. Callers AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

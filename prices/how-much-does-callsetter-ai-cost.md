@@ -62,7 +62,7 @@ Its plans changed. The one-time setup fee of $997 is gone, and the plan holds fe
 
 ### Is CallSetter AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of CallSetter AI that costs least at that volume comes to $587 a month on its published prices. Of the 114 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 104 cost less (the lowest, Caddy, $19.99) and 10 cost more. Across every kind of product for the same trades, 150 of 176 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CallSetter AI](https://aireceptionists.cc/receptionists/callsetter-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of CallSetter AI that costs least at that volume comes to $587 a month on its published prices. Of the 115 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 105 cost less (the lowest, Caddy, $19.99) and 10 cost more. Across every kind of product for the same trades, 152 of 178 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CallSetter AI](https://aireceptionists.cc/receptionists/callsetter-ai/alternatives).
 
 ### Is CallSetter AI or Marlie AI cheaper?
 
@@ -94,7 +94,7 @@ CallSetter AI names 33 trades on its own pages: dental offices, medical practice
 
 ### What are the alternatives to CallSetter AI?
 
-364 other AI receptionists and answering services serve the same trades or any small business. CallSetter AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+366 other AI receptionists and answering services serve the same trades or any small business. CallSetter AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

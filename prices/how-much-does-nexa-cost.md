@@ -60,7 +60,7 @@ Nexa Receptionists names 20 trades on its own pages: dental offices, medical pra
 
 ### What are the alternatives to Nexa Receptionists?
 
-360 other AI receptionists and answering services serve the same trades or any small business. Nexa Receptionists alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+362 other AI receptionists and answering services serve the same trades or any small business. Nexa Receptionists alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

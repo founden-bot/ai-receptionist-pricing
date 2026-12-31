@@ -63,7 +63,7 @@ Yes. Its lowest price was $79 a month (250 minutes) on Sep 17, 2026 and is $149 
 
 ### Is Callbook cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Callbook that costs least at that volume comes to $359 a month on its published prices. Of the 99 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 72 cost less (the lowest, Caddy, $19.99) 1 the same, and 26 cost more. Across every kind of product for the same trades, 108 of 160 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Callbook](https://aireceptionists.cc/receptionists/callbook/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Callbook that costs least at that volume comes to $359 a month on its published prices. Of the 100 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 72 cost less (the lowest, Caddy, $19.99) 1 the same, and 27 cost more. Across every kind of product for the same trades, 109 of 162 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Callbook](https://aireceptionists.cc/receptionists/callbook/alternatives).
 
 ### Is Callbook or Frontivo.io cheaper?
 
@@ -99,7 +99,7 @@ Callbook names 22 trades on its own pages: medical practices, HVAC contractors, 
 
 ### What are the alternatives to Callbook?
 
-309 other AI receptionists and answering services serve the same trades. Callbook alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+311 other AI receptionists and answering services serve the same trades. Callbook alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

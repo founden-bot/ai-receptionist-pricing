@@ -48,7 +48,7 @@ It is based in Toronto, Ontario, Canada. We looked on Dec 30, 2026 and found few
 
 ### Is Dialbox cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Dialbox that costs least at that volume comes to $416.42 a month on its published prices. Of the 95 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 80 cost less (the lowest, Caddy, $19.99) and 15 cost more. Across every kind of product for the same trades, 115 of 154 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Dialbox](https://aireceptionists.cc/receptionists/dialbox/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Dialbox that costs least at that volume comes to $416.42 a month on its published prices. Of the 96 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 81 cost less (the lowest, Caddy, $19.99) and 15 cost more. Across every kind of product for the same trades, 118 of 157 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Dialbox](https://aireceptionists.cc/receptionists/dialbox/alternatives).
 
 ### Is Dialbox or AgentZap cheaper?
 
@@ -76,7 +76,7 @@ Dialbox names 4 trades on its own pages: medical practices, plumbers, law firms 
 
 ### What are the alternatives to Dialbox?
 
-310 other AI receptionists and answering services serve the same trades or any small business. Dialbox alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+314 other AI receptionists and answering services serve the same trades or any small business. Dialbox alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

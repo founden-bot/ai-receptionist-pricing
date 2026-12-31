@@ -28,10 +28,10 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar, Microsoft Outlook |
-| [SpeechSage](https://aireceptionists.cc/receptionists/speechsage) | $111 | Google Calendar, Microsoft Outlook |
 | [Zeeg](https://aireceptionists.cc/receptionists/zeeg) | $157 | Google Calendar, Microsoft Outlook |
-| [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | Google Calendar, Microsoft Outlook |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Google Calendar, Microsoft Outlook |
+| [NuTalk](https://aireceptionists.cc/receptionists/nutalk) | $215 | Google Calendar, Microsoft Outlook |
+| [Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute) | $256 | Google Calendar, Microsoft Outlook |
 
 ## More about Phone.com AI Receptionist
 
@@ -61,15 +61,15 @@ You enter your website and it drafts the greeting, hours and common questions. Y
 
 ### Is Phone.com AI Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Phone.com AI Receptionist that costs least at that volume comes to $467.99 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 14 cost less (the lowest, GlobCall, $99) and 0 cost more. Across every kind of product for the same trades, 113 of 142 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Phone.com AI Receptionist](https://aireceptionists.cc/receptionists/phone-com/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Phone.com AI Receptionist that costs least at that volume comes to $467.99 a month on its published prices. Of the 15 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 15 cost less (the lowest, GlobCall, $99) and 0 cost more. Across every kind of product for the same trades, 118 of 149 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Phone.com AI Receptionist](https://aireceptionists.cc/receptionists/phone-com/alternatives).
 
-### Is Phone.com AI Receptionist or Aircall AI Receptionist cheaper?
+### Is Phone.com AI Receptionist or Abby Connect cheaper?
 
-At 300 calls a month of about 3 minutes, Aircall AI Receptionist costs less: $250 a month against $467.99 for Phone.com AI Receptionist, on their published prices (read Dec 23, 2026 and Dec 30, 2026). At another volume the order can change. [Aircall AI Receptionist vs Phone.com AI Receptionist, side by side](https://aireceptionists.cc/compare/aircall-vs-phone-com).
+At 300 calls a month of about 3 minutes, Phone.com AI Receptionist costs less: $467.99 a month against $1,348 for Abby Connect, on their published prices (read Dec 23, 2026 and Dec 30, 2026). At another volume the order can change. [Abby Connect vs Phone.com AI Receptionist, side by side](https://aireceptionists.cc/compare/abby-connect-vs-phone-com).
 
-### Is Phone.com AI Receptionist or Allo AI Receptionist cheaper?
+### Is Phone.com AI Receptionist or AgentZap cheaper?
 
-At 300 calls a month of about 3 minutes, Allo AI Receptionist costs less: $310 a month against $467.99 for Phone.com AI Receptionist, on their published prices (read Dec 23, 2026 and Dec 29, 2026). At another volume the order can change. [Allo AI Receptionist vs Phone.com AI Receptionist, side by side](https://aireceptionists.cc/compare/allo-vs-phone-com).
+At 300 calls a month of about 3 minutes, Phone.com AI Receptionist costs less: $467.99 a month against $632.50 for AgentZap, on their published prices (read Dec 23, 2026 and Dec 30, 2026). At another volume the order can change. [AgentZap vs Phone.com AI Receptionist, side by side](https://aireceptionists.cc/compare/agentzap-vs-phone-com).
 
 ### Does Phone.com AI Receptionist have a promo code or discount?
 
@@ -89,11 +89,11 @@ Phone.com AI Receptionist says it connects to Google Calendar, Microsoft Outlook
 
 ### What kinds of business is Phone.com AI Receptionist for?
 
-Phone.com AI Receptionist names one trade on its own pages: medical practices. It also sells to any small business.
+Phone.com AI Receptionist names 4 trades on its own pages: medical practices, law firms, real estate agents and property managers. It also sells to any small business.
 
 ### What are the alternatives to Phone.com AI Receptionist?
 
-264 other AI receptionists and answering services serve the same trades or any small business. Phone.com AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+288 other AI receptionists and answering services serve the same trades or any small business. Phone.com AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

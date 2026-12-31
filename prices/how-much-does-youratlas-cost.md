@@ -57,7 +57,7 @@ The Atlas team sets it up and connects it to your tools, so you need no develope
 
 ### Is YourAtlas (Atlas) cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of YourAtlas (Atlas) that costs least at that volume comes to $499 a month on its published prices. Of the 84 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 77 cost less (the lowest, Caddy, $19.99) and 7 cost more. Across every kind of product for the same trades, 116 of 142 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than YourAtlas (Atlas)](https://aireceptionists.cc/receptionists/youratlas/alternatives).
+At 300 calls a month of about 3 minutes, the plan of YourAtlas (Atlas) that costs least at that volume comes to $499 a month on its published prices. Of the 85 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 78 cost less (the lowest, Caddy, $19.99) and 7 cost more. Across every kind of product for the same trades, 118 of 144 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than YourAtlas (Atlas)](https://aireceptionists.cc/receptionists/youratlas/alternatives).
 
 ### Is YourAtlas (Atlas) or AgentZap cheaper?
 
@@ -89,7 +89,7 @@ YourAtlas (Atlas) names one trade on its own pages: home service businesses. It 
 
 ### What are the alternatives to YourAtlas (Atlas)?
 
-251 other AI receptionists and answering services serve the same trades or any small business. YourAtlas (Atlas) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+253 other AI receptionists and answering services serve the same trades or any small business. YourAtlas (Atlas) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

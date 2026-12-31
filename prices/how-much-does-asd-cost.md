@@ -38,7 +38,7 @@ ASD Answering Service for Directors names one trade on its own pages: funeral ho
 
 ### What are the alternatives to ASD Answering Service for Directors?
 
-226 other AI receptionists and answering services serve the same trades. ASD Answering Service for Directors alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+227 other AI receptionists and answering services serve the same trades. ASD Answering Service for Directors alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

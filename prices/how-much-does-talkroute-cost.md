@@ -69,7 +69,7 @@ It has 4.3 of 5 from 30 reviews on Capterra and 4.2 of 5 from 11 reviews on Trus
 
 ### Is Talkroute AI Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Talkroute AI Receptionist that costs least at that volume comes to $255.50 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 7 cost less (the lowest, GlobCall, $99) and 7 cost more. Across every kind of product for the same trades, 87 of 173 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Talkroute AI Receptionist that costs least at that volume comes to $255.50 a month on its published prices. Of the 15 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 8 cost less (the lowest, GlobCall, $99) and 7 cost more. Across every kind of product for the same trades, 88 of 175 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute/alternatives).
 
 ### Is Talkroute AI Receptionist or Frontivo.io cheaper?
 
@@ -101,7 +101,7 @@ Talkroute AI Receptionist names 26 trades on its own pages: medical practices, H
 
 ### What are the alternatives to Talkroute AI Receptionist?
 
-354 other AI receptionists and answering services serve the same trades or any small business. Talkroute AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+356 other AI receptionists and answering services serve the same trades or any small business. Talkroute AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

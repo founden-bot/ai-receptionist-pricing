@@ -1,17 +1,17 @@
 # What does an AI receptionist cost an insurance agency? (December 2026)
 
-An AI receptionist costs an insurance agency from $39 a month (RingReady) for 300 calls of about 3 minutes, and the middle of 41 published bills is $256. For 100 calls it starts at $30 (SkipCalls) and for 500 and 1,000 calls at $39 (RingReady). For 300 calls on a plan that connects directly to HawkSoft it starts at $264 (My AI Front Desk), to EZLynx at $199 (Marlie AI) and to Applied Epic at $264 (My AI Front Desk). A plan that also books, puts urgent calls through and texts the caller starts at $50 (SkipCalls).
+An AI receptionist costs an insurance agency from $39 a month (RingReady) for 300 calls of about 3 minutes, and the middle of 42 published bills is $260. For 100 calls it starts at $30 (SkipCalls) and for 500 and 1,000 calls at $39 (RingReady). For 300 calls on a plan that connects directly to HawkSoft it starts at $264 (My AI Front Desk), to EZLynx at $199 (Marlie AI) and to Applied Epic at $264 (My AI Front Desk). A plan that also books, puts urgent calls through and texts the caller starts at $50 (SkipCalls).
 
 ## By number of calls
 
 | Calls a month | Lowest bill | At | Middle bill | Bills published |
 | ---: | ---: | --- | ---: | ---: |
-| 100 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $120 | 42 |
-| 200 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $199 | 42 |
-| 300 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $256 | 41 |
-| 500 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $299 | 37 |
-| 1,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $531 | 34 |
-| 2,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $1,199 | 32 |
+| 100 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $119 | 43 |
+| 200 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $199 | 43 |
+| 300 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $260 | 42 |
+| 500 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $324 | 38 |
+| 1,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $553 | 35 |
+| 2,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $1,279 | 33 |
 
 A plan marked * prints no number of calls it stops at; its terms may still limit unusual use.
 
@@ -19,12 +19,12 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 
 | The plan | Lowest at 300 calls | Lowest at 1,000 calls | To choose from |
 | --- | --- | --- | ---: |
-| Books the appointment | $40 (Clara) | $40 (Clara) | 39 |
-| Puts urgent calls through to you | $50 (SkipCalls) | $70 (Clara) | 38 |
-| Texts the caller | $39 (RingReady) | $39 (RingReady) | 39 |
-| All three on one plan | $50 (SkipCalls) | $70 (Clara) | 35 |
+| Books the appointment | $40 (Clara) | $40 (Clara) | 40 |
+| Puts urgent calls through to you | $50 (SkipCalls) | $70 (Clara) | 39 |
+| Texts the caller | $39 (RingReady) | $39 (RingReady) | 40 |
+| All three on one plan | $50 (SkipCalls) | $70 (Clara) | 36 |
 | Answers in Spanish | $40 (Clara) | $40 (Clara) | 26 |
-| Prints how much use is included | $49 (Jodie) | $49 (Jodie) | 37 |
+| Prints how much use is included | $49 (Jodie) | $49 (Jodie) | 38 |
 
 ## The software insurance agencies use
 
@@ -64,6 +64,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [NuTalk](https://aireceptionists.cc/receptionists/nutalk) | $65 | $215 | $299 | $299 |
 | [Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute) | $133 | $256 | $406 | $781 |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $114 | $264 | $414 | $789 |
+| [Zoom AI Receptionist](https://aireceptionists.cc/receptionists/zoom-ai-receptionist) | $108 | $288 | $468 | $918 |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $100 | $298 | $496 | $991 |
 | [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) | $149 | $299 | $499 | $874 |
 | [Hailey](https://aireceptionists.cc/receptionists/hailey) | $199 | $299 | $449 | $824 |
@@ -101,11 +102,11 @@ For the calls you forward. Set your phone to forward only when nobody answers an
 
 **What happens when a month is busier than the plan?**
 
-Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. 8 of the 42 priced here have no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
+Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. 8 of the 43 priced here have no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
 
 **Is an AI receptionist cheaper than an answering service?**
 
-Usually. Where people answer, 300 calls of 3 minutes start at $340 (Answering Specialists) a month across 12 services that do the whole job, against $256 for the middle AI receptionist here. A person is still the better choice where callers are upset or no two conversations are alike.
+Usually. Where people answer, 300 calls of 3 minutes start at $340 (Answering Specialists) a month across 12 services that do the whole job, against $260 for the middle AI receptionist here. A person is still the better choice where callers are upset or no two conversations are alike.
 
 ---
 

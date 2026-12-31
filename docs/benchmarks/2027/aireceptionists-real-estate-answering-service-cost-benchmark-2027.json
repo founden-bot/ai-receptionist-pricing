@@ -15,7 +15,7 @@
     ]
   },
   "phrase": "real estate answering service",
-  "generatedOn": "2026-12-30",
+  "generatedOn": "2026-12-31",
   "readSpan": {
     "first": "2026-11-30",
     "last": "2026-12-30"
@@ -23,23 +23,23 @@
   "minutesPerCall": 3,
   "clinic": false,
   "baaCount": null,
-  "servingCount": 212,
-  "namedCount": 132,
+  "servingCount": 213,
+  "namedCount": 136,
   "groups": [
     {
       "key": "ai",
       "label": "AI receptionists",
       "short": "AI receptionist",
       "basis": "named",
-      "count": 70,
+      "count": 71,
       "servingCount": 119,
-      "namedCount": 70,
+      "namedCount": 71,
       "at": [
         {
           "calls": 100,
-          "priced": 59,
-          "median": 99,
-          "perCall": 0.99,
+          "priced": 60,
+          "median": 106.5,
+          "perCall": 1.07,
           "lowest": [
             {
               "slug": "caddy",
@@ -63,9 +63,9 @@
         },
         {
           "calls": 300,
-          "priced": 57,
-          "median": 199,
-          "perCall": 0.66,
+          "priced": 58,
+          "median": 199.5,
+          "perCall": 0.67,
           "lowest": [
             {
               "slug": "caddy",
@@ -89,7 +89,7 @@
         },
         {
           "calls": 1000,
-          "priced": 46,
+          "priced": 47,
           "median": 579,
           "perCall": 0.58,
           "lowest": [
@@ -298,15 +298,15 @@
       "label": "AI add-ons to phone systems and practice software",
       "short": "Add-on",
       "basis": "named",
-      "count": 18,
-      "servingCount": 35,
-      "namedCount": 18,
+      "count": 21,
+      "servingCount": 36,
+      "namedCount": 21,
       "at": [
         {
           "calls": 100,
-          "priced": 14,
-          "median": 126,
-          "perCall": 1.26,
+          "priced": 17,
+          "median": 124,
+          "perCall": 1.24,
           "lowest": [
             {
               "slug": "squaretalk",
@@ -330,9 +330,9 @@
         },
         {
           "calls": 300,
-          "priced": 14,
-          "median": 252.75,
-          "perCall": 0.84,
+          "priced": 17,
+          "median": 255.5,
+          "perCall": 0.85,
           "lowest": [
             {
               "slug": "globcall",
@@ -356,9 +356,9 @@
         },
         {
           "calls": 1000,
-          "priced": 14,
-          "median": 639.75,
-          "perCall": 0.64,
+          "priced": 17,
+          "median": 780.5,
+          "perCall": 0.78,
           "lowest": [
             {
               "slug": "globcall",
@@ -383,50 +383,50 @@
       ]
     }
   ],
-  "ratio300": 5.89,
+  "ratio300": 5.88,
   "features": [
     {
       "label": "State they book appointments",
-      "n": 66,
-      "of": 70,
+      "n": 67,
+      "of": 71,
       "pct": 94
     },
     {
       "label": "State they transfer a caller to a person live",
-      "n": 62,
-      "of": 70,
+      "n": 63,
+      "of": 71,
       "pct": 89
     },
     {
       "label": "State they text the caller",
-      "n": 61,
-      "of": 70,
+      "n": 62,
+      "of": 71,
       "pct": 87
     },
     {
       "label": "Let you keep your current number",
-      "n": 60,
-      "of": 70,
+      "n": 61,
+      "of": 71,
       "pct": 86
     },
     {
       "label": "Offer a free trial",
-      "n": 48,
-      "of": 70,
+      "n": 49,
+      "of": 71,
       "pct": 69
     },
     {
       "label": "State no setup fee",
-      "n": 36,
-      "of": 70,
-      "pct": 51
+      "n": 37,
+      "of": 71,
+      "pct": 52
     }
   ],
   "systems": [
     {
       "slug": "google-calendar",
       "name": "Google Calendar",
-      "vendors": 120
+      "vendors": 121
     },
     {
       "slug": "hubspot",
@@ -1229,11 +1229,11 @@
   "doi": "10.5281/zenodo.24715553",
   "page": "/for/real-estate",
   "findings": [
-    "At 300 calls a month (about 900 minutes), the median AI receptionist that names real estate agents on its own pages costs $199 ($0.66 a call); the median live answering service that names real estate agents on its own pages costs $1,173 ($3.91 a call), 5.9 times as much.",
+    "At 300 calls a month (about 900 minutes), the median AI receptionist that names real estate agents on its own pages costs $200 ($0.67 a call); the median live answering service that names real estate agents on its own pages costs $1,173 ($3.91 a call), 5.9 times as much.",
     "AI receptionists backed by human receptionists sit between the two: a median of $530 at 300 calls (9 priced).",
     "The lowest AI receptionist prices at 300 calls among those naming real estate agents: Caddy $19.99, RingReady $39, Clara $40.",
-    "94% of the 70 AI receptionists naming real estate agents state they book appointments, and 89% state they can put a caller through to a person live.",
-    "The systems the trade books into that the most services state they connect to: Google Calendar (120), HubSpot (104), Salesforce (85).",
+    "94% of the 71 AI receptionists naming real estate agents state they book appointments, and 89% state they can put a caller through to a person live.",
+    "The systems the trade books into that the most services state they connect to: Google Calendar (121), HubSpot (104), Salesforce (85).",
     "With the calculator's starting assumptions (a $3,000 qualified buyer or seller lead, 8 missed calls a week), missed calls carry about $15,750 a month; the median AI receptionist at 300 calls costs less than one qualified buyer or seller lead a month."
   ]
 }

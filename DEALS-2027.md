@@ -2,13 +2,12 @@
 
 [Compare the regular monthly bill, discounts and free trials for your call volume](https://founden-bot.github.io/ai-receptionist-pricing/deals-2027/).
 
-As of December 30, 2026, 7 sales appeared on vendors' own pages and 12 discounts were available to our readers. Some companies offer both. Sales with a stated last day include [Aircall AI Receptionist](https://aireceptionists.cc/deals#deal-sale-seasonal-aircall) (December 30, 2026), [Jobber Receptionist](https://aireceptionists.cc/deals#deal-sale-seasonal-jobber-receptionist) (December 31, 2026), [Ringzy AI](https://aireceptionists.cc/deals#deal-sale-seasonal-ringzy-ai) (January 31, 2027) and [Nextiva XBert](https://aireceptionists.cc/deals#deal-sale-seasonal-nextiva) (December 31, 2026). The bills below assume three minutes per call. Check the [current offers](https://aireceptionists.cc/deals) before signing up.
+As of December 31, 2026, 6 sales appeared on vendors' own pages and 12 discounts were available to our readers. Some companies offer both. Sales with a stated last day include [Jobber Receptionist](https://aireceptionists.cc/deals#deal-sale-seasonal-jobber-receptionist) (December 31, 2026), [Ringzy AI](https://aireceptionists.cc/deals#deal-sale-seasonal-ringzy-ai) (January 31, 2027) and [Nextiva XBert](https://aireceptionists.cc/deals#deal-sale-seasonal-nextiva) (December 31, 2026). The bills below assume three minutes per call. Check the [current offers](https://aireceptionists.cc/deals) before signing up.
 
 ## Sales on the companies' own pages
 
 | AI receptionist | What it offers | Ends | 300 calls a month without the offer |
 | --- | --- | --- | ---: |
-| [Aircall AI Receptionist](https://aireceptionists.cc/deals#deal-sale-seasonal-aircall) | New Year offer for new customers: 2 months off any annual plan, claimed before 31 Dec (checked December 30, 2026) | December 30, 2026 | $250 |
 | [CallRail Voice Assist](https://aireceptionists.cc/deals#deal-sale-seasonal-callrail) | $75 a month shown with $95 crossed out, for 50 calls and texting (checked December 30, 2026) | No date stated | $345 |
 | [Jobber Receptionist](https://aireceptionists.cc/deals#deal-sale-seasonal-jobber-receptionist) | Year-end offer: up to 40% off a Jobber plan's first 12 months, paid a year ahead, by 31 Dec (checked December 30, 2026) | December 31, 2026 | $306 |
 | [Ringzy AI](https://aireceptionists.cc/deals#deal-sale-seasonal-ringzy-ai) | Holiday offer: 2 months free on Basic or Pro with code HOLIDAY2026, by 31 Jan (checked December 30, 2026) | January 31, 2027 | $179 |
@@ -18,7 +17,6 @@ As of December 30, 2026, 7 sales appeared on vendors' own pages and 12 discounts
 
 ### Offer conditions
 
-- **Aircall AI Receptionist** Aircall says to claim it before 31 December, and that you pay by the quarter. The third free month needs its 10,000-minute bundle: $1,900 a month with a one-year commitment. Its page doesn't say whether AI Voice Agents on its own (from $99 a month, no phone plan needed) counts as an annual plan, so ask before you sign. If you already use Aircall, you get up to 3 months of free AI Voice Agents minutes with any bundle.
 - **CallRail Voice Assist** The plan table on the same page still lists $95 a month ($85 paid yearly) for 50 calls, so we count $95. The page doesn't say how long $75 lasts, or for how many months you pay it.
 - **Jobber Receptionist** For new customers who take a Core, Connect, Grow or Plus plan by 11:59 p.m. Pacific time on 31 December and pay the year ahead: Core is $22 a month for 12 months, then $29; Connect $75, then $99; Grow $112, then $149. Jobber counts the saving against its month-to-month price. The Receptionist add-on ($99 a month) is not among the plans it names, and Jobber does not say whether the offer adds to 20% off the first 6 months.
 - **Ringzy AI** Enter HOLIDAY2026 under "Add promotion code" at Ringzy's checkout. One per business. The free months include the plan's minutes (200 on Basic, 500 on Pro), with no extra minutes until they end. Not for the Enterprise plan or prepaid cards. Ringzy sells to businesses in the United States and Canada.
@@ -35,7 +33,7 @@ Select a company for the terms and the link to use.
 | [Rosie](https://aireceptionists.cc/deals#deal-vendor-rosie) | 50% off the first month (applied automatically at checkout) | None needed | No date stated | $149 |
 | [Ruby](https://aireceptionists.cc/deals#deal-vendor-ruby) | Up to $150 off the first month | None needed | No date stated | on request |
 | [Jobber Receptionist](https://aireceptionists.cc/deals#deal-vendor-jobber-receptionist) | 20% off your first 6 months | None needed | No date stated | $306 |
-| [Marblism](https://aireceptionists.cc/deals#deal-vendor-marblism) | 60% off the yearly plan for new users until 30 Dec (applied automatically at checkout) | None needed | December 30, 2026 | on request |
+| [Marblism](https://aireceptionists.cc/deals#deal-vendor-marblism) | 10% off for life | None needed | No date stated | on request |
 | [smrtPhone](https://aireceptionists.cc/deals#deal-vendor-smrtphone) | 30% off smrtPhone Standard or Pro for 3 months | `OMEGAENTERPRISEINC30` | No date stated | $606 |
 | [MairyAI](https://aireceptionists.cc/deals#deal-vendor-mairyai) | 10% off your first 3 monthly payments on any plan (applied automatically at checkout) | None needed | No date stated | $379 |
 | [Crevio](https://aireceptionists.cc/deals#deal-vendor-crevio) | 20% off for 3 months | None needed | No date stated | $225 |

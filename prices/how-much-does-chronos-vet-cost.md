@@ -38,7 +38,7 @@ Chronos Vet names one trade on its own pages: veterinary clinics.
 
 ### What are the alternatives to Chronos Vet?
 
-242 other AI receptionists and answering services serve the same trades. Chronos Vet alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+243 other AI receptionists and answering services serve the same trades. Chronos Vet alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

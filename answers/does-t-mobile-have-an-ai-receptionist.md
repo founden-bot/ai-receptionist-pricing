@@ -16,7 +16,7 @@ An AI receptionist from another company does not need you to leave T-Mobile for 
 
 **Can I use an AI receptionist with my T-Mobile number?** Yes. Dial **61*1, then the receptionist's 10-digit number, then #. It takes the calls you don't answer, and your number stays with T-Mobile.
 
-**How do I turn it off again?** Dial ##004# on the same phone. That puts forwarding back to how the line came, with voicemail for missed calls.
+**How do I turn it off again?** Dial ##61# on that phone to stop no-answer forwarding. Restore any earlier destination, then check your voicemail from another phone.
 
 **What does it cost?** The receptionists we list start at $49 a month for 300 calls. Ask T-Mobile whether forwarded calls count toward your plan.
 

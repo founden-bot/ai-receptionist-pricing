@@ -46,7 +46,7 @@ Haven names one trade on its own pages: property managers.
 
 ### What are the alternatives to Haven?
 
-237 other AI receptionists and answering services serve the same trades. Haven alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+238 other AI receptionists and answering services serve the same trades. Haven alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

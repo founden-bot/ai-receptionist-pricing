@@ -1,17 +1,17 @@
 # What does an AI receptionist cost a dental office? (December 2026)
 
-An AI receptionist costs a dental office from $79 a month (Balaay) for 300 calls of about 3 minutes, and the middle of 34 published bills is $299. For 100 calls it starts at $37 (Balaay), for 500 calls at $129 (Balaay) and for 1,000 calls at $179 (dolfyn). For 300 calls on a plan that connects directly to Dentrix it starts at $299 (Dentina), to Dentrix Ascend at $299 (Dentina) and to Eaglesoft at $299 (Dentina). Every one of these is for a plan that comes with a signed HIPAA agreement (BAA).
+An AI receptionist costs a dental office from $79 a month (Balaay) for 300 calls of about 3 minutes, and the middle of 35 published bills is $298. For 100 calls it starts at $37 (Balaay), for 500 calls at $129 (Balaay) and for 1,000 calls at $179 (dolfyn). For 300 calls on a plan that connects directly to Dentrix it starts at $299 (Dentina), to Dentrix Ascend at $299 (Dentina) and to Eaglesoft at $299 (Dentina). Every one of these is for a plan that comes with a signed HIPAA agreement (BAA).
 
 ## By number of calls
 
 | Calls a month | Lowest bill | At | Middle bill | Bills published |
 | ---: | ---: | --- | ---: | ---: |
-| 100 | $37 | [Balaay](https://aireceptionists.cc/receptionists/balaay) | $195 | 35 |
-| 200 | $59 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $250 | 35 |
-| 300 | $79 | [Balaay](https://aireceptionists.cc/receptionists/balaay) | $299 | 34 |
-| 500 | $129 | [Balaay](https://aireceptionists.cc/receptionists/balaay) | $430 | 34 |
-| 1,000 | $179* | [dolfyn](https://aireceptionists.cc/receptionists/dolfyn) | $719 | 34 |
-| 2,000 | $179* | [dolfyn](https://aireceptionists.cc/receptionists/dolfyn) | $1,490 | 34 |
+| 100 | $37 | [Balaay](https://aireceptionists.cc/receptionists/balaay) | $187 | 36 |
+| 200 | $59 | [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) | $250 | 36 |
+| 300 | $79 | [Balaay](https://aireceptionists.cc/receptionists/balaay) | $298 | 35 |
+| 500 | $129 | [Balaay](https://aireceptionists.cc/receptionists/balaay) | $446 | 35 |
+| 1,000 | $179* | [dolfyn](https://aireceptionists.cc/receptionists/dolfyn) | $789 | 35 |
+| 2,000 | $179* | [dolfyn](https://aireceptionists.cc/receptionists/dolfyn) | $1,539 | 35 |
 
 A plan marked * prints no number of calls it stops at; its terms may still limit unusual use.
 
@@ -19,12 +19,12 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 
 | The plan | Lowest at 300 calls | Lowest at 1,000 calls | To choose from |
 | --- | --- | --- | ---: |
-| Books the appointment | $79 (Balaay) | $179 (dolfyn) | 34 |
-| Puts urgent calls through to you | $79 (Balaay) | $179 (dolfyn) | 32 |
-| Texts the caller | $79 (Balaay) | $179 (dolfyn) | 32 |
-| All three on one plan | $79 (Balaay) | $179 (dolfyn) | 28 |
+| Books the appointment | $79 (Balaay) | $179 (dolfyn) | 35 |
+| Puts urgent calls through to you | $79 (Balaay) | $179 (dolfyn) | 33 |
+| Texts the caller | $79 (Balaay) | $179 (dolfyn) | 33 |
+| All three on one plan | $79 (Balaay) | $179 (dolfyn) | 29 |
 | Answers in Spanish | $154 (CallSphere) | $179 (dolfyn) | 24 |
-| Prints how much use is included | $79 (Balaay) | $229 (Balaay) | 30 |
+| Prints how much use is included | $79 (Balaay) | $229 (Balaay) | 31 |
 
 ## The software dental offices use
 
@@ -60,6 +60,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $114 | $264 | $414 | $789 |
 | [MedPhone](https://aireceptionists.cc/receptionists/medphone) | $150 | $270 | $450 | $900 |
 | [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $278 | $278 | $278 | $398 |
+| [Zoom AI Receptionist](https://aireceptionists.cc/receptionists/zoom-ai-receptionist) | $108 | $288 | $468 | $918 |
 | [Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute) | $173 | $296 | $446 | $821 |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $100 | $298 | $496 | $991 |
 | [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) | $149 | $299 | $499 | $874 |
@@ -93,7 +94,7 @@ Dentrix: 5 with a published bill, from $299 (Dentina) for 300 calls. Dentrix Asc
 
 **Does the price include a signed HIPAA agreement?**
 
-Yes, in every figure on this page. Callers tell a dental office about their health, so the vendor has to sign a business associate agreement (BAA). Of the 141 AI receptionists that name dental offices, 35 say they sign one and publish a price for a plan that has it.
+Yes, in every figure on this page. Callers tell a dental office about their health, so the vendor has to sign a business associate agreement (BAA). Of the 142 AI receptionists that name dental offices, 36 say they sign one and publish a price for a plan that has it.
 
 **Do I pay for every call or only for the missed ones?**
 
@@ -101,11 +102,11 @@ For the calls you forward. Set your phone to forward only when nobody answers an
 
 **What happens when a month is busier than the plan?**
 
-Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. One of the 35 priced here has no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
+Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. One of the 36 priced here has no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
 
 **Is an AI receptionist cheaper than an answering service?**
 
-Usually. Where people answer, 300 calls of 3 minutes start at $340 (Answering Specialists) a month across 12 services that do the whole job, against $299 for the middle AI receptionist here. A person is still the better choice where callers are upset or no two conversations are alike.
+Usually. Where people answer, 300 calls of 3 minutes start at $340 (Answering Specialists) a month across 12 services that do the whole job, against $298 for the middle AI receptionist here. A person is still the better choice where callers are upset or no two conversations are alike.
 
 ---
 

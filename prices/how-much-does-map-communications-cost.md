@@ -59,7 +59,7 @@ No. Its lowest price is $49 a month (plus $1.37 a minute), as on 2 dated copies 
 
 ### Is MAP Communications cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of MAP Communications that costs least at that volume comes to $1,161 a month on its published prices. Of the 12 other live answering services that serve the same trades whose prices can be worked out at that volume, 5 cost less (the lowest, Answering Specialists, $340) and 7 cost more. Across every kind of product for the same trades, 168 of 179 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MAP Communications](https://aireceptionists.cc/receptionists/map-communications/alternatives).
+At 300 calls a month of about 3 minutes, the plan of MAP Communications that costs least at that volume comes to $1,161 a month on its published prices. Of the 12 other live answering services that serve the same trades whose prices can be worked out at that volume, 5 cost less (the lowest, Answering Specialists, $340) and 7 cost more. Across every kind of product for the same trades, 170 of 181 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than MAP Communications](https://aireceptionists.cc/receptionists/map-communications/alternatives).
 
 ### Is MAP Communications or Frontivo.io cheaper?
 
@@ -91,7 +91,7 @@ MAP Communications names 33 trades on its own pages: dental offices, medical pra
 
 ### What are the alternatives to MAP Communications?
 
-372 other AI receptionists and answering services serve the same trades or any small business. MAP Communications alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+374 other AI receptionists and answering services serve the same trades or any small business. MAP Communications alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

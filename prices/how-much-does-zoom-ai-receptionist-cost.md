@@ -28,11 +28,11 @@ The 5 that serve the most of the same trades and connect to the most of the same
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
+| [Jodie](https://aireceptionists.cc/receptionists/jodie) | $49 | Google Calendar, Microsoft Outlook |
 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $50 | Google Calendar, Microsoft Outlook, Calendly |
-| [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $154 | Google Calendar, Calendly |
-| [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Calendly, Google Calendar, Microsoft Outlook |
-| [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | Google Calendar, Microsoft Outlook, Calendly |
-| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, Microsoft Outlook, Calendly |
+| [Rosie](https://aireceptionists.cc/receptionists/rosie) | $149 | Google Calendar, Calendly |
+| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Calendly, Google Calendar, Microsoft Outlook |
+| [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $264 | Google Calendar, Microsoft Outlook |
 
 ## More about Zoom AI Receptionist
 
@@ -58,15 +58,15 @@ It has 4.6 of 5 from 2,708 reviews on G2 (Dec 30, 2026). They are about all of Z
 
 ### Is Zoom AI Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Zoom AI Receptionist that costs least at that volume comes to $288 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 8 cost less (the lowest, GlobCall, $99) and 6 cost more. Across every kind of product for the same trades, 81 of 136 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Zoom AI Receptionist](https://aireceptionists.cc/receptionists/zoom-ai-receptionist/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Zoom AI Receptionist that costs least at that volume comes to $288 a month on its published prices. Of the 15 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 9 cost less (the lowest, GlobCall, $99) and 6 cost more. Across every kind of product for the same trades, 93 of 179 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Zoom AI Receptionist](https://aireceptionists.cc/receptionists/zoom-ai-receptionist/alternatives).
 
-### Is Zoom AI Receptionist or AgentZap cheaper?
+### Is Zoom AI Receptionist or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Zoom AI Receptionist costs less: $288 a month against $632.50 for AgentZap, on their published prices (read Dec 29, 2026 and Dec 30, 2026). At another volume the order can change. [AgentZap vs Zoom AI Receptionist, side by side](https://aireceptionists.cc/compare/agentzap-vs-zoom-ai-receptionist).
+At 300 calls a month of about 3 minutes, Zoom AI Receptionist costs less: $288 a month against $409 for Frontivo.io, on their published prices (read Dec 29, 2026 and Dec 30, 2026). At another volume the order can change. [Frontivo.io vs Zoom AI Receptionist, side by side](https://aireceptionists.cc/compare/frontivo-vs-zoom-ai-receptionist).
 
-### Is Zoom AI Receptionist or Aira cheaper?
+### Is Zoom AI Receptionist or My AI Front Desk cheaper?
 
-At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $288 for Zoom AI Receptionist, on their published prices (read Dec 29, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs Zoom AI Receptionist, side by side](https://aireceptionists.cc/compare/aira-vs-zoom-ai-receptionist).
+At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $264 a month against $288 for Zoom AI Receptionist, on their published prices (read Dec 29, 2026 and Dec 30, 2026). At another volume the order can change. [My AI Front Desk vs Zoom AI Receptionist, side by side](https://aireceptionists.cc/compare/my-ai-front-desk-vs-zoom-ai-receptionist).
 
 ### Does Zoom AI Receptionist have a free trial?
 
@@ -90,11 +90,11 @@ Zoom AI Receptionist says it connects to Google Calendar, Microsoft Outlook, Cal
 
 ### What kinds of business is Zoom AI Receptionist for?
 
-Zoom AI Receptionist names 2 trades on its own pages: hotels and inns and financial advisors. It also sells to any small business.
+Zoom AI Receptionist names 15 trades on its own pages: dental offices, medical practices, plumbers, home service businesses, law firms, salons and spas, veterinary clinics, auto repair shops, accounting firms, hotels and inns, financial advisors, real estate agents, property managers, restaurants and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to Zoom AI Receptionist?
 
-233 other AI receptionists and answering services serve the same trades or any small business. Zoom AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+364 other AI receptionists and answering services serve the same trades or any small business. Zoom AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

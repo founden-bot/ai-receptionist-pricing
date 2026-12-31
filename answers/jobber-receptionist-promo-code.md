@@ -1,6 +1,6 @@
 # Does Jobber Receptionist have a promo code or a discount? (December 2026)
 
-Yes. These were the offers available on December 30, 2026.
+Yes. These were the offers available on December 31, 2026.
 
 20% off your first 6 months. [See the discount and terms](https://aireceptionists.cc/deals#deal-vendor-jobber-receptionist).
 

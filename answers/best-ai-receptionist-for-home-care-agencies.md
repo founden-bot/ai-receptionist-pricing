@@ -1,6 +1,6 @@
 # Best AI receptionist for home care agencies: real monthly bills compared (December 2026)
 
-**Short answer.** 175 AI receptionists and answering services say on their own pages that they serve home care agencies. For 300 calls a month, the lowest bills on a plan with a signed HIPAA agreement (BAA) are [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) ($144) and [OrangeChat](https://aireceptionists.cc/receptionists/orangechat) ($149). If your bookings live in AxisCare, start with the ones that connect to it directly: [Hailey](https://aireceptionists.cc/receptionists/hailey) ($299) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($360). If a caller must be able to reach a person outside your team, look at [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299), [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) ($530) and [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) ($1,185). On our identical test call, ElevenLabs Agents scored 98, OrangeChat scored 95 and CallSphere scored 75 of 100.
+**Short answer.** 176 AI receptionists and answering services say on their own pages that they serve home care agencies. For 300 calls a month, the lowest bills on a plan with a signed HIPAA agreement (BAA) are [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) ($144) and [OrangeChat](https://aireceptionists.cc/receptionists/orangechat) ($149). If your bookings live in AxisCare, start with the ones that connect to it directly: [Hailey](https://aireceptionists.cc/receptionists/hailey) ($299) and [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) ($360). If a caller must be able to reach a person outside your team, look at [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299), [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) ($530) and [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) ($1,185). On our identical test call, ElevenLabs Agents scored 98, OrangeChat scored 95 and CallSphere scored 75 of 100.
 
 A home care agency's phone has two kinds of callers who cannot wait. A caregiver who is ill at five in the morning, with a client expecting somebody at seven. And a daughter ringing on a Sunday because her father fell, who is working down a list of agencies. Between them come discharge planners with a referral, families asking who is coming today, and caregivers looking for work.
 
@@ -21,10 +21,10 @@ A home care agency's phone has two kinds of callers who cannot wait. A caregiver
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $114 | $264 | $489 | Yes |  |
 | [MedPhone](https://aireceptionists.cc/receptionists/medphone) | $150 | $270 | $540 | Yes |  |
 | [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $278 | $278 | $278 | Yes |  |
+| [Zoom AI Receptionist](https://aireceptionists.cc/receptionists/zoom-ai-receptionist) | $108 | $288 | $558 | A wider trade |  |
 | [Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute) | $173 | $296 | $521 | A wider trade |  |
-| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $100 | $298 | $595 | A wider trade |  |
 
-19 more have a published price. 141 do not state a BAA or do not publish a price. All of them, with free trials and what each books into: [aireceptionists.cc/for/home-care-agencies](https://aireceptionists.cc/for/home-care-agencies).
+20 more have a published price. 141 do not state a BAA or do not publish a price. All of them, with free trials and what each books into: [aireceptionists.cc/for/home-care-agencies](https://aireceptionists.cc/for/home-care-agencies).
 
 ## By the software you already use
 

@@ -30,7 +30,7 @@ Hotel calls are guests asking about rates and availability, booking or changing 
 
 The bill for 300 calls a month on the cheapest plan with that connection, direct connections only.
 
-- **Google Calendar:** [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99), and 74 more.
+- **Google Calendar:** [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99), and 76 more.
 - **HubSpot:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99), [Jodie](https://aireceptionists.cc/receptionists/jodie) ($99) and [Squaretalk](https://aireceptionists.cc/receptionists/squaretalk) ($126), and 35 more.
 - **Zapier:** [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) ($69) and [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), and 27 more.
 

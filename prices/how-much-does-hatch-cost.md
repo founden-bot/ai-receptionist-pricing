@@ -64,11 +64,11 @@ Hatch says it connects to Housecall Pro, ServiceTitan, Jobber, AccuLynx, Other C
 
 ### What kinds of business is Hatch for?
 
-Hatch names 8 trades on its own pages: HVAC contractors, roofers, home service businesses, pest control companies, cleaning companies, pressure washing companies, handyman services and moving companies.
+Hatch names 11 trades on its own pages: HVAC contractors, plumbers, electricians, roofers, home service businesses, pest control companies, cleaning companies, pressure washing companies, contractors and remodelers, handyman services and moving companies.
 
 ### What are the alternatives to Hatch?
 
-259 other AI receptionists and answering services serve the same trades. Hatch alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+262 other AI receptionists and answering services serve the same trades. Hatch alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

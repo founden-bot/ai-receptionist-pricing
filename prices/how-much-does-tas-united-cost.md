@@ -46,7 +46,7 @@ TAS United names 3 trades on its own pages: medical practices, therapists and co
 
 ### What are the alternatives to TAS United?
 
-265 other AI receptionists and answering services serve the same trades or any small business. TAS United alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+266 other AI receptionists and answering services serve the same trades or any small business. TAS United alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -42,7 +42,7 @@ GuardianVets names one trade on its own pages: veterinary clinics.
 
 ### What are the alternatives to GuardianVets?
 
-242 other AI receptionists and answering services serve the same trades. GuardianVets alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+243 other AI receptionists and answering services serve the same trades. GuardianVets alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

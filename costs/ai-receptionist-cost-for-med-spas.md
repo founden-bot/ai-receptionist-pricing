@@ -1,17 +1,17 @@
 # What does an AI receptionist cost a med spa? (December 2026)
 
-An AI receptionist costs a med spa from $79 a month (Balaay) for 300 calls of about 3 minutes, and the middle of 22 published bills is $297. For 100 calls it starts at $37 (Balaay), for 500 calls at $129 (Balaay) and for 1,000 calls at $150 (CallPad). For 300 calls on a plan that connects directly to Boulevard it starts at $150 (CallPad), to Zenoti at $150 (CallPad) and to Mindbody at $150 (CallPad). Every one of these is for a plan that comes with a signed HIPAA agreement (BAA).
+An AI receptionist costs a med spa from $79 a month (Balaay) for 300 calls of about 3 minutes, and the middle of 23 published bills is $296. For 100 calls it starts at $37 (Balaay), for 500 calls at $129 (Balaay) and for 1,000 calls at $150 (CallPad). For 300 calls on a plan that connects directly to Boulevard it starts at $150 (CallPad), to Zenoti at $150 (CallPad) and to Mindbody at $150 (CallPad). Every one of these is for a plan that comes with a signed HIPAA agreement (BAA).
 
 ## By number of calls
 
 | Calls a month | Lowest bill | At | Middle bill | Bills published |
 | ---: | ---: | --- | ---: | ---: |
-| 100 | $37 | [Balaay](https://aireceptionists.cc/receptionists/balaay) | $199 | 23 |
-| 200 | $79 | [Balaay](https://aireceptionists.cc/receptionists/balaay) | $250 | 23 |
-| 300 | $79 | [Balaay](https://aireceptionists.cc/receptionists/balaay) | $297 | 22 |
-| 500 | $129 | [Balaay](https://aireceptionists.cc/receptionists/balaay) | $447 | 22 |
-| 1,000 | $150* | [CallPad](https://aireceptionists.cc/receptionists/callpad) | $645 | 22 |
-| 2,000 | $150* | [CallPad](https://aireceptionists.cc/receptionists/callpad) | $1,329 | 22 |
+| 100 | $37 | [Balaay](https://aireceptionists.cc/receptionists/balaay) | $199 | 24 |
+| 200 | $79 | [Balaay](https://aireceptionists.cc/receptionists/balaay) | $245 | 24 |
+| 300 | $79 | [Balaay](https://aireceptionists.cc/receptionists/balaay) | $296 | 23 |
+| 500 | $129 | [Balaay](https://aireceptionists.cc/receptionists/balaay) | $449 | 23 |
+| 1,000 | $150* | [CallPad](https://aireceptionists.cc/receptionists/callpad) | $789 | 23 |
+| 2,000 | $150* | [CallPad](https://aireceptionists.cc/receptionists/callpad) | $1,539 | 23 |
 
 A plan marked * prints no number of calls it stops at; its terms may still limit unusual use.
 
@@ -19,12 +19,12 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 
 | The plan | Lowest at 300 calls | Lowest at 1,000 calls | To choose from |
 | --- | --- | --- | ---: |
-| Books the appointment | $79 (Balaay) | $150 (CallPad) | 22 |
-| Puts urgent calls through to you | $79 (Balaay) | $150 (CallPad) | 20 |
-| Texts the caller | $79 (Balaay) | $150 (CallPad) | 21 |
-| All three on one plan | $79 (Balaay) | $150 (CallPad) | 17 |
+| Books the appointment | $79 (Balaay) | $150 (CallPad) | 23 |
+| Puts urgent calls through to you | $79 (Balaay) | $150 (CallPad) | 21 |
+| Texts the caller | $79 (Balaay) | $150 (CallPad) | 22 |
+| All three on one plan | $79 (Balaay) | $150 (CallPad) | 18 |
 | Answers in Spanish | $150 (CallPad) | $150 (CallPad) | 15 |
-| Prints how much use is included | $79 (Balaay) | $229 (Balaay) | 19 |
+| Prints how much use is included | $79 (Balaay) | $229 (Balaay) | 20 |
 
 ## The software med spas use
 
@@ -50,6 +50,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [NeverClosed.AI](https://aireceptionists.cc/receptionists/neverclosed-ai) | $250 | $250 | $250 | $250 |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $114 | $264 | $414 | $789 |
 | [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $278 | $278 | $278 | $398 |
+| [Zoom AI Receptionist](https://aireceptionists.cc/receptionists/zoom-ai-receptionist) | $108 | $288 | $468 | $918 |
 | [Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute) | $173 | $296 | $446 | $821 |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $100 | $298 | $496 | $991 |
 | [Hailey](https://aireceptionists.cc/receptionists/hailey) | $199 | $299 | $449 | $824 |
@@ -76,7 +77,7 @@ Boulevard: 3 with a published bill, from $150 (CallPad) for 300 calls. Zenoti: 2
 
 **Does the price include a signed HIPAA agreement?**
 
-Yes, in every figure on this page. Callers tell a med spa about their health, so the vendor has to sign a business associate agreement (BAA). Of the 95 AI receptionists that name med spas, 23 say they sign one and publish a price for a plan that has it.
+Yes, in every figure on this page. Callers tell a med spa about their health, so the vendor has to sign a business associate agreement (BAA). Of the 96 AI receptionists that name med spas, 24 say they sign one and publish a price for a plan that has it.
 
 **Do I pay for every call or only for the missed ones?**
 
@@ -84,11 +85,11 @@ For the calls you forward. Set your phone to forward only when nobody answers an
 
 **What happens when a month is busier than the plan?**
 
-Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. One of the 23 priced here has no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
+Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. One of the 24 priced here has no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
 
 **Is an AI receptionist cheaper than an answering service?**
 
-Usually. Where people answer, 300 calls of 3 minutes start at $340 (Answering Specialists) a month across 12 services that do the whole job, against $297 for the middle AI receptionist here. A person is still the better choice where callers are upset or no two conversations are alike.
+Usually. Where people answer, 300 calls of 3 minutes start at $340 (Answering Specialists) a month across 12 services that do the whole job, against $296 for the middle AI receptionist here. A person is still the better choice where callers are upset or no two conversations are alike.
 
 ---
 

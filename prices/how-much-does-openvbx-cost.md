@@ -48,7 +48,7 @@ It is based in Tharad, Gujarat (Xsquare Technology Pvt Ltd), India. We looked on
 
 ### Is OpenVBX cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of OpenVBX that costs least at that volume comes to $249 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 5 cost less (the lowest, GlobCall, $99) and 9 cost more. Across every kind of product for the same trades, 76 of 162 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than OpenVBX](https://aireceptionists.cc/receptionists/openvbx/alternatives).
+At 300 calls a month of about 3 minutes, the plan of OpenVBX that costs least at that volume comes to $249 a month on its published prices. Of the 15 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 6 cost less (the lowest, GlobCall, $99) and 9 cost more. Across every kind of product for the same trades, 77 of 165 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than OpenVBX](https://aireceptionists.cc/receptionists/openvbx/alternatives).
 
 ### Is OpenVBX or Aira cheaper?
 
@@ -80,7 +80,7 @@ OpenVBX names 7 trades on its own pages: dental offices, medical practices, HVAC
 
 ### What are the alternatives to OpenVBX?
 
-335 other AI receptionists and answering services serve the same trades or any small business. OpenVBX alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+338 other AI receptionists and answering services serve the same trades or any small business. OpenVBX alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

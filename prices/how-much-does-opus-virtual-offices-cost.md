@@ -46,7 +46,7 @@ Opus Virtual Offices sells to any small business and names no trade in particula
 
 ### What are the alternatives to Opus Virtual Offices?
 
-224 other AI receptionists and answering services serve the same trades or any small business. Opus Virtual Offices alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+225 other AI receptionists and answering services serve the same trades or any small business. Opus Virtual Offices alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

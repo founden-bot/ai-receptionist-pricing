@@ -59,7 +59,7 @@ BarberReceptionist names 2 trades on its own pages: salons and spas and barbersh
 
 ### What are the alternatives to BarberReceptionist?
 
-239 other AI receptionists and answering services serve the same trades. BarberReceptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+240 other AI receptionists and answering services serve the same trades. BarberReceptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

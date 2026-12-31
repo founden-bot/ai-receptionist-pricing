@@ -15,7 +15,7 @@
     ]
   },
   "phrase": "salon answering service",
-  "generatedOn": "2026-12-30",
+  "generatedOn": "2026-12-31",
   "readSpan": {
     "first": "2026-11-30",
     "last": "2026-12-30"
@@ -23,8 +23,8 @@
   "minutesPerCall": 3,
   "clinic": false,
   "baaCount": null,
-  "servingCount": 219,
-  "namedCount": 89,
+  "servingCount": 220,
+  "namedCount": 90,
   "groups": [
     {
       "key": "ai",
@@ -298,15 +298,15 @@
       "label": "AI add-ons to phone systems and practice software",
       "short": "Add-on",
       "basis": "named",
-      "count": 11,
-      "servingCount": 38,
-      "namedCount": 11,
+      "count": 12,
+      "servingCount": 39,
+      "namedCount": 12,
       "at": [
         {
           "calls": 100,
-          "priced": 7,
-          "median": 133,
-          "perCall": 1.33,
+          "priced": 8,
+          "median": 120.5,
+          "perCall": 1.21,
           "lowest": [
             {
               "slug": "quo",
@@ -330,9 +330,9 @@
         },
         {
           "calls": 300,
-          "priced": 7,
-          "median": 255.5,
-          "perCall": 0.85,
+          "priced": 8,
+          "median": 271.75,
+          "perCall": 0.91,
           "lowest": [
             {
               "slug": "globcall",
@@ -356,9 +356,9 @@
         },
         {
           "calls": 1000,
-          "priced": 7,
-          "median": 500,
-          "perCall": 0.5,
+          "priced": 8,
+          "median": 640.25,
+          "perCall": 0.64,
           "lowest": [
             {
               "slug": "globcall",

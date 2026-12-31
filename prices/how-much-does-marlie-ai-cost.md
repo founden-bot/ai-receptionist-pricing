@@ -73,7 +73,7 @@ No. Its lowest price is $49 a month (250 minutes), as on 2 dated copies of its p
 
 ### Is Marlie AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Marlie AI that costs least at that volume comes to $199 a month on its published prices. Of the 115 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 42 cost less (the lowest, Caddy, $19.99) 6 the same, and 67 cost more. Across every kind of product for the same trades, 62 of 180 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Marlie AI that costs least at that volume comes to $199 a month on its published prices. Of the 116 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 42 cost less (the lowest, Caddy, $19.99) 6 the same, and 68 cost more. Across every kind of product for the same trades, 63 of 182 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai/alternatives).
 
 ### Is Marlie AI or Frontivo.io cheaper?
 
@@ -109,7 +109,7 @@ Marlie AI names 39 trades on its own pages: dental offices, medical practices, m
 
 ### What are the alternatives to Marlie AI?
 
-370 other AI receptionists and answering services serve the same trades or any small business. Marlie AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+372 other AI receptionists and answering services serve the same trades or any small business. Marlie AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

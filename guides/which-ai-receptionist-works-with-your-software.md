@@ -258,7 +258,7 @@ As a table: [integrations.csv](../integrations.csv).
 
 ### Which AI receptionist works with Google Calendar?
 
-152 AI receptionists and answering services say they connect to Google Calendar, 120 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99). Every one of them, with what it can do there: [aireceptionists.cc/integrations/google-calendar](https://aireceptionists.cc/integrations/google-calendar).
+154 AI receptionists and answering services say they connect to Google Calendar, 122 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99). Every one of them, with what it can do there: [aireceptionists.cc/integrations/google-calendar](https://aireceptionists.cc/integrations/google-calendar).
 
 ### Which AI receptionist works with Google Sheets?
 
@@ -354,7 +354,7 @@ As a table: [integrations.csv](../integrations.csv).
 
 ### Which AI receptionist works with Microsoft Outlook?
 
-89 AI receptionists and answering services say they connect to Microsoft Outlook, 69 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) ($99) and [SpeechSage](https://aireceptionists.cc/receptionists/speechsage) ($111). Every one of them, with what it can do there: [aireceptionists.cc/integrations/outlook](https://aireceptionists.cc/integrations/outlook).
+90 AI receptionists and answering services say they connect to Microsoft Outlook, 70 of them directly. For 300 calls of 3 minutes a month, the lowest bills among the direct ones are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) ($99) and [SpeechSage](https://aireceptionists.cc/receptionists/speechsage) ($111). Every one of them, with what it can do there: [aireceptionists.cc/integrations/outlook](https://aireceptionists.cc/integrations/outlook).
 
 ### Which AI receptionist works with Mindbody?
 

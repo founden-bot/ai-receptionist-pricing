@@ -60,7 +60,7 @@ No, it got cheaper. Its lowest price was $100 a month (150 minutes) on Jul 14, 2
 
 ### Is AI Recepts cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of AI Recepts that costs least at that volume comes to $219 a month on its published prices. Of the 108 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 52 cost less (the lowest, Caddy, $19.99) and 56 cost more. Across every kind of product for the same trades, 73 of 167 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AI Recepts](https://aireceptionists.cc/receptionists/ai-recepts/alternatives).
+At 300 calls a month of about 3 minutes, the plan of AI Recepts that costs least at that volume comes to $219 a month on its published prices. Of the 109 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 52 cost less (the lowest, Caddy, $19.99) and 57 cost more. Across every kind of product for the same trades, 74 of 170 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AI Recepts](https://aireceptionists.cc/receptionists/ai-recepts/alternatives).
 
 ### Is AI Recepts or Ask Benny cheaper?
 
@@ -92,7 +92,7 @@ AI Recepts names 9 trades on its own pages: dental offices, medical practices, H
 
 ### What are the alternatives to AI Recepts?
 
-344 other AI receptionists and answering services serve the same trades or any small business. AI Recepts alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+347 other AI receptionists and answering services serve the same trades or any small business. AI Recepts alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -1,17 +1,17 @@
 # What does an AI receptionist cost a roofing company? (December 2026)
 
-An AI receptionist costs a roofing company from $20 a month (Caddy) for 300 calls of about 3 minutes, and the middle of 78 published bills is $199. For 100 calls it starts at $20 (Caddy) and for 500 and 1,000 calls at $39 (RingReady). For 300 calls on a plan that connects directly to AccuLynx it starts at $199 (Marlie AI), to JobNimbus at $50 (SkipCalls) and to ServiceTitan at $39 (RingReady). A plan that also books, puts urgent calls through and texts the caller starts at $50 (SkipCalls).
+An AI receptionist costs a roofing company from $20 a month (Caddy) for 300 calls of about 3 minutes, and the middle of 81 published bills is $199. For 100 calls it starts at $20 (Caddy) and for 500 and 1,000 calls at $39 (RingReady). For 300 calls on a plan that connects directly to AccuLynx it starts at $199 (Marlie AI), to JobNimbus at $50 (SkipCalls) and to ServiceTitan at $39 (RingReady). A plan that also books, puts urgent calls through and texts the caller starts at $50 (SkipCalls).
 
 ## By number of calls
 
 | Calls a month | Lowest bill | At | Middle bill | Bills published |
 | ---: | ---: | --- | ---: | ---: |
-| 100 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $119 | 81 |
-| 200 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $186 | 80 |
-| 300 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $199 | 78 |
-| 500 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $305 | 74 |
-| 1,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $553 | 69 |
-| 2,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $1,137 | 68 |
+| 100 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $120 | 84 |
+| 200 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $183 | 83 |
+| 300 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $199 | 81 |
+| 500 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $309 | 77 |
+| 1,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $553 | 71 |
+| 2,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $1,137 | 70 |
 
 A plan marked * prints no number of calls it stops at; its terms may still limit unusual use.
 
@@ -19,12 +19,12 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 
 | The plan | Lowest at 300 calls | Lowest at 1,000 calls | To choose from |
 | --- | --- | --- | ---: |
-| Books the appointment | $20 (Caddy) | $40 (Clara) | 75 |
-| Puts urgent calls through to you | $40 (Answering Machine) | $40 (Answering Machine) | 75 |
-| Texts the caller | $39 (RingReady) | $39 (RingReady) | 71 |
-| All three on one plan | $50 (SkipCalls) | $70 (Clara) | 65 |
+| Books the appointment | $20 (Caddy) | $40 (Clara) | 78 |
+| Puts urgent calls through to you | $40 (Answering Machine) | $40 (Answering Machine) | 77 |
+| Texts the caller | $39 (RingReady) | $39 (RingReady) | 74 |
+| All three on one plan | $50 (SkipCalls) | $70 (Clara) | 67 |
 | Answers in Spanish | $40 (Answering Machine) | $40 (Answering Machine) | 47 |
-| Prints how much use is included | $20 (Caddy) | $49 (Jodie) | 71 |
+| Prints how much use is included | $20 (Caddy) | $49 (Jodie) | 74 |
 
 ## The software roofers use
 
@@ -74,6 +74,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [Ringzy AI](https://aireceptionists.cc/receptionists/ringzy-ai) | $64 | $179 | $299 | $449 |
 | [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $60 | $180 | $300 | $600 |
 | [RingOperator](https://aireceptionists.cc/receptionists/ringoperator) | $75 | $180 | $300 | $450 |
+| [CallBetter](https://aireceptionists.cc/receptionists/callbetter) | $124 | $184 | $244 | $394 |
 | [VoiceAI Connect](https://aireceptionists.cc/receptionists/voiceai-connect) | $129 | $189 | $249 | $399 |
 | [Beside](https://aireceptionists.cc/receptionists/beside) | $199 | $199 | $199 | $199 |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $67 | $199 | $349 | $649 |
@@ -86,6 +87,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [Leadlock](https://aireceptionists.cc/receptionists/leadlock) | $151 | $259 | $367 | $637 |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $114 | $264 | $414 | $789 |
 | [AI Phone 360](https://aireceptionists.cc/receptionists/ai-phone-360) | $116 | $266 | $416 | $686 |
+| [Zoom AI Receptionist](https://aireceptionists.cc/receptionists/zoom-ai-receptionist) | $108 | $288 | $468 | $918 |
 | [HelloSetter](https://aireceptionists.cc/receptionists/hellosetter) | $297 | $297 | $297 | ask |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $100 | $298 | $496 | $991 |
 | [Hailey](https://aireceptionists.cc/receptionists/hailey) | $199 | $299 | $449 | $824 |
@@ -104,6 +106,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [Callbook](https://aireceptionists.cc/receptionists/callbook) | $149 | $359 | $499 | $899 |
 | [Johnni AI](https://aireceptionists.cc/receptionists/johnni-ai) | $170 | $365 | $527 | $917 |
 | [MairyAI](https://aireceptionists.cc/receptionists/mairyai) | $199 | $379 | $499 | $1,099 |
+| [Backbone for Trades](https://aireceptionists.cc/receptionists/backbone-for-trades) | $149 | $399 | $399 | ask |
 | [Evoriqa](https://aireceptionists.cc/receptionists/evoriqa) | $99 | $399 | $399 | ask |
 | [Frontivo.io](https://aireceptionists.cc/receptionists/frontivo) | $162 | $409 | ask | ask |
 | [VantaWeb](https://aireceptionists.cc/receptionists/vantaweb) | $168 | $414 | $660 | $1,275 |
@@ -139,7 +142,7 @@ For the calls you forward. Set your phone to forward only when nobody answers an
 
 **What happens when a month is busier than the plan?**
 
-Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. 12 of the 81 priced here have no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
+Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. 13 of the 84 priced here have no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
 
 **Is an AI receptionist cheaper than an answering service?**
 

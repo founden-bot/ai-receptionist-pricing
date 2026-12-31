@@ -1,6 +1,6 @@
 # Best AI receptionist for solar installers: real monthly bills compared (December 2026)
 
-**Short answer.** 155 AI receptionists and answering services say on their own pages that they serve solar installers. For 300 calls a month, the lowest bills are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40) and [Clara](https://aireceptionists.cc/receptionists/clara) ($40). If your bookings live in HubSpot, start with the ones that connect to it directly: [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($99). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, OrangeChat scored 95, VoiceFleet scored 95 and Reception scored 88 of 100.
+**Short answer.** 158 AI receptionists and answering services say on their own pages that they serve solar installers. For 300 calls a month, the lowest bills are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40) and [Clara](https://aireceptionists.cc/receptionists/clara) ($40). If your bookings live in HubSpot, start with the ones that connect to it directly: [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($99). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, OrangeChat scored 95, VoiceFleet scored 95 and Reception scored 88 of 100.
 
 Solar calls are homeowners asking what a system would cost and save, existing customers with a monitoring or service question, and leads from ads who expect a call back in minutes. A lead that waits goes cold fast.
 
@@ -24,7 +24,7 @@ Solar calls are homeowners asking what a system would cost and save, existing cu
 | [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $74 | $149 | $349 | A wider trade |  |
 | [OrangeChat](https://aireceptionists.cc/receptionists/orangechat) | $74 | $149 | $299 | A wider trade |  |
 
-67 more have a published price. 73 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/solar-installers](https://aireceptionists.cc/for/solar-installers).
+70 more have a published price. 73 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/solar-installers](https://aireceptionists.cc/for/solar-installers).
 
 ## By the software you already use
 

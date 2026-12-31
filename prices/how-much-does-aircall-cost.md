@@ -67,15 +67,15 @@ Aircall says its AI receptionist can be set up in minutes, from a template, with
 
 ### Is Aircall AI Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Aircall AI Receptionist that costs least at that volume comes to $250 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 6 cost less (the lowest, GlobCall, $99) and 8 cost more. Across every kind of product for the same trades, 76 of 146 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Aircall AI Receptionist](https://aireceptionists.cc/receptionists/aircall/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Aircall AI Receptionist that costs least at that volume comes to $250 a month on its published prices. Of the 15 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 7 cost less (the lowest, GlobCall, $99) and 8 cost more. Across every kind of product for the same trades, 77 of 147 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Aircall AI Receptionist](https://aireceptionists.cc/receptionists/aircall/alternatives).
 
 ### Is Aircall AI Receptionist or Aira cheaper?
 
 At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $250 for Aircall AI Receptionist, on their published prices (read Dec 30, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs Aircall AI Receptionist, side by side](https://aireceptionists.cc/compare/aira-vs-aircall).
 
-### Is Aircall AI Receptionist or Ask Benny cheaper?
+### Is Aircall AI Receptionist or Talkroute AI Receptionist cheaper?
 
-At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $250 for Aircall AI Receptionist, on their published prices (read Dec 30, 2026 and Dec 24, 2026). At another volume the order can change. [Aircall AI Receptionist vs Ask Benny, side by side](https://aireceptionists.cc/compare/aircall-vs-ask-benny).
+At 300 calls a month of about 3 minutes, Aircall AI Receptionist costs less: $250 a month against $255.50 for Talkroute AI Receptionist, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [Aircall AI Receptionist vs Talkroute AI Receptionist, side by side](https://aireceptionists.cc/compare/aircall-vs-talkroute).
 
 ### Does Aircall AI Receptionist have a free trial?
 
@@ -95,11 +95,11 @@ Aircall AI Receptionist says it connects to HubSpot, Salesforce, Calendly, Zende
 
 ### What kinds of business is Aircall AI Receptionist for?
 
-Aircall AI Receptionist names 4 trades on its own pages: medical practices, hotels and inns, real estate agents and nonprofits. It also sells to any small business.
+Aircall AI Receptionist names 6 trades on its own pages: medical practices, hotels and inns, financial advisors, real estate agents, nonprofits and schools. It also sells to any small business.
 
 ### What are the alternatives to Aircall AI Receptionist?
 
-274 other AI receptionists and answering services serve the same trades or any small business. Aircall AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+276 other AI receptionists and answering services serve the same trades or any small business. Aircall AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

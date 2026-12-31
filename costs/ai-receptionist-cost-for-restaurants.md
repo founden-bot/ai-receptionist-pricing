@@ -1,17 +1,17 @@
 # What does an AI receptionist cost a restaurant? (December 2026)
 
-An AI receptionist costs a restaurant from $50 a month (SkipCalls) for 300 calls of about 3 minutes, and the middle of 45 published bills is $250. For 100 calls it starts at $30 (SkipCalls) and for 500 and 1,000 calls at $99 (GlobCall). For 300 calls on a plan that connects directly to OpenTable it starts at $199 (Loman AI), to Resy at $199 (Loman AI) and to Toast at $199 (Loman AI).
+An AI receptionist costs a restaurant from $50 a month (SkipCalls) for 300 calls of about 3 minutes, and the middle of 47 published bills is $256. For 100 calls it starts at $30 (SkipCalls) and for 500 and 1,000 calls at $99 (GlobCall). For 300 calls on a plan that connects directly to OpenTable it starts at $199 (Loman AI), to Resy at $199 (Loman AI) and to Toast at $199 (Loman AI).
 
 ## By number of calls
 
 | Calls a month | Lowest bill | At | Middle bill | Bills published |
 | ---: | ---: | --- | ---: | ---: |
-| 100 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $135 | 48 |
-| 200 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $206 | 47 |
-| 300 | $50 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $250 | 45 |
-| 500 | $99* | [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $339 | 43 |
-| 1,000 | $99* | [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $579 | 39 |
-| 2,000 | $99* | [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $1,226 | 39 |
+| 100 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $135 | 50 |
+| 200 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $205 | 49 |
+| 300 | $50 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $256 | 47 |
+| 500 | $99* | [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $349 | 45 |
+| 1,000 | $99* | [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $637 | 41 |
+| 2,000 | $99* | [GlobCall](https://aireceptionists.cc/receptionists/globcall) | $1,226 | 41 |
 
 A plan marked * prints no number of calls it stops at; its terms may still limit unusual use.
 
@@ -19,12 +19,12 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 
 | The plan | Lowest at 300 calls | Lowest at 1,000 calls | To choose from |
 | --- | --- | --- | ---: |
-| Books the appointment | $50 (SkipCalls) | $99 (GlobCall) | 47 |
-| Puts urgent calls through to you | $50 (SkipCalls) | $99 (GlobCall) | 43 |
-| Texts the caller | $50 (SkipCalls) | $99 (GlobCall) | 40 |
-| All three on one plan | $50 (SkipCalls) | $99 (GlobCall) | 37 |
-| Answers in Spanish | $50 (SkipCalls) | $150 (Maple) | 33 |
-| Prints how much use is included | $50 (SkipCalls) | $250 (NeverClosed.AI) | 40 |
+| Books the appointment | $50 (SkipCalls) | $99 (GlobCall) | 49 |
+| Puts urgent calls through to you | $50 (SkipCalls) | $99 (GlobCall) | 45 |
+| Texts the caller | $50 (SkipCalls) | $99 (GlobCall) | 42 |
+| All three on one plan | $50 (SkipCalls) | $99 (GlobCall) | 39 |
+| Answers in Spanish | $50 (SkipCalls) | $150 (Maple) | 34 |
+| Prints how much use is included | $50 (SkipCalls) | $250 (NeverClosed.AI) | 42 |
 
 ## The software restaurants use
 
@@ -65,8 +65,10 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [Yelp Host](https://aireceptionists.cc/receptionists/yelp-host) | $249 | $249 | $249 | $374 |
 | [NeverClosed.AI](https://aireceptionists.cc/receptionists/neverclosed-ai) | $250 | $250 | $250 | $250 |
 | [Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute) | $133 | $256 | $406 | $781 |
+| [Leadlock](https://aireceptionists.cc/receptionists/leadlock) | $151 | $259 | $367 | $637 |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $114 | $264 | $414 | $789 |
 | [AI Phone 360](https://aireceptionists.cc/receptionists/ai-phone-360) | $116 | $266 | $416 | $686 |
+| [Zoom AI Receptionist](https://aireceptionists.cc/receptionists/zoom-ai-receptionist) | $108 | $288 | $468 | $918 |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $100 | $298 | $496 | $991 |
 | [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) | $149 | $299 | $499 | $874 |
 | [Hailey](https://aireceptionists.cc/receptionists/hailey) | $199 | $299 | $449 | $824 |
@@ -106,11 +108,11 @@ For the calls you forward. Set your phone to forward only when nobody answers an
 
 **What happens when a month is busier than the plan?**
 
-Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. 9 of the 48 priced here have no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
+Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. 9 of the 50 priced here have no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
 
 **Is an AI receptionist cheaper than an answering service?**
 
-Usually. Where people answer, 300 calls of 3 minutes start at $340 (Answering Specialists) a month across 12 services that do the whole job, against $250 for the middle AI receptionist here. A person is still the better choice where callers are upset or no two conversations are alike.
+Usually. Where people answer, 300 calls of 3 minutes start at $340 (Answering Specialists) a month across 12 services that do the whole job, against $256 for the middle AI receptionist here. A person is still the better choice where callers are upset or no two conversations are alike.
 
 ---
 

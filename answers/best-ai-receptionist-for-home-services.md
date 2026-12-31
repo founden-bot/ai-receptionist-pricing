@@ -1,10 +1,10 @@
 # Best AI receptionist for home service businesses: real monthly bills compared (December 2026)
 
-**Short answer.** 148 AI receptionists and answering services say on their own pages that they serve home service businesses. For 300 calls a month, the lowest bills are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40) and [Clara](https://aireceptionists.cc/receptionists/clara) ($40). If your bookings live in Housecall Pro, start with the ones that connect to it directly: [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146) and [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, OrangeChat scored 95, VoiceFleet scored 95 and Reception scored 88 of 100.
+**Short answer.** 151 AI receptionists and answering services say on their own pages that they serve home service businesses. For 300 calls a month, the lowest bills are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40) and [Clara](https://aireceptionists.cc/receptionists/clara) ($40). If your bookings live in Housecall Pro, start with the ones that connect to it directly: [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($146) and [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, OrangeChat scored 95, VoiceFleet scored 95 and Reception scored 88 of 100.
 
 A home service company that runs more than one kind of job gets calls that need sorting before they need answering: a no-heat emergency, a quote for a new install, a maintenance-plan visit to move, a question about last week's invoice. The receptionist has to tell them apart, price each from its own list and put each on the right technician's calendar, because the homeowner hires the first business that answers.
 
-Multiple locations? [Compare the group bill with a separate number for each branch](multi-location-ai-receptionist-pricing.md). The prices below cover a single account.
+Multiple locations? [Compare true group bills and run the 3-call same-number branch routing test](multi-location-ai-receptionist-pricing.md). The prices below cover a single location.
 
 ## What each costs home service businesses
 
@@ -26,7 +26,7 @@ Multiple locations? [Compare the group bill with a separate number for each bran
 | [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $74 | $149 | $349 | Yes | Housecall Pro, Workiz, Service Fusion |
 | [OrangeChat](https://aireceptionists.cc/receptionists/orangechat) | $74 | $149 | $299 | Yes |  |
 
-63 more have a published price. 70 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/home-services](https://aireceptionists.cc/for/home-services).
+66 more have a published price. 70 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/home-services](https://aireceptionists.cc/for/home-services).
 
 ## By the software you already use
 

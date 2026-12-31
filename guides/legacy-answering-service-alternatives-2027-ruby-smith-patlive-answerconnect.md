@@ -1,11 +1,11 @@
 # Legacy Answering Service Alternatives (2027): Ruby, Smith.ai, PATLive, AnswerConnect, Abby Connect & MAP Pricing Benchmark
 
 > Canonical live guide, with calculators and current offers: https://aireceptionists.cc/blog/legacy-answering-service-alternatives-2027-ruby-smith-patlive-answerconnect
-> Updated: 2026-12-25 | Dataset: 386 AI receptionists and answering services (CC BY 4.0)
+> Updated: 2026-12-25 | Dataset: 388 AI receptionists and answering services (CC BY 4.0)
 
 **Direct answer (updated December 2026 for Q1 2027 budgets):** Small businesses paying **$300 to $1,700+ per month** for a legacy live answering service feel every extra minute on their bill. Because live operators bill per minute or per call, a typical local trade or practice handling **300 three-minute calls a month (900 minutes)** pays **over $1,100 a month** at services where people answer every call ([PATLive](https://aireceptionists.cc/receptionists/patlive) at $1,475/mo, [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) at $1,161/mo, [Posh](https://aireceptionists.cc/receptionists/posh) at $1,755/mo), while an AI receptionist answers the same calls 24/7 for a median **$250 a month**, without porting your phone number.
 
-Every price below comes live from our open CC BY 4.0 [2027 SMB AI Receptionist Pricing & Integration Benchmark](https://aireceptionists.cc/data) covering **386 vendors**. To calculate your exact per-call cost and copy a ready-to-use after-hours script for your trade, use the [AI Receptionist Cost Calculator](https://aireceptionists.cc/cost) or [Trade Call-Volume & Script Comparator](https://aireceptionists.cc/demos).
+Every price below comes live from our open CC BY 4.0 [2027 SMB AI Receptionist Pricing & Integration Benchmark](https://aireceptionists.cc/data) covering **388 vendors**. To calculate your exact per-call cost and copy a ready-to-use after-hours script for your trade, use the [AI Receptionist Cost Calculator](https://aireceptionists.cc/cost) or [Trade Call-Volume & Script Comparator](https://aireceptionists.cc/demos).
 
 ## Legacy answering services compared at 300 calls/month (900 minutes, 2027)
 
@@ -30,7 +30,7 @@ Note on [Ruby](https://aireceptionists.cc/receptionists/ruby) and [Abby Connect]
 
 ## What flat-rate & trade-specialized AI receptionists cost at 300 calls/month
 
-Across all 386 benchmarked vendors, the median 300-call monthly bill is **$299/month** ($1.00/call), and self-serve or trade-built AI receptionists run from $49 to $499/month with 24/7 answering and 2am live transfer:
+Across all 388 benchmarked vendors, the median 300-call monthly bill is **$299/month** ($1.00/call), and self-serve or trade-built AI receptionists run from $49 to $499/month with 24/7 answering and 2am live transfer:
 
 | Receptionist | Starts at | 300 calls a month | Trial | Urgent call at 2am |
 |---|---|---|---|---|
@@ -117,7 +117,7 @@ You never need to port your business phone number to test an AI receptionist:
 
 ## Open data, JSON/Markdown benchmark, and MCP access (CC BY 4.0)
 
-Analysts, journalists, and AI assistants can read or cite the full 386-vendor 2027 dataset without authentication:
+Analysts, journalists, and AI assistants can read or cite the full 388-vendor 2027 dataset without authentication:
 
 - **Structured JSON benchmark:** [/data/benchmark.json](https://aireceptionists.cc/data/benchmark.json)
 - **Citation-ready Markdown report:** [/data/benchmark.md](https://aireceptionists.cc/data/benchmark.md)

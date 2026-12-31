@@ -1,11 +1,11 @@
 # 2027 Home-Services Missed-Call ROI & AI Receptionist Comparison: Electricians, Locksmiths, Garage Door, Appliance Repair & Towing
 
 > Canonical live guide, with calculators and current offers: https://aireceptionists.cc/blog/home-services-trades-missed-call-roi-benchmark-2027
-> Updated: 2026-12-19 | Dataset: 386 AI receptionists and answering services (CC BY 4.0)
+> Updated: 2026-12-19 | Dataset: 388 AI receptionists and answering services (CC BY 4.0)
 
 **Direct answer (updated December 2026 for Q1 2027 home-service budgets):** Across rapid-dispatch local trades (electricians, locksmiths, garage door repair, appliance repair, towing, and general contractors), callers almost never leave voicemails because the job is immediate: a car trapped behind a broken torsion spring, a tripped main breaker, a driver locked out at 11pm, or a warm refrigerator. In our editable starting scenarios, missing **8 to 12 calls per week** leaves **from $58,455 a year (locksmiths) to $207,840 (general contractors)** in recoverable revenue on the table, while a month of 300 calls on an AI receptionist starts at [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39/mo) for electricians and [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20/mo) across home-service contractors. A plan that also puts a 2am caller through to a person can cost more: the table below has each one.
 
-Every vendor price, overage calculation, free trial, 2am emergency routing rule, and dispatch software integration below is generated live from our 386-vendor open dataset on [/data](https://aireceptionists.cc/data).
+Every vendor price, overage calculation, free trial, 2am emergency routing rule, and dispatch software integration below is generated live from our 388-vendor open dataset on [/data](https://aireceptionists.cc/data).
 
 ## 2027 missed-call revenue loss by trade (editable worked scenarios)
 
@@ -143,4 +143,4 @@ Explore every vendor supporting your exact software stack on [ServiceTitan](http
 - Compare trade hubs directly: [Electricians](https://aireceptionists.cc/for/electricians), [Locksmiths](https://aireceptionists.cc/for/locksmiths), [Garage Door](https://aireceptionists.cc/for/garage-door), [Appliance Repair](https://aireceptionists.cc/for/appliance-repair), [Towing](https://aireceptionists.cc/for/towing), and [Contractors](https://aireceptionists.cc/for/contractors).
 - Compare 2am emergency handling: [Emergency Calls Hub](https://aireceptionists.cc/emergency-calls) and [After-Hours Comparison](https://aireceptionists.cc/after-hours).
 - Check active free trials and verified reader discounts on [/deals](https://aireceptionists.cc/deals) and [/free-trial](https://aireceptionists.cc/free-trial).
-- See the master 386-vendor matrix in our [2027 AI Receptionist Pricing Comparison](https://aireceptionists.cc/blog/ai-receptionist-pricing-comparison-2027), download raw CSV/JSON data on [/data](https://aireceptionists.cc/data), or connect an AI assistant to `https://aireceptionists.cc/mcp`.
+- See the master 388-vendor matrix in our [2027 AI Receptionist Pricing Comparison](https://aireceptionists.cc/blog/ai-receptionist-pricing-comparison-2027), download raw CSV/JSON data on [/data](https://aireceptionists.cc/data), or connect an AI assistant to `https://aireceptionists.cc/mcp`.

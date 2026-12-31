@@ -1,6 +1,6 @@
 # Does Ringzy AI have a promo code or a discount? (December 2026)
 
-Yes. These were the offers available on December 30, 2026.
+Yes. These were the offers available on December 31, 2026.
 
 Holiday offer: 2 months free on Basic or Pro with code HOLIDAY2026, by 31 Jan. The last day is January 31, 2027. Enter HOLIDAY2026 under "Add promotion code" at Ringzy's checkout. One per business. The free months include the plan's minutes (200 on Basic, 500 on Pro), with no extra minutes until they end. Not for the Enterprise plan or prepaid cards. Ringzy sells to businesses in the United States and Canada. [See the sale](https://aireceptionists.cc/deals#deal-sale-seasonal-ringzy-ai) (checked December 30, 2026).
 

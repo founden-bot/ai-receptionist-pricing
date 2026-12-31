@@ -1,6 +1,6 @@
-# AI receptionists that work with Microsoft Outlook: 89 compared by monthly bill (December 2026)
+# AI receptionists that work with Microsoft Outlook: 90 compared by monthly bill (December 2026)
 
-**Short answer.** 89 AI receptionists and answering services say on their own pages that they connect to Microsoft Outlook, 69 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50) and [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) ($99), each on a plan that includes the connection.
+**Short answer.** 90 AI receptionists and answering services say on their own pages that they connect to Microsoft Outlook, 70 of them directly. For 300 calls a month, the lowest bills among the direct ones are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50) and [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) ($99), each on a plan that includes the connection.
 
 ## What each says about Microsoft Outlook
 
@@ -18,6 +18,7 @@
 | [Upfirst](https://aireceptionists.cc/receptionists/upfirst) | $160 | Direct | "Make / Outlook / Square / Zapier" ([source](https://upfirst.ai/integrations)) |
 | [While You Work](https://aireceptionists.cc/receptionists/while-you-work) | $165 | Direct | "connect your Google Calendar or your Outlook calendar" ([source](https://whileyouwork.ai/en-gb/integrations/)) |
 | [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $180 | Direct | "Calendar Google Calendar, Outlook, Calendly, Cal.com" ([source](https://echocall.de/en/integration)) |
+| [CallBetter](https://aireceptionists.cc/receptionists/callbetter) | $184 | Direct | "Connect your company's Google Workspace or Microsoft 365, or let each person connect their own Google or Outlook calendar." ([source](https://www.callbetter.com/smb)) |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Direct | "Marlie AI handles every inbound call and sends a structured summary to Microsoft Outlook" ([source](https://www.marlie.ai/integrations/outlook)) |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Direct | "Connect your Outlook calendar so your agent books appointments" ([source](https://www.getnextphone.com/help/connect-your-tools/outlook-calendar)) |
 | [Property Answer AI](https://aireceptionists.cc/receptionists/property-answer-ai) | $199 | Direct | "Microsoft Outlook Calendar Coordinate property management schedules seamlessly across teams using Microsoft Outlook Calendar integration" ([source](https://propertyanswerai.com/integration)) |
@@ -30,9 +31,8 @@
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Direct | "The Outlook Calendar integration gives Nextiva’s AI Employees direct access to Microsoft Outlook Calendar." ([source](https://www.nextiva.com/integrations/outlook-calendar)) |
 | [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) | $299 | Direct | "Books appointments in Google Calendar, Outlook, Calendly, or Cal.com" ([source](https://www.cloudtalk.io/ai-receptionist/)) |
 | [NuTalk](https://aireceptionists.cc/receptionists/nutalk) | $299 | Direct | "Booking in NuTalk scheduling, Google Calendar, Outlook or Cal.com" ([source](https://www.nutalk.ai/en)) |
-| [VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet) | $299 | Direct | "Sync bookings to Outlook so callers can schedule while your team stays focused." ([source](https://voicefleet.ai/integrations/microsoft-365)) |
 
-Also: Abby Connect, AgentZap, Alert Communications, Allo AI Receptionist, AnswerConnect, Autocalls, AutoRev, bOnline, Call Crew, Carly, Clerx, Convocore, Dialbox, Dialzara, echowin, FieldCamp, Frontivo.io, Hazel, Intercom Fin Voice, Intermedia Unite, Johnni AI, JustCall, LegalClerk.ai, Lindy, Lippy, Local Call AI, MairyAI, Marblism, Moneypenny, Ooma AI Receptionist, Phone.com AI Receptionist, Phonely, PLMBR, PolyAI, RingCentral AI Receptionist, Ringmere, Sophiie, SUPERAGENT AI, Telnyx AI and Trillet Juney and 24 more.
+Also: Abby Connect, AgentZap, Alert Communications, Allo AI Receptionist, AnswerConnect, Autocalls, AutoRev, bOnline, Call Crew, Carly, Clerx, Convocore, Dialbox, Dialzara, echowin, FieldCamp, Frontivo.io, Hazel, Intercom Fin Voice, Intermedia Unite, Johnni AI, JustCall, LegalClerk.ai, Lindy, Lippy, Local Call AI, MairyAI, Marblism, Moneypenny, Ooma AI Receptionist, Phone.com AI Receptionist, Phonely, PLMBR, PolyAI, RingCentral AI Receptionist, Ringmere, Sophiie, SUPERAGENT AI, Telnyx AI and Trillet Juney and 25 more.
 
 ## Before you pay
 

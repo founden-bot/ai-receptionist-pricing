@@ -1,6 +1,6 @@
 # Does OnCrew have a promo code or a discount? (December 2026)
 
-Yes. These were the offers available on December 30, 2026.
+Yes. These were the offers available on December 31, 2026.
 
 50% off your first monthly bill ($24.50 Starter, $74.50 Pro, or $174.50 Business), 14-day no-card trial, and first overage month free (new OnCrew shops on monthly plans; annual plans already include 2 months free). [See the discount and terms](https://aireceptionists.cc/deals#deal-vendor-oncrew).
 

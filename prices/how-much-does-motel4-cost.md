@@ -47,7 +47,7 @@ It is based in San Francisco, United States. We looked on Dec 30, 2026 and found
 
 ### Is motel4 cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of motel4 that costs least at that volume comes to $221 a month on its published prices. Of the 80 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 47 cost less (the lowest, Caddy, $19.99) and 33 cost more. Across every kind of product for the same trades, 67 of 135 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than motel4](https://aireceptionists.cc/receptionists/motel4/alternatives).
+At 300 calls a month of about 3 minutes, the plan of motel4 that costs least at that volume comes to $221 a month on its published prices. Of the 80 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 47 cost less (the lowest, Caddy, $19.99) and 33 cost more. Across every kind of product for the same trades, 68 of 136 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than motel4](https://aireceptionists.cc/receptionists/motel4/alternatives).
 
 ### Is motel4 or AgentZap cheaper?
 
@@ -79,7 +79,7 @@ motel4 names one trade on its own pages: hotels and inns.
 
 ### What are the alternatives to motel4?
 
-232 other AI receptionists and answering services serve the same trades. motel4 alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+233 other AI receptionists and answering services serve the same trades. motel4 alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -1,6 +1,6 @@
 # Does Leadlock have a promo code or a discount? (December 2026)
 
-Yes. These were the offers available on December 30, 2026.
+Yes. These were the offers available on December 31, 2026.
 
 25% off the first month with code AIRECEPTIONISTS. [See the discount and terms](https://aireceptionists.cc/deals#deal-vendor-leadlock).
 

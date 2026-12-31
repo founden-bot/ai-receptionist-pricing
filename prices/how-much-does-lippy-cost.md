@@ -57,7 +57,7 @@ It has 4.0 of 5 from 3 reviews on Trustpilot (Dec 30, 2026).
 
 ### Is Lippy cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Lippy that costs least at that volume comes to $450 a month on its published prices. Of the 114 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 96 cost less (the lowest, Caddy, $19.99) 1 the same, and 17 cost more. Across every kind of product for the same trades, 138 of 178 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Lippy](https://aireceptionists.cc/receptionists/lippy/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Lippy that costs least at that volume comes to $450 a month on its published prices. Of the 115 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 97 cost less (the lowest, Caddy, $19.99) 1 the same, and 17 cost more. Across every kind of product for the same trades, 140 of 180 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Lippy](https://aireceptionists.cc/receptionists/lippy/alternatives).
 
 ### Is Lippy or Frontivo.io cheaper?
 
@@ -89,7 +89,7 @@ Lippy names 37 trades on its own pages: dental offices, medical practices, med s
 
 ### What are the alternatives to Lippy?
 
-354 other AI receptionists and answering services serve the same trades or any small business. Lippy alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+356 other AI receptionists and answering services serve the same trades or any small business. Lippy alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

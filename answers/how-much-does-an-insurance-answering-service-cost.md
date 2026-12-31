@@ -11,6 +11,7 @@
 | [Davinci Virtual](https://aireceptionists.cc/receptionists/davinci-virtual) (weekdays, $95 setup) | 300 | $567 |
 | [Posh Virtual Receptionists](https://aireceptionists.cc/receptionists/posh) (may use AI too) | 400 | $828 |
 | [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) | billed by the call | $915 |
+| [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) (people by day) | 342 | $1,024 |
 | [Ruby](https://aireceptionists.cc/receptionists/ruby) | 400 | $1,770 |
 
 ## Before you choose

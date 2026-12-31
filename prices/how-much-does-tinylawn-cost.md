@@ -51,7 +51,7 @@ It is based in Atlanta, United States. We looked on Dec 30, 2026 and found fewer
 
 ### Is Tinylawn cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Tinylawn that costs least at that volume comes to $489 a month on its published prices. Of the 87 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 78 cost less (the lowest, Caddy, $19.99) and 9 cost more. Across every kind of product for the same trades, 115 of 143 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Tinylawn](https://aireceptionists.cc/receptionists/tinylawn/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Tinylawn that costs least at that volume comes to $489 a month on its published prices. Of the 88 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 79 cost less (the lowest, Caddy, $19.99) and 9 cost more. Across every kind of product for the same trades, 118 of 146 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Tinylawn](https://aireceptionists.cc/receptionists/tinylawn/alternatives).
 
 ### Is Tinylawn or CallSetter AI cheaper?
 
@@ -83,7 +83,7 @@ Tinylawn names 5 trades on its own pages: pest control companies, landscaping an
 
 ### What are the alternatives to Tinylawn?
 
-244 other AI receptionists and answering services serve the same trades. Tinylawn alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+247 other AI receptionists and answering services serve the same trades. Tinylawn alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

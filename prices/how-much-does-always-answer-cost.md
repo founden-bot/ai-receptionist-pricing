@@ -60,7 +60,7 @@ Always Answer names 16 trades on its own pages: medical practices, HVAC contract
 
 ### What are the alternatives to Always Answer?
 
-323 other AI receptionists and answering services serve the same trades or any small business. Always Answer alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+325 other AI receptionists and answering services serve the same trades or any small business. Always Answer alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

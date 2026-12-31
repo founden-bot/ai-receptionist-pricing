@@ -47,15 +47,15 @@ We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot
 
 ### Is HelloSetter cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of HelloSetter that costs least at that volume comes to $297 a month on its published prices. Of the 89 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 56 cost less (the lowest, Caddy, $19.99) and 33 cost more. Across every kind of product for the same trades, 83 of 149 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than HelloSetter](https://aireceptionists.cc/receptionists/hellosetter/alternatives).
+At 300 calls a month of about 3 minutes, the plan of HelloSetter that costs least at that volume comes to $297 a month on its published prices. Of the 90 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 56 cost less (the lowest, Caddy, $19.99) and 34 cost more. Across every kind of product for the same trades, 84 of 151 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than HelloSetter](https://aireceptionists.cc/receptionists/hellosetter/alternatives).
 
 ### Is HelloSetter or CallSetter AI cheaper?
 
 At 300 calls a month of about 3 minutes, HelloSetter costs less: $297 a month against $587 for CallSetter AI, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [CallSetter AI vs HelloSetter, side by side](https://aireceptionists.cc/compare/callsetter-ai-vs-hellosetter).
 
-### Is HelloSetter or Jodie cheaper?
+### Is HelloSetter or Jobber Receptionist cheaper?
 
-At 300 calls a month of about 3 minutes, Jodie costs less: $49 a month against $297 for HelloSetter, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [HelloSetter vs Jodie, side by side](https://aireceptionists.cc/compare/hellosetter-vs-jodie).
+At 300 calls a month of about 3 minutes, HelloSetter costs less: $297 a month against $306 for Jobber Receptionist, on their published prices (read Dec 30, 2026 and Dec 23, 2026). At another volume the order can change. [HelloSetter vs Jobber Receptionist, side by side](https://aireceptionists.cc/compare/hellosetter-vs-jobber-receptionist).
 
 ### Does HelloSetter have a free trial?
 
@@ -79,7 +79,7 @@ HelloSetter names 20 trades on its own pages: HVAC contractors, plumbers, electr
 
 ### What are the alternatives to HelloSetter?
 
-263 other AI receptionists and answering services serve the same trades. HelloSetter alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+265 other AI receptionists and answering services serve the same trades. HelloSetter alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

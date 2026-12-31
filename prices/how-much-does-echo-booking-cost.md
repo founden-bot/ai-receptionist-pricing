@@ -8,7 +8,7 @@ What 300 calls a month cost at Echo Booking cannot be worked out from its pages.
 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
-| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | athenahealth, eClinicalWorks, Epic, Acuity Scheduling |
+| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | athenahealth, Dentrix Ascend, eClinicalWorks, NextGen |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Dentrix Ascend, Open Dental, athenahealth, eClinicalWorks |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Open Dental, eClinicalWorks, athenahealth, Epic |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Open Dental, athenahealth, eClinicalWorks, NextGen |
@@ -46,7 +46,7 @@ Echo Booking names 5 trades on its own pages: dental offices, medical practices,
 
 ### What are the alternatives to Echo Booking?
 
-281 other AI receptionists and answering services serve the same trades. Echo Booking alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+282 other AI receptionists and answering services serve the same trades. Echo Booking alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

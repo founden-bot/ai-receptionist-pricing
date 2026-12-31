@@ -1,5 +1,4 @@
 vendor,slug,offer_type,offer,code,ends_on,read_on,source,page
-"Aircall AI Receptionist","aircall","sale on its own page","New Year offer for new customers: 2 months off any annual plan, claimed before 31 Dec","","2026-12-30","2026-12-30","https://aircall.io/new-year-offer/","https://aireceptionists.cc/deals#deal-sale-seasonal-aircall"
 "CallRail Voice Assist","callrail","sale on its own page","$75 a month shown with $95 crossed out, for 50 calls and texting","","","2026-12-30","https://www.voiceassist.callrail.com/pricing","https://aireceptionists.cc/deals#deal-sale-seasonal-callrail"
 "Jobber Receptionist","jobber-receptionist","sale on its own page","Year-end offer: up to 40% off a Jobber plan's first 12 months, paid a year ahead, by 31 Dec","","2026-12-31","2026-12-30","https://www.getjobber.com/pricing/","https://aireceptionists.cc/deals#deal-sale-seasonal-jobber-receptionist"
 "Ringzy AI","ringzy-ai","sale on its own page","Holiday offer: 2 months free on Basic or Pro with code HOLIDAY2026, by 31 Jan","HOLIDAY2026","2027-01-31","2026-12-30","https://ringzy.ai/pricing","https://aireceptionists.cc/deals#deal-sale-seasonal-ringzy-ai"
@@ -9,7 +8,7 @@ vendor,slug,offer_type,offer,code,ends_on,read_on,source,page
 "Rosie","rosie","discount for our readers","50% off the first month (applied automatically at checkout)","","","","","https://aireceptionists.cc/deals#deal-vendor-rosie"
 "Ruby","ruby","discount for our readers","Up to $150 off the first month","","","","","https://aireceptionists.cc/deals#deal-vendor-ruby"
 "Jobber Receptionist","jobber-receptionist","discount for our readers","20% off your first 6 months","","","","","https://aireceptionists.cc/deals#deal-vendor-jobber-receptionist"
-"Marblism","marblism","discount for our readers","60% off the yearly plan for new users until 30 Dec (applied automatically at checkout)","","2026-12-30","","","https://aireceptionists.cc/deals#deal-vendor-marblism"
+"Marblism","marblism","discount for our readers","10% off for life","","","","","https://aireceptionists.cc/deals#deal-vendor-marblism"
 "smrtPhone","smrtphone","discount for our readers","30% off smrtPhone Standard or Pro for 3 months","OMEGAENTERPRISEINC30","","","","https://aireceptionists.cc/deals#deal-vendor-smrtphone"
 "MairyAI","mairyai","discount for our readers","10% off your first 3 monthly payments on any plan (applied automatically at checkout)","","","","","https://aireceptionists.cc/deals#deal-vendor-mairyai"
 "Crevio","crevio","discount for our readers","20% off for 3 months","","","","","https://aireceptionists.cc/deals#deal-vendor-crevio"

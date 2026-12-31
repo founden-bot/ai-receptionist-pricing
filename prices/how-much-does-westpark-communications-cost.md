@@ -46,7 +46,7 @@ Westpark Communications names 8 trades on its own pages: dental offices, medical
 
 ### What are the alternatives to Westpark Communications?
 
-326 other AI receptionists and answering services serve the same trades or any small business. Westpark Communications alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+328 other AI receptionists and answering services serve the same trades or any small business. Westpark Communications alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

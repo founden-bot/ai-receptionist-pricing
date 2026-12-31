@@ -50,7 +50,7 @@ No. Its lowest price is $44 a month, as on 6 dated copies of its pricing page fr
 
 ### Does Marblism have a promo code or discount?
 
-Marblism gives a new customer who signs up through our link 60% off the yearly plan for new users until 30 Dec (applied automatically at checkout), as its own terms state. No code is needed: the offer comes with the link. We do not test offers at checkout, so check that it shows before you pay. [Marblism discount: the terms, and what you pay after it](https://aireceptionists.cc/receptionists/marblism/promo-code).
+Marblism gives a new customer who signs up through our link 10% off for life, as its own terms state. No code is needed: the offer comes with the link. We do not test offers at checkout, so check that it shows before you pay. [Marblism discount: the terms, and what you pay after it](https://aireceptionists.cc/receptionists/marblism/promo-code).
 
 ### Does Marblism have a free trial?
 
@@ -78,7 +78,7 @@ Marblism names one trade on its own pages: home service businesses. It also sell
 
 ### What are the alternatives to Marblism?
 
-251 other AI receptionists and answering services serve the same trades or any small business. Marblism alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+253 other AI receptionists and answering services serve the same trades or any small business. Marblism alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

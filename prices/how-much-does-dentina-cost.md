@@ -53,7 +53,7 @@ No. Its lowest price is $299 a month, as on 3 dated copies of its pricing page f
 
 ### Is Dentina cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Dentina that costs least at that volume comes to $299 a month on its published prices. Of the 87 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 55 cost less (the lowest, Caddy, $19.99) 3 the same, and 29 cost more. Across every kind of product for the same trades, 82 of 142 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Dentina](https://aireceptionists.cc/receptionists/dentina/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Dentina that costs least at that volume comes to $299 a month on its published prices. Of the 87 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 55 cost less (the lowest, Caddy, $19.99) 3 the same, and 29 cost more. Across every kind of product for the same trades, 83 of 143 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Dentina](https://aireceptionists.cc/receptionists/dentina/alternatives).
 
 ### Is Dentina or AgentZap cheaper?
 
@@ -89,7 +89,7 @@ Dentina names one trade on its own pages: dental offices.
 
 ### What are the alternatives to Dentina?
 
-258 other AI receptionists and answering services serve the same trades. Dentina alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+259 other AI receptionists and answering services serve the same trades. Dentina alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

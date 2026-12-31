@@ -50,7 +50,7 @@ It is based in Houston, US. We looked on Dec 30, 2026 and found fewer than three
 
 ### Is LucroVox cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of LucroVox that costs least at that volume comes to $349 a month on its published prices. Of the 93 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 67 cost less (the lowest, Caddy, $19.99) 1 the same, and 25 cost more. Across every kind of product for the same trades, 100 of 153 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than LucroVox](https://aireceptionists.cc/receptionists/lucrovox/alternatives).
+At 300 calls a month of about 3 minutes, the plan of LucroVox that costs least at that volume comes to $349 a month on its published prices. Of the 94 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 67 cost less (the lowest, Caddy, $19.99) 1 the same, and 26 cost more. Across every kind of product for the same trades, 101 of 155 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than LucroVox](https://aireceptionists.cc/receptionists/lucrovox/alternatives).
 
 ### Is LucroVox or AgentZap cheaper?
 
@@ -86,7 +86,7 @@ LucroVox names 6 trades on its own pages: med spas, HVAC contractors, plumbers, 
 
 ### What are the alternatives to LucroVox?
 
-278 other AI receptionists and answering services serve the same trades or any small business. LucroVox alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+280 other AI receptionists and answering services serve the same trades or any small business. LucroVox alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

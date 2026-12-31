@@ -1,6 +1,6 @@
 # Best AI receptionist for moving companies: real monthly bills compared (December 2026)
 
-**Short answer.** 160 AI receptionists and answering services say on their own pages that they serve moving companies. For 300 calls a month, the lowest bills are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40). If your bookings live in Workiz, start with the ones that connect to it directly: [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149), [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149) and [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, QuickVOC scored 98, OrangeChat scored 95 and VoiceFleet scored 95 of 100.
+**Short answer.** 163 AI receptionists and answering services say on their own pages that they serve moving companies. For 300 calls a month, the lowest bills are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40). If your bookings live in Workiz, start with the ones that connect to it directly: [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149), [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149) and [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, QuickVOC scored 98, OrangeChat scored 95 and VoiceFleet scored 95 of 100.
 
 A moving company's phone is quote requests with a date, a size and two addresses, customers confirming a move, and changes in the last week before it. People asking for a quote call several movers, so the first to answer and quote has the edge.
 
@@ -24,7 +24,7 @@ A moving company's phone is quote requests with a date, a size and two addresses
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $68 | $146 | $218 | A wider trade | Housecall Pro, HubSpot, Salesforce |
 | [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $74 | $149 | $349 | A wider trade | Workiz, Housecall Pro |
 
-74 more have a published price. 71 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/moving-companies](https://aireceptionists.cc/for/moving-companies).
+77 more have a published price. 71 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/moving-companies](https://aireceptionists.cc/for/moving-companies).
 
 ## By the software you already use
 

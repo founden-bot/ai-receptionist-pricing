@@ -55,7 +55,7 @@ No. Its lowest price is $10 a month (10 calls), as on 2 dated copies of its pric
 
 ### Is ReceptionHQ cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of ReceptionHQ that costs least at that volume comes to $270 a month on its published prices. Of the 9 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 0 cost less and 9 cost more. Across every kind of product for the same trades, 84 of 156 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq/alternatives).
+At 300 calls a month of about 3 minutes, the plan of ReceptionHQ that costs least at that volume comes to $270 a month on its published prices. Of the 9 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 0 cost less and 9 cost more. Across every kind of product for the same trades, 85 of 158 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq/alternatives).
 
 ### Is ReceptionHQ or Bland AI cheaper?
 
@@ -87,7 +87,7 @@ ReceptionHQ names 9 trades on its own pages: medical practices, HVAC contractors
 
 ### What are the alternatives to ReceptionHQ?
 
-310 other AI receptionists and answering services serve the same trades or any small business. ReceptionHQ alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+312 other AI receptionists and answering services serve the same trades or any small business. ReceptionHQ alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

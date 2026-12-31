@@ -28,10 +28,10 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 | Google Calendar, Jobber, ServiceTitan, Boulevard |
-| [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 | Calendly, Google Calendar, Jobber, PracticePanther |
 | [Futuro AI](https://aireceptionists.cc/receptionists/futuro) | $200 | Square Appointments, Boulevard, Mindbody, Google Calendar |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $298 | Google Calendar, Calendly, Zoho CRM, athenahealth |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $310 | Dentrix, Open Dental, Curve Dental, athenahealth |
+| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | Google Calendar, Calendly, Jobber, athenahealth |
 
 ## More about BuzzWisely
 
@@ -77,7 +77,7 @@ BuzzWisely names 9 trades on its own pages: dental offices, medical practices, H
 
 ### What are the alternatives to BuzzWisely?
 
-345 other AI receptionists and answering services serve the same trades or any small business. BuzzWisely alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+348 other AI receptionists and answering services serve the same trades or any small business. BuzzWisely alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

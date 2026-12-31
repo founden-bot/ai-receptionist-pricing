@@ -50,7 +50,7 @@ We hold no customer reviews of it, so ask it for two customers in your own trade
 
 ### Is AnswerOne of Texas cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of AnswerOne of Texas that costs least at that volume comes to $1,160 a month on its published prices. Of the 12 other live answering services that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, Answering Specialists, $340) 1 the same, and 8 cost more. Across every kind of product for the same trades, 141 of 153 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AnswerOne of Texas](https://aireceptionists.cc/receptionists/answerone-of-texas/alternatives).
+At 300 calls a month of about 3 minutes, the plan of AnswerOne of Texas that costs least at that volume comes to $1,160 a month on its published prices. Of the 12 other live answering services that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, Answering Specialists, $340) 1 the same, and 8 cost more. Across every kind of product for the same trades, 143 of 155 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than AnswerOne of Texas](https://aireceptionists.cc/receptionists/answerone-of-texas/alternatives).
 
 ### Is AnswerOne of Texas or AnswerMTI cheaper?
 
@@ -74,7 +74,7 @@ AnswerOne of Texas names 4 trades on its own pages: medical practices, home serv
 
 ### What are the alternatives to AnswerOne of Texas?
 
-307 other AI receptionists and answering services serve the same trades or any small business. AnswerOne of Texas alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+309 other AI receptionists and answering services serve the same trades or any small business. AnswerOne of Texas alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

@@ -74,7 +74,7 @@ ServiceTitan Virtual Agent names 5 trades on its own pages: HVAC contractors, pl
 
 ### What are the alternatives to ServiceTitan Virtual Agent?
 
-258 other AI receptionists and answering services serve the same trades. ServiceTitan Virtual Agent alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+260 other AI receptionists and answering services serve the same trades. ServiceTitan Virtual Agent alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

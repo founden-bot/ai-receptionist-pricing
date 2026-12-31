@@ -1,6 +1,6 @@
 # Best AI receptionist for auto repair shops: real monthly bills compared (December 2026)
 
-**Short answer.** 72 AI receptionists and answering services say on their own pages that they serve auto repair shops. For 300 calls a month, the lowest bills are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Clara](https://aireceptionists.cc/receptionists/clara) ($40) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49). If your bookings live in Tekmetric, start with the ones that connect to it directly: [VoiceController](https://aireceptionists.cc/receptionists/voicecontroller) ($359), [Merrows](https://aireceptionists.cc/receptionists/merrows) ($441) and [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450). If a caller must be able to reach a person outside your team, look at [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500), [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) ($530) and [Ambs Call Center](https://aireceptionists.cc/receptionists/ambs-call-center) ($638). On our identical test call, ElevenLabs Agents scored 98, QuickVOC scored 98 and VoiceFleet scored 95 of 100.
+**Short answer.** 73 AI receptionists and answering services say on their own pages that they serve auto repair shops. For 300 calls a month, the lowest bills are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Clara](https://aireceptionists.cc/receptionists/clara) ($40) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49). If your bookings live in Tekmetric, start with the ones that connect to it directly: [VoiceController](https://aireceptionists.cc/receptionists/voicecontroller) ($359), [Merrows](https://aireceptionists.cc/receptionists/merrows) ($441) and [Lippy](https://aireceptionists.cc/receptionists/lippy) ($450). If a caller must be able to reach a person outside your team, look at [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500), [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) ($530) and [Ambs Call Center](https://aireceptionists.cc/receptionists/ambs-call-center) ($638). On our identical test call, ElevenLabs Agents scored 98, QuickVOC scored 98 and VoiceFleet scored 95 of 100.
 
 Auto shop calls are appointment requests, status checks on a car already in the bay, and price questions, most of them while the service writer is with a customer at the counter.
 
@@ -24,7 +24,7 @@ Auto shop calls are appointment requests, status checks on a car already in the 
 | [RingOperator](https://aireceptionists.cc/receptionists/ringoperator) | $75 | $180 | $300 | Yes |  |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $67 | $199 | $399 | Yes | Shopmonkey |
 
-36 more have a published price. 21 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/auto-repair-shops](https://aireceptionists.cc/for/auto-repair-shops).
+37 more have a published price. 21 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/auto-repair-shops](https://aireceptionists.cc/for/auto-repair-shops).
 
 ## By the software you already use
 

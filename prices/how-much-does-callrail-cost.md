@@ -66,15 +66,15 @@ No. The lowest price of Voice Assist is $95 a month (50 calls), as on 4 dated co
 
 ### Is CallRail Voice Assist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of CallRail Voice Assist that costs least at that volume comes to $345 a month on its published prices. Of the 92 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 66 cost less (the lowest, Caddy, $19.99) and 26 cost more. Across every kind of product for the same trades, 99 of 151 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail/alternatives).
+At 300 calls a month of about 3 minutes, the plan of CallRail Voice Assist that costs least at that volume comes to $345 a month on its published prices. Of the 101 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 68 cost less (the lowest, Caddy, $19.99) and 33 cost more. Across every kind of product for the same trades, 102 of 162 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail/alternatives).
 
 ### Is CallRail Voice Assist or AgentZap cheaper?
 
 At 300 calls a month of about 3 minutes, CallRail Voice Assist costs less: $345 a month against $632.50 for AgentZap, on their published prices (read Dec 25, 2026 and Dec 30, 2026). At another volume the order can change. [AgentZap vs CallRail Voice Assist, side by side](https://aireceptionists.cc/compare/agentzap-vs-callrail).
 
-### Is CallRail Voice Assist or Aira cheaper?
+### Is CallRail Voice Assist or AutomateNexus Voice cheaper?
 
-At 300 calls a month of about 3 minutes, Aira costs less: $159.95 a month against $345 for CallRail Voice Assist, on their published prices (read Dec 25, 2026 and Dec 23, 2026). At another volume the order can change. [Aira vs CallRail Voice Assist, side by side](https://aireceptionists.cc/compare/aira-vs-callrail).
+At 300 calls a month of about 3 minutes, AutomateNexus Voice costs less: $89 a month against $345 for CallRail Voice Assist, on their published prices (read Dec 25, 2026 and Dec 30, 2026). At another volume the order can change. [AutomateNexus Voice vs CallRail Voice Assist, side by side](https://aireceptionists.cc/compare/automatenexus-voice-vs-callrail).
 
 ### Does CallRail Voice Assist have a promo code or discount?
 
@@ -102,11 +102,11 @@ CallRail Voice Assist says it connects to Google Calendar, Calendly, Yardi, Jobb
 
 ### What kinds of business is CallRail Voice Assist for?
 
-CallRail Voice Assist names 3 trades on its own pages: medical practices, home service businesses and property managers. It also sells to any small business.
+CallRail Voice Assist names 6 trades on its own pages: dental offices, medical practices, plumbers, home service businesses, law firms and property managers. It also sells to any small business.
 
 ### What are the alternatives to CallRail Voice Assist?
 
-295 other AI receptionists and answering services serve the same trades or any small business. CallRail Voice Assist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+326 other AI receptionists and answering services serve the same trades or any small business. CallRail Voice Assist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

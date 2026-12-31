@@ -1,17 +1,17 @@
 # What does an AI receptionist cost an auto repair shop? (December 2026)
 
-An AI receptionist costs an auto repair shop from $39 a month (RingReady) for 300 calls of about 3 minutes, and the middle of 44 published bills is $265. For 100 calls it starts at $30 (SkipCalls) and for 500 and 1,000 calls at $39 (RingReady). For 300 calls on a plan that connects directly to Tekmetric it starts at $359 (VoiceController), to Shopmonkey at $50 (SkipCalls) and to Mitchell 1 at $359 (VoiceController). A plan that also books, puts urgent calls through and texts the caller starts at $50 (SkipCalls).
+An AI receptionist costs an auto repair shop from $39 a month (RingReady) for 300 calls of about 3 minutes, and the middle of 45 published bills is $266. For 100 calls it starts at $30 (SkipCalls) and for 500 and 1,000 calls at $39 (RingReady). For 300 calls on a plan that connects directly to Tekmetric it starts at $359 (VoiceController), to Shopmonkey at $50 (SkipCalls) and to Mitchell 1 at $359 (VoiceController). A plan that also books, puts urgent calls through and texts the caller starts at $50 (SkipCalls).
 
 ## By number of calls
 
 | Calls a month | Lowest bill | At | Middle bill | Bills published |
 | ---: | ---: | --- | ---: | ---: |
-| 100 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $134 | 46 |
-| 200 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $212 | 46 |
-| 300 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $265 | 44 |
-| 500 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $366 | 41 |
-| 1,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $649 | 39 |
-| 2,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $1,289 | 38 |
+| 100 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $133 | 47 |
+| 200 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $206 | 47 |
+| 300 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $266 | 45 |
+| 500 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $386 | 42 |
+| 1,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $649 | 40 |
+| 2,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $1,299 | 39 |
 
 A plan marked * prints no number of calls it stops at; its terms may still limit unusual use.
 
@@ -19,12 +19,12 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 
 | The plan | Lowest at 300 calls | Lowest at 1,000 calls | To choose from |
 | --- | --- | --- | ---: |
-| Books the appointment | $40 (Clara) | $40 (Clara) | 44 |
-| Puts urgent calls through to you | $50 (SkipCalls) | $70 (Clara) | 42 |
-| Texts the caller | $39 (RingReady) | $39 (RingReady) | 40 |
-| All three on one plan | $50 (SkipCalls) | $70 (Clara) | 38 |
+| Books the appointment | $40 (Clara) | $40 (Clara) | 45 |
+| Puts urgent calls through to you | $50 (SkipCalls) | $70 (Clara) | 43 |
+| Texts the caller | $39 (RingReady) | $39 (RingReady) | 41 |
+| All three on one plan | $50 (SkipCalls) | $70 (Clara) | 39 |
 | Answers in Spanish | $40 (Clara) | $40 (Clara) | 33 |
-| Prints how much use is included | $49 (Jodie) | $49 (Jodie) | 39 |
+| Prints how much use is included | $49 (Jodie) | $49 (Jodie) | 40 |
 
 ## The software auto repair shops use
 
@@ -61,6 +61,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute) | $133 | $256 | $406 | $781 |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $114 | $264 | $414 | $789 |
 | [AI Phone 360](https://aireceptionists.cc/receptionists/ai-phone-360) | $116 | $266 | $416 | $686 |
+| [Zoom AI Receptionist](https://aireceptionists.cc/receptionists/zoom-ai-receptionist) | $108 | $288 | $468 | $918 |
 | [Torque360 AI Receptionist](https://aireceptionists.cc/receptionists/torque360-ai-receptionist) | $199 | $298 | $366 | $621 |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $100 | $298 | $496 | $991 |
 | [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) | $149 | $299 | $499 | $874 |
@@ -102,11 +103,11 @@ For the calls you forward. Set your phone to forward only when nobody answers an
 
 **What happens when a month is busier than the plan?**
 
-Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. 7 of the 46 priced here have no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
+Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. 7 of the 47 priced here have no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
 
 **Is an AI receptionist cheaper than an answering service?**
 
-Usually. Where people answer, 300 calls of 3 minutes start at $340 (Answering Specialists) a month across 12 services that do the whole job, against $265 for the middle AI receptionist here. A person is still the better choice where callers are upset or no two conversations are alike.
+Usually. Where people answer, 300 calls of 3 minutes start at $340 (Answering Specialists) a month across 12 services that do the whole job, against $266 for the middle AI receptionist here. A person is still the better choice where callers are upset or no two conversations are alike.
 
 ---
 

@@ -15,15 +15,15 @@
     ]
   },
   "phrase": "med spa answering service",
-  "generatedOn": "2026-12-30",
+  "generatedOn": "2026-12-31",
   "readSpan": {
     "first": "2026-11-30",
     "last": "2026-12-30"
   },
   "minutesPerCall": 3,
   "clinic": true,
-  "baaCount": 68,
-  "servingCount": 232,
+  "baaCount": 69,
+  "servingCount": 233,
   "namedCount": 49,
   "groups": [
     {
@@ -286,15 +286,15 @@
       "label": "AI add-ons to phone systems and practice software",
       "short": "Add-on",
       "basis": "serving",
-      "count": 19,
-      "servingCount": 19,
+      "count": 20,
+      "servingCount": 20,
       "namedCount": 6,
       "at": [
         {
           "calls": 100,
-          "priced": 9,
-          "median": 149,
-          "perCall": 1.49,
+          "priced": 10,
+          "median": 158.5,
+          "perCall": 1.58,
           "lowest": [
             {
               "slug": "quo",
@@ -318,9 +318,9 @@
         },
         {
           "calls": 300,
-          "priced": 9,
-          "median": 299,
-          "perCall": 1,
+          "priced": 10,
+          "median": 329.5,
+          "perCall": 1.1,
           "lowest": [
             {
               "slug": "quo",
@@ -344,9 +344,9 @@
         },
         {
           "calls": 1000,
-          "priced": 9,
-          "median": 885,
-          "perCall": 0.89,
+          "priced": 10,
+          "median": 879.5,
+          "perCall": 0.88,
           "lowest": [
             {
               "slug": "quo",
@@ -361,10 +361,10 @@
               "plan": "Mira AI Receptionist, single location"
             },
             {
-              "slug": "talkroute",
-              "name": "Talkroute AI Receptionist",
-              "usd": 820.5,
-              "plan": "AI Receptionist Scale"
+              "slug": "callbetter",
+              "name": "CallBetter",
+              "usd": 691,
+              "plan": "Max with the $297 add-on"
             }
           ]
         }

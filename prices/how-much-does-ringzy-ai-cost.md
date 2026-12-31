@@ -60,7 +60,7 @@ No. Its lowest price is $39 a month (200 minutes), as on a copy of its pricing p
 
 ### Is Ringzy AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Ringzy AI that costs least at that volume comes to $179 a month on its published prices. Of the 101 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 34 cost less (the lowest, Caddy, $19.99) 2 the same, and 65 cost more. Across every kind of product for the same trades, 49 of 161 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Ringzy AI](https://aireceptionists.cc/receptionists/ringzy-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Ringzy AI that costs least at that volume comes to $179 a month on its published prices. Of the 102 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 34 cost less (the lowest, Caddy, $19.99) 2 the same, and 66 cost more. Across every kind of product for the same trades, 49 of 163 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Ringzy AI](https://aireceptionists.cc/receptionists/ringzy-ai/alternatives).
 
 ### Is Ringzy AI or AgentZap cheaper?
 
@@ -100,7 +100,7 @@ Ringzy AI names 7 trades on its own pages: dental offices, HVAC contractors, plu
 
 ### What are the alternatives to Ringzy AI?
 
-313 other AI receptionists and answering services serve the same trades or any small business. Ringzy AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+315 other AI receptionists and answering services serve the same trades or any small business. Ringzy AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

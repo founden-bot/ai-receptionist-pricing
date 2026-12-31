@@ -62,15 +62,15 @@ About 5 minutes once the agent is built. You need a phone number from Twilio fir
 
 ### Is Leadlock cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Leadlock that costs least at that volume comes to $259 a month on its published prices. Of the 96 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 53 cost less (the lowest, Caddy, $19.99) and 43 cost more. Across every kind of product for the same trades, 78 of 156 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Leadlock](https://aireceptionists.cc/receptionists/leadlock/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Leadlock that costs least at that volume comes to $259 a month on its published prices. Of the 104 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 57 cost less (the lowest, Caddy, $19.99) and 47 cost more. Across every kind of product for the same trades, 83 of 165 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Leadlock](https://aireceptionists.cc/receptionists/leadlock/alternatives).
 
-### Is Leadlock or AgentZap cheaper?
+### Is Leadlock or Bland AI cheaper?
 
-At 300 calls a month of about 3 minutes, Leadlock costs less: $259 a month against $632.50 for AgentZap, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [AgentZap vs Leadlock, side by side](https://aireceptionists.cc/compare/agentzap-vs-leadlock).
+At 300 calls a month of about 3 minutes, Bland AI costs less: $126 a month against $259 for Leadlock, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [Bland AI vs Leadlock, side by side](https://aireceptionists.cc/compare/bland-ai-vs-leadlock).
 
-### Is Leadlock or CallSetter AI cheaper?
+### Is Leadlock or Frontivo.io cheaper?
 
-At 300 calls a month of about 3 minutes, Leadlock costs less: $259 a month against $587 for CallSetter AI, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [CallSetter AI vs Leadlock, side by side](https://aireceptionists.cc/compare/callsetter-ai-vs-leadlock).
+At 300 calls a month of about 3 minutes, Leadlock costs less: $259 a month against $409 for Frontivo.io, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [Frontivo.io vs Leadlock, side by side](https://aireceptionists.cc/compare/frontivo-vs-leadlock).
 
 ### Does Leadlock have a promo code or discount?
 
@@ -98,11 +98,11 @@ Leadlock says it connects to ServiceTitan, GoHighLevel, Jobber, Housecall Pro, S
 
 ### What kinds of business is Leadlock for?
 
-Leadlock names 9 trades on its own pages: dental offices, HVAC contractors, plumbers, electricians, roofers, home service businesses, pest control companies, landscaping and lawn care companies and law firms. It also sells to any small business.
+Leadlock names 12 trades on its own pages: dental offices, HVAC contractors, plumbers, electricians, roofers, home service businesses, pest control companies, landscaping and lawn care companies, moving companies, law firms, real estate agents and restaurants. It also sells to any small business.
 
 ### What are the alternatives to Leadlock?
 
-304 other AI receptionists and answering services serve the same trades or any small business. Leadlock alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+325 other AI receptionists and answering services serve the same trades or any small business. Leadlock alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

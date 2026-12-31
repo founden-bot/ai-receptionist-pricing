@@ -40,7 +40,7 @@ It has 4.8 of 5 from 148 reviews on Capterra (Dec 30, 2026). They are about all 
 
 ### Is Squaretalk cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Squaretalk that costs least at that volume comes to $126 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 2 cost less (the lowest, GlobCall, $99) and 12 cost more. Across every kind of product for the same trades, 20 of 140 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Squaretalk](https://aireceptionists.cc/receptionists/squaretalk/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Squaretalk that costs least at that volume comes to $126 a month on its published prices. Of the 15 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 2 cost less (the lowest, GlobCall, $99) and 13 cost more. Across every kind of product for the same trades, 20 of 141 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Squaretalk](https://aireceptionists.cc/receptionists/squaretalk/alternatives).
 
 ### Is Squaretalk or Abby Connect cheaper?
 
@@ -72,7 +72,7 @@ Squaretalk names 2 trades on its own pages: financial advisors and real estate a
 
 ### What are the alternatives to Squaretalk?
 
-232 other AI receptionists and answering services serve the same trades or any small business. Squaretalk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+233 other AI receptionists and answering services serve the same trades or any small business. Squaretalk alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

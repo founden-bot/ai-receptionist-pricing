@@ -1,6 +1,6 @@
 # Best AI receptionist for flooring companies: real monthly bills compared (December 2026)
 
-**Short answer.** 153 AI receptionists and answering services say on their own pages that they serve flooring companies. For 300 calls a month, the lowest bills are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40) and [Clara](https://aireceptionists.cc/receptionists/clara) ($40). If your bookings live in Jobber, start with the ones that connect to it directly: [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50) and [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, OrangeChat scored 95, VoiceFleet scored 95 and Reception scored 88 of 100.
+**Short answer.** 156 AI receptionists and answering services say on their own pages that they serve flooring companies. For 300 calls a month, the lowest bills are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40) and [Clara](https://aireceptionists.cc/receptionists/clara) ($40). If your bookings live in Jobber, start with the ones that connect to it directly: [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50) and [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, OrangeChat scored 95, VoiceFleet scored 95 and Reception scored 88 of 100.
 
 Flooring calls are homeowners asking for a measure and an estimate, questions about materials and showroom hours, and customers checking an install date. The first company to book the measure usually wins the job.
 
@@ -24,7 +24,7 @@ Flooring calls are homeowners asking for a measure and an estimate, questions ab
 | [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $74 | $149 | $349 | Yes | Housecall Pro |
 | [OrangeChat](https://aireceptionists.cc/receptionists/orangechat) | $74 | $149 | $299 | A wider trade |  |
 
-67 more have a published price. 71 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/flooring](https://aireceptionists.cc/for/flooring).
+70 more have a published price. 71 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/flooring](https://aireceptionists.cc/for/flooring).
 
 ## By the software you already use
 

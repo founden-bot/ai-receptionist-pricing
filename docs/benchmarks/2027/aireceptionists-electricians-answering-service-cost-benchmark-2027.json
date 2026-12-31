@@ -15,7 +15,7 @@
     ]
   },
   "phrase": "electrical contractor answering service",
-  "generatedOn": "2026-12-30",
+  "generatedOn": "2026-12-31",
   "readSpan": {
     "first": "2026-11-30",
     "last": "2026-12-30"
@@ -23,23 +23,23 @@
   "minutesPerCall": 3,
   "clinic": false,
   "baaCount": null,
-  "servingCount": 234,
-  "namedCount": 109,
+  "servingCount": 236,
+  "namedCount": 112,
   "groups": [
     {
       "key": "ai",
       "label": "AI receptionists",
       "short": "AI receptionist",
       "basis": "named",
-      "count": 64,
-      "servingCount": 130,
-      "namedCount": 64,
+      "count": 66,
+      "servingCount": 131,
+      "namedCount": 66,
       "at": [
         {
           "calls": 100,
-          "priced": 52,
-          "median": 137,
-          "perCall": 1.37,
+          "priced": 53,
+          "median": 139,
+          "perCall": 1.39,
           "lowest": [
             {
               "slug": "skipcalls",
@@ -63,9 +63,9 @@
         },
         {
           "calls": 300,
-          "priced": 50,
-          "median": 261.5,
-          "perCall": 0.87,
+          "priced": 51,
+          "median": 264,
+          "perCall": 0.88,
           "lowest": [
             {
               "slug": "ringready",
@@ -298,15 +298,15 @@
       "label": "AI add-ons to phone systems and practice software",
       "short": "Add-on",
       "basis": "named",
-      "count": 11,
-      "servingCount": 42,
-      "namedCount": 11,
+      "count": 12,
+      "servingCount": 43,
+      "namedCount": 12,
       "at": [
         {
           "calls": 100,
-          "priced": 5,
-          "median": 119,
-          "perCall": 1.19,
+          "priced": 6,
+          "median": 126,
+          "perCall": 1.26,
           "lowest": [
             {
               "slug": "quo",
@@ -330,9 +330,9 @@
         },
         {
           "calls": 300,
-          "priced": 5,
-          "median": 255.5,
-          "perCall": 0.85,
+          "priced": 6,
+          "median": 276.75,
+          "perCall": 0.92,
           "lowest": [
             {
               "slug": "quo",
@@ -356,9 +356,9 @@
         },
         {
           "calls": 1000,
-          "priced": 5,
-          "median": 780.5,
-          "perCall": 0.78,
+          "priced": 6,
+          "median": 639.75,
+          "perCall": 0.64,
           "lowest": [
             {
               "slug": "beside",
@@ -373,53 +373,53 @@
               "plan": "Sona credits Tier 5"
             },
             {
-              "slug": "talkroute",
-              "name": "Talkroute AI Receptionist",
-              "usd": 780.5,
-              "plan": "AI Receptionist Scale"
+              "slug": "jobber-receptionist",
+              "name": "Jobber Receptionist",
+              "usd": 499,
+              "plan": "Jobber Plus (Receptionist included)"
             }
           ]
         }
       ]
     }
   ],
-  "ratio300": 4.44,
+  "ratio300": 4.4,
   "features": [
     {
       "label": "State they book appointments",
-      "n": 61,
-      "of": 64,
+      "n": 63,
+      "of": 66,
       "pct": 95
     },
     {
       "label": "State they transfer a caller to a person live",
-      "n": 56,
-      "of": 64,
-      "pct": 88
+      "n": 57,
+      "of": 66,
+      "pct": 86
     },
     {
       "label": "State they text the caller",
-      "n": 58,
-      "of": 64,
+      "n": 60,
+      "of": 66,
       "pct": 91
     },
     {
       "label": "Let you keep your current number",
-      "n": 55,
-      "of": 64,
-      "pct": 86
+      "n": 56,
+      "of": 66,
+      "pct": 85
     },
     {
       "label": "Offer a free trial",
-      "n": 47,
-      "of": 64,
+      "n": 48,
+      "of": 66,
       "pct": 73
     },
     {
       "label": "State no setup fee",
       "n": 26,
-      "of": 64,
-      "pct": 41
+      "of": 66,
+      "pct": 39
     }
   ],
   "systems": [
@@ -1279,7 +1279,7 @@
     "avgTicketUsd": 500,
     "bookedPerMonth": 15.05,
     "atRiskUsd": 7525,
-    "aiCoversIn": 0.52,
+    "aiCoversIn": 0.53,
     "liveCoversIn": 2.32,
     "whyCallsMiss": "Electricians work live panels and attics where answering a ringing pocket phone is unsafe, so urgent breaker and outage calls go straight to voicemail.",
     "calculator": "/missed-call-calculator/electricians"
@@ -1287,10 +1287,10 @@
   "doi": "10.5281/zenodo.24715553",
   "page": "/for/electricians",
   "findings": [
-    "At 300 calls a month (about 900 minutes), the median AI receptionist that names electricians on its own pages costs $262 ($0.87 a call); the median live answering service that names electricians on its own pages costs $1,161 ($3.87 a call), 4.4 times as much.",
+    "At 300 calls a month (about 900 minutes), the median AI receptionist that names electricians on its own pages costs $264 ($0.88 a call); the median live answering service that names electricians on its own pages costs $1,161 ($3.87 a call), 4.4 times as much.",
     "AI receptionists backed by human receptionists sit between the two: a median of $569 at 300 calls (6 priced).",
     "The lowest AI receptionist prices at 300 calls among those naming electricians: RingReady $39, Clara $40, Jodie $49.",
-    "95% of the 64 AI receptionists naming electricians state they book appointments, and 88% state they can put a caller through to a person live.",
+    "95% of the 66 AI receptionists naming electricians state they book appointments, and 86% state they can put a caller through to a person live.",
     "The systems the trade books into that the most services state they connect to: ServiceTitan (62), Jobber (62), Housecall Pro (58).",
     "For a sparking panel at 11pm, 57 of the 98 services whose pages we read on urgent calls say they put the caller through to a person; 13 say nothing specific about urgent calls.",
     "With the calculator's starting assumptions (a $500 electrical job, 10 missed calls a week), missed calls carry about $7,525 a month; the median AI receptionist at 300 calls costs less than one electrical job a month."

@@ -62,7 +62,7 @@ No. Its lowest price is $30 a month (150 minutes), as on 4 dated copies of its p
 
 ### Is LobbyStack cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of LobbyStack that costs least at that volume comes to $172 a month on its published prices. Of the 102 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 33 cost less (the lowest, Caddy, $19.99) and 69 cost more. Across every kind of product for the same trades, 49 of 162 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than LobbyStack](https://aireceptionists.cc/receptionists/lobbystack/alternatives).
+At 300 calls a month of about 3 minutes, the plan of LobbyStack that costs least at that volume comes to $172 a month on its published prices. Of the 103 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 33 cost less (the lowest, Caddy, $19.99) and 70 cost more. Across every kind of product for the same trades, 49 of 164 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than LobbyStack](https://aireceptionists.cc/receptionists/lobbystack/alternatives).
 
 ### Is LobbyStack or Bland AI cheaper?
 
@@ -94,7 +94,7 @@ LobbyStack names 12 trades on its own pages: dental offices, HVAC contractors, p
 
 ### What are the alternatives to LobbyStack?
 
-311 other AI receptionists and answering services serve the same trades or any small business. LobbyStack alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+313 other AI receptionists and answering services serve the same trades or any small business. LobbyStack alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

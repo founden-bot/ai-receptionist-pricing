@@ -42,7 +42,7 @@ It has 4.0 of 5 from 10 reviews on Trustpilot (Dec 30, 2026).
 
 ### Is Teli AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Teli AI that costs least at that volume comes to $499 a month on its published prices. Of the 16 other build-your-own voice agent platforms that serve any small business whose prices can be worked out at that volume, 16 cost less (the lowest, Telnyx AI, $45) and 0 cost more. Across every kind of product for the same trades, 109 of 134 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Teli AI](https://aireceptionists.cc/receptionists/teli-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Teli AI that costs least at that volume comes to $499 a month on its published prices. Of the 16 other build-your-own voice agent platforms that serve any small business whose prices can be worked out at that volume, 16 cost less (the lowest, Telnyx AI, $45) and 0 cost more. Across every kind of product for the same trades, 110 of 135 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Teli AI](https://aireceptionists.cc/receptionists/teli-ai/alternatives).
 
 ### Is Teli AI or Autocalls cheaper?
 
@@ -70,7 +70,7 @@ Teli AI sells to any small business and names no trade in particular.
 
 ### What are the alternatives to Teli AI?
 
-224 other AI receptionists and answering services serve the same trades or any small business. Teli AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+225 other AI receptionists and answering services serve the same trades or any small business. Teli AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

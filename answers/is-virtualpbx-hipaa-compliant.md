@@ -27,7 +27,7 @@ Every plan: [how much does VirtualPBX cost](../prices/how-much-does-virtualpbx-c
 | [CallPad](https://aireceptionists.cc/receptionists/callpad) | $150 | $150 | $150 |
 | [CallSphere](https://aireceptionists.cc/receptionists/callsphere) | $64 | $154 | $289 |
 
-A bill is the plan plus the extra minutes or calls it would charge, at 3 minutes a call, on the cheapest plan for that month. Taxes and setup fees are not in it. Nobody pays for a place: the order is the bill. Every bill is for a plan that comes with the agreement. All 45: [the cheapest with a signed BAA](cheapest-hipaa-ai-receptionist-with-a-baa.md).
+A bill is the plan plus the extra minutes or calls it would charge, at 3 minutes a call, on the cheapest plan for that month. Taxes and setup fees are not in it. Nobody pays for a place: the order is the bill. Every bill is for a plan that comes with the agreement. All 46: [the cheapest with a signed BAA](cheapest-hipaa-ai-receptionist-with-a-baa.md).
 
 Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). Hear one answer as your own business, free and in the browser: [aireceptionists.cc/hear](https://aireceptionists.cc/hear). Every company's words on HIPAA: [aireceptionists.cc/hipaa](https://aireceptionists.cc/hipaa).
 

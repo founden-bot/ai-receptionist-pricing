@@ -4,7 +4,7 @@
 
 A groomer's calls are owners booking or moving a groom, asking what a breed costs and when their dog will be ready, mostly while both hands are on a dog. A new client who reaches voicemail usually books with the next groomer on the list.
 
-Multiple locations? [Compare the group bill with a separate number for each branch](multi-location-ai-receptionist-pricing.md). The prices below cover a single account.
+Multiple locations? [Compare true group bills and run the 3-call same-number branch routing test](multi-location-ai-receptionist-pricing.md). The prices below cover a single location.
 
 ## What each costs pet groomers
 
@@ -33,7 +33,7 @@ Multiple locations? [Compare the group bill with a separate number for each bran
 The bill for 300 calls a month on the cheapest plan with that connection, direct connections only.
 
 - **Square Appointments:** [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150), [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160) and [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) ($199), and 12 more.
-- **Google Calendar:** [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99), and 74 more.
+- **Google Calendar:** [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99), and 76 more.
 - **Calendly:** [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [GlobCall](https://aireceptionists.cc/receptionists/globcall) ($99) and [IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist) ($99), and 33 more.
 - **Zapier:** [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50), [MooseCRM](https://aireceptionists.cc/receptionists/moosecrm) ($69) and [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), and 27 more.
 

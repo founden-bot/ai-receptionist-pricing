@@ -1,6 +1,6 @@
 # What is the cheapest AI receptionist that signs a HIPAA BAA? (December 2026)
 
-**Short answer.** For 300 calls a month, [Balaay](https://aireceptionists.cc/receptionists/balaay) ($79), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) ($144) have the lowest bills on a plan that comes with a signed Business Associate Agreement (BAA). 45 with a published price say on their own pages that they sign one.
+**Short answer.** For 300 calls a month, [Balaay](https://aireceptionists.cc/receptionists/balaay) ($79), [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89) and [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) ($144) have the lowest bills on a plan that comes with a signed Business Associate Agreement (BAA). 46 with a published price say on their own pages that they sign one.
 
 "HIPAA compliant" on a home page is not enough for a clinic: the agreement has to be signed, and at some companies it comes only with a dearer plan. Every bill below is for a plan that includes it.
 

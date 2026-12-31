@@ -67,7 +67,7 @@ JustCall names 23 trades on its own pages: dental offices, medical practices, HV
 
 ### What are the alternatives to JustCall?
 
-352 other AI receptionists and answering services serve the same trades or any small business. JustCall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+354 other AI receptionists and answering services serve the same trades or any small business. JustCall alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

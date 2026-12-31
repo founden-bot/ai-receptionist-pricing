@@ -164,8 +164,8 @@ Each file answers one question from the same dated records: who serves the trade
 - [AI receptionists that work with SpotOn: 5 compared by monthly bill](ai-receptionist-that-works-with-spoton.md)
 - [AI receptionists that work with Aloha (NCR Voyix): 7 compared by monthly bill](ai-receptionist-that-works-with-aloha.md)
 - [AI receptionists that work with Tock: 4 compared by monthly bill](ai-receptionist-that-works-with-tock.md)
-- [AI receptionists that work with Google Calendar: 152 compared by monthly bill](ai-receptionist-that-works-with-google-calendar.md)
-- [AI receptionists that work with Microsoft Outlook: 89 compared by monthly bill](ai-receptionist-that-works-with-outlook.md)
+- [AI receptionists that work with Google Calendar: 154 compared by monthly bill](ai-receptionist-that-works-with-google-calendar.md)
+- [AI receptionists that work with Microsoft Outlook: 90 compared by monthly bill](ai-receptionist-that-works-with-outlook.md)
 - [AI receptionists that work with Calendly: 90 compared by monthly bill](ai-receptionist-that-works-with-calendly.md)
 - [AI receptionists that work with Cal.com: 46 compared by monthly bill](ai-receptionist-that-works-with-cal-com.md)
 - [AI receptionists that work with Acuity Scheduling: 30 compared by monthly bill](ai-receptionist-that-works-with-acuity-scheduling.md)
@@ -265,7 +265,7 @@ Each file answers one question from the same dated records: who serves the trade
 - [Which HIPAA-BAA AI receptionists connect to Dentrix, Open Dental or Eaglesoft, and what do they cost? (2027)](dental-ai-receptionists-for-dentrix-open-dental-eaglesoft.md)
 - [Which AI receptionists book jobs into ServiceTitan, Housecall Pro, Jobber or Workiz, and what do they cost? (2027)](ai-receptionists-for-servicetitan-housecall-pro-jobber-workiz.md)
 - [Which AI receptionists work with Follow Up Boss, kvCORE, AppFolio, Buildium, Yardi or Guesty, and what do they cost? (2027)](real-estate-and-property-management-ai-receptionists-by-crm.md)
-- [What does an AI receptionist cost for several locations?](multi-location-ai-receptionist-pricing.md)
+- [Multi-location AI receptionist costs and same-number branch routing test](multi-location-ai-receptionist-pricing.md)
 
 ### Promo codes, company by company
 
@@ -615,6 +615,7 @@ Each file answers one question from the same dated records: who serves the trade
 - [Is Bland AI HIPAA compliant, and does it sign a BAA?](is-bland-ai-hipaa-compliant.md)
 - [Is Botpress Voice HIPAA compliant, and does it sign a BAA?](is-botpress-hipaa-compliant.md)
 - [Is Call Agent AI HIPAA compliant, and does it sign a BAA?](is-callagentai-hipaa-compliant.md)
+- [Is CallBetter HIPAA compliant, and does it sign a BAA?](is-callbetter-hipaa-compliant.md)
 - [Is Callers AI HIPAA compliant, and does it sign a BAA?](is-callers-ai-hipaa-compliant.md)
 - [Is CallRail Voice Assist HIPAA compliant, and does it sign a BAA?](is-callrail-hipaa-compliant.md)
 - [Is CloudTalk AI Receptionist HIPAA compliant, and does it sign a BAA?](is-cloudtalk-hipaa-compliant.md)
@@ -727,6 +728,7 @@ Each file answers one question from the same dated records: who serves the trade
 - [Is 9th Island AI (Nova) HIPAA compliant, and does it sign a BAA?](is-9th-island-ai-hipaa-compliant.md)
 - [Is AI Recepts HIPAA compliant, and does it sign a BAA?](is-ai-recepts-hipaa-compliant.md)
 - [Is AutoRev HIPAA compliant, and does it sign a BAA?](is-autorev-hipaa-compliant.md)
+- [Is Backbone for Trades HIPAA compliant, and does it sign a BAA?](is-backbone-for-trades-hipaa-compliant.md)
 - [Is Davinci Virtual HIPAA compliant, and does it sign a BAA?](is-davinci-virtual-hipaa-compliant.md)
 - [Is MooseCRM HIPAA compliant, and does it sign a BAA?](is-moosecrm-hipaa-compliant.md)
 - [Is Nucleus HIPAA compliant, and does it sign a BAA?](is-nucleus-hipaa-compliant.md)

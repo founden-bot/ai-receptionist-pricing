@@ -42,7 +42,7 @@ Webex AI Receptionist (Cisco) sells to any small business and names no trade in 
 
 ### What are the alternatives to Webex AI Receptionist (Cisco)?
 
-224 other AI receptionists and answering services serve the same trades or any small business. Webex AI Receptionist (Cisco) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+225 other AI receptionists and answering services serve the same trades or any small business. Webex AI Receptionist (Cisco) alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

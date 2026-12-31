@@ -56,15 +56,15 @@ It has 4.6 of 5 from 101 reviews on Capterra (Dec 30, 2026). They are about all 
 
 ### Is Roofr AI Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Roofr AI Receptionist that costs least at that volume comes to $99 a month on its published prices. Of the 2 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 0 cost less and 2 cost more. Across every kind of product for the same trades, 14 of 141 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Roofr AI Receptionist](https://aireceptionists.cc/receptionists/roofr-ai-receptionist/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Roofr AI Receptionist that costs least at that volume comes to $99 a month on its published prices. Of the 3 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 0 cost less and 3 cost more. Across every kind of product for the same trades, 14 of 144 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Roofr AI Receptionist](https://aireceptionists.cc/receptionists/roofr-ai-receptionist/alternatives).
 
 ### Is Roofr AI Receptionist or 800.com cheaper?
 
 At 300 calls a month of about 3 minutes, Roofr AI Receptionist costs less: $99 a month against $149 for 800.com, on their published prices (read Dec 30, 2026 and Dec 28, 2026). At another volume the order can change. [800.com vs Roofr AI Receptionist, side by side](https://aireceptionists.cc/compare/800-com-vs-roofr-ai-receptionist).
 
-### Is Roofr AI Receptionist or AgentZap cheaper?
+### Is Roofr AI Receptionist or Jobber Receptionist cheaper?
 
-At 300 calls a month of about 3 minutes, Roofr AI Receptionist costs less: $99 a month against $632.50 for AgentZap, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [AgentZap vs Roofr AI Receptionist, side by side](https://aireceptionists.cc/compare/agentzap-vs-roofr-ai-receptionist).
+At 300 calls a month of about 3 minutes, Roofr AI Receptionist costs less: $99 a month against $306 for Jobber Receptionist, on their published prices (read Dec 30, 2026 and Dec 23, 2026). At another volume the order can change. [Jobber Receptionist vs Roofr AI Receptionist, side by side](https://aireceptionists.cc/compare/jobber-receptionist-vs-roofr-ai-receptionist).
 
 ### Does Roofr AI Receptionist have a free trial?
 
@@ -84,7 +84,7 @@ Roofr AI Receptionist names one trade on its own pages: roofers.
 
 ### What are the alternatives to Roofr AI Receptionist?
 
-249 other AI receptionists and answering services serve the same trades. Roofr AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+252 other AI receptionists and answering services serve the same trades. Roofr AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

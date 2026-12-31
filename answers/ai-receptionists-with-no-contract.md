@@ -1,6 +1,6 @@
 # Which AI receptionists have no contract and let you cancel any time? (December 2026)
 
-**Short answer.** 125 say on their own pages that you pay by the month and can stop when you like. For 300 calls a month the lowest are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40), [Clara](https://aireceptionists.cc/receptionists/clara) ($40) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49). Another 21 want notice first, most often 30 days, and 15 sell a fixed term.
+**Short answer.** 127 say on their own pages that you pay by the month and can stop when you like. For 300 calls a month the lowest are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40), [Clara](https://aireceptionists.cc/receptionists/clara) ($40) and [Jodie](https://aireceptionists.cc/receptionists/jodie) ($49). Another 21 want notice first, most often 30 days, and 15 sell a fixed term.
 
 ## Pay by the month, stop any time
 
@@ -44,10 +44,10 @@ A month of 300 calls at 3 minutes each, on the cheapest plan for it, lowest firs
 | [dolfyn](https://aireceptionists.cc/receptionists/dolfyn) | $179 |
 | [Ringzy AI](https://aireceptionists.cc/receptionists/ringzy-ai) | $179 |
 | [RingOperator](https://aireceptionists.cc/receptionists/ringoperator) | $180 |
+| [CallBetter](https://aireceptionists.cc/receptionists/callbetter) | $184 |
 | [VoiceAI Connect](https://aireceptionists.cc/receptionists/voiceai-connect) | $189 |
 | [FuneralWiseAI](https://aireceptionists.cc/receptionists/funeralwiseai) | $195 |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $199 |
-| [NextPhone](https://aireceptionists.cc/receptionists/nextphone) | $199 |
 
 All of them, with those that quote a price: [aireceptionists.cc/no-contract-ai-receptionist](https://aireceptionists.cc/no-contract-ai-receptionist).
 

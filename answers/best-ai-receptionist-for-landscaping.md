@@ -1,6 +1,6 @@
 # Best AI receptionist for landscaping and lawn care companies: real monthly bills compared (December 2026)
 
-**Short answer.** 166 AI receptionists and answering services say on their own pages that they serve landscaping and lawn care companies. For 300 calls a month, the lowest bills are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40). If your bookings live in Jobber, start with the ones that connect to it directly: [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50) and [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, QuickVOC scored 98, OrangeChat scored 95 and VoiceFleet scored 95 of 100.
+**Short answer.** 169 AI receptionists and answering services say on their own pages that they serve landscaping and lawn care companies. For 300 calls a month, the lowest bills are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40). If your bookings live in Jobber, start with the ones that connect to it directly: [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50) and [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, QuickVOC scored 98, OrangeChat scored 95 and VoiceFleet scored 95 of 100.
 
 Landscaping calls are estimate requests, weekly mowing sign-ups, and customers asking when the crew is coming, and they arrive while everyone is outside on a mower. In spring the phone rings more than the crew can answer.
 
@@ -24,7 +24,7 @@ Landscaping calls are estimate requests, weekly mowing sign-ups, and customers a
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $120 | $144 | $234 | Yes | Jobber |
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $68 | $146 | $218 | Yes | Housecall Pro |
 
-78 more have a published price. 73 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/landscaping](https://aireceptionists.cc/for/landscaping).
+81 more have a published price. 73 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/landscaping](https://aireceptionists.cc/for/landscaping).
 
 ## By the software you already use
 

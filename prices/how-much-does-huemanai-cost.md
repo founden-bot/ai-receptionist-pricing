@@ -46,7 +46,7 @@ HuemanAI names 3 trades on its own pages: salons and spas, hotels and inns and r
 
 ### What are the alternatives to HuemanAI?
 
-260 other AI receptionists and answering services serve the same trades. HuemanAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+261 other AI receptionists and answering services serve the same trades. HuemanAI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

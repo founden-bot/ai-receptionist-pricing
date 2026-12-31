@@ -54,7 +54,7 @@ Sign up, describe your business or share your website, and you can be live in mi
 
 ### Is Crevio cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Crevio that costs least at that volume comes to $225 a month on its published prices. None of the other AI answering built into practice software that serve any small business publishes enough to compare at that volume. Across every kind of product for the same trades, 67 of 134 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Crevio](https://aireceptionists.cc/receptionists/crevio/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Crevio that costs least at that volume comes to $225 a month on its published prices. None of the other AI answering built into practice software that serve any small business publishes enough to compare at that volume. Across every kind of product for the same trades, 68 of 135 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Crevio](https://aireceptionists.cc/receptionists/crevio/alternatives).
 
 ### Is Crevio or AutoLeap AIR cheaper?
 
@@ -86,7 +86,7 @@ Crevio sells to any small business and names no trade in particular.
 
 ### What are the alternatives to Crevio?
 
-224 other AI receptionists and answering services serve the same trades or any small business. Crevio alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+225 other AI receptionists and answering services serve the same trades or any small business. Crevio alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

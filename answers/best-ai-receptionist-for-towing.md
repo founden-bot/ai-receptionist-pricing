@@ -1,6 +1,6 @@
 # Best AI receptionist for towing companies: real monthly bills compared (December 2026)
 
-**Short answer.** 160 AI receptionists and answering services say on their own pages that they serve towing companies. For 300 calls a month, the lowest bills are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40). If your bookings live in Towbook, start with the ones that connect to it directly: [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, QuickVOC scored 98, OrangeChat scored 95 and VoiceFleet scored 95 of 100.
+**Short answer.** 163 AI receptionists and answering services say on their own pages that they serve towing companies. For 300 calls a month, the lowest bills are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40). If your bookings live in Towbook, start with the ones that connect to it directly: [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, QuickVOC scored 98, OrangeChat scored 95 and VoiceFleet scored 95 of 100.
 
 Towing calls are breakdowns and accidents at any hour, from callers on the roadside who need a truck and an arrival time now, plus police, auto clubs and body shops. A call nobody answers is a tow for the next company.
 
@@ -24,7 +24,7 @@ Towing calls are breakdowns and accidents at any hour, from callers on the roads
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $68 | $146 | $218 | A wider trade | Housecall Pro |
 | [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $74 | $149 | $349 | A wider trade | Workiz, Housecall Pro |
 
-73 more have a published price. 72 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/towing](https://aireceptionists.cc/for/towing).
+76 more have a published price. 72 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/towing](https://aireceptionists.cc/for/towing).
 
 ## By the software you already use
 

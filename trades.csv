@@ -25,6 +25,10 @@ abby-connect,chiropractic,Chiropractic Answering Service: HIPAA-Compliant | Abby
 abby-connect,accounting,Accounting Answering Service for CPA and Bookkeeping Firms,https://www.abby.com/industries/accounting/
 abby-connect,financial_advisors,Answering Service for Financial Advisors & Insurance,https://www.abby.com/industries/financial-services/
 abby-connect,home_services,Answering Service for Contractors & Home Services,https://www.abby.com/industries/home-services/
+abby-connect,massage,"Whether you run a med spa, massage parlor, or nail salon, your clients' experience is as vital as the services you offer.",https://www.abby.com/industries/beauty-wellness/
+abby-connect,nail_salons,"Whether you run a med spa, massage parlor, or nail salon, your clients' experience is as vital as the services you offer.",https://www.abby.com/industries/beauty-wellness/
+abby-connect,insurance,Answering Service for Financial Advisors & Insurance,https://www.abby.com/industries/financial-services/
+abby-connect,construction,Answering Service for Contractors & Home Services,https://www.abby.com/industries/home-services/
 absent-answer,medical,from medical practices to service contractors,https://www.absentanswer.com/
 absent-answer,home_services,Contractor Answering Service,https://www.absentanswer.com/
 absent-answer,home_care,Home Health & Hospice,https://www.absentanswer.com/
@@ -163,6 +167,8 @@ aircall,medical,Healthcare and life sciences organizations use Aircall's custome
 aircall,real_estate,Real estate call center software & phone system,https://aircall.io/industry/real-estate/
 aircall,hotels,Hospitality call center software for hotels and travel companies,https://aircall.io/industry/travel-hospitality/
 aircall,nonprofits,Nonprofit Software: VoiP Call Center Solution,https://aircall.io/nonprofits/
+aircall,financial_advisors,Financial services call center software for secure client calls,https://aircall.io/industry/financial-services/
+aircall,schools,Education call center software for schools and universities,https://aircall.io/industry/education-e-learning/
 alayic,hotels,"AI Receptionist for Hotels, Guest Houses & Airbnbs",https://www.alayic.com/solutions/ai-for-hotels
 alert-communications,legal,24/7 Legal Lead Management & Intake Solutions for Law Firms,https://www.alertcommunications.com/
 alivo,roofing,It's built only for roofing contractors.,https://www.alivo.ai/
@@ -521,6 +527,16 @@ avoca,restoration,AI CSR for Restoration & Emergency Services | Avoca AI,https:/
 avoca,car_dealerships,Dealerships | Avoca | Avoca AI,https://www.avoca.ai/industries/dealership-service
 avoca,pool_service,Pools | Avoca AI | Avoca AI,https://www.avoca.ai/industries/pools
 back-office-betties,legal,Legal Answering Service,https://backofficebetties.com/legal-answering-service/
+backbone-for-trades,hvac,Backbone for Trades is an AI receptionist and office built for HVAC companies.,https://backbonefortrades.com/ai-receptionist-for-hvac
+backbone-for-trades,roofing,Backbone for Trades is an AI receptionist and office service for roofing businesses.,https://backbonefortrades.com/ai-receptionist-for-roofers
+backbone-for-trades,plumbing,Backbone answers plumbing calls 24/7 and books the visit on the call - she never guesses a price.,https://backbonefortrades.com/trades
+backbone-for-trades,electrical,"Backbone answers electrical calls 24/7, after-hours emergencies included, and books the visit on the call.",https://backbonefortrades.com/trades
+backbone-for-trades,pest_control,"Backbone answers pest control calls 24/7, books the first inspection and captures the property details your recurring routes run on.",https://backbonefortrades.com/trades
+backbone-for-trades,landscaping,"Backbone answers landscaping calls 24/7, books the visit on the call and keeps recurring work in one Inbox.",https://backbonefortrades.com/trades
+backbone-for-trades,pressure_washing,Backbone answers washing calls 24/7 and books the on-site assessment - never the wash blind.,https://backbonefortrades.com/trades
+backbone-for-trades,garage_door,Backbone is the virtual receptionist for garage door companies that answers 24/7 and books the visit on the call.,https://backbonefortrades.com/trades
+backbone-for-trades,construction,Backbone answers contractor calls 24/7 and books the consultation on the call - no project prices or start dates promised on the phone.,https://backbonefortrades.com/trades
+backbone-for-trades,home_services,Backbone is built for solo operators and small independent trades businesses in the US. 46 trades have a researched spec live today,https://backbonefortrades.com/faq
 balaay,dental,Balaay is the AI voice receptionist built for dental practices.,https://balaay.com/dental
 balaay,salon_spa,"Home services, dental, beauty and wellness, legal, property and veterinary have purpose-built configurations",https://balaay.com/pricing
 balaay,legal,"Home services, dental, beauty and wellness, legal, property and veterinary have purpose-built configurations",https://balaay.com/pricing
@@ -668,6 +684,12 @@ call-experts,medical,medical call center services,https://callexperts.com/
 call-experts,legal,legal call center services,https://callexperts.com/
 call-experts,property_management,property management call center services,https://callexperts.com/
 call-experts,restaurants,our agents can handle all incoming reservation phone calls for you.,https://callexperts.com/services/all-services/
+callbetter,plumbing,"Never Miss a $2,000 Emergency Call: Phone Systems for Plumbers & HVAC Contractors",https://www.callbetter.com/blog/phone-system-for-emergency-plumbers-hvac
+callbetter,hvac,"Emergency plumbing and HVAC calls are worth $1,500-3,000 each. Discover how home service contractors use 24/7 answering systems to capture every emergency call.",https://www.callbetter.com/blog/phone-system-for-emergency-plumbers-hvac
+callbetter,legal,Small Law Firms: How to Stop Losing $50K Cases to Missed Client Calls,https://www.callbetter.com/blog/law-firm-phone-system-client-communication
+callbetter,real_estate,Real Estate Agents: Never Lose a $15K Commission Because You Missed a Call,https://www.callbetter.com/blog/real-estate-agent-phone-system-never-miss-leads
+callbetter,landscaping,Landscapers & Contractors: How to Handle 10X Spring Call Volume Without Missing Jobs,https://www.callbetter.com/blog/landscaping-contractor-phone-system-spring-rush
+callbetter,home_services,Discover how home service contractors use 24/7 answering systems to capture every emergency call.,https://www.callbetter.com/blog/phone-system-for-emergency-plumbers-hvac
 callbook,plumbing,Callbook answers while you are under a sink or asleep.,https://getcallbook.com/industries/plumbing
 callbook,hvac,Your calls handled while you fix the AC,https://getcallbook.com/
 callbook,electrical,Keep your focus on the wiring,https://getcallbook.com/
@@ -699,7 +721,10 @@ callpad,salon_spa,"CallPad serves beauty and wellness businesses, including salo
 callpad,med_spa,"What is the best AI receptionist for med spas? Our pick is CallPad: it answers every call 24/7, books consults in real time and is HIPAA compliant. For US clinics, CallPad offers a BAA.",https://www.callpad.ai/post/ai-receptionist-for-med-spas
 callpad,chiropractic,"An AI receptionist for a chiropractic practice answers every call while you're adjusting patients, books new patient consultations and regular visits straight into your practice software with the right chiropractor",https://www.callpad.ai/post/ai-receptionist-for-chiropractors
 callrail,medical,HIPAA compliance support for healthcare businesses.,https://www.callrail.com/blog/best-ai-phone-call-assistant-software
+callrail,dental,Voice Assist checks your records in Dentrix to identify whether the caller is a new or existing patient.,https://www.callrail.com/integrations/dentrix
+callrail,legal,"with Voice Assist, consultations are booked directly into Clio Manage while the caller is still on the line - locking in revenue so you never miss an opportunity.",https://www.callrail.com/integrations/clio-manage
 callrail,home_services,A plumbing shop with three employees.,https://cmswire.com/the-wire/callrail-opens-voice-assist-to-every-business-now-with-contextual-ai-texting/
+callrail,plumbing,A plumbing shop with three employees.,https://cmswire.com/the-wire/callrail-opens-voice-assist-to-every-business-now-with-contextual-ai-texting/
 callrail,property_management,"For property management teams, Yardi adds real-time property and availability insights directly into the conversation.",https://www.callrail.com/blog/voice-assist-playbook
 callsara,dental,Dental or DSO Practice,https://www.callsara.ai/
 callsara,medical,Primary Care or Community Health (FQHC),https://www.callsara.ai/
@@ -1254,6 +1279,9 @@ hatch,pest_control,AI for Pest Control Business | 24/7 Call Answering | Hatch,ht
 hatch,moving,AI for Moving Companies | Instant Lead Response | Hatch,https://www.usehatchapp.com/industry/moving
 hatch,pressure_washing,AI for Pressure Washing Business,https://www.usehatchapp.com/industry/pressure-washing
 hatch,handyman,AI for Handyman Business,https://www.usehatchapp.com/industry/handyman
+hatch,plumbing,"Hatch works with more than 2,000 service brands across roofing, HVAC, plumbing, electrical, remodeling, and generators.",https://www.usehatchapp.com/
+hatch,electrical,"Hatch works with more than 2,000 service brands across roofing, HVAC, plumbing, electrical, remodeling, and generators.",https://www.usehatchapp.com/
+hatch,construction,"Hatch works with more than 2,000 service brands across roofing, HVAC, plumbing, electrical, remodeling, and generators.",https://www.usehatchapp.com/
 haven,property_management,AI workers for property management.,https://usehaven.ai/
 hazel,schools,Schools & Early Learning,https://hazelhere.com/
 healos,medical,Built for healthcare teams who need enterprise-grade reliability and data protection.,https://www.healos.ai/pricing
@@ -1356,6 +1384,26 @@ izee-ai,solar,AI receptionist for solar installers by City,https://izee.ai/local
 izee-ai,car_dealerships,AI Receptionist for Auto Dealerships & Shops,https://izee.ai/ai-receptionist/auto-dealerships
 izee-ai,accounting,AI Receptionist for Accounting & Tax Firms,https://izee.ai/ai-receptionist/accounting
 jobber-receptionist,home_services,A virtual receptionist for home service businesses that never clocks out.,https://www.getjobber.com/features/ai-receptionist/
+jobber-receptionist,plumbing,"For plumbers, HVAC techs, landscapers, cleaners, and other blue collar pros, Jobber Receptionist is purpose-built for the way you work.",https://www.getjobber.com/features/ai-receptionist/
+jobber-receptionist,hvac,"For plumbers, HVAC techs, landscapers, cleaners, and other blue collar pros, Jobber Receptionist is purpose-built for the way you work.",https://www.getjobber.com/features/ai-receptionist/
+jobber-receptionist,landscaping,"For plumbers, HVAC techs, landscapers, cleaners, and other blue collar pros, Jobber Receptionist is purpose-built for the way you work.",https://www.getjobber.com/features/ai-receptionist/
+jobber-receptionist,cleaning,"For plumbers, HVAC techs, landscapers, cleaners, and other blue collar pros, Jobber Receptionist is purpose-built for the way you work.",https://www.getjobber.com/features/ai-receptionist/
+jobber-receptionist,electrical,Industries We Serve: Electrical Contracting,https://www.getjobber.com/industries/
+jobber-receptionist,roofing,Industries We Serve: Roofing,https://www.getjobber.com/industries/
+jobber-receptionist,construction,Industries We Serve: Construction & Contracting,https://www.getjobber.com/industries/
+jobber-receptionist,appliance_repair,Learn how Jobber serves your industry: Appliance Repair,https://www.getjobber.com/industries/
+jobber-receptionist,fencing,Learn how Jobber serves your industry: Fence Services,https://www.getjobber.com/industries/
+jobber-receptionist,flooring,Learn how Jobber serves your industry: Flooring,https://www.getjobber.com/industries/
+jobber-receptionist,garage_door,Learn how Jobber serves your industry: Garage Door Services,https://www.getjobber.com/industries/
+jobber-receptionist,handyman,Industries We Serve: Handyman,https://www.getjobber.com/industries/
+jobber-receptionist,junk_removal,Learn how Jobber serves your industry: Junk Removal,https://www.getjobber.com/industries/
+jobber-receptionist,locksmith,Learn how Jobber serves your industry: Locksmith Services,https://www.getjobber.com/industries/
+jobber-receptionist,painting,Industries We Serve: Painting,https://www.getjobber.com/industries/
+jobber-receptionist,pest_control,Industries We Serve: Pest Control,https://www.getjobber.com/industries/
+jobber-receptionist,pool_service,Industries We Serve: Pool Service,https://www.getjobber.com/industries/
+jobber-receptionist,pressure_washing,Industries We Serve: Pressure Washing,https://www.getjobber.com/industries/
+jobber-receptionist,restoration,Learn how Jobber serves your industry: Restoration,https://www.getjobber.com/industries/
+jobber-receptionist,tree_service,Industries We Serve: Tree Care,https://www.getjobber.com/industries/
 jodie,dental,AI Receptionist for Dental Offices,https://heyjodie.com/en-us/industries/dentists/
 jodie,medical,AI Medical Receptionist for Doctor's Offices,https://heyjodie.com/en-us/industries/doctors/
 jodie,hvac,AI Answering Service for HVAC Companies,https://heyjodie.com/en-us/industries/hvac/
@@ -1471,6 +1519,9 @@ leadlock,legal,"Clio, NexHealth and Housecall Pro work out of the box",https://w
 leadlock,landscaping,Landscaping Answering Service for Estimates,https://www.leadlock.ai/industries/landscaping-answering-service/
 leadlock,pest_control,Pest Control Answering Service That Books Visits,https://www.leadlock.ai/industries/pest-control-answering-service/
 leadlock,roofing,Roofing Answering Service for Leaks and Inspections,https://www.leadlock.ai/industries/roofing-answering-service/
+leadlock,real_estate,Real Estate,https://www.leadlock.ai/
+leadlock,restaurants,Restaurant booking platform,https://www.leadlock.ai/
+leadlock,moving,,https://www.leadlock.ai/
 leadtruffle,home_services,Flexible AI Voice & Texting Plans for Home Service Contractors,https://www.leadtruffle.co/pricing/
 leadtruffle,hvac,"AI CRM booking integrations (Jobber, Housecall Pro, ServiceTitan, & more)",https://www.leadtruffle.co/pricing/
 leadtruffle,plumbing,"AI CRM booking integrations (Jobber, Housecall Pro, ServiceTitan, & more)",https://www.leadtruffle.co/pricing/
@@ -2043,6 +2094,9 @@ patlive,hvac,"HVAC Answering Service, 24/7 Live Receptionists",https://www.patli
 peerlogic,dental,Elevate Your Dental Practice with Peerlogic’s Aimee,https://www.peerlogic.com/
 peerlogic,veterinary,Elevate Your Veterinary Practice with Peerlogic’s Aimee,https://www.peerlogic.com/
 phone-com,medical,"Phone.com offers phone systems for healthcare, ensuring seamless connectivity and protecting patient data with a modern, convenient, private, and secure communication solution.",https://www.phone.com/healthcare/
+phone-com,real_estate,"Phone.com offers phone service for real estate agents, brokers, and property managers.",https://www.phone.com/industry/real-estate/
+phone-com,property_management,"Phone.com offers phone service for real estate agents, brokers, and property managers.",https://www.phone.com/industry/real-estate/
+phone-com,legal,"Phone.com offers phone service for legal professionals, ensuring seamless connectivity and protecting client data with a modern, convenient, private, and secure communication solution that lets you work from anywhere.",https://www.phone.com/industry/legal/
 phonely,legal,Phonely's features for Law Firms | OPERATE 24/7 | Never miss a client interaction,https://www.phonely.ai/industries/legal-law-ai-answering-service
 phonely,salon_spa,Connect with your software | Streamline administrative tasks by connecting Phonely to your management software,https://www.phonely.ai/industries/spa-ai-answering-service
 phonely,veterinary,Connect Phonely with your practice management software to set the bar for advanced veterinary client care.,https://www.phonely.ai/industries/vet-ai-answering-service
@@ -3155,6 +3209,19 @@ zolie,salon_spa,The AI receptionist for spas and salons.,https://getzolie.com/
 zolie,barbershops,AI receptionist for barbershops,https://getzolie.com/
 zoom-ai-receptionist,hotels,AI Receptionist for Hospitality | Zoom,https://www.zoom.com/en/products/voip-phone/features/ai-receptionist/hospitality/
 zoom-ai-receptionist,financial_advisors,Software for financial advisors | Zoom,https://www.zoom.com/en/small-business/professional-services/use-cases/financial-advisors/
+zoom-ai-receptionist,medical,"Healthcare: Respond faster, reduce missed calls and deliver a more professional patient experience.",https://www.zoom.com/en/products/voip-phone/features/ai-receptionist/
+zoom-ai-receptionist,insurance,"Insurance agencies: Log new policy inquiries, help address coverage questions, and route calls to the right agent.",https://www.zoom.com/en/products/voip-phone/features/ai-receptionist/
+zoom-ai-receptionist,salon_spa,"Salons and spas: Book appointments, confirm availability, and answer questions, even when you're closed or with clients.",https://www.zoom.com/en/products/voip-phone/features/ai-receptionist/
+zoom-ai-receptionist,auto,"Auto repair shops: Answer common questions, share estimates, and schedule repairs.",https://www.zoom.com/en/products/voip-phone/features/ai-receptionist/
+zoom-ai-receptionist,plumbing,"Plumbing and home services: Take urgent service calls (yes, even the 2 a.m. ones), qualify leads, and dispatch jobs 24/7.",https://www.zoom.com/en/products/voip-phone/features/ai-receptionist/
+zoom-ai-receptionist,home_services,"Plumbing and home services: Take urgent service calls (yes, even the 2 a.m. ones), qualify leads, and dispatch jobs 24/7.",https://www.zoom.com/en/products/voip-phone/features/ai-receptionist/
+zoom-ai-receptionist,restaurants,"Restaurants: Answer questions about hours and menus, take reservations, and handle calls during service rushes.",https://www.zoom.com/en/products/voip-phone/features/ai-receptionist/
+zoom-ai-receptionist,real_estate,"Real Estate: Capture inbound leads, help assess buyers and sellers, and route high-intent inquiries.",https://www.zoom.com/en/products/voip-phone/features/ai-receptionist/
+zoom-ai-receptionist,legal,"Law Firms: Capture client inquiries, and help assess cases, so potential clients can reach the right team.",https://www.zoom.com/en/products/voip-phone/features/ai-receptionist/
+zoom-ai-receptionist,dental,"Dental offices: Schedule appointments, address insurance questions, and send reminders to help reduce no-shows.",https://www.zoom.com/en/products/voip-phone/features/ai-receptionist/
+zoom-ai-receptionist,veterinary,"Veterinary clinics: Handle appointment requests, share hours, and manage after-hours inquiries.",https://www.zoom.com/en/products/voip-phone/features/ai-receptionist/
+zoom-ai-receptionist,accounting,"Accounting and tax services: Field new client inquiries, answer FAQ, and route calls during peak tax season.",https://www.zoom.com/en/products/voip-phone/features/ai-receptionist/
+zoom-ai-receptionist,property_management,"Property management: Field tenant requests, leasing inquiries, and maintenance calls to free up your team.",https://www.zoom.com/en/products/voip-phone/features/ai-receptionist/
 zyratalk,hvac,AI Answering Service for HVAC Companies,https://www.zyratalk.com/industries/hvac/
 zyratalk,plumbing,Plumbing Answering Service That Captures Every Emergency and After-Hours Call,https://www.zyratalk.com/industries/plumbing/
 zyratalk,electrical,AI Answering Service for Electricians,https://www.zyratalk.com/industries/electrical/

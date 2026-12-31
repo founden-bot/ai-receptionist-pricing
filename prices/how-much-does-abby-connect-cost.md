@@ -68,15 +68,15 @@ Its plans changed. Its AI had plans of its own until the spring, from $99 for 50
 
 ### Is Abby Connect cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Abby Connect that costs least at that volume comes to $1,348 a month on its published prices. Of the 9 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 8 cost less (the lowest, ReceptionHQ, $270) and 1 cost more. Across every kind of product for the same trades, 160 of 166 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Abby Connect](https://aireceptionists.cc/receptionists/abby-connect/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Abby Connect that costs least at that volume comes to $1,348 a month on its published prices. Of the 9 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 8 cost less (the lowest, ReceptionHQ, $270) and 1 cost more. Across every kind of product for the same trades, 164 of 170 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Abby Connect](https://aireceptionists.cc/receptionists/abby-connect/alternatives).
+
+### Is Abby Connect or My AI Front Desk cheaper?
+
+At 300 calls a month of about 3 minutes, My AI Front Desk costs less: $264 a month against $1,348 for Abby Connect, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [Abby Connect vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/abby-connect-vs-my-ai-front-desk).
 
 ### Is Abby Connect or AgentZap cheaper?
 
 At 300 calls a month of about 3 minutes, AgentZap costs less: $632.50 a month against $1,348 for Abby Connect, on their published prices (read Dec 30, 2026 and Dec 30, 2026). At another volume the order can change. [Abby Connect vs AgentZap, side by side](https://aireceptionists.cc/compare/abby-connect-vs-agentzap).
-
-### Is Abby Connect or Allo AI Receptionist cheaper?
-
-At 300 calls a month of about 3 minutes, Allo AI Receptionist costs less: $310 a month against $1,348 for Abby Connect, on their published prices (read Dec 30, 2026 and Dec 29, 2026). At another volume the order can change. [Abby Connect vs Allo AI Receptionist, side by side](https://aireceptionists.cc/compare/abby-connect-vs-allo).
 
 ### Does Abby Connect have a promo code or discount?
 
@@ -100,11 +100,11 @@ Abby Connect says it connects to Clio, Lawmatics, MyCase, PracticePanther, Smoke
 
 ### What kinds of business is Abby Connect for?
 
-Abby Connect names 13 trades on its own pages: dental offices, medical practices, med spas, HVAC contractors, plumbers, home service businesses, chiropractors, law firms, salons and spas, accounting firms, financial advisors, real estate agents and property managers. It also sells to any small business.
+Abby Connect names 17 trades on its own pages: dental offices, medical practices, med spas, HVAC contractors, plumbers, home service businesses, contractors and remodelers, chiropractors, law firms, salons and spas, accounting firms, financial advisors, massage therapists, nail salons, real estate agents, property managers and insurance agencies. It also sells to any small business.
 
 ### What are the alternatives to Abby Connect?
 
-335 other AI receptionists and answering services serve the same trades or any small business. Abby Connect alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+340 other AI receptionists and answering services serve the same trades or any small business. Abby Connect alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

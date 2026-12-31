@@ -66,7 +66,7 @@ AnswerFirst names 11 trades on its own pages: dental offices, medical practices,
 
 ### What are the alternatives to AnswerFirst?
 
-329 other AI receptionists and answering services serve the same trades or any small business. AnswerFirst alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+331 other AI receptionists and answering services serve the same trades or any small business. AnswerFirst alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

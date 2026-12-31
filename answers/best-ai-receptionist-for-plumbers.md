@@ -1,6 +1,6 @@
 # Best AI receptionist for plumbers: real monthly bills compared (December 2026)
 
-**Short answer.** 195 AI receptionists and answering services say on their own pages that they serve plumbers. For 300 calls a month, the lowest bills are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40). If your bookings live in ServiceTitan, start with the ones that connect to it directly: [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($184) and [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Answering Specialists](https://aireceptionists.cc/receptionists/answering-specialists) ($340). On our identical test call, QuickVOC scored 98, ElevenLabs Agents scored 98 and OrangeChat scored 95 of 100.
+**Short answer.** 198 AI receptionists and answering services say on their own pages that they serve plumbers. For 300 calls a month, the lowest bills are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40). If your bookings live in ServiceTitan, start with the ones that connect to it directly: [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($184) and [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Answering Specialists](https://aireceptionists.cc/receptionists/answering-specialists) ($340). On our identical test call, QuickVOC scored 98, ElevenLabs Agents scored 98 and OrangeChat scored 95 of 100.
 
 A plumbing call is often urgent (a burst pipe, a backed-up drain, no hot water) and the caller is ready to book now. A missed call from a homeowner with water on the floor is a job that goes to the next plumber on the search results.
 
@@ -24,7 +24,7 @@ A plumbing call is often urgent (a burst pipe, a backed-up drain, no hot water) 
 | [Zinng](https://aireceptionists.cc/receptionists/zinng) | $49 | $133 | $249 | Yes |  |
 | [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) | $120 | $144 | $234 | Yes | Jobber |
 
-96 more have a published price. 84 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/plumbers](https://aireceptionists.cc/for/plumbers).
+99 more have a published price. 84 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/plumbers](https://aireceptionists.cc/for/plumbers).
 
 ## By the software you already use
 

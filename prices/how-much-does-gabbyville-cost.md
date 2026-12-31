@@ -51,7 +51,7 @@ You are dealing with a company that says it has operated since 2005. Gabbyville 
 
 ### Is Gabbyville cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Gabbyville that costs least at that volume comes to $1,949 a month on its published prices. Of the 12 other live answering services that serve the same trades whose prices can be worked out at that volume, 11 cost less (the lowest, Answering Specialists, $340) and 1 cost more. Across every kind of product for the same trades, 151 of 152 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Gabbyville](https://aireceptionists.cc/receptionists/gabbyville/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Gabbyville that costs least at that volume comes to $1,949 a month on its published prices. Of the 12 other live answering services that serve the same trades whose prices can be worked out at that volume, 11 cost less (the lowest, Answering Specialists, $340) and 1 cost more. Across every kind of product for the same trades, 153 of 154 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Gabbyville](https://aireceptionists.cc/receptionists/gabbyville/alternatives).
 
 ### Is Gabbyville or AnswerMTI cheaper?
 
@@ -79,7 +79,7 @@ Gabbyville names 4 trades on its own pages: medical practices, home service busi
 
 ### What are the alternatives to Gabbyville?
 
-302 other AI receptionists and answering services serve the same trades or any small business. Gabbyville alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+304 other AI receptionists and answering services serve the same trades or any small business. Gabbyville alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

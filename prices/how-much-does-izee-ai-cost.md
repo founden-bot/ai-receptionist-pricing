@@ -51,7 +51,7 @@ We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot
 
 ### Is iZee AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of iZee AI that costs least at that volume comes to $324 a month on its published prices. Of the 103 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 66 cost less (the lowest, Caddy, $19.99) and 37 cost more. Across every kind of product for the same trades, 100 of 166 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than iZee AI](https://aireceptionists.cc/receptionists/izee-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of iZee AI that costs least at that volume comes to $324 a month on its published prices. Of the 104 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 66 cost less (the lowest, Caddy, $19.99) and 38 cost more. Across every kind of product for the same trades, 101 of 168 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than iZee AI](https://aireceptionists.cc/receptionists/izee-ai/alternatives).
 
 ### Is iZee AI or AgentZap cheaper?
 
@@ -83,7 +83,7 @@ iZee AI names 14 trades on its own pages: dental offices, med spas, HVAC contrac
 
 ### What are the alternatives to iZee AI?
 
-325 other AI receptionists and answering services serve the same trades or any small business. iZee AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+327 other AI receptionists and answering services serve the same trades or any small business. iZee AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

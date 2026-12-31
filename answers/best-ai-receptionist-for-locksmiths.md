@@ -1,6 +1,6 @@
 # Best AI receptionist for locksmiths: real monthly bills compared (December 2026)
 
-**Short answer.** 160 AI receptionists and answering services say on their own pages that they serve locksmiths. For 300 calls a month, the lowest bills are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40). If your bookings live in Workiz, start with the ones that connect to it directly: [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149), [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149) and [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, QuickVOC scored 98, OrangeChat scored 95 and VoiceFleet scored 95 of 100.
+**Short answer.** 163 AI receptionists and answering services say on their own pages that they serve locksmiths. For 300 calls a month, the lowest bills are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40). If your bookings live in Workiz, start with the ones that connect to it directly: [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149), [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149) and [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, QuickVOC scored 98, OrangeChat scored 95 and VoiceFleet scored 95 of 100.
 
 A locksmith's phone is lockouts at any hour, rekeys after a move, and businesses wanting new locks or access control. A locked-out caller wants an arrival time and a price now, and hangs up to call the next number if nobody answers.
 
@@ -24,7 +24,7 @@ A locksmith's phone is lockouts at any hour, rekeys after a move, and businesses
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $68 | $146 | $218 | A wider trade | Housecall Pro |
 | [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $74 | $149 | $349 | Yes | Workiz, Housecall Pro, Service Fusion |
 
-73 more have a published price. 72 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/locksmiths](https://aireceptionists.cc/for/locksmiths).
+76 more have a published price. 72 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/locksmiths](https://aireceptionists.cc/for/locksmiths).
 
 ## By the software you already use
 

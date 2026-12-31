@@ -59,7 +59,7 @@ It has 4.5 of 5 from 479 reviews on Trustpilot, 4.0 of 5 from 191 reviews on Bir
 
 ### Is Moneypenny cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Moneypenny that costs least at that volume comes to $529.50 a month on its published prices. Of the 9 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 4 cost less (the lowest, ReceptionHQ, $270) and 5 cost more. Across every kind of product for the same trades, 140 of 167 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Moneypenny](https://aireceptionists.cc/receptionists/moneypenny/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Moneypenny that costs least at that volume comes to $529.50 a month on its published prices. Of the 9 other AI + human receptionist services that serve the same trades whose prices can be worked out at that volume, 4 cost less (the lowest, ReceptionHQ, $270) and 5 cost more. Across every kind of product for the same trades, 142 of 169 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Moneypenny](https://aireceptionists.cc/receptionists/moneypenny/alternatives).
 
 ### Is Moneypenny or Frontivo.io cheaper?
 
@@ -95,7 +95,7 @@ Moneypenny names 14 trades on its own pages: dental offices, medical practices, 
 
 ### What are the alternatives to Moneypenny?
 
-339 other AI receptionists and answering services serve the same trades or any small business. Moneypenny alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+341 other AI receptionists and answering services serve the same trades or any small business. Moneypenny alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

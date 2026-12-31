@@ -1,6 +1,6 @@
 # Best AI receptionist for optometrists: real monthly bills compared (December 2026)
 
-**Short answer.** 175 AI receptionists and answering services say on their own pages that they serve optometrists. For 300 calls a month, the lowest bills on a plan with a signed HIPAA agreement (BAA) are [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) ($144) and [OrangeChat](https://aireceptionists.cc/receptionists/orangechat) ($149). If your bookings live in Eye Cloud Pro, start with the ones that connect to it directly: [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) ($995). If a caller must be able to reach a person outside your team, look at [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299), [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) ($530) and [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) ($1,185). On our identical test call, ElevenLabs Agents scored 98, OrangeChat scored 95 and CallSphere scored 75 of 100.
+**Short answer.** 176 AI receptionists and answering services say on their own pages that they serve optometrists. For 300 calls a month, the lowest bills on a plan with a signed HIPAA agreement (BAA) are [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) ($144) and [OrangeChat](https://aireceptionists.cc/receptionists/orangechat) ($149). If your bookings live in Eye Cloud Pro, start with the ones that connect to it directly: [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) ($995). If a caller must be able to reach a person outside your team, look at [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299), [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) ($530) and [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) ($1,185). On our identical test call, ElevenLabs Agents scored 98, OrangeChat scored 95 and CallSphere scored 75 of 100.
 
 An optometry practice's phone mixes a clinic with a shop: exams to book, whether you take VSP or EyeMed, contact lenses to reorder, glasses that may be ready, and now and then a sudden change in somebody's sight that cannot wait. One more caller is a contact lens seller's recorded message asking you to verify a prescription. Leave that one unanswered for eight business hours and the prescription counts as verified, right or wrong.
 
@@ -21,10 +21,10 @@ An optometry practice's phone mixes a clinic with a shop: exams to book, whether
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $114 | $264 | $489 | Yes |  |
 | [MedPhone](https://aireceptionists.cc/receptionists/medphone) | $150 | $270 | $540 | Yes |  |
 | [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $278 | $278 | $278 | Yes |  |
+| [Zoom AI Receptionist](https://aireceptionists.cc/receptionists/zoom-ai-receptionist) | $108 | $288 | $558 | A wider trade |  |
 | [Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute) | $173 | $296 | $521 | A wider trade |  |
-| [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $100 | $298 | $595 | A wider trade | ModMed |
 
-19 more have a published price. 141 do not state a BAA or do not publish a price. All of them, with free trials and what each books into: [aireceptionists.cc/for/optometrists](https://aireceptionists.cc/for/optometrists).
+20 more have a published price. 141 do not state a BAA or do not publish a price. All of them, with free trials and what each books into: [aireceptionists.cc/for/optometrists](https://aireceptionists.cc/for/optometrists).
 
 ## By the software you already use
 

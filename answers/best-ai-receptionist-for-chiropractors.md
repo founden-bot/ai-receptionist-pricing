@@ -1,6 +1,6 @@
 # Best AI receptionist for chiropractors: real monthly bills compared (December 2026)
 
-**Short answer.** 180 AI receptionists and answering services say on their own pages that they serve chiropractors. For 300 calls a month, the lowest bills on a plan with a signed HIPAA agreement (BAA) are [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) ($144) and [OrangeChat](https://aireceptionists.cc/receptionists/orangechat) ($149). If your bookings live in Jane, start with the ones that connect to it directly: [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633), [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) ($995) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348). If a caller must be able to reach a person outside your team, look at [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299), [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) ($530) and [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) ($1,185). On our identical test call, ElevenLabs Agents scored 98, OrangeChat scored 95 and CallPad scored 79 of 100.
+**Short answer.** 181 AI receptionists and answering services say on their own pages that they serve chiropractors. For 300 calls a month, the lowest bills on a plan with a signed HIPAA agreement (BAA) are [AutomateNexus Voice](https://aireceptionists.cc/receptionists/automatenexus-voice) ($89), [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) ($144) and [OrangeChat](https://aireceptionists.cc/receptionists/orangechat) ($149). If your bookings live in Jane, start with the ones that connect to it directly: [AgentZap](https://aireceptionists.cc/receptionists/agentzap) ($633), [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) ($995) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348). If a caller must be able to reach a person outside your team, look at [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299), [Moneypenny](https://aireceptionists.cc/receptionists/moneypenny) ($530) and [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) ($1,185). On our identical test call, ElevenLabs Agents scored 98, OrangeChat scored 95 and CallPad scored 79 of 100.
 
 A chiropractic office's phone is new patients asking whether you take their insurance, regulars moving an adjustment, and people in pain who want to be seen today. A new patient who reaches voicemail books with the next office.
 
@@ -22,9 +22,9 @@ A chiropractic office's phone is new patients asking whether you take their insu
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $114 | $264 | $489 | Yes |  |
 | [MedPhone](https://aireceptionists.cc/receptionists/medphone) | $150 | $270 | $540 | A wider trade |  |
 | [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $278 | $278 | $278 | Yes |  |
-| [Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute) | $173 | $296 | $521 | A wider trade |  |
+| [Zoom AI Receptionist](https://aireceptionists.cc/receptionists/zoom-ai-receptionist) | $108 | $288 | $558 | A wider trade |  |
 
-20 more have a published price. 145 do not state a BAA or do not publish a price. All of them, with free trials and what each books into: [aireceptionists.cc/for/chiropractors](https://aireceptionists.cc/for/chiropractors).
+21 more have a published price. 145 do not state a BAA or do not publish a price. All of them, with free trials and what each books into: [aireceptionists.cc/for/chiropractors](https://aireceptionists.cc/for/chiropractors).
 
 ## By the software you already use
 

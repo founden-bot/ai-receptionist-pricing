@@ -1,6 +1,6 @@
 # Does Phone.com AI Receptionist have a promo code or a discount? (December 2026)
 
-Yes. These were the offers available on December 30, 2026.
+Yes. These were the offers available on December 31, 2026.
 
 50% off every phone plan user for 3 months with code HALFOFF. [See the discount and terms](https://aireceptionists.cc/deals#deal-vendor-phone-com).
 

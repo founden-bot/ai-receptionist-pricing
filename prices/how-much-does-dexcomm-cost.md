@@ -46,7 +46,7 @@ Dexcomm names 9 trades on its own pages: medical practices, med spas, HVAC contr
 
 ### What are the alternatives to Dexcomm?
 
-318 other AI receptionists and answering services serve the same trades or any small business. Dexcomm alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+321 other AI receptionists and answering services serve the same trades or any small business. Dexcomm alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

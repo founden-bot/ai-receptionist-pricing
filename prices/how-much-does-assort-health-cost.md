@@ -46,7 +46,7 @@ Assort Health names 3 trades on its own pages: medical practices, therapists and
 
 ### What are the alternatives to Assort Health?
 
-266 other AI receptionists and answering services serve the same trades. Assort Health alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+267 other AI receptionists and answering services serve the same trades. Assort Health alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

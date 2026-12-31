@@ -69,7 +69,7 @@ Yes. Its lowest price was $9 a month (30 calls) on Mar 7, 2026 and is $39 a mont
 
 ### Is IONOS AI Receptionist cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of IONOS AI Receptionist that costs least at that volume comes to $99 a month on its published prices. Of the 79 other AI receptionists that serve any small business whose prices can be worked out at that volume, 10 cost less (the lowest, Caddy, $19.99) and 69 cost more. Across every kind of product for the same trades, 14 of 134 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist/alternatives).
+At 300 calls a month of about 3 minutes, the plan of IONOS AI Receptionist that costs least at that volume comes to $99 a month on its published prices. Of the 79 other AI receptionists that serve any small business whose prices can be worked out at that volume, 10 cost less (the lowest, Caddy, $19.99) and 69 cost more. Across every kind of product for the same trades, 14 of 135 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than IONOS AI Receptionist](https://aireceptionists.cc/receptionists/ionos-ai-receptionist/alternatives).
 
 ### Is IONOS AI Receptionist or 800.com cheaper?
 
@@ -105,7 +105,7 @@ IONOS AI Receptionist sells to any small business and names no trade in particul
 
 ### What are the alternatives to IONOS AI Receptionist?
 
-224 other AI receptionists and answering services serve the same trades or any small business. IONOS AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+225 other AI receptionists and answering services serve the same trades or any small business. IONOS AI Receptionist alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

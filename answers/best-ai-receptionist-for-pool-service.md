@@ -1,6 +1,6 @@
 # Best AI receptionist for pool service companies: real monthly bills compared (December 2026)
 
-**Short answer.** 161 AI receptionists and answering services say on their own pages that they serve pool service companies. For 300 calls a month, the lowest bills are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40). If your bookings live in Jobber, start with the ones that connect to it directly: [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50) and [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, QuickVOC scored 98, OrangeChat scored 95 and VoiceFleet scored 95 of 100.
+**Short answer.** 164 AI receptionists and answering services say on their own pages that they serve pool service companies. For 300 calls a month, the lowest bills are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40). If your bookings live in Jobber, start with the ones that connect to it directly: [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50) and [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, QuickVOC scored 98, OrangeChat scored 95 and VoiceFleet scored 95 of 100.
 
 Pool service calls are weekly cleaning sign-ups, a green pool before a party, opening and closing for the season, and repair calls for pumps and heaters. Spring brings more calls than a small crew can answer from the water.
 
@@ -24,7 +24,7 @@ Pool service calls are weekly cleaning sign-ups, a green pool before a party, op
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $68 | $146 | $218 | A wider trade | Housecall Pro |
 | [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $74 | $149 | $349 | A wider trade | Housecall Pro, Workiz |
 
-74 more have a published price. 72 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/pool-service](https://aireceptionists.cc/for/pool-service).
+77 more have a published price. 72 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/pool-service](https://aireceptionists.cc/for/pool-service).
 
 ## By the software you already use
 

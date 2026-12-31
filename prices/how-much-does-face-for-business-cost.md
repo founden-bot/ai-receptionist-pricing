@@ -22,7 +22,7 @@ What 300 calls a month cost at Face For Business cannot be worked out from its p
 | [AnswerHero](https://aireceptionists.cc/receptionists/answerhero) | $949 | None of the same |
 | [Responsive Answering Service](https://aireceptionists.cc/receptionists/responsive-answering-service) | $1,009 | None of the same |
 | [AnswerMTI](https://aireceptionists.cc/receptionists/answermti) | $1,160 | None of the same |
-| [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) | $1,161 | None of the same |
+| [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | None of the same |
 
 ## More about Face For Business
 
@@ -52,7 +52,7 @@ Face For Business names 10 trades on its own pages: dental offices, medical prac
 
 ### What are the alternatives to Face For Business?
 
-305 other AI receptionists and answering services serve the same trades or any small business. Face For Business alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+309 other AI receptionists and answering services serve the same trades or any small business. Face For Business alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

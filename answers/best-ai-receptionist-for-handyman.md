@@ -1,6 +1,6 @@
 # Best AI receptionist for handyman services: real monthly bills compared (December 2026)
 
-**Short answer.** 157 AI receptionists and answering services say on their own pages that they serve handyman services. For 300 calls a month, the lowest bills are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40). If your bookings live in Jobber, start with the ones that connect to it directly: [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50) and [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, OrangeChat scored 95, VoiceFleet scored 95 and Reception scored 88 of 100.
+**Short answer.** 160 AI receptionists and answering services say on their own pages that they serve handyman services. For 300 calls a month, the lowest bills are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40). If your bookings live in Jobber, start with the ones that connect to it directly: [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50) and [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, OrangeChat scored 95, VoiceFleet scored 95 and Reception scored 88 of 100.
 
 A handyman's calls are small jobs of every kind: a door that sticks, a TV to mount, a list of repairs before a sale. Most owners are on a ladder when the phone rings, and the caller books whoever calls back first.
 
@@ -24,7 +24,7 @@ A handyman's calls are small jobs of every kind: a door that sticks, a TV to mou
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $68 | $146 | $218 | A wider trade | Housecall Pro |
 | [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $74 | $149 | $349 | A wider trade | Housecall Pro, Workiz, Service Fusion |
 
-70 more have a published price. 72 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/handyman](https://aireceptionists.cc/for/handyman).
+73 more have a published price. 72 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/handyman](https://aireceptionists.cc/for/handyman).
 
 ## By the software you already use
 

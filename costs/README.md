@@ -4,22 +4,22 @@ US dollars a month. Each cell is the lowest published bill and whose it is, then
 
 | Business | 100 calls | 300 calls | 500 calls | 1,000 calls |
 |---|---|---|---|---|
-| [Dental offices](https://aireceptionists.cc/cost/dental-offices) | $37 (Balaay), middle $195 | $79 (Balaay), middle $299 | $129 (Balaay), middle $430 | $179 (dolfyn), middle $719 |
-| [Medical practices](https://aireceptionists.cc/cost/medical-practices) | $49 (AutomateNexus Voice), middle $175 | $89 (AutomateNexus Voice), middle $297 | $149 (AutomateNexus Voice), middle $450 | $179 (dolfyn), middle $822 |
-| [Med spas](https://aireceptionists.cc/cost/med-spas) | $37 (Balaay), middle $199 | $79 (Balaay), middle $297 | $129 (Balaay), middle $447 | $150 (CallPad), middle $645 |
-| [Law firms](https://aireceptionists.cc/cost/law-firms) | $30 (SkipCalls), middle $115 | $39 (RingReady), middle $199 | $39 (RingReady), middle $300 | $39 (RingReady), middle $553 |
-| [HVAC contractors](https://aireceptionists.cc/cost/hvac) | $20 (Caddy), middle $120 | $20 (Caddy), middle $225 | $39 (RingReady), middle $317 | $39 (RingReady), middle $579 |
-| [Plumbers](https://aireceptionists.cc/cost/plumbers) | $20 (Caddy), middle $119 | $20 (Caddy), middle $209 | $39 (RingReady), middle $324 | $39 (RingReady), middle $579 |
-| [Electricians](https://aireceptionists.cc/cost/electricians) | $20 (Caddy), middle $122 | $20 (Caddy), middle $200 | $39 (RingReady), middle $309 | $39 (RingReady), middle $566 |
-| [Roofers](https://aireceptionists.cc/cost/roofers) | $20 (Caddy), middle $119 | $20 (Caddy), middle $199 | $39 (RingReady), middle $305 | $39 (RingReady), middle $553 |
+| [Dental offices](https://aireceptionists.cc/cost/dental-offices) | $37 (Balaay), middle $187 | $79 (Balaay), middle $298 | $129 (Balaay), middle $446 | $179 (dolfyn), middle $789 |
+| [Medical practices](https://aireceptionists.cc/cost/medical-practices) | $49 (AutomateNexus Voice), middle $174 | $89 (AutomateNexus Voice), middle $296 | $149 (AutomateNexus Voice), middle $450 | $179 (dolfyn), middle $824 |
+| [Med spas](https://aireceptionists.cc/cost/med-spas) | $37 (Balaay), middle $199 | $79 (Balaay), middle $296 | $129 (Balaay), middle $449 | $150 (CallPad), middle $789 |
+| [Law firms](https://aireceptionists.cc/cost/law-firms) | $30 (SkipCalls), middle $118 | $39 (RingReady), middle $203 | $39 (RingReady), middle $309 | $39 (RingReady), middle $553 |
+| [HVAC contractors](https://aireceptionists.cc/cost/hvac) | $20 (Caddy), middle $122 | $20 (Caddy), middle $230 | $39 (RingReady), middle $324 | $39 (RingReady), middle $579 |
+| [Plumbers](https://aireceptionists.cc/cost/plumbers) | $20 (Caddy), middle $120 | $20 (Caddy), middle $215 | $39 (RingReady), middle $324 | $39 (RingReady), middle $579 |
+| [Electricians](https://aireceptionists.cc/cost/electricians) | $20 (Caddy), middle $124 | $20 (Caddy), middle $202 | $39 (RingReady), middle $317 | $39 (RingReady), middle $566 |
+| [Roofers](https://aireceptionists.cc/cost/roofers) | $20 (Caddy), middle $120 | $20 (Caddy), middle $199 | $39 (RingReady), middle $309 | $39 (RingReady), middle $553 |
 | [Contractors and remodelers](https://aireceptionists.cc/cost/contractors) | $20 (Caddy), middle $120 | $20 (Caddy), middle $199 | $39 (RingReady), middle $300 | $39 (RingReady), middle $550 |
-| [Real estate agents](https://aireceptionists.cc/cost/real-estate) | $20 (Caddy), middle $115 | $20 (Caddy), middle $200 | $39 (RingReady), middle $300 | $39 (RingReady), middle $579 |
-| [Property managers](https://aireceptionists.cc/cost/property-management) | $30 (SkipCalls), middle $118 | $39 (RingReady), middle $199 | $39 (RingReady), middle $305 | $39 (RingReady), middle $579 |
-| [Veterinary clinics](https://aireceptionists.cc/cost/veterinary-clinics) | $30 (SkipCalls), middle $122 | $39 (RingReady), middle $266 | $39 (RingReady), middle $317 | $39 (RingReady), middle $639 |
-| [Salons and spas](https://aireceptionists.cc/cost/salons) | $30 (SkipCalls), middle $120 | $39 (RingReady), middle $200 | $39 (RingReady), middle $299 | $39 (RingReady), middle $530 |
-| [Auto repair shops](https://aireceptionists.cc/cost/auto-repair-shops) | $30 (SkipCalls), middle $134 | $39 (RingReady), middle $265 | $39 (RingReady), middle $366 | $39 (RingReady), middle $649 |
-| [Restaurants](https://aireceptionists.cc/cost/restaurants) | $30 (SkipCalls), middle $135 | $50 (SkipCalls), middle $250 | $99 (GlobCall), middle $339 | $99 (GlobCall), middle $579 |
-| [Insurance agencies](https://aireceptionists.cc/cost/insurance-agencies) | $30 (SkipCalls), middle $120 | $39 (RingReady), middle $256 | $39 (RingReady), middle $299 | $39 (RingReady), middle $531 |
+| [Real estate agents](https://aireceptionists.cc/cost/real-estate) | $20 (Caddy), middle $118 | $20 (Caddy), middle $203 | $39 (RingReady), middle $305 | $39 (RingReady), middle $590 |
+| [Property managers](https://aireceptionists.cc/cost/property-management) | $30 (SkipCalls), middle $118 | $39 (RingReady), middle $200 | $39 (RingReady), middle $327 | $39 (RingReady), middle $590 |
+| [Veterinary clinics](https://aireceptionists.cc/cost/veterinary-clinics) | $30 (SkipCalls), middle $120 | $39 (RingReady), middle $277 | $39 (RingReady), middle $324 | $39 (RingReady), middle $662 |
+| [Salons and spas](https://aireceptionists.cc/cost/salons) | $30 (SkipCalls), middle $119 | $39 (RingReady), middle $202 | $39 (RingReady), middle $299 | $39 (RingReady), middle $550 |
+| [Auto repair shops](https://aireceptionists.cc/cost/auto-repair-shops) | $30 (SkipCalls), middle $133 | $39 (RingReady), middle $266 | $39 (RingReady), middle $386 | $39 (RingReady), middle $649 |
+| [Restaurants](https://aireceptionists.cc/cost/restaurants) | $30 (SkipCalls), middle $135 | $50 (SkipCalls), middle $256 | $99 (GlobCall), middle $349 | $99 (GlobCall), middle $637 |
+| [Insurance agencies](https://aireceptionists.cc/cost/insurance-agencies) | $30 (SkipCalls), middle $119 | $39 (RingReady), middle $260 | $39 (RingReady), middle $324 | $39 (RingReady), middle $553 |
 
 - [What does an AI receptionist cost a dental office?](ai-receptionist-cost-for-dental-offices.md)
 - [What does an AI receptionist cost a medical practice?](ai-receptionist-cost-for-medical-practices.md)

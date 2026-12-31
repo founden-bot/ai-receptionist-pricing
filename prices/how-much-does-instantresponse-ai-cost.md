@@ -59,7 +59,7 @@ No. Its lowest price is $99 a month, as on a copy of its pricing page from Aug 1
 
 ### Is InstantResponse.AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of InstantResponse.AI that costs least at that volume comes to $990 a month on its published prices. Of the 102 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 101 cost less (the lowest, Caddy, $19.99) and 1 cost more. Across every kind of product for the same trades, 148 of 163 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than InstantResponse.AI](https://aireceptionists.cc/receptionists/instantresponse-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of InstantResponse.AI that costs least at that volume comes to $990 a month on its published prices. Of the 103 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 102 cost less (the lowest, Caddy, $19.99) and 1 cost more. Across every kind of product for the same trades, 150 of 165 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than InstantResponse.AI](https://aireceptionists.cc/receptionists/instantresponse-ai/alternatives).
 
 ### Is InstantResponse.AI or Bland AI cheaper?
 
@@ -87,7 +87,7 @@ InstantResponse.AI names 16 trades on its own pages: dental offices, HVAC contra
 
 ### What are the alternatives to InstantResponse.AI?
 
-319 other AI receptionists and answering services serve the same trades or any small business. InstantResponse.AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+321 other AI receptionists and answering services serve the same trades or any small business. InstantResponse.AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

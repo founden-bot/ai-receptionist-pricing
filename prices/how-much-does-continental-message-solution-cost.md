@@ -65,7 +65,7 @@ Continental Message Solution names 7 trades on its own pages: medical practices,
 
 ### What are the alternatives to Continental Message Solution?
 
-309 other AI receptionists and answering services serve the same trades or any small business. Continental Message Solution alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+312 other AI receptionists and answering services serve the same trades or any small business. Continental Message Solution alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

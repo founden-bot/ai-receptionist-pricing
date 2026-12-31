@@ -42,7 +42,7 @@ VoiceValet names 23 trades on its own pages: medical practices, HVAC contractors
 
 ### What are the alternatives to VoiceValet?
 
-326 other AI receptionists and answering services serve the same trades. VoiceValet alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+328 other AI receptionists and answering services serve the same trades. VoiceValet alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

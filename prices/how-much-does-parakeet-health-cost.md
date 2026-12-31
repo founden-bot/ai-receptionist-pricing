@@ -42,7 +42,7 @@ Parakeet Health names 3 trades on its own pages: medical practices, optometrists
 
 ### What are the alternatives to Parakeet Health?
 
-266 other AI receptionists and answering services serve the same trades. Parakeet Health alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+267 other AI receptionists and answering services serve the same trades. Parakeet Health alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

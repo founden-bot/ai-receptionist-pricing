@@ -53,7 +53,7 @@ It is based in Los Angeles, CA, US. We looked on Dec 30, 2026 and found fewer th
 
 ### Is Vera by Business Intelligence DNA cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Vera by Business Intelligence DNA that costs least at that volume comes to $199 a month on its published prices. Of the 95 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 38 cost less (the lowest, Caddy, $19.99) 4 the same, and 53 cost more. Across every kind of product for the same trades, 57 of 155 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Vera by Business Intelligence DNA](https://aireceptionists.cc/receptionists/vera/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Vera by Business Intelligence DNA that costs least at that volume comes to $199 a month on its published prices. Of the 96 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 38 cost less (the lowest, Caddy, $19.99) 4 the same, and 54 cost more. Across every kind of product for the same trades, 58 of 157 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Vera by Business Intelligence DNA](https://aireceptionists.cc/receptionists/vera/alternatives).
 
 ### Is Vera by Business Intelligence DNA or AgentZap cheaper?
 
@@ -85,7 +85,7 @@ Vera by Business Intelligence DNA names 7 trades on its own pages: dental office
 
 ### What are the alternatives to Vera by Business Intelligence DNA?
 
-303 other AI receptionists and answering services serve the same trades or any small business. Vera by Business Intelligence DNA alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+305 other AI receptionists and answering services serve the same trades or any small business. Vera by Business Intelligence DNA alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

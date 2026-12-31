@@ -35,10 +35,10 @@ The 5 that serve the most of the same trades and connect to the most of the same
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [Go Answer](https://aireceptionists.cc/receptionists/go-answer) | $299 | None of the same |
-| [Virtual Headquarters](https://aireceptionists.cc/receptionists/virtual-headquarters) | $391 | None of the same |
 | [AnswerHero](https://aireceptionists.cc/receptionists/answerhero) | $949 | None of the same |
 | [Responsive Answering Service](https://aireceptionists.cc/receptionists/responsive-answering-service) | $1,009 | None of the same |
 | [AnswerMTI](https://aireceptionists.cc/receptionists/answermti) | $1,160 | None of the same |
+| [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) | $1,348 | None of the same |
 
 ## More about Davinci Virtual
 
@@ -60,7 +60,7 @@ No. Its lowest price is $129 a month (50 minutes), as on 2 dated copies of its p
 
 ### Is Davinci Virtual cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Davinci Virtual that costs least at that volume comes to $1,616.50 a month on its published prices. Of the 12 other live answering services that serve the same trades whose prices can be worked out at that volume, 10 cost less (the lowest, Answering Specialists, $340) and 2 cost more. Across every kind of product for the same trades, 159 of 163 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Davinci Virtual](https://aireceptionists.cc/receptionists/davinci-virtual/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Davinci Virtual that costs least at that volume comes to $1,616.50 a month on its published prices. Of the 12 other live answering services that serve the same trades whose prices can be worked out at that volume, 10 cost less (the lowest, Answering Specialists, $340) and 2 cost more. Across every kind of product for the same trades, 161 of 165 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Davinci Virtual](https://aireceptionists.cc/receptionists/davinci-virtual/alternatives).
 
 ### Is Davinci Virtual or AgentZap cheaper?
 
@@ -92,7 +92,7 @@ Davinci Virtual names 12 trades on its own pages: dental offices, medical practi
 
 ### What are the alternatives to Davinci Virtual?
 
-333 other AI receptionists and answering services serve the same trades or any small business. Davinci Virtual alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+335 other AI receptionists and answering services serve the same trades or any small business. Davinci Virtual alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

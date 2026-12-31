@@ -15,7 +15,7 @@
     ]
   },
   "phrase": "insurance answering service",
-  "generatedOn": "2026-12-30",
+  "generatedOn": "2026-12-31",
   "readSpan": {
     "first": "2026-11-30",
     "last": "2026-12-30"
@@ -23,8 +23,8 @@
   "minutesPerCall": 3,
   "clinic": false,
   "baaCount": null,
-  "servingCount": 210,
-  "namedCount": 80,
+  "servingCount": 211,
+  "namedCount": 82,
   "groups": [
     {
       "key": "ai",
@@ -120,15 +120,15 @@
       "label": "AI + human receptionist services",
       "short": "AI + human",
       "basis": "named",
-      "count": 8,
+      "count": 9,
       "servingCount": 20,
-      "namedCount": 8,
+      "namedCount": 9,
       "at": [
         {
           "calls": 100,
-          "priced": 6,
-          "median": 279.5,
-          "perCall": 2.8,
+          "priced": 7,
+          "median": 346.5,
+          "perCall": 3.47,
           "lowest": [
             {
               "slug": "virtual-headquarters",
@@ -152,9 +152,9 @@
         },
         {
           "calls": 300,
-          "priced": 5,
-          "median": 500,
-          "perCall": 1.67,
+          "priced": 6,
+          "median": 724.5,
+          "perCall": 2.42,
           "lowest": [
             {
               "slug": "go-answer",
@@ -178,9 +178,9 @@
         },
         {
           "calls": 1000,
-          "priced": 5,
-          "median": 2019,
-          "perCall": 2.02,
+          "priced": 6,
+          "median": 2467,
+          "perCall": 2.47,
           "lowest": [
             {
               "slug": "go-answer",
@@ -298,15 +298,15 @@
       "label": "AI add-ons to phone systems and practice software",
       "short": "Add-on",
       "basis": "named",
-      "count": 13,
-      "servingCount": 35,
-      "namedCount": 13,
+      "count": 14,
+      "servingCount": 36,
+      "namedCount": 14,
       "at": [
         {
           "calls": 100,
-          "priced": 8,
-          "median": 141,
-          "perCall": 1.41,
+          "priced": 9,
+          "median": 133,
+          "perCall": 1.33,
           "lowest": [
             {
               "slug": "quo",
@@ -321,18 +321,18 @@
               "plan": "XBert Premium"
             },
             {
-              "slug": "serviceagent",
-              "name": "ServiceAgent",
-              "usd": 119,
-              "plan": "Growth"
+              "slug": "zoom-ai-receptionist",
+              "name": "Zoom AI Receptionist",
+              "usd": 108,
+              "plan": "Receptionist for Zoom Phone (bundle add-on, per minute)"
             }
           ]
         },
         {
           "calls": 300,
-          "priced": 8,
-          "median": 298.5,
-          "perCall": 1,
+          "priced": 9,
+          "median": 298,
+          "perCall": 0.99,
           "lowest": [
             {
               "slug": "quo",
@@ -356,9 +356,9 @@
         },
         {
           "calls": 1000,
-          "priced": 8,
-          "median": 807.75,
-          "perCall": 0.81,
+          "priced": 9,
+          "median": 835,
+          "perCall": 0.84,
           "lowest": [
             {
               "slug": "beside",
@@ -931,7 +931,7 @@
       "slug": "abby-connect",
       "name": "Abby Connect",
       "kind": "AI + human receptionists",
-      "namesTrade": false,
+      "namesTrade": true,
       "cost": {
         "100": 492,
         "300": 1348,
@@ -1240,7 +1240,7 @@
   "page": "/for/insurance-agencies",
   "findings": [
     "At 300 calls a month (about 900 minutes), the median AI receptionist that names insurance agencies on its own pages costs $203 ($0.68 a call); the median live answering service that names insurance agencies on its own pages costs $1,160 ($3.87 a call), 5.7 times as much.",
-    "AI receptionists backed by human receptionists sit between the two: a median of $500 at 300 calls (5 priced).",
+    "AI receptionists backed by human receptionists sit between the two: a median of $725 at 300 calls (6 priced).",
     "The lowest AI receptionist prices at 300 calls among those naming insurance agencies: RingReady $39, Clara $40, Jodie $49.",
     "98% of the 41 AI receptionists naming insurance agencies state they book appointments, and 88% state they can put a caller through to a person live.",
     "The systems the trade books into that the most services state they connect to: HubSpot (101), Salesforce (85), AgencyZoom (9).",

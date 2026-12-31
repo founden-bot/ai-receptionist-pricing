@@ -38,7 +38,7 @@ My Mountain Mover names 7 trades on its own pages: dental offices, medical pract
 
 ### What are the alternatives to My Mountain Mover?
 
-288 other AI receptionists and answering services serve the same trades. My Mountain Mover alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+289 other AI receptionists and answering services serve the same trades. My Mountain Mover alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

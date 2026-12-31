@@ -77,7 +77,7 @@ No. The lowest price of its AI agent Sona is $25 a month (40 calls), as on 4 dat
 
 ### Is Quo Sona cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Quo Sona that costs least at that volume comes to $145.50 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, GlobCall, $99) and 11 cost more. Across every kind of product for the same trades, 32 of 165 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Quo Sona](https://aireceptionists.cc/receptionists/quo/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Quo Sona that costs least at that volume comes to $145.50 a month on its published prices. Of the 15 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 3 cost less (the lowest, GlobCall, $99) and 12 cost more. Across every kind of product for the same trades, 32 of 167 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Quo Sona](https://aireceptionists.cc/receptionists/quo/alternatives).
 
 ### Is Quo Sona or AgentZap cheaper?
 
@@ -117,7 +117,7 @@ Quo Sona names 18 trades on its own pages: medical practices, HVAC contractors, 
 
 ### What are the alternatives to Quo Sona?
 
-330 other AI receptionists and answering services serve the same trades or any small business. Quo Sona alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+332 other AI receptionists and answering services serve the same trades or any small business. Quo Sona alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

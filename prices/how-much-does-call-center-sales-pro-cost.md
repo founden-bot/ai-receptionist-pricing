@@ -38,7 +38,7 @@ Call Center Sales Pro names 4 trades on its own pages: medical practices, home s
 
 ### What are the alternatives to Call Center Sales Pro?
 
-307 other AI receptionists and answering services serve the same trades or any small business. Call Center Sales Pro alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+309 other AI receptionists and answering services serve the same trades or any small business. Call Center Sales Pro alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

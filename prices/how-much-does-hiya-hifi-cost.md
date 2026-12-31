@@ -54,7 +54,7 @@ HiFi by Hiya names 4 trades on its own pages: dental offices, plumbers, real est
 
 ### What are the alternatives to HiFi by Hiya?
 
-304 other AI receptionists and answering services serve the same trades or any small business. HiFi by Hiya alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+308 other AI receptionists and answering services serve the same trades or any small business. HiFi by Hiya alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

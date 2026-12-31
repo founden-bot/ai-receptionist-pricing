@@ -1,17 +1,17 @@
 # What does an AI receptionist cost a veterinary clinic? (December 2026)
 
-An AI receptionist costs a veterinary clinic from $39 a month (RingReady) for 300 calls of about 3 minutes, and the middle of 33 published bills is $266. For 100 calls it starts at $30 (SkipCalls) and for 500 and 1,000 calls at $39 (RingReady). For 300 calls on a plan that connects directly to ezyVet it starts at $299 (VetRec), to Vetspire at $299 (VetRec) and to AVImark at $299 (VetRec). A plan that also books, puts urgent calls through and texts the caller starts at $50 (SkipCalls).
+An AI receptionist costs a veterinary clinic from $39 a month (RingReady) for 300 calls of about 3 minutes, and the middle of 34 published bills is $277. For 100 calls it starts at $30 (SkipCalls) and for 500 and 1,000 calls at $39 (RingReady). For 300 calls on a plan that connects directly to ezyVet it starts at $299 (VetRec), to Vetspire at $299 (VetRec) and to AVImark at $299 (VetRec). A plan that also books, puts urgent calls through and texts the caller starts at $50 (SkipCalls).
 
 ## By number of calls
 
 | Calls a month | Lowest bill | At | Middle bill | Bills published |
 | ---: | ---: | --- | ---: | ---: |
-| 100 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $122 | 34 |
-| 200 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $199 | 34 |
-| 300 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $266 | 33 |
-| 500 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $317 | 30 |
-| 1,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $639 | 27 |
-| 2,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $1,279 | 26 |
+| 100 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $120 | 35 |
+| 200 | $30 | [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) | $198 | 35 |
+| 300 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $277 | 34 |
+| 500 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $324 | 31 |
+| 1,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $662 | 28 |
+| 2,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $1,279 | 27 |
 
 A plan marked * prints no number of calls it stops at; its terms may still limit unusual use.
 
@@ -19,12 +19,12 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 
 | The plan | Lowest at 300 calls | Lowest at 1,000 calls | To choose from |
 | --- | --- | --- | ---: |
-| Books the appointment | $40 (Clara) | $40 (Clara) | 32 |
-| Puts urgent calls through to you | $50 (SkipCalls) | $70 (Clara) | 29 |
-| Texts the caller | $39 (RingReady) | $39 (RingReady) | 32 |
-| All three on one plan | $50 (SkipCalls) | $70 (Clara) | 28 |
+| Books the appointment | $40 (Clara) | $40 (Clara) | 33 |
+| Puts urgent calls through to you | $50 (SkipCalls) | $70 (Clara) | 30 |
+| Texts the caller | $39 (RingReady) | $39 (RingReady) | 33 |
+| All three on one plan | $50 (SkipCalls) | $70 (Clara) | 29 |
 | Answers in Spanish | $40 (Clara) | $40 (Clara) | 21 |
-| Prints how much use is included | $49 (Jodie) | $49 (Jodie) | 30 |
+| Prints how much use is included | $49 (Jodie) | $49 (Jodie) | 31 |
 
 ## The software veterinary clinics use
 
@@ -56,6 +56,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [NeverClosed.AI](https://aireceptionists.cc/receptionists/neverclosed-ai) | $250 | $250 | $250 | $250 |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $114 | $264 | $414 | $789 |
 | [AI Phone 360](https://aireceptionists.cc/receptionists/ai-phone-360) | $116 | $266 | $416 | $686 |
+| [Zoom AI Receptionist](https://aireceptionists.cc/receptionists/zoom-ai-receptionist) | $108 | $288 | $468 | $918 |
 | [Hailey](https://aireceptionists.cc/receptionists/hailey) | $199 | $299 | $449 | $824 |
 | [VetRec](https://aireceptionists.cc/receptionists/vetrec) | $299 | $299 | $299 | $499 |
 | [VoiceFleet](https://aireceptionists.cc/receptionists/voicefleet) | $99 | $299 | $599 | ask |
@@ -90,11 +91,11 @@ For the calls you forward. Set your phone to forward only when nobody answers an
 
 **What happens when a month is busier than the plan?**
 
-Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. 7 of the 34 priced here have no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
+Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. 7 of the 35 priced here have no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
 
 **Is an AI receptionist cheaper than an answering service?**
 
-Usually. Where people answer, 300 calls of 3 minutes start at $340 (Answering Specialists) a month across 12 services that do the whole job, against $266 for the middle AI receptionist here. A person is still the better choice where callers are upset or no two conversations are alike.
+Usually. Where people answer, 300 calls of 3 minutes start at $340 (Answering Specialists) a month across 12 services that do the whole job, against $277 for the middle AI receptionist here. A person is still the better choice where callers are upset or no two conversations are alike.
 
 ---
 

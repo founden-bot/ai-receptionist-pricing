@@ -1,17 +1,17 @@
 # What does an AI receptionist cost a real estate agent? (December 2026)
 
-An AI receptionist costs a real estate agent from $20 a month (Caddy) for 300 calls of about 3 minutes, and the middle of 69 published bills is $200. For 100 calls it starts at $20 (Caddy) and for 500 and 1,000 calls at $39 (RingReady). For 300 calls on a plan that connects directly to Follow Up Boss it starts at $50 (SkipCalls), to kvCORE at $50 (SkipCalls) and to HubSpot at $50 (SkipCalls). A plan that also books, puts urgent calls through and texts the caller starts at $50 (SkipCalls).
+An AI receptionist costs a real estate agent from $20 a month (Caddy) for 300 calls of about 3 minutes, and the middle of 73 published bills is $203. For 100 calls it starts at $20 (Caddy) and for 500 and 1,000 calls at $39 (RingReady). For 300 calls on a plan that connects directly to Follow Up Boss it starts at $50 (SkipCalls), to kvCORE at $50 (SkipCalls) and to HubSpot at $50 (SkipCalls). A plan that also books, puts urgent calls through and texts the caller starts at $50 (SkipCalls).
 
 ## By number of calls
 
 | Calls a month | Lowest bill | At | Middle bill | Bills published |
 | ---: | ---: | --- | ---: | ---: |
-| 100 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $115 | 72 |
-| 200 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $186 | 72 |
-| 300 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $200 | 69 |
-| 500 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $300 | 64 |
-| 1,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $579 | 60 |
-| 2,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $1,200 | 59 |
+| 100 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $118 | 76 |
+| 200 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $190 | 76 |
+| 300 | $20 | [Caddy](https://aireceptionists.cc/receptionists/caddy) | $203 | 73 |
+| 500 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $305 | 68 |
+| 1,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $590 | 64 |
+| 2,000 | $39* | [RingReady](https://aireceptionists.cc/receptionists/ringready) | $1,200 | 63 |
 
 A plan marked * prints no number of calls it stops at; its terms may still limit unusual use.
 
@@ -19,12 +19,12 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 
 | The plan | Lowest at 300 calls | Lowest at 1,000 calls | To choose from |
 | --- | --- | --- | ---: |
-| Books the appointment | $20 (Caddy) | $40 (Clara) | 68 |
-| Puts urgent calls through to you | $50 (SkipCalls) | $70 (Clara) | 64 |
-| Texts the caller | $39 (RingReady) | $39 (RingReady) | 62 |
-| All three on one plan | $50 (SkipCalls) | $70 (Clara) | 55 |
-| Answers in Spanish | $40 (Clara) | $40 (Clara) | 45 |
-| Prints how much use is included | $20 (Caddy) | $49 (Jodie) | 62 |
+| Books the appointment | $20 (Caddy) | $40 (Clara) | 72 |
+| Puts urgent calls through to you | $50 (SkipCalls) | $70 (Clara) | 68 |
+| Texts the caller | $39 (RingReady) | $39 (RingReady) | 66 |
+| All three on one plan | $50 (SkipCalls) | $70 (Clara) | 59 |
+| Answers in Spanish | $40 (Clara) | $40 (Clara) | 47 |
+| Prints how much use is included | $20 (Caddy) | $49 (Jodie) | 66 |
 
 ## The software real estate agents use
 
@@ -34,7 +34,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | kvCORE | $50 (SkipCalls) | $509 (SkipCalls) | 5 |
 | HubSpot | $50 (SkipCalls) | $99 (GlobCall) | 29 |
 | Salesforce | $50 (SkipCalls) | $200 (Futuro AI) | 21 |
-| Google Calendar | $20 (Caddy) | $99 (GlobCall) | 45 |
+| Google Calendar | $20 (Caddy) | $99 (GlobCall) | 48 |
 
 ## Every published bill, lowest first
 
@@ -68,6 +68,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [Ringzy AI](https://aireceptionists.cc/receptionists/ringzy-ai) | $64 | $179 | $299 | $449 |
 | [EchoCall](https://aireceptionists.cc/receptionists/echocall) | $60 | $180 | $300 | $600 |
 | [RingOperator](https://aireceptionists.cc/receptionists/ringoperator) | $75 | $180 | $300 | $450 |
+| [CallBetter](https://aireceptionists.cc/receptionists/callbetter) | $124 | $184 | $244 | $394 |
 | [AI-Receptionist.com](https://aireceptionists.cc/receptionists/ai-receptionist-com) | $64 | $199 | $324 | $699 |
 | [Beside](https://aireceptionists.cc/receptionists/beside) | $199 | $199 | $199 | $199 |
 | [Marlie AI](https://aireceptionists.cc/receptionists/marlie-ai) | $67 | $199 | $349 | $649 |
@@ -82,8 +83,10 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [Aircall AI Receptionist](https://aireceptionists.cc/receptionists/aircall) | $99 | $250 | $435 | $805 |
 | [NeverClosed.AI](https://aireceptionists.cc/receptionists/neverclosed-ai) | $250 | $250 | $250 | $250 |
 | [Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute) | $133 | $256 | $406 | $781 |
+| [Leadlock](https://aireceptionists.cc/receptionists/leadlock) | $151 | $259 | $367 | $637 |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $114 | $264 | $414 | $789 |
 | [AI Phone 360](https://aireceptionists.cc/receptionists/ai-phone-360) | $116 | $266 | $416 | $686 |
+| [Zoom AI Receptionist](https://aireceptionists.cc/receptionists/zoom-ai-receptionist) | $108 | $288 | $468 | $918 |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $100 | $298 | $496 | $991 |
 | [CloudTalk AI Receptionist](https://aireceptionists.cc/receptionists/cloudtalk) | $149 | $299 | $499 | $874 |
 | [Hailey](https://aireceptionists.cc/receptionists/hailey) | $199 | $299 | $449 | $824 |
@@ -104,6 +107,7 @@ A plan marked * prints no number of calls it stops at; its terms may still limit
 | [Aloware](https://aireceptionists.cc/receptionists/aloware) | $449 | $449 | $449 | $499 |
 | [RingCentral AI Receptionist](https://aireceptionists.cc/receptionists/ringcentral) | $149 | $449 | $749 | $1,499 |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $185 | $450 | ask | ask |
+| [Phone.com AI Receptionist](https://aireceptionists.cc/receptionists/phone-com) | $168 | $468 | $768 | $1,518 |
 | [Local Call AI](https://aireceptionists.cc/receptionists/local-call-ai) | $315 | $525 | $735 | $1,260 |
 | [ZenOp](https://aireceptionists.cc/receptionists/zenop) | $350 | $550 | ask | ask |
 | [CallSetter AI](https://aireceptionists.cc/receptionists/callsetter-ai) | $497 | $587 | $767 | $1,217 |
@@ -122,7 +126,7 @@ For 100 calls a month $20 (Caddy), for 300 calls a month $20 (Caddy), for 1,000 
 
 **Which AI receptionists connect to Follow Up Boss, kvCORE or HubSpot?**
 
-Follow Up Boss: 7 with a published bill, from $50 (SkipCalls) for 300 calls. kvCORE: 5 with a published bill, from $50 (SkipCalls) for 300 calls. HubSpot: 29 with a published bill, from $50 (SkipCalls) for 300 calls. Salesforce: 21 with a published bill, from $50 (SkipCalls) for 300 calls. Google Calendar: 45 with a published bill, from $20 (Caddy) for 300 calls. Each price is for the plan that has the connection.
+Follow Up Boss: 7 with a published bill, from $50 (SkipCalls) for 300 calls. kvCORE: 5 with a published bill, from $50 (SkipCalls) for 300 calls. HubSpot: 29 with a published bill, from $50 (SkipCalls) for 300 calls. Salesforce: 21 with a published bill, from $50 (SkipCalls) for 300 calls. Google Calendar: 48 with a published bill, from $20 (Caddy) for 300 calls. Each price is for the plan that has the connection.
 
 **Do I pay for every call or only for the missed ones?**
 
@@ -130,11 +134,11 @@ For the calls you forward. Set your phone to forward only when nobody answers an
 
 **What happens when a month is busier than the plan?**
 
-Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. 12 of the 72 priced here have no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
+Most vendors bill the extra minutes or calls at a rate they print, and that is in these figures. 12 of the 76 priced here have no published price for 1,000 calls: the plan runs out and no rate is given. Ask what a call costs past the limit before you sign.
 
 **Is an AI receptionist cheaper than an answering service?**
 
-Usually. Where people answer, 300 calls of 3 minutes start at $340 (Answering Specialists) a month across 12 services that do the whole job, against $200 for the middle AI receptionist here. A person is still the better choice where callers are upset or no two conversations are alike.
+Usually. Where people answer, 300 calls of 3 minutes start at $340 (Answering Specialists) a month across 12 services that do the whole job, against $203 for the middle AI receptionist here. A person is still the better choice where callers are upset or no two conversations are alike.
 
 ---
 

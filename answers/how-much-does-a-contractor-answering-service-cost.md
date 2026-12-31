@@ -12,6 +12,7 @@
 | [Signius Communications](https://aireceptionists.cc/receptionists/signius) | 400 | $499 |
 | [MAP Communications](https://aireceptionists.cc/receptionists/map-communications) | 400 | $531 |
 | [Posh Virtual Receptionists](https://aireceptionists.cc/receptionists/posh) (may use AI too) | 400 | $828 |
+| [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) (people by day) | 342 | $1,024 |
 | [Ruby](https://aireceptionists.cc/receptionists/ruby) | 400 | $1,770 |
 
 ## Before you choose

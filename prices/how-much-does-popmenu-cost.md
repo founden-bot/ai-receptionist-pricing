@@ -58,7 +58,7 @@ Popmenu AI Answering names one trade on its own pages: restaurants.
 
 ### What are the alternatives to Popmenu AI Answering?
 
-242 other AI receptionists and answering services serve the same trades. Popmenu AI Answering alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+243 other AI receptionists and answering services serve the same trades. Popmenu AI Answering alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

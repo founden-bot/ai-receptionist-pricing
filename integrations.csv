@@ -600,6 +600,8 @@ avoca,google-calendar,Google Calendar,native,Twilio Vonage Google Calendar AutoL
 avoca,hubspot,HubSpot,native,ServiceTitan Housecall Pro Jobber HubSpot Salesforce Dynamics 365 FieldRoutes Workiz Shopmonkey Tekmetric,https://www.avoca.ai/integrations
 avoca,salesforce,Salesforce,native,ServiceTitan Housecall Pro Jobber HubSpot Salesforce Dynamics 365 FieldRoutes Workiz Shopmonkey Tekmetric,https://www.avoca.ai/integrations
 back-office-betties,clio,Clio,native,Every new qualified lead is automatically delivered right into your Clio Grow Inbox! Custom intake questions and case notes are attached to each new lead.,https://backofficebetties.com/clio/
+backbone-for-trades,google-calendar,Google Calendar,native,Google Calendar sync (we read your calendar to check for clashes before booking; bookings stay in your Backbone diary - writing them into your Google Calendar is waiting on Google approval and is not live yet),https://backbonefortrades.com/integrations
+backbone-for-trades,,Stripe,native,Take customer payments through your own Stripe account - the money goes straight to you. We take no cut of your money.,https://backbonefortrades.com/pricing
 barberreceptionist,google-calendar,Google Calendar,native,It answers your calls 24/7 and books appointments into Google Calendar,https://barberreceptionist.com/
 barberreceptionist,square,Square,unclear,"Integrates with Google Calendar, Retell AI, OpenAI, Twilio and Square.",https://barberreceptionist.com/
 barkreply,,MoeGo,native,New appointments go straight into MoeGo or FranPOS.,https://barkreply.com/
@@ -782,6 +784,8 @@ call-crew,hubspot,HubSpot,native,CRM & marketing HubSpot Salesforce Pipedrive Go
 call-crew,salesforce,Salesforce,native,CRM & marketing HubSpot Salesforce Pipedrive GoHighLevel,https://callcrewhq.com/integrations
 call-crew,gohighlevel,GoHighLevel,native,CRM & marketing HubSpot Salesforce Pipedrive GoHighLevel,https://callcrewhq.com/integrations
 call-crew,pipedrive,Pipedrive,native,CRM & marketing HubSpot Salesforce Pipedrive GoHighLevel,https://callcrewhq.com/integrations
+callbetter,google-calendar,Google Calendar,native,"Connect your company's Google Workspace or Microsoft 365, or let each person connect their own Google or Outlook calendar. Ava only offers times that are open there and on your CallBetter calendar, and each booking is added to the right person's calendar.",https://www.callbetter.com/smb
+callbetter,outlook,Microsoft Outlook,native,"Connect your company's Google Workspace or Microsoft 365, or let each person connect their own Google or Outlook calendar.",https://www.callbetter.com/smb
 callbook,google-calendar,Google Calendar,native,"One-way sync. Each job the AI books is added to your Google Calendar, and reschedules and cancellations update it.",https://getcallbook.com/integrations
 callbook,apple-calendar,Apple Calendar,native,"Subscribe to your Callbook schedule as a calendar feed so booked jobs show up on iPhone, iPad, and Mac.",https://getcallbook.com/integrations
 callbook,quickbooks,QuickBooks,native,"Customers, invoices, and payments created in Callbook sync to QuickBooks Online.",https://getcallbook.com/integrations

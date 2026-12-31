@@ -20,7 +20,7 @@ Dial the code from the phone whose calls you want to send, then press call.
 ### T-Mobile
 
 - **Missed calls, turn on:** `**61*1NUMBER#`. Keep the 1 before the number and the # at the end. ([source](https://www.t-mobile.com/support/plans-features/self-service-short-codes))
-- **Missed calls, turn off:** `##004#`. Puts forwarding back to how the line came. ([source](https://www.t-mobile.com/support/plans-features/self-service-short-codes))
+- **Missed calls, turn off:** `##61#`. Stops no-answer forwarding only. Restore any previous destination and test voicemail. ([source](https://www.t-mobile.com/support/plans-features/self-service-short-codes))
 - **Every call, turn on:** `**21*1NUMBER#`. Keep the 1 before the number and the # at the end. ([source](https://www.t-mobile.com/support/plans-features/self-service-short-codes))
 - **Every call, turn off:** `##21#` ([source](https://www.t-mobile.com/support/plans-features/self-service-short-codes))
 - **Rings before it forwards:** You choose the wait, from 5 to 30 seconds. ([source](https://www.t-mobile.com/support/plans-features/self-service-short-codes))
@@ -29,8 +29,8 @@ Dial the code from the phone whose calls you want to send, then press call.
 
 - **Missed calls, turn on:** Set in the phone, not with a code. On Android: Phone app, Settings, Calling accounts, your SIM, Call forwarding, When unanswered. Enter the number and turn it on. An iPhone's own menu forwards every call, so ask AT&T to set up missed calls. ([source](https://www.att.com/device-support/article/140337/google/pixel-10/))
 - **Missed calls, turn off:** Same menu, When unanswered, turn it off. ([source](https://www.att.com/support/article/wireless/KM1011513/))
-- **Every call, turn on:** Same menu, Always forward. Enter the number and turn it on. ([source](https://www.att.com/device-support/article/140337/google/pixel-10/))
-- **Every call, turn off:** Same menu, Always forward, turn it off. ([source](https://www.att.com/support/article/wireless/KM1011513/))
+- **Every call, turn on:** On iPhone 17, open Settings, Apps, Phone, Call Forwarding. Switch it on, tap Forward To and enter the number. If you have another device, check its instructions first. ([source](https://www.att.com/device-support/article/155190/apple/iphone-17/))
+- **Every call, turn off:** On iPhone 17, go back to Call Forwarding and switch it off. Restore any previous destination. ([source](https://www.att.com/device-support/article/155190/apple/iphone-17/))
 - **Cost:** Forwarded calls are billed for their length. On some plans they do not count against your minutes. ([source](https://www.att.com/support/article/wireless/KM1011513/))
 - **Limits:** It will not forward to an international number, and it takes over from your voicemail. ([source](https://www.att.com/support/article/wireless/KM1011513/))
 
@@ -53,8 +53,8 @@ Dial the code from the phone whose calls you want to send, then press call.
 ### Google Fi Wireless
 
 - **Missed calls only:** its help pages state no way to do this.
-- **Every call, turn on:** In the Fi app or on fi.google.com: Phone settings, Call forwarding, Always forward. Pick the number and save. ([source](https://support.google.com/fi/answer/6201380?hl=en))
-- **Every call, turn off:** Same menu, Don't forward. ([source](https://support.google.com/fi/answer/6201380?hl=en))
+- **Every call, turn on:** In the Fi app, open Phone settings, Call forwarding, Always forward. Add the number, complete verification and save. ([source](https://support.google.com/fi/answer/6201380?hl=en))
+- **Every call, turn off:** In the Fi app, open Phone settings, Call forwarding, choose Don't forward and save. ([source](https://support.google.com/fi/answer/6201380?hl=en))
 - **Limits:** To keep your own phone ringing, choose Ring all numbers: both ring at once. ([source](https://support.google.com/fi/answer/6201380?hl=en))
 
 ## Business landlines and cable phones
@@ -71,7 +71,7 @@ Dial the code from the business line itself, on the desk phone.
 ### AT&T landline
 
 - **Missed calls, turn on:** AT&T switches this on for you: call 800-288-2020 and ask for Call Forwarding, Don't Answer. ([source](https://www.att.com/support/article/home-phone/KM1000582/))
-- **Every call, turn on:** `*72NUMBER`. Listen for the dial tone after *72, then dial 1 and the number. It turns on once the call is answered. ([source](https://www.att.com/support/article/home-phone/KM1000582/))
+- **Every call, turn on:** `*72NUMBER`. Wait for the dial tone after *72. Use your normal local dialing format or 1 plus ten digits for long distance. Wait for an answer. ([source](https://www.att.com/support/article/home-phone/KM1000582/))
 - **Every call, turn off:** `*73` ([source](https://www.att.com/support/article/home-phone/KM1000582/))
 - **Rings before it forwards:** Dial *47, then the code for the rings you want: 18 for three, 24 for four, 30 for five. ([source](https://www.att.com/support/article/home-phone/KM1000582/))
 - **Cost:** Local and long-distance charges can apply to a forwarded call. ([source](https://www.att.com/support/article/home-phone/KM1000582/))
@@ -114,10 +114,11 @@ Set in the system's app or admin page. An admin can have it switched off for use
 
 ### RingCentral
 
-- **Missed calls, turn on:** Settings, Phone, Incoming call rules, Incoming calls. Under If no one answers choose Forward the call, enter the number and save. ([source](https://support.ringcentral.com/article-v2/Setting-up-how-incoming-calls-are-handled.html?brand=RingCentral&product=MVP&language=en_US))
-- **Missed calls, turn off:** Same menu: set If no one answers back to voicemail and save. ([source](https://support.ringcentral.com/article-v2/Setting-up-how-incoming-calls-are-handled.html?brand=RingCentral&product=MVP&language=en_US))
+- **Missed calls, turn on:** Settings, Phone, Incoming call rules, Incoming calls. Under If no one answers choose Forward the call, enter the number and save. ([source](https://support.ringcentral.com/article-v2/Setting-up-how-incoming-calls-are-handled.html?brand=RingCentral&product=RingEX&language=en_US))
+- **Missed calls, turn off:** In Incoming call rules, restore your previous choice under If no one answers and save. Check the voicemail box or extension. ([source](https://support.ringcentral.com/article-v2/Setting-up-how-incoming-calls-are-handled.html?brand=RingCentral&product=RingEX&language=en_US))
 - **Every call, turn on:** Your profile picture, Call rules, Forward all calls. Choose Forward the call, then Number, enter it and save. ([source](https://support.ringcentral.com/article-v2/Forwarding-calls-external-number.html?brand=RC_US&language=en_US&product=RingEX))
-- **Rings before it forwards:** Under Ring settings, from 1 ring (5 seconds) to 15 rings (75 seconds). ([source](https://support.ringcentral.com/article-v2/Setting-up-how-incoming-calls-are-handled.html?brand=RingCentral&product=MVP&language=en_US))
+- **Every call, turn off:** In Call rules, turn off Forward all calls. If you added a schedule, check its end time. Save and test the original call rules. ([source](https://support.ringcentral.com/article-v2/Forwarding-calls-external-number.html?brand=RC_US&language=en_US&product=RingEX))
+- **Rings before it forwards:** Under Ring settings, from 1 ring (5 seconds) to 15 rings (75 seconds). ([source](https://support.ringcentral.com/article-v2/Setting-up-how-incoming-calls-are-handled.html?brand=RingCentral&product=RingEX&language=en_US))
 
 ### Microsoft Teams Phone
 
@@ -144,7 +145,7 @@ Set in the system's app or admin page. An admin can have it switched off for use
 
 - **Missed calls, turn on:** Admin Portal, Phone System, Extensions, the pencil, Call Forwarding, Follow Me. Add your own phone first with the rings you want, then the receptionist's number. ([source](https://businesssupport.vonage.com/articles/answer/Call-Forwarding-Options-INT))
 - **Missed calls, turn off:** Same menu: switch Forward Calls off and save. ([source](https://businesssupport.vonage.com/articles/answer/Call-Forwarding-Options-INT))
-- **Every call, turn on:** Same menu: switch Forward Calls on, choose Send To Ext. Or Number, enter the number and save. ([source](https://businesssupport.vonage.com/articles/answer/Call-Forwarding-Options-INT))
+- **Every call, turn on:** In Admin Portal, open Phone System, Extensions, the pencil, then Call Forwarding. Switch Forward Calls on, choose Send To Ext. Or Number, enter the number and save. ([source](https://businesssupport.vonage.com/articles/answer/Call-Forwarding-Options-INT))
 - **Every call, turn off:** Same menu: switch Forward Calls off and save. ([source](https://businesssupport.vonage.com/articles/answer/Call-Forwarding-Options-INT))
 - **Cost:** Included. Numbers outside your plan's area cost extra. ([source](https://businesssupport.vonage.com/articles/answer/Call-Forwarding-Options-INT))
 
@@ -158,6 +159,7 @@ Set in the system's app or admin page. An admin can have it switched off for use
 ### Quo (OpenPhone)
 
 - **Missed calls, turn on:** In the number's call flow, ring your team first, then add a Forward call step with the receptionist's number and publish. ([source](https://support.quo.com/core-concepts/administration/call-flows/overview))
+- **Missed calls, turn off:** Open the saved call flow. Remove just the trial Forward call step, keep the original path, check the destination for missed calls and publish. ([source](https://support.quo.com/core-concepts/administration/call-flows/overview))
 - **Every call, turn on:** Settings, Phone numbers, Edit call flow, Default call flow, Forward all calls. Enter the number and publish. ([source](https://www.quo.com/blog/how-to-forward-calls/))
 - **Every call, turn off:** Same menu: choose Default call flow again and publish. ([source](https://www.quo.com/blog/how-to-forward-calls/))
 - **Cost:** Included. ([source](https://www.quo.com/blog/how-to-forward-calls/))
@@ -166,14 +168,15 @@ Set in the system's app or admin page. An admin can have it switched off for use
 ### Grasshopper
 
 - **Missed calls only:** its help pages state no way to do this.
-- **Every call, turn on:** Admin portal, Call management, Extensions, the edit icon, Call forwarding numbers, Add call forwarding. Enter the number, set it to Active and save. ([source](https://support.grasshopper.com/help/forward-incoming-calls-for-an-extension))
-- **Every call, turn off:** Same menu: set that number to Inactive and save. ([source](https://support.grasshopper.com/help/forward-incoming-calls-for-an-extension))
+- **Every call, turn on:** In the admin portal, open Extensions, Edit, Add a forwarding number. Enter the external number, choose the schedule and call handling, select Add this number and save. ([source](https://support.grasshopper.com/help/forward-incoming-calls-for-an-extension))
+- **Every call, turn off:** In Extensions, edit the extension and select Off next to the trial number. Keep the original destination on or calls may reach voicemail. ([source](https://support.grasshopper.com/help/forward-incoming-calls-for-an-extension))
 - **Limits:** True Solo accounts forward to one number per extension, other plans to 15. ([source](https://support.grasshopper.com/help/forward-incoming-calls-for-an-extension))
 
 ### GoTo Connect
 
 - **Missed calls only:** its help pages state no way to do this.
-- **Every call, turn on:** `*72NUMBER`. From a desk phone. An admin can also route the number in GoTo Admin, Phone System, Dial Plans, with the External Number option. ([source](https://support.goto.com/connect/help/how-do-i-take-calls-on-my-cell-phone))
+- **Every call, turn on:** `*72NUMBER`. From the GoTo line, wait for the dial tone after *72, enter the destination and hang up. This overrides forwarding set in the phone menu. ([source](https://support.goto.com/connect/help/how-do-i-forward-my-calls))
+- **Every call, turn off:** `*73`. Hang up and check whether an older phone menu rule is still active. ([source](https://support.goto.com/connect/help/how-do-i-forward-my-calls))
 
 Which receptionists answer forwarded calls after hours, and what they cost: [aireceptionists.cc/after-hours](https://aireceptionists.cc/after-hours).
 

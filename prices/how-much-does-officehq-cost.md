@@ -57,7 +57,7 @@ OfficeHQ names 15 trades on its own pages: dental offices, medical practices, HV
 
 ### What are the alternatives to OfficeHQ?
 
-326 other AI receptionists and answering services serve the same trades or any small business. OfficeHQ alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+328 other AI receptionists and answering services serve the same trades or any small business. OfficeHQ alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

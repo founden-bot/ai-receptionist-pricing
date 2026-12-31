@@ -54,7 +54,7 @@ Simple Phones sells to any small business and names no trade in particular.
 
 ### What are the alternatives to Simple Phones?
 
-224 other AI receptionists and answering services serve the same trades or any small business. Simple Phones alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+225 other AI receptionists and answering services serve the same trades or any small business. Simple Phones alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

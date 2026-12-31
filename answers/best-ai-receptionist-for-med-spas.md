@@ -1,6 +1,6 @@
 # Best AI receptionist for med spas: real monthly bills compared (December 2026)
 
-**Short answer.** 110 AI receptionists and answering services say on their own pages that they serve med spas. For 300 calls a month, the lowest bills on a plan with a signed HIPAA agreement (BAA) are [Balaay](https://aireceptionists.cc/receptionists/balaay) ($79), [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) ($144) and [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150). If your bookings live in Boulevard, start with the ones that connect to it directly: [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150), [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389). If a caller must be able to reach a person outside your team, look at [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) ($1,185) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348). On our identical test call, CallPad scored 79, CallSphere scored 75 and Call Agent AI scored 66 of 100.
+**Short answer.** 111 AI receptionists and answering services say on their own pages that they serve med spas. For 300 calls a month, the lowest bills on a plan with a signed HIPAA agreement (BAA) are [Balaay](https://aireceptionists.cc/receptionists/balaay) ($79), [Call Agent AI](https://aireceptionists.cc/receptionists/callagentai) ($144) and [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150). If your bookings live in Boulevard, start with the ones that connect to it directly: [CallPad](https://aireceptionists.cc/receptionists/callpad) ($150), [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200) and [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) ($389). If a caller must be able to reach a person outside your team, look at [Specialty Answering Service](https://aireceptionists.cc/receptionists/specialty-answering-service) ($1,185) and [Abby Connect](https://aireceptionists.cc/receptionists/abby-connect) ($1,348). On our identical test call, CallPad scored 79, CallSphere scored 75 and Call Agent AI scored 66 of 100.
 
 Med spa calls are mostly consultations and price questions for treatments like injectables, laser and body contouring, from people comparing two or three clinics at once. The clinic that answers and books the consultation first usually wins the client.
 
@@ -18,13 +18,13 @@ Med spa calls are mostly consultations and price questions for treatments like i
 | [NeverClosed.AI](https://aireceptionists.cc/receptionists/neverclosed-ai) | $250 | $250 | $250 | A wider trade |  |
 | [My AI Front Desk](https://aireceptionists.cc/receptionists/my-ai-front-desk) | $114 | $264 | $489 | Yes |  |
 | [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) | $278 | $278 | $278 | Yes |  |
+| [Zoom AI Receptionist](https://aireceptionists.cc/receptionists/zoom-ai-receptionist) | $108 | $288 | $558 | A wider trade |  |
 | [Talkroute AI Receptionist](https://aireceptionists.cc/receptionists/talkroute) | $173 | $296 | $521 | A wider trade |  |
 | [Nextiva XBert](https://aireceptionists.cc/receptionists/nextiva) | $100 | $298 | $595 | A wider trade |  |
 | [Hailey](https://aireceptionists.cc/receptionists/hailey) | $199 | $299 | $524 | Yes |  |
 | [Dialzara](https://aireceptionists.cc/receptionists/dialzara) | $135 | $349 | $629 | A wider trade |  |
-| [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $215 | $360 | $585 | Yes |  |
 
-10 more have a published price. 85 do not state a BAA or do not publish a price. All of them, with free trials and what each books into: [aireceptionists.cc/for/med-spas](https://aireceptionists.cc/for/med-spas).
+11 more have a published price. 85 do not state a BAA or do not publish a price. All of them, with free trials and what each books into: [aireceptionists.cc/for/med-spas](https://aireceptionists.cc/for/med-spas).
 
 ## By the software you already use
 

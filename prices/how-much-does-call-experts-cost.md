@@ -54,7 +54,7 @@ Call Experts names 8 trades on its own pages: medical practices, HVAC contractor
 
 ### What are the alternatives to Call Experts?
 
-327 other AI receptionists and answering services serve the same trades or any small business. Call Experts alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+329 other AI receptionists and answering services serve the same trades or any small business. Call Experts alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

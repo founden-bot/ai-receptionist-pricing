@@ -41,7 +41,7 @@ It is based in London, GB. We hold no customer reviews of it, so ask it for two 
 
 ### Is Reception Genies cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Reception Genies that costs least at that volume comes to $63.86 a month on its published prices. Of the 79 other AI receptionists that serve any small business whose prices can be worked out at that volume, 6 cost less (the lowest, Caddy, $19.99) and 73 cost more. Across every kind of product for the same trades, 8 of 134 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Reception Genies](https://aireceptionists.cc/receptionists/reception-genies/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Reception Genies that costs least at that volume comes to $63.86 a month on its published prices. Of the 79 other AI receptionists that serve any small business whose prices can be worked out at that volume, 6 cost less (the lowest, Caddy, $19.99) and 73 cost more. Across every kind of product for the same trades, 8 of 135 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Reception Genies](https://aireceptionists.cc/receptionists/reception-genies/alternatives).
 
 ### Is Reception Genies or 800.com cheaper?
 
@@ -65,7 +65,7 @@ Reception Genies sells to any small business and names no trade in particular.
 
 ### What are the alternatives to Reception Genies?
 
-224 other AI receptionists and answering services serve the same trades or any small business. Reception Genies alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+225 other AI receptionists and answering services serve the same trades or any small business. Reception Genies alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

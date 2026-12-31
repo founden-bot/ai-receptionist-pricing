@@ -1,11 +1,11 @@
 # 2027 Roofing Missed-Call ROI & AI Receptionist Comparison: Storm Spikes & 300-Call Pricing
 
 > Canonical live guide, with calculators and current offers: https://aireceptionists.cc/blog/roofing-missed-call-roi-benchmark-2027
-> Updated: 2026-12-19 | Dataset: 386 AI receptionists and answering services (CC BY 4.0)
+> Updated: 2026-12-19 | Dataset: 388 AI receptionists and answering services (CC BY 4.0)
 
-**Direct answer (updated December 2026 for Q1 2027 roofing budgets):** In our editable starting scenario for residential roofing contractors (**8 missed calls per week, a $1,500 average repair-or-blended ticket, and a 25% close rate**), unanswered phones put **$12,990/month ($155,880/year)** at risk. For full roof replacement shops where a single residential reroof runs **$11,000 to $18,000+**, capturing **one single missed storm inspection call per year** pays for three to five years of an AI receptionist. Across 104 AI receptionists and answering services naming roofers on their own pages, published 300-call monthly bills start from [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39/mo) (and from [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50/mo) among vendors stating 2am live transfer or on-call dispatch), versus **$1,475/mo** at [PATLive](https://aireceptionists.cc/receptionists/patlive) or **$500/mo** at [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai).
+**Direct answer (updated December 2026 for Q1 2027 roofing budgets):** In our editable starting scenario for residential roofing contractors (**8 missed calls per week, a $1,500 average repair-or-blended ticket, and a 25% close rate**), unanswered phones put **$12,990/month ($155,880/year)** at risk. For full roof replacement shops where a single residential reroof runs **$11,000 to $18,000+**, capturing **one single missed storm inspection call per year** pays for three to five years of an AI receptionist. Across 106 AI receptionists and answering services naming roofers on their own pages, published 300-call monthly bills start from [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39/mo) (and from [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50/mo) among vendors stating 2am live transfer or on-call dispatch), versus **$1,475/mo** at [PATLive](https://aireceptionists.cc/receptionists/patlive) or **$500/mo** at [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai).
 
-Every monthly bill, overage figure, storm-call transfer statement, and CRM integration below is pulled live from our 386-vendor open dataset on [/data](https://aireceptionists.cc/data).
+Every monthly bill, overage figure, storm-call transfer statement, and CRM integration below is pulled live from our 388-vendor open dataset on [/data](https://aireceptionists.cc/data).
 
 ## Why roofing contractors miss the highest-value calls in home services
 
@@ -21,7 +21,7 @@ Here are three **editable worked scenarios** (adjust to your exact repair vs rep
 
 ## 2027 roofing AI receptionist pricing at 300 calls/month (900 minutes)
 
-Below are 104-trade-aligned AI receptionists and answering services ranked on verified published bills at **300 calls per month (3 minutes/call)**, showing starting plan, real 300-call bill, trial length, and stated urgent leak-call handling:
+Below are 106-trade-aligned AI receptionists and answering services ranked on verified published bills at **300 calls per month (3 minutes/call)**, showing starting plan, real 300-call bill, trial length, and stated urgent leak-call handling:
 
 | Receptionist | Starts at | 300 calls a month | Trial | Urgent call at 2am |
 |---|---|---|---|---|
@@ -100,7 +100,7 @@ Generic receptionists ask for a name and phone number and hang up, forcing your 
 
 ## Switching from legacy answering services before spring storm season
 
-Roofing shops moving off per-minute human services ([Ruby](https://aireceptionists.cc/receptionists/ruby) at $1,770/mo for 500 minutes, [PATLive](https://aireceptionists.cc/receptionists/patlive) at $1,475/mo for 300 calls, or [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) at $500/mo) pay typically $160 to $395 a month with an AI receptionist for the same 300 calls, and it answers several storm calls at once. See our full [2027 Legacy Answering Service Switcher Guide](https://aireceptionists.cc/blog/legacy-answering-service-alternatives-2027-ruby-smith-patlive-answerconnect).
+Roofing shops moving off per-minute human services ([Ruby](https://aireceptionists.cc/receptionists/ruby) at $1,770/mo for 500 minutes, [PATLive](https://aireceptionists.cc/receptionists/patlive) at $1,475/mo for 300 calls, or [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) at $500/mo) pay typically $163 to $397 a month with an AI receptionist for the same 300 calls, and it answers several storm calls at once. See our full [2027 Legacy Answering Service Switcher Guide](https://aireceptionists.cc/blog/legacy-answering-service-alternatives-2027-ruby-smith-patlive-answerconnect).
 
 - Browse all roofing-ready providers on [AI Receptionists for Roofers](https://aireceptionists.cc/for/roofers).
 - Check 2am emergency storm-leak transfer rules on [Emergency Calls for Roofers](https://aireceptionists.cc/emergency-calls/roofers).

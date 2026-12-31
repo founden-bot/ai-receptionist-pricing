@@ -49,7 +49,7 @@ It is based in Green Bay, United States. We looked on Dec 30, 2026 and found few
 
 ### Is FenceWorks cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of FenceWorks that costs least at that volume comes to $351.50 a month on its published prices. Of the 1 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 1 cost less (the lowest, Crevio, $225) and 0 cost more. Across every kind of product for the same trades, 97 of 138 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than FenceWorks](https://aireceptionists.cc/receptionists/fenceworks/alternatives).
+At 300 calls a month of about 3 minutes, the plan of FenceWorks that costs least at that volume comes to $351.50 a month on its published prices. Of the 2 other AI answering built into practice software that serve the same trades whose prices can be worked out at that volume, 2 cost less (the lowest, Crevio, $225) and 0 cost more. Across every kind of product for the same trades, 99 of 140 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than FenceWorks](https://aireceptionists.cc/receptionists/fenceworks/alternatives).
 
 ### Is FenceWorks or Ask Benny cheaper?
 
@@ -81,7 +81,7 @@ FenceWorks names one trade on its own pages: fence companies.
 
 ### What are the alternatives to FenceWorks?
 
-230 other AI receptionists and answering services serve the same trades. FenceWorks alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+232 other AI receptionists and answering services serve the same trades. FenceWorks alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

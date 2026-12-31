@@ -1,6 +1,6 @@
 # Which AI receptionists have a demo phone number you can call? (December 2026)
 
-**Short answer.** 30 publish a number anyone may ring to hear their AI answer, 55 numbers in all. Call one as if you were your own customer: ask for a price, ask for a time, then ask for a person.
+**Short answer.** 31 publish a number anyone may ring to hear their AI answer, 56 numbers in all. Call one as if you were your own customer: ask for a price, ask for a time, then ask for a person.
 
 ## 800.com
 
@@ -33,6 +33,12 @@ Allo's own main line. Its AI picks up and puts you through to sales or support. 
 - **(857) 340-4262**
 
 Jen, the company's own AI receptionist. Ask her anything about Answering Machine. ([source](https://tryansweringmachine.com/), read December 27, 2026). 300 calls a month cost $40: [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai).
+
+## Ask Benny
+
+- **(431) 302-9777**
+
+Benny, Ask Benny's live AI receptionist demo line (Canadian number). Ask about plans or try a sample service inquiry. ([source](https://askbenny.ca/partners), read December 30, 2026). 300 calls a month cost $160: [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny).
 
 ## BarkReply
 

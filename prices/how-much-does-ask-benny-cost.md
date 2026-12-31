@@ -54,7 +54,7 @@ It is based in Toronto, Canada. We looked on Dec 30, 2026 and found fewer than t
 
 ### Is Ask Benny cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Ask Benny that costs least at that volume comes to $160 a month on its published prices. Of the 119 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 31 cost less (the lowest, Caddy, $19.99) and 88 cost more. Across every kind of product for the same trades, 46 of 182 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Ask Benny](https://aireceptionists.cc/receptionists/ask-benny/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Ask Benny that costs least at that volume comes to $160 a month on its published prices. Of the 120 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 31 cost less (the lowest, Caddy, $19.99) and 89 cost more. Across every kind of product for the same trades, 46 of 185 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Ask Benny](https://aireceptionists.cc/receptionists/ask-benny/alternatives).
 
 ### Is Ask Benny or Frontivo.io cheaper?
 
@@ -64,13 +64,17 @@ At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month agai
 
 At 300 calls a month of about 3 minutes, Ask Benny costs less: $160 a month against $264 for My AI Front Desk, on their published prices (read Dec 24, 2026 and Dec 30, 2026). At another volume the order can change. [Ask Benny vs My AI Front Desk, side by side](https://aireceptionists.cc/compare/ask-benny-vs-my-ai-front-desk).
 
+### Does Ask Benny have a promo code or discount?
+
+We found no promo code. Ask Benny lists a 7-day free trial. 7-day free trial (askbenny.ca, checked Dec 24, 2026). [Ask Benny promo code and 7-day free trial](https://aireceptionists.cc/receptionists/ask-benny/promo-code).
+
 ### Does Ask Benny have a free trial?
 
 Ask Benny states a 7-day free trial, and its plans then start at $69 a month. [Compare free trials, credits and limits](https://aireceptionists.cc/free-trial).
 
 ### Can I call Ask Benny's AI receptionist before I buy?
 
-Yes: Ask Benny publishes a demo phone number on its site (askbenny.ca, read Dec 24, 2026). [Every demo line you can call](https://aireceptionists.cc/demo).
+Yes: Ask Benny publishes a number you can call to hear its receptionist answer, (431) 302-9777 (askbenny.ca, read Dec 24, 2026). What picks up: Benny, Ask Benny's live AI receptionist demo line (Canadian number). Ask about plans or try a sample service inquiry. Start your trial or signup through our link above after you call. [Every demo line you can call](https://aireceptionists.cc/demo).
 
 ### Is Ask Benny HIPAA compliant?
 
@@ -86,10 +90,12 @@ Ask Benny names 46 trades on its own pages: dental offices, medical practices, m
 
 ### What are the alternatives to Ask Benny?
 
-376 other AI receptionists and answering services serve the same trades or any small business. Ask Benny alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+379 other AI receptionists and answering services serve the same trades or any small business. Ask Benny alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 
 The current page for Ask Benny, with its trial and any reader offer: [aireceptionists.cc/receptionists/ask-benny](https://aireceptionists.cc/receptionists/ask-benny). Your own number of calls at every receptionist: [aireceptionists.cc/cost](https://aireceptionists.cc/cost). All prices as tables: [plans.csv](../plans.csv) and [monthly_cost.csv](../monthly_cost.csv).
+
+Some of the links are from our partners. We might earn a commission if you click one.
 
 License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

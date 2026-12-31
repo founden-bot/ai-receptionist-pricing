@@ -52,7 +52,7 @@ It has 3.1 of 5 from 5 reviews on Trustpilot (Dec 30, 2026). They are about all 
 
 ### Is Beside cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Beside that costs least at that volume comes to $199 a month on its published prices. Of the 14 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 4 cost less (the lowest, GlobCall, $99) and 10 cost more. Across every kind of product for the same trades, 59 of 157 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Beside](https://aireceptionists.cc/receptionists/beside/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Beside that costs least at that volume comes to $199 a month on its published prices. Of the 15 other phone systems with AI add-ons that serve the same trades whose prices can be worked out at that volume, 5 cost less (the lowest, GlobCall, $99) and 10 cost more. Across every kind of product for the same trades, 60 of 160 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Beside](https://aireceptionists.cc/receptionists/beside/alternatives).
 
 ### Is Beside or AgentZap cheaper?
 
@@ -88,7 +88,7 @@ Beside names 12 trades on its own pages: HVAC contractors, plumbers, electrician
 
 ### What are the alternatives to Beside?
 
-295 other AI receptionists and answering services serve the same trades or any small business. Beside alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+298 other AI receptionists and answering services serve the same trades or any small business. Beside alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

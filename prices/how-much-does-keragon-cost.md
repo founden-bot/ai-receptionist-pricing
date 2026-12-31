@@ -9,10 +9,10 @@ What 300 calls a month cost at Keragon cannot be worked out from its pages. The 
 | Receptionist | 300 calls a month | Also connects directly to |
 | --- | ---: | --- |
 | [Allo AI Receptionist](https://aireceptionists.cc/receptionists/allo) | $310 | Open Dental, athenahealth, eClinicalWorks, ModMed |
+| [CallRail Voice Assist](https://aireceptionists.cc/receptionists/callrail) | $345 | athenahealth, eClinicalWorks, ModMed, Open Dental |
 | [BuzzWisely](https://aireceptionists.cc/receptionists/buzzwisely) | $389 | Open Dental, athenahealth, Tebra, DrChrono |
 | [Lippy](https://aireceptionists.cc/receptionists/lippy) | $450 | Open Dental, ModMed, GoHighLevel, Salesforce |
 | [AgentZap](https://aireceptionists.cc/receptionists/agentzap) | $633 | Open Dental, athenahealth, Tebra, DrChrono |
-| [MedReception AI](https://aireceptionists.cc/receptionists/medreception-ai) | $679 | ModMed, eClinicalWorks, athenahealth |
 
 ## More about Keragon
 
@@ -46,7 +46,7 @@ Keragon names 5 trades on its own pages: dental offices, medical practices, med 
 
 ### What are the alternatives to Keragon?
 
-287 other AI receptionists and answering services serve the same trades. Keragon alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+288 other AI receptionists and answering services serve the same trades. Keragon alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

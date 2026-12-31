@@ -54,7 +54,7 @@ Yes. Its lowest price was $249 a month on Jan 21, 2026 and is $299 a month today
 
 ### Is SUPERAGENT AI cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of SUPERAGENT AI that costs least at that volume comes to $999 a month on its published prices. Of the 81 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 81 cost less (the lowest, Caddy, $19.99) and 0 cost more. Across every kind of product for the same trades, 124 of 137 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than SUPERAGENT AI](https://aireceptionists.cc/receptionists/superagent-ai/alternatives).
+At 300 calls a month of about 3 minutes, the plan of SUPERAGENT AI that costs least at that volume comes to $999 a month on its published prices. Of the 81 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 81 cost less (the lowest, Caddy, $19.99) and 0 cost more. Across every kind of product for the same trades, 125 of 138 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than SUPERAGENT AI](https://aireceptionists.cc/receptionists/superagent-ai/alternatives).
 
 ### Is SUPERAGENT AI or AgentZap cheaper?
 
@@ -82,7 +82,7 @@ SUPERAGENT AI names one trade on its own pages: insurance agencies.
 
 ### What are the alternatives to SUPERAGENT AI?
 
-230 other AI receptionists and answering services serve the same trades. SUPERAGENT AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+231 other AI receptionists and answering services serve the same trades. SUPERAGENT AI alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

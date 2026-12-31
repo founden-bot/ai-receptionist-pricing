@@ -1,6 +1,6 @@
 # Best AI receptionist for junk removal companies: real monthly bills compared (December 2026)
 
-**Short answer.** 156 AI receptionists and answering services say on their own pages that they serve junk removal companies. For 300 calls a month, the lowest bills are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40). If your bookings live in Workiz, start with the ones that connect to it directly: [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149), [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149) and [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, OrangeChat scored 95, VoiceFleet scored 95 and Reception scored 88 of 100.
+**Short answer.** 159 AI receptionists and answering services say on their own pages that they serve junk removal companies. For 300 calls a month, the lowest bills are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40). If your bookings live in Workiz, start with the ones that connect to it directly: [OnCrew](https://aireceptionists.cc/receptionists/oncrew) ($149), [Rosie](https://aireceptionists.cc/receptionists/rosie) ($149) and [NextPhone](https://aireceptionists.cc/receptionists/nextphone) ($299). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, OrangeChat scored 95, VoiceFleet scored 95 and Reception scored 88 of 100.
 
 Junk removal calls are people clearing a garage, a move-out or a renovation who want a price and a pickup time today, plus property managers and realtors with a unit to empty. The caller who reaches voicemail books the next hauler.
 
@@ -24,7 +24,7 @@ Junk removal calls are people clearing a garage, a move-out or a renovation who 
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $68 | $146 | $218 | A wider trade | Housecall Pro |
 | [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $74 | $149 | $349 | A wider trade | Workiz, Housecall Pro |
 
-70 more have a published price. 71 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/junk-removal](https://aireceptionists.cc/for/junk-removal).
+73 more have a published price. 71 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/junk-removal](https://aireceptionists.cc/for/junk-removal).
 
 ## By the software you already use
 

@@ -55,7 +55,7 @@ We looked on Dec 30, 2026 and found fewer than three reviews of it on Trustpilot
 
 ### Is Aira cheaper than other AI receptionists?
 
-At 300 calls a month of about 3 minutes, the plan of Aira that costs least at that volume comes to $159.95 a month on its published prices. Of the 118 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 29 cost less (the lowest, Caddy, $19.99) 1 the same, and 88 cost more. Across every kind of product for the same trades, 44 of 180 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Aira](https://aireceptionists.cc/receptionists/aira/alternatives).
+At 300 calls a month of about 3 minutes, the plan of Aira that costs least at that volume comes to $159.95 a month on its published prices. Of the 119 other AI receptionists that serve the same trades whose prices can be worked out at that volume, 29 cost less (the lowest, Caddy, $19.99) 1 the same, and 89 cost more. Across every kind of product for the same trades, 44 of 182 cost less, the lowest Caddy, an AI receptionist, at $19.99. Each month is worked out from the vendor's own pricing page, with its base plan and overage included. [AI receptionists that cost less than Aira](https://aireceptionists.cc/receptionists/aira/alternatives).
 
 ### Is Aira or Ask Benny cheaper?
 
@@ -91,7 +91,7 @@ Aira names 39 trades on its own pages: dental offices, medical practices, HVAC c
 
 ### What are the alternatives to Aira?
 
-370 other AI receptionists and answering services serve the same trades or any small business. Aira alternatives compares them on price, cost per extra minute or call, and the systems each books into.
+372 other AI receptionists and answering services serve the same trades or any small business. Aira alternatives compares them on price, cost per extra minute or call, and the systems each books into.
 
 ## Check it yourself
 

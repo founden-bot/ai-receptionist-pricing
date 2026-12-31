@@ -1,11 +1,11 @@
 # 2027 Plumbing Missed-Call ROI & AI Receptionist Comparison: Burst-Pipe Dispatch & 300-Call Bills
 
 > Canonical live guide, with calculators and current offers: https://aireceptionists.cc/blog/plumbing-missed-call-roi-benchmark-2027
-> Updated: 2026-12-19 | Dataset: 386 AI receptionists and answering services (CC BY 4.0)
+> Updated: 2026-12-19 | Dataset: 388 AI receptionists and answering services (CC BY 4.0)
 
-**Direct answer (updated December 2026 for Q1 2027 plumbing budgets):** In a worked starting scenario of **10 missed calls per week, a $450 average plumbing ticket, and a 35% booked-job rate**, a residential plumbing shop leaves **$6,820/month ($81,837/year)** on the table, while a single missed water-heater replacement ($1,800 to $3,500) or main sewer-line repair ($3,000+) covers an entire year of AI phone answering. Across 149 AI receptionists and answering services that explicitly name plumbers on their own pages, published 300-call monthly bills start from [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39/mo) (and from [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50/mo) among providers stating live 2am emergency transfer or on-call dispatch), compared with **$1,475/mo** at [PATLive](https://aireceptionists.cc/receptionists/patlive) or **$500/mo** at [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai).
+**Direct answer (updated December 2026 for Q1 2027 plumbing budgets):** In a worked starting scenario of **10 missed calls per week, a $450 average plumbing ticket, and a 35% booked-job rate**, a residential plumbing shop leaves **$6,820/month ($81,837/year)** on the table, while a single missed water-heater replacement ($1,800 to $3,500) or main sewer-line repair ($3,000+) covers an entire year of AI phone answering. Across 155 AI receptionists and answering services that explicitly name plumbers on their own pages, published 300-call monthly bills start from [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39/mo) (and from [SkipCalls](https://aireceptionists.cc/receptionists/skipcalls) ($50/mo) among providers stating live 2am emergency transfer or on-call dispatch), compared with **$1,475/mo** at [PATLive](https://aireceptionists.cc/receptionists/patlive) or **$500/mo** at [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai).
 
-Every price, 2am emergency routing statement, free trial, and field-service integration below is pulled live from our 386-vendor open dataset on [/data](https://aireceptionists.cc/data), read directly from each vendor's published pages.
+Every price, 2am emergency routing statement, free trial, and field-service integration below is pulled live from our 388-vendor open dataset on [/data](https://aireceptionists.cc/data), read directly from each vendor's published pages.
 
 ## Why plumbing shops lose high-ticket calls (and the 2027 missed-call math)
 
@@ -25,7 +25,7 @@ Even if an AI receptionist catches only **one emergency drain clearing or water-
 
 For plumbing contractors, the single biggest separator between a cheap generic voicemail bot and a real dispatch receptionist is the **2am burst-pipe test**: does the vendor's published documentation confirm it transfers active water leaks live to your on-call plumber or dispatches the technician immediately, or does it only take a message?
 
-Here are 149-trade-aligned providers compared at **300 calls per month (3 minutes/call, 900 minutes total)**, showing published starting price, 300-call bill with overages, free trial, and stated 2am emergency action:
+Here are 155-trade-aligned providers compared at **300 calls per month (3 minutes/call, 900 minutes total)**, showing published starting price, 300-call bill with overages, free trial, and stated 2am emergency action:
 
 | Receptionist | Starts at | 300 calls a month | Trial | Urgent call at 2am |
 |---|---|---|---|---|

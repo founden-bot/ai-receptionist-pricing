@@ -1,6 +1,6 @@
 # Best AI receptionist for garage door companies: real monthly bills compared (December 2026)
 
-**Short answer.** 161 AI receptionists and answering services say on their own pages that they serve garage door companies. For 300 calls a month, the lowest bills are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40). If your bookings live in ServiceTitan, start with the ones that connect to it directly: [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($184) and [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, OrangeChat scored 95, VoiceFleet scored 95 and Reception scored 88 of 100.
+**Short answer.** 164 AI receptionists and answering services say on their own pages that they serve garage door companies. For 300 calls a month, the lowest bills are [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40). If your bookings live in ServiceTitan, start with the ones that connect to it directly: [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [CallSphere](https://aireceptionists.cc/receptionists/callsphere) ($184) and [Futuro AI](https://aireceptionists.cc/receptionists/futuro) ($200). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Smith.ai](https://aireceptionists.cc/receptionists/smith-ai) ($500). On our identical test call, OrangeChat scored 95, VoiceFleet scored 95 and Reception scored 88 of 100.
 
 Garage door calls are broken springs and doors stuck open, often in the evening or on a weekend, plus quotes for new doors and openers. The homeowner with a car trapped inside books whoever answers first.
 
@@ -24,7 +24,7 @@ Garage door calls are broken springs and doors stuck open, often in the evening 
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $68 | $146 | $218 | A wider trade | Housecall Pro |
 | [OnCrew](https://aireceptionists.cc/receptionists/oncrew) | $74 | $149 | $349 | Yes | Housecall Pro, Workiz, Service Fusion |
 
-72 more have a published price. 74 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/garage-door](https://aireceptionists.cc/for/garage-door).
+75 more have a published price. 74 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/garage-door](https://aireceptionists.cc/for/garage-door).
 
 ## By the software you already use
 

@@ -1,8 +1,10 @@
 # Best AI receptionist for law firms: real monthly bills compared (December 2026)
 
-**Short answer.** 147 AI receptionists and answering services say on their own pages that they serve law firms. For 300 calls a month, the lowest bills are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40) and [Clara](https://aireceptionists.cc/receptionists/clara) ($40). If your bookings live in Clio, start with the ones that connect to it directly: [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($160), [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160) and [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) ($160). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Answering Specialists](https://aireceptionists.cc/receptionists/answering-specialists) ($340). On our identical test call, ElevenLabs Agents scored 98, VoiceFleet scored 95 and Reception scored 88 of 100.
+**Short answer.** 151 AI receptionists and answering services say on their own pages that they serve law firms. For 300 calls a month, the lowest bills are [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39), [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40) and [Clara](https://aireceptionists.cc/receptionists/clara) ($40). If your bookings live in Clio, start with the ones that connect to it directly: [Quo Sona](https://aireceptionists.cc/receptionists/quo) ($160), [Upfirst](https://aireceptionists.cc/receptionists/upfirst) ($160) and [Ask Benny](https://aireceptionists.cc/receptionists/ask-benny) ($160). If a caller must be able to reach a person outside your team, look at [ReceptionHQ](https://aireceptionists.cc/receptionists/receptionhq) ($270), [Go Answer](https://aireceptionists.cc/receptionists/go-answer) ($299) and [Answering Specialists](https://aireceptionists.cc/receptionists/answering-specialists) ($340). On our identical test call, ElevenLabs Agents scored 98, VoiceFleet scored 95 and Reception scored 88 of 100.
 
 A law firm's phone brings in new matters: someone injured, arrested, divorcing or facing an immigration deadline, often calling several firms the same day. The firm that answers, runs intake and books the consultation first is usually the one retained.
+
+Multiple locations? [Compare true group bills and run the 3-call same-number branch routing test](multi-location-ai-receptionist-pricing.md). The prices below cover a single location.
 
 ## What each costs law firms
 
@@ -24,7 +26,7 @@ A law firm's phone brings in new matters: someone injured, arrested, divorcing o
 | [Quo Sona](https://aireceptionists.cc/receptionists/quo) | $68 | $146 | $218 | Yes | Clio |
 | [800.com](https://aireceptionists.cc/receptionists/800-com) | $89 | $149 | $629 | Yes |  |
 
-71 more have a published price. 61 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/law-firms](https://aireceptionists.cc/for/law-firms).
+75 more have a published price. 61 do not publish a price that can be worked out. All of them, with free trials and what each books into: [aireceptionists.cc/for/law-firms](https://aireceptionists.cc/for/law-firms).
 
 ## By the software you already use
 

@@ -15,7 +15,7 @@
     ]
   },
   "phrase": "law firm answering service",
-  "generatedOn": "2026-12-30",
+  "generatedOn": "2026-12-31",
   "readSpan": {
     "first": "2026-11-30",
     "last": "2026-12-30"
@@ -23,21 +23,21 @@
   "minutesPerCall": 3,
   "clinic": false,
   "baaCount": null,
-  "servingCount": 223,
-  "namedCount": 147,
+  "servingCount": 224,
+  "namedCount": 151,
   "groups": [
     {
       "key": "ai",
       "label": "AI receptionists",
       "short": "AI receptionist",
       "basis": "named",
-      "count": 73,
+      "count": 74,
       "servingCount": 125,
-      "namedCount": 73,
+      "namedCount": 74,
       "at": [
         {
           "calls": 100,
-          "priced": 56,
+          "priced": 57,
           "median": 99,
           "perCall": 0.99,
           "lowest": [
@@ -63,7 +63,7 @@
         },
         {
           "calls": 300,
-          "priced": 54,
+          "priced": 55,
           "median": 199,
           "perCall": 0.66,
           "lowest": [
@@ -89,9 +89,9 @@
         },
         {
           "calls": 1000,
-          "priced": 46,
-          "median": 531,
-          "perCall": 0.53,
+          "priced": 47,
+          "median": 550,
+          "perCall": 0.55,
           "lowest": [
             {
               "slug": "ringready",
@@ -298,15 +298,15 @@
       "label": "AI add-ons to phone systems and practice software",
       "short": "Add-on",
       "basis": "named",
-      "count": 15,
-      "servingCount": 35,
-      "namedCount": 15,
+      "count": 18,
+      "servingCount": 36,
+      "namedCount": 18,
       "at": [
         {
           "calls": 100,
-          "priced": 11,
-          "median": 149,
-          "perCall": 1.49,
+          "priced": 14,
+          "median": 141,
+          "perCall": 1.41,
           "lowest": [
             {
               "slug": "quo",
@@ -330,9 +330,9 @@
         },
         {
           "calls": 300,
-          "priced": 11,
-          "median": 298,
-          "perCall": 0.99,
+          "priced": 14,
+          "median": 293,
+          "perCall": 0.98,
           "lowest": [
             {
               "slug": "virtualpbx",
@@ -347,18 +347,18 @@
               "plan": "Sona credits Tier 4"
             },
             {
-              "slug": "beside",
-              "name": "Beside",
-              "usd": 199,
-              "plan": "Beside Pro"
+              "slug": "callbetter",
+              "name": "CallBetter",
+              "usd": 184,
+              "plan": "Max"
             }
           ]
         },
         {
           "calls": 1000,
-          "priced": 11,
-          "median": 780.5,
-          "perCall": 0.78,
+          "priced": 14,
+          "median": 807.75,
+          "perCall": 0.81,
           "lowest": [
             {
               "slug": "virtualpbx",
@@ -387,38 +387,38 @@
   "features": [
     {
       "label": "State they book appointments",
-      "n": 68,
-      "of": 73,
+      "n": 69,
+      "of": 74,
       "pct": 93
     },
     {
       "label": "State they transfer a caller to a person live",
-      "n": 64,
-      "of": 73,
+      "n": 65,
+      "of": 74,
       "pct": 88
     },
     {
       "label": "State they text the caller",
-      "n": 64,
-      "of": 73,
+      "n": 65,
+      "of": 74,
       "pct": 88
     },
     {
       "label": "Let you keep your current number",
-      "n": 58,
-      "of": 73,
-      "pct": 79
+      "n": 59,
+      "of": 74,
+      "pct": 80
     },
     {
       "label": "Offer a free trial",
-      "n": 48,
-      "of": 73,
+      "n": 49,
+      "of": 74,
       "pct": 66
     },
     {
       "label": "State no setup fee",
       "n": 33,
-      "of": 73,
+      "of": 74,
       "pct": 45
     }
   ],
@@ -1316,7 +1316,7 @@
     "At 300 calls a month (about 900 minutes), the median AI receptionist that names law firms on its own pages costs $199 ($0.66 a call); the median live answering service that names law firms on its own pages costs $1,173 ($3.91 a call), 5.9 times as much.",
     "AI receptionists backed by human receptionists sit between the two: a median of $530 at 300 calls (9 priced).",
     "The lowest AI receptionist prices at 300 calls among those naming law firms: RingReady $39, Answering Machine $40, Clara $40.",
-    "93% of the 73 AI receptionists naming law firms state they book appointments, and 88% state they can put a caller through to a person live.",
+    "93% of the 74 AI receptionists naming law firms state they book appointments, and 88% state they can put a caller through to a person live.",
     "The systems the trade books into that the most services state they connect to: Clio (48), Lawmatics (25), MyCase (23).",
     "For a family calling about an arrest at 2am, 53 of the 91 services whose pages we read on urgent calls say they put the caller through to a person; 13 say nothing specific about urgent calls.",
     "With the calculator's starting assumptions (a $2,500 retained legal matter, 8 missed calls a week), missed calls carry about $17,500 a month; the median AI receptionist at 300 calls costs less than one retained legal matter a month."
