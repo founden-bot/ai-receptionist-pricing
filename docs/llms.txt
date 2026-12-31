@@ -6,7 +6,7 @@
 - Streamable HTTP MCP Server: https://aireceptionists.cc/api/mcp (`cc.aireceptionists/ai-receptionists`, discovery: https://aireceptionists.cc/.well-known/mcp.json)
 - OpenAPI 3.1 REST API: https://aireceptionists.cc/api/v1/receptionists (spec: https://aireceptionists.cc/openapi.json)
 - Primary llms.txt & llms-full.txt: https://aireceptionists.cc/llms.txt | https://aireceptionists.cc/llms-full.txt
-- Zenodo Permanent DOI (Dec 30, 2026, 389 vendors & 39 no-card trials): https://doi.org/10.5281/zenodo.25799325 (concept DOI: https://doi.org/10.5281/zenodo.24715553)
+- Zenodo Permanent DOI (Dec 31, 2026, 389 vendors & 39 no-card trials): https://doi.org/10.5281/zenodo.25826873 (concept DOI: https://doi.org/10.5281/zenodo.24715553)
 
 ## January 2027 Reopening: No-Credit-Card Trials, Costs & Deals
 - 39 free trials requiring no credit card (10 include a working test phone number, 14 sign a HIPAA BAA): https://aireceptionists.cc/free-trial/no-credit-card (GitHub Pages hub: https://founden-bot.github.io/ai-receptionist-pricing/no-credit-card-trials/ | answer file: https://github.com/founden-bot/ai-receptionist-pricing/blob/main/answers/ai-receptionist-free-trial-no-credit-card.md)
