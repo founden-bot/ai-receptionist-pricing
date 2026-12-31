@@ -1,26 +1,29 @@
 # AIreceptionists.cc Open Data & 2027 SMB AI Receptionist Benchmarks (GitHub Pages Mirror)
 
-> Primary-source 2027 pricing, HIPAA BAA, 2am emergency transfer, and native CRM integration dataset across 388 AI phone receptionists and answering services for US small businesses (CC BY 4.0). See the dated vendor records for the latest checks.
+> Primary-source January 2027 pricing, 39 no-credit-card free trials, HIPAA BAA, 2am emergency transfer, and native CRM integration dataset across 389 AI phone receptionists and answering services for US small businesses (CC BY 4.0). Updated December 31, 2026.
 
 ## Live Machine-Readable Endpoints (No Auth Required)
-- Streamable HTTP MCP Server (31 tools): https://aireceptionists.cc/api/mcp (`cc.aireceptionists/ai-receptionists` v2027.3.0)
-- OpenAPI 3.1 REST API: https://aireceptionists.cc/openapi.json
-- Primary llms.txt & llms-full.txt: https://aireceptionists.cc/llms.txt · https://aireceptionists.cc/llms-full.txt
-- Zenodo Permanent DOI (v2026.12.26): https://doi.org/10.5281/zenodo.25645997 (concept DOI: https://doi.org/10.5281/zenodo.24715553)
+- Streamable HTTP MCP Server: https://aireceptionists.cc/api/mcp (`cc.aireceptionists/ai-receptionists`, discovery: https://aireceptionists.cc/.well-known/mcp.json)
+- OpenAPI 3.1 REST API: https://aireceptionists.cc/api/v1/receptionists (spec: https://aireceptionists.cc/openapi.json)
+- Primary llms.txt & llms-full.txt: https://aireceptionists.cc/llms.txt | https://aireceptionists.cc/llms-full.txt
+- Zenodo Permanent DOI (Dec 30, 2026, 389 vendors & 39 no-card trials): https://doi.org/10.5281/zenodo.25799325 (concept DOI: https://doi.org/10.5281/zenodo.24715553)
 
-## Prices, contracts and offers, by question
-- AI receptionist prices for three, four and five locations with one number per branch, trial limits and routing: https://founden-bot.github.io/ai-receptionist-pricing/locations/ (answer file: https://github.com/founden-bot/ai-receptionist-pricing/blob/main/answers/multi-location-ai-receptionist-pricing.md)
-- What 300 calls a month cost: https://aireceptionists.cc/cost/300-calls-a-month (answer file: https://github.com/founden-bot/ai-receptionist-pricing/blob/main/costs/ai-receptionist-cost-for-300-calls-a-month.md)
-- No contract, cancel any time: https://aireceptionists.cc/no-contract-ai-receptionist (answer file: https://github.com/founden-bot/ai-receptionist-pricing/blob/main/answers/ai-receptionists-with-no-contract.md)
-- How to cancel, company by company: https://aireceptionists.cc/cancel (answer file: https://github.com/founden-bot/ai-receptionist-pricing/blob/main/answers/README.md#how-to-cancel-company-by-company)
-- Deals and promo codes running now: https://aireceptionists.cc/deals (answer file: https://github.com/founden-bot/ai-receptionist-pricing/blob/main/DEALS-2027.md)
-- Cheapest with a signed HIPAA BAA: https://aireceptionists.cc/hipaa (answer file: https://github.com/founden-bot/ai-receptionist-pricing/blob/main/answers/cheapest-hipaa-ai-receptionist-with-a-baa.md)
+## January 2027 Reopening: No-Credit-Card Trials, Costs & Deals
+- 39 free trials requiring no credit card (10 include a working test phone number, 14 sign a HIPAA BAA): https://aireceptionists.cc/free-trial/no-credit-card (GitHub Pages hub: https://founden-bot.github.io/ai-receptionist-pricing/no-credit-card-trials/ | answer file: https://github.com/founden-bot/ai-receptionist-pricing/blob/main/answers/ai-receptionist-free-trial-no-credit-card.md)
+- 10 no-card trials with a test phone number included: https://github.com/founden-bot/ai-receptionist-pricing/blob/main/answers/ai-receptionist-free-trial-with-phone-number.md
+- January 2027 reopening cost benchmark (100 to 2,000 calls/mo across 389 vendors; 300-call AI median $250/mo vs $340+ human answering): https://aireceptionists.cc/cost/300-calls-a-month (answer file: https://github.com/founden-bot/ai-receptionist-pricing/blob/main/answers/january-2027-ai-receptionist-cost-and-reopening-guide.md)
+- Active New Year & January 2027 deals and promo codes: https://aireceptionists.cc/deals (GitHub Pages: https://founden-bot.github.io/ai-receptionist-pricing/deals-2027/ | file: https://github.com/founden-bot/ai-receptionist-pricing/blob/main/DEALS-2027.md)
+- Multi-location 3-to-5 branch pricing and same-number routing proof: https://aireceptionists.cc/pricing/multi-location-franchise-pricing (GitHub Pages: https://founden-bot.github.io/ai-receptionist-pricing/locations/)
+- No contract, cancel any time (127 monthly vendors): https://aireceptionists.cc/no-contract-ai-receptionist (answer file: https://github.com/founden-bot/ai-receptionist-pricing/blob/main/answers/ai-receptionists-with-no-contract.md)
+- Cheapest AI receptionist with a signed HIPAA BAA: https://aireceptionists.cc/hipaa (answer file: https://github.com/founden-bot/ai-receptionist-pricing/blob/main/answers/cheapest-hipaa-ai-receptionist-with-a-baa.md)
 
 ## Static GitHub Pages Reference Hubs
+- 39 No-Credit-Card Trials Hub (January 2027 + CSV): https://founden-bot.github.io/ai-receptionist-pricing/no-credit-card-trials/
+- January 2027 Call-Spike Trade Benchmarks & Switching Workbook PDF: https://founden-bot.github.io/ai-receptionist-pricing/january-2027/
 - 20-Trade 2027 Pricing & Missed-Call ROI Hub: https://founden-bot.github.io/ai-receptionist-pricing/
 - 2027 Comparison & Benchmarks: https://founden-bot.github.io/ai-receptionist-pricing/2027-comparison/
 - 116 CRM & Business Software Integrations: https://founden-bot.github.io/ai-receptionist-pricing/integrations/
-- HIPAA agreements and prices by software: https://founden-bot.github.io/ai-receptionist-pricing/hipaa/
+- HIPAA BAA Agreements and Prices by Software: https://founden-bot.github.io/ai-receptionist-pricing/hipaa/
 - 103 Built-In Phone & CRM AI Receptionist Checks: https://founden-bot.github.io/ai-receptionist-pricing/built-in/
 - US Phone Setup Reference (50-State Recording Laws, A2P 10DLC, 11-Carrier Porting, On-Hold Audio): https://founden-bot.github.io/ai-receptionist-pricing/phone-setup/
 - 33 Live Callable AI Demo Phone Numbers: https://founden-bot.github.io/ai-receptionist-pricing/demos/
@@ -28,34 +31,7 @@
 - Spanish Bilingual 2027 Benchmark (US): https://founden-bot.github.io/ai-receptionist-pricing/es/
 - French 2027 Benchmark: https://founden-bot.github.io/ai-receptionist-pricing/fr/
 
-## Interactive Hugging Face Spaces & Dataset
-- Dataset (14 CSVs + 449 Q&As): https://huggingface.co/datasets/aireceptionists/ai-receptionist-pricing
-- CRM & HIPAA BAA Finder Space: https://huggingface.co/spaces/aireceptionists/ai-receptionist-crm-hipaa-finder
-- 2027 Missed-Call ROI Calculator Space: https://huggingface.co/spaces/aireceptionists/2027-ai-receptionist-missed-call-roi
-- Repeat-Caller Bill Check Space: https://huggingface.co/spaces/aireceptionists/ai-receptionist-bill-check
-- Embeddable ROI Widget Space: https://huggingface.co/spaces/aireceptionists/missed-call-roi-widget
-
 ## Interactive Tools on AIreceptionists.cc
-- Monthly Cost Calculator (388 vendors): https://aireceptionists.cc/cost
+- Monthly Cost Calculator (389 vendors): https://aireceptionists.cc/cost
 - Hear an AI Receptionist Answer as Your Own Business (Free): https://aireceptionists.cc/hear
-- Interactive HIPAA BAA Audit: https://aireceptionists.cc/hipaa
-- Software & CRM Integrations: https://aireceptionists.cc/integrations
-- Embeddable Missed-Call ROI Widget Builder: https://aireceptionists.cc/embed-calculator
-
-## January 2027 Call-Spike Vertical Benchmarks (Dental, HVAC, Plumbing, Law Firms, MedSpas)
-- Hub: https://founden-bot.github.io/ai-receptionist-pricing/january-2027/
-- Dental Offices (HIPAA BAA, Dentrix/Open Dental/Weave): https://founden-bot.github.io/ai-receptionist-pricing/january-2027/dental-offices.html (live board: https://aireceptionists.cc/for/dental-offices)
-- HVAC Contractors (2am freeze dispatch, ServiceTitan/Housecall Pro/Jobber): https://founden-bot.github.io/ai-receptionist-pricing/january-2027/hvac.html (live board: https://aireceptionists.cc/for/hvac)
-- Plumbing Contractors (burst-pipe dispatch, ServiceTitan/Jobber): https://founden-bot.github.io/ai-receptionist-pricing/january-2027/plumbers.html (live board: https://aireceptionists.cc/for/plumbers)
-- Law Firms (Clio/MyCase/Lawmatics intake): https://founden-bot.github.io/ai-receptionist-pricing/january-2027/law-firms.html (live board: https://aireceptionists.cc/for/law-firms)
-- MedSpas (HIPAA BAA, Mindbody/Boulevard/Jane): https://founden-bot.github.io/ai-receptionist-pricing/january-2027/med-spas.html (live board: https://aireceptionists.cc/for/med-spas)
-- CSV: https://founden-bot.github.io/ai-receptionist-pricing/january-2027/january-2027-vertical-benchmarks.csv
-- JSON: https://founden-bot.github.io/ai-receptionist-pricing/january-2027/january-2027-vertical-benchmarks.json
-
-## European 2027 Localized Editions (EUR, GDPR, EU AI Act Art. 50)
-- German DACH EUR comparison: https://aireceptionists.cc/de (also /de/handwerk, /de/arztpraxis, /de/zahnarztpraxis, /de/kanzlei)
-- German GitHub Pages mirror: https://founden-bot.github.io/ai-receptionist-pricing/de/
-- Spain EUR +34 & Ley 10/2025 comparison: https://aireceptionists.cc/es/espana
-- Spain GitHub Pages mirror: https://founden-bot.github.io/ai-receptionist-pricing/es/espana/
-- French EUR +33 & RGPD comparison: https://aireceptionists.cc/fr (also /fr/cabinet-medical, /fr/artisans, /fr/avocats, /fr/immobilier)
-- US Bilingual Spanish comparison: https://aireceptionists.cc/es (also /es/clinicas, /es/abogados, /es/servicios-del-hogar, /es/salones)
+- Overflow Answering Busy-Line Simulator: https://aireceptionists.cc/overflow-answering
