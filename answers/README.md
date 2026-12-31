@@ -1,5 +1,12 @@
 # Which AI receptionist should you get? One answer per trade and per program
 
+## January 2027 Reopening: No-Credit-Card Free Trials & Cost Benchmarks
+
+- [Which AI receptionists have a free trial with no credit card? (39 verified, Jan 2027)](ai-receptionist-free-trial-no-credit-card.md)
+- [Which AI receptionist free trials include a working test phone number? (10 verified, Jan 2027)](ai-receptionist-free-trial-with-phone-number.md)
+- [January 2027 AI receptionist cost benchmark & reopening buyer guide (389 vendors, 100-2,000 calls)](january-2027-ai-receptionist-cost-and-reopening-guide.md)
+
+
 Each file answers one question from the same dated records: who serves the trade or connects to the program, and what each costs for 100, 300 and 600 calls a month.
 
 ### By trade
