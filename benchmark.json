@@ -1,6 +1,6 @@
 {
   "schema_version": "2027.02",
-  "title": "2027 SMB AI Receptionist Pricing & Trade Missed-Call ROI Benchmark (388 Vendors)",
+  "title": "2027 SMB AI Receptionist Pricing & Trade Missed-Call ROI Benchmark (391 Vendors)",
   "publisher": "AIreceptionists.cc",
   "canonical_url": "https://aireceptionists.cc/data/benchmark.json",
   "markdown_url": "https://aireceptionists.cc/data/benchmark.md",
@@ -12,18 +12,18 @@
   "openapi_url": "https://aireceptionists.cc/openapi.json",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "doi": "https://doi.org/10.5281/zenodo.24715553",
-  "vendor_count": 388,
+  "vendor_count": 391,
   "pages_read": {
     "first": "2026-11-30",
-    "last": "2026-12-30"
+    "last": "2027-01-01"
   },
   "methodology": "Every price, plan, overage rate, HIPAA BAA claim, emergency-call rule, trade claim, and integration is read directly from the vendor's own public pages and stored with the source URL and date read. Monthly costs at 100, 300, 500, and 1,000 calls (3 minutes per call) include any required base phone/software plan plus published overages. Unstated fields are null and never estimated. Missed-call ROI rows use editable starting shop scenarios explicitly labeled as worked examples.",
   "market_summary": {
-    "total_vendors": 388,
-    "vendors_with_public_monthly_pricing": 248,
-    "vendors_with_free_trial": 138,
+    "total_vendors": 391,
+    "vendors_with_public_monthly_pricing": 252,
+    "vendors_with_free_trial": 140,
     "vendors_with_paid_trial": 3,
-    "vendors_stating_hipaa_baa": 108,
+    "vendors_stating_hipaa_baa": 109,
     "vendors_with_2am_live_transfer": 72,
     "cheapest_monthly_plan_usd": 3,
     "cheapest_monthly_plan_vendor": "Alayic",
@@ -45,7 +45,7 @@
       "recoverable_jobs_per_month": 15,
       "monthly_lost_revenue_usd": 6820,
       "annual_lost_revenue_usd": 81840,
-      "median_ai_300_calls_usd": 299,
+      "median_ai_300_calls_usd": 298,
       "break_even_jobs_per_month": 1,
       "estimated_payback_days": 2,
       "comparison_url": "https://aireceptionists.cc/for/plumbers"
@@ -62,7 +62,7 @@
       "recoverable_jobs_per_month": 18,
       "monthly_lost_revenue_usd": 10912,
       "annual_lost_revenue_usd": 130944,
-      "median_ai_300_calls_usd": 299,
+      "median_ai_300_calls_usd": 297,
       "break_even_jobs_per_month": 1,
       "estimated_payback_days": 1,
       "comparison_url": "https://aireceptionists.cc/for/hvac"
@@ -79,7 +79,7 @@
       "recoverable_jobs_per_month": 9,
       "monthly_lost_revenue_usd": 12990,
       "annual_lost_revenue_usd": 155880,
-      "median_ai_300_calls_usd": 298,
+      "median_ai_300_calls_usd": 279,
       "break_even_jobs_per_month": 1,
       "estimated_payback_days": 1,
       "comparison_url": "https://aireceptionists.cc/for/roofers"
@@ -147,7 +147,7 @@
       "recoverable_jobs_per_month": 21,
       "monthly_lost_revenue_usd": 11431,
       "annual_lost_revenue_usd": 137172,
-      "median_ai_300_calls_usd": 299,
+      "median_ai_300_calls_usd": 298,
       "break_even_jobs_per_month": 1,
       "estimated_payback_days": 1,
       "comparison_url": "https://aireceptionists.cc/for/auto-repair-shops"
@@ -215,7 +215,7 @@
       "recoverable_jobs_per_month": 22,
       "monthly_lost_revenue_usd": 4871,
       "annual_lost_revenue_usd": 58452,
-      "median_ai_300_calls_usd": 299,
+      "median_ai_300_calls_usd": 297,
       "break_even_jobs_per_month": 2,
       "estimated_payback_days": 2,
       "comparison_url": "https://aireceptionists.cc/for/locksmiths"
@@ -232,7 +232,7 @@
       "recoverable_jobs_per_month": 17,
       "monthly_lost_revenue_usd": 7794,
       "annual_lost_revenue_usd": 93528,
-      "median_ai_300_calls_usd": 298,
+      "median_ai_300_calls_usd": 279,
       "break_even_jobs_per_month": 1,
       "estimated_payback_days": 2,
       "comparison_url": "https://aireceptionists.cc/for/garage-door"
@@ -266,7 +266,7 @@
       "recoverable_jobs_per_month": 17,
       "monthly_lost_revenue_usd": 3897,
       "annual_lost_revenue_usd": 46764,
-      "median_ai_300_calls_usd": 298,
+      "median_ai_300_calls_usd": 279,
       "break_even_jobs_per_month": 2,
       "estimated_payback_days": 3,
       "comparison_url": "https://aireceptionists.cc/for/appliance-repair"
@@ -283,7 +283,7 @@
       "recoverable_jobs_per_month": 29,
       "monthly_lost_revenue_usd": 5716,
       "annual_lost_revenue_usd": 68592,
-      "median_ai_300_calls_usd": 299,
+      "median_ai_300_calls_usd": 298,
       "break_even_jobs_per_month": 2,
       "estimated_payback_days": 2,
       "comparison_url": "https://aireceptionists.cc/for/towing"
@@ -300,7 +300,7 @@
       "recoverable_jobs_per_month": 17,
       "monthly_lost_revenue_usd": 6062,
       "annual_lost_revenue_usd": 72744,
-      "median_ai_300_calls_usd": 299,
+      "median_ai_300_calls_usd": 298,
       "break_even_jobs_per_month": 1,
       "estimated_payback_days": 2,
       "comparison_url": "https://aireceptionists.cc/for/pest-control"
@@ -431,7 +431,7 @@
         {
           "slug": "quo",
           "name": "Quo Sona",
-          "kind_label": "Phone system with AI add-on",
+          "kind_label": "Phone system with AI answering",
           "starting_monthly_usd": 33,
           "cost_300_calls_usd": 160,
           "free_trial_days": 7,
@@ -491,7 +491,7 @@
       "comparison_url": "https://aireceptionists.cc/for/hvac",
       "missed_call_roi_url": "https://aireceptionists.cc/missed-call-calculator/hvac",
       "emergency_calls_url": "https://aireceptionists.cc/emergency-calls/hvac",
-      "vendors_naming_trade": 195,
+      "vendors_naming_trade": 197,
       "prices_need_hipaa_baa": false,
       "hipaa_baa_vendors": 46,
       "live_transfer_2am_vendors": 49,
@@ -499,7 +499,7 @@
       "lowest_starting_vendor": "MooseCRM",
       "lowest_300_calls_usd": 20,
       "lowest_300_calls_vendor": "Caddy",
-      "median_300_calls_usd": 299,
+      "median_300_calls_usd": 297,
       "top_systems": [
         {
           "name": "Google Calendar",
@@ -666,7 +666,7 @@
       "comparison_url": "https://aireceptionists.cc/for/plumbers",
       "missed_call_roi_url": "https://aireceptionists.cc/missed-call-calculator/plumbers",
       "emergency_calls_url": "https://aireceptionists.cc/emergency-calls/plumbers",
-      "vendors_naming_trade": 198,
+      "vendors_naming_trade": 200,
       "prices_need_hipaa_baa": false,
       "hipaa_baa_vendors": 46,
       "live_transfer_2am_vendors": 50,
@@ -674,7 +674,7 @@
       "lowest_starting_vendor": "SpeechSage",
       "lowest_300_calls_usd": 20,
       "lowest_300_calls_vendor": "Caddy",
-      "median_300_calls_usd": 299,
+      "median_300_calls_usd": 298,
       "top_systems": [
         {
           "name": "Google Calendar",
@@ -1014,7 +1014,7 @@
       "comparison_url": "https://aireceptionists.cc/for/med-spas",
       "missed_call_roi_url": "https://aireceptionists.cc/missed-call-calculator/med-spas",
       "emergency_calls_url": null,
-      "vendors_naming_trade": 111,
+      "vendors_naming_trade": 112,
       "prices_need_hipaa_baa": true,
       "hipaa_baa_vendors": 37,
       "live_transfer_2am_vendors": 29,
@@ -1116,7 +1116,7 @@
         {
           "slug": "quo",
           "name": "Quo Sona",
-          "kind_label": "Phone system with AI add-on",
+          "kind_label": "Phone system with AI answering",
           "starting_monthly_usd": 33,
           "cost_300_calls_usd": 160,
           "free_trial_days": 7,
@@ -1193,7 +1193,7 @@
       "comparison_url": "https://aireceptionists.cc/for/electricians",
       "missed_call_roi_url": "https://aireceptionists.cc/missed-call-calculator/electricians",
       "emergency_calls_url": "https://aireceptionists.cc/emergency-calls/electricians",
-      "vendors_naming_trade": 179,
+      "vendors_naming_trade": 181,
       "prices_need_hipaa_baa": false,
       "hipaa_baa_vendors": 42,
       "live_transfer_2am_vendors": 46,
@@ -1368,7 +1368,7 @@
       "comparison_url": "https://aireceptionists.cc/for/roofers",
       "missed_call_roi_url": "https://aireceptionists.cc/missed-call-calculator/roofers",
       "emergency_calls_url": "https://aireceptionists.cc/emergency-calls/roofers",
-      "vendors_naming_trade": 176,
+      "vendors_naming_trade": 178,
       "prices_need_hipaa_baa": false,
       "hipaa_baa_vendors": 40,
       "live_transfer_2am_vendors": 47,
@@ -1376,7 +1376,7 @@
       "lowest_starting_vendor": "MooseCRM",
       "lowest_300_calls_usd": 20,
       "lowest_300_calls_vendor": "Caddy",
-      "median_300_calls_usd": 298,
+      "median_300_calls_usd": 279,
       "top_systems": [
         {
           "name": "Google Calendar",
@@ -1543,7 +1543,7 @@
       "comparison_url": "https://aireceptionists.cc/for/auto-repair-shops",
       "missed_call_roi_url": "https://aireceptionists.cc/missed-call-calculator/auto-repair-shops",
       "emergency_calls_url": null,
-      "vendors_naming_trade": 73,
+      "vendors_naming_trade": 74,
       "prices_need_hipaa_baa": false,
       "hipaa_baa_vendors": 24,
       "live_transfer_2am_vendors": 23,
@@ -1551,7 +1551,7 @@
       "lowest_starting_vendor": "Zoom AI Receptionist",
       "lowest_300_calls_usd": 39,
       "lowest_300_calls_vendor": "RingReady",
-      "median_300_calls_usd": 299,
+      "median_300_calls_usd": 298,
       "top_systems": [
         {
           "name": "Google Calendar",
@@ -1658,7 +1658,7 @@
         {
           "slug": "globcall",
           "name": "GlobCall",
-          "kind_label": "Phone system with AI add-on",
+          "kind_label": "Phone system with AI answering",
           "starting_monthly_usd": 99,
           "cost_300_calls_usd": 99,
           "free_trial_days": null,
@@ -1708,9 +1708,9 @@
       "comparison_url": "https://aireceptionists.cc/for/veterinary-clinics",
       "missed_call_roi_url": "https://aireceptionists.cc/missed-call-calculator/veterinary-clinics",
       "emergency_calls_url": "https://aireceptionists.cc/emergency-calls/veterinary-clinics",
-      "vendors_naming_trade": 73,
+      "vendors_naming_trade": 74,
       "prices_need_hipaa_baa": false,
-      "hipaa_baa_vendors": 27,
+      "hipaa_baa_vendors": 28,
       "live_transfer_2am_vendors": 22,
       "lowest_starting_monthly_usd": 14,
       "lowest_starting_vendor": "AI-Receptionist.com",
@@ -1720,23 +1720,23 @@
       "top_systems": [
         {
           "name": "Google Calendar",
-          "vendor_count": 35
+          "vendor_count": 36
         },
         {
           "name": "HubSpot",
-          "vendor_count": 31
+          "vendor_count": 32
         },
         {
           "name": "Zapier",
-          "vendor_count": 31
+          "vendor_count": 32
         },
         {
           "name": "Salesforce",
-          "vendor_count": 28
+          "vendor_count": 29
         },
         {
           "name": "Microsoft Outlook",
-          "vendor_count": 23
+          "vendor_count": 24
         }
       ],
       "featured_vendors": [
@@ -1878,7 +1878,7 @@
       "comparison_url": "https://aireceptionists.cc/for/real-estate",
       "missed_call_roi_url": "https://aireceptionists.cc/missed-call-calculator/real-estate",
       "emergency_calls_url": null,
-      "vendors_naming_trade": 136,
+      "vendors_naming_trade": 135,
       "prices_need_hipaa_baa": false,
       "hipaa_baa_vendors": 38,
       "live_transfer_2am_vendors": 39,
@@ -1886,7 +1886,7 @@
       "lowest_starting_vendor": "MooseCRM",
       "lowest_300_calls_usd": 20,
       "lowest_300_calls_vendor": "Caddy",
-      "median_300_calls_usd": 268,
+      "median_300_calls_usd": 270,
       "top_systems": [
         {
           "name": "Google Calendar",
@@ -1898,11 +1898,11 @@
         },
         {
           "name": "HubSpot",
-          "vendor_count": 75
+          "vendor_count": 74
         },
         {
           "name": "Salesforce",
-          "vendor_count": 62
+          "vendor_count": 61
         },
         {
           "name": "Calendly",
@@ -2032,7 +2032,7 @@
         {
           "slug": "justcall",
           "name": "JustCall",
-          "kind_label": "Phone system with AI add-on",
+          "kind_label": "Phone system with AI answering",
           "starting_monthly_usd": null,
           "cost_300_calls_usd": null,
           "free_trial_days": 14,
@@ -2231,7 +2231,7 @@
       "comparison_url": "https://aireceptionists.cc/for/garage-door",
       "missed_call_roi_url": "https://aireceptionists.cc/missed-call-calculator/garage-door",
       "emergency_calls_url": "https://aireceptionists.cc/emergency-calls/garage-door",
-      "vendors_naming_trade": 164,
+      "vendors_naming_trade": 165,
       "prices_need_hipaa_baa": false,
       "hipaa_baa_vendors": 39,
       "live_transfer_2am_vendors": 45,
@@ -2239,7 +2239,7 @@
       "lowest_starting_vendor": "MooseCRM",
       "lowest_300_calls_usd": 20,
       "lowest_300_calls_vendor": "Caddy",
-      "median_300_calls_usd": 298,
+      "median_300_calls_usd": 279,
       "top_systems": [
         {
           "name": "Google Calendar",
@@ -2406,7 +2406,7 @@
       "comparison_url": "https://aireceptionists.cc/for/locksmiths",
       "missed_call_roi_url": "https://aireceptionists.cc/missed-call-calculator/locksmiths",
       "emergency_calls_url": "https://aireceptionists.cc/emergency-calls/locksmiths",
-      "vendors_naming_trade": 163,
+      "vendors_naming_trade": 164,
       "prices_need_hipaa_baa": false,
       "hipaa_baa_vendors": 40,
       "live_transfer_2am_vendors": 44,
@@ -2414,7 +2414,7 @@
       "lowest_starting_vendor": "MooseCRM",
       "lowest_300_calls_usd": 20,
       "lowest_300_calls_vendor": "Caddy",
-      "median_300_calls_usd": 299,
+      "median_300_calls_usd": 297,
       "top_systems": [
         {
           "name": "Google Calendar",
@@ -2581,7 +2581,7 @@
       "comparison_url": "https://aireceptionists.cc/for/towing",
       "missed_call_roi_url": "https://aireceptionists.cc/missed-call-calculator/towing",
       "emergency_calls_url": "https://aireceptionists.cc/emergency-calls/towing",
-      "vendors_naming_trade": 163,
+      "vendors_naming_trade": 164,
       "prices_need_hipaa_baa": false,
       "hipaa_baa_vendors": 37,
       "live_transfer_2am_vendors": 44,
@@ -2589,7 +2589,7 @@
       "lowest_starting_vendor": "MooseCRM",
       "lowest_300_calls_usd": 20,
       "lowest_300_calls_vendor": "Caddy",
-      "median_300_calls_usd": 299,
+      "median_300_calls_usd": 298,
       "top_systems": [
         {
           "name": "Google Calendar",
@@ -2756,7 +2756,7 @@
       "comparison_url": "https://aireceptionists.cc/for/appliance-repair",
       "missed_call_roi_url": "https://aireceptionists.cc/missed-call-calculator/appliance-repair",
       "emergency_calls_url": "https://aireceptionists.cc/emergency-calls/appliance-repair",
-      "vendors_naming_trade": 162,
+      "vendors_naming_trade": 163,
       "prices_need_hipaa_baa": false,
       "hipaa_baa_vendors": 39,
       "live_transfer_2am_vendors": 44,
@@ -2764,7 +2764,7 @@
       "lowest_starting_vendor": "MooseCRM",
       "lowest_300_calls_usd": 20,
       "lowest_300_calls_vendor": "Caddy",
-      "median_300_calls_usd": 298,
+      "median_300_calls_usd": 279,
       "top_systems": [
         {
           "name": "Google Calendar",
@@ -2931,7 +2931,7 @@
       "comparison_url": "https://aireceptionists.cc/for/restoration",
       "missed_call_roi_url": "https://aireceptionists.cc/missed-call-calculator/restoration",
       "emergency_calls_url": "https://aireceptionists.cc/emergency-calls/restoration",
-      "vendors_naming_trade": 163,
+      "vendors_naming_trade": 164,
       "prices_need_hipaa_baa": false,
       "hipaa_baa_vendors": 40,
       "live_transfer_2am_vendors": 43,
@@ -2939,7 +2939,7 @@
       "lowest_starting_vendor": "MooseCRM",
       "lowest_300_calls_usd": 20,
       "lowest_300_calls_vendor": "Caddy",
-      "median_300_calls_usd": 298,
+      "median_300_calls_usd": 279,
       "top_systems": [
         {
           "name": "Google Calendar",
@@ -3106,7 +3106,7 @@
       "comparison_url": "https://aireceptionists.cc/for/pest-control",
       "missed_call_roi_url": "https://aireceptionists.cc/missed-call-calculator/pest-control",
       "emergency_calls_url": null,
-      "vendors_naming_trade": 171,
+      "vendors_naming_trade": 172,
       "prices_need_hipaa_baa": false,
       "hipaa_baa_vendors": 41,
       "live_transfer_2am_vendors": 46,
@@ -3114,7 +3114,7 @@
       "lowest_starting_vendor": "MooseCRM",
       "lowest_300_calls_usd": 20,
       "lowest_300_calls_vendor": "Caddy",
-      "median_300_calls_usd": 299,
+      "median_300_calls_usd": 298,
       "top_systems": [
         {
           "name": "Google Calendar",
@@ -3281,7 +3281,7 @@
       "comparison_url": "https://aireceptionists.cc/for/restaurants",
       "missed_call_roi_url": "https://aireceptionists.cc/missed-call-calculator/restaurants",
       "emergency_calls_url": null,
-      "vendors_naming_trade": 82,
+      "vendors_naming_trade": 83,
       "prices_need_hipaa_baa": false,
       "hipaa_baa_vendors": 24,
       "live_transfer_2am_vendors": 18,
@@ -3289,7 +3289,7 @@
       "lowest_starting_vendor": "Rexpt",
       "lowest_300_calls_usd": 50,
       "lowest_300_calls_vendor": "SkipCalls",
-      "median_300_calls_usd": 265,
+      "median_300_calls_usd": 267,
       "top_systems": [
         {
           "name": "Google Calendar",
@@ -3352,7 +3352,7 @@
         {
           "slug": "globcall",
           "name": "GlobCall",
-          "kind_label": "Phone system with AI add-on",
+          "kind_label": "Phone system with AI answering",
           "starting_monthly_usd": 99,
           "cost_300_calls_usd": 99,
           "free_trial_days": null,
@@ -3370,7 +3370,7 @@
         {
           "slug": "virtualpbx",
           "name": "VirtualPBX",
-          "kind_label": "Phone system with AI add-on",
+          "kind_label": "Phone system with AI answering",
           "starting_monthly_usd": 99,
           "cost_300_calls_usd": 99,
           "free_trial_days": 14,
@@ -3461,7 +3461,7 @@
       "comparison_url": "https://aireceptionists.cc/for/salons",
       "missed_call_roi_url": "https://aireceptionists.cc/missed-call-calculator/salons",
       "emergency_calls_url": null,
-      "vendors_naming_trade": 90,
+      "vendors_naming_trade": 91,
       "prices_need_hipaa_baa": false,
       "hipaa_baa_vendors": 29,
       "live_transfer_2am_vendors": 26,
@@ -3469,7 +3469,7 @@
       "lowest_starting_vendor": "SpeechSage",
       "lowest_300_calls_usd": 39,
       "lowest_300_calls_vendor": "RingReady",
-      "median_300_calls_usd": 256,
+      "median_300_calls_usd": 261,
       "top_systems": [
         {
           "name": "Google Calendar",
@@ -3732,7 +3732,7 @@
         {
           "slug": "quo",
           "name": "Quo Sona",
-          "kind_label": "Phone system with AI add-on",
+          "kind_label": "Phone system with AI answering",
           "starting_monthly_usd": 33,
           "cost_300_calls_usd": 160,
           "free_trial_days": 7,
@@ -3863,7 +3863,7 @@
     {
       "slug": "google-calendar",
       "name": "Google Calendar",
-      "vendor_count": 154,
+      "vendor_count": 155,
       "integration_url": "https://aireceptionists.cc/integrations/google-calendar"
     },
     {
@@ -3998,6 +3998,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": true,
       "trades": [
         "plumbing",
         "roofing",
@@ -4027,7 +4030,7 @@
       "slug": "8x8",
       "name": "8x8",
       "kind": "phone-system",
-      "kind_label": "Phone system with AI add-on",
+      "kind_label": "Phone system with AI answering",
       "starting_monthly_usd": null,
       "add_on_only": false,
       "usage_usd_per_minute": null,
@@ -4043,6 +4046,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [],
       "general_smb": true,
       "native_integrations": [],
@@ -4070,6 +4076,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "dental",
@@ -4107,6 +4116,9 @@
         "dispatch",
         "book"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "legal",
         "salon_spa",
@@ -4124,7 +4136,8 @@
         "massage",
         "nail_salons",
         "insurance",
-        "construction"
+        "construction",
+        "veterinary"
       ],
       "general_smb": true,
       "native_integrations": [
@@ -4224,6 +4237,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "home_services",
@@ -4267,6 +4283,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental",
         "chiropractic",
@@ -4314,6 +4333,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "physical_therapy",
         "chiropractic"
@@ -4352,6 +4374,9 @@
         "transfer",
         "notify"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "salon_spa",
         "med_spa",
@@ -4490,6 +4515,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "hvac",
         "plumbing",
@@ -4538,6 +4566,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "dental",
@@ -4582,6 +4613,9 @@
         "notify",
         "book"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": true,
       "trades": [
         "plumbing",
         "real_estate",
@@ -4620,6 +4654,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental",
         "med_spa",
@@ -4656,6 +4693,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "legal",
         "real_estate",
@@ -4707,7 +4747,7 @@
       "slug": "aircall",
       "name": "Aircall AI Receptionist",
       "kind": "phone-system",
-      "kind_label": "Phone system with AI add-on",
+      "kind_label": "Phone system with AI answering",
       "starting_monthly_usd": 99,
       "add_on_only": false,
       "usage_usd_per_minute": 0.29,
@@ -4718,13 +4758,16 @@
       "cost_1000_calls_usd": 805,
       "overage_per_minute_usd": 0.29,
       "overage_per_call_usd": null,
-      "free_trial_days": null,
+      "free_trial_days": 7,
       "paid_trial": null,
       "hipaa_baa": true,
       "emergency_2am_live_transfer": true,
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "real_estate",
@@ -4770,6 +4813,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "hotels"
       ],
@@ -4801,6 +4847,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "legal"
       ],
@@ -4842,6 +4891,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "roofing",
         "fencing"
@@ -4891,6 +4943,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "legal"
       ],
@@ -4904,7 +4959,7 @@
       "slug": "allo",
       "name": "Allo AI Receptionist",
       "kind": "phone-system",
-      "kind_label": "Phone system with AI add-on",
+      "kind_label": "Phone system with AI answering",
       "starting_monthly_usd": 45,
       "add_on_only": false,
       "usage_usd_per_minute": null,
@@ -4922,6 +4977,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": true,
       "trades": [
         "restaurants",
         "real_estate",
@@ -4989,7 +5047,7 @@
       "slug": "aloware",
       "name": "Aloware",
       "kind": "phone-system",
-      "kind_label": "Phone system with AI add-on",
+      "kind_label": "Phone system with AI answering",
       "starting_monthly_usd": 449,
       "add_on_only": false,
       "usage_usd_per_minute": 0.1,
@@ -5005,6 +5063,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "home_services",
         "legal",
@@ -5057,6 +5118,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "legal",
         "medical",
@@ -5101,6 +5165,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "veterinary",
@@ -5142,6 +5209,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical"
       ],
@@ -5171,6 +5241,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental",
         "legal",
@@ -5207,6 +5280,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "hvac",
         "electrical",
@@ -5247,6 +5323,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "plumbing",
         "real_estate",
@@ -5285,6 +5364,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "plumbing",
         "towing",
@@ -5323,6 +5405,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "legal",
         "dental",
@@ -5382,6 +5467,9 @@
       "emergency_2am_actions": [
         "notify"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "dental",
@@ -5433,6 +5521,9 @@
       "emergency_2am_actions": [
         "dispatch"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "hvac",
         "plumbing",
@@ -5503,6 +5594,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "dental",
@@ -5551,6 +5645,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [],
       "general_smb": true,
       "native_integrations": [],
@@ -5578,6 +5675,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "legal",
         "medical",
@@ -5613,6 +5713,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "auto",
         "fitness",
@@ -5644,6 +5747,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "legal"
       ],
@@ -5681,6 +5787,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": true,
       "trades": [
         "home_services",
         "salon_spa",
@@ -5716,6 +5825,9 @@
         "transfer",
         "dispatch"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [],
       "general_smb": true,
       "native_integrations": [
@@ -5746,6 +5858,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "mental_health",
         "dental",
@@ -5780,6 +5895,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "legal",
         "medical",
@@ -5834,6 +5952,9 @@
       "emergency_2am_actions": [
         "dispatch"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "hvac",
         "plumbing",
@@ -5883,6 +6004,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "legal",
         "home_services",
@@ -5915,6 +6039,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "hvac",
         "plumbing",
@@ -5951,6 +6078,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "home_services",
@@ -5994,6 +6124,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "restoration",
         "legal",
@@ -6025,6 +6158,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental"
       ],
@@ -6056,6 +6192,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "funeral_homes"
       ],
@@ -6085,6 +6224,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": true,
       "trades": [
         "legal",
         "accounting",
@@ -6161,6 +6303,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "mental_health",
@@ -6195,6 +6340,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "plumbing",
         "hvac",
@@ -6238,6 +6386,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "auto"
       ],
@@ -6273,6 +6424,9 @@
         "notify",
         "book"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental",
         "real_estate",
@@ -6320,6 +6474,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "hvac",
         "plumbing",
@@ -6388,6 +6545,9 @@
         "transfer",
         "dispatch"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "hvac",
         "plumbing",
@@ -6435,6 +6595,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "legal"
       ],
@@ -6454,11 +6617,11 @@
       "starting_monthly_usd": 49,
       "add_on_only": false,
       "usage_usd_per_minute": null,
-      "cost_100_calls_usd": 149,
-      "cost_300_calls_usd": 399,
-      "per_call_300_usd": 1.33,
+      "cost_100_calls_usd": 98,
+      "cost_300_calls_usd": 247,
+      "per_call_300_usd": 0.82,
       "cost_500_calls_usd": 399,
-      "cost_1000_calls_usd": null,
+      "cost_1000_calls_usd": 996,
       "overage_per_minute_usd": null,
       "overage_per_call_usd": null,
       "free_trial_days": 14,
@@ -6466,6 +6629,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "hvac",
         "roofing",
@@ -6483,7 +6649,7 @@
         "Google Calendar",
         "Stripe"
       ],
-      "checked_date": "2026-12-30",
+      "checked_date": "2027-01-01",
       "source_url": "https://backbonefortrades.com/pricing",
       "canonical_url": "https://aireceptionists.cc/receptionists/backbone-for-trades"
     },
@@ -6507,6 +6673,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental",
         "salon_spa",
@@ -6546,6 +6715,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "barbershops",
         "salon_spa"
@@ -6578,6 +6750,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": true,
       "trades": [
         "pet_grooming"
       ],
@@ -6596,7 +6771,7 @@
       "slug": "beside",
       "name": "Beside",
       "kind": "phone-system",
-      "kind_label": "Phone system with AI add-on",
+      "kind_label": "Phone system with AI answering",
       "starting_monthly_usd": 199,
       "add_on_only": false,
       "usage_usd_per_minute": 0,
@@ -6614,6 +6789,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "real_estate",
         "plumbing",
@@ -6654,6 +6832,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": true,
       "trades": [
         "home_services",
         "insurance",
@@ -6702,6 +6883,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "chiropractic",
         "garage_door",
@@ -6757,7 +6941,7 @@
       "slug": "bonline",
       "name": "bOnline",
       "kind": "phone-system",
-      "kind_label": "Phone system with AI add-on",
+      "kind_label": "Phone system with AI answering",
       "starting_monthly_usd": 21.72,
       "add_on_only": false,
       "usage_usd_per_minute": null,
@@ -6773,6 +6957,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [],
       "general_smb": true,
       "native_integrations": [
@@ -6804,6 +6991,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "salon_spa",
         "med_spa",
@@ -6848,6 +7038,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "restaurants"
       ],
@@ -6859,6 +7052,43 @@
       "checked_date": "2026-12-30",
       "source_url": "https://bookipi.com/pricing/",
       "canonical_url": "https://aireceptionists.cc/receptionists/bookipi-ai-receptionist"
+    },
+    {
+      "slug": "bookiq",
+      "name": "BookIQ.ai",
+      "kind": "ai-receptionist",
+      "kind_label": "AI receptionist",
+      "starting_monthly_usd": 49,
+      "add_on_only": false,
+      "usage_usd_per_minute": null,
+      "cost_100_calls_usd": 129,
+      "cost_300_calls_usd": null,
+      "per_call_300_usd": null,
+      "cost_500_calls_usd": null,
+      "cost_1000_calls_usd": null,
+      "overage_per_minute_usd": null,
+      "overage_per_call_usd": null,
+      "free_trial_days": 14,
+      "paid_trial": null,
+      "hipaa_baa": false,
+      "emergency_2am_live_transfer": false,
+      "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
+      "trades": [
+        "plumbing",
+        "electrical",
+        "hvac",
+        "cleaning",
+        "roofing",
+        "handyman"
+      ],
+      "general_smb": false,
+      "native_integrations": [],
+      "checked_date": "2027-01-01",
+      "source_url": "https://bookiq.ai/pricing.html",
+      "canonical_url": "https://aireceptionists.cc/receptionists/bookiq"
     },
     {
       "slug": "botpress",
@@ -6880,6 +7110,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [],
       "general_smb": true,
       "native_integrations": [
@@ -6923,6 +7156,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "med_spa",
         "salon_spa",
@@ -6961,6 +7197,9 @@
       "emergency_2am_actions": [
         "dispatch"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "hvac",
         "plumbing",
@@ -7001,6 +7240,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "salon_spa"
       ],
@@ -7037,6 +7279,9 @@
         "transfer",
         "book"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental",
         "medical",
@@ -7123,6 +7368,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "home_services",
         "real_estate"
@@ -7137,6 +7385,39 @@
       "checked_date": "2026-12-27",
       "source_url": "https://www.caddy.com/pricing",
       "canonical_url": "https://aireceptionists.cc/receptionists/caddy"
+    },
+    {
+      "slug": "calilio",
+      "name": "Calilio",
+      "kind": "phone-system",
+      "kind_label": "Phone system with AI answering",
+      "starting_monthly_usd": 15,
+      "add_on_only": false,
+      "usage_usd_per_minute": null,
+      "cost_100_calls_usd": 65,
+      "cost_300_calls_usd": 155,
+      "per_call_300_usd": 0.52,
+      "cost_500_calls_usd": 245,
+      "cost_1000_calls_usd": 470,
+      "overage_per_minute_usd": 0.25,
+      "overage_per_call_usd": null,
+      "free_trial_days": null,
+      "paid_trial": null,
+      "hipaa_baa": false,
+      "emergency_2am_live_transfer": false,
+      "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
+      "trades": [],
+      "general_smb": true,
+      "native_integrations": [
+        "Pipedrive",
+        "HubSpot"
+      ],
+      "checked_date": "2027-01-01",
+      "source_url": "https://www.calilio.com/calilio-pricing",
+      "canonical_url": "https://aireceptionists.cc/receptionists/calilio"
     },
     {
       "slug": "call-4-health",
@@ -7158,6 +7439,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical"
       ],
@@ -7189,6 +7473,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": 66,
+      "call_test_reply_gap_seconds": 1.8,
+      "has_live_demo_line": false,
       "trades": [
         "dental",
         "medical",
@@ -7241,6 +7528,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "legal",
         "medical",
@@ -7275,6 +7565,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "plumbing",
         "roofing",
@@ -7334,6 +7627,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "hvac",
         "plumbing",
@@ -7354,7 +7650,7 @@
       "slug": "callbetter",
       "name": "CallBetter",
       "kind": "phone-system",
-      "kind_label": "Phone system with AI add-on",
+      "kind_label": "Phone system with AI answering",
       "starting_monthly_usd": 94,
       "add_on_only": false,
       "usage_usd_per_minute": 0.1,
@@ -7370,6 +7666,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "plumbing",
         "hvac",
@@ -7411,6 +7710,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "plumbing",
         "hvac",
@@ -7467,6 +7769,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "insurance"
       ],
@@ -7496,6 +7801,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": true,
       "trades": [
         "home_services",
         "dental",
@@ -7532,6 +7840,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": 79,
+      "call_test_reply_gap_seconds": 1.7,
+      "has_live_demo_line": false,
       "trades": [
         "salon_spa",
         "med_spa",
@@ -7588,6 +7899,9 @@
         "transfer",
         "notify"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": true,
       "trades": [
         "medical",
         "dental",
@@ -7659,6 +7973,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental",
         "medical",
@@ -7693,6 +8010,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental",
         "hvac",
@@ -7756,6 +8076,9 @@
       "emergency_2am_actions": [
         "dispatch"
       ],
+      "call_test_score": 75,
+      "call_test_reply_gap_seconds": 1.5,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "dental",
@@ -7811,6 +8134,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "hotels"
       ],
@@ -7840,6 +8166,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "home_services",
         "plumbing",
@@ -7863,7 +8192,7 @@
       "slug": "carly",
       "name": "Carly",
       "kind": "phone-system",
-      "kind_label": "Phone system with AI add-on",
+      "kind_label": "Phone system with AI answering",
       "starting_monthly_usd": 35,
       "add_on_only": false,
       "usage_usd_per_minute": null,
@@ -7879,6 +8208,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "dental",
@@ -7918,6 +8250,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "legal"
       ],
@@ -7949,6 +8284,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "home_services",
         "veterinary"
@@ -7979,6 +8317,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "restoration",
         "plumbing",
@@ -8016,6 +8357,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "restaurants"
       ],
@@ -8049,6 +8393,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "veterinary"
       ],
@@ -8080,6 +8427,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "plumbing",
         "electrical",
@@ -8135,6 +8485,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "legal"
       ],
@@ -8174,7 +8527,7 @@
       "slug": "cloudtalk",
       "name": "CloudTalk AI Receptionist",
       "kind": "phone-system",
-      "kind_label": "Phone system with AI add-on",
+      "kind_label": "Phone system with AI answering",
       "starting_monthly_usd": 99,
       "add_on_only": false,
       "usage_usd_per_minute": null,
@@ -8192,6 +8545,9 @@
       "emergency_2am_actions": [
         "notify"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental",
         "hvac",
@@ -8241,6 +8597,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "hotels",
         "property_management"
@@ -8278,6 +8637,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [],
       "general_smb": false,
       "native_integrations": [
@@ -8311,6 +8673,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "legal",
         "property_management",
@@ -8346,6 +8711,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "hvac",
         "plumbing",
@@ -8378,6 +8746,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "restaurants"
       ],
@@ -8407,6 +8778,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": true,
       "trades": [
         "dental",
         "medical",
@@ -8459,6 +8833,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [],
       "general_smb": true,
       "native_integrations": [
@@ -8490,6 +8867,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "home_services",
         "plumbing",
@@ -8527,6 +8907,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "dental",
@@ -8569,6 +8952,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental"
       ],
@@ -8583,14 +8969,14 @@
       "name": "Dentina",
       "kind": "ai-receptionist",
       "kind_label": "AI receptionist",
-      "starting_monthly_usd": 299,
+      "starting_monthly_usd": 374,
       "add_on_only": false,
       "usage_usd_per_minute": null,
-      "cost_100_calls_usd": 299,
-      "cost_300_calls_usd": 299,
-      "per_call_300_usd": 1,
-      "cost_500_calls_usd": 299,
-      "cost_1000_calls_usd": 299,
+      "cost_100_calls_usd": 374,
+      "cost_300_calls_usd": 374,
+      "per_call_300_usd": 1.25,
+      "cost_500_calls_usd": 374,
+      "cost_1000_calls_usd": 374,
       "overage_per_minute_usd": null,
       "overage_per_call_usd": null,
       "free_trial_days": 30,
@@ -8600,6 +8986,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental"
       ],
@@ -8616,7 +9005,7 @@
         "OrthoTrac",
         "Carestream Dental"
       ],
-      "checked_date": "2026-12-27",
+      "checked_date": "2027-01-01",
       "source_url": "https://dentina.ai/",
       "canonical_url": "https://aireceptionists.cc/receptionists/dentina"
     },
@@ -8640,6 +9029,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "hvac",
@@ -8681,6 +9073,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "hotels",
         "property_management",
@@ -8719,6 +9114,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "plumbing",
         "medical",
@@ -8763,6 +9161,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "home_services",
         "dental",
@@ -8790,7 +9191,7 @@
       "slug": "dialpad",
       "name": "Dialpad",
       "kind": "phone-system",
-      "kind_label": "Phone system with AI add-on",
+      "kind_label": "Phone system with AI answering",
       "starting_monthly_usd": null,
       "add_on_only": false,
       "usage_usd_per_minute": null,
@@ -8808,6 +9209,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "dental",
@@ -8862,6 +9266,9 @@
         "dispatch",
         "book"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental",
         "hvac",
@@ -8942,6 +9349,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "veterinary",
         "dental",
@@ -8974,6 +9384,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "property_management",
         "plumbing",
@@ -9018,6 +9431,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "dental",
@@ -9070,6 +9486,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "real_estate",
@@ -9119,6 +9538,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "home_services",
         "roofing",
@@ -9156,6 +9578,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": 98,
+      "call_test_reply_gap_seconds": 2.9,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "legal",
@@ -9203,6 +9628,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "property_management",
         "medical"
@@ -9235,6 +9663,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental"
       ],
@@ -9272,6 +9703,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "dental",
@@ -9322,6 +9756,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "hvac",
         "plumbing",
@@ -9377,6 +9814,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "legal",
         "medical",
@@ -9408,6 +9848,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "restaurants",
@@ -9455,6 +9898,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "legal",
         "medical",
@@ -9493,6 +9939,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [],
       "general_smb": true,
       "native_integrations": [
@@ -9523,6 +9972,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "fencing"
       ],
@@ -9556,6 +10008,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "pet_grooming",
         "veterinary"
@@ -9588,6 +10043,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "hvac",
         "plumbing",
@@ -9630,6 +10088,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "appliance_repair"
       ],
@@ -9666,6 +10127,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental",
         "veterinary",
@@ -9697,6 +10161,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "med_spa",
@@ -9735,6 +10202,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "pet_grooming",
         "hvac"
@@ -9771,6 +10241,9 @@
         "transfer",
         "notify"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental",
         "medical",
@@ -9863,6 +10336,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "funeral_homes"
       ],
@@ -9892,6 +10368,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "restaurants",
         "salon_spa",
@@ -9968,6 +10447,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "legal"
       ],
@@ -9997,6 +10479,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "legal",
         "real_estate",
@@ -10029,6 +10514,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "insurance"
       ],
@@ -10058,6 +10546,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental"
       ],
@@ -10071,7 +10562,7 @@
       "slug": "globcall",
       "name": "GlobCall",
       "kind": "phone-system",
-      "kind_label": "Phone system with AI add-on",
+      "kind_label": "Phone system with AI answering",
       "starting_monthly_usd": 99,
       "add_on_only": false,
       "usage_usd_per_minute": null,
@@ -10087,6 +10578,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "dental",
@@ -10138,6 +10632,9 @@
       "emergency_2am_actions": [
         "dispatch"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "hvac",
         "plumbing",
@@ -10183,6 +10680,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental",
         "medical",
@@ -10239,7 +10739,7 @@
       "slug": "goto-connect",
       "name": "GoTo Connect AI Receptionist",
       "kind": "phone-system",
-      "kind_label": "Phone system with AI add-on",
+      "kind_label": "Phone system with AI answering",
       "starting_monthly_usd": null,
       "add_on_only": false,
       "usage_usd_per_minute": null,
@@ -10257,6 +10757,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [],
       "general_smb": true,
       "native_integrations": [
@@ -10273,7 +10776,7 @@
       "slug": "grasshopper",
       "name": "Grasshopper",
       "kind": "phone-system",
-      "kind_label": "Phone system with AI add-on",
+      "kind_label": "Phone system with AI answering",
       "starting_monthly_usd": 18,
       "add_on_only": false,
       "usage_usd_per_minute": null,
@@ -10289,6 +10792,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [],
       "general_smb": true,
       "native_integrations": [],
@@ -10316,6 +10822,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "pet_grooming"
       ],
@@ -10350,6 +10859,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "veterinary"
       ],
@@ -10379,6 +10891,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "accounting",
         "car_dealerships",
@@ -10440,6 +10955,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental",
         "med_spa"
@@ -10470,6 +10988,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "restoration"
       ],
@@ -10501,6 +11022,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": true,
       "trades": [
         "hvac",
         "roofing",
@@ -10551,6 +11075,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "property_management"
       ],
@@ -10582,6 +11109,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "schools"
       ],
@@ -10617,6 +11147,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical"
       ],
@@ -10646,6 +11179,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "roofing",
         "hvac",
@@ -10678,6 +11214,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "dental"
@@ -10711,6 +11250,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "cleaning",
         "property_management"
@@ -10745,6 +11287,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental",
         "veterinary",
@@ -10779,6 +11324,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental",
         "veterinary",
@@ -10812,6 +11360,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "legal"
       ],
@@ -10841,6 +11392,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [],
       "general_smb": true,
       "native_integrations": [],
@@ -10868,6 +11422,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "roofing",
         "hvac",
@@ -10918,6 +11475,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "restaurants"
       ],
@@ -10964,6 +11524,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "hotels",
         "restaurants"
@@ -10994,6 +11557,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "real_estate",
         "insurance",
@@ -11027,6 +11593,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "real_estate",
         "restaurants",
@@ -11059,6 +11628,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "restaurants"
       ],
@@ -11104,6 +11676,9 @@
         "transfer",
         "notify"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "hvac",
         "plumbing",
@@ -11141,6 +11716,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "hotels",
         "restaurants",
@@ -11174,6 +11752,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "plumbing",
         "hvac",
@@ -11201,6 +11782,43 @@
       "canonical_url": "https://aireceptionists.cc/receptionists/instantresponse-ai"
     },
     {
+      "slug": "instinctor",
+      "name": "Instinctor Voice",
+      "kind": "ai-receptionist",
+      "kind_label": "AI receptionist",
+      "starting_monthly_usd": 49.9,
+      "add_on_only": false,
+      "usage_usd_per_minute": 0.29,
+      "cost_100_calls_usd": 93,
+      "cost_300_calls_usd": 267,
+      "per_call_300_usd": 0.89,
+      "cost_500_calls_usd": 441,
+      "cost_1000_calls_usd": 876,
+      "overage_per_minute_usd": 0.29,
+      "overage_per_call_usd": null,
+      "free_trial_days": null,
+      "paid_trial": null,
+      "hipaa_baa": false,
+      "emergency_2am_live_transfer": false,
+      "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": true,
+      "trades": [
+        "auto",
+        "home_services",
+        "salon_spa",
+        "restaurants"
+      ],
+      "general_smb": true,
+      "native_integrations": [
+        "WordPress"
+      ],
+      "checked_date": "2027-01-01",
+      "source_url": "https://instinctor.com/pricing/",
+      "canonical_url": "https://aireceptionists.cc/receptionists/instinctor"
+    },
+    {
       "slug": "intercom",
       "name": "Intercom Fin Voice",
       "kind": "ai-receptionist",
@@ -11220,6 +11838,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [],
       "general_smb": true,
       "native_integrations": [
@@ -11252,7 +11873,7 @@
       "slug": "intermedia-unite",
       "name": "Intermedia Unite",
       "kind": "phone-system",
-      "kind_label": "Phone system with AI add-on",
+      "kind_label": "Phone system with AI answering",
       "starting_monthly_usd": 27.99,
       "add_on_only": false,
       "usage_usd_per_minute": null,
@@ -11268,6 +11889,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [],
       "general_smb": true,
       "native_integrations": [
@@ -11301,6 +11925,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "roofing",
         "car_dealerships",
@@ -11340,6 +11967,9 @@
         "transfer",
         "notify"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": true,
       "trades": [],
       "general_smb": true,
       "native_integrations": [
@@ -11372,6 +12002,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "legal",
         "hvac",
@@ -11417,6 +12050,9 @@
         "transfer",
         "notify"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": true,
       "trades": [
         "home_services",
         "plumbing",
@@ -11471,6 +12107,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental",
         "medical",
@@ -11544,6 +12183,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": true,
       "trades": [
         "plumbing",
         "electrical",
@@ -11583,6 +12225,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "legal"
       ],
@@ -11596,7 +12241,7 @@
       "slug": "justcall",
       "name": "JustCall",
       "kind": "phone-system",
-      "kind_label": "Phone system with AI add-on",
+      "kind_label": "Phone system with AI answering",
       "starting_monthly_usd": null,
       "add_on_only": false,
       "usage_usd_per_minute": null,
@@ -11614,6 +12259,9 @@
       "emergency_2am_actions": [
         "notify"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "home_services",
         "hvac",
@@ -11683,6 +12331,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "home_services"
       ],
@@ -11719,6 +12370,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "restaurants"
       ],
@@ -11754,6 +12408,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "auto",
         "plumbing",
@@ -11796,6 +12453,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental",
         "mental_health",
@@ -11849,6 +12509,9 @@
         "transfer",
         "book"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental",
         "medical",
@@ -11892,7 +12555,7 @@
       "slug": "krispcall",
       "name": "KrispCall",
       "kind": "phone-system",
-      "kind_label": "Phone system with AI add-on",
+      "kind_label": "Phone system with AI answering",
       "starting_monthly_usd": null,
       "add_on_only": false,
       "usage_usd_per_minute": null,
@@ -11908,6 +12571,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "real_estate",
         "home_services",
@@ -11961,6 +12627,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "home_services",
         "hvac",
@@ -11994,6 +12663,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "property_management"
       ],
@@ -12034,6 +12706,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "hvac",
         "plumbing",
@@ -12089,6 +12764,9 @@
         "transfer",
         "notify"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": true,
       "trades": [
         "home_services",
         "hvac",
@@ -12138,6 +12816,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "legal"
       ],
@@ -12167,6 +12848,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "legal"
       ],
@@ -12224,6 +12908,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "legal"
       ],
@@ -12276,6 +12963,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "legal"
       ],
@@ -12318,6 +13008,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [],
       "general_smb": true,
       "native_integrations": [
@@ -12375,6 +13068,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental",
         "hvac",
@@ -12482,6 +13178,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [],
       "general_smb": true,
       "native_integrations": [],
@@ -12512,6 +13211,9 @@
         "transfer",
         "notify"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "plumbing",
         "hvac",
@@ -12561,6 +13263,9 @@
         "notify",
         "book"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "hvac",
         "plumbing",
@@ -12627,6 +13332,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "restaurants"
       ],
@@ -12668,6 +13376,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "med_spa",
         "medical"
@@ -12712,6 +13423,9 @@
         "dispatch",
         "book"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "roofing",
         "hvac",
@@ -12752,6 +13466,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [],
       "general_smb": true,
       "native_integrations": [],
@@ -12779,6 +13496,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical"
       ],
@@ -12820,6 +13540,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental",
         "home_services",
@@ -12878,6 +13601,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "home_services",
         "property_management",
@@ -12907,7 +13633,7 @@
       "slug": "mango-voice",
       "name": "Mango Voice",
       "kind": "phone-system",
-      "kind_label": "Phone system with AI add-on",
+      "kind_label": "Phone system with AI answering",
       "starting_monthly_usd": 419,
       "add_on_only": false,
       "usage_usd_per_minute": null,
@@ -12923,6 +13649,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": true,
       "trades": [
         "dental",
         "medical",
@@ -12964,6 +13693,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "salon_spa",
         "med_spa",
@@ -13002,6 +13734,9 @@
         "transfer",
         "notify"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "dental",
@@ -13063,6 +13798,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "restaurants"
       ],
@@ -13102,6 +13840,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "restaurants",
         "medical",
@@ -13154,6 +13895,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": true,
       "trades": [
         "home_services"
       ],
@@ -13192,6 +13936,9 @@
         "notify",
         "book"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": true,
       "trades": [
         "dental",
         "medical",
@@ -13292,6 +14039,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "restaurants"
       ],
@@ -13349,6 +14099,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "car_dealerships"
       ],
@@ -13385,6 +14138,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "optometry",
@@ -13418,6 +14174,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "med_spa",
@@ -13462,6 +14221,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "auto",
         "restaurants"
@@ -13503,6 +14265,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental",
         "veterinary",
@@ -13539,6 +14304,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [],
       "general_smb": true,
       "native_integrations": [
@@ -13568,6 +14336,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "churches"
       ],
@@ -13597,6 +14368,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "hvac",
         "plumbing",
@@ -13652,6 +14426,9 @@
         "dispatch",
         "notify"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "home_services",
         "hvac",
@@ -13704,6 +14481,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": true,
       "trades": [
         "real_estate",
         "property_management",
@@ -13753,6 +14533,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "hotels"
       ],
@@ -13770,10 +14553,10 @@
       "starting_monthly_usd": 99,
       "add_on_only": false,
       "usage_usd_per_minute": 0.25,
-      "cost_100_calls_usd": 114,
-      "cost_300_calls_usd": 264,
-      "per_call_300_usd": 0.88,
-      "cost_500_calls_usd": 414,
+      "cost_100_calls_usd": 119,
+      "cost_300_calls_usd": 269,
+      "per_call_300_usd": 0.9,
+      "cost_500_calls_usd": 419,
       "cost_1000_calls_usd": 789,
       "overage_per_minute_usd": 0.25,
       "overage_per_call_usd": null,
@@ -13785,6 +14568,9 @@
         "transfer",
         "notify"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "legal",
         "real_estate",
@@ -13852,7 +14638,7 @@
         "Pipedrive",
         "Buildium"
       ],
-      "checked_date": "2026-12-30",
+      "checked_date": "2027-01-01",
       "source_url": "https://www.myaifrontdesk.com/pricing",
       "canonical_url": "https://aireceptionists.cc/receptionists/my-ai-front-desk"
     },
@@ -13876,6 +14662,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "dental",
@@ -13911,6 +14700,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "hvac",
         "plumbing",
@@ -13950,6 +14742,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental",
         "medical",
@@ -13992,6 +14787,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": true,
       "trades": [
         "dental",
         "medical",
@@ -14034,6 +14832,9 @@
         "dispatch",
         "book"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "home_services",
         "roofing",
@@ -14068,7 +14869,7 @@
       "slug": "nextiva",
       "name": "Nextiva XBert",
       "kind": "phone-system",
-      "kind_label": "Phone system with AI add-on",
+      "kind_label": "Phone system with AI answering",
       "starting_monthly_usd": 100,
       "add_on_only": false,
       "usage_usd_per_minute": null,
@@ -14086,6 +14887,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental",
         "medical",
@@ -14167,6 +14971,9 @@
         "transfer",
         "notify"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "legal",
         "hvac",
@@ -14280,6 +15087,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "insurance"
       ],
@@ -14320,6 +15130,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "home_services"
       ],
@@ -14349,6 +15162,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "car_dealerships"
       ],
@@ -14378,6 +15194,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [],
       "general_smb": true,
       "native_integrations": [],
@@ -14405,6 +15224,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental",
         "medical",
@@ -14449,6 +15271,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "legal",
@@ -14492,6 +15317,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "auto",
         "schools",
@@ -14525,6 +15353,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "financial_advisors",
         "medical"
@@ -14560,6 +15391,9 @@
         "transfer",
         "notify"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": true,
       "trades": [
         "hvac",
         "plumbing",
@@ -14596,7 +15430,7 @@
       "slug": "ooma",
       "name": "Ooma AI Receptionist",
       "kind": "phone-system",
-      "kind_label": "Phone system with AI add-on",
+      "kind_label": "Phone system with AI answering",
       "starting_monthly_usd": 34.94,
       "add_on_only": false,
       "usage_usd_per_minute": null,
@@ -14615,6 +15449,9 @@
         "transfer",
         "notify"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "property_management"
@@ -14648,6 +15485,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "hvac",
         "plumbing",
@@ -14694,6 +15534,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental",
         "medical",
@@ -14729,7 +15572,7 @@
       "slug": "openvbx",
       "name": "OpenVBX",
       "kind": "phone-system",
-      "kind_label": "Phone system with AI add-on",
+      "kind_label": "Phone system with AI answering",
       "starting_monthly_usd": 249,
       "add_on_only": false,
       "usage_usd_per_minute": null,
@@ -14745,6 +15588,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "real_estate",
@@ -14785,6 +15631,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [],
       "general_smb": true,
       "native_integrations": [],
@@ -14812,6 +15661,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental"
       ],
@@ -14845,6 +15697,9 @@
         "dispatch",
         "book"
       ],
+      "call_test_score": 95,
+      "call_test_reply_gap_seconds": 1.7,
+      "has_live_demo_line": true,
       "trades": [
         "home_services",
         "hvac",
@@ -14881,6 +15736,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical"
       ],
@@ -14913,6 +15771,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "car_dealerships"
       ],
@@ -14944,6 +15805,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "optometry",
@@ -14984,6 +15848,9 @@
       "emergency_2am_actions": [
         "dispatch"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "legal",
         "medical",
@@ -15020,7 +15887,7 @@
       "slug": "peerlogic",
       "name": "Peerlogic",
       "kind": "phone-system",
-      "kind_label": "Phone system with AI add-on",
+      "kind_label": "Phone system with AI answering",
       "starting_monthly_usd": 699,
       "add_on_only": false,
       "usage_usd_per_minute": null,
@@ -15036,6 +15903,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental",
         "veterinary"
@@ -15056,7 +15926,7 @@
       "slug": "phone-com",
       "name": "Phone.com AI Receptionist",
       "kind": "phone-system",
-      "kind_label": "Phone system with AI add-on",
+      "kind_label": "Phone system with AI answering",
       "starting_monthly_usd": 67.99,
       "add_on_only": false,
       "usage_usd_per_minute": null,
@@ -15072,6 +15942,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "real_estate",
@@ -15109,6 +15982,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "legal",
         "salon_spa",
@@ -15166,6 +16042,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "plumbing",
         "electrical",
@@ -15204,6 +16083,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "home_services",
         "auto",
@@ -15236,6 +16118,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "hvac",
         "plumbing",
@@ -15271,6 +16156,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "plumbing",
         "hvac",
@@ -15315,6 +16203,9 @@
       "emergency_2am_actions": [
         "dispatch"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "med_spa",
         "home_services",
@@ -15358,6 +16249,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "restaurants",
         "medical",
@@ -15417,6 +16311,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "restaurants"
       ],
@@ -15449,6 +16346,9 @@
         "dispatch",
         "notify"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "legal",
         "home_services",
@@ -15497,6 +16397,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "property_management",
         "real_estate"
@@ -15542,6 +16445,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": true,
       "trades": [
         "medical",
         "optometry"
@@ -15578,6 +16484,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": 96,
+      "call_test_reply_gap_seconds": 2,
+      "has_live_demo_line": false,
       "trades": [
         "veterinary"
       ],
@@ -15614,6 +16523,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": 98,
+      "call_test_reply_gap_seconds": 1,
+      "has_live_demo_line": false,
       "trades": [
         "plumbing",
         "hvac",
@@ -15646,7 +16558,7 @@
       "slug": "quo",
       "name": "Quo Sona",
       "kind": "phone-system",
-      "kind_label": "Phone system with AI add-on",
+      "kind_label": "Phone system with AI answering",
       "starting_monthly_usd": 19,
       "add_on_only": false,
       "usage_usd_per_minute": null,
@@ -15664,6 +16576,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "home_services",
         "legal",
@@ -15723,6 +16638,9 @@
       "emergency_2am_actions": [
         "message"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "home_services",
         "hvac",
@@ -15782,6 +16700,9 @@
         "transfer",
         "notify"
       ],
+      "call_test_score": 88,
+      "call_test_reply_gap_seconds": 1.7,
+      "has_live_demo_line": false,
       "trades": [
         "home_services",
         "legal",
@@ -15828,6 +16749,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [],
       "general_smb": true,
       "native_integrations": [],
@@ -15857,6 +16781,9 @@
       "emergency_2am_actions": [
         "message"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "legal",
         "medical",
@@ -15894,6 +16821,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "dental",
@@ -15943,6 +16873,9 @@
       "emergency_2am_actions": [
         "dispatch"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental",
         "medical",
@@ -15994,6 +16927,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "hvac",
         "plumbing",
@@ -16036,6 +16972,9 @@
       "emergency_2am_actions": [
         "notify"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "restaurants",
         "medical",
@@ -16078,6 +17017,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "restaurants",
         "plumbing",
@@ -16121,6 +17063,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "plumbing",
         "salon_spa",
@@ -16155,6 +17100,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "plumbing",
         "hvac",
@@ -16174,7 +17122,7 @@
       "slug": "ringcentral",
       "name": "RingCentral AI Receptionist",
       "kind": "phone-system",
-      "kind_label": "Phone system with AI add-on",
+      "kind_label": "Phone system with AI answering",
       "starting_monthly_usd": 49,
       "add_on_only": false,
       "usage_usd_per_minute": 0.5,
@@ -16192,6 +17140,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "legal",
@@ -16236,6 +17187,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "restaurants"
       ],
@@ -16271,6 +17225,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": true,
       "trades": [],
       "general_smb": false,
       "native_integrations": [
@@ -16307,6 +17264,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "salon_spa",
         "barbershops",
@@ -16360,6 +17320,9 @@
         "notify",
         "book"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "salon_spa",
         "medical",
@@ -16402,6 +17365,9 @@
       "emergency_2am_actions": [
         "notify"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "plumbing",
         "hvac",
@@ -16479,6 +17445,9 @@
         "transfer",
         "notify"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "home_services",
         "plumbing",
@@ -16516,6 +17485,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental"
       ],
@@ -16566,6 +17538,9 @@
         "book",
         "message"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "roofing"
       ],
@@ -16595,6 +17570,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "roofing"
       ],
@@ -16632,6 +17610,9 @@
         "transfer",
         "notify"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental",
         "hvac",
@@ -16707,6 +17688,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "legal",
         "home_services",
@@ -16764,6 +17748,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": true,
       "trades": [
         "restaurants",
         "hotels"
@@ -16801,6 +17788,9 @@
         "dispatch",
         "book"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "hvac",
         "plumbing",
@@ -16825,7 +17815,7 @@
         "Phone systems (incl. ServiceTitan Phones Pro, SIP)",
         "FieldPulse"
       ],
-      "checked_date": "2026-12-30",
+      "checked_date": "2027-01-01",
       "source_url": "https://sameday.ai/pricing",
       "canonical_url": "https://aireceptionists.cc/receptionists/sameday-ai"
     },
@@ -16849,6 +17839,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental"
       ],
@@ -16878,6 +17871,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "hvac",
         "plumbing",
@@ -16928,6 +17924,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "legal",
         "dental",
@@ -16978,6 +17977,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "hvac",
         "plumbing",
@@ -17023,6 +18025,9 @@
       "emergency_2am_actions": [
         "dispatch"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "hvac",
         "plumbing",
@@ -17059,6 +18064,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "mortgage",
         "insurance",
@@ -17092,6 +18100,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "hvac",
         "plumbing",
@@ -17138,6 +18149,9 @@
         "dispatch",
         "notify"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "dental",
@@ -17173,6 +18187,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "hvac",
         "plumbing",
@@ -17216,6 +18233,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [],
       "general_smb": true,
       "native_integrations": [],
@@ -17243,6 +18263,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "home_services"
       ],
@@ -17275,6 +18298,9 @@
         "transfer",
         "book"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": true,
       "trades": [
         "hvac",
         "plumbing",
@@ -17357,6 +18383,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "restaurants"
       ],
@@ -17384,8 +18413,8 @@
       "cost_100_calls_usd": 213,
       "cost_300_calls_usd": 500,
       "per_call_300_usd": 1.67,
-      "cost_500_calls_usd": 934,
-      "cost_1000_calls_usd": 2019,
+      "cost_500_calls_usd": 800,
+      "cost_1000_calls_usd": 1850,
       "overage_per_minute_usd": null,
       "overage_per_call_usd": 3,
       "free_trial_days": null,
@@ -17395,6 +18424,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "legal",
         "home_services",
@@ -17444,7 +18476,7 @@
         "Close",
         "Slack"
       ],
-      "checked_date": "2026-12-27",
+      "checked_date": "2027-01-01",
       "source_url": "https://smith.ai/pricing",
       "canonical_url": "https://aireceptionists.cc/receptionists/smith-ai"
     },
@@ -17470,6 +18502,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "real_estate",
         "property_management",
@@ -17507,6 +18542,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental",
         "medical",
@@ -17522,7 +18560,7 @@
       "slug": "solvea",
       "name": "Solvea",
       "kind": "phone-system",
-      "kind_label": "Phone system with AI add-on",
+      "kind_label": "Phone system with AI answering",
       "starting_monthly_usd": null,
       "add_on_only": false,
       "usage_usd_per_minute": null,
@@ -17538,6 +18576,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "home_services",
         "hvac",
@@ -17583,6 +18624,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "insurance"
       ],
@@ -17602,6 +18646,42 @@
       "checked_date": "2026-12-08",
       "source_url": "https://www.sonant.ai/ai-receptionist-for-agencies",
       "canonical_url": "https://aireceptionists.cc/receptionists/sonant-ai"
+    },
+    {
+      "slug": "sophena",
+      "name": "Sophena",
+      "kind": "ai-receptionist",
+      "kind_label": "AI receptionist",
+      "starting_monthly_usd": 17.99,
+      "add_on_only": false,
+      "usage_usd_per_minute": 0.08,
+      "cost_100_calls_usd": 25,
+      "cost_300_calls_usd": 60,
+      "per_call_300_usd": 0.2,
+      "cost_500_calls_usd": 110,
+      "cost_1000_calls_usd": 200,
+      "overage_per_minute_usd": null,
+      "overage_per_call_usd": null,
+      "free_trial_days": null,
+      "paid_trial": null,
+      "hipaa_baa": true,
+      "emergency_2am_live_transfer": false,
+      "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
+      "trades": [],
+      "general_smb": true,
+      "native_integrations": [
+        "Google Calendar",
+        "Microsoft Outlook",
+        "Gmail",
+        "Notion",
+        "Microsoft OneNote"
+      ],
+      "checked_date": "2026-12-31",
+      "source_url": "https://sophena.ai/en/pricing",
+      "canonical_url": "https://aireceptionists.cc/receptionists/sophena"
     },
     {
       "slug": "sophiie",
@@ -17625,6 +18705,9 @@
       "emergency_2am_actions": [
         "notify"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "electrical",
         "plumbing",
@@ -17694,6 +18777,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "hvac",
         "plumbing",
@@ -17733,6 +18819,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "restaurants",
         "medical",
@@ -17773,6 +18862,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "legal",
         "real_estate",
@@ -17811,6 +18903,9 @@
         "dispatch",
         "notify"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "hvac",
         "medical",
@@ -17866,6 +18961,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "dental",
@@ -17889,43 +18987,6 @@
       "canonical_url": "https://aireceptionists.cc/receptionists/speechsage"
     },
     {
-      "slug": "squaretalk",
-      "name": "Squaretalk",
-      "kind": "phone-system",
-      "kind_label": "Phone system with AI add-on",
-      "starting_monthly_usd": null,
-      "add_on_only": false,
-      "usage_usd_per_minute": 0.14,
-      "cost_100_calls_usd": 42,
-      "cost_300_calls_usd": 126,
-      "per_call_300_usd": 0.42,
-      "cost_500_calls_usd": 210,
-      "cost_1000_calls_usd": 420,
-      "overage_per_minute_usd": 0.14,
-      "overage_per_call_usd": null,
-      "free_trial_days": null,
-      "paid_trial": null,
-      "hipaa_baa": false,
-      "emergency_2am_live_transfer": false,
-      "emergency_2am_actions": [],
-      "trades": [
-        "financial_advisors",
-        "real_estate"
-      ],
-      "general_smb": true,
-      "native_integrations": [
-        "Zoho CRM",
-        "HubSpot",
-        "Salesforce",
-        "Freshworks CRM",
-        "Pipedrive",
-        "Cal.com"
-      ],
-      "checked_date": "2026-12-30",
-      "source_url": "https://squaretalk.com/pricing/",
-      "canonical_url": "https://aireceptionists.cc/receptionists/squaretalk"
-    },
-    {
       "slug": "stable",
       "name": "Stable",
       "kind": "ai-receptionist",
@@ -17945,6 +19006,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "mental_health"
       ],
@@ -17974,6 +19038,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "home_services"
       ],
@@ -18006,6 +19073,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "dental",
@@ -18038,6 +19108,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "car_dealerships"
       ],
@@ -18067,6 +19140,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical"
       ],
@@ -18096,6 +19172,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical"
       ],
@@ -18125,6 +19204,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "property_management",
         "real_estate"
@@ -18170,6 +19252,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "insurance"
       ],
@@ -18212,6 +19297,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": true,
       "trades": [
         "construction",
         "medical"
@@ -18248,6 +19336,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "legal",
@@ -18306,6 +19397,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical"
       ],
@@ -18319,7 +19413,7 @@
       "slug": "talkroute",
       "name": "Talkroute AI Receptionist",
       "kind": "phone-system",
-      "kind_label": "Phone system with AI add-on",
+      "kind_label": "Phone system with AI answering",
       "starting_monthly_usd": 58,
       "add_on_only": false,
       "usage_usd_per_minute": 0.4,
@@ -18337,6 +19431,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "accounting",
         "fitness",
@@ -18394,6 +19491,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "pet_grooming"
       ],
@@ -18426,6 +19526,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "home_care",
@@ -18457,6 +19560,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "legal",
@@ -18495,6 +19601,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "legal",
         "medical",
@@ -18530,6 +19639,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [],
       "general_smb": true,
       "native_integrations": [],
@@ -18557,6 +19669,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental",
         "medical",
@@ -18593,6 +19708,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental"
       ],
@@ -18622,6 +19740,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "home_services"
       ],
@@ -18662,6 +19783,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "it_services"
       ],
@@ -18695,6 +19819,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "landscaping",
         "pest_control",
@@ -18730,6 +19857,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "auto"
       ],
@@ -18750,11 +19880,11 @@
       "starting_monthly_usd": 49,
       "add_on_only": false,
       "usage_usd_per_minute": null,
-      "cost_100_calls_usd": 99,
-      "cost_300_calls_usd": null,
-      "per_call_300_usd": null,
-      "cost_500_calls_usd": null,
-      "cost_1000_calls_usd": null,
+      "cost_100_calls_usd": 69,
+      "cost_300_calls_usd": 119,
+      "per_call_300_usd": 0.4,
+      "cost_500_calls_usd": 239,
+      "cost_1000_calls_usd": 539,
       "overage_per_minute_usd": null,
       "overage_per_call_usd": null,
       "free_trial_days": 7,
@@ -18764,6 +19894,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "plumbing",
         "hvac",
@@ -18803,7 +19936,7 @@
         "ViciDial",
         "Microsoft Outlook"
       ],
-      "checked_date": "2026-12-01",
+      "checked_date": "2027-01-01",
       "source_url": "https://www.trillet.ai/pricing",
       "canonical_url": "https://aireceptionists.cc/receptionists/trillet"
     },
@@ -18827,6 +19960,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [],
       "general_smb": true,
       "native_integrations": [],
@@ -18854,6 +19990,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "home_services",
         "legal",
@@ -18888,6 +20027,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "accounting",
         "appliance_repair",
@@ -18955,6 +20097,9 @@
         "transfer",
         "message"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "legal",
         "salon_spa",
@@ -19038,6 +20183,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "plumbing",
         "hvac",
@@ -19091,6 +20239,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental",
         "medical",
@@ -19123,6 +20274,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [],
       "general_smb": true,
       "native_integrations": [
@@ -19166,6 +20320,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "legal",
         "roofing",
@@ -19179,7 +20336,7 @@
       "native_integrations": [
         "Google Calendar"
       ],
-      "checked_date": "2026-12-30",
+      "checked_date": "2027-01-01",
       "source_url": "https://businessinteldna.com/vera/",
       "canonical_url": "https://aireceptionists.cc/receptionists/vera"
     },
@@ -19203,6 +20360,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "veterinary"
       ],
@@ -19245,6 +20405,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": true,
       "trades": [
         "hvac",
         "plumbing",
@@ -19291,6 +20454,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "accounting",
         "chiropractic",
@@ -19335,6 +20501,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental",
         "hvac",
@@ -19363,7 +20532,7 @@
       "slug": "virtualpbx",
       "name": "VirtualPBX",
       "kind": "phone-system",
-      "kind_label": "Phone system with AI add-on",
+      "kind_label": "Phone system with AI answering",
       "starting_monthly_usd": 99,
       "add_on_only": false,
       "usage_usd_per_minute": null,
@@ -19379,6 +20548,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "legal",
@@ -19415,6 +20587,9 @@
       "emergency_2am_actions": [
         "notify"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental"
       ],
@@ -19455,6 +20630,9 @@
         "transfer",
         "notify"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "home_services"
       ],
@@ -19487,6 +20665,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "salon_spa",
         "home_services",
@@ -19524,6 +20705,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "auto",
         "towing",
@@ -19576,6 +20760,9 @@
         "transfer",
         "notify"
       ],
+      "call_test_score": 95,
+      "call_test_reply_gap_seconds": 1.9,
+      "has_live_demo_line": false,
       "trades": [
         "dental",
         "medical",
@@ -19633,6 +20820,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "restaurants"
       ],
@@ -19670,6 +20860,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "plumbing",
         "hvac",
@@ -19736,6 +20929,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "salon_spa",
         "nail_salons",
@@ -19781,7 +20977,7 @@
       "slug": "vonage",
       "name": "Vonage Business",
       "kind": "phone-system",
-      "kind_label": "Phone system with AI add-on",
+      "kind_label": "Phone system with AI answering",
       "starting_monthly_usd": null,
       "add_on_only": false,
       "usage_usd_per_minute": null,
@@ -19797,6 +20993,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "property_management"
       ],
@@ -19828,6 +21027,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental",
         "medical",
@@ -19862,6 +21064,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "insurance"
@@ -19901,6 +21106,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "dental",
         "medical",
@@ -19915,7 +21123,7 @@
         "athenahealth",
         "Elation Health"
       ],
-      "checked_date": "2026-12-30",
+      "checked_date": "2027-01-01",
       "source_url": "https://www.getweave.com/plans/",
       "canonical_url": "https://aireceptionists.cc/receptionists/weave"
     },
@@ -19923,7 +21131,7 @@
       "slug": "webex-ai-receptionist",
       "name": "Webex AI Receptionist (Cisco)",
       "kind": "phone-system",
-      "kind_label": "Phone system with AI add-on",
+      "kind_label": "Phone system with AI answering",
       "starting_monthly_usd": null,
       "add_on_only": false,
       "usage_usd_per_minute": null,
@@ -19939,6 +21147,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [],
       "general_smb": true,
       "native_integrations": [
@@ -19968,6 +21179,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "dental",
@@ -20004,6 +21218,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "home_services"
       ],
@@ -20045,6 +21262,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical",
         "legal",
@@ -20081,6 +21301,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "plumbing",
         "hvac",
@@ -20137,6 +21360,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "property_management"
       ],
@@ -20168,6 +21394,9 @@
       "emergency_2am_actions": [
         "dispatch"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "hvac",
         "home_services",
@@ -20220,6 +21449,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "medical"
       ],
@@ -20249,6 +21481,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "restaurants"
       ],
@@ -20284,6 +21519,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": true,
       "trades": [
         "dental",
         "legal",
@@ -20324,13 +21562,16 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": true,
       "trades": [
         "home_services"
       ],
       "general_smb": true,
       "native_integrations": [],
-      "checked_date": "2026-12-30",
-      "source_url": "https://www.youratlas.com/all-in?plan=monthly",
+      "checked_date": "2026-12-31",
+      "source_url": "https://www.youratlas.com/self-serve-checkout",
       "canonical_url": "https://aireceptionists.cc/receptionists/youratlas"
     },
     {
@@ -20353,6 +21594,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "car_dealerships",
         "legal",
@@ -20404,6 +21648,9 @@
       "emergency_2am_actions": [
         "transfer"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": true,
       "trades": [
         "legal",
         "dental",
@@ -20451,6 +21698,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "salon_spa",
         "barbershops",
@@ -20491,6 +21741,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "salon_spa",
         "med_spa",
@@ -20536,6 +21789,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "med_spa",
         "salon_spa",
@@ -20569,6 +21825,9 @@
       "hipaa_baa": true,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "plumbing",
         "hvac",
@@ -20607,6 +21866,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "salon_spa",
         "barbershops"
@@ -20627,7 +21889,7 @@
       "slug": "zoom-ai-receptionist",
       "name": "Zoom AI Receptionist",
       "kind": "phone-system",
-      "kind_label": "Phone system with AI add-on",
+      "kind_label": "Phone system with AI answering",
       "starting_monthly_usd": 18,
       "add_on_only": false,
       "usage_usd_per_minute": 0.3,
@@ -20645,6 +21907,9 @@
       "emergency_2am_actions": [
         "dispatch"
       ],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "hotels",
         "financial_advisors",
@@ -20693,6 +21958,9 @@
       "hipaa_baa": false,
       "emergency_2am_live_transfer": false,
       "emergency_2am_actions": [],
+      "call_test_score": null,
+      "call_test_reply_gap_seconds": null,
+      "has_live_demo_line": false,
       "trades": [
         "hvac",
         "plumbing",
