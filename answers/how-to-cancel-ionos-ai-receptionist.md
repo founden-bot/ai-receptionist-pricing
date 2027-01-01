@@ -1,6 +1,8 @@
-# How do I cancel IONOS AI Receptionist (IONOS), and does it have a contract? (December 2026)
+# How do I cancel IONOS AI Receptionist, and does it have a contract? (December 2026)
 
-**Short answer.** To cancel the IONOS AI Receptionist, open My account, Contracts & subscriptions, Cancel contract. Its terms ask 30 days' notice; the plan runs by the month. It wants notice: 30 days' notice under GTC Section 2.4 (or switch off automatic renewal in the Control Panel before expiration of the current term per Section 2.3, subject to any minimum contract term).
+**Short answer.** To cancel the IONOS AI Receptionist, open My account, Contracts & subscriptions, Cancel contract. Its terms ask 30 days' notice; the plan runs by the month.
+
+**Notice.** 30 days' notice under GTC Section 2.4 (or switch off automatic renewal in the Control Panel before expiration of the current term per Section 2.3, subject to any minimum contract term).
 
 **The steps.** Log in to your IONOS account, open Menu, My account, and Contracts & subscriptions, click the contract or add-on, select Cancel contract (or Cancel additional item), follow the prompts, confirm data backup, and click Make a note of cancellation now (or call +1 484 424 7392 / email per GTC Section 18.2).
 
@@ -10,8 +12,6 @@
 
 In its own words: "Except as otherwise provided herein, you or IONOS may terminate any Subscription or this Agreement at any time for any reason, with or without cause, upon thirty days' notice." ([source](https://www.ionos.com/terms-gtc/general-terms-and-conditions/), read December 23, 2026).
 
-If you leave for the price: 300 calls a month cost $99 at IONOS AI Receptionist. What the same month costs elsewhere, with no contract, starts at [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40).
-
-The steps with the way to switch: [aireceptionists.cc/receptionists/ionos-ai-receptionist/cancel](https://aireceptionists.cc/receptionists/ionos-ai-receptionist/cancel).
+[Check who holds your number and compare replacements](https://aireceptionists.cc/receptionists/ionos-ai-receptionist/cancel#switch-options). If another company provides your line, [check how to test a replacement and switch back](https://aireceptionists.cc/keep-your-number).
 
 License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

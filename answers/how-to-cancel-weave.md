@@ -1,6 +1,8 @@
 # How do I cancel Weave (Weave Communications), and does it have a contract? (December 2026)
 
-**Short answer.** To cancel Weave, email legal@getweave.com 30 days before your next billing period or the end of your term. Leave a term early and the rest of it is owed. It wants notice: at least 30 days prior to the first day of the next billing period (month-to-month) or at least 30 days prior to the end of an Order Term of 1 year or longer.
+**Short answer.** To cancel Weave, email legal@getweave.com 30 days before your next billing period or the end of your term. Leave a term early and the rest of it is owed.
+
+**Notice.** At least 30 days prior to the first day of the next billing period (month-to-month) or at least 30 days prior to the end of an Order Term of 1 year or longer.
 
 **The steps.** Send 30 days' advance written termination notice to legal@getweave.com (or via certified mail/overnight delivery with a mandatory email copy to legal@getweave.com per Terms Section 16.4), and port out all account phone numbers before cancellation takes effect.
 
@@ -12,8 +14,6 @@
 
 In its own words: "No cancellation will be effective until all phone numbers associated with your account have been ported out of Weave" ([source](https://www.getweave.com/legal/terms/), read December 23, 2026).
 
-If you leave for the price: 300 calls a month cost a price on request at Weave. What the same month costs elsewhere, with no contract, starts at [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40).
-
-The steps with the way to switch: [aireceptionists.cc/receptionists/weave/cancel](https://aireceptionists.cc/receptionists/weave/cancel).
+[Check who holds your number and compare replacements](https://aireceptionists.cc/receptionists/weave/cancel#switch-options). If another company provides your line, [check how to test a replacement and switch back](https://aireceptionists.cc/keep-your-number).
 
 License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

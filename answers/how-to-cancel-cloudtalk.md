@@ -1,6 +1,8 @@
-# How do I cancel CloudTalk AI Receptionist, and does it have a contract? (December 2026)
+# How do I cancel CloudTalk, and does it have a contract? (December 2026)
 
-**Short answer.** To cancel CloudTalk, an admin opens Settings, Billing, Plan & seats, Cancel subscription before the next billing date. Some plans ask for a call first. It wants notice: must be completed before your next billing date to avoid being charged for the next billing cycle.
+**Short answer.** To cancel CloudTalk, an admin opens Settings, Billing, Plan & seats, Cancel subscription before the next billing date. Some plans ask for a call first.
+
+**Notice.** Must be completed before your next billing date to avoid being charged for the next billing cycle.
 
 **The steps.** As an Admin, open Dashboard, then Settings, Billing, and Plan & seats, click Cancel subscription, choose your effective date, click Continue with cancellation, type CANCEL, and click Cancel account. Depending on your plan, you may be required to complete an offboarding call first before returning to finalize cancellation in the dashboard.
 
@@ -12,8 +14,6 @@
 
 In its own words: "Depending on your plan, you may be prompted to book an offboarding call before your cancellation can proceed. The offboarding call is a required step, but it does not cancel your account on its own." ([source](https://help.cloudtalk.io/en/articles/5591721-how-to-change-or-cancel-your-subscription), read December 23, 2026).
 
-If you leave for the price: 300 calls a month cost $299 at CloudTalk AI Receptionist. What the same month costs elsewhere, with no contract, starts at [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40).
-
-The steps with the way to switch: [aireceptionists.cc/receptionists/cloudtalk/cancel](https://aireceptionists.cc/receptionists/cloudtalk/cancel).
+[Check who holds your number and compare replacements](https://aireceptionists.cc/receptionists/cloudtalk/cancel#switch-options). If you keep CloudTalk, [check forwarding and trial limits](https://aireceptionists.cc/receptionists/cloudtalk/cancel?line=keep#switch-options) before changing any settings.
 
 License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

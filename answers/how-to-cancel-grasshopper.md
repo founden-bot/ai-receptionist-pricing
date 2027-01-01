@@ -1,6 +1,8 @@
 # How do I cancel Grasshopper, and does it have a contract? (December 2026)
 
-**Short answer.** To cancel Grasshopper, the account's main contact asks its support team. The plan runs to the end of the term you paid for, and nothing is refunded. Its pages state no notice period.
+**Short answer.** To cancel Grasshopper, the account's main contact asks its support team. The plan runs to the end of the term you paid for, and nothing is refunded.
+
+**Notice.** We could not confirm a notice period. Check your agreement before scheduling the change.
 
 **The steps.** Contact Grasshopper's support with your account number (your business phone number), the account's 4-digit primary PIN, the last 4 digits of the card on file and its billing address. Only the main contact can ask, and nothing may be left unpaid.
 
@@ -12,8 +14,6 @@
 
 In its own words: "Canceling a subscription will turn off your plan's auto-renewal so it doesn't renew at the end of the plan term, but your subscription will remain active until the term end date." ([source](https://support.grasshopper.com/help/cancel-my-account), read December 29, 2026).
 
-If you leave for the price: 300 calls a month cost a price on request at Grasshopper. What the same month costs elsewhere, with no contract, starts at [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40).
-
-The steps with the way to switch: [aireceptionists.cc/receptionists/grasshopper/cancel](https://aireceptionists.cc/receptionists/grasshopper/cancel).
+[Check who holds your number and compare replacements](https://aireceptionists.cc/receptionists/grasshopper/cancel#switch-options). If you keep Grasshopper, [check forwarding and trial limits](https://aireceptionists.cc/receptionists/grasshopper/cancel?line=keep#switch-options) before changing any settings.
 
 License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

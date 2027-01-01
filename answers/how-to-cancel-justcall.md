@@ -1,6 +1,8 @@
 # How do I cancel JustCall, and does it have a contract? (December 2026)
 
-**Short answer.** To cancel JustCall, the account owner opens Billing, Overview, Cancel Subscription before the billing cycle ends. The account stays active until then. It wants notice: submit cancellation before the current billing cycle ends to avoid being billed for a new billing cycle.
+**Short answer.** To cancel JustCall, the account owner opens Billing, Overview, Cancel Subscription before the billing cycle ends. The account stays active until then.
+
+**Notice.** Submit cancellation before the current billing cycle ends to avoid being billed for a new billing cycle.
 
 **The steps.** Only the account owner can cancel: log in at app.justcall.io, click your profile icon, open Billing then Overview, scroll to Cancel Subscription, and confirm. Your account stays active until the end of your current billing cycle (contact live chat for immediate cancellation).
 
@@ -12,8 +14,6 @@
 
 In its own words: "Once you submit a cancellation request, your account is set to auto-close at the end of your current billing cycle. You will not be charged for a new billing cycle after that date." ([source](https://help.justcall.io/en/articles/1046750-how-can-i-cancel-my-justcall-subscription-and-what-happens-afterward), read December 23, 2026).
 
-If you leave for the price: 300 calls a month cost a price on request at JustCall. What the same month costs elsewhere, with no contract, starts at [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40).
-
-The steps with the way to switch: [aireceptionists.cc/receptionists/justcall/cancel](https://aireceptionists.cc/receptionists/justcall/cancel).
+[Check who holds your number and compare replacements](https://aireceptionists.cc/receptionists/justcall/cancel#switch-options). If you keep JustCall, [check forwarding and trial limits](https://aireceptionists.cc/receptionists/justcall/cancel?line=keep#switch-options) before changing any settings.
 
 License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

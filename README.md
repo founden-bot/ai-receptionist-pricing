@@ -139,7 +139,7 @@ Computed from these files, each figure with its own address on [aireceptionists.
 | `integrations.csv` | integration claim (3800) | the system, native, Zapier or API, the vendor's words and page |
 | `trades.csv` | trade claim (3232) | the trade the vendor names, its words and page |
 | `emergency_calls.csv` | product read for urgent calls (125) | what its own pages say it does with an urgent call (puts the caller through, dispatches or alerts the on-call person, books the first slot, takes a message), who decides what is urgent, the plan it names, its words and page; `stated` is no when its pages say nothing specific |
-| `call_forwarding_codes.csv` | forwarding fact of a US phone company (95) | the code to dial or the menu to open to send missed calls or every call to another number, for 21 US phone companies, with each company's own words and page; {number} is where the ten digits go |
+| `call_forwarding_codes.csv` | forwarding fact of a US phone company (100) | the code to dial or the menu to open to send missed calls or every call to another number, for 22 US phone companies, with each company's own words and page; {number} is where the ten digits go |
 | `built_in_receptionists.csv` | phone company or business software (189) | whether a phone company, phone system, booking, field-service, practice or office software has an AI receptionist of its own, what it is called, what it costs and what it does with a call, with the page that says so |
 | `call_test.csv` | test call we placed (18) | how each AI receptionist's public demo handled the same customer's call, word for word the same: points out of 100 per check, the typical silence before its answers, what happened, and the page with the whole transcript |
 | `installer_terms.csv` | way a vendor works with installers and agencies (243) | for someone who sets AI receptionists up for client businesses: sell it under your own brand, buy it for less, run several clients on one plan, or send the client for a commission, with the stated price, minimum and commission, the vendor's words and page; an empty price is one the vendor does not publish |
@@ -314,36 +314,37 @@ The last column is the 2am test for the trades whose calls include emergencies: 
 
 ### How to cancel, company by company
 
+- [How do I cancel 8x8, and does it have a contract?](answers/how-to-cancel-8x8.md)
 - [How do I cancel 800.com, and does it have a contract?](answers/how-to-cancel-800-com.md)
 - [How do I cancel Smith.ai, and does it have a contract?](answers/how-to-cancel-smith-ai.md)
 - [How do I cancel Ruby (Ruby Receptionists), and does it have a contract?](answers/how-to-cancel-ruby.md)
 - [How do I cancel PATLive, and does it have a contract?](answers/how-to-cancel-patlive.md)
 - [How do I cancel Moneypenny, and does it have a contract?](answers/how-to-cancel-moneypenny.md)
 - [How do I cancel Davinci Virtual (Davinci Virtual Office), and does it have a contract?](answers/how-to-cancel-davinci-virtual.md)
-- [How do I cancel RingCentral AI Receptionist, and does it have a contract?](answers/how-to-cancel-ringcentral.md)
-- [How do I cancel Nextiva XBert, and does it have a contract?](answers/how-to-cancel-nextiva.md)
-- [How do I cancel Quo Sona (OpenPhone), and does it have a contract?](answers/how-to-cancel-quo.md)
+- [How do I cancel RingCentral, and does it have a contract?](answers/how-to-cancel-ringcentral.md)
+- [How do I cancel Nextiva, and does it have a contract?](answers/how-to-cancel-nextiva.md)
+- [How do I cancel Quo (OpenPhone), and does it have a contract?](answers/how-to-cancel-quo.md)
 - [How do I cancel Dialpad, and does it have a contract?](answers/how-to-cancel-dialpad.md)
-- [How do I cancel Aircall AI Receptionist, and does it have a contract?](answers/how-to-cancel-aircall.md)
-- [How do I cancel GoTo Connect AI Receptionist (Jive), and does it have a contract?](answers/how-to-cancel-goto-connect.md)
+- [How do I cancel Aircall, and does it have a contract?](answers/how-to-cancel-aircall.md)
+- [How do I cancel GoTo Connect (Jive), and does it have a contract?](answers/how-to-cancel-goto-connect.md)
 - [How do I cancel Vonage Business, and does it have a contract?](answers/how-to-cancel-vonage.md)
 - [How do I cancel Grasshopper, and does it have a contract?](answers/how-to-cancel-grasshopper.md)
-- [How do I cancel Ooma AI Receptionist (Ooma), and does it have a contract?](answers/how-to-cancel-ooma.md)
-- [How do I cancel Zoom AI Receptionist, and does it have a contract?](answers/how-to-cancel-zoom-ai-receptionist.md)
-- [How do I cancel Talkroute AI Receptionist, and does it have a contract?](answers/how-to-cancel-talkroute.md)
-- [How do I cancel Phone.com AI Receptionist, and does it have a contract?](answers/how-to-cancel-phone-com.md)
+- [How do I cancel Ooma Office, and does it have a contract?](answers/how-to-cancel-ooma.md)
+- [How do I cancel Zoom Phone, and does it have a contract?](answers/how-to-cancel-zoom-ai-receptionist.md)
+- [How do I cancel Talkroute, and does it have a contract?](answers/how-to-cancel-talkroute.md)
+- [How do I cancel Phone.com, and does it have a contract?](answers/how-to-cancel-phone-com.md)
 - [How do I cancel JustCall, and does it have a contract?](answers/how-to-cancel-justcall.md)
-- [How do I cancel CloudTalk AI Receptionist, and does it have a contract?](answers/how-to-cancel-cloudtalk.md)
+- [How do I cancel CloudTalk, and does it have a contract?](answers/how-to-cancel-cloudtalk.md)
 - [How do I cancel KrispCall, and does it have a contract?](answers/how-to-cancel-krispcall.md)
 - [How do I cancel Weave (Weave Communications), and does it have a contract?](answers/how-to-cancel-weave.md)
 - [How do I cancel Podium, and does it have a contract?](answers/how-to-cancel-podium.md)
-- [How do I cancel CallRail Voice Assist, and does it have a contract?](answers/how-to-cancel-callrail.md)
-- [How do I cancel Housecall Pro CSR AI, and does it have a contract?](answers/how-to-cancel-housecall-pro.md)
-- [How do I cancel Jobber Receptionist, and does it have a contract?](answers/how-to-cancel-jobber-receptionist.md)
-- [How do I cancel IONOS AI Receptionist (IONOS), and does it have a contract?](answers/how-to-cancel-ionos-ai-receptionist.md)
+- [How do I cancel CallRail, and does it have a contract?](answers/how-to-cancel-callrail.md)
+- [How do I cancel Housecall Pro, and does it have a contract?](answers/how-to-cancel-housecall-pro.md)
+- [How do I cancel Jobber, and does it have a contract?](answers/how-to-cancel-jobber-receptionist.md)
+- [How do I cancel IONOS AI Receptionist, and does it have a contract?](answers/how-to-cancel-ionos-ai-receptionist.md)
 - [How do I cancel Retell AI, and does it have a contract?](answers/how-to-cancel-retell-ai.md)
 - [How do I cancel Vapi, and does it have a contract?](answers/how-to-cancel-vapi.md)
-- [How do I cancel ElevenLabs Agents, and does it have a contract?](answers/how-to-cancel-elevenlabs-agents.md)
+- [How do I cancel ElevenLabs, and does it have a contract?](answers/how-to-cancel-elevenlabs-agents.md)
 - [How do I cancel Lindy (Lindy AI), and does it have a contract?](answers/how-to-cancel-lindy.md)
 - [How do I cancel Rosie, and does it have a contract?](answers/how-to-cancel-rosie.md)
 - [How do I cancel Goodcall, and does it have a contract?](answers/how-to-cancel-goodcall.md)
@@ -983,7 +984,7 @@ Each product's plans, what a month costs at your call volume, the trades and sys
 - [Alternatives to Ruby, Smith.ai, PATLive and AnswerConnect](https://aireceptionists.cc/replace)
 - [US call recording laws by state, with what the AI has to say](guides/call-recording-laws-by-state-us.md)
 - [US business texting (A2P 10DLC) fees and Error 30034 fixes](guides/a2p-10dlc-fees-and-rejection-fixes.md)
-- [How to move a business phone number, 11 US carriers](guides/how-to-port-a-business-phone-number.md)
+- [How to move a business phone number between US providers](guides/how-to-port-a-business-phone-number.md)
 - [On-hold message formats, studio prices and licensing (US and Germany)](guides/on-hold-message-systems-and-pricing-us-de.md)
 - [54 free 2027 holiday phone greetings](https://aireceptionists.cc/holiday-phone-greetings), [a year's phone recordings in one voice, $49](https://aireceptionists.cc/phone-system-recordings) ([German](https://aireceptionists.cc/de/telefonansagen)) and [for 10 client offices, $249](https://aireceptionists.cc/msp-phone-recordings)
 - [Phone audio converter for 24 phone systems](https://aireceptionists.cc/phone-audio-converter?utm_source=github&utm_medium=readme&utm_campaign=ai_receptionist_pricing), [its Firefox add-on](https://addons.mozilla.org/addon/pbx-audio-converter-24-system/) and [its MIT code](https://github.com/founden-bot/pbx-prompt-converter)

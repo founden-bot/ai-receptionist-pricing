@@ -1,6 +1,8 @@
 # How do I cancel Podium, and does it have a contract? (December 2026)
 
-**Short answer.** To cancel Podium, email support@podium.com 30 days before your term ends. The first term is 12 months, and you cannot leave in the middle of it. It sells a fixed term: 12 months, then 12 again.
+**Short answer.** To cancel Podium, email support@podium.com 30 days before your term ends. The first term is 12 months, and you cannot leave in the middle of it.
+
+**Notice.** At least 30 days' written notice before the end of the then-current Subscription Term.
 
 **The steps.** Send written notice of non-renewal by email to support@podium.com at least 30 days before the end of your current Subscription Term. Mid-term cancellation is not permitted except for uncured material breach (30-day cure period) or qualifying material adverse service modifications.
 
@@ -12,8 +14,6 @@
 
 In its own words: "Client cannot cancel or terminate a Subscription Term except as expressly permitted by this Section 8.1 (Term) or Section 8.3 (Termination for Cause)." ([source](https://legal.podium.com/), read December 23, 2026).
 
-If you leave for the price: 300 calls a month cost a price on request at Podium. What the same month costs elsewhere, with no contract, starts at [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40).
-
-The steps with the way to switch: [aireceptionists.cc/receptionists/podium/cancel](https://aireceptionists.cc/receptionists/podium/cancel).
+[Check who holds your number and compare replacements](https://aireceptionists.cc/receptionists/podium/cancel#switch-options). If another company provides your line, [check how to test a replacement and switch back](https://aireceptionists.cc/keep-your-number).
 
 License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

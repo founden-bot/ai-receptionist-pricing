@@ -1,6 +1,8 @@
-# How do I cancel CallRail Voice Assist, and does it have a contract? (December 2026)
+# How do I cancel CallRail, and does it have a contract? (December 2026)
 
-**Short answer.** To cancel CallRail, an administrator opens Account Settings, Details and closes the account. Monthly plans end any time, yearly ones at the end of the year. Its pages state no notice period.
+**Short answer.** To cancel CallRail, an administrator opens Account Settings, Details and closes the account. Monthly plans end any time, yearly ones at the end of the year.
+
+**Notice.** We could not confirm a notice period. Check your agreement before scheduling the change.
 
 **The steps.** Sign in as an account administrator, click the Account icon (top left), open Account Settings then Details, scroll to the bottom and click "I'd like to close this account", choose a reason, and confirm.
 
@@ -12,8 +14,6 @@
 
 In its own words: "Because we don't require long-term contracts, any administrator on your account is able to close your CallRail account at any time." ([source](https://support.callrail.com/hc/en-us/articles/5711363474701-Close-my-account), read December 23, 2026).
 
-If you leave for the price: 300 calls a month cost $345 at CallRail Voice Assist. What the same month costs elsewhere, with no contract, starts at [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40).
-
-The steps with the way to switch: [aireceptionists.cc/receptionists/callrail/cancel](https://aireceptionists.cc/receptionists/callrail/cancel).
+[Check who holds your number and compare replacements](https://aireceptionists.cc/receptionists/callrail/cancel#switch-options). If another company provides your line, [check how to test a replacement and switch back](https://aireceptionists.cc/keep-your-number).
 
 License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

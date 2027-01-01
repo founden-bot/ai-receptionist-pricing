@@ -1,6 +1,8 @@
 # How do I cancel Vapi, and does it have a contract? (December 2026)
 
-**Short answer.** To cancel Vapi, turn off Auto-reload under Billing & Payment and remove any package or add-on. Usage-only accounts have no lock-in. Its pages state no notice period.
+**Short answer.** To cancel Vapi, turn off Auto-reload under Billing & Payment and remove any package or add-on. Usage-only accounts have no lock-in.
+
+**Notice.** We could not confirm a notice period. Check your agreement before scheduling the change.
 
 **The steps.** In the Vapi Dashboard under Billing & Payment (or Packages), turn off Auto-reload and downgrade or remove any Success Package or capacity/compliance add-ons to remain on Usage only. To terminate the Terms completely, send written notice requesting Services no longer be provided (such as via support@vapi.ai).
 
@@ -12,8 +14,6 @@
 
 In its own words: "these Terms (with surviving terms excepted) shall not apply to you upon your notice to us requesting Services no longer be provided." ([source](https://code.vapi.ai/terms-of-service/), read December 23, 2026).
 
-If you leave for the price: 300 calls a month cost $74 at Vapi. What the same month costs elsewhere, with no contract, starts at [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40).
-
-The steps with the way to switch: [aireceptionists.cc/receptionists/vapi/cancel](https://aireceptionists.cc/receptionists/vapi/cancel).
+[Check who holds your number and compare replacements](https://aireceptionists.cc/receptionists/vapi/cancel#switch-options). If another company provides your line, [check how to test a replacement and switch back](https://aireceptionists.cc/keep-your-number).
 
 License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

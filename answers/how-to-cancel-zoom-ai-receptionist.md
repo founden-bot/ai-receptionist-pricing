@@ -1,6 +1,8 @@
-# How do I cancel Zoom AI Receptionist, and does it have a contract? (December 2026)
+# How do I cancel Zoom Phone, and does it have a contract? (December 2026)
 
-**Short answer.** To cancel Zoom, use its billing portal or email renewals@zoom.us 30 days before the next renewal. A fixed term runs to its last day. It wants notice: at least 30 calendar days prior to the start of the next Renewal Term (or the notice period required by applicable law).
+**Short answer.** To cancel Zoom, use its billing portal or email renewals@zoom.us 30 days before the next renewal. A fixed term runs to its last day.
+
+**Notice.** At least 30 calendar days prior to the start of the next Renewal Term (or the notice period required by applicable law).
 
 **The steps.** Provide notice of termination or non-renewal via the Zoom billing portal (if available for your account) or by emailing renewals@zoom.us within the Renewal Notice Period. For specific-term subscriptions, termination takes effect on the last day of the then-current term.
 
@@ -12,8 +14,6 @@
 
 In its own words: "you must provide notice to Zoom, via the billing portal (if available for your account) or in an email to renewals@zoom.us, in accordance with the Renewal Notice Period." ([source](https://www.zoom.com/en/trust/terms/), read December 23, 2026).
 
-If you leave for the price: 300 calls a month cost $288 at Zoom AI Receptionist. What the same month costs elsewhere, with no contract, starts at [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40).
-
-The steps with the way to switch: [aireceptionists.cc/receptionists/zoom-ai-receptionist/cancel](https://aireceptionists.cc/receptionists/zoom-ai-receptionist/cancel).
+[Check who holds your number and compare replacements](https://aireceptionists.cc/receptionists/zoom-ai-receptionist/cancel#switch-options). If you keep Zoom Phone, [check forwarding and trial limits](https://aireceptionists.cc/receptionists/zoom-ai-receptionist/cancel?line=keep#switch-options) before changing any settings.
 
 License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

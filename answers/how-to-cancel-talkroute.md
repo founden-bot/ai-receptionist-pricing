@@ -1,6 +1,8 @@
-# How do I cancel Talkroute AI Receptionist, and does it have a contract? (December 2026)
+# How do I cancel Talkroute, and does it have a contract? (December 2026)
 
-**Short answer.** To cancel Talkroute, open Billing, Plans, Cancel account, or call 1-800-747-2140. No contract: it ends with your current billing cycle. It asks for no notice.
+**Short answer.** To cancel Talkroute, open Billing, Plans, Cancel account, or call 1-800-747-2140. No contract: it ends with your current billing cycle.
+
+**Notice.** None for standard self-serve monthly accounts (effective at billing cycle end); Terms & Conditions state plans auto-renew unless non-renewal notice is given at least 30 days before the end of the then-current Term.
 
 **The steps.** Log in to account.talkroute.com, open Billing then Plans, scroll to Cancel account at the bottom, and click Cancel account to confirm (effective at the end of your current billing cycle). You can also submit the online cancellation form or call 1-800-747-2140.
 
@@ -12,8 +14,6 @@
 
 In its own words: "Log in to the Talkroute Account Portal at account.talkroute.com. Under Billing in the left menu, select Plans. Scroll to the Cancel account section at the bottom of the page and click Cancel account, then confirm." ([source](https://support.talkroute.com/hc/en-us/articles/204284748-How-do-I-cancel-my-Talkroute-account), read December 23, 2026).
 
-If you leave for the price: 300 calls a month cost $256 at Talkroute AI Receptionist. What the same month costs elsewhere, with no contract, starts at [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40).
-
-The steps with the way to switch: [aireceptionists.cc/receptionists/talkroute/cancel](https://aireceptionists.cc/receptionists/talkroute/cancel).
+[Check who holds your number and compare replacements](https://aireceptionists.cc/receptionists/talkroute/cancel#switch-options). If you keep Talkroute, [check forwarding and trial limits](https://aireceptionists.cc/receptionists/talkroute/cancel?line=keep#switch-options) before changing any settings.
 
 License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

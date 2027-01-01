@@ -1,6 +1,8 @@
-# How do I cancel Nextiva XBert, and does it have a contract? (December 2026)
+# How do I cancel Nextiva, and does it have a contract? (December 2026)
 
-**Short answer.** To cancel Nextiva, email service@nextiva.com or call 1-800-983-4289, 30 days before your term ends. A minimum term is owed in full if you leave early. It sells a fixed term: a year, paid by the month, with your money back in the first 30 days.
+**Short answer.** To cancel Nextiva, email service@nextiva.com or call 1-800-983-4289, 30 days before your term ends. A minimum term is owed in full if you leave early.
+
+**Notice.** At least 30 days prior to the expiration of the current service term (for month-to-month after 30 days, termination takes effect on the last day of the first billing period at least 30 days after notice).
 
 **The steps.** Send an email with your intent to cancel to service@nextiva.com or call Nextiva's Customer Care Department at 1-800-983-4289.
 
@@ -12,8 +14,6 @@
 
 In its own words: "You may cancel your Nextiva Services at any time by providing Nextiva with a notice of your intent to cancel by sending an email to service@nextiva.com or calling our Customer Care Department at 1-800-983-4289." ([source](https://www.nextiva.com/legal.html?doc=10), read December 23, 2026).
 
-If you leave for the price: 300 calls a month cost $298 at Nextiva XBert. What the same month costs elsewhere, with no contract, starts at [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40).
-
-The steps with the way to switch: [aireceptionists.cc/receptionists/nextiva/cancel](https://aireceptionists.cc/receptionists/nextiva/cancel).
+[Check who holds your number and compare replacements](https://aireceptionists.cc/receptionists/nextiva/cancel#switch-options). If you keep Nextiva, [check forwarding and trial limits](https://aireceptionists.cc/receptionists/nextiva/cancel?line=keep#switch-options) before changing any settings.
 
 License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.

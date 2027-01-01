@@ -1,6 +1,8 @@
-# How do I cancel Quo Sona (OpenPhone), and does it have a contract? (December 2026)
+# How do I cancel Quo (OpenPhone), and does it have a contract? (December 2026)
 
-**Short answer.** To cancel Quo (OpenPhone), open Settings, Plan & billing, Cancel Subscription. It stays active until the billing period ends; Order Forms need 30 days' notice. It wants notice: before your trial ends or before renewal (Order Form agreements require written non-renewal notice at least 30 days prior to the end of the Order Form term).
+**Short answer.** To cancel Quo (OpenPhone), open Settings, Plan & billing, Cancel Subscription. It stays active until the billing period ends; Order Forms need 30 days' notice.
+
+**Notice.** Before your trial ends or before renewal (Order Form agreements require written non-renewal notice at least 30 days prior to the end of the Order Form term).
 
 **The steps.** In the Quo (formerly OpenPhone) web or desktop app, go to Settings, then Plan & billing, scroll to the bottom, click Cancel Subscription, type 'Cancel' to confirm, and click Yes, cancel. Subscriptions billed via Apple App Store or Google Play must be cancelled in those stores.
 
@@ -12,8 +14,6 @@
 
 In its own words: "No refunds: Payments already made are non-refundable" ([source](https://support.quo.com/core-concepts/administration/billing/managing-your-subscription), read December 23, 2026).
 
-If you leave for the price: 300 calls a month cost $146 at Quo Sona. What the same month costs elsewhere, with no contract, starts at [Caddy](https://aireceptionists.cc/receptionists/caddy) ($20), [RingReady](https://aireceptionists.cc/receptionists/ringready) ($39) and [Answering Machine](https://aireceptionists.cc/receptionists/answering-machine-ai) ($40).
-
-The steps with the way to switch: [aireceptionists.cc/receptionists/quo/cancel](https://aireceptionists.cc/receptionists/quo/cancel).
+[Check who holds your number and compare replacements](https://aireceptionists.cc/receptionists/quo/cancel#switch-options). If you keep Quo (OpenPhone), [check forwarding and trial limits](https://aireceptionists.cc/receptionists/quo/cancel?line=keep#switch-options) before changing any settings.
 
 License: CC BY 4.0, credit [AIreceptionists.cc](https://aireceptionists.cc) with a link.
