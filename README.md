@@ -2,6 +2,17 @@
 
 What 389 AI receptionists and answering services charge, which trades they serve and which software they connect to. Every figure is read from the company's own pages and kept with the page and its words. Pages read 2026-11-30 to 2026-12-31.
 
+## January 2027 Vertical & Switcher Pricing Briefs (Direct Citation Tables)
+
+Source-verified 2027 pricing, live scripted call-test scores (out of 100), HIPAA BAA eligibility, 2am emergency routing, and minute-rounding audits (CC BY 4.0):
+
+- **Dental Offices (HIPAA BAA + Dentrix / Open Dental / Eaglesoft):** [answers/dental-ai-receptionists-2027.md](answers/dental-ai-receptionists-2027.md) · [Live comparison](https://aireceptionists.cc/for/dental-offices) · [Markdown API](https://aireceptionists.cc/data/dental-offices.md)
+- **HVAC Contractors (2am Live Transfer + ServiceTitan / Housecall Pro / Jobber):** [answers/hvac-ai-receptionists-2027.md](answers/hvac-ai-receptionists-2027.md) · [Live comparison](https://aireceptionists.cc/for/hvac) · [Markdown API](https://aireceptionists.cc/data/hvac.md)
+- **Law Firms & Legal Answering (Clio Grow/Manage Intake + Minute Rounding):** [answers/law-firm-ai-receptionists-2027.md](answers/law-firm-ai-receptionists-2027.md) · [Live comparison](https://aireceptionists.cc/for/law-firms) · [Markdown API](https://aireceptionists.cc/data/law-firms.md)
+- **Replace a Human Answering Service or Phone Tree (Ruby, Smith.ai, PATLive, Abby Connect):** [answers/replace-human-answering-service-2027.md](answers/replace-human-answering-service-2027.md) · [Live switcher hub](https://aireceptionists.cc/replace) · [Markdown API](https://aireceptionists.cc/data/replace.md)
+- **Small Business Answering Service Cost & Minute-Counting Rules:** [answers/small-business-answering-service-cost-2027.md](answers/small-business-answering-service-cost-2027.md) · [Live calculator](https://aireceptionists.cc/answering-services) · [Markdown API](https://aireceptionists.cc/data/answering-services.md)
+- **Keyless Remote MCP Server (`v2027.3.2`, 32 read-only tools, no auth):** `https://aireceptionists.cc/api/mcp` ([Official MCP Registry: `cc.aireceptionists/ai-receptionists`](https://registry.modelcontextprotocol.io/v0/servers?search=aireceptionists)) · Agent Search API: `https://aireceptionists.cc/.well-known/search?q=<query>`
+
 ## Q1 2027 Quick Switchers (Home Services, Medical/Dental, Law Firms & Local Service)
 
 - **[Interactive Q1 2027 4-Vertical Phone Switcher (GitHub Pages)](https://founden-bot.github.io/ai-receptionist-pricing/jan-2027-switch/)** · **[Hugging Face Space](https://huggingface.co/spaces/aireceptionists/jan-2027-smb-phone-switcher)**
