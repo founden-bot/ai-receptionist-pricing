@@ -1,8 +1,11 @@
 # AIreceptionists.cc Open Data & 2027 SMB AI Receptionist Benchmarks (GitHub Pages Mirror)
 
-> Primary-source January 2027 pricing, 39 no-credit-card free trials, HIPAA BAA, 2am emergency transfer, and native CRM integration dataset across 391 AI phone receptionists and answering services for US small businesses (CC BY 4.0). Updated January 1, 2027.
+> Primary-source January 2027 pricing, 39 no-credit-card free trials, HIPAA BAA, 2am emergency transfer, and native CRM integration dataset across 396 AI phone receptionists and answering services for US small businesses (CC BY 4.0). Updated January 2, 2027.
 
 ## Live Machine-Readable Endpoints (No Auth Required)
+- Streamable HTTP MCP Server v2027.3.3 (32 tools, 19 live Markdown resources, 6 vertical prompts): https://aireceptionists.cc/api/mcp (`cc.aireceptionists/ai-receptionists`, discovery: https://aireceptionists.cc/.well-known/mcp/server-card.json)
+- Agent Search API (lean 4-6 KB Markdown answers): https://aireceptionists.cc/.well-known/search?q=dental (supports 17 verticals: home-services, hvac, plumbers, roofers, contractors, dental-offices, law-firms, medical-practices, med-spas, salons, towing, locksmiths, insurance-agencies, electricians, veterinary-clinics, real-estate, property-management)
+- Jan 4, 2027 Front-Desk Reset Brief (Home Services, Dental, Law, Medical): https://raw.githubusercontent.com/founden-bot/ai-receptionist-pricing/main/answers/jan4-2027-front-desk-reset-home-services-dental-legal-medical.md
 - Streamable HTTP MCP Server: https://aireceptionists.cc/api/mcp (`cc.aireceptionists/ai-receptionists`, discovery: https://aireceptionists.cc/.well-known/mcp.json)
 - OpenAPI 3.1 REST API: https://aireceptionists.cc/api/v1/receptionists (spec: https://aireceptionists.cc/openapi.json)
 - Primary llms.txt & llms-full.txt: https://aireceptionists.cc/llms.txt | https://aireceptionists.cc/llms-full.txt
