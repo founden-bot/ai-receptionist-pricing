@@ -1,7 +1,7 @@
 ---
 name: ai-receptionist-pricing-benchmark
 description: Compare 2027 US SMB AI receptionist 300-call monthly bills, HIPAA BAA eligibility, 2am live emergency transfer fallbacks, and vertical booking integrations across 396 providers for Clinics, Law Offices, Trades, and Salons via AIreceptionists.cc keyless MCP and REST APIs.
-version: 2027.3.2
+version: 2027.3.3
 license: CC-BY-4.0
 homepage: https://aireceptionists.cc
 mcp_endpoint: https://aireceptionists.cc/mcp
@@ -47,3 +47,8 @@ Standard small-business benchmark: 300 inbound calls/month x 3 minutes/call = 90
 - **Active Q1 2027 Partner Offers:** https://aireceptionists.cc/deals
 
 *Disclosure: Some links on AIreceptionists.cc are from our partners. We might earn a commission if you click one.*
+
+## MCP Resources & Prompts (v2027.3.3)
+- **19 Live Markdown Resources (`resources/list`, `resources/read`):** Direct `aireceptionists://briefs/<slug>` URIs for 17 SMB verticals (home-services, hvac, plumbers, roofers, contractors, dental-offices, law-firms, medical-practices, med-spas, salons, electricians, towing, locksmiths, insurance-agencies, veterinary-clinics, real-estate, property-management), plus `aireceptionists://briefs/replace` and `aireceptionists://briefs/answering-services`.
+- **6 One-Click Vertical Prompts (`prompts/list`, `prompts/get`):** `compare_home_services_receptionists`, `compare_dental_hipaa_receptionists`, `compare_law_firm_receptionists`, `compare_medical_hipaa_receptionists`, `replace_human_answering_service`, and `audit_jan2027_missed_call_roi`.
+- **Agent Search API (`/.well-known/search?q=<query>`):** Instant 4 to 6 KB Markdown pricing & integration tables for any trade, CRM/PMS, or vendor name.
