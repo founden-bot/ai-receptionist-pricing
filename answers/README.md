@@ -1,5 +1,12 @@
 # Which AI receptionist should you get? One answer per trade and per program
 
+## January 2027 Vertical & Switcher Pricing Briefs
+- [Dental Offices AI Receptionists (HIPAA BAA + Dentrix/Open Dental/Eaglesoft)](dental-ai-receptionists-2027.md) (Live: https://aireceptionists.cc/for/dental-offices)
+- [HVAC Contractors AI Receptionists (2am Live Transfer + ServiceTitan/Housecall Pro/Jobber)](hvac-ai-receptionists-2027.md) (Live: https://aireceptionists.cc/for/hvac)
+- [Law Firms AI Receptionists & Legal Answering (Clio Intake + Minute Rounding)](law-firm-ai-receptionists-2027.md) (Live: https://aireceptionists.cc/for/law-firms)
+- [Replace a Human Answering Service or Phone Tree (Ruby, Smith.ai, PATLive, Abby Connect)](replace-human-answering-service-2027.md) (Live: https://aireceptionists.cc/replace)
+- [Small Business Answering Service Cost & Minute-Counting Rules](small-business-answering-service-cost-2027.md) (Live: https://aireceptionists.cc/answering-services)
+
 ## January 2027 Reopening: No-Credit-Card Free Trials & Cost Benchmarks
 
 - [Which AI receptionists have a free trial with no credit card? (39 verified, Jan 2027)](ai-receptionist-free-trial-no-credit-card.md)
