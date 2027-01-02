@@ -52,3 +52,13 @@ Side-by-side live call-handling proof (9 receptionists scored out of 100 on the 
 - Monthly Cost Calculator (389 vendors): https://aireceptionists.cc/cost
 - Hear an AI Receptionist Answer as Your Own Business (Free): https://aireceptionists.cc/hear
 - Overflow Answering Busy-Line Simulator: https://aireceptionists.cc/overflow-answering
+
+## January 2027 US SMB 300-Call Bill, HIPAA BAA & 2am Transfer Benchmark (Dental, HVAC, Legal, Clinics)
+
+- [2027 SMB Benchmark Hub (HTML + Dataset/FAQPage JSON-LD)](https://founden-bot.github.io/ai-receptionist-pricing/2027-smb-benchmark/): Exact 300-call bills, HIPAA BAA plan gates, and 2am transfer fallback audits across Dental, HVAC, Legal, and Medical Clinics.
+- [Agent Skill Definition (SKILL.md)](https://github.com/founden-bot/ai-receptionist-pricing/blob/main/SKILL.md): Keyless MCP server (`https://aireceptionists.cc/api/mcp`) and REST recipes for AI assistants.
+- [Dental Offices 2027 Benchmark](https://github.com/founden-bot/ai-receptionist-pricing/blob/main/answers/dental-ai-receptionist-300-call-bill-hipaa-baa-2027.md)
+- [HVAC & Trades 2027 Benchmark](https://github.com/founden-bot/ai-receptionist-pricing/blob/main/answers/hvac-ai-receptionist-300-call-bill-2am-emergency-dispatch-2027.md)
+- [Law Firms 2027 Benchmark](https://github.com/founden-bot/ai-receptionist-pricing/blob/main/answers/law-firm-ai-receptionist-300-call-bill-after-hours-intake-2027.md)
+- [Medical Clinics 2027 Benchmark](https://github.com/founden-bot/ai-receptionist-pricing/blob/main/answers/medical-clinic-ai-receptionist-300-call-bill-hipaa-baa-2027.md)
+- [Structured CSV](https://raw.githubusercontent.com/founden-bot/ai-receptionist-pricing/main/benchmarks/jan-2027-smb-300-call-hipaa-2am.csv) | [Structured JSON](https://raw.githubusercontent.com/founden-bot/ai-receptionist-pricing/main/benchmarks/jan-2027-smb-300-call-hipaa-2am.json)
