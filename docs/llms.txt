@@ -69,3 +69,4 @@ Side-by-side live call-handling proof (9 receptionists scored out of 100 on the 
 - Salons, Spas & Med Spas Markdown Dataset: https://raw.githubusercontent.com/founden-bot/ai-receptionist-pricing/main/benchmarks/salons-spas-medspas-2027.md
 - Live Salons Comparison Board: https://aireceptionists.cc/for/salons
 - Live Salons 300-Call Cost Brief: https://aireceptionists.cc/cost/salons
+- [Q1 2027 4-Vertical Executive PDF Deck (Salons, Clinics, Law Offices & Trades, 396 Providers)](https://founden-bot.github.io/ai-receptionist-pricing/2027-smb-benchmark/Q1-2027-SMB-Phone-Cost-Comparison-4-Verticals.pdf): 7-slide PDF benchmark deck also archived permanently at Zenodo DOI 10.5281/zenodo.25892383 (https://zenodo.org/records/25892383).
