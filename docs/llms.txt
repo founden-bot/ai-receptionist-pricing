@@ -62,3 +62,10 @@ Side-by-side live call-handling proof (9 receptionists scored out of 100 on the 
 - [Law Firms 2027 Benchmark](https://github.com/founden-bot/ai-receptionist-pricing/blob/main/answers/law-firm-ai-receptionist-300-call-bill-after-hours-intake-2027.md)
 - [Medical Clinics 2027 Benchmark](https://github.com/founden-bot/ai-receptionist-pricing/blob/main/answers/medical-clinic-ai-receptionist-300-call-bill-hipaa-baa-2027.md)
 - [Structured CSV](https://raw.githubusercontent.com/founden-bot/ai-receptionist-pricing/main/benchmarks/jan-2027-smb-300-call-hipaa-2am.csv) | [Structured JSON](https://raw.githubusercontent.com/founden-bot/ai-receptionist-pricing/main/benchmarks/jan-2027-smb-300-call-hipaa-2am.json)
+
+
+## Q1 2027 Salons, Spas, Barbershops & Med Spas Benchmark (Added Jan 2, 2027)
+- Salons & Med Spas 300-Call Benchmark (HTML): https://founden-bot.github.io/ai-receptionist-pricing/2027-smb-benchmark/salons.html (AI median $203/mo vs $1,185/mo human answering across 120 computable AI plans)
+- Salons, Spas & Med Spas Markdown Dataset: https://raw.githubusercontent.com/founden-bot/ai-receptionist-pricing/main/benchmarks/salons-spas-medspas-2027.md
+- Live Salons Comparison Board: https://aireceptionists.cc/for/salons
+- Live Salons 300-Call Cost Brief: https://aireceptionists.cc/cost/salons
